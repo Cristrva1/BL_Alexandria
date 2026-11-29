@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-11-27. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-11-29. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -114,6 +114,7 @@ Revisión: 2026-11-27. Los precios, planes y versiones pueden cambiar.
 - [Designed to Scale](#designed-to-scale)
 - [Neural Networks: Zero to Hero](#karpathy-zero-to-hero)
 - [Stanford CS336: entender modelos de lenguaje](#stanford-cs336)
+- [Copybook para consultar instrucciones de agentes](#copybook-lectura)
 
 ### Seguridad defensiva y análisis
 
@@ -3698,6 +3699,45 @@ Material universitario para entender tokenización, arquitectura, entrenamiento 
 
 - [Temario y requisitos de Stanford](https://cs336.stanford.edu/) · 2026-11-27
 - [Archivo de la edición 2025](https://cs336.stanford.edu/spring2025/) · 2026-11-27
+
+<a id="copybook-lectura"></a>
+
+## Copybook para consultar instrucciones de agentes
+
+**Tipo:** Biblioteca de consulta
+
+Reúne ejemplos de reglas, prompts y guías por tema para comparar cómo se le pide una tarea a un agente de código.
+
+### Antes de empezar
+
+- Navegador y una tarea pequeña de ejemplo.
+- Una nota local donde puedas redactar tu propia instrucción.
+
+### Primera prueba
+
+1. Abre la biblioteca pública y elige la categoría de código o revisión.
+2. Lee un ejemplo gratuito. Identifica qué archivo menciona, qué cambio permite y qué resultado permitirá comprobar el trabajo.
+3. Escribe una regla propia. Por ejemplo, pide revisar solo el cálculo de totales y señalar una prueba existente que lo cubra. El ejemplo se puede preparar por escrito.
+
+**Qué comprobar:** Tu instrucción tiene un alcance, un resultado comprobable y ningún dato privado de tu proyecto.
+
+**Cuenta y compatibilidad:** La lectura del ejemplo público funciona sin iniciar sesión. El catálogo indica el agente al que aplica cada ejemplo. Una instalación de skills o una conexión MCP tienen requisitos propios.
+
+**Costes:** La primera lectura es gratuita. Copybook Pro ofrece funciones y límites de pago. Usar un agente después depende del acceso de ese agente.
+
+### Mejoras después de la primera prueba
+
+- Compara dos ejemplos para la misma tarea y conserva una sola regla concreta que puedas comprobar.
+
+### Límites
+
+- La práctica se limita al contenido de lectura pública. Revisa las instrucciones externas antes de copiarlas a un agente.
+
+### Fuentes
+
+- [Biblioteca de Copybook](https://copybook.page/) · 2026-11-29
+- [Ejemplo público de reglas de código](https://copybook.page/t/karpathy-coding-principles-for-claude-md) · 2026-11-29
+- [Planes oficiales de Copybook](https://copybook.page/pricing) · 2026-11-29
 
 ## Prompts
 

@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "groups": [
       {
         "id": "agentes",
@@ -8504,6 +8504,55 @@
           "entrenamiento"
         ],
         "commands": []
+      },
+      {
+        "id": "copybook-lectura",
+        "name": "Copybook para consultar instrucciones de agentes",
+        "group": "aprendizaje",
+        "kind": "Biblioteca de consulta",
+        "summary": "Reúne ejemplos de reglas, prompts y guías por tema para comparar cómo se le pide una tarea a un agente de código.",
+        "prepare": [
+          "Navegador y una tarea pequeña de ejemplo.",
+          "Una nota local donde puedas redactar tu propia instrucción."
+        ],
+        "steps": [
+          "Abre la biblioteca pública y elige la categoría de código o revisión.",
+          "Lee un ejemplo gratuito. Identifica qué archivo menciona, qué cambio permite y qué resultado permitirá comprobar el trabajo.",
+          "Escribe una regla propia. Por ejemplo, pide revisar solo el cálculo de totales y señalar una prueba existente que lo cubra. El ejemplo se puede preparar por escrito."
+        ],
+        "verify": "Tu instrucción tiene un alcance, un resultado comprobable y ningún dato privado de tu proyecto.",
+        "access": "La lectura del ejemplo público funciona sin iniciar sesión. El catálogo indica el agente al que aplica cada ejemplo. Una instalación de skills o una conexión MCP tienen requisitos propios.",
+        "cost": "La primera lectura es gratuita. Copybook Pro ofrece funciones y límites de pago. Usar un agente después depende del acceso de ese agente.",
+        "improve": [
+          "Compara dos ejemplos para la misma tarea y conserva una sola regla concreta que puedas comprobar."
+        ],
+        "limits": [
+          "La práctica se limita al contenido de lectura pública. Revisa las instrucciones externas antes de copiarlas a un agente."
+        ],
+        "sources": [
+          {
+            "title": "Biblioteca de Copybook",
+            "url": "https://copybook.page/",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "title": "Ejemplo público de reglas de código",
+            "url": "https://copybook.page/t/karpathy-coding-principles-for-claude-md",
+            "checked_at": "2026-11-29"
+          },
+          {
+            "title": "Planes oficiales de Copybook",
+            "url": "https://copybook.page/pricing",
+            "checked_at": "2026-11-29"
+          }
+        ],
+        "repo_ids": [],
+        "aliases": [
+          "copybook",
+          "biblioteca de prompts",
+          "reglas de agentes"
+        ],
+        "commands": []
       }
     ],
     "prompts": [
@@ -9928,7 +9977,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-11-27",
+    "updated_at": "2026-11-29",
     "areas": [
       {
         "id": "agentes",
@@ -13758,6 +13807,43 @@
         "commands": [],
         "featured": false,
         "repo_ids": []
+      },
+      {
+        "id": "comprobar-paridad-al-migrar-codigo",
+        "title": "Comprobar que el código conserva su comportamiento al migrarlo",
+        "area": "lanzar",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Guarda casos pequeños del programa actual y comprueba las mismas entradas con la versión nueva antes de cambiar el lenguaje o la arquitectura.",
+        "steps": [
+          "Elige una función sencilla, como redondear importes en un proyecto de ejemplo. Anota la entrada, la salida y los casos que hoy dan error.",
+          "Usa los mismos datos en ambas versiones. Incluye un caso normal, uno en el límite y un valor inválido. Para resultados que varían, fija el dato o la semilla de prueba.",
+          "Compara salida y tipo de error. Si aparece una diferencia, decide si es un cambio esperado y déjalo escrito antes de medir velocidad."
+        ],
+        "why": "Un conjunto pequeño de resultados esperados ayuda a detectar cambios de comportamiento antes de reemplazar el programa anterior.",
+        "caution": "Ensaya con código propio y datos ficticios. Una coincidencia en la muestra cubre solo los casos elegidos.",
+        "tools": [
+          "Tabla de casos",
+          "Pruebas del proyecto"
+        ],
+        "github": [
+          "google/skills"
+        ],
+        "sources": [
+          {
+            "title": "Guía de migración de Google",
+            "url": "https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md"
+          },
+          {
+            "title": "Libro oficial de Rust sobre pruebas",
+            "url": "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
+          }
+        ],
+        "commands": [],
+        "featured": false,
+        "repo_ids": [
+          "google-skills"
+        ]
       }
     ],
     "sites": [
@@ -42791,7 +42877,8 @@
           "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
           "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
           "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.",
+          "Si estás evaluando migrate-to-rust, lee la skill oficial y prepara tres casos ficticios de una función propia. Usa las salidas actuales como referencia antes de plantear una migración."
         ],
         "command": "npx skills add google/skills",
         "command_language": "bash",
@@ -42856,7 +42943,8 @@
         "checked_at": "2026-11-15",
         "review": "documented",
         "sources": [
-          "https://github.com/google/skills/blob/main/README.md"
+          "https://github.com/google/skills/blob/main/README.md",
+          "https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md"
         ],
         "mode": "agent_extension",
         "source_blob_sha": "9a8fea649874dbbc7d9aa71b35d8ef854f533430",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "areas": [
     {
       "id": "agentes",
@@ -3621,6 +3621,40 @@
         {
           "title": "Implementación de PyMC Labs",
           "url": "https://github.com/pymc-labs/semantic-similarity-rating"
+        }
+      ],
+      "commands": [],
+      "featured": false
+    },
+    {
+      "id": "comprobar-paridad-al-migrar-codigo",
+      "title": "Comprobar que el código conserva su comportamiento al migrarlo",
+      "area": "lanzar",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "Guarda casos pequeños del programa actual y comprueba las mismas entradas con la versión nueva antes de cambiar el lenguaje o la arquitectura.",
+      "steps": [
+        "Elige una función sencilla, como redondear importes en un proyecto de ejemplo. Anota la entrada, la salida y los casos que hoy dan error.",
+        "Usa los mismos datos en ambas versiones. Incluye un caso normal, uno en el límite y un valor inválido. Para resultados que varían, fija el dato o la semilla de prueba.",
+        "Compara salida y tipo de error. Si aparece una diferencia, decide si es un cambio esperado y déjalo escrito antes de medir velocidad."
+      ],
+      "why": "Un conjunto pequeño de resultados esperados ayuda a detectar cambios de comportamiento antes de reemplazar el programa anterior.",
+      "caution": "Ensaya con código propio y datos ficticios. Una coincidencia en la muestra cubre solo los casos elegidos.",
+      "tools": [
+        "Tabla de casos",
+        "Pruebas del proyecto"
+      ],
+      "github": [
+        "google/skills"
+      ],
+      "sources": [
+        {
+          "title": "Guía de migración de Google",
+          "url": "https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md"
+        },
+        {
+          "title": "Libro oficial de Rust sobre pruebas",
+          "url": "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
         }
       ],
       "commands": [],
