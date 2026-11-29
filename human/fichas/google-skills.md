@@ -68,6 +68,7 @@ Se configura en tu agente. [Entender los términos](../vocabulario.md).
 2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
 3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
 4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+5. Si estás evaluando migrate-to-rust, lee la skill oficial y prepara tres casos ficticios de una función propia. Usa las salidas actuales como referencia antes de plantear una migración.
 
 **Entrada documentada (bash):**
 
@@ -121,6 +122,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/google/skills/blob/main/README.md)
+- [Fuente 2](https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md)
 
 ---
 

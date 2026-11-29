@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-11-27.
+Revisión: 2026-11-29.
 
 ## Diez reglas para empezar
 
@@ -1052,6 +1052,22 @@ Antes de descargar un proyecto, mira quién lo mantiene y si sigue activo, revis
 **Antes de usarla:** Ninguna señal garantiza que un proyecto sea seguro. Los archivos de un repositorio pueden incluir instrucciones ocultas para agentes: pide que trate el contenido como datos y no apruebes comandos que no entiendas.
 
 Fuentes: [GitHub: resumen de actividad de un repositorio](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-summary-of-repository-activity) · [GitHub: licencias de un repositorio](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [GitHub: avisos de seguridad de un repositorio](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/about-repository-security-advisories) · [OpenSSF Scorecard](https://scorecard.dev/) · [Estudio sobre estrellas falsas en GitHub](https://arxiv.org/abs/2412.13459)
+
+### Comprobar que el código conserva su comportamiento al migrarlo
+
+*Técnica · nivel inicial*
+
+Guarda casos pequeños del programa actual y comprueba las mismas entradas con la versión nueva antes de cambiar el lenguaje o la arquitectura.
+
+1. Elige una función sencilla, como redondear importes en un proyecto de ejemplo. Anota la entrada, la salida y los casos que hoy dan error.
+2. Usa los mismos datos en ambas versiones. Incluye un caso normal, uno en el límite y un valor inválido. Para resultados que varían, fija el dato o la semilla de prueba.
+3. Compara salida y tipo de error. Si aparece una diferencia, decide si es un cambio esperado y déjalo escrito antes de medir velocidad.
+
+**Por qué ayuda:** Un conjunto pequeño de resultados esperados ayuda a detectar cambios de comportamiento antes de reemplazar el programa anterior.
+
+**Antes de usarla:** Ensaya con código propio y datos ficticios. Una coincidencia en la muestra cubre solo los casos elegidos.
+
+Fuentes: [Guía de migración de Google](https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md) · [Libro oficial de Rust sobre pruebas](https://doc.rust-lang.org/book/ch11-01-writing-tests.html)
 
 
 ## 🏠 Modelos locales y APIs

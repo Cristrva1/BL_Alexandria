@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "groups": [
     {
       "id": "agentes",
@@ -3642,6 +3642,55 @@
         "stanford",
         "tokenización",
         "entrenamiento"
+      ],
+      "commands": []
+    },
+    {
+      "id": "copybook-lectura",
+      "name": "Copybook para consultar instrucciones de agentes",
+      "group": "aprendizaje",
+      "kind": "Biblioteca de consulta",
+      "summary": "Reúne ejemplos de reglas, prompts y guías por tema para comparar cómo se le pide una tarea a un agente de código.",
+      "prepare": [
+        "Navegador y una tarea pequeña de ejemplo.",
+        "Una nota local donde puedas redactar tu propia instrucción."
+      ],
+      "steps": [
+        "Abre la biblioteca pública y elige la categoría de código o revisión.",
+        "Lee un ejemplo gratuito. Identifica qué archivo menciona, qué cambio permite y qué resultado permitirá comprobar el trabajo.",
+        "Escribe una regla propia. Por ejemplo, pide revisar solo el cálculo de totales y señalar una prueba existente que lo cubra. El ejemplo se puede preparar por escrito."
+      ],
+      "verify": "Tu instrucción tiene un alcance, un resultado comprobable y ningún dato privado de tu proyecto.",
+      "access": "La lectura del ejemplo público funciona sin iniciar sesión. El catálogo indica el agente al que aplica cada ejemplo. Una instalación de skills o una conexión MCP tienen requisitos propios.",
+      "cost": "La primera lectura es gratuita. Copybook Pro ofrece funciones y límites de pago. Usar un agente después depende del acceso de ese agente.",
+      "improve": [
+        "Compara dos ejemplos para la misma tarea y conserva una sola regla concreta que puedas comprobar."
+      ],
+      "limits": [
+        "La práctica se limita al contenido de lectura pública. Revisa las instrucciones externas antes de copiarlas a un agente."
+      ],
+      "sources": [
+        {
+          "title": "Biblioteca de Copybook",
+          "url": "https://copybook.page/",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "title": "Ejemplo público de reglas de código",
+          "url": "https://copybook.page/t/karpathy-coding-principles-for-claude-md",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "title": "Planes oficiales de Copybook",
+          "url": "https://copybook.page/pricing",
+          "checked_at": "2026-11-29"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "copybook",
+        "biblioteca de prompts",
+        "reglas de agentes"
       ],
       "commands": []
     }
