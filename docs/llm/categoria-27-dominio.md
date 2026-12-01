@@ -1,6 +1,6 @@
 # Alexandría para agentes · Skills de dominio: marketing, SEO y negocio
 
-Categoría 27 «Skills de diseño, contenido y especialidades» › subcategoría `dominio`. 13 repos. Generado el 2026-11-27 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 27 «Skills de diseño, contenido y especialidades» › subcategoría `dominio`. 13 repos. Generado el 2026-12-01 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=27&sub=dominio · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra; hardware prerequisites; API de IA: opcional; Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add K-Dense-AI/scientific-agent-skills` — fuente: https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Elige una skill de análisis y verifica dependencias y fuentes con un dataset educativo Éxito: Puedes reproducir un resultado pequeño y revisar las referencias
-- **Combina con:** `claude-code` [20/terminal], `open-notebook` [8/notebooklm], `anthropic-skills` [2/catalogos]
+- **Combina con:** `claude-code` [20/terminal], `open-notebook` [8/notebooklm], `anthropic-skills` [2/catalogos], `openai-math` [19/guias]
 - **Riesgos y avisos:** Las integraciones de laboratorio requieren cuentas propias en cada plataforma. Ahora se llama Scientific Agent Skills y admite Claude Code, Codex y Antigravity; la biblioteca no valida por sí sola conclusiones científicas ni autoriza….
 
 ### Marketing Skills (`marketingskills`)

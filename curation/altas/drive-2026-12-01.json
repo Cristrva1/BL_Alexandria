@@ -1,0 +1,71 @@
+{
+ "lote": "drive-2026-12-01",
+ "fecha": "2026-12-01",
+ "metodo": "Cotejo público de identidad y licencia, navegación reproducida sobre una revisión fija y diferenciación entre datos de investigación y verificación formal.",
+ "repos": [
+  {
+   "gh": "openai/math",
+   "id": "openai-math",
+   "name": "OpenAI Math",
+   "cat": 19,
+   "sub": "guias",
+   "kind": "reference",
+   "one": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+   "how": "Organiza los manuscritos en familias de resultados. El índice lleva al PDF y el catálogo de Lean identifica dónde hay una formalización.",
+   "examples": [
+    "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+    "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior"
+   ],
+   "try": [
+    "Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean",
+    "Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada"
+   ],
+   "steps": [
+    "Abre el índice de manuscritos en GitHub desde un navegador.",
+    "Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.",
+    "Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores."
+   ],
+   "ai": "local",
+   "setup": "easy",
+   "license": "Apache-2.0",
+   "goals": [
+    "aprender"
+   ],
+   "tags": [
+    "matemáticas",
+    "lean",
+    "manuscritos",
+    "pruebas formales"
+   ],
+   "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+   "caveat": "El catálogo de Lean cubre parte de la colección. Que una afirmación esté formalizada tampoco sustituye comprobar si coincide con el alcance del manuscrito.",
+   "note": "Se comprobó sin cuenta el índice, la coincidencia de la ruta del manuscrito con el catálogo de Lean y la respuesta HTTP 200 del PDF para la revisión 3344da5. El cotejo verificó la consulta, sin compilar pruebas formales.",
+   "avoid": "Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.",
+   "access": {
+    "mode": "reference",
+    "api": "not_required",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "subscription_note": "La consulta pública funciona sin suscripción. El repositorio documenta resultados de un modelo interno.",
+    "local_note": "El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.",
+    "scope": "Consulta de los manuscritos y de los registros de formalización en el navegador.",
+    "cost_note": "La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.",
+    "api_note": "La ruta de lectura usa enlaces públicos a GitHub.",
+    "hardware_note": "Navegador con conexión y visor de PDF.",
+    "sources": [
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+     "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+    ]
+   },
+   "alt": []
+  }
+ ]
+}

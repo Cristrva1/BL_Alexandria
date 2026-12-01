@@ -107,7 +107,7 @@
     {
       "num": 19,
       "title": "Aprender IA y escribir mejores prompts",
-      "count": 30
+      "count": 31
     },
     {
       "num": 20,
@@ -6427,9 +6427,10 @@
             "generative-ai-for-beginners",
             "jev-fraud",
             "loop-engineering",
-            "openai-cookbook"
+            "openai-cookbook",
+            "openai-math"
           ],
-          "count": 15
+          "count": 16
         },
         {
           "id": "aprender-prompts",
@@ -6672,6 +6673,7 @@
         "motion-design-skill",
         "nanochat",
         "openai-cookbook",
+        "openai-math",
         "plugins",
         "ponytail",
         "prompt-engineering-guide",
@@ -6696,7 +6698,7 @@
         "vercel-skills",
         "wshobson-agents"
       ],
-      "count": 102
+      "count": 103
     },
     {
       "id": "configurar-claude-code",
@@ -87893,7 +87895,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 50,
+      "puntuacion": 49,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -88013,7 +88015,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 61,
+      "puntuacion": 60,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -88135,7 +88137,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 58,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -88499,7 +88501,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 58,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -88740,7 +88742,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 49,
+      "puntuacion": 48,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -90937,6 +90939,128 @@
       ]
     },
     {
+      "id": "openai-math",
+      "name": "OpenAI Math",
+      "cat": 19,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 60,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "matemáticas",
+        "lean",
+        "manuscritos",
+        "pruebas formales"
+      ],
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Consulta de los manuscritos y de los registros de formalización en el navegador.",
+        "api_note": "La ruta de lectura usa enlaces públicos a GitHub.",
+        "subscription_note": "La consulta pública funciona sin suscripción. El repositorio documenta resultados de un modelo interno.",
+        "local_note": "El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.",
+        "cost_note": "La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.",
+        "hardware_note": "Navegador con conexión y visor de PDF.",
+        "checked_at": "2026-12-01",
+        "review": "documented",
+        "sources": [
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+          "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
+      },
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Navegador y visor de PDF."
+        ],
+        "steps": [
+          "Abre el índice de manuscritos en GitHub desde un navegador.",
+          "Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.",
+          "Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+        "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+        "checked_at": "2026-12-01",
+        "note": "La ruta de consulta se hace desde el navegador. La compilación de Lean requiere una preparación aparte."
+      },
+      "first_try": {
+        "action": "Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean",
+        "success": "Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-01",
+        "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+        "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+        "previous_category": [
+          19,
+          "guias"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó sin cuenta el índice, la coincidencia de la ruta del manuscrito con el catálogo de Lean y la respuesta HTTP 200 del PDF para la revisión 3344da5. El cotejo verificó la consulta, sin compilar pruebas formales.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "desc": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "stack": "Lean",
+      "repo": "https://github.com/openai/math",
+      "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
+      "install_conf": "clone",
+      "install_note": "Una referencia no se instala como un servicio único.",
+      "choose_if": "Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión.",
+      "avoid_if": "Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.",
+      "combines_with": [
+        "docling",
+        "jupyterlab",
+        "scientific-agent-skills"
+      ],
+      "alt": []
+    },
+    {
       "id": "prompt-engineering-guide",
       "name": "Prompt Engineering Guide",
       "cat": 19,
@@ -90944,7 +91068,7 @@
       "exec": "cloud",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 56,
+      "puntuacion": 55,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -116864,7 +116988,8 @@
       "combines_with": [
         "claude-code",
         "open-notebook",
-        "anthropic-skills"
+        "anthropic-skills",
+        "openai-math"
       ],
       "alt": []
     },

@@ -429,6 +429,12 @@
      "id": "anthropic-skills",
      "motivo": "Sus skills de documentos provienen de anthropics/skills.",
      "orden_instalacion": "No dupliques las mismas skills de documentos desde ambos repositorios."
+    },
+    {
+     "id": "openai-math",
+     "motivo": "Combinación recíproca: OpenAI Math lo enlaza como «Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias».",
+     "orden_instalacion": "Orden indicado desde OpenAI Math: sin orden específico",
+     "reciproca_de": "openai-math"
     }
    ],
    "notas": "Las integraciones de laboratorio requieren cuentas propias en cada plataforma.",

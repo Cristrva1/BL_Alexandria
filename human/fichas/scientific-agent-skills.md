@@ -33,6 +33,7 @@ Skills en Markdown con scripts de apoyo; incluye las skills de documentos docx, 
 | [Claude Code](claude-code.md) | Agente compatible principal. | Instala solo las categorías que necesites. |
 | [open-notebook](open-notebook.md) | Skill de integración explícita con Open Notebook. | Open Notebook en marcha y con API accesible antes de usar la skill. |
 | [Anthropic Skills](anthropic-skills.md) | Sus skills de documentos provienen de anthropics/skills. | No dupliques las mismas skills de documentos desde ambos repositorios. |
+| [OpenAI Math](openai-math.md) | Combinación recíproca: OpenAI Math lo enlaza como «Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias». | Orden indicado desde OpenAI Math: sin orden específico |
 
 **Notas:** Las integraciones de laboratorio requieren cuentas propias en cada plataforma.
 

@@ -10916,9 +10916,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.6,
+    "puntuacion": 55.4,
     "ejes": {
-     "adopcion": 15.2,
+     "adopcion": 15.0,
      "mantenimiento": 6.4,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -11142,7 +11142,7 @@
      {
       "id": "prompts-chat",
       "posicion": 1,
-      "puntuacion": 69.4,
+      "puntuacion": 69.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable."
      },
@@ -11312,9 +11312,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.4,
+    "puntuacion": 69.2,
     "ejes": {
-     "adopcion": 20.8,
+     "adopcion": 20.5,
      "mantenimiento": 15.6,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -11364,7 +11364,7 @@
      {
       "id": "prompts-chat",
       "posicion": 1,
-      "puntuacion": 69.4,
+      "puntuacion": 69.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable."
      },
@@ -11532,9 +11532,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 51.2,
+    "puntuacion": 51.0,
     "ejes": {
-     "adopcion": 15.0,
+     "adopcion": 14.7,
      "mantenimiento": 11.3,
      "madurez": 2.4,
      "licencia": 15.0,
@@ -11725,9 +11725,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.8,
+    "puntuacion": 64.6,
     "ejes": {
-     "adopcion": 15.4,
+     "adopcion": 15.2,
      "mantenimiento": 16.4,
      "madurez": 5.5,
      "licencia": 15.0,
@@ -11767,14 +11767,14 @@
      {
       "id": "ai-agents-for-beginners",
       "posicion": 1,
-      "puntuacion": 65.4,
+      "puntuacion": 65.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español."
      },
      {
       "id": "generative-ai-for-beginners",
       "posicion": 2,
-      "puntuacion": 64.8,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa."
      }
@@ -11934,9 +11934,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 65.4,
+    "puntuacion": 65.2,
     "ejes": {
-     "adopcion": 17.7,
+     "adopcion": 17.5,
      "mantenimiento": 15.1,
      "madurez": 7.1,
      "licencia": 15.0,
@@ -11976,14 +11976,14 @@
      {
       "id": "ai-agents-for-beginners",
       "posicion": 1,
-      "puntuacion": 65.4,
+      "puntuacion": 65.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español."
      },
      {
       "id": "generative-ai-for-beginners",
       "posicion": 2,
-      "puntuacion": 64.8,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa."
      }
@@ -12152,9 +12152,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 75.0,
+    "puntuacion": 74.8,
     "ejes": {
-     "adopcion": 22.3,
+     "adopcion": 22.0,
      "mantenimiento": 17.3,
      "madurez": 7.9,
      "licencia": 15.0,
@@ -12197,7 +12197,7 @@
      {
       "id": "awesome-llm-apps",
       "posicion": 1,
-      "puntuacion": 75.0,
+      "puntuacion": 74.8,
       "papel": "recomendado",
       "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
      },
@@ -12211,7 +12211,7 @@
      {
       "id": "claude-cookbooks",
       "posicion": 3,
-      "puntuacion": 52.8,
+      "puntuacion": 52.7,
       "papel": "alternativa",
       "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
      }
@@ -12383,7 +12383,7 @@
    "calidad": {
     "puntuacion": 58.1,
     "ejes": {
-     "adopcion": 9.8,
+     "adopcion": 9.7,
      "mantenimiento": 14.2,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -12422,7 +12422,7 @@
      {
       "id": "awesome-llm-apps",
       "posicion": 1,
-      "puntuacion": 75.0,
+      "puntuacion": 74.8,
       "papel": "recomendado",
       "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
      },
@@ -12436,7 +12436,7 @@
      {
       "id": "claude-cookbooks",
       "posicion": 3,
-      "puntuacion": 52.8,
+      "puntuacion": 52.7,
       "papel": "alternativa",
       "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
      }
@@ -12598,9 +12598,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 52.8,
+    "puntuacion": 52.7,
     "ejes": {
-     "adopcion": 11.6,
+     "adopcion": 11.5,
      "mantenimiento": 10.2,
      "madurez": 5.5,
      "licencia": 15.0,
@@ -12640,7 +12640,7 @@
      {
       "id": "awesome-llm-apps",
       "posicion": 1,
-      "puntuacion": 75.0,
+      "puntuacion": 74.8,
       "papel": "recomendado",
       "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
      },
@@ -12654,7 +12654,7 @@
      {
       "id": "claude-cookbooks",
       "posicion": 3,
-      "puntuacion": 52.8,
+      "puntuacion": 52.7,
       "papel": "alternativa",
       "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
      }
@@ -12820,9 +12820,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 49.6,
+    "puntuacion": 49.2,
     "ejes": {
-     "adopcion": 12.2,
+     "adopcion": 11.9,
      "mantenimiento": 5.2,
      "madurez": 3.7,
      "licencia": 15.0,
@@ -13015,10 +13015,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.7,
+    "puntuacion": 48.6,
     "ejes": {
-     "adopcion": 9.5,
-     "mantenimiento": 16.8,
+     "adopcion": 9.3,
+     "mantenimiento": 16.9,
      "madurez": 7.9,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -13213,10 +13213,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 67.3,
+    "puntuacion": 66.6,
     "ejes": {
-     "adopcion": 11.6,
-     "mantenimiento": 21.7,
+     "adopcion": 10.8,
+     "mantenimiento": 21.8,
      "madurez": 6.6,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -13392,10 +13392,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 43.6,
+    "puntuacion": 43.5,
     "ejes": {
-     "adopcion": 2.4,
-     "mantenimiento": 9.4,
+     "adopcion": 2.3,
+     "mantenimiento": 9.3,
      "madurez": 6.3,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -46087,9 +46087,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 52.9,
+    "puntuacion": 52.7,
     "ejes": {
-     "adopcion": 12.3,
+     "adopcion": 12.2,
      "mantenimiento": 5.6,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -46129,14 +46129,14 @@
      {
       "id": "llms-from-scratch",
       "posicion": 1,
-      "puntuacion": 71.0,
+      "puntuacion": 70.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso."
      },
      {
       "id": "llm-course",
       "posicion": 2,
-      "puntuacion": 52.9,
+      "puntuacion": 52.7,
       "papel": "alternativa",
       "cuando": "Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción."
      }
@@ -46314,10 +46314,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 71.0,
+    "puntuacion": 70.9,
     "ejes": {
-     "adopcion": 19.4,
-     "mantenimiento": 16.6,
+     "adopcion": 19.2,
+     "mantenimiento": 16.7,
      "madurez": 8.5,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -46358,14 +46358,14 @@
      {
       "id": "llms-from-scratch",
       "posicion": 1,
-      "puntuacion": 71.0,
+      "puntuacion": 70.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso."
      },
      {
       "id": "llm-course",
       "posicion": 2,
-      "puntuacion": 52.9,
+      "puntuacion": 52.7,
       "papel": "alternativa",
       "cuando": "Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción."
      }
@@ -46549,10 +46549,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.4,
+    "puntuacion": 62.2,
     "ejes": {
-     "adopcion": 20.3,
-     "mantenimiento": 9.6,
+     "adopcion": 20.1,
+     "mantenimiento": 9.7,
      "madurez": 3.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -46921,10 +46921,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 44.9,
+    "puntuacion": 44.8,
     "ejes": {
-     "adopcion": 5.1,
-     "mantenimiento": 11.1,
+     "adopcion": 5.0,
+     "mantenimiento": 11.0,
      "madurez": 2.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -82462,10 +82462,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.3,
+    "puntuacion": 57.4,
     "ejes": {
-     "adopcion": 16.8,
-     "mantenimiento": 9.8,
+     "adopcion": 16.0,
+     "mantenimiento": 9.6,
      "madurez": 7.3,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -88242,7 +88242,7 @@
    "calidad": {
     "puntuacion": 59.3,
     "ejes": {
-     "adopcion": 4.7,
+     "adopcion": 4.6,
      "mantenimiento": 16.7,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -90292,10 +90292,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 60.6,
+    "puntuacion": 59.6,
     "ejes": {
-     "adopcion": 17.8,
-     "mantenimiento": 8.3,
+     "adopcion": 17.0,
+     "mantenimiento": 8.1,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -91888,10 +91888,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.1,
+    "puntuacion": 53.4,
     "ejes": {
      "adopcion": 7.1,
-     "mantenimiento": 13.0,
+     "mantenimiento": 13.3,
      "madurez": 4.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -92280,7 +92280,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.0,
+    "puntuacion": 57.9,
     "ejes": {
      "adopcion": 23.3,
      "mantenimiento": 11.4,
@@ -93127,10 +93127,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 54.6,
+    "puntuacion": 54.7,
     "ejes": {
-     "adopcion": 6.6,
-     "mantenimiento": 16.5,
+     "adopcion": 6.7,
+     "mantenimiento": 16.6,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -94354,10 +94354,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 49.5,
+    "puntuacion": 49.6,
     "ejes": {
      "adopcion": 3.9,
-     "mantenimiento": 17.6,
+     "mantenimiento": 17.7,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -94821,10 +94821,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 29.6,
+    "puntuacion": 29.5,
     "ejes": {
      "adopcion": 2.9,
-     "mantenimiento": 7.2,
+     "mantenimiento": 7.1,
      "madurez": 7.0,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -96910,9 +96910,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.6,
+    "puntuacion": 48.4,
     "ejes": {
-     "adopcion": 3.8,
+     "adopcion": 3.5,
      "mantenimiento": 12.0,
      "madurez": 5.3,
      "licencia": 15.0,
@@ -110166,7 +110166,8 @@
    "combines_with": [
     "claude-code",
     "open-notebook",
-    "anthropic-skills"
+    "anthropic-skills",
+    "openai-math"
    ],
    "alternatives": [],
    "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
@@ -110288,6 +110289,12 @@
      "id": "anthropic-skills",
      "motivo": "Sus skills de documentos provienen de anthropics/skills.",
      "orden_instalacion": "No dupliques las mismas skills de documentos desde ambos repositorios."
+    },
+    {
+     "id": "openai-math",
+     "motivo": "Combinación recíproca: OpenAI Math lo enlaza como «Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias».",
+     "orden_instalacion": "Orden indicado desde OpenAI Math: sin orden específico",
+     "reciproca_de": "openai-math"
     }
    ],
    "descripcion_notas": "Las integraciones de laboratorio requieren cuentas propias en cada plataforma.",
@@ -150767,10 +150774,10 @@
     "checked_at": "2026-11-16"
    },
    "calidad": {
-    "puntuacion": 67.1,
+    "puntuacion": 67.0,
     "ejes": {
-     "adopcion": 17.0,
-     "mantenimiento": 17.0,
+     "adopcion": 16.9,
+     "mantenimiento": 17.1,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -150963,10 +150970,10 @@
     "checked_at": "2026-11-16"
    },
    "calidad": {
-    "puntuacion": 57.5,
+    "puntuacion": 56.8,
     "ejes": {
-     "adopcion": 14.4,
-     "mantenimiento": 11.6,
+     "adopcion": 13.9,
+     "mantenimiento": 11.5,
      "madurez": 3.9,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -203918,6 +203925,196 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "openai-math": {
+   "name": "OpenAI Math",
+   "cat": 19,
+   "sub": "guias",
+   "desc": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+   "how": "Organiza los manuscritos en familias de resultados. El índice lleva al PDF y el catálogo de Lean identifica dónde hay una formalización.",
+   "install": "Abre los materiales públicos desde GitHub en el navegador.",
+   "cases": [
+    "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+    "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior"
+   ],
+   "stack": "Lean",
+   "choose_if": "Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión.",
+   "avoid_if": "Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El catálogo de Lean cubre parte de la colección. Que una afirmación esté formalizada tampoco sustituye comprobar si coincide con el alcance del manuscrito.",
+   "combines_with": [
+    "docling",
+    "jupyterlab",
+    "scientific-agent-skills"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/openai/math",
+   "homepage": null,
+   "license": "Apache-2.0",
+   "lang": "Lean",
+   "updated": "2026-12-01",
+   "doc": "human/fichas/openai-math.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Consulta de los manuscritos y de los registros de formalización en el navegador.",
+    "api_note": "La ruta de lectura usa enlaces públicos a GitHub.",
+    "subscription_note": "La consulta pública funciona sin suscripción. El repositorio documenta resultados de un modelo interno.",
+    "local_note": "El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.",
+    "cost_note": "La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.",
+    "hardware_note": "Navegador con conexión y visor de PDF.",
+    "checked_at": "2026-12-01",
+    "review": "documented",
+    "sources": [
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+     "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+    ],
+    "mode": "reference",
+    "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
+   },
+   "getting_started": {
+    "kind": "reference",
+    "audience": "reading",
+    "prerequisites": [
+     "Navegador y visor de PDF."
+    ],
+    "steps": [
+     "Abre el índice de manuscritos en GitHub desde un navegador.",
+     "Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.",
+     "Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores."
+    ],
+    "command": "",
+    "command_status": "readme",
+    "entry_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "checked_at": "2026-12-01",
+    "note": "La ruta de consulta se hace desde el navegador. La compilación de Lean requiere una preparación aparte."
+   },
+   "first_step": "Abre el índice de manuscritos en GitHub desde un navegador.",
+   "sources": {
+    "readme_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+    "root_tree_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "readme_url": "https://github.com/openai/math/blob/main/README.md",
+    "github_checked": "2026-12-01",
+    "collection": "altas-drive-2026-12-01"
+   },
+   "why": "Usos propuestos: Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales; Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior.",
+   "models": "La ruta de lectura usa enlaces públicos a GitHub.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean",
+    "success": "Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-01",
+    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+    "previous_category": [
+     19,
+     "guias"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se comprobó sin cuenta el índice, la coincidencia de la ruta del manuscrito con el catálogo de Lean y la respuesta HTTP 200 del PDF para la revisión 3344da5. El cotejo verificó la consulta, sin compilar pruebas formales.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Archivo de materiales de investigación matemática publicados por OpenAI.",
+   "que_hace": "Permite encontrar manuscritos, revisiones y materiales de formalización de algunos resultados.",
+   "como_lo_hace": "Agrupa documentos relacionados en un índice y mantiene un catálogo que relaciona ciertos manuscritos con comprobaciones en Lean.",
+   "combina_con": [
+    {
+     "id": "docling",
+     "motivo": "Extrae texto de un PDF para preparar notas. Coteja las fórmulas con el original."
+    },
+    {
+     "id": "jupyterlab",
+     "motivo": "Organiza una tabla propia con títulos, enlace a la revisión y estado de formalización."
+    },
+    {
+     "id": "scientific-agent-skills",
+     "motivo": "Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+    "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-01",
+    "checked_at": "2026-12-01",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "openai/math",
+    "archived": false,
+    "pushed_at": "2026-11-25",
+    "license": "Apache-2.0",
+    "primary_language": "Lean",
+    "checked_at": "2026-12-01"
+   },
+   "calidad": {
+    "puntuacion": 60.1,
+    "ejes": {
+     "adopcion": 19.1,
+     "mantenimiento": 11.9,
+     "madurez": 1.7,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 2.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Mantenimiento: sin dato de primera_respuesta_dias, ratio_cerradas (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-01"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   }
  },

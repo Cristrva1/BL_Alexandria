@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 973 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -824,7 +824,7 @@
      "title": "Aprender LLMs desde cero"
     }
    ],
-   "count": 30
+   "count": 31
   },
   {
    "num": 20,
@@ -4371,7 +4371,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 55,
    "complejidad": 1
   },
   {
@@ -4755,7 +4755,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 50,
+   "puntuacion": 49,
    "complejidad": 1
   },
   {
@@ -17698,7 +17698,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -17742,7 +17742,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 1
   },
   {
@@ -20627,7 +20627,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 48,
    "complejidad": 1
   },
   {
@@ -30746,7 +30746,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 1
   },
   {
@@ -41081,6 +41081,45 @@
    ],
    "puntuacion": 72,
    "complejidad": 2
+  },
+  {
+   "id": "openai-math",
+   "name": "OpenAI Math",
+   "cat": 19,
+   "sub": "guias",
+   "role": "directory",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "matemáticas",
+    "lean",
+    "manuscritos",
+    "pruebas formales"
+   ],
+   "stars": 18707,
+   "gh": "openai/math",
+   "lib": false,
+   "pick": false,
+   "one": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+   "alt": [],
+   "doc": "human/fichas/openai-math.md",
+   "github_id": 1407950271,
+   "lang": "Lean",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-01",
+   "github_checked": "2026-12-01",
+   "goals": [
+    "aprender"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "reference"
+   ],
+   "puntuacion": 60,
+   "complejidad": 1
   }
  ],
  "discovery": {

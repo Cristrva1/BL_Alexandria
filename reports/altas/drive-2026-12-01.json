@@ -1,0 +1,33 @@
+{
+  "lote": "drive-2026-12-01",
+  "checked_at": "2026-12-01",
+  "added": [
+    {
+      "id": "openai-math",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "openai/math",
+      "github_id": 1407950271,
+      "stars": 18707,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-25",
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Lean",
+      "description": null
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "scientific-agent-skills": [
+      "openai-math"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

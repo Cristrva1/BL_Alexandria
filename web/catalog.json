@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27",
-  "title": "Índice IA — 973 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-01",
+  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 973,
+    "repos": 974,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -9977,7 +9977,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-01",
     "areas": [
       {
         "id": "agentes",
@@ -13843,6 +13843,43 @@
         "featured": false,
         "repo_ids": [
           "google-skills"
+        ]
+      },
+      {
+        "id": "distinguir-manuscrito-de-prueba-formal",
+        "title": "Distinguir un manuscrito de una prueba formal",
+        "area": "lanzar",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Registra qué afirma un documento, qué se formalizó y qué se llegó a comprobar para evitar atribuir a una prueba más de lo que demuestra.",
+        "steps": [
+          "Elige una afirmación y copia su referencia con la fecha o revisión. Escribe en una línea lo que se afirma y bajo qué condiciones.",
+          "Busca si el autor aporta una prueba formal. Cuando la encuentres, anota el enlace y si cubre el resultado completo o solo una parte.",
+          "Si consultas una comprobación, registra su alcance y revisión. Por ejemplo, marca el resultado como manuscrito con enlace a Lean si solo comprobaste que ambos documentos existen."
+        ],
+        "why": "La distinción ayuda a explicar qué evidencia está disponible y a qué afirmación se refiere.",
+        "caution": "Un índice de formalizaciones identifica lo que el proyecto ha publicado. El cotejo de enlaces no verifica por sí mismo una demostración.",
+        "tools": [
+          "Navegador",
+          "Hoja o nota"
+        ],
+        "github": [
+          "openai/math"
+        ],
+        "sources": [
+          {
+            "title": "Catálogo de formalizaciones de OpenAI",
+            "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml"
+          },
+          {
+            "title": "Introducción oficial a la demostración en Lean",
+            "url": "https://lean-lang.org/theorem_proving_in_lean4/Introduction/"
+          }
+        ],
+        "commands": [],
+        "featured": false,
+        "repo_ids": [
+          "openai-math"
         ]
       }
     ],
@@ -19870,9 +19907,10 @@
               "generative-ai-for-beginners",
               "jev-fraud",
               "loop-engineering",
-              "openai-cookbook"
+              "openai-cookbook",
+              "openai-math"
             ],
-            "count": 15
+            "count": 16
           },
           {
             "id": "aprender-prompts",
@@ -20115,6 +20153,7 @@
           "motion-design-skill",
           "nanochat",
           "openai-cookbook",
+          "openai-math",
           "plugins",
           "ponytail",
           "prompt-engineering-guide",
@@ -20139,7 +20178,7 @@
           "vercel-skills",
           "wshobson-agents"
         ],
-        "count": 102
+        "count": 103
       },
       {
         "id": "configurar-claude-code",
@@ -27872,7 +27911,7 @@
           "title": "Aprender LLMs desde cero"
         }
       ],
-      "count": 30,
+      "count": 31,
       "starters": [
         "fabric",
         "loop-engineering",
@@ -115887,7 +115926,8 @@
         "deeptutor",
         "graphrag",
         "kotaemon",
-        "lightrag"
+        "lightrag",
+        "openai-math"
       ],
       "areas": [
         "documentos",
@@ -181655,7 +181695,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.6,
+        "puntuacion": 49.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -181883,7 +181923,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.6,
+        "puntuacion": 59.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -182114,7 +182154,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 48.7,
+        "puntuacion": 48.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -182340,7 +182380,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.4,
+        "puntuacion": 65.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -182362,14 +182402,14 @@
           {
             "id": "ai-agents-for-beginners",
             "posicion": 1,
-            "puntuacion": 65.4,
+            "puntuacion": 65.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español."
           },
           {
             "id": "generative-ai-for-beginners",
             "posicion": 2,
-            "puntuacion": 64.8,
+            "puntuacion": 64.6,
             "papel": "alternativa",
             "cuando": "Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa."
           }
@@ -182596,7 +182636,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.3,
+        "puntuacion": 57.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -182832,7 +182872,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.0,
+        "puntuacion": 74.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -182854,7 +182894,7 @@
           {
             "id": "awesome-llm-apps",
             "posicion": 1,
-            "puntuacion": 75.0,
+            "puntuacion": 74.8,
             "papel": "recomendado",
             "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
           },
@@ -182868,7 +182908,7 @@
           {
             "id": "claude-cookbooks",
             "posicion": 3,
-            "puntuacion": 52.8,
+            "puntuacion": 52.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
           }
@@ -183097,7 +183137,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 48.6,
+        "puntuacion": 48.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -183314,7 +183354,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.6,
+        "puntuacion": 54.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -183538,7 +183578,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 29.6,
+        "puntuacion": 29.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -183769,7 +183809,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.5,
+        "puntuacion": 49.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -184003,7 +184043,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 52.8,
+        "puntuacion": 52.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -184025,7 +184065,7 @@
           {
             "id": "awesome-llm-apps",
             "posicion": 1,
-            "puntuacion": 75.0,
+            "puntuacion": 74.8,
             "papel": "recomendado",
             "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
           },
@@ -184039,7 +184079,7 @@
           {
             "id": "claude-cookbooks",
             "posicion": 3,
-            "puntuacion": 52.8,
+            "puntuacion": 52.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
           }
@@ -184263,7 +184303,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.1,
+        "puntuacion": 53.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -184475,7 +184515,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 43.6,
+        "puntuacion": 43.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -184724,7 +184764,7 @@
           {
             "id": "prompts-chat",
             "posicion": 1,
-            "puntuacion": 69.4,
+            "puntuacion": 69.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable."
           },
@@ -184958,7 +184998,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.8,
+        "puntuacion": 64.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -184980,14 +185020,14 @@
           {
             "id": "ai-agents-for-beginners",
             "posicion": 1,
-            "puntuacion": 65.4,
+            "puntuacion": 65.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español."
           },
           {
             "id": "generative-ai-for-beginners",
             "posicion": 2,
-            "puntuacion": 64.8,
+            "puntuacion": 64.6,
             "papel": "alternativa",
             "cuando": "Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa."
           }
@@ -185205,7 +185245,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 44.9,
+        "puntuacion": 44.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -185418,7 +185458,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.5,
+        "puntuacion": 56.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -185861,7 +185901,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 52.9,
+        "puntuacion": 52.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -185883,14 +185923,14 @@
           {
             "id": "llms-from-scratch",
             "posicion": 1,
-            "puntuacion": 71.0,
+            "puntuacion": 70.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso."
           },
           {
             "id": "llm-course",
             "posicion": 2,
-            "puntuacion": 52.9,
+            "puntuacion": 52.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción."
           }
@@ -186352,7 +186392,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.0,
+        "puntuacion": 70.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -186374,14 +186414,14 @@
           {
             "id": "llms-from-scratch",
             "posicion": 1,
-            "puntuacion": 71.0,
+            "puntuacion": 70.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso."
           },
           {
             "id": "llm-course",
             "posicion": 2,
-            "puntuacion": 52.9,
+            "puntuacion": 52.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción."
           }
@@ -186623,7 +186663,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.3,
+        "puntuacion": 66.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -186848,7 +186888,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.1,
+        "puntuacion": 67.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -187087,7 +187127,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.4,
+        "puntuacion": 62.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -187347,7 +187387,7 @@
           {
             "id": "awesome-llm-apps",
             "posicion": 1,
-            "puntuacion": 75.0,
+            "puntuacion": 74.8,
             "papel": "recomendado",
             "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM."
           },
@@ -187361,7 +187401,7 @@
           {
             "id": "claude-cookbooks",
             "posicion": 3,
-            "puntuacion": 52.8,
+            "puntuacion": 52.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización."
           }
@@ -187427,6 +187467,222 @@
         {
           "id": "generative-ai-for-beginners",
           "label": "generative-ai-for-beginners"
+        }
+      ],
+      "areas": [
+        "aprender"
+      ],
+      "topics": [
+        "aprender-cursos"
+      ],
+      "discovery_text": " Aprender IA, prompts y skills aprender formacion cursos skills prompts Cursos, guías y ejemplos"
+    },
+    {
+      "id": "openai-math",
+      "name": "OpenAI Math",
+      "cat": 19,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "matemáticas",
+        "lean",
+        "manuscritos",
+        "pruebas formales"
+      ],
+      "one": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "desc": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "choose_if": "Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión.",
+      "avoid_if": "Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.",
+      "combines_with": [
+        "docling",
+        "jupyterlab",
+        "scientific-agent-skills"
+      ],
+      "alt": [],
+      "stack": "Lean",
+      "repo_url": "https://github.com/openai/math",
+      "doc": "human/fichas/openai-math.md",
+      "agent_tools": [],
+      "sub": "guias",
+      "how": "Organiza los manuscritos en familias de resultados. El índice lleva al PDF y el catálogo de Lean identifica dónde hay una formalización.",
+      "why": "Usos propuestos: Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales; Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior.",
+      "cases": [
+        "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+        "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior"
+      ],
+      "gh": "openai/math",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El catálogo de Lean cubre parte de la colección. Que una afirmación esté formalizada tampoco sustituye comprobar si coincide con el alcance del manuscrito.",
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Navegador y visor de PDF."
+        ],
+        "steps": [
+          "Abre el índice de manuscritos en GitHub desde un navegador.",
+          "Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.",
+          "Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+        "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+        "checked_at": "2026-12-01",
+        "note": "La ruta de consulta se hace desde el navegador. La compilación de Lean requiere una preparación aparte."
+      },
+      "first_try": {
+        "action": "Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean",
+        "success": "Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Localizar un manuscrito y comprobar si figura en el catálogo de pruebas formales",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Registrar el título, la revisión y el estado de formalización de un resultado para una lectura posterior",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-01",
+        "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+        "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+        "previous_category": [
+          19,
+          "guias"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó sin cuenta el índice, la coincidencia de la ruta del manuscrito con el catálogo de Lean y la respuesta HTTP 200 del PDF para la revisión 3344da5. El cotejo verificó la consulta, sin compilar pruebas formales.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Consulta de los manuscritos y de los registros de formalización en el navegador.",
+        "api_note": "La ruta de lectura usa enlaces públicos a GitHub.",
+        "subscription_note": "La consulta pública funciona sin suscripción. El repositorio documenta resultados de un modelo interno.",
+        "local_note": "El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.",
+        "cost_note": "La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.",
+        "hardware_note": "Navegador con conexión y visor de PDF.",
+        "checked_at": "2026-12-01",
+        "review": "documented",
+        "sources": [
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+          "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+          "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
+      },
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "goals": [
+        "aprender"
+      ],
+      "added_at": "2026-12-01",
+      "status": "",
+      "pick": false,
+      "stars": 18707,
+      "license": "Apache-2.0",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "docling",
+          "motivo": "Extrae texto de un PDF para preparar notas. Coteja las fórmulas con el original."
+        },
+        {
+          "id": "jupyterlab",
+          "motivo": "Organiza una tabla propia con títulos, enlace a la revisión y estado de formalización."
+        },
+        {
+          "id": "scientific-agent-skills",
+          "motivo": "Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 60.1,
+        "fecha": "2026-12-01"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "material de consulta: se lee, no se instala"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Archivo de materiales de investigación matemática publicados por OpenAI.",
+      "que_hace": "Permite encontrar manuscritos, revisiones y materiales de formalización de algunos resultados.",
+      "como_lo_hace": "Agrupa documentos relacionados en un índice y mantiene un catálogo que relaciona ciertos manuscritos con comprobaciones en Lean.",
+      "descripcion_fuentes": [
+        "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+        "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+        "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+        "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+        "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-01",
+        "checked_at": "2026-12-01",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "openai/math",
+        "archived": false,
+        "pushed_at": "2026-11-25",
+        "license": "Apache-2.0",
+        "primary_language": "Lean",
+        "checked_at": "2026-12-01"
+      },
+      "lead": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "body": "Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.",
+      "install": {
+        "command": "Consultar el material original; elegir un ejemplo antes de instalar.",
+        "confidence": "clone",
+        "note": "Una referencia no se instala como un servicio único."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "docling",
+          "label": "docling"
+        },
+        {
+          "id": "jupyterlab",
+          "label": "jupyterlab"
+        },
+        {
+          "id": "scientific-agent-skills",
+          "label": "scientific-agent-skills"
         }
       ],
       "areas": [
@@ -187601,7 +187857,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.6,
+        "puntuacion": 55.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -187821,7 +188077,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.2,
+        "puntuacion": 51.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -188051,7 +188307,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.4,
+        "puntuacion": 69.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -188073,7 +188329,7 @@
           {
             "id": "prompts-chat",
             "posicion": 1,
-            "puntuacion": 69.4,
+            "puntuacion": 69.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable."
           },
@@ -188323,7 +188579,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.0,
+        "puntuacion": 57.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -224083,6 +224339,7 @@
         "jax",
         "kepler.gl",
         "ml-for-beginners",
+        "openai-math",
         "openbb",
         "pandas",
         "panel",
@@ -239977,7 +240234,8 @@
       "combines_with": [
         "claude-code",
         "open-notebook",
-        "anthropic-skills"
+        "anthropic-skills",
+        "openai-math"
       ],
       "alt": [],
       "stack": "Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra",
@@ -240108,6 +240366,12 @@
           "id": "anthropic-skills",
           "motivo": "Sus skills de documentos provienen de anthropics/skills.",
           "orden_instalacion": "No dupliques las mismas skills de documentos desde ambos repositorios."
+        },
+        {
+          "id": "openai-math",
+          "motivo": "Combinación recíproca: OpenAI Math lo enlaza como «Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias».",
+          "orden_instalacion": "Orden indicado desde OpenAI Math: sin orden específico",
+          "reciproca_de": "openai-math"
         }
       ],
       "calidad": {
@@ -240165,6 +240429,10 @@
         {
           "id": "anthropic-skills",
           "label": "anthropic-skills"
+        },
+        {
+          "id": "openai-math",
+          "label": "openai-math"
         }
       ],
       "areas": [
@@ -271799,7 +272067,7 @@
     },
     "19/guias": {
       "file": "llm/categoria-19-guias.md",
-      "tokens": 7407,
+      "tokens": 7780,
       "parts": []
     },
     "19/aprender": {
@@ -271809,7 +272077,7 @@
     },
     "19": {
       "file": "llm/categoria-19.md",
-      "tokens": 14862,
+      "tokens": 15237,
       "parts": []
     },
     "20/terminal": {
@@ -271959,12 +272227,12 @@
     },
     "27/dominio": {
       "file": "llm/categoria-27-dominio.md",
-      "tokens": 6922,
+      "tokens": 6929,
       "parts": []
     },
     "27": {
       "file": "llm/categoria-27.md",
-      "tokens": 18334,
+      "tokens": 18341,
       "parts": []
     },
     "28/rostros": {

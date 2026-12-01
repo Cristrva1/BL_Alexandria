@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-11-29.
+Revisión: 2026-12-01.
 
 ## Diez reglas para empezar
 
@@ -1068,6 +1068,22 @@ Guarda casos pequeños del programa actual y comprueba las mismas entradas con l
 **Antes de usarla:** Ensaya con código propio y datos ficticios. Una coincidencia en la muestra cubre solo los casos elegidos.
 
 Fuentes: [Guía de migración de Google](https://github.com/google/skills/blob/f2e883f30550262efce371c9b7ce5dd700ab4426/skills/developers/migrate-to-rust/SKILL.md) · [Libro oficial de Rust sobre pruebas](https://doc.rust-lang.org/book/ch11-01-writing-tests.html)
+
+### Distinguir un manuscrito de una prueba formal
+
+*Técnica · nivel inicial*
+
+Registra qué afirma un documento, qué se formalizó y qué se llegó a comprobar para evitar atribuir a una prueba más de lo que demuestra.
+
+1. Elige una afirmación y copia su referencia con la fecha o revisión. Escribe en una línea lo que se afirma y bajo qué condiciones.
+2. Busca si el autor aporta una prueba formal. Cuando la encuentres, anota el enlace y si cubre el resultado completo o solo una parte.
+3. Si consultas una comprobación, registra su alcance y revisión. Por ejemplo, marca el resultado como manuscrito con enlace a Lean si solo comprobaste que ambos documentos existen.
+
+**Por qué ayuda:** La distinción ayuda a explicar qué evidencia está disponible y a qué afirmación se refiere.
+
+**Antes de usarla:** Un índice de formalizaciones identifica lo que el proyecto ha publicado. El cotejo de enlaces no verifica por sí mismo una demostración.
+
+Fuentes: [Catálogo de formalizaciones de OpenAI](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml) · [Introducción oficial a la demostración en Lean](https://lean-lang.org/theorem_proving_in_lean4/Introduction/)
 
 
 ## 🏠 Modelos locales y APIs
