@@ -1,0 +1,42 @@
+{
+ "batch": "altas-drive-2026-12-01",
+ "checked_at": "2026-12-01",
+ "method": "Cotejo público de identidad y licencia, navegación reproducida sobre una revisión fija y diferenciación entre datos de investigación y verificación formal.",
+ "repos": {
+  "openai-math": {
+   "que_es": "Archivo de materiales de investigación matemática publicados por OpenAI.",
+   "que_hace": "Permite encontrar manuscritos, revisiones y materiales de formalización de algunos resultados.",
+   "como_lo_hace": "Agrupa documentos relacionados en un índice y mantiene un catálogo que relaciona ciertos manuscritos con comprobaciones en Lean.",
+   "combina_con": [
+    {
+     "id": "docling",
+     "motivo": "Extrae texto de un PDF para preparar notas. Coteja las fórmulas con el original."
+    },
+    {
+     "id": "jupyterlab",
+     "motivo": "Organiza una tabla propia con títulos, enlace a la revisión y estado de formalización."
+    },
+    {
+     "id": "scientific-agent-skills",
+     "motivo": "Consulta métodos para organizar una lectura científica con un asistente cuando ya tengas las fuentes primarias."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+    "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+   ],
+   "github": {
+    "name_with_owner": "openai/math",
+    "archived": false,
+    "pushed_at": "2026-11-25",
+    "license": "Apache-2.0",
+    "primary_language": "Lean",
+    "checked_at": "2026-12-01"
+   }
+  }
+ }
+}

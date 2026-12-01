@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-01 | [OpenAI Math](fichas/openai-math.md) | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-27 | [Skills CLI (Vercel Labs)](fichas/vercel-skills.md) | Instala, lista, actualiza y quita skills de agentes de código desde un repositorio o una carpeta propia, en Claude Code, Codex y otros agentes. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-27 | [Pake](fichas/pake.md) | Convierte una página web o una carpeta con tu web estática en una app de escritorio ligera para macOS, Windows o Linux con un solo comando. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-27 | [MobSF (Mobile Security Framework)](fichas/mobsf.md) | Analiza apps Android, iOS y Windows propias desde el navegador y genera un informe de permisos, configuración, código y librerías con riesgo. | Sin clave propia de API de IA en la ruta básica |

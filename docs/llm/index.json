@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-27",
+ "fecha": "2026-12-01",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -897,10 +897,10 @@
    "cat": 19,
    "sub": "guias",
    "titulo": "Guías, cursos y cookbooks",
-   "repos": 14,
+   "repos": 15,
    "archivo": "categoria-19-guias.md",
-   "caracteres": 25924,
-   "tokens_estimados": 7407
+   "caracteres": 27228,
+   "tokens_estimados": 7780
   },
   {
    "cat": 19,
@@ -915,10 +915,10 @@
    "cat": 19,
    "sub": null,
    "titulo": "Aprender IA y escribir mejores prompts",
-   "repos": 30,
+   "repos": 31,
    "archivo": "categoria-19.md",
-   "caracteres": 52015,
-   "tokens_estimados": 14862
+   "caracteres": 53327,
+   "tokens_estimados": 15237
   },
   {
    "cat": 20,
@@ -1187,8 +1187,8 @@
    "titulo": "Skills de dominio: marketing, SEO y negocio",
    "repos": 13,
    "archivo": "categoria-27-dominio.md",
-   "caracteres": 24225,
-   "tokens_estimados": 6922
+   "caracteres": 24251,
+   "tokens_estimados": 6929
   },
   {
    "cat": 27,
@@ -1196,8 +1196,8 @@
    "titulo": "Skills de diseño, contenido y especialidades",
    "repos": 38,
    "archivo": "categoria-27.md",
-   "caracteres": 64166,
-   "tokens_estimados": 18334
+   "caracteres": 64192,
+   "tokens_estimados": 18341
   },
   {
    "cat": 28,

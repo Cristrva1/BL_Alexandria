@@ -4,7 +4,7 @@
 
 Cursos, ejemplos, guías y colecciones de prompts. Son material de aprendizaje: cada ejemplo puede necesitar sus propias cuentas, dependencias o modelos.
 
-30 repos · 3 secciones
+31 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -21,7 +21,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Prompts y prompt engineering](#prompts-y-prompt-engineering) — 7 repos
-- [Guías, cursos y cookbooks](#guías-cursos-y-cookbooks) — 14 repos
+- [Guías, cursos y cookbooks](#guías-cursos-y-cookbooks) — 15 repos
 - [Aprender LLMs desde cero](#aprender-llms-desde-cero) — 9 repos
 
 ## Prompts y prompt engineering
@@ -51,6 +51,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [12-Factor Agents](../fichas/12-factor-agents.md) | Guía de 12 principios de ingeniería para construir agentes con LLM fiables en producción, inspirada en las 12 Factor Apps. | Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes | Sin clave propia de API de IA en la ruta básica |
 | [Agents Towards Production](../fichas/agents-towards-production.md) | Colección de 28 tutoriales con código para llevar agentes de IA a producción: memoria, despliegue, seguridad, trazas y evaluación. | Tu objetivo encaja con estos ejemplos: Aprender a desplegar un agente; Comparar un servicio LLM con Ollama on-prem | API de IA opcional |
 | [claude-quickstarts](../fichas/claude-quickstarts.md) | Ejemplos oficiales de Anthropic para construir aplicaciones con Claude, herramientas y uso de computadora. | Tu objetivo encaja con estos ejemplos: Prototipar soporte con Claude; Estudiar una demo de uso de computadora | API de IA opcional |
+| [OpenAI Math](../fichas/openai-math.md) | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material. | Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión. | Sin clave propia de API de IA en la ruta básica |
 | [Loop Engineering](../fichas/loop-engineering.md) | Patrones, plantillas y CLI para diseñar bucles de trabajo con agentes de código en vez de prompts sueltos. | Tu objetivo encaja con estos ejemplos: Diseñar un ciclo de revisión de issues; Estimar el coste de un bucle antes de automatizarlo | Sin clave propia de API de IA en la ruta básica |
 | [Context-Engineering](../fichas/context-engineering.md) | Guía y curso práctico sobre "ingeniería de contexto", es decir, llenar la ventana de contexto con la información justa que el modelo necesita para el siguiente paso. | Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación | Sin clave propia de API de IA en la ruta básica |
 | [awesome-harness-engineering](../fichas/awesome-harness-engineering.md) | Directorio de herramientas y patrones para diseñar el entorno, memoria, evaluación y permisos de agentes de IA. | Tu objetivo encaja con estos ejemplos: Diseñar el entorno de un agente; Encontrar recursos de evaluación | Sin clave propia de API de IA en la ruta básica |

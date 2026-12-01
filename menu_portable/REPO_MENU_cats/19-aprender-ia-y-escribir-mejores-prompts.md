@@ -766,6 +766,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `openai-python`, `openai-agents-python`, `promptfoo`, `generative-ai-for-beginners`
 **Alternativas (elige una):** `claude-cookbooks`, `awesome-llm-apps`
 
+## `openai-math`
+role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=matemáticas,lean,manuscritos,pruebas formales
+
+**Qué es:** Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material.
+**Stack:** Lean
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La ruta de lectura usa enlaces públicos a GitHub.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.
+- Coste: Sin pago a un modelo en la ruta básica. La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.
+- Equipo: Equipo normal; revisar dependencias. Navegador con conexión y visor de PDF.
+**Repo:** https://github.com/openai/math
+
+**Instalación** [?]:
+
+```
+Consultar el material original; elegir un ejemplo antes de instalar.
+```
+
+_Una referencia no se instala como un servicio único._
+
+**Elige si:** Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión.
+**Evita si:** Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.
+**Primera prueba propuesta:** Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean
+**Qué comprobar:** Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `docling`, `jupyterlab`, `scientific-agent-skills`
+
 ## `prompt-engineering-guide`
 role=directory · exec=cloud · setup=easy · mcp=False · prov=— · tags=learning,prompts,rag
 

@@ -726,7 +726,7 @@ Comprende conceptos, practica con ejemplos y elige instrucciones que mejoren el 
 
 Material para empezar a construir y entender aplicaciones de IA.
 
-`12-factor-agents`, `500-ai-agents-projects`, `agents-course`, `agents-towards-production`, `ai-agents-for-beginners`, `ai-engineering-hub`, `awesome-harness-engineering`, `awesome-llm-apps`, `claude-cookbooks`, `claude-quickstarts`, `context-engineering`, `generative-ai-for-beginners`, `jev-fraud`, `loop-engineering`, `openai-cookbook`
+`12-factor-agents`, `500-ai-agents-projects`, `agents-course`, `agents-towards-production`, `ai-agents-for-beginners`, `ai-engineering-hub`, `awesome-harness-engineering`, `awesome-llm-apps`, `claude-cookbooks`, `claude-quickstarts`, `context-engineering`, `generative-ai-for-beginners`, `jev-fraud`, `loop-engineering`, `openai-cookbook`, `openai-math`
 
 ### Prompts y contexto
 

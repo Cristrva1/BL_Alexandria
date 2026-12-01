@@ -887,7 +887,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Elige una skill de análisis y verifica dependencias y fuentes con un dataset educativo
 **Qué comprobar:** Puedes reproducir un resultado pequeño y revisar las referencias
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `open-notebook`, `anthropic-skills`
+**Combina con:** `claude-code`, `open-notebook`, `anthropic-skills`, `openai-math`
 
 ## `shopify-ai-toolkit`
 role=skill · exec=local · setup=medium · mcp=False · prov=—

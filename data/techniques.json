@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "areas": [
     {
       "id": "agentes",
@@ -3655,6 +3655,40 @@
         {
           "title": "Libro oficial de Rust sobre pruebas",
           "url": "https://doc.rust-lang.org/book/ch11-01-writing-tests.html"
+        }
+      ],
+      "commands": [],
+      "featured": false
+    },
+    {
+      "id": "distinguir-manuscrito-de-prueba-formal",
+      "title": "Distinguir un manuscrito de una prueba formal",
+      "area": "lanzar",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "Registra qué afirma un documento, qué se formalizó y qué se llegó a comprobar para evitar atribuir a una prueba más de lo que demuestra.",
+      "steps": [
+        "Elige una afirmación y copia su referencia con la fecha o revisión. Escribe en una línea lo que se afirma y bajo qué condiciones.",
+        "Busca si el autor aporta una prueba formal. Cuando la encuentres, anota el enlace y si cubre el resultado completo o solo una parte.",
+        "Si consultas una comprobación, registra su alcance y revisión. Por ejemplo, marca el resultado como manuscrito con enlace a Lean si solo comprobaste que ambos documentos existen."
+      ],
+      "why": "La distinción ayuda a explicar qué evidencia está disponible y a qué afirmación se refiere.",
+      "caution": "Un índice de formalizaciones identifica lo que el proyecto ha publicado. El cotejo de enlaces no verifica por sí mismo una demostración.",
+      "tools": [
+        "Navegador",
+        "Hoja o nota"
+      ],
+      "github": [
+        "openai/math"
+      ],
+      "sources": [
+        {
+          "title": "Catálogo de formalizaciones de OpenAI",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml"
+        },
+        {
+          "title": "Introducción oficial a la demostración en Lean",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/Introduction/"
         }
       ],
       "commands": [],

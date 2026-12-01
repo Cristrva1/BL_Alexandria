@@ -1,6 +1,6 @@
 # Alexandría para agentes · Aprender IA y escribir mejores prompts
 
-Categoría 19 completa (30 repos, 3 subcategorías). Generado el 2026-11-27 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 19 completa (31 repos, 3 subcategorías). Generado el 2026-12-01 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=19 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `prompts-chat` | prompts | La colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts)… | 1 Básico | 69 | MIT (código) + CC0-1.0 (prompts) (OSI permisiva) | recomendado |
 | `fabric` | prompts | CLI con cientos de patrones de prompts para resumir, extraer y transformar… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `system-prompts-and-models-of-ai-tools` | prompts | Colección de prompts y configuraciones atribuidos a herramientas de IA para… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `prompt-engineering-guide` | prompts | Guía de referencia de DAIR.AI sobre prompts, ingeniería de contexto, RAG y… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
+| `prompt-engineering-guide` | prompts | Guía de referencia de DAIR.AI sobre prompts, ingeniería de contexto, RAG y… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
 | `prompt-master` | prompts | Skill de Claude que ayuda a formular encargos para distintas herramientas de… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `chatgpt-system-prompt` | prompts | Colección de prompts de GPT y recursos sobre instrucciones de sistema y… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
 | `chatgpt-dan` | prompts | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 30 | — (sin licencia detectada) | sin grupo |
@@ -29,15 +29,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `loop-engineering` | guias | Patrones, plantillas y CLI para diseñar bucles de trabajo con agentes de código… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `ai-agents-for-beginners` | guias | Curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar… | 1 Básico | 65 | MIT (OSI permisiva) | recomendado |
 | `generative-ai-for-beginners` | guias | Curso de Microsoft para aprender los conceptos y construir ejemplos de… | 1 Básico | 65 | MIT (OSI permisiva) | alternativa |
-| `500-ai-agents-projects` | guias | Colección de casos de uso y agentes autocontenidos, junto con enlaces a… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
-| `agents-course` | guias | Curso oficial y gratuito de agentes de IA de Hugging Face: de los fundamentos a… | 1 Básico | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `ai-engineering-hub` | guias | Colección de tutoriales y proyectos prácticos sobre LLM, RAG, agentes y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
+| `500-ai-agents-projects` | guias | Colección de casos de uso y agentes autocontenidos, junto con enlaces a… | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
+| `openai-math` | guias | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `openai-cookbook` | guias | Ejemplos y guías oficiales en notebooks para usar la API de OpenAI en casos… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
+| `agents-course` | guias | Curso oficial y gratuito de agentes de IA de Hugging Face: de los fundamentos a… | 1 Básico | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ai-engineering-hub` | guias | Colección de tutoriales y proyectos prácticos sobre LLM, RAG, agentes y… | 1 Básico | 57 | MIT (OSI permisiva) | sin grupo |
 | `claude-cookbooks` | guias | Recetario oficial de Anthropic con notebooks de Python para la API de Claude… | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 | `claude-quickstarts` | guias | Ejemplos oficiales de Anthropic para construir aplicaciones con Claude… | 1 Básico | 53 | MIT (OSI permisiva) | sin grupo |
-| `12-factor-agents` | guias | Guía de 12 principios de ingeniería para construir agentes con LLM fiables en… | 1 Básico | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `12-factor-agents` | guias | Guía de 12 principios de ingeniería para construir agentes con LLM fiables en… | 1 Básico | 49 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `agents-towards-production` | guias | Colección de 28 tutoriales con código para llevar agentes de IA a producción… | 1 Básico | 49 | Licencia propia no comercial (source-available) | sin grupo |
-| `awesome-harness-engineering` | guias | Directorio de herramientas y patrones para diseñar el entorno, memoria… | 1 Básico | 49 | CC0-1.0 (OSI permisiva) | sin grupo |
+| `awesome-harness-engineering` | guias | Directorio de herramientas y patrones para diseñar el entorno, memoria… | 1 Básico | 48 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `context-engineering` | guias | Guía y curso práctico sobre "ingeniería de contexto", es decir, llenar la… | 1 Básico | 44 | MIT (OSI permisiva) | sin grupo |
 | `llms-from-scratch` | aprender | Código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `ml-for-beginners` | aprender | Curso gratuito de Microsoft de 12 semanas y 26 lecciones de machine learning… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
@@ -90,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Prompt Engineering Guide (`prompt-engineering-guide`)
 
-- **Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide · MIT · nivel 1 · 56/100
+- **Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide · MIT · nivel 1 · 55/100
 - **Qué es:** Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar.
 - **Cuándo elegirlo:** Casos: Aprender a pedir un resumen estructurado; Comparar técnicas de prompting antes de elegir una.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; pregunta de ejemplo; hardware prerequisites; API de IA: no; Navegador; pregunta de ejemplo.
@@ -191,7 +192,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### 500-AI-Agents-Projects (`500-ai-agents-projects`)
 
-- **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 61/100
+- **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 60/100
 - **Qué es:** Colección (MIT) de @ashishpatel26 con más de 500 casos de uso y proyectos de agentes de IA, organizados por industria y framework. Es activa (último push en noviembre de 2026) y popular (~40k estrellas).
 - **Cuándo elegirlo:** Casos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; dependencias y proveedor de un agente elegido; hardware prerequisites; API de IA: opcional; Navegador; dependencias y proveedor de un agente elegido.
@@ -200,27 +201,15 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `crewai` [3/py], `langgraph` [3/py], `agno` [3/py]
 - **Riesgos y avisos:** Sin alternativas declaradas. crewai, langgraph y agno son alternativas entre sí: elige uno por proyecto. Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio.
 
-### Hugging Face Agents Course (`agents-course`)
+### OpenAI Math (`openai-math`)
 
-- **Repo:** https://github.com/huggingface/agents-course · Apache-2.0 · nivel 1 · 58/100
-- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.
-- **Cuándo elegirlo:** Casos: aprender a construir agentes con distintos frameworks de forma guiada; obtener un certificado tras un proyecto evaluado automáticamente.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; MDX; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/huggingface/agents-course/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre la unidad 1 en hf.co/learn/agents-course y ejecuta su cuaderno de ejemplo. Éxito: Construyes un agente sencillo que usa una herramienta.
-- **Combina con:** `smolagents` [3/py], `langgraph` [3/py], `llama-index` [3/py], `langfuse` [23/observabilidad]
-- **Riesgos y avisos:** Algunos ejercicios usan la API de inferencia de Hugging Face, con límites en cuentas gratuitas.
-
-### ai-engineering-hub (`ai-engineering-hub`)
-
-- **Repo:** https://github.com/patchy631/ai-engineering-hub · MIT · nivel 1 · 58/100
-- **Qué es:** Colección (MIT) de @patchy631 con tutoriales y más de 93 proyectos de ingeniería de IA: 22 de nivel principiante, 48 intermedios y 23 avanzados. Es activa (último push en noviembre de 2026) y está asociada a una newsletter.
-- **Cuándo elegirlo:** Casos: Aprender RAG con Ollama; Comparar técnicas de ajuste fino.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; README específico del tutorial; modelo local o proveedor; hardware prerequisites; API de IA: opcional; Python; README específico del tutorial; modelo local o proveedor.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/patchy631/ai-engineering-hub/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Elige Simple RAG Workflow y dibuja ingestión, recuperación y generación Éxito: Puedes identificar dónde se almacenan documentos y dónde se usa el modelo
-- **Combina con:** `crewai` [3/py], `llama-index` [3/py], `firecrawl` [4/crawlers], `ollama` [8/motores]
-- **Riesgos y avisos:** Sin alternativas declaradas. Las comparaciones con Claude Code son contenido educativo y no una integración instalada del catálogo.
+- **Repo:** https://github.com/openai/math · Apache-2.0 · nivel 1 · 60/100
+- **Qué es:** Archivo de materiales de investigación matemática publicados por OpenAI.
+- **Cuándo elegirlo:** Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión. Evítalo si Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Lean; API de IA: no; Navegador y visor de PDF..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md
+- **Primera prueba propuesta (no ejecutada):** Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean Éxito: Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la…
+- **Combina con:** `docling` [13/conversion], `jupyterlab` [25/datos], `scientific-agent-skills` [27/dominio]
 
 ### OpenAI Cookbook (`openai-cookbook`)
 
@@ -233,6 +222,28 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `openai-python` [7/herramientas], `openai-agents-python` [3/py], `promptfoo` [23/observabilidad], `generative-ai-for-beginners`
 - **Alternativas:** `awesome-llm-apps`, `claude-cookbooks`
 - **Riesgos y avisos:** Alternativas (elige una): claude-cookbooks, awesome-llm-apps. Es un recetario oficial de API; no es un paquete de plugins ni una promesa de acceso mediante suscripción.
+
+### Hugging Face Agents Course (`agents-course`)
+
+- **Repo:** https://github.com/huggingface/agents-course · Apache-2.0 · nivel 1 · 57/100
+- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.
+- **Cuándo elegirlo:** Casos: aprender a construir agentes con distintos frameworks de forma guiada; obtener un certificado tras un proyecto evaluado automáticamente.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; MDX; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/huggingface/agents-course/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre la unidad 1 en hf.co/learn/agents-course y ejecuta su cuaderno de ejemplo. Éxito: Construyes un agente sencillo que usa una herramienta.
+- **Combina con:** `smolagents` [3/py], `langgraph` [3/py], `llama-index` [3/py], `langfuse` [23/observabilidad]
+- **Riesgos y avisos:** Algunos ejercicios usan la API de inferencia de Hugging Face, con límites en cuentas gratuitas.
+
+### ai-engineering-hub (`ai-engineering-hub`)
+
+- **Repo:** https://github.com/patchy631/ai-engineering-hub · MIT · nivel 1 · 57/100
+- **Qué es:** Colección (MIT) de @patchy631 con tutoriales y más de 93 proyectos de ingeniería de IA: 22 de nivel principiante, 48 intermedios y 23 avanzados. Es activa (último push en noviembre de 2026) y está asociada a una newsletter.
+- **Cuándo elegirlo:** Casos: Aprender RAG con Ollama; Comparar técnicas de ajuste fino.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; README específico del tutorial; modelo local o proveedor; hardware prerequisites; API de IA: opcional; Python; README específico del tutorial; modelo local o proveedor.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/patchy631/ai-engineering-hub/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Elige Simple RAG Workflow y dibuja ingestión, recuperación y generación Éxito: Puedes identificar dónde se almacenan documentos y dónde se usa el modelo
+- **Combina con:** `crewai` [3/py], `llama-index` [3/py], `firecrawl` [4/crawlers], `ollama` [8/motores]
+- **Riesgos y avisos:** Sin alternativas declaradas. Las comparaciones con Claude Code son contenido educativo y no una integración instalada del catálogo.
 
 ### Claude Cookbooks (`claude-cookbooks`)
 
@@ -259,7 +270,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### 12-Factor Agents (`12-factor-agents`)
 
-- **Repo:** https://github.com/humanlayer/12-factor-agents · Apache-2.0 · nivel 1 · 50/100
+- **Repo:** https://github.com/humanlayer/12-factor-agents · Apache-2.0 · nivel 1 · 49/100
 - **Qué es:** Guía de 12 principios para construir aplicaciones con LLM fiables, escrita por Dex (HumanLayer) a imagen de las '12 Factor Apps'. El código es Apache 2.0 y el contenido CC BY-SA 4.0 (GitHub lo marca NOASSERTION).
 - **Cuándo elegirlo:** Casos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; flujo de agente dibujado; hardware prerequisites; API de IA: no; Navegador; flujo de agente dibujado.
@@ -286,7 +297,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-harness-engineering (`awesome-harness-engineering`)
 
-- **Repo:** https://github.com/ai-boost/awesome-harness-engineering · CC0-1.0 · nivel 1 · 49/100
+- **Repo:** https://github.com/ai-boost/awesome-harness-engineering · CC0-1.0 · nivel 1 · 48/100
 - **Qué es:** Lista curada (CC0) de recursos, patrones y plantillas para diseñar 'harnesses' de agentes de IA, es decir, el andamiaje alrededor del modelo. La mantiene ai-boost, acepta patrocinios y está traducida a 9 idiomas.
 - **Cuándo elegirlo:** Casos: Diseñar el entorno de un agente; Encontrar recursos de evaluación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; flujo de agente de referencia; hardware prerequisites; API de IA: no; Navegador; flujo de agente de referencia.

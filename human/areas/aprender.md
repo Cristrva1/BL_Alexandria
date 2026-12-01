@@ -4,7 +4,7 @@
 
 Comprende conceptos, practica con ejemplos y elige instrucciones que mejoren el trabajo de tus agentes.
 
-102 repos únicos · 5 subcategorías. [Ver en el explorador](../../docs/index.html#/area/aprender).
+103 repos únicos · 5 subcategorías. [Ver en el explorador](../../docs/index.html#/area/aprender).
 
 ## Opciones para empezar
 
@@ -18,7 +18,7 @@ Son opciones para comparar. No es necesario instalar todas.
 
 Material para empezar a construir y entender aplicaciones de IA.
 
-[Explorar 15 repos](../../docs/index.html#/explorar?area=aprender&topic=aprender-cursos)
+[Explorar 16 repos](../../docs/index.html#/explorar?area=aprender&topic=aprender-cursos)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -37,6 +37,7 @@ Material para empezar a construir y entender aplicaciones de IA.
 | [jev-fraud](../fichas/jev-fraud.md) | Demostración de clasificación con modelos y servicios de IA para estudiar un flujo de detección de fraude. | API de IA opcional |
 | [Loop Engineering](../fichas/loop-engineering.md) | Patrones, plantillas y CLI para diseñar bucles de trabajo con agentes de código en vez de prompts sueltos. | Sin clave propia de API de IA en la ruta básica |
 | [OpenAI Cookbook](../fichas/openai-cookbook.md) | Ejemplos y guías oficiales en notebooks para usar la API de OpenAI en casos reales. | API de IA opcional |
+| [OpenAI Math](../fichas/openai-math.md) | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material. | Sin clave propia de API de IA en la ruta básica |
 
 ### Prompts y contexto
 
