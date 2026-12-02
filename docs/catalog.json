@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-02",
     "groups": [
       {
         "id": "agentes",
@@ -8163,14 +8163,16 @@
         "name": "OWASP Cheat Sheet Series",
         "group": "seguridad",
         "kind": "Listas de comprobación defensiva",
-        "summary": "Guías concretas para diseñar autenticación, registros, gestión de secretos y otros controles de seguridad.",
+        "summary": "Listas defensivas para revisar autenticación, consultas SQL, registros y manejo de secretos en aplicaciones propias.",
         "prepare": [
           "Navegador y un flujo propio que quieras documentar"
         ],
         "steps": [
           "Elige una guía, por ejemplo la de autenticación.",
           "Toma un control relevante y compáralo con tu diseño. Documenta quién lo aplica y qué evidencia lo demostraría.",
-          "Añade una prueba pequeña con datos de ejemplo para evitar regresiones."
+          "Añade una prueba pequeña con datos de ejemplo para evitar regresiones.",
+          "Si tu aplicación consulta una base de datos, elige una búsqueda sencilla. Comprueba en el código que la consulta contiene marcadores y que los valores se pasan por separado al controlador de la base de datos.",
+          "En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas."
         ],
         "verify": "La revisión identifica el control, su ubicación y una evidencia que otra persona puede comprobar.",
         "access": "Documentación pública aplicable a distintos lenguajes y marcos. Puedes usarla en el navegador o como referencia al revisar código.",
@@ -8179,7 +8181,8 @@
           "Convierte los controles que aplican a tu proyecto en parte de la revisión de cambios."
         ],
         "limits": [
-          "Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas."
+          "Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas.",
+          "Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código."
         ],
         "sources": [
           {
@@ -8191,6 +8194,16 @@
             "title": "Guía de autenticación",
             "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
             "checked_at": "2026-11-22"
+          },
+          {
+            "title": "Guía de OWASP para prevenir la inyección SQL",
+            "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "checked_at": "2026-12-02"
+          },
+          {
+            "title": "Parámetros de consultas SQLite en la documentación de Python",
+            "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
+            "checked_at": "2026-12-02"
           }
         ],
         "repo_ids": [],
@@ -8198,7 +8211,10 @@
           "owasp",
           "checklist",
           "secretos",
-          "autenticación"
+          "autenticación",
+          "consultas parametrizadas",
+          "inyección SQL",
+          "SQLite"
         ],
         "commands": []
       },
@@ -9977,7 +9993,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-01",
+    "updated_at": "2026-12-02",
     "areas": [
       {
         "id": "agentes",
@@ -12457,10 +12473,12 @@
           "Verifica que el píxel y la API de conversiones registren los eventos que te importan.",
           "Revisa la ventana de atribución y compara CPA, ROAS y MER, además del valor de vida del cliente frente a su costo de adquisición.",
           "Empieza con un presupuesto diario pequeño y busca ángulos creativos en las reseñas de tus clientes.",
-          "Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia."
+          "Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia.",
+          "Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.",
+          "Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto."
         ],
         "why": "Evita escalar campañas que miden mal o que ya agotaron a su público.",
-        "caution": "Son conceptos de contenido educativo en redes; confirma definiciones y configuración en la documentación oficial de Meta.",
+        "caution": "El recorrido manual comprueba que el destino y la confirmación funcionan. La atribución y el rendimiento se evalúan por separado con las métricas de campaña.",
         "tools": [
           "Meta Ads Manager",
           "Pixel de Meta",
@@ -12469,12 +12487,49 @@
         "github": [],
         "sources": [
           {
+            "title": "Normas de publicidad y páginas de destino de Meta",
+            "url": "https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices"
+          },
+          {
             "title": "Reel con diez conceptos de Meta Ads",
             "url": "https://www.instagram.com/reel/DfZ_v5ghHw6/"
           },
           {
             "title": "Reel con videos para principiantes en Meta Ads",
             "url": "https://www.instagram.com/reel/DfIt_rVOKJj/"
+          }
+        ],
+        "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "redactar-pagina-con-palabras-del-cliente",
+        "title": "Explicar tu servicio en una página con lenguaje claro",
+        "area": "marketing",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Usa las preguntas que hace tu público para escribir un titular concreto y un botón que explique qué ocurre al pulsarlo.",
+        "steps": [
+          "Anota tres preguntas frecuentes sin guardar nombres ni datos de contacto. Elige la pregunta que la página debe responder primero.",
+          "Redacta un titular que diga qué ofreces y para quién. Por ejemplo, «Clases de dibujo para adultos que empiezan» da más contexto que «Desarrolla tu potencial».",
+          "Escribe el siguiente paso con un verbo y el resultado esperado. Usa «Ver horarios de las clases» si ese enlace abre la lista de horarios.",
+          "Muestra la página en un teléfono a alguien que no la conoce. Pídele que diga qué se ofrece, para quién y qué pasará al tocar el botón. Revisa las frases en las que se detenga."
+        ],
+        "why": "La persona puede reconocer si el servicio le sirve y decidir cómo continuar.",
+        "caution": "La prueba sirve para detectar confusiones. Medir un cambio en ventas requiere datos de la campaña o del sitio.",
+        "tools": [
+          "Navegador",
+          "Documento de texto"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Office for National Statistics sobre lenguaje claro",
+            "url": "https://service-manual.ons.gov.uk/content/writing-for-users/plain-language"
+          },
+          {
+            "title": "Office for National Statistics sobre contenido centrado en las necesidades del público",
+            "url": "https://service-manual.ons.gov.uk/content/writing-for-users/user-needs"
           }
         ],
         "commands": [],

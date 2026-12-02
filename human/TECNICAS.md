@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-01.
+Revisión: 2026-12-02.
 
 ## Diez reglas para empezar
 
@@ -1437,12 +1437,31 @@ Antes de gastar más, confirma que la medición funciona, entiende la atribució
 2. Revisa la ventana de atribución y compara CPA, ROAS y MER, además del valor de vida del cliente frente a su costo de adquisición.
 3. Empieza con un presupuesto diario pequeño y busca ángulos creativos en las reseñas de tus clientes.
 4. Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia.
+5. Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.
+6. Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto.
 
 **Por qué ayuda:** Evita escalar campañas que miden mal o que ya agotaron a su público.
 
-**Antes de usarla:** Son conceptos de contenido educativo en redes; confirma definiciones y configuración en la documentación oficial de Meta.
+**Antes de usarla:** El recorrido manual comprueba que el destino y la confirmación funcionan. La atribución y el rendimiento se evalúan por separado con las métricas de campaña.
 
-Fuentes: [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/)
+Fuentes: [Normas de publicidad y páginas de destino de Meta](https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices) · [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/)
+
+### Explicar tu servicio en una página con lenguaje claro
+
+*Técnica · nivel inicial*
+
+Usa las preguntas que hace tu público para escribir un titular concreto y un botón que explique qué ocurre al pulsarlo.
+
+1. Anota tres preguntas frecuentes sin guardar nombres ni datos de contacto. Elige la pregunta que la página debe responder primero.
+2. Redacta un titular que diga qué ofreces y para quién. Por ejemplo, «Clases de dibujo para adultos que empiezan» da más contexto que «Desarrolla tu potencial».
+3. Escribe el siguiente paso con un verbo y el resultado esperado. Usa «Ver horarios de las clases» si ese enlace abre la lista de horarios.
+4. Muestra la página en un teléfono a alguien que no la conoce. Pídele que diga qué se ofrece, para quién y qué pasará al tocar el botón. Revisa las frases en las que se detenga.
+
+**Por qué ayuda:** La persona puede reconocer si el servicio le sirve y decidir cómo continuar.
+
+**Antes de usarla:** La prueba sirve para detectar confusiones. Medir un cambio en ventas requiere datos de la campaña o del sitio.
+
+Fuentes: [Office for National Statistics sobre lenguaje claro](https://service-manual.ons.gov.uk/content/writing-for-users/plain-language) · [Office for National Statistics sobre contenido centrado en las necesidades del público](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs)
 
 ### Un creativo distinto para cada audiencia y problema
 

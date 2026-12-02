@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-02",
   "groups": [
     {
       "id": "agentes",
@@ -3303,14 +3303,16 @@
       "name": "OWASP Cheat Sheet Series",
       "group": "seguridad",
       "kind": "Listas de comprobación defensiva",
-      "summary": "Guías concretas para diseñar autenticación, registros, gestión de secretos y otros controles de seguridad.",
+      "summary": "Listas defensivas para revisar autenticación, consultas SQL, registros y manejo de secretos en aplicaciones propias.",
       "prepare": [
         "Navegador y un flujo propio que quieras documentar"
       ],
       "steps": [
         "Elige una guía, por ejemplo la de autenticación.",
         "Toma un control relevante y compáralo con tu diseño. Documenta quién lo aplica y qué evidencia lo demostraría.",
-        "Añade una prueba pequeña con datos de ejemplo para evitar regresiones."
+        "Añade una prueba pequeña con datos de ejemplo para evitar regresiones.",
+        "Si tu aplicación consulta una base de datos, elige una búsqueda sencilla. Comprueba en el código que la consulta contiene marcadores y que los valores se pasan por separado al controlador de la base de datos.",
+        "En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas."
       ],
       "verify": "La revisión identifica el control, su ubicación y una evidencia que otra persona puede comprobar.",
       "access": "Documentación pública aplicable a distintos lenguajes y marcos. Puedes usarla en el navegador o como referencia al revisar código.",
@@ -3319,7 +3321,8 @@
         "Convierte los controles que aplican a tu proyecto en parte de la revisión de cambios."
       ],
       "limits": [
-        "Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas."
+        "Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas.",
+        "Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código."
       ],
       "sources": [
         {
@@ -3331,6 +3334,16 @@
           "title": "Guía de autenticación",
           "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
           "checked_at": "2026-11-22"
+        },
+        {
+          "title": "Guía de OWASP para prevenir la inyección SQL",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "title": "Parámetros de consultas SQLite en la documentación de Python",
+          "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
+          "checked_at": "2026-12-02"
         }
       ],
       "repo_ids": [],
@@ -3338,7 +3351,10 @@
         "owasp",
         "checklist",
         "secretos",
-        "autenticación"
+        "autenticación",
+        "consultas parametrizadas",
+        "inyección SQL",
+        "SQLite"
       ],
       "commands": []
     },

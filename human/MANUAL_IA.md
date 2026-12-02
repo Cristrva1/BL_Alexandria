@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-11-29. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-02. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -3404,7 +3404,7 @@ Fichas del catálogo: [openai-python](fichas/openai-python.md)
 
 **Tipo:** Listas de comprobación defensiva
 
-Guías concretas para diseñar autenticación, registros, gestión de secretos y otros controles de seguridad.
+Listas defensivas para revisar autenticación, consultas SQL, registros y manejo de secretos en aplicaciones propias.
 
 ### Antes de empezar
 
@@ -3415,6 +3415,8 @@ Guías concretas para diseñar autenticación, registros, gestión de secretos y
 1. Elige una guía, por ejemplo la de autenticación.
 2. Toma un control relevante y compáralo con tu diseño. Documenta quién lo aplica y qué evidencia lo demostraría.
 3. Añade una prueba pequeña con datos de ejemplo para evitar regresiones.
+4. Si tu aplicación consulta una base de datos, elige una búsqueda sencilla. Comprueba en el código que la consulta contiene marcadores y que los valores se pasan por separado al controlador de la base de datos.
+5. En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas.
 
 **Qué comprobar:** La revisión identifica el control, su ubicación y una evidencia que otra persona puede comprobar.
 
@@ -3429,11 +3431,14 @@ Guías concretas para diseñar autenticación, registros, gestión de secretos y
 ### Límites
 
 - Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas.
+- Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código.
 
 ### Fuentes
 
 - [Índice de guías OWASP](https://cheatsheetseries.owasp.org/) · 2026-11-22
 - [Guía de autenticación](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) · 2026-11-22
+- [Guía de OWASP para prevenir la inyección SQL](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) · 2026-12-02
+- [Parámetros de consultas SQLite en la documentación de Python](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) · 2026-12-02
 
 <a id="virustotal-ai"></a>
 

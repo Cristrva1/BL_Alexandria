@@ -73,7 +73,7 @@ Las [recetas](human/playbooks/README.md) ordenan pocas piezas por función: What
 
 ## Revisión diaria desde Drive
 
-La tarea de Codex revisa archivos nuevos, cambios y candidatos pendientes. El registro privado de revisiones e identidades evita repetir incorporaciones. Consulta el [procedimiento de revisión y publicación](DAILY_DRIVE.md).
+La tarea de Codex revisa las corridas terminadas de Grok y Muse a las 08:00, hora de Ciudad de México. Selecciona fichas nuevas y fusionadas. El registro privado conserva las decisiones y evita duplicados. Consulta el [procedimiento de revisión y publicación](DAILY_DRIVE.md).
 
 Para recomendar un repositorio se exige una ruta útil sin pago obligatorio, revisión de procedencia y avisos y evidencia de funcionamiento de la versión. El mismo proceso incorpora prompts, técnicas y consejos con fuentes públicas.
 
