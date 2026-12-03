@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-02. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-03. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -255,10 +255,12 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Escribe en AGENTS.md cómo arrancar y verificar el proyecto.
 - Usa una skill para procedimientos repetidos y un conector o MCP para datos vivos; añade solo lo que necesites.
 - Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.
+- Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.
 
 ### Límites
 
 - Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.
+- La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.
 
 ### Comando: Consultar opciones del cliente
 
@@ -278,6 +280,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 
 - [Documentación oficial del proyecto o servicio](https://learn.chatgpt.com/docs/config-file/config-basic) · 2026-11-15
 - [Autenticación y sesiones](https://learn.chatgpt.com/docs/auth) · 2026-11-15
+- [De una referencia visual a un SVG o una escena 3D](https://learn.chatgpt.com/guides/svg-3d-design) · 2026-12-03
+- [Disponibilidad de plugins por aplicación](https://learn.chatgpt.com/docs/plugins) · 2026-12-03
 
 <a id="claude-code"></a>
 
@@ -2194,14 +2198,17 @@ Empaqueta aplicaciones y dependencias en contenedores para ejecutar un entorno r
 - Fija versiones de imágenes y revisa actualizaciones.
 - Guarda datos en volúmenes y prueba copias.
 - Revisa puertos expuestos y límites de recursos.
+- Si un servicio interno solo se usa desde el mismo equipo, revisa la salida de puertos del contenedor. Para una prueba local con una versión actual del motor, vincula el puerto a 127.0.0.1 y comprueba el acceso desde el host. Si solo lo necesitan otros contenedores, úsalo desde la red interna.
 
 ### Límites
 
 - Un contenedor no es una copia de seguridad ni demuestra aislamiento adecuado para cualquier código.
+- En Docker Engine anterior a 28.0.0, otros equipos del mismo segmento de red podían alcanzar un puerto publicado en localhost. Consulta el aviso del fabricante antes de tomar esa configuración como control de acceso.
 
 ### Fuentes
 
 - [Documentación oficial del proyecto o servicio](https://docs.docker.com/get-started/) · 2026-11-15
+- [Alcance de los puertos publicados en Docker](https://docs.docker.com/engine/network/port-publishing/) · 2026-12-03
 
 <a id="compose"></a>
 
@@ -3427,11 +3434,13 @@ Listas defensivas para revisar autenticación, consultas SQL, registros y manejo
 ### Mejoras después de la primera prueba
 
 - Convierte los controles que aplican a tu proyecto en parte de la revisión de cambios.
+- En la app de prueba, inicia sesión con una cuenta ficticia y comprueba que las credenciales de sesión no aparezcan en localStorage ni en sessionStorage. Si el servidor usa una cookie de sesión, revisa que tenga HttpOnly y Secure y el valor SameSite que corresponda al flujo.
 
 ### Límites
 
 - Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas.
 - Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código.
+- HttpOnly impide que JavaScript lea la cookie. El servidor también debe comprobar las acciones de la cuenta y proteger las solicitudes que modifican datos.
 
 ### Fuentes
 
@@ -3439,6 +3448,7 @@ Listas defensivas para revisar autenticación, consultas SQL, registros y manejo
 - [Guía de autenticación](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) · 2026-11-22
 - [Guía de OWASP para prevenir la inyección SQL](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) · 2026-12-02
 - [Parámetros de consultas SQLite en la documentación de Python](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) · 2026-12-02
+- [Gestión defensiva de sesiones de OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) · 2026-12-03
 
 <a id="virustotal-ai"></a>
 
@@ -4017,6 +4027,7 @@ Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, b
 Marca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.
 Donde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.
 Revisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.
+Si encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.
 Comprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.
 Enséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.
 ```
