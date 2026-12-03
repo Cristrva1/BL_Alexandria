@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-03",
     "groups": [
       {
         "id": "agentes",
@@ -4951,10 +4951,12 @@
         "improve": [
           "Escribe en AGENTS.md cómo arrancar y verificar el proyecto.",
           "Usa una skill para procedimientos repetidos y un conector o MCP para datos vivos; añade solo lo que necesites.",
-          "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior."
+          "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.",
+          "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio."
         ],
         "limits": [
-          "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización."
+          "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
+          "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta."
         ],
         "sources": [
           {
@@ -4966,6 +4968,16 @@
             "title": "Autenticación y sesiones",
             "url": "https://learn.chatgpt.com/docs/auth",
             "checked_at": "2026-11-15"
+          },
+          {
+            "title": "De una referencia visual a un SVG o una escena 3D",
+            "url": "https://learn.chatgpt.com/guides/svg-3d-design",
+            "checked_at": "2026-12-03"
+          },
+          {
+            "title": "Disponibilidad de plugins por aplicación",
+            "url": "https://learn.chatgpt.com/docs/plugins",
+            "checked_at": "2026-12-03"
           }
         ],
         "repo_ids": [
@@ -6843,16 +6855,23 @@
         "improve": [
           "Fija versiones de imágenes y revisa actualizaciones.",
           "Guarda datos en volúmenes y prueba copias.",
-          "Revisa puertos expuestos y límites de recursos."
+          "Revisa puertos expuestos y límites de recursos.",
+          "Si un servicio interno solo se usa desde el mismo equipo, revisa la salida de puertos del contenedor. Para una prueba local con una versión actual del motor, vincula el puerto a 127.0.0.1 y comprueba el acceso desde el host. Si solo lo necesitan otros contenedores, úsalo desde la red interna."
         ],
         "limits": [
-          "Un contenedor no es una copia de seguridad ni demuestra aislamiento adecuado para cualquier código."
+          "Un contenedor no es una copia de seguridad ni demuestra aislamiento adecuado para cualquier código.",
+          "En Docker Engine anterior a 28.0.0, otros equipos del mismo segmento de red podían alcanzar un puerto publicado en localhost. Consulta el aviso del fabricante antes de tomar esa configuración como control de acceso."
         ],
         "sources": [
           {
             "title": "Documentación oficial del proyecto o servicio",
             "url": "https://docs.docker.com/get-started/",
             "checked_at": "2026-11-15"
+          },
+          {
+            "title": "Alcance de los puertos publicados en Docker",
+            "url": "https://docs.docker.com/engine/network/port-publishing/",
+            "checked_at": "2026-12-03"
           }
         ],
         "repo_ids": [],
@@ -8178,11 +8197,13 @@
         "access": "Documentación pública aplicable a distintos lenguajes y marcos. Puedes usarla en el navegador o como referencia al revisar código.",
         "cost": "Lectura gratuita. El sitio publica la licencia de sus materiales. No exige una cuenta de IA.",
         "improve": [
-          "Convierte los controles que aplican a tu proyecto en parte de la revisión de cambios."
+          "Convierte los controles que aplican a tu proyecto en parte de la revisión de cambios.",
+          "En la app de prueba, inicia sesión con una cuenta ficticia y comprueba que las credenciales de sesión no aparezcan en localStorage ni en sessionStorage. Si el servidor usa una cookie de sesión, revisa que tenga HttpOnly y Secure y el valor SameSite que corresponda al flujo."
         ],
         "limits": [
           "Ajusta cada control al riesgo real y comprueba también la configuración del entorno donde despliegas.",
-          "Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código."
+          "Los parámetros sirven para valores. Si se puede elegir la columna de orden, traduce cada opción de la interfaz a un nombre fijo definido en el código.",
+          "HttpOnly impide que JavaScript lea la cookie. El servidor también debe comprobar las acciones de la cuenta y proteger las solicitudes que modifican datos."
         ],
         "sources": [
           {
@@ -8204,6 +8225,11 @@
             "title": "Parámetros de consultas SQLite en la documentación de Python",
             "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
             "checked_at": "2026-12-02"
+          },
+          {
+            "title": "Gestión defensiva de sesiones de OWASP",
+            "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+            "checked_at": "2026-12-03"
           }
         ],
         "repo_ids": [],
@@ -8911,7 +8937,7 @@
           "Servicios externos que usa",
           "Comando de pruebas"
         ],
-        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
+        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
         "expect": "Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.",
         "works_with": [
           "Claude Code",
@@ -8922,7 +8948,7 @@
           "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-03"
       },
       {
         "id": "reglas-de-gusto",
@@ -9993,7 +10019,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-03",
     "areas": [
       {
         "id": "agentes",
@@ -11563,7 +11589,8 @@
           "Pide al agente que busque escrituras una a una, peticiones en serie y dependencias lentas, y mide con Lighthouse antes y después.",
           "Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.",
           "Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.",
-          "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo."
+          "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.",
+          "Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada."
         ],
         "why": "Detectas caídas y lentitud antes de perder ventas o usuarios.",
         "caution": "Lanza pruebas de carga solo contra sitios propios o con permiso, mejor en un entorno de pruebas, porque pueden tumbar el servicio.",
@@ -11587,6 +11614,14 @@
           {
             "title": "Publicación en X con prompts de rendimiento y Lighthouse",
             "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+          },
+          {
+            "title": "Diagnóstico de entrega de imágenes de Chrome",
+            "url": "https://developer.chrome.com/docs/performance/insights/image-delivery"
+          },
+          {
+            "title": "Elemento HTML picture y formato de respaldo",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture"
           }
         ],
         "commands": [
@@ -11675,7 +11710,8 @@
           "Pide al agente que revise política de privacidad, términos, secretos de API expuestos, HTTPS, banner de cookies, metadatos, sitemap, favicon, página 404 y enlaces rotos.",
           "Comprueba texto alternativo, contraste, versión móvil, validación de formularios, protección antispam, analítica y una llamada a la acción clara.",
           "Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.",
-          "Consulta con un profesional qué leyes aplican donde operas."
+          "Consulta con un profesional qué leyes aplican donde operas.",
+          "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar."
         ],
         "why": "Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.",
         "caution": "No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.",
@@ -11692,6 +11728,10 @@
           {
             "title": "Reel: seis riesgos legales de una app hecha con IA",
             "url": "https://www.instagram.com/reel/DeEqqjoIi-q/"
+          },
+          {
+            "title": "Comprobaciones básicas de accesibilidad del W3C",
+            "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
           }
         ],
         "commands": [],
@@ -12578,7 +12618,8 @@
           "Reúne en un solo CRM los mensajes de WhatsApp, Instagram, Facebook y la web.",
           "Extrae de cada mensaje nombre, necesidad y presupuesto, y ubica al contacto en una etapa del embudo.",
           "Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización.",
-          "Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona."
+          "Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona.",
+          "Simula una pregunta sobre un producto ficticio sin existencias. La respuesta debe reconocer que faltan existencias y abrir un caso para una persona sin enviar una cotización ni inventar una fecha. Si pruebas la conexión con WhatsApp, usa los recursos de prueba de la API oficial y un destinatario de prueba que controles."
         ],
         "why": "La rapidez y la constancia del seguimiento suelen pesar más que conseguir más leads.",
         "caution": "Las cifras de ingresos de los ejemplos no están verificadas; usa integraciones oficiales de WhatsApp y respeta el consentimiento y las leyes de protección de datos.",
@@ -12596,6 +12637,10 @@
           {
             "title": "Reel con un sistema de seguimiento de leads",
             "url": "https://www.instagram.com/reel/De8QN5nJ0As/"
+          },
+          {
+            "title": "Guía oficial para probar WhatsApp Cloud API",
+            "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
           }
         ],
         "commands": [],
@@ -12610,12 +12655,12 @@
         "summary": "Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, indexación, títulos de página, robots.txt y que el dominio realmente funcione.",
         "steps": [
           "Instala Google Analytics y crea o completa el perfil de empresa en Google.",
-          "Da de alta el sitio en Search Console y solicita la indexación.",
+          "En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.",
           "Incluye en cada título de página el servicio y el nombre del negocio.",
           "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS."
         ],
         "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
-        "caution": "Cumplir la lista no garantiza buenas posiciones; solo elimina bloqueos técnicos.",
+        "caution": "La prueba en directo ayuda a comprobar si Google puede acceder a la página. Solicitar indexación no garantiza que se publique en los resultados ni que mejore su posición.",
         "tools": [
           "Google Analytics",
           "Google Search Console",
@@ -12626,6 +12671,10 @@
           {
             "title": "Reel con las seis preguntas del portero",
             "url": "https://www.instagram.com/reel/DffWecwjyDx/"
+          },
+          {
+            "title": "Inspección de URLs en Google Search Console",
+            "url": "https://support.google.com/webmasters/answer/9012289/"
           }
         ],
         "commands": [],
@@ -13936,6 +13985,53 @@
         "repo_ids": [
           "openai-math"
         ]
+      },
+      {
+        "id": "primera-demo-de-chat-local-con-websockets",
+        "title": "Crear un chat local para tu portafolio",
+        "area": "automatizar",
+        "kind": "Técnica",
+        "level": "intermedio",
+        "summary": "Prueba un chat entre dos pestañas para mostrar que tu servidor recibe mensajes, los reparte y sigue funcionando cuando se cierra una conexión.",
+        "steps": [
+          "Crea un proyecto de ejemplo con Python y uv. Instala FastAPI desde la guía oficial y abre el ejemplo de varias conexiones con WebSockets. Un WebSocket mantiene abierta la comunicación entre el navegador y el servidor.",
+          "Sirve la página de ejemplo solo en tu equipo y ábrela en dos pestañas. Envía «Hola, equipo» desde la primera y confirma que aparece en la segunda sin recargar.",
+          "Cierra una pestaña. Abre otra y envía un mensaje nuevo. Confirma que el servidor sigue respondiendo. Si quieres automatizar esa comprobación, usa el TestClient de la guía oficial.",
+          "En el README de tu proyecto, indica cómo iniciar la demo y qué ocurre al enviar un mensaje o cerrar una pestaña."
+        ],
+        "why": "La demo deja ver una función completa y una comprobación que otra persona puede repetir.",
+        "caution": "El ejemplo mantiene sus conexiones en memoria. Para esta prueba basta tu equipo con Python y uv. Usa texto ficticio y conserva el servidor en tu máquina.",
+        "tools": [
+          "Python",
+          "FastAPI",
+          "uv",
+          "Navegador"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Instalación de FastAPI",
+            "url": "https://fastapi.tiangolo.com/tutorial/"
+          },
+          {
+            "title": "Ejemplo de WebSockets con FastAPI",
+            "url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+          },
+          {
+            "title": "Prueba de WebSockets con TestClient",
+            "url": "https://fastapi.tiangolo.com/es/advanced/testing-websockets/"
+          }
+        ],
+        "commands": [
+          {
+            "title": "Añadir FastAPI al proyecto de prueba",
+            "text": "uv add \"fastapi[standard-no-fastapi-cloud-cli]\"",
+            "where": "En la terminal del proyecto de prueba inicializado con uv",
+            "effect": "Instala FastAPI y sus dependencias estándar y actualiza el archivo de versiones del proyecto. Deja fuera la herramienta de despliegue en FastAPI Cloud.",
+            "source": "https://fastapi.tiangolo.com/tutorial/"
+          }
+        ],
+        "repo_ids": []
       }
     ],
     "sites": [

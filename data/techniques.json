@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "areas": [
     {
       "id": "agentes",
@@ -1497,7 +1497,8 @@
         "Pide al agente que busque escrituras una a una, peticiones en serie y dependencias lentas, y mide con Lighthouse antes y después.",
         "Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.",
         "Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.",
-        "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo."
+        "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.",
+        "Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada."
       ],
       "why": "Detectas caídas y lentitud antes de perder ventas o usuarios.",
       "caution": "Lanza pruebas de carga solo contra sitios propios o con permiso, mejor en un entorno de pruebas, porque pueden tumbar el servicio.",
@@ -1521,6 +1522,14 @@
         {
           "title": "Publicación en X con prompts de rendimiento y Lighthouse",
           "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+        },
+        {
+          "title": "Diagnóstico de entrega de imágenes de Chrome",
+          "url": "https://developer.chrome.com/docs/performance/insights/image-delivery"
+        },
+        {
+          "title": "Elemento HTML picture y formato de respaldo",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture"
         }
       ],
       "commands": [
@@ -1601,7 +1610,8 @@
         "Pide al agente que revise política de privacidad, términos, secretos de API expuestos, HTTPS, banner de cookies, metadatos, sitemap, favicon, página 404 y enlaces rotos.",
         "Comprueba texto alternativo, contraste, versión móvil, validación de formularios, protección antispam, analítica y una llamada a la acción clara.",
         "Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.",
-        "Consulta con un profesional qué leyes aplican donde operas."
+        "Consulta con un profesional qué leyes aplican donde operas.",
+        "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar."
       ],
       "why": "Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.",
       "caution": "No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.",
@@ -1618,6 +1628,10 @@
         {
           "title": "Reel: seis riesgos legales de una app hecha con IA",
           "url": "https://www.instagram.com/reel/DeEqqjoIi-q/"
+        },
+        {
+          "title": "Comprobaciones básicas de accesibilidad del W3C",
+          "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
         }
       ],
       "commands": []
@@ -2450,7 +2464,8 @@
         "Reúne en un solo CRM los mensajes de WhatsApp, Instagram, Facebook y la web.",
         "Extrae de cada mensaje nombre, necesidad y presupuesto, y ubica al contacto en una etapa del embudo.",
         "Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización.",
-        "Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona."
+        "Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona.",
+        "Simula una pregunta sobre un producto ficticio sin existencias. La respuesta debe reconocer que faltan existencias y abrir un caso para una persona sin enviar una cotización ni inventar una fecha. Si pruebas la conexión con WhatsApp, usa los recursos de prueba de la API oficial y un destinatario de prueba que controles."
       ],
       "why": "La rapidez y la constancia del seguimiento suelen pesar más que conseguir más leads.",
       "caution": "Las cifras de ingresos de los ejemplos no están verificadas; usa integraciones oficiales de WhatsApp y respeta el consentimiento y las leyes de protección de datos.",
@@ -2468,6 +2483,10 @@
         {
           "title": "Reel con un sistema de seguimiento de leads",
           "url": "https://www.instagram.com/reel/De8QN5nJ0As/"
+        },
+        {
+          "title": "Guía oficial para probar WhatsApp Cloud API",
+          "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
         }
       ],
       "commands": []
@@ -2481,12 +2500,12 @@
       "summary": "Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, indexación, títulos de página, robots.txt y que el dominio realmente funcione.",
       "steps": [
         "Instala Google Analytics y crea o completa el perfil de empresa en Google.",
-        "Da de alta el sitio en Search Console y solicita la indexación.",
+        "En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.",
         "Incluye en cada título de página el servicio y el nombre del negocio.",
         "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS."
       ],
       "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
-      "caution": "Cumplir la lista no garantiza buenas posiciones; solo elimina bloqueos técnicos.",
+      "caution": "La prueba en directo ayuda a comprobar si Google puede acceder a la página. Solicitar indexación no garantiza que se publique en los resultados ni que mejore su posición.",
       "tools": [
         "Google Analytics",
         "Google Search Console",
@@ -2497,6 +2516,10 @@
         {
           "title": "Reel con las seis preguntas del portero",
           "url": "https://www.instagram.com/reel/DffWecwjyDx/"
+        },
+        {
+          "title": "Inspección de URLs en Google Search Console",
+          "url": "https://support.google.com/webmasters/answer/9012289/"
         }
       ],
       "commands": []
@@ -3731,6 +3754,52 @@
       ],
       "commands": [],
       "featured": false
+    },
+    {
+      "id": "primera-demo-de-chat-local-con-websockets",
+      "title": "Crear un chat local para tu portafolio",
+      "area": "automatizar",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Prueba un chat entre dos pestañas para mostrar que tu servidor recibe mensajes, los reparte y sigue funcionando cuando se cierra una conexión.",
+      "steps": [
+        "Crea un proyecto de ejemplo con Python y uv. Instala FastAPI desde la guía oficial y abre el ejemplo de varias conexiones con WebSockets. Un WebSocket mantiene abierta la comunicación entre el navegador y el servidor.",
+        "Sirve la página de ejemplo solo en tu equipo y ábrela en dos pestañas. Envía «Hola, equipo» desde la primera y confirma que aparece en la segunda sin recargar.",
+        "Cierra una pestaña. Abre otra y envía un mensaje nuevo. Confirma que el servidor sigue respondiendo. Si quieres automatizar esa comprobación, usa el TestClient de la guía oficial.",
+        "En el README de tu proyecto, indica cómo iniciar la demo y qué ocurre al enviar un mensaje o cerrar una pestaña."
+      ],
+      "why": "La demo deja ver una función completa y una comprobación que otra persona puede repetir.",
+      "caution": "El ejemplo mantiene sus conexiones en memoria. Para esta prueba basta tu equipo con Python y uv. Usa texto ficticio y conserva el servidor en tu máquina.",
+      "tools": [
+        "Python",
+        "FastAPI",
+        "uv",
+        "Navegador"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "Instalación de FastAPI",
+          "url": "https://fastapi.tiangolo.com/tutorial/"
+        },
+        {
+          "title": "Ejemplo de WebSockets con FastAPI",
+          "url": "https://fastapi.tiangolo.com/es/advanced/websockets/"
+        },
+        {
+          "title": "Prueba de WebSockets con TestClient",
+          "url": "https://fastapi.tiangolo.com/es/advanced/testing-websockets/"
+        }
+      ],
+      "commands": [
+        {
+          "title": "Añadir FastAPI al proyecto de prueba",
+          "text": "uv add \"fastapi[standard-no-fastapi-cloud-cli]\"",
+          "where": "En la terminal del proyecto de prueba inicializado con uv",
+          "effect": "Instala FastAPI y sus dependencias estándar y actualiza el archivo de versiones del proyecto. Deja fuera la herramienta de despliegue en FastAPI Cloud.",
+          "source": "https://fastapi.tiangolo.com/tutorial/"
+        }
+      ]
     }
   ],
   "sites": [

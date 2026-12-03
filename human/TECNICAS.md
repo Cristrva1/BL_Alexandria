@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-02.
+Revisión: 2026-12-03.
 
 ## Diez reglas para empezar
 
@@ -878,6 +878,7 @@ Que funcione en tu equipo no significa que aguante a 100 personas a la vez. Revi
 2. Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.
 3. Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.
 4. Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.
+5. Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada.
 
 **Por qué ayuda:** Detectas caídas y lentitud antes de perder ventas o usuarios.
 
@@ -899,7 +900,7 @@ k6 run --vus 100 --duration 30s script.js
 
 Envía tráfico real de 100 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas.
 
-Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Reel: qué le falta a una app antes de recibir 100 usuarios](https://www.instagram.com/reel/DbEgNMeI2tV/) · [Publicación en X con prompts de rendimiento y Lighthouse](https://x.com/Voxyz_ai/status/2118720058872701273)
+Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Reel: qué le falta a una app antes de recibir 100 usuarios](https://www.instagram.com/reel/DbEgNMeI2tV/) · [Publicación en X con prompts de rendimiento y Lighthouse](https://x.com/Voxyz_ai/status/2118720058872701273) · [Diagnóstico de entrega de imágenes de Chrome](https://developer.chrome.com/docs/performance/insights/image-delivery) · [Elemento HTML picture y formato de respaldo](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture)
 
 ### Revisión de seguridad de una app hecha con agentes
 
@@ -928,12 +929,13 @@ Antes de publicar, repasa con el agente lo básico (privacidad, términos, HTTPS
 2. Comprueba texto alternativo, contraste, versión móvil, validación de formularios, protección antispam, analítica y una llamada a la acción clara.
 3. Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.
 4. Consulta con un profesional qué leyes aplican donde operas.
+5. Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar.
 
 **Por qué ayuda:** Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.
 
 **Antes de usarla:** No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.
 
-Fuentes: [Reel: 20 cosas que pedirle a Claude antes de publicar](https://www.instagram.com/reel/Ddo0D6jzpbO/) · [Reel: seis riesgos legales de una app hecha con IA](https://www.instagram.com/reel/DeEqqjoIi-q/)
+Fuentes: [Reel: 20 cosas que pedirle a Claude antes de publicar](https://www.instagram.com/reel/Ddo0D6jzpbO/) · [Reel: seis riesgos legales de una app hecha con IA](https://www.instagram.com/reel/DeEqqjoIi-q/) · [Comprobaciones básicas de accesibilidad del W3C](https://www.w3.org/WAI/test-evaluate/easy-checks/)
 
 ### Migraciones de base de datos sin tumbar producción
 
@@ -1490,12 +1492,13 @@ Muchas ventas se pierden después del primer mensaje. Reúne los contactos en un
 2. Extrae de cada mensaje nombre, necesidad y presupuesto, y ubica al contacto en una etapa del embudo.
 3. Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización.
 4. Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona.
+5. Simula una pregunta sobre un producto ficticio sin existencias. La respuesta debe reconocer que faltan existencias y abrir un caso para una persona sin enviar una cotización ni inventar una fecha. Si pruebas la conexión con WhatsApp, usa los recursos de prueba de la API oficial y un destinatario de prueba que controles.
 
 **Por qué ayuda:** La rapidez y la constancia del seguimiento suelen pesar más que conseguir más leads.
 
 **Antes de usarla:** Las cifras de ingresos de los ejemplos no están verificadas; usa integraciones oficiales de WhatsApp y respeta el consentimiento y las leyes de protección de datos.
 
-Fuentes: [Reel con un CRM que da seguimiento](https://www.instagram.com/reel/De4X0FKRLS-/) · [Reel con un sistema de seguimiento de leads](https://www.instagram.com/reel/De8QN5nJ0As/)
+Fuentes: [Reel con un CRM que da seguimiento](https://www.instagram.com/reel/De4X0FKRLS-/) · [Reel con un sistema de seguimiento de leads](https://www.instagram.com/reel/De8QN5nJ0As/) · [Guía oficial para probar WhatsApp Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started)
 
 ### Seis comprobaciones si tu web no aparece en Google
 
@@ -1504,15 +1507,15 @@ Fuentes: [Reel con un CRM que da seguimiento](https://www.instagram.com/reel/De4
 Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, indexación, títulos de página, robots.txt y que el dominio realmente funcione.
 
 1. Instala Google Analytics y crea o completa el perfil de empresa en Google.
-2. Da de alta el sitio en Search Console y solicita la indexación.
+2. En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.
 3. Incluye en cada título de página el servicio y el nombre del negocio.
 4. Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.
 
 **Por qué ayuda:** Muchos sitios invisibles fallan en uno de estos pasos sencillos.
 
-**Antes de usarla:** Cumplir la lista no garantiza buenas posiciones; solo elimina bloqueos técnicos.
+**Antes de usarla:** La prueba en directo ayuda a comprobar si Google puede acceder a la página. Solicitar indexación no garantiza que se publique en los resultados ni que mejore su posición.
 
-Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/)
+Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/)
 
 ### Mejorar primero las páginas que casi llegan a la primera página
 
@@ -1980,6 +1983,31 @@ Clasifica cada paso por frecuencia, tiempo y daño posible para empezar por un c
 **Antes de usarla:** Antes de conectar cuentas, ensaya con datos inventados. Revisa por separado los cambios de permisos, envíos, borrados y pagos.
 
 Fuentes: [Cuándo conviene usar un agente](https://www.anthropic.com/research/building-effective-agents)
+
+### Crear un chat local para tu portafolio
+
+*Técnica · nivel intermedio*
+
+Prueba un chat entre dos pestañas para mostrar que tu servidor recibe mensajes, los reparte y sigue funcionando cuando se cierra una conexión.
+
+1. Crea un proyecto de ejemplo con Python y uv. Instala FastAPI desde la guía oficial y abre el ejemplo de varias conexiones con WebSockets. Un WebSocket mantiene abierta la comunicación entre el navegador y el servidor.
+2. Sirve la página de ejemplo solo en tu equipo y ábrela en dos pestañas. Envía «Hola, equipo» desde la primera y confirma que aparece en la segunda sin recargar.
+3. Cierra una pestaña. Abre otra y envía un mensaje nuevo. Confirma que el servidor sigue respondiendo. Si quieres automatizar esa comprobación, usa el TestClient de la guía oficial.
+4. En el README de tu proyecto, indica cómo iniciar la demo y qué ocurre al enviar un mensaje o cerrar una pestaña.
+
+**Por qué ayuda:** La demo deja ver una función completa y una comprobación que otra persona puede repetir.
+
+**Antes de usarla:** El ejemplo mantiene sus conexiones en memoria. Para esta prueba basta tu equipo con Python y uv. Usa texto ficticio y conserva el servidor en tu máquina.
+
+**Comando — Añadir FastAPI al proyecto de prueba** (En la terminal del proyecto de prueba inicializado con uv):
+
+```text
+uv add "fastapi[standard-no-fastapi-cloud-cli]"
+```
+
+Instala FastAPI y sus dependencias estándar y actualiza el archivo de versiones del proyecto. Deja fuera la herramienta de despliegue en FastAPI Cloud.
+
+Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [Ejemplo de WebSockets con FastAPI](https://fastapi.tiangolo.com/es/advanced/websockets/) · [Prueba de WebSockets con TestClient](https://fastapi.tiangolo.com/es/advanced/testing-websockets/)
 
 ## Sitios y servicios útiles
 
