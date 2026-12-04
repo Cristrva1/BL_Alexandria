@@ -324,7 +324,7 @@ Detalle: `REPO_MENU_cats/04-buscar-extraer-y-monitorear-informaci-n-web.md`
 - `crawlee` [L|loc|M|+] — Framework moderno de crawling para Node.js con antibloqueo integrado, que unifica scraping de HTTP y de navega — tags: scraping,typescript
 - `crawlee-python` [L|loc|M|+] — Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y crawlers HTTP/navegador al ecosist — tags: scraping,python
 - `defuddle` [L|loc|M|+] — Biblioteca para extraer el contenido principal de una página y convertirlo en texto o Markdown utilizable. — tags: crawlers,library,typescript
-- `firecrawl` [P|cld|M|+] — Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio — tags: scraping,typescript,docker — alt: jina-reader
+- `firecrawl` [P|hyb|M|+] — Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoaloja — tags: scraping,typescript,docker — alt: jina-reader
 - `freshrss` [P|loc|E|?] — Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps móviles, WebSub, extracción po — tags: research,rss,php,docker — alt: miniflux
 - `gallery-dl` [A|loc|E|+] — Programa de línea de comandos para descargar galerías y colecciones de imágenes de muchos sitios, con nombres — tags: scraping,python,image,cli
 - `instaloader` [L|loc|E|+] — Herramienta y librería Python para descargar fotos, videos, stories, leyendas y metadata pública de perfiles, — tags: vision,scraping,python

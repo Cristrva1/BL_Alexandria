@@ -158,7 +158,7 @@ Conectar documentación, GitHub y navegación al agente.
 | [earshot](../fichas/earshot.md) | Herramientas locales de audio para que un agente escuche, analice y revise sonidos mediante una interfaz MCP. | API de IA opcional |
 | [Engram](../fichas/engram.md) | Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. | Sin clave propia de API de IA en la ruta básica |
 | [Figma Context MCP](../fichas/figma-context-mcp.md) | Servidor MCP que entrega a los agentes de código el layout de tus diseños de Figma para implementarlos. | Sin clave propia de API de IA en la ruta básica |
-| [firecrawl](../fichas/firecrawl.md) | Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript. | API de IA opcional |
+| [firecrawl](../fichas/firecrawl.md) | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl. | API de IA opcional |
 | [Front-End-Checklist](../fichas/front-end-checklist.md) | Checklist y recursos para revisar aspectos de calidad de un frontend antes de entregarlo. | API de IA opcional |
 | [GhidraMCP](../fichas/ghidramcp.md) | Servidor MCP que conecta asistentes con funciones de Ghidra para consultar y analizar programas binarios. | Sin clave propia de API de IA en la ruta básica |
 | [GitHub MCP Server](../fichas/github-mcp-server.md) | Servidor MCP oficial de GitHub para que los agentes lean repos, gestionen issues y PRs y revisen código. | Sin clave propia de API de IA en la ruta básica |
@@ -379,7 +379,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [Engram](https://github.com/Gentleman-Programming/engram/blob/main/README.md), revisado el 2026-11-15.
 - [Fabric](https://github.com/danielmiessler/Fabric/blob/main/README.md), revisado el 2026-11-15.
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP/blob/main/README.md), revisado el 2026-11-15.
-- [firecrawl](https://github.com/firecrawl/firecrawl/blob/main/README.md), revisado el 2026-11-15.
+- [firecrawl](https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md), revisado el 2026-12-04.
 - [floorplan](https://github.com/haydenschmitty/floorplan/blob/main/README.md), revisado el 2026-11-15.
 - [Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md), revisado el 2026-11-15.
 - [gemini-skills](https://github.com/google-gemini/gemini-skills/blob/main/README.md), revisado el 2026-11-15.

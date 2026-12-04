@@ -276,32 +276,32 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `obsidian-clipper`, `obsidian-skills`, `crawlee`, `claude-obsidian`, `scrapling`, `scrapy`
 
 ## `firecrawl`
-role=platform · exec=cloud · setup=medium · mcp=True · prov=— · tags=scraping,typescript,docker
+role=platform · exec=hybrid · setup=medium · mcp=True · prov=— · tags=scraping,typescript,docker
 
-**Qué es:** Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.
-**Stack:** Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido
+**Qué es:** Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.
+**Stack:** Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.
 **Acceso y costes:**
-- API de IA: API de IA opcional. La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas
+- API de IA: API de IA opcional. La extracción y el mapa básicos funcionan localmente sin clave de Firecrawl. La búsqueda y los proveedores de datos alojados tienen acceso y límites propios.
 - Claude Code: Herramienta MCP para el agente
 - Codex: Herramienta MCP para el agente
 - Antigravity: Herramienta MCP para el agente
-- Modelos locales: La función básica no necesita un modelo. Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl
-- Coste: El coste depende del proveedor o la ruta. La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas
-- Equipo: Preparación según la ruta elegida. Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido
+- Modelos locales: La función básica no necesita un modelo. El ejecutable local procesa páginas sin modelo de IA para la prueba básica. Si necesitas renderizar JavaScript, usa Chrome o Chromium.
+- Coste: El coste depende del proveedor o la ruta. El programa local tiene licencia AGPL-3.0 y la prueba de una página pública no consume créditos de Firecrawl. La nube y el alojamiento propio tienen otros costos.
+- Equipo: Preparación según la ruta elegida. Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.
 **Repo:** https://github.com/firecrawl/firecrawl
 
 **Instalación** [+]:
 
 ```
-npx -y firecrawl-cli@latest init --all --browser
+cargo install firecrawl-local
 ```
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Extrae título y contenido de una página pública de prueba y revisa el Markdown
-**Qué comprobar:** Se conserva el contenido principal con la URL de origen
+**Primera prueba propuesta:** Extrae en Markdown el contenido de example.com con Firecrawl Local
+**Qué comprobar:** Aparecen el título Example Domain y el texto principal de la página en la terminal
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `activepieces`, `claude-code`, `gpt-researcher`
 **Alternativas (elige una):** `jina-reader`

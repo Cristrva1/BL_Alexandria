@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-03.
+Revisión: 2026-12-04.
 
 ## Diez reglas para empezar
 
@@ -56,6 +56,7 @@ Las reglas escritas para corregir modelos anteriores pueden contradecirse o fren
 2. Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.
 3. Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.
 4. Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.
+5. Si usas Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones. En un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión.
 
 **Por qué ayuda:** Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.
 
@@ -85,7 +86,15 @@ claude --permission-mode plan
 
 Inicia Claude Code en modo plan, en el que propone cambios sin editar archivos hasta que los apruebes.
 
-Fuentes: [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Publicación en X sobre cambiar de modelo y auditar reglas](https://x.com/Voxyz_ai/status/2121317171078869472) · [Publicación en X sobre instrucciones obsoletas y auditoría](https://x.com/LimestoneHQ/status/2119808229236699466)
+**Comando — Ver qué contexto cargó Gemini CLI** (Dentro de una sesión de Gemini CLI abierta en el proyecto de prueba):
+
+```text
+/memory show
+```
+
+Muestra las instrucciones que cargó de sus archivos de contexto. La comprobación sirve para detectar reglas ausentes o repetidas.
+
+Fuentes: [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Publicación en X sobre cambiar de modelo y auditar reglas](https://x.com/Voxyz_ai/status/2121317171078869472) · [Publicación en X sobre instrucciones obsoletas y auditoría](https://x.com/LimestoneHQ/status/2119808229236699466) · [Archivos de contexto GEMINI.md](https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html)
 
 ### Pasar las reglas críticas de CLAUDE.md a hooks, permisos y lint
 
@@ -114,12 +123,13 @@ Si empiezas pidiendo una solución concreta, el agente la da por decidida. Descr
 2. Deja que el agente pregunte y proponga opciones antes de elegir una.
 3. Crea un glosario breve con los términos de tu negocio y pide que los use en nombres y explicaciones.
 4. Si el código usa otros nombres, pide una refactorización para que refleje ese glosario.
+5. Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar.
 
 **Por qué ayuda:** El agente tiene margen para encontrar una solución mejor y el código queda alineado con cómo habla tu equipo.
 
 **Antes de usarla:** Es una recomendación de práctica, no un resultado medido; en cambios muy pequeños puede bastar con pedirlos directamente.
 
-Fuentes: [Publicación en X: describir el problema y no la solución](https://x.com/mattpocockuk/status/2119888414736859356) · [Publicación en X: diseño guiado por el dominio con agentes](https://x.com/mattpocockuk/status/2120503390333768170)
+Fuentes: [Publicación en X: describir el problema y no la solución](https://x.com/mattpocockuk/status/2119888414736859356) · [Publicación en X: diseño guiado por el dominio con agentes](https://x.com/mattpocockuk/status/2120503390333768170) · [Criterios de éxito y ejemplos de prompts de Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
 
 ### Agentes siempre activos: eventos, memoria mínima y permisos fuera
 
@@ -165,12 +175,13 @@ Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden to
 2. Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.
 3. Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.
 4. No aceptes un commit sin un comprobante con los resultados reales de las pruebas.
+5. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
 **Antes de usarla:** Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.
 
-Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404)
+Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -1087,6 +1098,40 @@ Registra qué afirma un documento, qué se formalizó y qué se llegó a comprob
 
 Fuentes: [Catálogo de formalizaciones de OpenAI](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml) · [Introducción oficial a la demostración en Lean](https://lean-lang.org/theorem_proving_in_lean4/Introduction/)
 
+### Inventariar la criptografía antes de migrar
+
+*Técnica · nivel intermedio*
+
+Localiza dónde se usan certificados, firmas y conexiones cifradas para planear una transición poscuántica con responsables y pruebas.
+
+1. Empieza por un servicio propio en un entorno de prueba. Haz una fila por uso, como el certificado HTTPS de un portal ficticio o la firma de sus actualizaciones.
+2. Registra para qué sirve, quién lo mantiene, qué biblioteca o proveedor lo ofrece y cuándo se renueva. Guarda la referencia a la configuración sin copiar claves privadas.
+3. Consulta al proveedor sobre algoritmos compatibles y dependencias antes de proponer un cambio. Anota qué equipos o clientes necesitan seguir comunicándose durante la transición.
+4. Define una prueba de compatibilidad y un procedimiento de vuelta a la versión anterior. Repite el inventario cuando se incorporen proveedores o componentes.
+
+**Por qué ayuda:** Permite decidir qué investigar primero y descubrir dependencias antes de un cambio en producción.
+
+**Antes de usarla:** Para el primer inventario basta una hoja local. Antes de cambiar parámetros, revisa el alcance de los estándares y la guía del proveedor.
+
+Fuentes: [Proyecto de migración a criptografía poscuántica de NIST](https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/) · [Guía de transición de NIST IR 8547](https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547)
+
+### Probar qué hace tu app cuando un servicio falla
+
+*Técnica · nivel intermedio*
+
+Simula respuestas de una API en el navegador para comprobar qué ve la persona cuando una consulta funciona y cuando el servicio falla.
+
+1. Elige un recorrido de una app propia, como consultar un catálogo ficticio. Identifica la petición que trae los resultados.
+2. En una prueba de Playwright, sustituye esa petición por una respuesta con dos productos de ejemplo. Comprueba que aparecen ambos en pantalla.
+3. Repite el recorrido devolviendo un error temporal. Comprueba que aparece un mensaje y una forma de continuar. Guarda los dos casos con el proyecto.
+4. Conserva una prueba de integración con el servicio real en un entorno autorizado cuando necesites confirmar su contrato.
+
+**Por qué ayuda:** Los mismos casos se pueden repetir sin depender del proveedor ni gastar su cuota.
+
+**Antes de usarla:** La simulación verifica la reacción de tu app. Si la API cambia de contrato, actualiza la respuesta de prueba y comprueba la integración.
+
+Fuentes: [Simular respuestas HTTP con Playwright](https://playwright.dev/python/docs/mock)
+
 
 ## 🏠 Modelos locales y APIs
 
@@ -1538,18 +1583,19 @@ Fuentes: [Reel sobre analizar el SEO de la competencia](https://www.instagram.co
 
 *Técnica · nivel intermedio*
 
-Además del SEO clásico, responde la pregunta al inicio de la página, deja entrar a los rastreadores de IA y trabaja las fuentes externas que esos asistentes suelen citar.
+Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo Google puede acceder a la página. Registra por separado lo que observas en otros asistentes.
 
 1. Comprueba que robots.txt y la configuración de Cloudflare no bloqueen a OAI-SearchBot ni a PerplexityBot.
 2. Reescribe el primer párrafo de tus páginas principales para que responda la pregunta en unas 60 palabras.
 3. Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.
 4. Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.
+5. En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.
 
-**Por qué ayuda:** Los asistentes eligen y citan fuentes de otra forma que Google; sin acceso o sin una respuesta clara no te mencionan.
+**Por qué ayuda:** Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.
 
-**Antes de usarla:** Las cifras de las publicaciones (por ejemplo, 91 a 100% de aparición o 57.100 menciones) no están verificadas.
+**Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Las cifras citadas en redes quedan sin verificar.
 
-Fuentes: [Infografía sobre SEO, AEO y GEO](https://www.instagram.com/p/DewXWnroNJn/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/)
+Fuentes: [Infografía sobre SEO, AEO y GEO](https://www.instagram.com/p/DewXWnroNJn/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/) · [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 
 ### Encontrar dónde abandonan los usuarios con exploraciones de GA4
 
@@ -1660,6 +1706,23 @@ En vez de pedir a un modelo una nota del 1 al 5, pídele una reacción escrita e
 **Antes de usarla:** El estudio usó encuestas de productos de cuidado personal con respuestas humanas como referencia. Una muestra sintética no sustituye a clientes reales y el resultado depende de cómo redactes las frases de referencia.
 
 Fuentes: [Artículo en arXiv sobre Semantic Similarity Rating](https://arxiv.org/abs/2510.08338) · [Implementación de PyMC Labs](https://github.com/pymc-labs/semantic-similarity-rating)
+
+### Dibujar una campaña antes de invertir
+
+*Técnica · nivel inicial*
+
+Practica con un ejemplo ficticio para distinguir el objetivo, las agrupaciones y los anuncios en Meta Ads y Google Ads antes de configurar presupuesto.
+
+1. Elige un objetivo para un negocio ficticio. Por ejemplo, recibir solicitudes de horario para un taller de dibujo.
+2. En Meta, anota el objetivo en la campaña, la audiencia y ubicaciones en el conjunto, y la imagen, el texto y el destino en el anuncio. El presupuesto puede estar en la campaña o en el conjunto, según la configuración.
+3. En Google Ads, dibuja la cuenta, la campaña y el grupo de anuncios. Para una campaña de búsqueda, reúne anuncios por tema y apunta qué palabras clave sirven para esa agrupación.
+4. Intercambia tu boceto con otra persona. Pídele que identifique dónde cambiarías la audiencia o el tema y dónde corregirías el texto de un anuncio.
+
+**Por qué ayuda:** Ayuda a cambiar el nivel correcto al comparar resultados o corregir una campaña.
+
+**Antes de usarla:** El boceto se puede hacer en papel sin cuenta ni gasto. Los ajustes y niveles visibles dependen del tipo de campaña.
+
+Fuentes: [Estructura de campañas de Meta Ads Manager](https://en-gb.facebook.com/business/m/ads-manager-guide/creating-ads) · [Estructura de cuenta y campañas de Google Ads](https://support.google.com/google-ads/answer/1704396?hl=es)
 
 
 ## 💼 Negocio, inmobiliario y finanzas

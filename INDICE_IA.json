@@ -7070,7 +7070,7 @@
    "cat": 4,
    "sub": "crawlers",
    "role": "platform",
-   "exec": "cloud",
+   "exec": "hybrid",
    "setup": "medium",
    "mcp": true,
    "prov": [],
@@ -7083,7 +7083,7 @@
    "gh": "firecrawl/firecrawl",
    "lib": false,
    "pick": true,
-   "one": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
+   "one": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
    "alt": [
     "jina-reader"
    ],
@@ -45658,9 +45658,9 @@
      },
      {
       "repo_id": "firecrawl",
-      "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-      "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+      "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+      "checked_at": "2026-12-04",
       "usage": "documented_integration"
      },
      {
@@ -47558,9 +47558,9 @@
      },
      {
       "repo_id": "firecrawl",
-      "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-      "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+      "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+      "checked_at": "2026-12-04",
       "usage": "documented_integration"
      },
      {
@@ -49152,9 +49152,9 @@
      },
      {
       "repo_id": "firecrawl",
-      "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-      "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+      "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+      "checked_at": "2026-12-04",
       "usage": "documented_integration"
      },
      {

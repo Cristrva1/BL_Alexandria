@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-04",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -108,8 +108,8 @@
    "titulo": "Crawlers y extracción para IA",
    "repos": 11,
    "archivo": "categoria-4-crawlers.md",
-   "caracteres": 20039,
-   "tokens_estimados": 5726
+   "caracteres": 20036,
+   "tokens_estimados": 5725
   },
   {
    "cat": 4,
@@ -144,8 +144,8 @@
    "titulo": "Buscar, extraer y monitorear información web",
    "repos": 28,
    "archivo": "categoria-4.md",
-   "caracteres": 45968,
-   "tokens_estimados": 13134
+   "caracteres": 45965,
+   "tokens_estimados": 13133
   },
   {
    "cat": 5,

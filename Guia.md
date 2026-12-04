@@ -1099,10 +1099,10 @@ Buscadores, crawlers, extracción y seguimiento de páginas o redes. Para hacer 
 ### Crawlers y extracción para IA
 
 #### 🔥 firecrawl ⭐
-**Etiquetas:** Ejecución ☁️ cloud/API · MCP 🔌 · Rol ⚙️ plataforma · Setup 🟡 medio · ⭐ 202k<br>
-**Qué es:** Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.<br>
+**Etiquetas:** Ejecución 🔀 híbrido · MCP 🔌 · Rol ⚙️ plataforma · Setup 🟡 medio · ⭐ 202k<br>
+**Qué es:** Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
-**Comando documentado:** `npx -y firecrawl-cli@latest init --all --browser` (comprobar los pasos completos en la ficha).<br>
+**Comando documentado:** `cargo install firecrawl-local` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [activepieces](human/fichas/activepieces.md) · [Claude Code](human/fichas/claude-code.md) · [gpt-researcher](human/fichas/gpt-researcher.md)<br>
 **Más:** [ficha completa](human/fichas/firecrawl.md) · [GitHub](https://github.com/firecrawl/firecrawl)

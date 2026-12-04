@@ -2,13 +2,13 @@
 
 # 🔥 firecrawl
 
-> Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.
+> Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 202k | AGPL-3.0 | TypeScript | 2026-06-23 |
 
-**Ejecución** ☁️ cloud/API · **Rol** ⚙️ plataforma · **Setup** 🟡 medio · **MCP** 🔌 sí
+**Ejecución** 🔀 híbrido · **Rol** ⚙️ plataforma · **Setup** 🟡 medio · **MCP** 🔌 sí
 
 **Nivel:** 2 Intermedio — preparación media
 
@@ -16,15 +16,15 @@
 
 ## ¿Qué es?
 
-API para buscar, extraer e interactuar con la web a escala, pensada como «API de contexto» para agentes de IA, de Firecrawl. Licencia AGPL-3.0, con servicio alojado de pago. Es muy popular y activo (~202k estrellas, v2.11.0).
+Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
 
 ## ¿Qué hace?
 
-Convierte sitios en Markdown limpio o JSON estructurado mediante scrape, crawl, map, search y extracción con LLM; también procesa PDF y DOCX, interactúa con páginas y monitoriza cambios. Ofrece SDK, CLI, skills y un servidor MCP (firecrawl-mcp) para conectarlo a agentes. Tiene integraciones oficiales con n8n, Zapier, Lovable y otros.
+Extrae el contenido de una página o genera un mapa de enlaces. La primera prueba procesa una sola página estática con el programa local y conserva el texto en Markdown.
 
 ## ¿Cómo lo hace?
 
-Se usa con la API alojada (clave de firecrawl.dev) o se autoaloja con Docker según la guía; la versión autoalojada no incluye todo: por ejemplo, el servicio «Alexandria» de proveedores de datos solo funciona en Firecrawl Cloud, y motores como Fire-engine se configuran aparte. Para agentes, `npx -y firecrawl-cli@latest init` instala CLI y skills, y el MCP se ejecuta con `npx -y firecrawl-mcp`.
+Firecrawl Local se instala con Cargo y procesa la primera página sin cuenta ni modelo. Las páginas dinámicas pueden requerir Chrome o Chromium. La API alojada añade servicios de búsqueda y datos. Si instalas el servidor Docker, revisa el aviso de seguridad y usa una versión que incorpore su corrección.
 
 ## ¿Con qué otros repos se combina?
 
@@ -44,7 +44,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (13). La lista se
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v2.11.0 (2026-06-19) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/firecrawl/firecrawl/blob/main/README.md) · [2](https://docs.firecrawl.dev/mcp-server) · [3](https://n8n.io/integrations/firecrawl/) · [4](https://docs.gptr.dev/docs/gpt-researcher/gptr/scraping) · [5](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/firecrawl)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md) · [2](https://github.com/firecrawl/firecrawl/blob/6b13b35fe49c5b25349af8772bd63c2882d5f41b/README.md) · [3](https://github.com/firecrawl/firecrawl/security/advisories/GHSA-3p54-jg6f-68r8) · [4](https://github.com/firecrawl/firecrawl/blob/main/README.md) · [5](https://docs.firecrawl.dev/mcp-server) · [6](https://n8n.io/integrations/firecrawl/) · [7](https://docs.gptr.dev/docs/gpt-researcher/gptr/scraping) · [8](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/firecrawl)</sub>
 
 ## Ver similares
 
@@ -62,15 +62,15 @@ Grupo **Crawlers que entregan contenido listo para LLM**: firecrawl ocupa la pos
 
 | Pregunta | Respuesta |
 |---|---|
-| API de IA | API de IA opcional. La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas |
+| API de IA | API de IA opcional. La extracción y el mapa básicos funcionan localmente sin clave de Firecrawl. La búsqueda y los proveedores de datos alojados tienen acceso y límites propios. |
 | Claude Code | Herramienta MCP para el agente |
 | Codex | Herramienta MCP para el agente |
 | Antigravity | Herramienta MCP para el agente |
-| Modelos locales | La función básica no necesita un modelo. Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl |
-| Coste | El coste depende del proveedor o la ruta. La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas |
-| Equipo | Preparación según la ruta elegida. Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido |
+| Modelos locales | La función básica no necesita un modelo. El ejecutable local procesa páginas sin modelo de IA para la prueba básica. Si necesitas renderizar JavaScript, usa Chrome o Chromium. |
+| Coste | El coste depende del proveedor o la ruta. El programa local tiene licencia AGPL-3.0 y la prueba de una página pública no consume créditos de Firecrawl. La nube y el alojamiento propio tienen otros costos. |
+| Equipo | Preparación según la ruta elegida. Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local. |
 
-Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl
+El MCP local se documenta para Claude Code y Codex. El acceso de cada asistente y el servicio alojado de Firecrawl tienen condiciones independientes. La configuración en Antigravity usa su soporte MCP genérico. La instalación automática de Firecrawl Local no lo incluye entre los clientes documentados.
 
 ## Cómo empezar
 
@@ -78,34 +78,36 @@ Requiere preparación técnica. [Entender los términos](../vocabulario.md).
 
 **Antes de empezar:**
 
-- Node.js
-- cuenta Firecrawl para la ruta alojada
-- cliente elegido
+- Rust y Cargo
+- Compilador de C
+- Carpeta de prueba
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. En macOS o Linux, prepara Rust, Cargo y un compilador de C. Usa una carpeta de prueba.
+2. Instala Firecrawl Local con el comando de la documentación y comprueba la versión con firecrawl-local --version.
+3. Ejecuta firecrawl-local scrape https://example.com --markdown para la primera prueba con una sola página estática.
+4. Antes de usarlo con un agente, revisa los permisos del conector. El parámetro --public-only limita el acceso a direcciones públicas en las operaciones que lo admiten.
 
 **Entrada documentada (bash):**
 
 ```
-npx -y firecrawl-cli@latest init --all --browser
+cargo install firecrawl-local
 ```
 
-Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
+Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.
 
-[Instrucciones originales de instalación](https://github.com/firecrawl/firecrawl/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md)
+
+[Abrir la web o descarga indicada por el autor](https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar firecrawl para mi objetivo y necesito pasos guiados. Lee https://github.com/firecrawl/firecrawl/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar firecrawl para mi objetivo y necesito pasos guiados. Lee https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
-Extrae título y contenido de una página pública de prueba y revisa el Markdown.
+Extrae en Markdown el contenido de example.com con Firecrawl Local.
 
-**Qué comprobar:** Se conserva el contenido principal con la URL de origen.
+**Qué comprobar:** Aparecen el título Example Domain y el texto principal de la página en la terminal.
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -120,11 +122,11 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl
+**Limitaciones:** La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes. El servidor en Docker tiene su propio historial de seguridad.
 
 ## Stack y modelos
 
-- **Stack:** Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido
+- **Stack:** Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.
 - **Etiquetas:** `scraping` `typescript` `docker`
 - **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
 
@@ -141,11 +143,15 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-04. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/firecrawl/firecrawl/blob/main/README.md)
+- [Fuente 1](https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md)
+- [Fuente 2](https://github.com/firecrawl/firecrawl/blob/6b13b35fe49c5b25349af8772bd63c2882d5f41b/README.md)
+- [Fuente 3](https://github.com/firecrawl/firecrawl/security/advisories/GHSA-3p54-jg6f-68r8)
+- [Fuente 4](https://github.com/firecrawl/firecrawl/actions/runs/44389465560)
+- [Fuente 5](https://antigravity.google/docs/ide/mcp)
 
 ---
 
