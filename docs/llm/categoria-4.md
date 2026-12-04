@@ -1,6 +1,6 @@
 # Alexandría para agentes · Buscar, extraer y monitorear información web
 
-Categoría 4 completa (28 repos, 4 subcategorías). Generado el 2026-12-01 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 4 completa (28 repos, 4 subcategorías). Generado el 2026-12-04 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 |---|---|---|---|---:|---|---|
 | `scrapy` | crawlers | Framework clásico y maduro de scraping y crawling en Python, con arquitectura… | 2 Intermedio | 77 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `crawl4ai` | crawlers | Librería open-source de crawling y extracción web a gran escala con foco en… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
-| `firecrawl` | crawlers | Plataforma y API para buscar, scrapear, mapear e interactuar con la web a… | 2 Intermedio | 71 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `firecrawl` | crawlers | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un… | 2 Intermedio | 71 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `scrapling` | crawlers | Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de… | 2 Intermedio | 69 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `crawlee-python` | crawlers | Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | recomendado |
 | `crawlee` | crawlers | Framework moderno de crawling para Node.js con antibloqueo integrado, que… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -82,14 +82,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### firecrawl (`firecrawl`)
 
 - **Repo:** https://github.com/firecrawl/firecrawl · AGPL-3.0 · nivel 2 · 71/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** API para buscar, extraer e interactuar con la web a escala, pensada como «API de contexto» para agentes de IA, de Firecrawl. Licencia AGPL-3.0, con servicio alojado de pago. Es muy popular y activo (~202k estrellas, v2.11.0).
+- **Qué es:** Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
 - **Cuándo elegirlo:** Casos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.
-- **Requisitos:** nivel 2: preparación media; Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido; hardware prerequisites; API de IA: opcional; Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx -y firecrawl-cli@latest init --all --browser` — fuente: https://github.com/firecrawl/firecrawl/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Extrae título y contenido de una página pública de prueba y revisa el Markdown Éxito: Se conserva el contenido principal con la URL de origen
+- **Requisitos:** nivel 2: preparación media; Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.; hardware prerequisites; API de IA: opcional; Rust y Cargo; Compilador de C; Carpeta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `cargo install firecrawl-local` — fuente: https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md
+- **Primera prueba propuesta (no ejecutada):** Extrae en Markdown el contenido de example.com con Firecrawl Local Éxito: Aparecen el título Example Domain y el texto principal de la página en la terminal
 - **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `gpt-researcher` [21/research]
 - **Alternativas:** `crawl4ai`, `jina-reader`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl.
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes.
 
 ### Scrapling (`scrapling`)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "groups": [
     {
       "id": "agentes",
@@ -158,16 +158,28 @@
       "improve": [
         "Mantén CLAUDE.md breve, con comandos y decisiones del proyecto.",
         "Añade una skill o plugin por necesidad y verifica que se carga.",
-        "Usa hooks para comprobaciones concretas después de probarlos en una copia."
+        "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
+        "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras."
       ],
       "limits": [
-        "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente."
+        "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
+        "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios."
       ],
       "sources": [
         {
           "title": "Documentación oficial del proyecto o servicio",
           "url": "https://code.claude.com/docs/en/overview",
           "checked_at": "2026-11-15"
+        },
+        {
+          "title": "Cursos oficiales de Claude Academy",
+          "url": "https://academy.claude.com/courses",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "title": "Acceso gratuito a Claude Academy",
+          "url": "https://academy.claude.com/help/mcp",
+          "checked_at": "2026-12-04"
         }
       ],
       "repo_ids": [

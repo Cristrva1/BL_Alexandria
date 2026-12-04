@@ -7998,9 +7998,9 @@
         },
         {
           "repo_id": "firecrawl",
-          "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-          "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+          "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+          "checked_at": "2026-12-04",
           "usage": "documented_integration"
         },
         {
@@ -10403,9 +10403,9 @@
         },
         {
           "repo_id": "firecrawl",
-          "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-          "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+          "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+          "checked_at": "2026-12-04",
           "usage": "documented_integration"
         },
         {
@@ -12391,9 +12391,9 @@
         },
         {
           "repo_id": "firecrawl",
-          "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-          "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+          "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+          "checked_at": "2026-12-04",
           "usage": "documented_integration"
         },
         {
@@ -25544,7 +25544,7 @@
       "name": "firecrawl",
       "cat": 4,
       "role": "platform",
-      "exec": "cloud",
+      "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
       "puntuacion": 71,
@@ -25571,45 +25571,49 @@
         "codex": "connector",
         "cost": "choice",
         "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas",
-        "subscription_note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
-        "local_note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
-        "cost_note": "La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas",
-        "hardware_note": "Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido",
-        "checked_at": "2026-11-15",
+        "scope": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
+        "api_note": "La extracción y el mapa básicos funcionan localmente sin clave de Firecrawl. La búsqueda y los proveedores de datos alojados tienen acceso y límites propios.",
+        "subscription_note": "El MCP local se documenta para Claude Code y Codex. El acceso de cada asistente y el servicio alojado de Firecrawl tienen condiciones independientes. La configuración en Antigravity usa su soporte MCP genérico. La instalación automática de Firecrawl Local no lo incluye entre los clientes documentados.",
+        "local_note": "El ejecutable local procesa páginas sin modelo de IA para la prueba básica. Si necesitas renderizar JavaScript, usa Chrome o Chromium.",
+        "cost_note": "El programa local tiene licencia AGPL-3.0 y la prueba de una página pública no consume créditos de Firecrawl. La nube y el alojamiento propio tienen otros costos.",
+        "hardware_note": "Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.",
+        "checked_at": "2026-12-04",
         "review": "documented",
         "sources": [
-          "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+          "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+          "https://github.com/firecrawl/firecrawl/blob/6b13b35fe49c5b25349af8772bd63c2882d5f41b/README.md",
+          "https://github.com/firecrawl/firecrawl/security/advisories/GHSA-3p54-jg6f-68r8",
+          "https://github.com/firecrawl/firecrawl/actions/runs/44389465560",
+          "https://antigravity.google/docs/ide/mcp"
         ],
-        "source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
+        "source_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
         "antigravity": "connector"
       },
       "getting_started": {
         "kind": "source",
         "audience": "setup",
-        "entry_url": "",
+        "entry_url": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
         "prerequisites": [
-          "Node.js",
-          "cuenta Firecrawl para la ruta alojada",
-          "cliente elegido"
+          "Rust y Cargo",
+          "Compilador de C",
+          "Carpeta de prueba"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "En macOS o Linux, prepara Rust, Cargo y un compilador de C. Usa una carpeta de prueba.",
+          "Instala Firecrawl Local con el comando de la documentación y comprueba la versión con firecrawl-local --version.",
+          "Ejecuta firecrawl-local scrape https://example.com --markdown para la primera prueba con una sola página estática.",
+          "Antes de usarlo con un agente, revisa los permisos del conector. El parámetro --public-only limita el acceso a direcciones públicas en las operaciones que lo admiten."
         ],
-        "command": "npx -y firecrawl-cli@latest init --all --browser",
+        "command": "cargo install firecrawl-local",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-        "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+        "note": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
+        "checked_at": "2026-12-04"
       },
       "first_try": {
-        "action": "Extrae título y contenido de una página pública de prueba y revisa el Markdown",
-        "success": "Se conserva el contenido principal con la URL de origen",
+        "action": "Extrae en Markdown el contenido de example.com con Firecrawl Local",
+        "success": "Aparecen el título Example Domain y el texto principal de la página en la terminal",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -25624,16 +25628,16 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-        "source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
+        "checked_at": "2026-12-04",
+        "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+        "source_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
         "previous_source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
         "previous_category": [
           4,
           "crawlers"
         ],
         "category_verdict": "confirmed",
-        "note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
+        "note": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
         "checks": [
           "identity",
           "category",
@@ -25645,13 +25649,14 @@
           "antigravity",
           "local_model"
         ],
-        "installation_tested": false
+        "installation_tested": false,
+        "previous_source": "https://github.com/firecrawl/firecrawl/blob/main/README.md"
       },
-      "one": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con Ja",
-      "desc": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
-      "stack": "Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido",
+      "one": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
+      "desc": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
+      "stack": "Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.",
       "repo": "https://github.com/firecrawl/firecrawl",
-      "install": "npx -y firecrawl-cli@latest init --all --browser",
+      "install": "cargo install firecrawl-local",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia",

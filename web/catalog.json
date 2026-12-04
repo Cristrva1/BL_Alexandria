@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-04",
     "groups": [
       {
         "id": "agentes",
@@ -5018,16 +5018,28 @@
         "improve": [
           "Mantén CLAUDE.md breve, con comandos y decisiones del proyecto.",
           "Añade una skill o plugin por necesidad y verifica que se carga.",
-          "Usa hooks para comprobaciones concretas después de probarlos en una copia."
+          "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
+          "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras."
         ],
         "limits": [
-          "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente."
+          "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
+          "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios."
         ],
         "sources": [
           {
             "title": "Documentación oficial del proyecto o servicio",
             "url": "https://code.claude.com/docs/en/overview",
             "checked_at": "2026-11-15"
+          },
+          {
+            "title": "Cursos oficiales de Claude Academy",
+            "url": "https://academy.claude.com/courses",
+            "checked_at": "2026-12-04"
+          },
+          {
+            "title": "Acceso gratuito a Claude Academy",
+            "url": "https://academy.claude.com/help/mcp",
+            "checked_at": "2026-12-04"
           }
         ],
         "repo_ids": [
@@ -10019,7 +10031,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-04",
     "areas": [
       {
         "id": "agentes",
@@ -10208,7 +10220,8 @@
           "Cambia de modelo y ejecuta la auditoría de instrucciones de Claude Code en cada repositorio.",
           "Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.",
           "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
-          "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos."
+          "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
+          "Si usas Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones. En un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión."
         ],
         "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
         "caution": "Las cifras del estudio citado sobre agentes que siguen instrucciones obsoletas (90,1 % y 91,4 %) no están verificadas; separa siempre las propuestas que tocan permisos o seguridad.",
@@ -10234,6 +10247,10 @@
           {
             "title": "Publicación en X sobre instrucciones obsoletas y auditoría",
             "url": "https://x.com/LimestoneHQ/status/2119808229236699466"
+          },
+          {
+            "title": "Archivos de contexto GEMINI.md",
+            "url": "https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html"
           }
         ],
         "commands": [
@@ -10257,6 +10274,13 @@
             "where": "Terminal, en la carpeta del proyecto",
             "effect": "Inicia Claude Code en modo plan, en el que propone cambios sin editar archivos hasta que los apruebes.",
             "source": "https://x.com/LimestoneHQ/status/2119808229236699466"
+          },
+          {
+            "title": "Ver qué contexto cargó Gemini CLI",
+            "text": "/memory show",
+            "where": "Dentro de una sesión de Gemini CLI abierta en el proyecto de prueba",
+            "effect": "Muestra las instrucciones que cargó de sus archivos de contexto. La comprobación sirve para detectar reglas ausentes o repetidas.",
+            "source": "https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html"
           }
         ],
         "repo_ids": []
@@ -10316,7 +10340,8 @@
           "Antes de pedir una función, escribe en una o dos frases qué no puede hacer hoy el usuario.",
           "Deja que el agente pregunte y proponga opciones antes de elegir una.",
           "Crea un glosario breve con los términos de tu negocio y pide que los use en nombres y explicaciones.",
-          "Si el código usa otros nombres, pide una refactorización para que refleje ese glosario."
+          "Si el código usa otros nombres, pide una refactorización para que refleje ese glosario.",
+          "Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar."
         ],
         "why": "El agente tiene margen para encontrar una solución mejor y el código queda alineado con cómo habla tu equipo.",
         "caution": "Es una recomendación de práctica, no un resultado medido; en cambios muy pequeños puede bastar con pedirlos directamente.",
@@ -10333,6 +10358,10 @@
           {
             "title": "Publicación en X: diseño guiado por el dominio con agentes",
             "url": "https://x.com/mattpocockuk/status/2120503390333768170"
+          },
+          {
+            "title": "Criterios de éxito y ejemplos de prompts de Anthropic",
+            "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
           }
         ],
         "commands": [],
@@ -10421,7 +10450,8 @@
           "Redacta un contrato de tarea con rutas permitidas, límite de costo, criterios de aceptación y evidencia requerida.",
           "Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.",
           "Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.",
-          "No aceptes un commit sin un comprobante con los resultados reales de las pruebas."
+          "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
+          "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar."
         ],
         "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
         "caution": "Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.",
@@ -10441,6 +10471,10 @@
           {
             "title": "Publicación en X sobre equipos de agentes con contrato compartido",
             "url": "https://x.com/0xMovez/status/2118756438550196404"
+          },
+          {
+            "title": "Diseñar sistemas de agentes con Anthropic",
+            "url": "https://www.anthropic.com/research/building-effective-agents"
           }
         ],
         "commands": [],
@@ -12724,15 +12758,16 @@
         "area": "marketing",
         "kind": "Técnica",
         "level": "intermedio",
-        "summary": "Además del SEO clásico, responde la pregunta al inicio de la página, deja entrar a los rastreadores de IA y trabaja las fuentes externas que esos asistentes suelen citar.",
+        "summary": "Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo Google puede acceder a la página. Registra por separado lo que observas en otros asistentes.",
         "steps": [
           "Comprueba que robots.txt y la configuración de Cloudflare no bloqueen a OAI-SearchBot ni a PerplexityBot.",
           "Reescribe el primer párrafo de tus páginas principales para que responda la pregunta en unas 60 palabras.",
           "Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.",
-          "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno."
+          "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.",
+          "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos."
         ],
-        "why": "Los asistentes eligen y citan fuentes de otra forma que Google; sin acceso o sin una respuesta clara no te mencionan.",
-        "caution": "Las cifras de las publicaciones (por ejemplo, 91 a 100% de aparición o 57.100 menciones) no están verificadas.",
+        "why": "Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.",
+        "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Las cifras citadas en redes quedan sin verificar.",
         "tools": [
           "Perplexity",
           "ChatGPT",
@@ -12748,6 +12783,10 @@
           {
             "title": "Carrusel con seis hábitos de SEO con IA",
             "url": "https://www.instagram.com/p/DfQKl35CDD2/"
+          },
+          {
+            "title": "Guía de Google para las funciones de búsqueda con IA",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
           }
         ],
         "commands": [],
@@ -14031,6 +14070,100 @@
             "source": "https://fastapi.tiangolo.com/tutorial/"
           }
         ],
+        "repo_ids": []
+      },
+      {
+        "id": "inventariar-criptografia-antes-de-migrar",
+        "title": "Inventariar la criptografía antes de migrar",
+        "area": "lanzar",
+        "kind": "Técnica",
+        "level": "intermedio",
+        "summary": "Localiza dónde se usan certificados, firmas y conexiones cifradas para planear una transición poscuántica con responsables y pruebas.",
+        "steps": [
+          "Empieza por un servicio propio en un entorno de prueba. Haz una fila por uso, como el certificado HTTPS de un portal ficticio o la firma de sus actualizaciones.",
+          "Registra para qué sirve, quién lo mantiene, qué biblioteca o proveedor lo ofrece y cuándo se renueva. Guarda la referencia a la configuración sin copiar claves privadas.",
+          "Consulta al proveedor sobre algoritmos compatibles y dependencias antes de proponer un cambio. Anota qué equipos o clientes necesitan seguir comunicándose durante la transición.",
+          "Define una prueba de compatibilidad y un procedimiento de vuelta a la versión anterior. Repite el inventario cuando se incorporen proveedores o componentes."
+        ],
+        "why": "Permite decidir qué investigar primero y descubrir dependencias antes de un cambio en producción.",
+        "caution": "Para el primer inventario basta una hoja local. Antes de cambiar parámetros, revisa el alcance de los estándares y la guía del proveedor.",
+        "tools": [
+          "Hoja de cálculo",
+          "Documentación de tus proveedores"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Proyecto de migración a criptografía poscuántica de NIST",
+            "url": "https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/"
+          },
+          {
+            "title": "Guía de transición de NIST IR 8547",
+            "url": "https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547"
+          }
+        ],
+        "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "dibujar-estructura-de-una-campana",
+        "title": "Dibujar una campaña antes de invertir",
+        "area": "marketing",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Practica con un ejemplo ficticio para distinguir el objetivo, las agrupaciones y los anuncios en Meta Ads y Google Ads antes de configurar presupuesto.",
+        "steps": [
+          "Elige un objetivo para un negocio ficticio. Por ejemplo, recibir solicitudes de horario para un taller de dibujo.",
+          "En Meta, anota el objetivo en la campaña, la audiencia y ubicaciones en el conjunto, y la imagen, el texto y el destino en el anuncio. El presupuesto puede estar en la campaña o en el conjunto, según la configuración.",
+          "En Google Ads, dibuja la cuenta, la campaña y el grupo de anuncios. Para una campaña de búsqueda, reúne anuncios por tema y apunta qué palabras clave sirven para esa agrupación.",
+          "Intercambia tu boceto con otra persona. Pídele que identifique dónde cambiarías la audiencia o el tema y dónde corregirías el texto de un anuncio."
+        ],
+        "why": "Ayuda a cambiar el nivel correcto al comparar resultados o corregir una campaña.",
+        "caution": "El boceto se puede hacer en papel sin cuenta ni gasto. Los ajustes y niveles visibles dependen del tipo de campaña.",
+        "tools": [
+          "Papel o documento de texto"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Estructura de campañas de Meta Ads Manager",
+            "url": "https://en-gb.facebook.com/business/m/ads-manager-guide/creating-ads"
+          },
+          {
+            "title": "Estructura de cuenta y campañas de Google Ads",
+            "url": "https://support.google.com/google-ads/answer/1704396?hl=es"
+          }
+        ],
+        "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "simular-una-api-para-probar-tu-app",
+        "title": "Probar qué hace tu app cuando un servicio falla",
+        "area": "lanzar",
+        "kind": "Técnica",
+        "level": "intermedio",
+        "summary": "Simula respuestas de una API en el navegador para comprobar qué ve la persona cuando una consulta funciona y cuando el servicio falla.",
+        "steps": [
+          "Elige un recorrido de una app propia, como consultar un catálogo ficticio. Identifica la petición que trae los resultados.",
+          "En una prueba de Playwright, sustituye esa petición por una respuesta con dos productos de ejemplo. Comprueba que aparecen ambos en pantalla.",
+          "Repite el recorrido devolviendo un error temporal. Comprueba que aparece un mensaje y una forma de continuar. Guarda los dos casos con el proyecto.",
+          "Conserva una prueba de integración con el servicio real en un entorno autorizado cuando necesites confirmar su contrato."
+        ],
+        "why": "Los mismos casos se pueden repetir sin depender del proveedor ni gastar su cuota.",
+        "caution": "La simulación verifica la reacción de tu app. Si la API cambia de contrato, actualiza la respuesta de prueba y comprueba la integración.",
+        "tools": [
+          "Playwright",
+          "Datos ficticios"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Simular respuestas HTTP con Playwright",
+            "url": "https://playwright.dev/python/docs/mock"
+          }
+        ],
+        "commands": [],
         "repo_ids": []
       }
     ],
@@ -21629,9 +21762,9 @@
           },
           {
             "repo_id": "firecrawl",
-            "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-            "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-            "checked_at": "2026-11-15",
+            "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+            "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+            "checked_at": "2026-12-04",
             "usage": "documented_integration"
           },
           {
@@ -24034,9 +24167,9 @@
           },
           {
             "repo_id": "firecrawl",
-            "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-            "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-            "checked_at": "2026-11-15",
+            "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+            "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+            "checked_at": "2026-12-04",
             "usage": "documented_integration"
           },
           {
@@ -26022,9 +26155,9 @@
           },
           {
             "repo_id": "firecrawl",
-            "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-            "readme_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
-            "checked_at": "2026-11-15",
+            "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+            "readme_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
+            "checked_at": "2026-12-04",
             "usage": "documented_integration"
           },
           {
@@ -56590,7 +56723,7 @@
       "name": "firecrawl",
       "cat": 4,
       "role": "platform",
-      "exec": "cloud",
+      "exec": "hybrid",
       "setup": "medium",
       "mcp": true,
       "prov": [],
@@ -56599,8 +56732,8 @@
         "typescript",
         "docker"
       ],
-      "one": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
-      "desc": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
+      "one": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
+      "desc": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia",
       "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
       "combines_with": [
@@ -56611,44 +56744,44 @@
       "alt": [
         "jina-reader"
       ],
-      "stack": "Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido",
+      "stack": "Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.",
       "repo_url": "https://github.com/firecrawl/firecrawl",
       "doc": "human/fichas/firecrawl.md",
       "agent_tools": [],
       "sub": "crawlers",
-      "how": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
+      "how": "Prueba el ejecutable local para una página pública. Si necesitas la API alojada o un servidor para un equipo, comprueba sus requisitos por separado.",
       "why": "Usos propuestos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.",
       "cases": [
         "Preparar páginas para un buscador documental",
         "Crear un mapa de URLs de una web propia"
       ],
       "gh": "firecrawl/firecrawl",
-      "limits": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
+      "limits": "La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes. El servidor en Docker tiene su propio historial de seguridad.",
       "getting_started": {
         "kind": "source",
         "audience": "setup",
-        "entry_url": "",
+        "entry_url": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
         "prerequisites": [
-          "Node.js",
-          "cuenta Firecrawl para la ruta alojada",
-          "cliente elegido"
+          "Rust y Cargo",
+          "Compilador de C",
+          "Carpeta de prueba"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "En macOS o Linux, prepara Rust, Cargo y un compilador de C. Usa una carpeta de prueba.",
+          "Instala Firecrawl Local con el comando de la documentación y comprueba la versión con firecrawl-local --version.",
+          "Ejecuta firecrawl-local scrape https://example.com --markdown para la primera prueba con una sola página estática.",
+          "Antes de usarlo con un agente, revisa los permisos del conector. El parámetro --public-only limita el acceso a direcciones públicas en las operaciones que lo admiten."
         ],
-        "command": "npx -y firecrawl-cli@latest init --all --browser",
+        "command": "cargo install firecrawl-local",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-        "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+        "note": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
+        "checked_at": "2026-12-04"
       },
       "first_try": {
-        "action": "Extrae título y contenido de una página pública de prueba y revisa el Markdown",
-        "success": "Se conserva el contenido principal con la URL de origen",
+        "action": "Extrae en Markdown el contenido de example.com con Firecrawl Local",
+        "success": "Aparecen el título Example Domain y el texto principal de la página en la terminal",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -56663,16 +56796,16 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
-        "source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
+        "checked_at": "2026-12-04",
+        "source": "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+        "source_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
         "previous_source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
         "previous_category": [
           4,
           "crawlers"
         ],
         "category_verdict": "confirmed",
-        "note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
+        "note": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
         "checks": [
           "identity",
           "category",
@@ -56684,7 +56817,8 @@
           "antigravity",
           "local_model"
         ],
-        "installation_tested": false
+        "installation_tested": false,
+        "previous_source": "https://github.com/firecrawl/firecrawl/blob/main/README.md"
       },
       "access": {
         "mode": "software",
@@ -56694,18 +56828,22 @@
         "codex": "connector",
         "cost": "choice",
         "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas",
-        "subscription_note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
-        "local_note": "Hay CLI, skill y MCP stdio; compatibilidad MCP no significa que la suscripción del cliente pague Firecrawl",
-        "cost_note": "La ruta alojada consume créditos de Firecrawl; el agente tiene sus propios límites; self-hosting tiene infraestructura y funciones distintas",
-        "hardware_note": "Node.js; cuenta Firecrawl para la ruta alojada; cliente elegido",
-        "checked_at": "2026-11-15",
+        "scope": "Evidencia documental y pruebas del mantenedor para la versión 0.1.1. Alexandría no ejecutó la instalación ni probó los clientes.",
+        "api_note": "La extracción y el mapa básicos funcionan localmente sin clave de Firecrawl. La búsqueda y los proveedores de datos alojados tienen acceso y límites propios.",
+        "subscription_note": "El MCP local se documenta para Claude Code y Codex. El acceso de cada asistente y el servicio alojado de Firecrawl tienen condiciones independientes. La configuración en Antigravity usa su soporte MCP genérico. La instalación automática de Firecrawl Local no lo incluye entre los clientes documentados.",
+        "local_note": "El ejecutable local procesa páginas sin modelo de IA para la prueba básica. Si necesitas renderizar JavaScript, usa Chrome o Chromium.",
+        "cost_note": "El programa local tiene licencia AGPL-3.0 y la prueba de una página pública no consume créditos de Firecrawl. La nube y el alojamiento propio tienen otros costos.",
+        "hardware_note": "Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.",
+        "checked_at": "2026-12-04",
         "review": "documented",
         "sources": [
-          "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+          "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+          "https://github.com/firecrawl/firecrawl/blob/6b13b35fe49c5b25349af8772bd63c2882d5f41b/README.md",
+          "https://github.com/firecrawl/firecrawl/security/advisories/GHSA-3p54-jg6f-68r8",
+          "https://github.com/firecrawl/firecrawl/actions/runs/44389465560",
+          "https://antigravity.google/docs/ide/mcp"
         ],
-        "source_blob_sha": "e2447411a88c78145c273e29e200c671a6990006",
+        "source_blob_sha": "a5374b1003efa753bc526fae3231c5a0b23801b4",
         "antigravity": "connector"
       },
       "routes": [
@@ -56790,11 +56928,14 @@
         "role": "alternative",
         "note": "Operación gestionada por API y funciones integradas de búsqueda y rastreo."
       },
-      "que_es": "API para buscar, extraer e interactuar con la web a escala, pensada como «API de contexto» para agentes de IA, de Firecrawl. Licencia AGPL-3.0, con servicio alojado de pago. Es muy popular y activo (~202k estrellas, v2.11.0).",
-      "que_hace": "Convierte sitios en Markdown limpio o JSON estructurado mediante scrape, crawl, map, search y extracción con LLM; también procesa PDF y DOCX, interactúa con páginas y monitoriza cambios. Ofrece SDK, CLI, skills y un servidor MCP (firecrawl-mcp) para conectarlo a agentes. Tiene integraciones oficiales con n8n, Zapier, Lovable y otros.",
-      "como_lo_hace": "Se usa con la API alojada (clave de firecrawl.dev) o se autoaloja con Docker según la guía; la versión autoalojada no incluye todo: por ejemplo, el servicio «Alexandria» de proveedores de datos solo funciona en Firecrawl Cloud, y motores como Fire-engine se configuran aparte. Para agentes, `npx -y firecrawl-cli@latest init` instala CLI y skills, y el MCP se ejecuta con `npx -y firecrawl-mcp`.",
+      "que_es": "Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.",
+      "que_hace": "Extrae el contenido de una página o genera un mapa de enlaces. La primera prueba procesa una sola página estática con el programa local y conserva el texto en Markdown.",
+      "como_lo_hace": "Firecrawl Local se instala con Cargo y procesa la primera página sin cuenta ni modelo. Las páginas dinámicas pueden requerir Chrome o Chromium. La API alojada añade servicios de búsqueda y datos. Si instalas el servidor Docker, revisa el aviso de seguridad y usa una versión que incorpore su corrección.",
       "descripcion_notas": "Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. Coincidencia de nombre: el producto «Alexandria» de Firecrawl no tiene relación con esta biblioteca. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales.",
       "descripcion_fuentes": [
+        "https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md",
+        "https://github.com/firecrawl/firecrawl/blob/6b13b35fe49c5b25349af8772bd63c2882d5f41b/README.md",
+        "https://github.com/firecrawl/firecrawl/security/advisories/GHSA-3p54-jg6f-68r8",
         "https://github.com/firecrawl/firecrawl/blob/main/README.md",
         "https://docs.firecrawl.dev/mcp-server",
         "https://n8n.io/integrations/firecrawl/",
@@ -56816,10 +56957,10 @@
         "latest_release": "v2.11.0 (2026-06-19)",
         "checked_at": "2026-11-15"
       },
-      "lead": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
-      "body": "Plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
+      "lead": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
+      "body": "Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
       "install": {
-        "command": "npx -y firecrawl-cli@latest init --all --browser",
+        "command": "cargo install firecrawl-local",
         "confidence": "ok",
         "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
       },
@@ -271794,7 +271935,7 @@
     },
     "4/crawlers": {
       "file": "llm/categoria-4-crawlers.md",
-      "tokens": 5726,
+      "tokens": 5725,
       "parts": []
     },
     "4/llm": {
@@ -271814,7 +271955,7 @@
     },
     "4": {
       "file": "llm/categoria-4.md",
-      "tokens": 13134,
+      "tokens": 13133,
       "parts": []
     },
     "5/sdk": {
