@@ -7,8 +7,8 @@ SPECS = sorted((ROOT / "curation/expansion-2026-11-16").glob("p*.json"))
 
 
 def _retired_ids():
-    """Retiros aprobados con entrada en el registro (p. ej. torchtune, 2026-12-05)."""
-    return {r["id"] for r in json.loads((ROOT / "data/retired.json").read_text(encoding="utf8"))["repos"]}
+    """Retiros aprobados con entrada en el registro (p. ej. torchtune, 2026-12-05), por id."""
+    return {r["id"]: r for r in json.loads((ROOT / "data/retired.json").read_text(encoding="utf8"))["repos"]}
 
 
 def _load():
@@ -29,6 +29,7 @@ def test_every_batch_entry_is_catalogued_with_four_sections_and_sources():
             assert rid not in seen, rid
             seen.add(rid)
             if rid in retired_ids:
+                assert retired_ids[rid]["gh"].lower() == s["gh"].lower(), rid
                 assert rid not in repos and rid not in detail, rid
                 continue
             repo, d = repos[rid], detail[rid]

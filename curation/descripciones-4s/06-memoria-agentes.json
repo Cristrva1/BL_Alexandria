@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación oficial enlazada; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "claude-mem": {
-   "que_es": "Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.",
+   "que_es": "Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.",
    "que_hace": "Ejecuta un segundo agente junto al tuyo que toma notas mientras trabajas; la siguiente sesión empieza con un índice breve de lo importante y carga los detalles solo cuando hacen falta. Registra sesiones de Claude Code, Codex, Cursor, OpenCode y otros 11 agentes; Copilot CLI, Goose, Roo Code, Warp y Zed solo pueden consultar la memoria. Incluye herramientas de búsqueda MCP, un visor web con observaciones citables por ID, cola de revisión y avisos opcionales a Telegram, Discord o Slack.",
    "como_lo_hace": "Se instala con `npx claude-mem install`, que detecta los agentes, registra los hooks o plugins, configura el proveedor de IA y arranca un servicio «worker» local con API y visor web. `npm install -g claude-mem` solo instala el SDK y no registra hooks. Algunos entornos (Pi, DeepSeek Harness) usan el runtime del worker y otros, sin hooks, se observan leyendo los archivos de registro del chat.",
    "combina_con": [
@@ -45,7 +45,7 @@
    }
   },
   "mem0": {
-   "que_es": "Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. Muy activa; en abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco abierto.",
+   "que_es": "Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. En abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco abierto.",
    "que_hace": "Recuerda preferencias y contexto a nivel de usuario, sesión y agente para personalizar respuestas. El algoritmo nuevo extrae en una sola pasada y solo añade (no sobrescribe), trata los hechos confirmados por el agente como de primera clase, enlaza entidades y combina recuperación semántica, BM25 y por entidades con razonamiento temporal. Sus cifras publicadas (92,5 en LoCoMo, 94,4 en LongMemEval) corresponden a la plataforma gestionada, que incluye componentes propietarios.",
    "como_lo_hace": "Se usa como biblioteca (`pip install mem0ai` o `npm install mem0ai`), como servidor autoalojado (`cd server && docker compose up -d`, en el puerto 3000, con autenticación activada por defecto) o en la nube. Tiene CLI (`@mem0/cli` o `mem0-cli`) y SDK multiplataforma; admite varios LLM y bases vectoriales, entre ellos Ollama y Qdrant según su documentación.",
    "combina_con": [
@@ -100,8 +100,8 @@
    }
   },
   "mempalace": {
-   "que_es": "Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.",
-   "que_hace": "Guarda el historial de conversaciones de forma literal (sin resumir ni parafrasear) y lo recupera con búsqueda semántica, organizado en «alas» (personas y proyectos), «salas» (temas) y «cajones» (contenido original) para acotar las búsquedas. Según su README alcanza 96,6 % R@5 en LongMemEval sin llamadas a API [DATO NO VERIFICADO: benchmark propio]. Puede funcionar como memoria privada local, como «cerebro compartido» o como cliente de un hub existente.",
+   "que_es": "Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.",
+   "que_hace": "Guarda el historial de conversaciones de forma literal (sin resumir ni parafrasear) y lo recupera con búsqueda semántica, organizado en «alas» (personas y proyectos), «salas» (temas) y «cajones» (contenido original) para acotar las búsquedas. Según su README, alcanza 96,6 % R@5 en LongMemEval sin llamadas a API; es una medición del propio proyecto. Puede funcionar como memoria privada local, como «cerebro compartido» o como cliente de un hub existente.",
    "como_lo_hace": "Paquete Python (`pip install mempalace`) con CLI y servidor MCP, y una imagen de contenedor. El backend de recuperación es intercambiable y por defecto usa ChromaDB. Publica tres skills (`npx skills add MemPalace/mempalace`) para instalación guiada, recuerdo antes de responder y delegación; la skill de instalación configura el MCP pero no lo instala por sí sola. Nada sale de tu máquina salvo que lo actives.",
    "combina_con": [
     {
@@ -259,7 +259,7 @@
    }
   },
   "agentmemory": {
-   "que_es": "Memoria persistente de código abierto (Apache 2.0) para sesiones de programación y agentes, de rohitg00, que se presenta como implementación del patrón «LLM Wiki» de Karpathy con puntuación de confianza, ciclo de vida, grafos y búsqueda híbrida. Muy activo (v0.9.33).",
+   "que_es": "Memoria persistente de código abierto (Apache 2.0) para sesiones de programación y agentes, de rohitg00, que se presenta como implementación del patrón «LLM Wiki» de Karpathy con puntuación de confianza, ciclo de vida, grafos y búsqueda híbrida.",
    "que_hace": "Captura las sesiones de Claude Code, GitHub Copilot CLI, Cursor, Gemini CLI, Codex CLI, Hermes, OpenClaw, pi, OpenCode, DeepSeek Harness y cualquier cliente MCP, hace buscables decisiones y arreglos y permite a otro agente retomar historial, lecciones y traspasos. Elimina secretos al capturar, permite reproducir sin conexión y ofrece un visor en vivo para explorar, editar, exportar y olvidar memorias.",
    "como_lo_hace": "Requiere Node.js 20+; se ejecuta con `npx -y @agentmemory/agentmemory@latest`. Sin clave usa búsqueda por palabras clave (BM25) y coincidencias estructurales del grafo; con embeddings locales o remotos añade búsqueda semántica. La API queda en `localhost:3111` y el visor en `localhost:3113`, ambos solo en loopback por defecto; la configuración vive en `~/.agentmemory/.env`.",
    "combina_con": [
@@ -334,7 +334,7 @@
    }
   },
   "engram": {
-   "que_es": "Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Muy activa (v3.7.2) y parte del ecosistema Gentle-AI.",
+   "que_es": "Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.",
    "que_hace": "Da a tu agente una memoria única entre sesiones, local o en la nube, independiente del agente. Tiene 14 destinos de configuración (Claude Code, Pi, OpenCode, Gemini CLI, Codex, Antigravity, Windsurf, Qwen Code, Kiro, Cursor, VS Code Copilot, Kilo Code, Kimi Code, CommandCode) además de cualquier agente compatible con MCP. Permite compartir memoria por Git Sync y replicarla opcionalmente con Engram Cloud.",
    "como_lo_hace": "Un único binario en Go sin dependencias, con SQLite y búsqueda de texto completo FTS5, expuesto mediante CLI, API HTTP, MCP (stdio) y una TUI interactiva. Los datos se guardan en `~/.engram` (configurable con `ENGRAM_DATA_DIR`); la base SQLite local es la fuente de verdad y Git Sync exporta fragmentos comprimidos para otras máquinas.",
    "combina_con": [

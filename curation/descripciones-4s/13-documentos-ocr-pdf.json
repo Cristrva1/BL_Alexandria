@@ -39,7 +39,7 @@
    }
   },
   "mineru": {
-   "que_es": "Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales; muy activa (serie 4.2).",
+   "que_es": "Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales.",
    "que_hace": "Analiza PDF, imágenes escaneadas, Word, PowerPoint y Excel con reconocimiento de fórmulas en línea, diseño complejo y fusión de tablas entre páginas, y aprovecha la estructura de PDF etiquetados. Un mismo modelo de documento se renderiza a nueve destinos (Markdown, HTML, LaTeX, DOCX, EPUB, PDF y otros). Incluye WebUI con navegación entre original y resultado, API de tareas asíncronas `/v1/tasks`, router multiservicio y una skill para agentes.",
    "como_lo_hace": "Paquete Python (recomendado en entorno uv con Python 3.12: `uv pip install -U \"mineru>=4.0,<5\"`) con SDK, API V1, conversión por lotes, router y WebUI Gradio. Funciona en CPU en Windows, Linux y macOS y acelera en GPU Intel, AMD, NVIDIA (ONNX) y Apple Silicon; los modelos pequeños usan ONNX o Torch y el VLM puede servirse con llama.cpp, vLLM o LMDeploy. En Windows con NVIDIA y `mineru[full]` hay que instalar aparte un torch con GPU.",
    "combina_con": [
@@ -127,7 +127,7 @@
   },
   "marker": {
    "que_es": "Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML. El código es Apache 2.0, pero los pesos de los modelos usan una licencia OpenRAIL-M modificada (gratuita para investigación, uso personal y empresas pequeñas, con condiciones para el resto); activo (v2.2.0) y con API gestionada de pago.",
-   "que_hace": "Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según su propio benchmark supera a MinerU y docling en precisión y velocidad [DATO NO VERIFICADO: benchmark del propio proyecto].",
+   "que_hace": "Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según el benchmark publicado por el propio proyecto, supera a MinerU y docling en precisión y velocidad.",
    "como_lo_hace": "Biblioteca Python 3.10+ con PyTorch (`pip install marker-pdf`, `[full]` para formatos no PDF) que funciona en GPU, CPU o MPS. El modo `balanced` enruta páginas sencillas a extracción de texto con un modelo de diseño ONNX y las complejas al VLM Surya 2.5 (0,69B); el modo `vllm` aplica OCR por VLM a todas las páginas. Surya lanza su servidor automáticamente y necesita vLLM (GPU NVIDIA) o llama.cpp (CPU / Apple Silicon).",
    "combina_con": [
     {
@@ -167,7 +167,7 @@
    }
   },
   "pdf-inspector": {
-   "que_es": "Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.",
+   "que_es": "Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.",
    "que_hace": "Detecta en 10–50 ms si un PDF es de texto, escaneado, de imagen o mixto, con puntuación de confianza y decisión de OCR por página, y convierte los PDF de texto a Markdown limpio en local en menos de 200 ms (encabezados, listas, código, tablas, negritas, varias columnas, texto RTL). Según Firecrawl evita servicios de OCR caros en cerca del 54 % de los PDF. Marca codificaciones de fuente rotas para recurrir a OCR y puede ejecutar OCR selectivo con PP-OCRv6 Small solo en las páginas que lo necesitan.",
    "como_lo_hace": "Analiza el documento una sola vez y comparte el resultado entre detección y extracción; usa los flujos de contenido del PDF, coordenadas y fuentes, detección de tablas por rectángulos y por alineación, y decodificación CID/ToUnicode. Se instala con `pip install pdf-inspector`, `npm install @firecrawl/pdf-inspector` o como crate de Rust.",
    "combina_con": [
@@ -206,9 +206,9 @@
    }
   },
   "unstructured": {
-   "que_es": "Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. Muy activa (0.27.x); la empresa ofrece modelos de mayor calidad en su API de pago Transform v2, y según su propia tabla la versión abierta queda claramente por debajo en tablas [DATO NO VERIFICADO: benchmark de la empresa].",
+   "que_es": "Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. La empresa ofrece modelos de mayor calidad en su API de pago y, según su propia tabla, la versión abierta queda por debajo en tablas.",
    "que_hace": "Particiona PDF, HTML, Word y muchos otros formatos en elementos tipados (títulos, párrafos, tablas, listas) listos para limpiar, trocear y cargar en canalizaciones de RAG o análisis. Se usa como etapa de preprocesado antes de generar embeddings.",
-   "como_lo_hace": "Biblioteca Python instalable desde PyPI (con extras por formato) o en contenedor Docker multiplataforma (imagen basada en wolfi-base). Para imágenes necesita Tesseract y para PDF Tesseract y Poppler; otros formatos requieren dependencias del sistema como LibreOffice [DATO NO VERIFICADO: lista completa].",
+   "como_lo_hace": "Biblioteca Python instalable desde PyPI (con extras por formato) o en contenedor Docker multiplataforma (imagen basada en wolfi-base). Para imágenes necesita Tesseract y para PDF Tesseract y Poppler; otros formatos requieren dependencias del sistema como LibreOffice.",
    "combina_con": [
     {
      "id": "tesseract",
@@ -243,7 +243,7 @@
   "paddleocr": {
    "que_es": "Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).",
    "que_hace": "Convierte PDF e imágenes en JSON o Markdown listos para LLM: el VLM PaddleOCR-VL-1.6 (0,9B) para análisis de documentos, PP-StructureV3 para conversión con estructura más fina, y PP-OCRv6 para reconocimiento de texto en escenas en muchos idiomas. Según el README lo usan proyectos como Dify y RAGFlow.",
-   "como_lo_hace": "Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM [DATO NO VERIFICADO: requisitos de hardware por modelo].",
+   "como_lo_hace": "Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM.",
    "combina_con": [
     {
      "id": "pdf-inspector",
@@ -376,9 +376,9 @@
    }
   },
   "unlimited-ocr": {
-   "que_es": "Proyecto de investigación de Baidu (MIT) sobre análisis de documentos ultralargos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay releases en GitHub.",
+   "que_es": "Proyecto de investigación de Baidu (MIT) sobre análisis de documentos muy largos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay releases en GitHub.",
    "que_hace": "Busca analizar documentos de longitud «ilimitada» (lo que llaman OCR-3.0) con una técnica de atención de ventana deslizante (SR-SWA), en lugar de procesar página a página. El modelo está disponible en Hugging Face, ModelScope y Baidu Cloud, y admite entrenamiento con ms-swift.",
-   "como_lo_hace": "Se ejecuta con Transformers para pruebas rápidas (probado con Python 3.10, torch 2.13 y transformers 4.52.1 en una NVIDIA A800 de 80 GB) o con SGLang, recomendado para servir; también admite inferencia con vLLM. Requiere GPU con mucha memoria [DATO NO VERIFICADO: mínimo de VRAM].",
+   "como_lo_hace": "Se ejecuta con Transformers para pruebas rápidas (probado con Python 3.10, torch 2.13 y transformers 4.52.1 en una NVIDIA A800 de 80 GB) o con SGLang, recomendado para servir; también admite inferencia con vLLM. Requiere una GPU con mucha memoria.",
    "combina_con": [
     {
      "id": "sglang",
@@ -445,8 +445,8 @@
    }
   },
   "stirling-pdf": {
-   "que_es": "Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.",
-   "que_hace": "Ofrece más de 50 herramientas para editar, unir, dividir, firmar, censurar, convertir, aplicar OCR y comprimir PDF, con canalizaciones sin código en la interfaz y API REST para casi todas. Funciona como app de escritorio, en el navegador o autoalojado con API privada; interfaz en más de 40 idiomas, y SSO y auditoría en la oferta Enterprise.",
+   "que_es": "Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.",
+   "que_hace": "Según su documentación, ofrece más de 50 herramientas para editar, unir, dividir, firmar, censurar, convertir, aplicar OCR y comprimir PDF, con canalizaciones sin código en la interfaz y API REST para casi todas. Funciona como app de escritorio, en el navegador o autoalojado con API privada; interfaz en más de 40 idiomas, y SSO y auditoría en la oferta Enterprise.",
    "como_lo_hace": "Servidor Java (imagen basada en Eclipse Temurin) con frontend TypeScript, que incluye en su imagen herramientas como OCRmyPDF, Tesseract, LibreOffice (vía unoserver), QPDF, Ghostscript, Calibre e ImageMagick. Arranque rápido con `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`; también desktop y Kubernetes.",
    "combina_con": [
     {
@@ -487,7 +487,7 @@
    }
   },
   "pdfmathtranslate": {
-   "que_es": "Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Muy activa (v1.9.11) y con servicio público gratuito en línea.",
+   "que_es": "Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Tiene servicio público gratuito en línea.",
    "que_hace": "Traduce PDF manteniendo fórmulas, gráficos, índice y anotaciones, y genera un PDF traducido y otro bilingüe. Admite varios idiomas y servicios de traducción (entre ellos Google, DeepL, OpenAI y MiniMax). En 2026 añadió un modo `--ultrafast` para PDF de texto, OCR experimental y un núcleo de traducción v2.0 en modo `--mode precise`.",
    "como_lo_hace": "Aplicación Python que se instala con `uv tool install --python 3.12 pdf2zh` y se usa por CLI (`pdf2zh documento.pdf`), interfaz interactiva en el puerto 7860 (`pdf2zh -i`) o Docker (`byaidu/pdf2zh`). El modo rápido usa pdf-inspector y se salta el análisis de diseño ONNX y el OCR.",
    "combina_con": [
@@ -523,7 +523,7 @@
   },
   "pdfcraft": {
    "que_es": "Suite de herramientas PDF en el navegador de PDFCraftTool, AGPL-3.0, activa con versiones por fecha. Tiene un proyecto hermano de escritorio, LibrePDF (Apache 2.0).",
-   "que_hace": "Ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.",
+   "que_hace": "Según el proyecto, ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.",
    "como_lo_hace": "Aplicación Next.js con Tailwind CSS que procesa los archivos en el cliente con WebAssembly y bibliotecas como pdf-lib. Se despliega como sitio estático o con la imagen Docker `ghcr.io/pdfcrafttool/pdfcraft` (por ejemplo en el puerto 8080) o Docker Compose.",
    "combina_con": [
     {
@@ -557,9 +557,9 @@
    }
   },
   "pdfding": {
-   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo con la v1.15.0 del 1 de noviembre de 2026; el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
+   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo (v1.15.1, publicada el 1 de diciembre de 2026); el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
    "que_hace": "Permite leer PDF en el navegador desde varios dispositivos y recuerda la posición para continuar donde se dejó. Organiza la colección con espacios de trabajo, colecciones, etiquetas multinivel, favoritos, archivo y acciones masivas, y muestra barras de progreso de lectura. Permite editar PDF añadiendo texto, resaltados, dibujos y firmas reutilizables, y gestionar o exportar resaltados y comentarios en secciones propias. Comparte colecciones o PDF con público externo mediante enlace o código QR con control de acceso opcional. Incluye modo oscuro, modo de color invertido, SSO por OIDC y 2FA (TOTP y WebAuthn). No incluye OCR ni funciones de IA.",
-   "como_lo_hace": "Aplicación web en Python con Django (según su pyproject.toml en Codeberg, Python ≥3.12), distribuida como imagen Docker `mrmn/pdfding` para amd64 y arm64. La guía oficial la arranca con `docker run` en el puerto 8000, con volúmenes para la base de datos SQLite y los archivos, y variables como `HOST_NAME` y `SECRET_KEY`. También documenta Docker Compose, Podman y Helm, y existe hosting gestionado en PikaPods (~2,70 USD/mes). Las opciones de configuración (incluida la base de datos alternativa) están en docs.pdfding.com/configuration [DATO NO VERIFICADO: soporte de PostgreSQL no confirmado en las páginas revisadas]. Las instrucciones antiguas que apuntan a GitHub ya no reciben cambios.",
+   "como_lo_hace": "Aplicación web en Python con Django (según su pyproject.toml en Codeberg, Python ≥3.12), distribuida como imagen Docker `mrmn/pdfding` para amd64 y arm64. La guía oficial la arranca con `docker run` en el puerto 8000, con volúmenes para la base de datos SQLite y los archivos, y variables como `HOST_NAME` y `SECRET_KEY`. También documenta Docker Compose, Podman y Helm, y existe hosting gestionado en PikaPods. Las opciones de configuración están en docs.pdfding.com/configuration. Las instrucciones antiguas que apuntan a GitHub ya no reciben cambios.",
    "combina_con": [
     {
      "id": "ocrmypdf",
@@ -679,7 +679,7 @@
    }
   },
   "paperless-ngx": {
-   "que_es": "Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Muy activo (v3.4.2), con demo pública.",
+   "que_es": "Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Tiene demo pública.",
    "que_hace": "Convierte documentos físicos en un archivo en línea buscable: aplica OCR, extrae texto, clasifica con etiquetas, corresponsales y tipos de documento, y permite buscar y gestionar todo desde una interfaz web. La lista completa de funciones está en su documentación.",
    "como_lo_hace": "Aplicación Django con Celery y Redis/Valkey; el OCR se hace con OCRmyPDF (dependencia del proyecto). Se despliega con Docker Compose mediante un script de instalación o los archivos de `docker/compose`, con variantes para PostgreSQL, MariaDB o SQLite, y opcionalmente Tika y Gotenberg para procesar documentos de Office y correos.",
    "combina_con": [

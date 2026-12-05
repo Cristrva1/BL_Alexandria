@@ -128,7 +128,7 @@
     "cat": 11,
     "repos": [
      "comfyui",
-     "flux",
+     "flux2",
      "rembg"
     ]
    },
@@ -8763,7 +8763,7 @@
    "gh": "public-apis/public-apis",
    "lib": false,
    "pick": false,
-   "one": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+   "one": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
    "alt": [],
    "doc": "human/fichas/public-apis.md",
    "github_id": 54346799,
@@ -12691,7 +12691,7 @@
    "gh": "saadeghi/daisyui",
    "lib": false,
    "pick": true,
-   "one": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
+   "one": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
    "alt": [
     "ui"
    ],
@@ -13144,7 +13144,7 @@
    "role": "app",
    "exec": "local",
    "setup": "easy",
-   "mcp": false,
+   "mcp": true,
    "prov": [
     "anthropic"
    ],
@@ -35747,7 +35747,7 @@
    "gh": "maurosoria/dirsearch",
    "lib": false,
    "pick": false,
-   "one": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+   "one": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
    "alt": [
     "gobuster",
     "feroxbuster"

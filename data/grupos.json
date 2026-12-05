@@ -718,7 +718,7 @@
      "posicion": 3,
      "puntuacion": 70.2,
      "papel": "alternativa",
-     "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada.",
+     "cuando": "Si quieres componentes React que sigan Material Design de Google.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1168,7 +1168,7 @@
      "posicion": 1,
      "puntuacion": 78.6,
      "papel": "recomendado",
-     "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia.",
+     "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1715,7 +1715,7 @@
      "posicion": 1,
      "puntuacion": 73.2,
      "papel": "recomendado",
-     "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador.",
+     "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita.",
      "cuando_origen": "curado",
      "caso_unico": false
     },

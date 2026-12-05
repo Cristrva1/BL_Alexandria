@@ -4183,11 +4183,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Revisión previa al lanzamiento con subagentes",
+        "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+      },
+      "reference": {
         "title": "Claude Code: subagentes en paralelo y con herramientas limitadas",
-        "url": "https://code.claude.com/docs/en/sub-agents"
+        "url": "https://code.claude.com/docs/en/sub-agents",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15",
+      "checked_at": "2026-12-05",
       "featured": true
     },
     {
@@ -4210,11 +4215,16 @@
         "Antigravity"
       ],
       "inspired_by": {
+        "title": "Auditoría de lentitud de un sitio",
+        "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+      },
+      "reference": {
         "title": "Lighthouse: variabilidad y mediana de varias ejecuciones",
-        "url": "https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md"
+        "url": "https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "limpiar-disco-dev",
@@ -4260,11 +4270,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Llamadas colgadas y cobros dobles",
+        "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+      },
+      "reference": {
         "title": "Amazon Builders' Library: tiempos límite, reintentos y espera con jitter",
-        "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter"
+        "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "reglas-de-gusto",
@@ -4313,11 +4328,16 @@
         "Gemini"
       ],
       "inspired_by": {
+        "title": "Prompts prácticos para Codex",
+        "url": "https://x.com/LDT0545/status/2118441074683445641"
+      },
+      "reference": {
         "title": "Claude Code: pedir que te entreviste antes de escribir la especificación",
-        "url": "https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first"
+        "url": "https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "accesibilidad-wcag",
@@ -4338,11 +4358,16 @@
         "Antigravity"
       ],
       "inspired_by": {
+        "title": "Prompts concretos de UI/UX",
+        "url": "https://x.com/AIExplorerTim/status/2121031543229677574"
+      },
+      "reference": {
         "title": "W3C: WCAG 2.2, Recomendación del 12 de diciembre de 2024",
-        "url": "https://www.w3.org/TR/WCAG22/"
+        "url": "https://www.w3.org/TR/WCAG22/",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "planificar-caro-ejecutar-barato",
@@ -4363,11 +4388,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Planificar caro y ejecutar barato",
+        "url": "https://x.com/Voxyz_ai/status/2120260216046727370"
+      },
+      "reference": {
         "title": "Claude Code: opusplan y modelo de cada subagente",
-        "url": "https://code.claude.com/docs/en/model-config"
+        "url": "https://code.claude.com/docs/en/model-config",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15",
+      "checked_at": "2026-12-05",
       "featured": true
     },
     {
@@ -4392,11 +4422,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Red team del plan antes de empezar",
+        "url": "https://x.com/Voxyz_ai/status/2120260216046727370"
+      },
+      "reference": {
         "title": "Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)",
-        "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+        "url": "https://hbr.org/2007/09/performing-a-project-premortem",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "auditar-instrucciones",
@@ -4417,11 +4452,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Instrucciones obsoletas y frase de precedencia",
+        "url": "https://x.com/LimestoneHQ/status/2119808229236699466"
+      },
+      "reference": {
         "title": "Claude Code: CLAUDE.md y AGENTS.md son contexto; los hooks imponen reglas",
-        "url": "https://code.claude.com/docs/en/memory"
+        "url": "https://code.claude.com/docs/en/memory",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "memoria-compartida-agentes",
@@ -4441,11 +4481,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Memoria compartida entre Claude Code y Codex",
+        "url": "https://x.com/Voxyz_ai/status/2118448272742486490"
+      },
+      "reference": {
         "title": "Claude Code: memoria, AGENTS.md e importaciones",
-        "url": "https://code.claude.com/docs/en/memory"
+        "url": "https://code.claude.com/docs/en/memory",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "repo-central",
@@ -4493,6 +4538,10 @@
         "Codex",
         "ChatGPT"
       ],
+      "inspired_by": {
+        "title": "Diagnóstico de una computadora lenta",
+        "url": "https://x.com/0xKento_/status/2120596502540382661"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4515,6 +4564,10 @@
         "Claude Code",
         "Codex"
       ],
+      "inspired_by": {
+        "title": "Diagnóstico del WiFi con un asistente",
+        "url": "https://x.com/HeyAirahAi/status/2119046142189269333"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4537,6 +4590,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Prompts para aprender en profundidad",
+        "url": "https://www.instagram.com/p/DeSdMhBicI8/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15",
       "featured": true
@@ -4559,6 +4616,10 @@
         "Claude Code",
         "Codex"
       ],
+      "inspired_by": {
+        "title": "Simular a los primeros usuarios con subagentes",
+        "url": "https://www.instagram.com/reel/DeuoJOdOdU7/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4582,6 +4643,10 @@
         "Antigravity",
         "Claude"
       ],
+      "inspired_by": {
+        "title": "Prompts concretos de UI/UX",
+        "url": "https://x.com/AIExplorerTim/status/2121031543229677574"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4605,11 +4670,16 @@
         "Antigravity"
       ],
       "inspired_by": {
+        "title": "Formulario orientado a la tasa de finalización",
+        "url": "https://x.com/AIExplorerTim/status/2121031543229677574"
+      },
+      "reference": {
         "title": "web.dev: buenas prácticas para formularios",
-        "url": "https://web.dev/articles/sign-in-form-best-practices"
+        "url": "https://web.dev/articles/sign-in-form-best-practices",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "mapa-de-la-app",
@@ -4704,11 +4774,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Sistema automatizado de motion design",
+        "url": "https://x.com/e1genqq/status/2118440874883391727"
+      },
+      "reference": {
         "title": "Remotion: animar solo a partir de useCurrentFrame()",
-        "url": "https://www.remotion.dev/docs/flickering"
+        "url": "https://www.remotion.dev/docs/flickering",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "brief-creativo-preguntas",
@@ -4729,6 +4804,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Agente creativo con preguntas aclaratorias",
+        "url": "https://www.instagram.com/reel/DfLoqUWOuvy/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4752,6 +4831,10 @@
         "Gemini",
         "Claude Code"
       ],
+      "inspired_by": {
+        "title": "Matriz para analizar videos virales",
+        "url": "https://www.instagram.com/reel/Deo5tVWxA3X/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4774,6 +4857,10 @@
         "Gemini",
         "Claude"
       ],
+      "inspired_by": {
+        "title": "Comandos para diseños de producto",
+        "url": "https://www.instagram.com/reel/De45-O4Nelr/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4796,11 +4883,16 @@
         "Codex"
       ],
       "inspired_by": {
+        "title": "Planos 2D a recorridos 3D",
+        "url": "https://x.com/VisualconAI/status/2121591290790052030"
+      },
+      "reference": {
         "title": "Anthropic: flujo evaluador-optimizador",
-        "url": "https://www.anthropic.com/research/building-effective-agents"
+        "url": "https://www.anthropic.com/research/building-effective-agents",
+        "checked_at": "2026-12-05"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-05"
     },
     {
       "id": "estudiar-trading-sin-riesgo",
@@ -4868,6 +4960,10 @@
         "Codex",
         "Claude"
       ],
+      "inspired_by": {
+        "title": "Segundo cerebro compilado con un agente",
+        "url": "https://x.com/rvaniaaaa/status/2119056971298980112"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4890,6 +4986,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Prompts prácticos con herramientas de un asistente",
+        "url": "https://x.com/free_ai_guides/status/2118991880914645303"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -4912,6 +5012,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Prompts prácticos con herramientas de un asistente",
+        "url": "https://x.com/free_ai_guides/status/2118991880914645303"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-11-15"
     },
@@ -5135,8 +5239,13 @@
       ],
       "authorship": "Plantilla original de Alexandría",
       "inspired_by": {
+        "title": "Publicación en X sobre reducir el consumo de un bot",
+        "url": "https://x.com/vartekxx/status/2119888915557671408"
+      },
+      "reference": {
         "title": "FAQ de Grok Bot: uso medido por pasos y tokens",
-        "url": "https://docs.grok.com/grok-bot/faq"
+        "url": "https://docs.grok.com/grok-bot/faq",
+        "checked_at": "2026-12-05"
       },
       "checked_at": "2026-12-05"
     },
@@ -5208,6 +5317,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Carrusel con diez prompts de investigación profunda",
+        "url": "https://www.instagram.com/p/DgQpB_0GFkP/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-12-05"
     },
@@ -5229,6 +5342,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Carrusel con diez prompts de investigación profunda",
+        "url": "https://www.instagram.com/p/DgQpB_0GFkP/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-12-05"
     },
@@ -5252,6 +5369,10 @@
         "ChatGPT",
         "Gemini"
       ],
+      "inspired_by": {
+        "title": "Carrusel con prompts de Claude para Instagram",
+        "url": "https://www.instagram.com/p/DgL-PErs2Px/"
+      },
       "authorship": "Plantilla original de Alexandría",
       "checked_at": "2026-12-05"
     },
@@ -5275,8 +5396,13 @@
       ],
       "authorship": "Plantilla original de Alexandría",
       "inspired_by": {
+        "title": "Reel sobre SEO con preguntas largas y Claude",
+        "url": "https://www.instagram.com/reel/DgewYKvCTvY/"
+      },
+      "reference": {
         "title": "Ayuda de Search Console: filtros Custom (regex) con sintaxis RE2",
-        "url": "https://support.google.com/webmasters/answer/17011165?hl=en"
+        "url": "https://support.google.com/webmasters/answer/17011165?hl=en",
+        "checked_at": "2026-12-05"
       },
       "checked_at": "2026-12-05"
     }

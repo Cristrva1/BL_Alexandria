@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub) y de la documentación oficial enlazada; estado del repositorio (archivado, licencia, último push, última release) consultado con la API de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "lm-eval-harness": {
-   "que_es": "Framework de evaluación de código abierto (MIT) de EleutherAI. Estándar de facto: es el motor del Open LLM Leaderboard de Hugging Face y lo usan muchos laboratorios. Activo.",
+   "que_es": "Framework de evaluación de código abierto (MIT) de EleutherAI. Es el motor del Open LLM Leaderboard de Hugging Face.",
    "que_hace": "Evalúa modelos de lenguaje en más de 60 benchmarks académicos con cientos de subtareas, en modos few-shot y generativos, con plantillas de prompt configurables, eliminación de trazas de razonamiento, modelos dirigidos (steering) y salida reproducible.",
    "como_lo_hace": "Se instala con pip; desde finales de 2025 los backends son extras (`lm_eval[hf]`, `lm_eval[vllm]`…). Las tareas se definen en YAML y Jinja; los modelos locales necesitan GPU según su tamaño.",
    "combina_con": [
@@ -22,12 +22,6 @@
      "id": "transformers",
      "motivo": "El backend hf carga modelos de Hugging Face Transformers.",
      "orden_instalacion": "Instala `lm_eval[hf]`; después indica el modelo con `--model_args pretrained=...`."
-    },
-    {
-     "id": "torchtune",
-     "motivo": "Combinación recíproca: torchtune lo enlaza como «torchtune incluye una receta para evaluar modelos con LM Evaluation Harness de EleutherAI».",
-     "orden_instalacion": "Orden indicado desde torchtune: Instala lm-eval; después ejecuta la receta eleuther_eval.",
-     "reciproca_de": "torchtune"
     },
     {
      "id": "gemma",
@@ -51,7 +45,7 @@
    }
   },
   "scikit-learn": {
-   "que_es": "Biblioteca de código abierto (BSD-3-Clause) desarrollada por una comunidad internacional desde 2007, con apoyo de Inria y patrocinadores. Imprescindible y muy madura.",
+   "que_es": "Biblioteca de código abierto (BSD-3-Clause) desarrollada por una comunidad internacional desde 2007, con apoyo de Inria y patrocinadores.",
    "que_hace": "Ofrece algoritmos de aprendizaje supervisado y no supervisado, preprocesado, ingeniería de características, selección y evaluación de modelos, pipelines y utilidades de datos, con documentación y ejemplos extensos.",
    "como_lo_hace": "Se instala con pip o conda; requiere Python reciente, NumPy y SciPy. La API de estimadores se integra con pandas y con herramientas de seguimiento de experimentos.",
    "combina_con": [
@@ -94,7 +88,7 @@
    }
   },
   "axolotl": {
-   "que_es": "Framework de código abierto (Apache-2.0) de Axolotl AI. Muy activo y usado por la comunidad de ajuste fino.",
+   "que_es": "Framework de código abierto (Apache-2.0) de Axolotl AI.",
    "que_hace": "Entrena y ajusta LLM y modelos multimodales con ajuste completo, LoRA, QLoRA, cuantización, DPO, GRPO y otros métodos de RL, preparación de datos, optimizaciones de atención y entrenamiento distribuido o en la nube.",
    "como_lo_hace": "Se instala con uv o pip (o imágenes Docker) en Linux con GPU NVIDIA o AMD. Usa PyTorch, Transformers, PEFT, DeepSpeed y FSDP; los requisitos de VRAM dependen del modelo.",
    "combina_con": [
@@ -119,7 +113,7 @@
      "orden_instalacion": "Instala vLLM; después arranca `axolotl vllm-serve` antes del entrenamiento."
     }
    ],
-   "notas": "Alternativas (elige una): llama-factory, unsloth, torchtune.",
+   "notas": "Alternativas (elige una): llama-factory, unsloth.",
    "fuentes": [
     "https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md",
     "https://docs.axolotl.ai/docs/rlhf.html"
@@ -178,7 +172,7 @@
   },
   "helicone": {
    "que_es": "Plataforma de código abierto (Apache-2.0) de Helicone (Y Combinator W23), con nube de pago. Activa.",
-   "que_hace": "Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela con más de 100 modelos, enrutamiento y fallbacks.",
+   "que_hace": "Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela que, según su README, da acceso a más de 100 modelos, con enrutamiento y fallbacks.",
    "como_lo_hace": "Se integra cambiando la URL base del cliente o mediante SDK; se autoaloja con Docker Compose (o Helm). Escrito en TypeScript.",
    "combina_con": [
     {
@@ -532,7 +526,7 @@
    }
   },
   "verl": {
-   "que_es": "Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow. Muy activo.",
+   "que_es": "Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow.",
    "que_hace": "Permite construir flujos de post-entrenamiento por refuerzo (PPO, GRPO y variantes) con pocas líneas, mapeo flexible de modelos a GPU, integración con infraestructura existente y entrenamiento de modelos grandes, multimodales y agentes con herramientas.",
    "como_lo_hace": "Paquete Python sobre PyTorch y Ray; usa FSDP o Megatron-LM para entrenar y vLLM, SGLang o Hugging Face para generar. Requiere varias GPU para modelos medianos.",
    "combina_con": [
@@ -642,43 +636,6 @@
     "primary_language": "Python",
     "checked_at": "2026-11-16",
     "latest_release": "v1.15.0 (2026-09-09)"
-   }
-  },
-  "torchtune": {
-   "que_es": "Biblioteca de código abierto (BSD-3-Clause) de Meta/PyTorch. Su README avisa de que ya no se mantiene activamente: el desarrollo terminó en 2025. Sigue siendo una referencia útil de recetas en PyTorch puro.",
-   "que_hace": "Ofrece recetas de ajuste completo, LoRA, QLoRA, DPO, PPO, destilación y cuantización para modelos como Llama, Qwen y Gemma, con configuraciones YAML, checkpoints compatibles con Hugging Face y evaluación con EleutherAI Eval.",
-   "como_lo_hace": "Se instala con pip junto a torch, torchvision y torchao; la CLI `tune` descarga modelos y ejecuta recetas en una o varias GPU.",
-   "combina_con": [
-    {
-     "id": "pytorch",
-     "motivo": "torchtune está construida sobre PyTorch nativo.",
-     "orden_instalacion": "Instala PyTorch, torchvision y torchao; después torchtune."
-    },
-    {
-     "id": "lm-eval-harness",
-     "motivo": "torchtune incluye una receta para evaluar modelos con LM Evaluation Harness de EleutherAI.",
-     "orden_instalacion": "Instala lm-eval; después ejecuta la receta eleuther_eval."
-    },
-    {
-     "id": "transformers",
-     "motivo": "Los checkpoints se pueden cargar y guardar en formato Hugging Face para usarlos con Transformers.",
-     "orden_instalacion": "Usa el checkpointer de Hugging Face en la configuración."
-    }
-   ],
-   "notas": "Alternativas (elige una): axolotl, llama-factory, unsloth, todas con mantenimiento activo.",
-   "fuentes": [
-    "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-    "https://pytorch.org/torchtune/main/tutorials/e2e_flow.html",
-    "https://github.com/meta-pytorch/torchtune/issues/2883"
-   ],
-   "github": {
-    "name_with_owner": "meta-pytorch/torchtune",
-    "archived": false,
-    "pushed_at": "2026-11-09",
-    "license": "BSD-3-Clause",
-    "primary_language": "Python",
-    "checked_at": "2026-11-16",
-    "latest_release": "v0.6.1 (2025-04-07)"
    }
   },
   "gemma": {

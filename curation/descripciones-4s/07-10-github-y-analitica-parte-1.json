@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "cli": {
-   "que_es": "GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT. Es madura y muy activa (~47k estrellas, v2.104.0).",
+   "que_es": "GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT.",
    "que_hace": "Lleva a la terminal pull requests, issues, releases, Actions, repos, gists y la API de GitHub (`gh api`), además de extensiones de la comunidad. Funciona con GitHub.com, Enterprise Cloud y las versiones soportadas de Enterprise Server. Es la vía habitual con la que los agentes de programación operan sobre GitHub.",
    "como_lo_hace": "Es un binario en Go para macOS, Windows y Linux, instalable con Homebrew, winget, paquetes de distribución o desde las releases. Se autentica con `gh auth login` (navegador o token). La clave PGP de los repositorios de paquetes de Linux rotó el 5 de septiembre de 2026; si fallan las actualizaciones, consulta el anuncio.",
    "combina_con": [
@@ -53,7 +53,7 @@
    }
   },
   "openai-python": {
-   "que_es": "SDK oficial de OpenAI para Python. Licencia Apache-2.0. Es madura y muy activa (~32k estrellas, v3.51.0) y se genera a partir de la especificación OpenAPI de OpenAI.",
+   "que_es": "SDK oficial de OpenAI para Python. Licencia Apache-2.0. Se genera a partir de la especificación OpenAPI de OpenAI.",
    "que_hace": "Da acceso tipado a la API REST de OpenAI (Responses, Chat Completions, embeddings, imágenes, audio, archivos, Realtime, etc.) con clientes síncronos y asíncronos. Incluye streaming, paginación automática, reintentos, timeouts y webhooks. También admite Azure OpenAI y Bedrock mediante extras.",
    "como_lo_hace": "Se instala con `pip install openai` y requiere Python 3.10+. Usa HTTPX2 por defecto y `aiohttp` opcionalmente (`openai[aiohttp]`). Se configura con `OPENAI_API_KEY` y puede apuntar a otro endpoint compatible con `base_url`.",
    "combina_con": [
@@ -103,7 +103,7 @@
    }
   },
   "umami": {
-   "que_es": "Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT. Es madura (~40k estrellas, v3.5.0).",
+   "que_es": "Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.",
    "que_hace": "Mide adquisición, comportamiento, conversión y retención sin cookies, con eventos personalizados, embudos y paneles compartibles. Se puede autoalojar o usar en Umami Cloud. Ofrece una API para consultar y enviar datos.",
    "como_lo_hace": "Es una app Next.js que requiere Node.js 20.19+ (22 LTS recomendado) y PostgreSQL 12.14+. Se instala desde el código con pnpm o con Docker Compose, que incluye la base de datos. Se añade un script de seguimiento al sitio.",
    "combina_con": [
@@ -141,7 +141,7 @@
    }
   },
   "posthog": {
-   "que_es": "PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION). Es muy activa (~41k estrellas).",
+   "que_es": "PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION).",
    "que_hace": "Reúne analítica de producto y web, grabaciones de sesión, feature flags, experimentos, encuestas, seguimiento de errores, data warehouse y analítica de LLM y MCP. Tiene un servidor MCP remoto (`mcp.posthog.com`) para consultar y actuar sobre los datos desde agentes.",
    "como_lo_hace": "Se usa en PostHog Cloud (EE. UU. o UE) o se autoaloja la versión «hobby» con un script Docker (recomendado 4 GB de RAM), sin soporte para producción. Se integra con un asistente (`npx @posthog/wizard`), el snippet web o SDK por lenguaje.",
    "combina_con": [
@@ -196,7 +196,7 @@
    }
   },
   "plausible": {
-   "que_es": "Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT. Es madura (~30k estrellas, v3.2.1).",
+   "que_es": "Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT.",
    "que_hace": "Mide visitas, fuentes, páginas, objetivos y eventos con un panel simple y un script muy ligero, cumpliendo GDPR, CCPA y PECR. Envía informes por email o Slack y ofrece API de estadísticas. La versión de pago incluye funciones premium (embudos, ingresos de ecommerce, SSO) que no están en CE.",
    "como_lo_hace": "Se usa como servicio de pago en plausible.io o se autoaloja Plausible Community Edition con Docker (Elixir/Phoenix con PostgreSQL y ClickHouse). Se integra añadiendo el script al sitio.",
    "combina_con": [
@@ -233,7 +233,7 @@
    }
   },
   "matomo": {
-   "que_es": "Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Es muy madura (~22k estrellas, 5.14.2) y el README cita más de 1,4 millones de sitios.",
+   "que_es": "Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.",
    "que_hace": "Ofrece analítica web completa con control total de los datos: visitas, objetivos, ecommerce, segmentos, informes en tiempo real y API de informes. Se amplía con un marketplace de plugins, algunos de pago. Tiene servicio en la nube de pago.",
    "como_lo_hace": "Es una aplicación PHP que requiere PHP 8.1+ y MySQL 8.0+ o MariaDB 10.6+. Se instala en un servidor web en unos cinco minutos y genera un código JavaScript para los sitios.",
    "combina_con": [
@@ -270,7 +270,7 @@
    }
   },
   "superset": {
-   "que_es": "Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0. Es muy madura (~76k estrellas, 6.1.0).",
+   "que_es": "Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0.",
    "que_hace": "Permite explorar datos sin código o con un IDE SQL, crear gráficos y paneles interactivos y compartirlos. Se conecta a casi cualquier base SQL mediante SQLAlchemy y tiene capa semántica ligera, caché y control de acceso. Ofrece API REST y un framework de extensiones.",
    "como_lo_hace": "Se prueba con Docker Compose y se despliega en producción con Kubernetes (Helm) o pip. Está escrito en Python (Flask) con frontend React y requiere una base de metadatos y un driver por cada fuente.",
    "combina_con": [
@@ -324,7 +324,7 @@
    }
   },
   "wrenai": {
-   "que_es": "WrenAI, motor de BI generativo (GenBI) de Canner. El motor (capa semántica MDL, text-to-SQL, MCP, CLI y conectores) es Apache-2.0 y las funciones de seguridad fina y la UI GenBI son comerciales (GitHub muestra NOASSERTION). Es activo (~18k estrellas, wren-v0.18.0).",
+   "que_es": "WrenAI, motor de BI generativo (GenBI) de Canner. El motor (capa semántica MDL, text-to-SQL, MCP, CLI y conectores) es Apache-2.0 y las funciones de seguridad fina y la UI GenBI son comerciales (GitHub muestra NOASSERTION).",
    "que_hace": "Da a los agentes que ya usas una capa semántica gobernada y una capa de contexto para generar SQL fiable, desplegar paneles y guardar definiciones de negocio en Git. Conecta con más de 22 fuentes (BigQuery, Snowflake, PostgreSQL, ClickHouse, DuckDB y otras) sobre Apache DataFusion.",
    "como_lo_hace": "Se instala con `pip install wrenai` (con extras por conector) y se añade como skill con `npx skills add Canner/WrenAI`. Funciona con Claude Code, Cursor, Cline, Codex, clientes MCP y LangChain.",
    "combina_con": [
@@ -365,7 +365,7 @@
    }
   },
   "grafana": {
-   "que_es": "Grafana, plataforma open source de visualización y observabilidad de Grafana Labs. Licencia AGPL-3.0-only con excepciones Apache-2.0. Es muy madura (~78k estrellas, v13.3.1).",
+   "que_es": "Grafana, plataforma open source de visualización y observabilidad de Grafana Labs. Licencia AGPL-3.0-only con excepciones Apache-2.0.",
    "que_hace": "Consulta, visualiza y alerta sobre métricas, logs y trazas estén donde estén, con paneles dinámicos y variables. Permite explorar datos ad hoc, alertas unificadas y mezclar fuentes en un mismo panel. Se amplía con plugins de fuentes de datos y paneles.",
    "como_lo_hace": "Se instala con paquetes, Docker o Helm, o se usa en Grafana Cloud. Está escrito en Go y TypeScript y usa SQLite, MySQL o PostgreSQL para su configuración.",
    "combina_con": [
@@ -401,7 +401,7 @@
    }
   },
   "metabase": {
-   "que_es": "Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION). Es muy madura (~50k estrellas, v0.65.4).",
+   "que_es": "Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION).",
    "que_hace": "Permite que cualquiera haga preguntas a los datos con un editor visual o SQL, cree paneles y alertas y los comparta o incruste. Se conecta a las bases de datos más comunes y tiene modelos y métricas reutilizables. Metabase Cloud añade soporte, copias y auditoría.",
    "como_lo_hace": "Se ejecuta como JAR (Java) o con Docker y necesita una base de aplicación (PostgreSQL recomendado en producción). Hay drivers de la comunidad, como el de DuckDB mantenido por MotherDuck.",
    "combina_con": [
@@ -438,7 +438,7 @@
    }
   },
   "redash": {
-   "que_es": "Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Es madura (~29k estrellas) y sigue publicando versiones (v26.9.0).",
+   "que_es": "Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Su última versión publicada es de septiembre de 2026.",
    "que_hace": "Ofrece un editor SQL en el navegador con autocompletado, visualizaciones, paneles, alertas y consultas programadas. Se conecta a bases SQL, NoSQL, APIs y servicios en la nube. Todo se comparte mediante URL.",
    "como_lo_hace": "Se autoaloja siguiendo la guía de instalación (Docker, con imágenes preparadas para AWS y GCE). Está escrito en Python con frontend React y requiere PostgreSQL y Redis.",
    "combina_con": [
@@ -474,7 +474,7 @@
    }
   },
   "recharts": {
-   "que_es": "Recharts, librería de gráficos para React construida con D3. Licencia MIT. Es madura (~28k estrellas, v3.10.1).",
+   "que_es": "Recharts, librería de gráficos para React construida con D3. Licencia MIT.",
    "que_hace": "Permite componer gráficos (líneas, barras, áreas, tartas, radar, dispersión…) con componentes React declarativos. Renderiza SVG nativo con pocas dependencias. Es la base de los componentes de gráficos de shadcn/ui.",
    "como_lo_hace": "Se instala con `npm install recharts react-is` y se usa dentro de componentes React. La documentación incluye ejemplos y un storybook.",
    "combina_con": [

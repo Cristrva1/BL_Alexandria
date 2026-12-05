@@ -466,7 +466,7 @@
    }
   },
   "suricata": {
-   "que_es": "Motor IDS/IPS open source de la OISF, estándar de facto junto a Zeek en SOC.",
+   "que_es": "Motor IDS/IPS open source de la OISF, que puede usarse junto a Zeek en un SOC.",
    "que_hace": "Inspecciona tráfico en tiempo real, aplica firmas y registra metadatos/protocolos.",
    "como_lo_hace": "Se compila o instala por paquetes según la guía; se alimenta de SPAN/TAP o modo IPS.",
    "combina_con": [
@@ -725,7 +725,7 @@
    }
   },
   "yara": {
-   "que_es": "Motor open source (BSD-3-Clause) mantenido en el org VirusTotal para matching de malware.",
+   "que_es": "Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.",
    "que_hace": "Evalúa reglas declarativas contra ficheros o memoria y reporta coincidencias.",
    "como_lo_hace": "Se instala por paquetes o compilando desde fuente; se integra en sandboxes y MISP.",
    "combina_con": [
@@ -787,8 +787,7 @@
     }
    ],
    "fuentes": [
-    "https://github.com/danielmiessler/SecLists#readme",
-    "https://owasp.org/www-project-seclists/"
+    "https://github.com/danielmiessler/SecLists#readme"
    ],
    "github": {
     "name_with_owner": "danielmiessler/SecLists",

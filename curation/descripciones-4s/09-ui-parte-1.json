@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "ui": {
-   "que_es": "shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto. Es muy maduro y popular (~128k estrellas), con una CLI muy activa (shadcn@4.23.0).",
+   "que_es": "shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.",
    "que_hace": "Ofrece componentes accesibles y personalizables (botones, formularios, diálogos, tablas, gráficos, barras laterales y otros) que pasan a ser código propio. Su sistema de registros permite distribuir componentes, bloques y temas propios o de terceros (por ejemplo `@magicui/...`) con la misma CLI. Incluye un servidor MCP para que asistentes como Claude Code, Cursor, Codex o VS Code busquen e instalen componentes de los registros.",
    "como_lo_hace": "La CLI (`npx shadcn@latest init`, `add`, `create`) configura `components.json` y copia los componentes al proyecto. Se apoya en Tailwind CSS y en primitivas accesibles: Radix UI o Base UI, según la documentación actual. Por defecto usa iconos de Lucide. Funciona con Next.js, Vite, React Router, Astro y otros frameworks. Como el código es tuyo, las actualizaciones no llegan solas: hay que volver a traerlas con la CLI y revisar las diferencias.",
    "combina_con": [
@@ -54,7 +54,7 @@
    }
   },
   "ant-design": {
-   "que_es": "Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Es muy madura (versión 6.7.0, ~100k estrellas), está escrita en TypeScript y se financia con patrocinios en Open Collective.",
+   "que_es": "Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Está escrita en TypeScript y se financia con patrocinios en Open Collective.",
    "que_hace": "Ofrece un conjunto amplio de componentes de alta calidad para aplicaciones web empresariales: tablas, formularios, árboles, calendarios, layouts y más. Trae internacionalización para decenas de idiomas y personalización de temas basada en CSS-in-JS. El ecosistema añade Ant Design Pro (plantillas), Pro Components y Ant Design Charts.",
    "como_lo_hace": "Se instala con `npm install antd` o `pnpm add antd`. Funciona en navegadores modernos, con renderizado en servidor y en Electron. Al usar CSS-in-JS, los estilos se generan en tiempo de ejecución, lo que conviene tener en cuenta si combinas con Tailwind o buscas un CSS mínimo. Su estética es la propia de Ant Design; adaptarla a otra marca exige trabajo de tema.",
    "combina_con": [
@@ -127,7 +127,7 @@
    }
   },
   "react-bits": {
-   "que_es": "Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Es muy popular (~52k estrellas) y tiene una versión comercial, React Bits Pro.",
+   "que_es": "Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.",
    "que_hace": "Ofrece animaciones de texto, fondos, componentes interactivos y efectos para webs llamativas, cada uno con demo en vivo y controles. Cada componente viene en cuatro variantes: JavaScript o TypeScript, con CSS o con Tailwind. Tiene servidor MCP y herramientas para que un agente elija e instale componentes.",
    "como_lo_hace": "Los componentes se copian al proyecto manualmente o con CLIs de registro (shadcn o jsrepo, según la documentación de instalación). Algunas animaciones dependen de bibliotecas como GSAP o Motion [DATO NO VERIFICADO: dependencias por componente]. Hay que revisar el rendimiento y la accesibilidad: muchas animaciones son pesadas en móviles.",
    "combina_con": [
@@ -217,7 +217,7 @@
    }
   },
   "heroui": {
-   "que_es": "Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc. Es madura y muy activa (v3.2.7).",
+   "que_es": "Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.",
    "que_hace": "Combina la accesibilidad de React Aria (teclado, foco, lectores de pantalla conformes a WCAG) con estilos utilitarios de Tailwind CSS v4. Ofrece una API de componentes compuestos (`Card.Header`, `Card.Content`), no necesita un Provider envolvente y apunta a SaaS, paneles y tiendas. Es 'AI-native': incluye servidor MCP (`@heroui/react-mcp`), `llms.txt` y skills de agente.",
    "como_lo_hace": "Se instala con `npm install @heroui/styles @heroui/react`, con importaciones por componente disponibles. Requiere Tailwind CSS v4 y no usa CSS-in-JS en tiempo de ejecución. El servidor MCP se instala en Cursor, Claude Code, Windsurf u otros clientes MCP.",
    "combina_con": [
@@ -259,7 +259,7 @@
    }
   },
   "lucide": {
-   "que_es": "Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather). Es muy activa (1.73.0).",
+   "que_es": "Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather).",
    "que_hace": "Ofrece iconos de trazo uniforme para proyectos digitales y no digitales, con paquetes oficiales para JavaScript puro, React, Vue, Svelte, Angular, Astro, Preact, Solid, React Native y SVG estático. Hay un plugin de Figma y una web para buscar y personalizar iconos (tamaño, grosor, color).",
    "como_lo_hace": "Se instala con el paquete del framework (por ejemplo, `lucide-react`) e importa solo los iconos usados, lo que permite el tree-shaking. Los iconos son componentes SVG configurables por props.",
    "combina_con": [
@@ -313,7 +313,7 @@
    }
   },
   "magicui": {
-   "que_es": "Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI. Es popular (~23k estrellas) y activa.",
+   "que_es": "Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.",
    "que_hace": "Ofrece componentes y efectos visuales (globos, marquesinas, partículas, textos animados, bordes brillantes y otros) para landing pages y webs de producto. Incluye un servidor MCP para que asistentes de IA usen los componentes.",
    "como_lo_hace": "Se distribuye como registro de shadcn: `npx shadcn@latest add @magicui/<componente>` copia el código al proyecto. Usa React, TypeScript, Tailwind CSS y Motion para las animaciones. Requiere un proyecto con shadcn/ui inicializado.",
    "combina_con": [
@@ -403,7 +403,7 @@
    }
   },
   "daisyui": {
-   "que_es": "Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi, la más popular de su tipo según el README. Es madura y activa (daisyUI 5, v5.8.1).",
+   "que_es": "Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.",
    "que_hace": "Añade clases semánticas de componentes (`btn`, `card`, `modal` y otras) sobre Tailwind, para escribir menos clases utilitarias, e incluye un sistema de temas con decenas de temas predefinidos. Es agnóstica del framework: funciona con HTML puro, React, Vue, Svelte y otros, porque es solo CSS.",
    "como_lo_hace": "Es un plugin de Tailwind CSS v4: se instala con npm y se activa con `@plugin \"daisyui\"` en el CSS. No trae JavaScript: el comportamiento interactivo (modales, menús) depende de HTML nativo o de tu propio código.",
    "combina_con": [
@@ -439,7 +439,7 @@
    }
   },
   "tailwindcss": {
-   "que_es": "Framework CSS utility-first (MIT) de Tailwind Labs. Es el estándar de facto en muchos stacks modernos de frontend, muy maduro y activo (v4.3.5).",
+   "que_es": "Framework CSS utility-first (MIT) de Tailwind Labs.",
    "que_hace": "Proporciona clases utilitarias (espaciado, color, tipografía, layout y otras) para construir interfaces directamente en el marcado. Genera solo el CSS que se usa. La v4 configura el tema con CSS (`@theme`), incluye Preflight (un reset basado en modern-normalize) y admite variantes, modo oscuro y plugins.",
    "como_lo_hace": "Se instala como plugin de Vite (`npm install tailwindcss @tailwindcss/vite`), mediante PostCSS o con la CLI, y se importa con `@import \"tailwindcss\"`. Funciona con cualquier framework. La migración de v3 a v4 cambia la configuración, que pasa de `tailwind.config.js` a CSS, así que conviene usar la herramienta de actualización oficial.",
    "combina_con": [
@@ -481,7 +481,7 @@
    }
   },
   "normalize.css": {
-   "que_es": "Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último push es de junio de 2024: está prácticamente sin mantenimiento, y su lista de compatibilidad aún incluye Internet Explorer 10+.",
+   "que_es": "Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último commit en la rama principal es de noviembre de 2018 (versión 8.0.1), no recibe mantenimiento y su lista de compatibilidad aún incluye Internet Explorer 10+.",
    "que_hace": "Conserva los valores por defecto útiles, normaliza estilos de muchos elementos, corrige errores e inconsistencias comunes de los navegadores y mejora detalles de usabilidad. Cada regla está comentada para explicar su motivo.",
    "como_lo_hace": "Se instala con `npm install --save normalize.css`, por CDN o descargando el archivo, y se importa antes de tus estilos. Si usas Tailwind CSS no hace falta, porque su Preflight ya se basa en modern-normalize, un fork actualizado.",
    "combina_con": [

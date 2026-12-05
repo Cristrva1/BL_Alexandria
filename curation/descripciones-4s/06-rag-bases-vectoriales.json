@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación oficial enlazada; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "ragflow": {
-   "que_es": "Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. Muy activo: la versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene servicio en la nube opcional.",
+   "que_es": "Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. La versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene servicio en la nube opcional.",
    "que_hace": "Extrae conocimiento de documentos no estructurados con formatos complejos mediante comprensión profunda de documentos y troceado por plantillas explicables, con citas para reducir alucinaciones. Desde 2026 añade «compilación de conocimiento» (wikis, grafos, árboles, PageIndex, mapas mentales, líneas de tiempo y skills por documento o conjunto), RAG agéntico con cuatro niveles de razonamiento, ingesta de sitios web por sitemap y de Google BigQuery con sincronización incremental.",
    "como_lo_hace": "Se despliega con Docker Compose (Docker ≥ 24.0.0, Compose ≥ v2.26.1) y una configuración inicial recomendada de 4 núcleos, 16 GB de RAM y 50 GB de disco; usa MySQL por defecto y un motor de documentos Elasticsearch o Infinity (con Elasticsearch hay que subir `vm.max_map_count` a 262144). La interfaz se sirve en el puerto 80. Desde código requiere Go 1.27, Clang 20, LLD 20 y CMake ≥ 4.0. Admite modelos locales según su guía.",
    "combina_con": [
@@ -47,7 +47,7 @@
    }
   },
   "lightrag": {
-   "que_es": "Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). MIT y muy activo; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.",
+   "que_es": "Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). Licencia MIT; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.",
    "que_hace": "Extrae entidades y relaciones de los documentos para construir un grafo y combina recuperación por grafo y por vectores, con reranker, citas, borrado de documentos con regeneración del grafo y procesamiento multimodal (tablas, imágenes, ecuaciones) vía MinerU o Docling. Ofrece cuatro estrategias de troceado, LLM distintos por rol (extracción, consulta, palabras clave, visión), una interfaz web para insertar, consultar y visualizar el grafo, evaluación con RAGAS y trazas con Langfuse.",
    "como_lo_hace": "Biblioteca y servidor Python (`pip install \"lightrag-hku[api]\"`, luego `lightrag-server`) con la WebUI precompilada. Por defecto guarda KV, vectores y grafo en archivos locales, solo apto para pruebas; para producción recomienda PostgreSQL, que cubre los cuatro tipos de almacenamiento, y admite MongoDB, OpenSearch, Neo4j, Milvus y otros. Un asistente despliega embeddings, reranker y almacenamiento con Docker. El modelo de embeddings debe fijarse antes de indexar.",
    "combina_con": [
@@ -135,7 +135,7 @@
   "graphrag": {
    "que_es": "Proyecto de investigación de Microsoft Research (MIT) que usa grafos de conocimiento para construir el contexto de respuesta de un LLM. Publicado en julio de 2024; según su README está mayormente en modo mantenimiento: no acepta PR ni funciones nuevas, solo correcciones y actualizaciones de dependencias. No es un producto con soporte oficial.",
    "que_hace": "Es una canalización de datos que extrae información estructurada (entidades, relaciones, comunidades y sus resúmenes) de texto no estructurado con LLM y la usa para responder preguntas sobre datos privados, incluidas preguntas globales sobre todo el corpus. Incluye guía de ajuste de prompts, muy recomendada para obtener buenos resultados con datos propios.",
-   "como_lo_hace": "Paquete Python con CLI (`graphrag init`, indexado y consulta) que llama a los modelos a través de LiteLLM, lo que da acceso a más de 100 proveedores siempre que soporten salida estructurada; se ha probado sobre todo con la serie GPT-4 de OpenAI. El indexado puede ser caro: la documentación pide empezar con poco. Entre versiones menores hay que volver a ejecutar `graphrag init --force` y los cuadernos de migración.",
+   "como_lo_hace": "Paquete Python con CLI (`graphrag init`, indexado y consulta) que llama a los modelos a través de LiteLLM, lo que permite usar distintos proveedores siempre que soporten salida estructurada. El indexado puede ser caro: la documentación pide empezar con poco. Entre versiones menores hay que volver a ejecutar `graphrag init --force` y los cuadernos de migración.",
    "combina_con": [
     {
      "id": "litellm",
@@ -188,7 +188,7 @@
    }
   },
   "milvus": {
-   "que_es": "Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.",
+   "que_es": "Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.",
    "que_hace": "Organiza y busca grandes volúmenes de datos no estructurados (texto, imágenes, multimodal) por similitud vectorial, con soporte de los principales tipos de índice, búsqueda de texto completo con BM25 mediante vectores dispersos y búsqueda híbrida. Sirve desde prototipos hasta despliegues distribuidos de miles de millones de vectores.",
    "como_lo_hace": "Arquitectura distribuida nativa de Kubernetes que separa cómputo y almacenamiento, con aceleración por CPU y GPU. Se usa con el SDK `pymilvus` (`MilvusClient`); Milvus Lite (`pymilvus[milvus-lite]`) crea una base local en un archivo para empezar, y para servidor se despliega en Docker (standalone) o en Kubernetes.",
    "combina_con": [
@@ -265,7 +265,7 @@
    }
   },
   "chroma": {
-   "que_es": "Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.",
+   "que_es": "Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.",
    "que_hace": "Guarda documentos y embeddings y permite búsqueda vectorial, híbrida y de texto completo con una API mínima de cuatro funciones. Sirve para prototipos de RAG en memoria y para servidores persistentes.",
    "como_lo_hace": "Cliente Python (`pip install chromadb`) o JavaScript (`npm install chromadb`); funciona en memoria dentro del proceso, con persistencia local o en modo cliente-servidor con `chroma run --path <ruta>`.",
    "combina_con": [
@@ -348,7 +348,7 @@
   },
   "turbovec": {
    "que_es": "Índice vectorial en proceso para Python y Rust de Ryan Codrai, MIT, basado en el método TurboQuant de Google Research. Reciente y sin releases formales en GitHub.",
-   "que_hace": "Guarda cada vector con 2 o 4 bits por dimensión y busca directamente sobre la forma comprimida; según el README, 10 millones de embeddings de 768 dimensiones pasan de 31 GB a 4 GB y la búsqueda es 4,4 veces más rápida que FAISS FastScan con la misma recuperación [DATO NO VERIFICADO: benchmark propio]. No necesita entrenamiento ni reconstrucciones, admite altas y bajas inmediatas, filtrado por listas de ids o máscaras y persistencia incremental segura ante fallos.",
+   "que_hace": "Guarda cada vector con 2 o 4 bits por dimensión y busca directamente sobre la forma comprimida; según el README, 10 millones de embeddings de 768 dimensiones pasan de 31 GB a 4 GB y la búsqueda es 4,4 veces más rápida que FAISS FastScan con la misma recuperación; es una medición del propio proyecto. No necesita entrenamiento ni reconstrucciones, admite altas y bajas inmediatas, filtrado por listas de ids o máscaras y persistencia incremental segura ante fallos.",
    "como_lo_hace": "Biblioteca nativa (no servicio) instalable con `pip install turbovec` o `cargo add turbovec`; trabaja con matrices `float32` y puntuaciones de producto interno (normaliza para coseno). `IdMapIndex` mantiene ids propios estables. Incluye reemplazos directos de los almacenes en memoria de LangChain, LlamaIndex y Haystack.",
    "combina_con": [
     {
@@ -425,7 +425,7 @@
    }
   },
   "onyx": {
-   "que_es": "Capa de conocimiento y contexto para equipos y agentes de IA de Onyx (antes Danswer). La Community Edition es MIT y la Enterprise Edition añade funciones para grandes organizaciones (GitHub marca la licencia como no estándar por esa mezcla); muy activa (v5.1.2).",
+   "que_es": "Capa de conocimiento y contexto para equipos y agentes de IA de Onyx (antes Danswer). La Community Edition es MIT y la Enterprise Edition añade funciones para grandes organizaciones (GitHub marca la licencia como no estándar por esa mezcla).",
    "que_hace": "Conecta más de 50 aplicaciones, indexa su contenido con metadatos y permisos y ofrece RAG agéntico con índice híbrido, investigación profunda, agentes personalizados con acciones externas y MCP, búsqueda web (Serper, Google PSE, Brave, SearXNG; rastreador propio, Firecrawl o Exa), sandbox de código, artefactos y bots de Slack y Discord. Defiende que su índice da contexto más fiable, rápido y barato que encadenar búsquedas MCP.",
    "como_lo_hace": "Aplicación Python con contenedores de trabajo en segundo plano que sincronizan los conectores. Se instala con un script de una línea o se despliega en Docker, Kubernetes o Helm/Terraform, con guías para las principales nubes. Admite proveedores autoalojados (Ollama, LiteLLM, vLLM) y propietarios (Anthropic, OpenAI, Gemini).",
    "combina_con": [

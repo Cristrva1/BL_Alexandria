@@ -3689,7 +3689,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. Es muy activo (versión 2.58 en 2026); su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
+   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
    "que_hace": "Gestiona empresas, personas, oportunidades y tareas con objetos, campos y vistas personalizables. Permite crear «apps» propias con objetos, vistas, agentes y funciones lógicas definidas como código y publicarlas en tu espacio de trabajo. Se usa en la nube de Twenty o autoalojado.",
    "como_lo_hace": "Backend NestJS en TypeScript con BullMQ, PostgreSQL y Redis, y frontend en React. Las apps se crean con la CLI (`npm install -g twenty`, `twenty app init`, `twenty app publish`) y el SDK `twenty-sdk`; hay skills oficiales para agentes de código instalables con `npx skills add`. El autoalojamiento se hace con Docker Compose según su documentación.",
    "combina_con": [
@@ -3944,7 +3944,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. Es maduro y muy activo (serie v16 en 2026), con hospedaje gestionado opcional en Frappe Cloud.",
+   "que_es": "Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.",
    "que_hace": "Cubre contabilidad (desde el registro de transacciones hasta informes financieros), gestión de pedidos e inventario, clientes y proveedores, fabricación con planificación de capacidad y subcontratación, gestión de activos y proyectos con tareas, partes de horas e incidencias. Pensado para que una empresa sustituya varias herramientas separadas por un solo sistema.",
    "como_lo_hace": "Se basa en Frappe Framework, un framework web completo en Python y JavaScript con capa de abstracción de base de datos, autenticación y API REST, y en Frappe UI (Vue) para la interfaz. Para autoalojar se usa `frappe_docker` con Docker y Docker Compose v2; el entorno rápido es solo de evaluación y no admite apps personalizadas, por lo que para producción se sigue la guía completa. Frappe Cloud gestiona instalación, actualizaciones y copias.",
    "combina_con": [
@@ -4953,7 +4953,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde enero de 2026 usa la Sustainable Use License (no es OSI) en sus ramas master y develop; su última versión es la 2026.11.0 (26 de noviembre de 2026).",
+   "que_es": "Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde enero de 2026 usa la Sustainable Use License (no es OSI) en sus ramas master y develop.",
    "que_hace": "Permite crear, leer, actualizar y borrar tablas, columnas y filas; ordenar, filtrar, agrupar y ocultar columnas; y trabajar con vistas de cuadrícula, galería, formulario, kanban y calendario, con vistas colaborativas o bloqueadas. Expone APIs REST y un SDK, y tiene una «App Store» de integraciones para notificaciones, almacenamiento y más. Casos típicos: CRM ligero, inventarios, seguimiento de proyectos y backends para automatizaciones.",
    "como_lo_hace": "Se ejecuta en Docker con SQLite (por defecto) o PostgreSQL (`NC_DB=pg://...`) guardando datos en un volumen; el panel queda en `http://localhost:8080/dashboard`. Para producción existe «Auto-upstall», un script que genera un docker-compose; también hay guías para Kubernetes y Helm. Ya no se publican binarios precompilados.",
    "combina_con": [
@@ -5974,7 +5974,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. Muy activo y sin releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.",
+   "que_es": "Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. No tiene releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.",
    "que_hace": "Reúne skills de ejemplo que van de lo creativo (arte, música, diseño) a lo técnico (probar aplicaciones web, generar servidores MCP) y lo empresarial. Incluye las skills de documentos (docx, pdf, pptx, xlsx) que usa Claude para crear archivos, como referencia de skills complejas. Sirve de inspiración y como guía de patrones; el estándar abierto está en agentskills.io.",
    "como_lo_hace": "Cada skill es una carpeta con `SKILL.md` (instrucciones y metadatos) y recursos. Se instala como marketplace en Claude Code (`/plugin marketplace add anthropics/skills`, luego `document-skills` o `example-skills`). Las skills ya están disponibles en los planes de pago de Claude.ai y pueden usarse mediante la API de Claude.",
    "combina_con": [
@@ -6604,7 +6604,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. Muy activa; GitHub marca su licencia como NOASSERTION.",
+   "que_es": "Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. GitHub marca su licencia como NOASSERTION.",
    "que_hace": "Selecciona recursos de la comunidad por categorías: empezar, recursos de Anthropic, documentación, Obsidian, visualización de datos, mantenimiento de código abierto, seguridad y más. Incluye una muestra de proyectos que usan Claude Code y una sección de novedades; la iteración actual prioriza recursos que no estaban en la anterior.",
    "como_lo_hace": "README estructurado con insignias de fecha de creación y actividad de cada recurso enlazado. No se instala: se consulta.",
    "combina_con": [
@@ -6849,7 +6849,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core. Es un proyecto comunitario no afiliado a Google; su última versión es la v21.10.0 (5 de diciembre de 2026).",
+   "que_es": "Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core. Es un proyecto comunitario no afiliado a Google.",
    "que_hace": "Ofrece guías `SKILL.md` para Claude Code, Codex, Cursor, Gemini CLI y otros agentes. AAS Core permite que Codex o Claude busquen en el catálogo local completo, inspeccionen el proyecto, recomienden skills exactas y mantengan un conjunto revisable y reproducible.",
    "como_lo_hace": "Se instala desde GitHub; la publicación en npm está en pausa porque la cuenta del mantenedor está bloqueada. Puede instalarse una skill concreta con GitHub CLI (`gh skill`) y hay guías de plugin para Claude Code y Codex.",
    "combina_con": [
@@ -7092,7 +7092,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. Muy activa, sin releases.",
+   "que_es": "Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. No tiene releases.",
    "que_hace": "Su catálogo tiene 94 plugins (92 locales y 2 externos), con 202 agentes, 185 skills y 105 comandos. Cubre desarrollo en Python y JavaScript, revisión de código, testing, infraestructura, seguridad y más.",
    "como_lo_hace": "Cada componente se escribe una vez en Markdown con el formato de plugin de Claude Code. Adaptadores en `tools/adapters/` generan el formato de cada herramienta, mapean los alias de modelo y traducen permisos. Se instala por marketplace en Claude Code y Cursor, marketplace nativo o artefactos en Codex CLI y `make install-opencode` o `make install-antigravity` desde un clon; también soporta Copilot y Pi.",
    "combina_con": [
@@ -7323,7 +7323,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Muy activa; tiene web con búsqueda y un Learning Hub.",
+   "que_es": "Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.",
    "que_hace": "Ofrece agentes especializados de Copilot que se integran con servidores MCP, instrucciones de estilo que se aplican por patrón de archivo, skills autocontenidas y paquetes de plugins por flujo de trabajo. Publica un `llms.txt` para que los agentes lean el catálogo.",
    "como_lo_hace": "Archivos Markdown en el repositorio. Los plugins se instalan con la CLI de Copilot (`copilot plugin marketplace add github/awesome-copilot` y `copilot plugin install <plugin>@awesome-copilot`).",
    "combina_con": [
@@ -7506,7 +7506,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. Muy activa; el README lleva patrocinadores.",
+   "que_es": "Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.",
    "que_hace": "Recopila skills reales de equipos conocidos (por ejemplo Google Cloud, Cypress o las del SDK de Azure) y de la comunidad, con rutas de instalación para Claude Code, Codex, Antigravity, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Windsurf y otros.",
    "como_lo_hace": "Lista en Markdown con enlaces a cada `SKILL.md` y una tabla de rutas por agente.",
    "combina_con": [
@@ -8172,7 +8172,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Muy activa (v7.0.2); Prime Radiant ofrece soporte comercial.",
+   "que_es": "Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Prime Radiant ofrece soporte comercial.",
    "que_hace": "Antes de programar, el agente pregunta qué quieres conseguir, redacta una especificación en partes legibles, pide aprobación, crea un plan, aísla el trabajo en git worktrees y ejecuta tareas con subagentes y revisión (`subagent-driven-development`), con TDD. Su componente visual opcional carga el logo de Prime Radiant desde su web por defecto, e incluye la versión instalada: es telemetría mínima que, según el README, no envía detalles del proyecto ni de los prompts.",
    "como_lo_hace": "Skills más instrucciones iniciales y hooks de sesión. Se instala por separado en cada herramienta: Claude Code (`/plugin install superpowers@claude-plugins-official`), Codex, Cursor, Gemini CLI (`gemini extensions install`), Copilot CLI, OpenCode, Hermes Agent y otros.",
    "combina_con": [
@@ -8412,7 +8412,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "ECC, de affaan-m, se presenta como un «sistema operativo de harness» para agentes (MIT). Es open core: el producto ECC Pro es una GitHub App de pago para repositorios privados. Muy activo (v2.2.3), con un solo mantenedor financiado por patrocinadores.",
+   "que_es": "ECC, de affaan-m, se presenta como un «sistema operativo de harness» para agentes (MIT). Es open core: el producto ECC Pro es una GitHub App de pago para repositorios privados. Tiene un solo mantenedor financiado por patrocinadores.",
    "que_hace": "Da al agente un sistema de ingeniería coordinado: planifica antes de construir, verifica con tests, revisa su propio trabajo desde un contexto limpio, recuerda lo importante y aprende de forma continua. Incluye 71 agentes, 314 skills, 98 comandos heredados, hooks, reglas, memoria y el escáner de seguridad AgentShield.",
    "como_lo_hace": "Se instala como plugin `ecc@ecc` en Claude Code (asistente guiado o comandos nativos, sin mezclar ambos) y por los paquetes npm `ecc-universal` y `ecc-agentshield`. Funciona mejor con Claude Code; tiene vías nativas para Codex y Qoder y adaptadores limitados para Cursor, OpenCode, Gemini, Zed, Copilot y otros.",
    "combina_con": [
@@ -9032,7 +9032,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados. Muy activo (v1.4.0).",
+   "que_es": "Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados.",
    "que_hace": "Ofrece desarrollo guiado por especificaciones (en el núcleo), corrección de errores y evaluación de ideas (como extensiones), además de primitivas para adaptar o crear procesos: integraciones, extensiones, overlays de flujos, paquetes por rol y catálogos autoalojados para trabajar sin conexión.",
    "como_lo_hace": "CLI en Python 3.11+ instalada con uv (`uv tool install specify-cli`, luego `specify init <proyecto> --integration <agente>`). Soporta decenas de agentes, entre ellos Claude Code (`claude`), Codex CLI (`codex`), Gemini CLI (`gemini`), GitHub Copilot, Cursor, opencode y Hermes. Las extensiones comunitarias deben revisarse antes de instalarlas.",
    "combina_con": [
@@ -9847,7 +9847,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. Muy popular y activa (v4.0.0); el README lleva un patrocinio.",
+   "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.",
    "que_hace": "Reescribe borradores eliminando las marcas de escritura de IA descritas en la guía «Signs of AI writing» de Wikipedia: entusiasmo vacío, emojis, fórmulas y estructuras repetidas. Se invoca con `/humanizer`. Edita para lectores humanos, no para burlar detectores de IA; según su README, en una prueba ciega los jueces prefirieron su versión 16 de 16 veces [DATO NO VERIFICADO: prueba del propio proyecto].",
    "como_lo_hace": "Es un conjunto de instrucciones para agentes (formato skill). Se instala como plugin de Claude Code (`/plugin marketplace add blader/humanizer`, requiere Claude Code 2.1.142+) o con `npx skills add blader/humanizer --global --agent claude-code` o `--agent codex`.",
    "combina_con": [
@@ -10285,7 +10285,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados. Muy activa (v2.14.12).",
+   "que_es": "Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.",
    "que_hace": "Incluye decenas de skills para optimización de conversión, copywriting, SEO y SEO para IA, analítica, atribución, test A/B, anuncios en Google, Meta y LinkedIn, creatividades, ASO, prevención de bajas y más; cada una indica cuándo usarla. Incluye un flujo guiado para conectar herramientas de marketing con credenciales acotadas y una primera lectura de solo lectura.",
    "como_lo_hace": "Skills en formato estándar instalables con `npx skills` (todas o una a una) para Claude Code y otros agentes compatibles; el registro de herramientas documenta integraciones de terceros.",
    "combina_con": [
@@ -10486,7 +10486,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit; uno de los repos más populares del catálogo. Sin releases; tiene app de escritorio aparte para instalarla.",
+   "que_es": "Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.",
    "que_hace": "Ofrece agentes con experiencia, voz y procesos propios organizados por divisiones (ingeniería, diseño, marketing, seguridad y otras), desde especialistas en frontend hasta gestores de comunidad en Reddit o «verificadores de realidad». Cada agente define entregables y métricas.",
    "como_lo_hace": "Archivos Markdown de agentes que se copian a `~/.claude/agents/` o se instalan con `./scripts/install.sh --tool <herramienta> [--division ...]`; `convert.sh` adapta el formato a GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Codex, Hermes y otros. La app Agency Agents (macOS, Linux, Windows; también por Homebrew) instala el catálogo sin terminal.",
    "combina_con": [
@@ -11065,7 +11065,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Es muy activo (v1.4.576, publicaciones casi diarias) y maduro.",
+   "que_es": "Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.",
    "que_hace": "Ofrece cientos de patterns para tareas reales, como resumir, extraer ideas, analizar afirmaciones o escribir, que se aplican a texto desde la terminal con tuberías (`pbpaste | fabric -p summarize`). Puede extraer transcripciones de YouTube (vía yt-dlp) y procesar páginas web. Admite 'strategies' de prompting y sesiones. Incluye un servidor REST con documentación Swagger, un modo de compatibilidad con la API de Ollama y una interfaz web.",
    "como_lo_hace": "CLI en Go que se instala con binarios, Homebrew (como `fabric-ai`), paquetes de Arch, `go install` o Docker. `fabric --setup` configura proveedores y descarga los patterns. Admite OpenAI (incluido OAuth de suscripción ChatGPT/Codex vía un backend privado, según el README), Anthropic, Ollama, Azure OpenAI y otros. Los patterns son Markdown editables, y se pueden crear patterns propios.",
    "combina_con": [
@@ -12975,7 +12975,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. Es muy activa y el README promociona un libro del autor.",
+   "que_es": "Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. El README promociona un libro del autor.",
    "que_hace": "Reúne unos 28 tutoriales con código sobre flujos con estado (LangGraph), memoria (Redis, Mem0), datos web en tiempo real (Tavily), MCP, despliegue on-premise con Ollama, trazado (LangSmith), seguridad y guardrails, evaluación, contenedores, GPU y más. Muchos tutoriales están patrocinados por la empresa cuya herramienta enseñan.",
    "como_lo_hace": "Notebooks Python independientes, cada uno con sus `requirements.txt` y sus claves de servicio. Se clona el repositorio y se abre el tutorial elegido. La licencia impide el uso comercial del material sin permiso.",
    "combina_con": [
@@ -13547,7 +13547,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Última versión: v2.4.5 (4 de diciembre de 2026).",
+   "que_es": "OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.",
    "que_hace": "Funciona como agente en una TUI, en una app de escritorio (beta) o mediante servidor y SDK. Se conecta a muchos proveedores de modelos, incluidos los locales. Integra LSP, MCP, plugins, skills y agentes configurables (por ejemplo, modos de planificación y construcción).",
    "como_lo_hace": "Se instala con `curl -fsSL https://opencode.ai/v2/install | bash`, `npm i -g @opencode/cli`, Homebrew (tap propio o fórmula oficial), Nix o el cask de escritorio. Los proveedores y modelos se configuran en `opencode.json` o desde la TUI.",
    "combina_con": [
@@ -13818,7 +13818,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Claude Code, agente de programación de Anthropic para la terminal, el IDE y la web. Es software propietario: el repo contiene documentación, plugins y seguimiento de issues, y el uso se rige por los Términos Comerciales de Anthropic (GitHub no detecta licencia). Última versión: v2.1.337 (4 de diciembre de 2026).",
+   "que_es": "Claude Code, agente de programación de Anthropic para la terminal, el IDE y la web. Es software propietario: el repo contiene documentación, plugins y seguimiento de issues, y el uso se rige por los Términos Comerciales de Anthropic (GitHub no detecta licencia).",
    "que_hace": "Entiende la base de código, ejecuta tareas rutinarias, explica código y gestiona flujos de git mediante lenguaje natural. Se amplía con skills, plugins, hooks, subagentes y servidores MCP, y tiene SDK para automatización.",
    "como_lo_hace": "Se instala con el instalador nativo o `brew install --cask claude-code`; la instalación por npm está obsoleta. Requiere una cuenta de Anthropic (suscripción o API).",
    "combina_con": [
@@ -14623,7 +14623,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Última versión: v1.49.0 (5 de diciembre de 2026).",
+   "que_es": "OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.",
    "que_hace": "Ejecuta OpenHands, Claude Code, Codex, Gemini, OpenCode o cualquier agente compatible con ACP en backends locales, remotos o en la nube, y automatiza tareas recurrentes. Se apoya en el OpenHands Agent Server y en el SDK `software-agent-sdk`.",
    "como_lo_hace": "Se instala con `npm install -g @openhands/agent-canvas` o con Docker. Por defecto corre en local y puede ejecutar agentes en contenedores, máquinas virtuales o la nube.",
    "combina_con": [
@@ -14853,7 +14853,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Última versión: v4.1.28 (26 de noviembre de 2026).",
+   "que_es": "Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.",
    "que_hace": "Crea y edita archivos, ejecuta comandos, navega por la web y usa herramientas con aprobación humana, con modos Plan y Act. Funciona como extensión de VS Code y JetBrains, CLI (interactiva o headless para CI), app de escritorio y SDK. Se amplía con plugins y servidores MCP.",
    "como_lo_hace": "Se instala desde el marketplace del editor, con `npm i -g cline` o con la app de escritorio. Admite muchos proveedores, incluidos Ollama y LM Studio en local.",
    "combina_con": [
@@ -15267,7 +15267,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "goose, agente de IA open source de propósito general (escritorio, CLI y API) escrito en Rust, ahora bajo la organización aaif-goose y con métricas de salud de la Linux Foundation. Licencia Apache-2.0. Última versión: v1.62.0 (4 de diciembre de 2026).",
+   "que_es": "goose, agente de IA open source de propósito general (escritorio, CLI y API) escrito en Rust, ahora bajo la organización aaif-goose y con métricas de salud de la Linux Foundation. Licencia Apache-2.0.",
    "que_hace": "Sirve para programar, investigar, escribir, automatizar o analizar datos. Funciona con más de 15 proveedores (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Bedrock…) o con suscripciones existentes, y se extiende con servidores MCP.",
    "como_lo_hace": "Hay app nativa para macOS, Linux y Windows, CLI y API para integrarlo. La documentación está en goose-docs.ai.",
    "combina_con": [
@@ -16271,7 +16271,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Es maduro y muy activo (1.2.22), y lo usan en producción empresas como Klarna, Replit o Elastic, según el README.",
+   "que_es": "Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Según el README, lo usan en producción empresas como Klarna, Replit o Elastic.",
    "que_hace": "Modela agentes y flujos como grafos con estado y ofrece ejecución duradera (los agentes sobreviven a fallos y retoman donde se quedaron), human-in-the-loop (inspeccionar y modificar el estado en cualquier punto) y memoria a corto y largo plazo. No impone prompts ni arquitectura. Para empezar más rápido, el propio README remite a Deep Agents, construido encima.",
    "como_lo_hace": "Biblioteca Python (`pip install -U langgraph`), con equivalente en JS/TS (LangGraph.js). Funciona sola o con componentes de LangChain. Para depuración, evaluación y despliegue se integra con LangSmith y LangSmith Deployment, servicios comerciales de la misma empresa.",
    "combina_con": [
@@ -16530,7 +16530,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros. Es uno de los proyectos más populares del ecosistema y está en desarrollo activo (langchain-core 1.8.1).",
+   "que_es": "Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros.",
    "que_hace": "Ofrece una interfaz estándar para modelos, embeddings, almacenes vectoriales, cargadores y herramientas, de modo que se puede cambiar de proveedor sin reescribir la aplicación (por ejemplo, `init_chat_model(\"openai:...\")`). Incluye agentes con patrones habituales. Para orquestación avanzada remite a LangGraph y, para empezar rápido, a Deep Agents.",
    "como_lo_hace": "Paquete Python (`uv add langchain`) con paquetes de integración por proveedor y equivalente en JS (LangChain.js). La observabilidad y el despliegue se resuelven con LangSmith (comercial) o con herramientas de terceros.",
    "combina_con": [
@@ -16757,7 +16757,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial. Muy activo (1.15.41).",
+   "que_es": "Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial.",
    "que_hace": "Ofrece dos modelos: Crews, agentes con roles que colaboran de forma autónoma, y Flows, automatizaciones dirigidas por eventos con control preciso, llamadas únicas al LLM y Crews integradas. Soporta herramientas, memoria, conocimiento, checkpoints, ejecución asíncrona y MCP/A2A. AMP añade despliegue gestionado, trazas, gobernanza y soporte.",
    "como_lo_hace": "Requiere Python >=3.10 y <3.14. Se instala como herramienta (`uv tool install crewai`) y `crewai create crew <proyecto>` genera un proyecto con agentes y tareas en JSONC (o `--classic`), que se ejecuta con `crewai run`.",
    "combina_con": [
@@ -17259,7 +17259,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Plataforma de agentes «autogestionada» (Apache 2.0) de Agno. Muy activa (v3.2.0).",
+   "que_es": "Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.",
    "que_hace": "Permite crear agentes con los SDK de Agno, Claude Agent o Codex, combinarlos en equipos y flujos, y ejecutarlos como servicios duraderos en AgentOS: autenticación, roles, reanudación y repetición, aprobaciones humanas, programación y ejecución duradera. Company OS asigna responsabilidades, proyectos y rutinas a agentes. Los agentes se exponen por API REST, como servidor MCP (Claude, ChatGPT) o en Slack.",
    "como_lo_hace": "Python. Usa PostgreSQL para conversaciones, memoria y actividad, y ofrece plantillas para desplegar en tu nube (Docker, Railway…). El README propone arrancar dando una plantilla a un agente de código. La interfaz AgentOS UI (os.agno.com) inspecciona trazas y conocimiento.",
    "combina_con": [
@@ -18001,7 +18001,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Muy activo (v0.24.0), con versión JS/TS.",
+   "que_es": "SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Tiene versión JS/TS.",
    "que_hace": "Ofrece agentes con instrucciones, herramientas, guardrails y handoffs; agentes en sandbox que trabajan en un contenedor durante horizontes largos; agentes de voz y en tiempo real; agentes como herramientas; herramientas de función, MCP y alojadas; sesiones con historial automático, y trazas integradas para ver y depurar ejecuciones. Soporta las API Responses y Chat Completions y más de 100 LLM.",
    "como_lo_hace": "Python 3.10+ (`pip install openai-agents`), con extras opcionales para voz (`[voice]`) y sesiones en Redis. Los modelos de otros proveedores se conectan, por ejemplo, mediante LiteLLM.",
    "combina_con": [
@@ -18775,7 +18775,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Muy activo (v2.14.1), con versiones en Java, Kotlin, Go y TypeScript.",
+   "que_es": "Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Tiene versiones en Java, Kotlin, Go y TypeScript.",
    "que_hace": "Tiene un runtime de flujos basado en grafos (enrutamiento, fan-out/fan-in, bucles, reintentos, estado, nodos dinámicos, human-in-the-loop), una Task API para delegar entre agentes, sistemas multiagente jerárquicos, herramientas prediseñadas, funciones, OpenAPI y MCP, agentes sin código (Agent Config) y confirmación de herramientas. Está optimizado para Gemini, pero es agnóstico de modelo y de despliegue.",
    "como_lo_hace": "Python 3.11+ (`pip install google-adk`). Incluye ADK Web para desarrollar y se despliega en contenedores, Cloud Run o Agent Runtime en Gemini Enterprise Agent Platform (antes Vertex AI Agent Engine). Otros modelos se conectan, por ejemplo, mediante LiteLLM.",
    "combina_con": [
@@ -19050,7 +19050,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Muy activo (v2.68.0). Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).",
+   "que_es": "SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).",
    "que_hace": "Cubre agentes, voz en tiempo real, generación de imágenes y embeddings con cualquier modelo (OpenAI, Anthropic, Google, Bedrock, Groq, Mistral, xAI, Ollama y docenas más), cambiando solo una cadena. Pydantic AI Harness añade capacidades para trabajo largo (memoria, archivos, shell con lista blanca), Pydantic Evals evalúa salidas y trayectorias, y la ejecución duradera se hace con Temporal y otros.",
    "como_lo_hace": "Se instala con `uv add pydantic-ai` (extras como `[temporal]` o `[openai-realtime]`), con validación de tipos de extremo a extremo. Para observabilidad recomienda Pydantic Logfire, que es comercial, y soporta MCP.",
    "combina_con": [
@@ -19702,7 +19702,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework en TypeScript para aplicaciones y agentes de IA, de Mastra. Doble licencia: Apache 2.0 para el núcleo y Mastra Enterprise License (código visible pero no libre) en los directorios `ee/`; GitHub lo marca NOASSERTION. Muy activo (@mastra/core 1.83.0).",
+   "que_es": "Framework en TypeScript para aplicaciones y agentes de IA, de Mastra. Doble licencia: Apache 2.0 para el núcleo y Mastra Enterprise License (código visible pero no libre) en los directorios `ee/`; GitHub lo marca NOASSERTION.",
    "que_hace": "Ofrece enrutamiento de modelos a más de 40 proveedores, agentes autónomos con herramientas, un motor de flujos basado en grafos, human-in-the-loop con suspensión y reanudación, gestión de contexto (historial, memoria de trabajo y semántica, RAG), autoría de servidores MCP, evals y observabilidad integradas.",
    "como_lo_hace": "Node/TypeScript. Se crea con `npm create mastra@latest` y se integra en apps React, Next.js o Node o como endpoints independientes. Mastra Studio (`localhost:4111`) sirve para construir y probar agentes y flujos. Para interfaces se integra con AI SDK UI de Vercel y CopilotKit.",
    "combina_con": [
@@ -19942,7 +19942,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo maduro y muy activo, con publicaciones casi a diario de paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.",
+   "que_es": "Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo que publica casi a diario paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.",
    "que_hace": "Unifica la llamada a modelos de muchos proveedores (texto, objetos estructurados, herramientas, streaming) tras una sola API. Incluye la clase `ToolLoopAgent` para agentes que ejecutan herramientas en bucle. También trae AI SDK UI, hooks para React, Vue, Svelte y otros frameworks que gestionan el estado de chats con streaming. Por defecto enruta a través de Vercel AI Gateway, un servicio de pago de Vercel, aunque también se pueden instalar proveedores directos (`@ai-sdk/openai`, etc.).",
    "como_lo_hace": "Paquetes npm (`npm i ai` más el proveedor elegido) para Node.js, edge runtimes y frameworks como Next.js, Nuxt o SvelteKit. Las claves van por variables de entorno: la de AI Gateway o la del proveedor directo. Si se usa el gateway, conviene revisar costes y privacidad porque añade un intermediario. La documentación está en ai-sdk.dev.",
    "combina_con": [
@@ -20181,7 +20181,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Es muy activo: el SDK de Python va por la 1.26.0, y hay implementaciones en .NET y un SDK de Go en otro repositorio.",
+   "que_es": "Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Tiene SDK de Python, implementaciones en.NET y un SDK de Go en otro repositorio.",
    "que_hace": "Ofrece agentes con varios proveedores de LLM, un sistema de middleware para el procesamiento de peticiones y respuestas, y workflows basados en grafos (secuenciales, concurrentes, con checkpoints y human-in-the-loop). También incluye agentes declarativos en YAML y 'Agent Skills' construidas a partir de varias fuentes. Trae una DevUI para probar y depurar y paquetes experimentales en 'AF Labs' (benchmarks, aprendizaje por refuerzo). Además permite desplegar agentes alojados en Microsoft Foundry.",
    "como_lo_hace": "Paquetes `agent-framework` en PyPI (Python) y `Microsoft.Agents.AI` en NuGet (.NET), con una API coherente entre los dos lenguajes. Trae instrumentación OpenTelemetry integrada para trazas distribuidas. Funciona con Azure OpenAI, OpenAI y otros proveedores; parte de las funciones (Foundry Hosted Agents) dependen de servicios de Azure. La documentación está en Microsoft Learn.",
    "combina_con": [
@@ -21122,7 +21122,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que revisarla antes de ofrecer Dify como servicio multi-inquilino o quitar su marca. Última versión: 1.20.0 (18 de noviembre de 2026).",
+   "que_es": "Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que revisarla antes de ofrecer Dify como servicio multi-inquilino o quitar su marca.",
    "que_hace": "Combina en una interfaz visual workflows de IA, pipeline de RAG, agentes con sandbox propio que ejecutan comandos y gestionan archivos, gestión de modelos, Prompt IDE, LLMOps y Backend-as-a-Service (API para integrar las apps). Integra observabilidad con Opik, Langfuse y Arize Phoenix. Puede publicar sus aplicaciones como servidores MCP para Claude Desktop, Cursor y otras herramientas.",
    "como_lo_hace": "Se despliega con Docker Compose (v2.35.0+) desde `docker/` tras copiar `.env.example` y generar secretos con OpenSSL. Requisitos mínimos: 2 núcleos y 4 GiB de RAM. Incluye base de datos, Redis y un almacén vectorial configurable (la documentación de autoalojamiento incluye guías para Weaviate). Admite proveedores comerciales y locales (Ollama entre ellos) como plugins de modelo.",
    "combina_con": [
@@ -21391,7 +21391,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Última versión: v1.13.5 (1 de diciembre de 2026).",
+   "que_es": "Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual.",
    "que_hace": "Ofrece un constructor visual, acceso al código Python de cada componente para personalizarlo, un playground interactivo para probar flujos paso a paso y orquestación multiagente con gestión de conversación y retrieval. Cada flujo se puede desplegar como API, exportar como JSON para apps Python o publicar como servidor MCP para que lo usen clientes MCP. Integra observabilidad con LangSmith, Langfuse y otros.",
    "como_lo_hace": "Paquete Python (Python 3.10–3.14) que se instala con `uv pip install langflow -U` y se ejecuta con `uv run langflow run`. También hay imagen Docker y Langflow Desktop, que incluye todas las dependencias. Los modelos se conectan por componentes, Ollama entre ellos.",
    "combina_con": [
@@ -24802,7 +24802,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT. Es una especificación de nicho (~700 estrellas).",
+   "que_es": "Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT.",
    "que_hace": "Define endpoints para runs, threads, store y streaming (Agent Streaming Protocol con esquema CDDL y bindings Python/TypeScript). LangGraph Platform implementa un superconjunto.",
    "como_lo_hace": "Incluye la especificación OpenAPI, stubs de servidor en Python (Pydantic V2 y FastAPI) y referencias a la implementación LangGraph.js API.",
    "combina_con": [
@@ -26387,7 +26387,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Última versión: v3.18.3 (3 de diciembre de 2026).",
+   "que_es": "Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.",
    "que_hace": "Cubre el crawling de principio a fin: cola de URLs, reintentos, almacenamiento de resultados, rotación de proxies y gestión de sesiones. Trabaja con HTTP plano (Cheerio, JSDOM) o con navegadores (Playwright, Puppeteer) con la misma interfaz. Por defecto intenta parecer humano para evitar protecciones antibots.",
    "como_lo_hace": "Requiere Node.js 22.13+; se crea un proyecto con `npx crawlee create my-crawler` o se instala con `npm install crawlee playwright`. Se ejecuta en local o en la plataforma Apify. Es TypeScript.",
    "combina_con": [
@@ -26824,7 +26824,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Última versión: v1.11.5 (1 de diciembre de 2026).",
+   "que_es": "Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.",
    "que_hace": "Ofrece cola de URLs, reintentos, almacenamiento, proxies y sesiones con varios crawlers, entre ellos uno HTTP con BeautifulSoup y otro de navegador con Playwright. Intenta parecer humano por defecto. Tiene tipado completo y estilo asíncrono.",
    "como_lo_hace": "Se instala con `pip install 'crawlee[all]'` y `playwright install` para los navegadores, o se crea un proyecto con `uvx 'crawlee[cli]' create my-crawler`. Se ejecuta en local o en Apify.",
    "combina_con": [
@@ -27816,7 +27816,7 @@
       "posicion": 1,
       "puntuacion": 73.2,
       "papel": "recomendado",
-      "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador."
+      "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
      },
      {
       "id": "stagehand",
@@ -28068,14 +28068,14 @@
     "posicion": 1,
     "total": 4,
     "papel": "recomendado",
-    "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador.",
+    "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita.",
     "ranking": [
      {
       "id": "browser-use",
       "posicion": 1,
       "puntuacion": 73.2,
       "papel": "recomendado",
-      "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador."
+      "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
      },
      {
       "id": "stagehand",
@@ -28299,14 +28299,14 @@
     "posicion": 1,
     "total": 5,
     "papel": "recomendado",
-    "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia.",
+    "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API.",
     "ranking": [
      {
       "id": "playwright",
       "posicion": 1,
       "puntuacion": 78.6,
       "papel": "recomendado",
-      "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia."
+      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
      },
      {
       "id": "puppeteer",
@@ -28551,7 +28551,7 @@
       "posicion": 1,
       "puntuacion": 78.6,
       "papel": "recomendado",
-      "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia."
+      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
      },
      {
       "id": "puppeteer",
@@ -29013,7 +29013,7 @@
       "posicion": 1,
       "puntuacion": 78.6,
       "papel": "recomendado",
-      "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia."
+      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
      },
      {
       "id": "puppeteer",
@@ -29246,7 +29246,7 @@
       "posicion": 1,
       "puntuacion": 73.2,
       "papel": "recomendado",
-      "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador."
+      "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
      },
      {
       "id": "stagehand",
@@ -29474,7 +29474,7 @@
       "posicion": 1,
       "puntuacion": 73.2,
       "papel": "recomendado",
-      "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador."
+      "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
      },
      {
       "id": "stagehand",
@@ -30204,7 +30204,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Última versión: v4.9.0 (2 de diciembre de 2026).",
+   "que_es": "Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.",
    "que_hace": "Busca en Reddit, Hacker News, Polymarket y GitHub sin configuración, y con un asistente desbloquea X, YouTube (transcripciones), TikTok, arXiv, Techmeme y otras fuentes. Algunas fuentes opcionales usan servicios de terceros (ScrapeCreators, Bright Data) o sesiones propias. Prioriza lo que la gente vota o apuesta frente a lo que eligen los editores.",
    "como_lo_hace": "Se instala con `npx skills add mvanhorn/last30days-skill -g` (Claude Code, Codex, Cursor, Copilot, Gemini CLI y más de 50 hosts de Agent Skills), o como extensión `.mcpb` en Claude Desktop. Se usa con `/last30days <tema>`. Las fuentes de pago consumen tus créditos.",
    "combina_con": [
@@ -30574,7 +30574,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago; última versión: 0.71.1 (30 de noviembre de 2026).",
+   "que_es": "Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.",
    "que_hace": "Vigila páginas y avisa por Discord, email, Slack, Telegram, webhook y muchos otros canales cuando cambian precios, textos o condiciones. Puede filtrar por selectores, ejecutar pasos de navegador (login, clics) y resumir o filtrar los cambios con un LLM (OpenAI, Gemini, Anthropic u Ollama local). Incluye servidor MCP para conectar asistentes.",
    "como_lo_hace": "Se instala con Docker o Docker Compose (`docker compose up -d`). Los pasos de navegador y las páginas con JavaScript requieren activar Playwright con un navegador aparte. Tiene selector visual para elegir qué parte de la página vigilar.",
    "combina_con": [
@@ -30967,7 +30967,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC. Última versión: 2026.11.23 (23 de noviembre de 2026).",
+   "que_es": "Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC.",
    "que_hace": "Descarga vídeos, audio, listas, subtítulos y metadatos, con selección avanzada de formatos, posprocesado, integración con SponsorBlock y plantillas de nombres. Se mantiene al día con los cambios de los sitios mediante versiones frecuentes. También se usa como librería Python.",
    "como_lo_hace": "Se instala con los binarios oficiales, `pip install -U \"yt-dlp[default]\"` o gestores de paquetes. Usa FFmpeg para unir formatos y convertir. Algunos sitios necesitan cookies o un runtime de JavaScript.",
    "combina_con": [
@@ -31975,7 +31975,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: 2.18.0 (5 de diciembre de 2026).",
+   "que_es": "Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Se conecta a un servidor MCP y permite listar y llamar herramientas, leer recursos, probar prompts y ver los mensajes intercambiados. Ofrece cuatro modos en un solo paquete: interfaz web, CLI, TUI y `mcpdo` (experimental, conexiones persistentes). Gestiona secretos como tokens OAuth y los guarda en el llavero del sistema si existe.",
    "como_lo_hace": "Se ejecuta con `npx @modelcontextprotocol/inspector` (web), `--cli` o `--tui`. La v2 cambia flags y requisitos de Node respecto a la v1. En equipos sin llavero, revisa el aviso del README sobre dónde se guardan los secretos.",
    "combina_con": [
@@ -32178,7 +32178,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Última versión: mcp-use@2.13.1 (3 de diciembre de 2026).",
+   "que_es": "Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.",
    "que_hace": "Ofrece tipado completo, vistas nativas y soporte de MCP Apps, un Inspector integrado y una experiencia pensada para agentes: andamiaje, invocación, inspección, capturas y despliegue desde el propio agente. Incluye ejemplos y opción de despliegue en su plataforma.",
    "como_lo_hace": "Se instala con npm (`mcp-use`) y se crea un proyecto con su CLI; la v2 tiene guía de migración que puede ejecutar el agente. La documentación está en docs.mcp-use.com.",
    "combina_con": [
@@ -32784,7 +32784,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: v2.7.0 (5 de diciembre de 2026).",
+   "que_es": "Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Contiene implementaciones de referencia que muestran funciones de MCP y el uso de los SDK: Everything (servidor de pruebas), Fetch, Filesystem, Git, Memory (grafo de conocimiento), Sequential Thinking y Time. Los servidores antiguos se movieron a servers-archived y la lista de servidores de terceros ahora vive en el MCP Registry. El README advierte que son ejemplos educativos, no soluciones listas para producción.",
    "como_lo_hace": "Cada servidor se ejecuta con `npx` (TypeScript) o `uvx` (Python) desde la configuración del cliente MCP, o con Docker. Están escritos con los SDK oficiales. Revisa los permisos (por ejemplo, las rutas permitidas de Filesystem) antes de usarlos.",
    "combina_con": [
@@ -32987,7 +32987,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Última versión: v1.15.0 (2 de diciembre de 2026).",
+   "que_es": "Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0.",
    "que_hace": "Permite a agentes como Antigravity, Claude, Cursor o Copilot automatizar el navegador, depurar (consola, red), analizar rendimiento con trazas e inspeccionar páginas en vivo. Expone el contenido del navegador al cliente MCP, así que no debe usarse con datos sensibles. Solo soporta oficialmente Google Chrome y Chrome for Testing.",
    "como_lo_hace": "Se añade con `npx -y chrome-devtools-mcp@latest`, como extensión de Gemini CLI o como plugin de otros agentes. Google recopila estadísticas de uso por defecto; se desactivan con `--no-usage-statistics` o con las variables `CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS` o `CI`.",
    "combina_con": [
@@ -33222,7 +33222,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Última versión: v2.3.0 (24 de noviembre de 2026).",
+   "que_es": "Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.",
    "que_hace": "Permite a agentes leer repositorios y código, gestionar issues y PR, analizar código, revisar workflows de Actions y automatizar tareas, organizados en toolsets que se pueden activar o desactivar. Tiene modo de solo lectura y políticas de gobierno para organizaciones. Se publica también como módulo Go.",
    "como_lo_hace": "Se usa en remoto (alojado por GitHub, con OAuth o token) en hosts compatibles, o en local con Docker (`ghcr.io/github/github-mcp-server`) o el binario y un token personal. Hay guías de instalación para Claude, Codex y otros clientes. Limita los toolsets y permisos del token a lo necesario.",
    "combina_con": [
@@ -34329,7 +34329,7 @@
    "name": "public-apis",
    "cat": 5,
    "sub": "directorios",
-   "desc": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+   "desc": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
    "why": "Usos propuestos: Encontrar datos de clima para una demo; Comparar APIs públicas de geocodificación.",
    "how": "El nombre CodeX de un compilador enlazado no es OpenAI Codex; no hereda compatibilidad con agentes",
    "install": "Ver README oficial (sin comando literal documentado). Elige una API y verifica autenticación, HTTPS, límites y licencia en su sitio oficial. Comprueba: Sabes qué datos devuelve y si podrás usarlos en tu proyecto. Guía original: https://github.com/public-apis/public-apis/blob/master/README.md",
@@ -35193,7 +35193,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.",
+   "que_es": "Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.",
    "que_hace": "Ejecuta un segundo agente junto al tuyo que toma notas mientras trabajas; la siguiente sesión empieza con un índice breve de lo importante y carga los detalles solo cuando hacen falta. Registra sesiones de Claude Code, Codex, Cursor, OpenCode y otros 11 agentes; Copilot CLI, Goose, Roo Code, Warp y Zed solo pueden consultar la memoria. Incluye herramientas de búsqueda MCP, un visor web con observaciones citables por ID, cola de revisión y avisos opcionales a Telegram, Discord o Slack.",
    "como_lo_hace": "Se instala con `npx claude-mem install`, que detecta los agentes, registra los hooks o plugins, configura el proveedor de IA y arranca un servicio «worker» local con API y visor web. `npm install -g claude-mem` solo instala el SDK y no registra hooks. Algunos entornos (Pi, DeepSeek Harness) usan el runtime del worker y otros, sin hooks, se observan leyendo los archivos de registro del chat.",
    "combina_con": [
@@ -35424,7 +35424,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. Muy activa; en abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco abierto.",
+   "que_es": "Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. En abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco abierto.",
    "que_hace": "Recuerda preferencias y contexto a nivel de usuario, sesión y agente para personalizar respuestas. El algoritmo nuevo extrae en una sola pasada y solo añade (no sobrescribe), trata los hechos confirmados por el agente como de primera clase, enlaza entidades y combina recuperación semántica, BM25 y por entidades con razonamiento temporal. Sus cifras publicadas (92,5 en LoCoMo, 94,4 en LongMemEval) corresponden a la plataforma gestionada, que incluye componentes propietarios.",
    "como_lo_hace": "Se usa como biblioteca (`pip install mem0ai` o `npm install mem0ai`), como servidor autoalojado (`cd server && docker compose up -d`, en el puerto 3000, con autenticación activada por defecto) o en la nube. Tiene CLI (`@mem0/cli` o `mem0-cli`) y SDK multiplataforma; admite varios LLM y bases vectoriales, entre ellos Ollama y Qdrant según su documentación.",
    "combina_con": [
@@ -35674,7 +35674,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.",
+   "que_es": "Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.",
    "que_hace": "Guarda el historial de conversaciones de forma literal (sin resumir ni parafrasear) y lo recupera con búsqueda semántica, organizado en «alas» (personas y proyectos), «salas» (temas) y «cajones» (contenido original) para acotar las búsquedas. Según su README, alcanza 96,6 % R@5 en LongMemEval sin llamadas a API; es una medición del propio proyecto. Puede funcionar como memoria privada local, como «cerebro compartido» o como cliente de un hub existente.",
    "como_lo_hace": "Paquete Python (`pip install mempalace`) con CLI y servidor MCP, y una imagen de contenedor. El backend de recuperación es intercambiable y por defecto usa ChromaDB. Publica tres skills (`npx skills add MemPalace/mempalace`) para instalación guiada, recuerdo antes de responder y delegación; la skill de instalación configura el MCP pero no lo instala por sí sola. Nada sale de tu máquina salvo que lo actives.",
    "combina_con": [
@@ -36580,7 +36580,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Memoria persistente de código abierto (Apache 2.0) para sesiones de programación y agentes, de rohitg00, que se presenta como implementación del patrón «LLM Wiki» de Karpathy con puntuación de confianza, ciclo de vida, grafos y búsqueda híbrida. Muy activo (v0.9.33).",
+   "que_es": "Memoria persistente de código abierto (Apache 2.0) para sesiones de programación y agentes, de rohitg00, que se presenta como implementación del patrón «LLM Wiki» de Karpathy con puntuación de confianza, ciclo de vida, grafos y búsqueda híbrida.",
    "que_hace": "Captura las sesiones de Claude Code, GitHub Copilot CLI, Cursor, Gemini CLI, Codex CLI, Hermes, OpenClaw, pi, OpenCode, DeepSeek Harness y cualquier cliente MCP, hace buscables decisiones y arreglos y permite a otro agente retomar historial, lecciones y traspasos. Elimina secretos al capturar, permite reproducir sin conexión y ofrece un visor en vivo para explorar, editar, exportar y olvidar memorias.",
    "como_lo_hace": "Requiere Node.js 20+; se ejecuta con `npx -y @agentmemory/agentmemory@latest`. Sin clave usa búsqueda por palabras clave (BM25) y coincidencias estructurales del grafo; con embeddings locales o remotos añade búsqueda semántica. La API queda en `localhost:3111` y el visor en `localhost:3113`, ambos solo en loopback por defecto; la configuración vive en `~/.agentmemory/.env`.",
    "combina_con": [
@@ -36802,7 +36802,7 @@
     "previous_source": "https://github.com/letta-ai/letta/blob/main/README.md"
    },
    "source_archived": false,
-   "que_es": "Letta Code es el harness de agentes con estado de Letta (los creadores de MemGPT y de «sleep-time compute»), con licencia Apache 2.0, escrito en TypeScript. Es el código activo del proyecto Letta: el repositorio `letta-ai/letta` ahora solo remite aquí y guarda el antiguo servidor de la API V1 en su rama `archive`. Muy activo, con releases casi diarias (v0.34.63 el 15/11/2026).",
+   "que_es": "Letta Code es el harness de agentes con estado de Letta (los creadores de MemGPT y de «sleep-time compute»), con licencia Apache 2.0, escrito en TypeScript. Es el código activo del proyecto Letta: el repositorio `letta-ai/letta` ahora solo remite aquí y guarda el antiguo servidor de la API V1 en su rama `archive`. Publica releases casi a diario (v0.34.63 el 15/11/2026).",
    "que_hace": "Crea agentes con memoria, identidad y sentido de la experiencia que aprenden a lo largo del tiempo reescribiendo su propia memoria, skills, prompts e incluso el harness (mediante mods). Pueden usarse de forma interactiva o como agentes siempre activos y proactivos, con «sueños» periódicos (`/sleeptime`), diagnóstico (`/doctor`), búsqueda en todos los mensajes y agentes, subagentes y llamadas entre agentes, hooks, permisos, crons y heartbeats. Se habla con el mismo agente desde la CLI, el navegador y el móvil (chat.letta.com) o canales como Slack, Telegram, Discord y canales propios.",
    "como_lo_hace": "Todo el contexto, bloques de memoria incluidos, se versiona con git (MemFS) y puede sincronizarse con un repositorio propio. Carga skills globales (`~/.letta`), de proyecto (`.agents/skills`) y de agente, e instala skills externas con `letta skills install` desde GitHub, ClawHub o Hermes Skills Hub. Se instala con `npm install -g @letta-ai/letta-code` o con `uv tool install letta` o `pipx install letta` (Python 3.9+, Node incluido; Linux glibc 2.28+, macOS 14+, Windows x64). Letta Cloud es el backend por defecto (`letta backend local` lo cambia), las claves propias se configuran con `/connect` y `letta server` conecta equipos remotos; la exportación AgentFile (.af) se eliminó.",
    "combina_con": [
@@ -37041,7 +37041,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Muy activa (v3.7.2) y parte del ecosistema Gentle-AI.",
+   "que_es": "Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.",
    "que_hace": "Da a tu agente una memoria única entre sesiones, local o en la nube, independiente del agente. Tiene 14 destinos de configuración (Claude Code, Pi, OpenCode, Gemini CLI, Codex, Antigravity, Windsurf, Qwen Code, Kiro, Cursor, VS Code Copilot, Kilo Code, Kimi Code, CommandCode) además de cualquier agente compatible con MCP. Permite compartir memoria por Git Sync y replicarla opcionalmente con Engram Cloud.",
    "como_lo_hace": "Un único binario en Go sin dependencias, con SQLite y búsqueda de texto completo FTS5, expuesto mediante CLI, API HTTP, MCP (stdio) y una TUI interactiva. Los datos se guardan en `~/.engram` (configurable con `ENGRAM_DATA_DIR`); la base SQLite local es la fuente de verdad y Git Sync exporta fragmentos comprimidos para otras máquinas.",
    "combina_con": [
@@ -37277,7 +37277,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. Muy activo: la versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene servicio en la nube opcional.",
+   "que_es": "Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. La versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene servicio en la nube opcional.",
    "que_hace": "Extrae conocimiento de documentos no estructurados con formatos complejos mediante comprensión profunda de documentos y troceado por plantillas explicables, con citas para reducir alucinaciones. Desde 2026 añade «compilación de conocimiento» (wikis, grafos, árboles, PageIndex, mapas mentales, líneas de tiempo y skills por documento o conjunto), RAG agéntico con cuatro niveles de razonamiento, ingesta de sitios web por sitemap y de Google BigQuery con sincronización incremental.",
    "como_lo_hace": "Se despliega con Docker Compose (Docker ≥ 24.0.0, Compose ≥ v2.26.1) y una configuración inicial recomendada de 4 núcleos, 16 GB de RAM y 50 GB de disco; usa MySQL por defecto y un motor de documentos Elasticsearch o Infinity (con Elasticsearch hay que subir `vm.max_map_count` a 262144). La interfaz se sirve en el puerto 80. Desde código requiere Go 1.27, Clang 20, LLD 20 y CMake ≥ 4.0. Admite modelos locales según su guía.",
    "combina_con": [
@@ -37522,7 +37522,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). MIT y muy activo; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.",
+   "que_es": "Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). Licencia MIT; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.",
    "que_hace": "Extrae entidades y relaciones de los documentos para construir un grafo y combina recuperación por grafo y por vectores, con reranker, citas, borrado de documentos con regeneración del grafo y procesamiento multimodal (tablas, imágenes, ecuaciones) vía MinerU o Docling. Ofrece cuatro estrategias de troceado, LLM distintos por rol (extracción, consulta, palabras clave, visión), una interfaz web para insertar, consultar y visualizar el grafo, evaluación con RAGAS y trazas con Langfuse.",
    "como_lo_hace": "Biblioteca y servidor Python (`pip install \"lightrag-hku[api]\"`, luego `lightrag-server`) con la WebUI precompilada. Por defecto guarda KV, vectores y grafo en archivos locales, solo apto para pruebas; para producción recomienda PostgreSQL, que cubre los cuatro tipos de almacenamiento, y admite MongoDB, OpenSearch, Neo4j, Milvus y otros. Un asistente despliega embeddings, reranker y almacenamiento con Docker. El modelo de embeddings debe fijarse antes de indexar.",
    "combina_con": [
@@ -38502,7 +38502,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.",
+   "que_es": "Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.",
    "que_hace": "Organiza y busca grandes volúmenes de datos no estructurados (texto, imágenes, multimodal) por similitud vectorial, con soporte de los principales tipos de índice, búsqueda de texto completo con BM25 mediante vectores dispersos y búsqueda híbrida. Sirve desde prototipos hasta despliegues distribuidos de miles de millones de vectores.",
    "como_lo_hace": "Arquitectura distribuida nativa de Kubernetes que separa cómputo y almacenamiento, con aceleración por CPU y GPU. Se usa con el SDK `pymilvus` (`MilvusClient`); Milvus Lite (`pymilvus[milvus-lite]`) crea una base local en un archivo para empezar, y para servidor se despliega en Docker (standalone) o en Kubernetes.",
    "combina_con": [
@@ -39006,7 +39006,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.",
+   "que_es": "Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.",
    "que_hace": "Guarda documentos y embeddings y permite búsqueda vectorial, híbrida y de texto completo con una API mínima de cuatro funciones. Sirve para prototipos de RAG en memoria y para servidores persistentes.",
    "como_lo_hace": "Cliente Python (`pip install chromadb`) o JavaScript (`npm install chromadb`); funciona en memoria dentro del proceso, con persistencia local o en modo cliente-servidor con `chroma run --path <ruta>`.",
    "combina_con": [
@@ -49419,7 +49419,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». Muy activo; la versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.",
+   "que_es": "Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». La versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.",
    "que_hace": "Sirve texto, visión, voz, imágenes, video y embeddings desde una sola API en los formatos de OpenAI, Anthropic y ElevenLabs, con más de 80 backends. Incluye chats y agentes guardados que usan herramientas, servidores MCP, archivos y skills, un agente de terminal (`local-ai chat`) que pide aprobación para acciones con efectos y, en compilaciones de desarrollo, usuarios, roles, cuotas y complementos como Office, Sandbox o conectores de Telegram, Slack y Discord.",
    "como_lo_hace": "Servidor en Go que descarga cada backend como imagen separada solo cuando un modelo lo necesita y detecta la GPU (NVIDIA, AMD, Intel, Apple Silicon, Vulkan, Jetson) o funciona solo con CPU. Se instala con un script que verifica sumas de comprobación, con Docker (`localai/localai`, imágenes específicas por GPU) o con la app de escritorio para Linux y macOS. La interfaz y la API quedan en el puerto 8080; los modelos se cargan desde su galería o desde Hugging Face.",
    "combina_con": [
@@ -49850,7 +49850,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Proyecto de 2026 muy activo (v1.1.20).",
+   "que_es": "Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Es un proyecto de 2026.",
    "que_hace": "Detecta CPU, RAM, GPU, VRAM y memoria unificada, puntúa cada modelo por calidad, velocidad, ajuste y contexto, y recomienda cuantizaciones (GGUF, AWQ, GPTQ, EXL2) que funcionarán bien. Admite varias GPU, modelos MoE, estimación de velocidad y planificación de modelos repartidos en varias máquinas (por ejemplo con Ray y vLLM). También permite medir tokens por segundo reales y aportar resultados al proyecto.",
    "como_lo_hace": "Ofrece una TUI interactiva (por defecto), un modo CLI clásico, un panel web y una API REST (`/api/v1/system`, `/api/v1/models`). Detecta NVIDIA CUDA, Apple Silicon, AMD ROCm e Intel OneAPI e integra proveedores locales como Ollama, llama.cpp, MLX, Docker Model Runner y LM Studio. Se instala con Homebrew, Scoop o desde sus binarios, en macOS, Linux y Windows.",
    "combina_con": [
@@ -51099,7 +51099,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise); muy activa (v2.2.2).",
+   "que_es": "Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise).",
    "que_hace": "Reúne chat con varios modelos (incluida la comparación de respuestas en una misma conversación), agentes con instrucciones, espacios de trabajo, modelos y permisos propios que trabajan con archivos, ejecutan comandos y automatizan el navegador o el equipo. Permite ampliar con skills y servidores MCP, programar tareas, conectar agentes a mensajería («Channels»), crear bases de conocimiento locales desde archivos, carpetas y webs, y generar imágenes.",
    "como_lo_hace": "Aplicación de escritorio que conecta proveedores en la nube (OpenAI, Anthropic, Gemini y servicios compatibles) y modelos locales vía Ollama y LM Studio, con gestión centralizada de claves y modelos. Se descarga desde su web; la edición Enterprise añade gestión centralizada de modelos y despliegue privado.",
    "combina_con": [
@@ -51628,7 +51628,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. Muy activa (v0.8.8 descrita en el README; sin releases formales en GitHub).",
+   "que_es": "Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.",
    "que_hace": "Unifica en una interfaz OpenAI, Azure, Anthropic, AWS Bedrock, Google/Vertex y cualquier API compatible con OpenAI (Ollama, groq, Mistral, together.ai y otros) mediante endpoints personalizados. Incluye agentes con herramientas y MCP, artefactos, intérprete de código, búsqueda de archivos, generación de imágenes, búsqueda en conversaciones y, en la v0.8.8, una API de gestión de agentes (beta), espacios de trabajo adjuntos (muy experimental) con controles de aprobación de código, visor de trazas y exportación por OpenTelemetry con identidad de trazas para Langfuse.",
    "como_lo_hace": "Aplicación Node.js/React configurada con `librechat.yaml`. El Docker Compose del repositorio levanta la API con MongoDB, Meilisearch para búsqueda, PostgreSQL con pgvector y un servicio RAG API para archivos; la interfaz suele quedar en el puerto 3080 [DATO NO VERIFICADO: puerto por defecto, tomado de la documentación].",
    "combina_con": [
@@ -53435,7 +53435,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "API de Python no oficial y skill para agentes para Google NotebookLM, rebautizado como Gemini Notebook en julio de 2026, creada por teng-lin. MIT y muy activa (v0.8.6); usa APIs no documentadas de Google que pueden cambiar sin aviso y no tiene afiliación con Google.",
+   "que_es": "API de Python no oficial y skill para agentes para Google NotebookLM, rebautizado como Gemini Notebook en julio de 2026, creada por teng-lin. Licencia MIT; usa APIs no documentadas de Google que pueden cambiar sin aviso y no tiene afiliación con Google.",
    "que_hace": "Da acceso programático a NotebookLM, incluidas funciones que la web no expone: importación masiva de fuentes (URL, PDF, YouTube, Google Drive), consultas de investigación con importación automática, y generación de resúmenes en audio (podcasts), videos, presentaciones, cuestionarios, tarjetas, infografías, tablas, mapas mentales y guías de estudio. Descarga los artefactos (MP3, MP4, PDF, PNG, CSV, JSON, Markdown) en lote y exporta a Docs/Sheets.",
    "como_lo_hace": "Biblioteca Python asíncrona con CLI, un servidor REST local con rutas protegidas y una skill para Claude Code, Codex y otros agentes (instalable con `npx skills add` o `notebooklm skill install`). Se autentica con tu sesión de Google y está sujeta a límites de uso; recomendada para prototipos, investigación y proyectos personales.",
    "combina_con": [
@@ -53642,7 +53642,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. MIT y muy activo (v0.16.5); el repositorio se renombró a `gemini-notebook-mcp-cli`. Las cuentas personales se prueban con regularidad; el soporte Enterprise es experimental.",
+   "que_es": "CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. Licencia MIT; el repositorio se renombró a `gemini-notebook-mcp-cli`. Las cuentas personales se prueban con regularidad; el soporte Enterprise es experimental.",
    "que_hace": "Permite crear y gestionar cuadernos, fuentes y artefactos (por ejemplo videos y presentaciones) desde la terminal con `nlm` o desde asistentes de IA vía MCP. El asistente `nlm setup` detecta las herramientas instaladas y las conecta: Claude Code, Claude Desktop, Codex CLI/ChatGPT, Gemini CLI, Cursor, Windsurf, Cline, Antigravity, GitHub Copilot y otras.",
    "como_lo_hace": "Se instala con `uv tool install notebooklm-mcp-cli` y se autentica con `nlm login` usando tu cuenta de Google. Ofrece almacenamiento protegido del inicio de sesión (cifrado con la clave en el llavero del sistema) mediante `nlm auth storage set protected`; servidores, cron o Docker pueden seguir usando el archivo plano. Depende de APIs no oficiales que pueden cambiar.",
    "combina_con": [
@@ -53959,7 +53959,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -54194,7 +54194,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -54422,7 +54422,7 @@
     "posicion": 3,
     "total": 6,
     "papel": "alternativa",
-    "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada.",
+    "cuando": "Si quieres componentes React que sigan Material Design de Google.",
     "ranking": [
      {
       "id": "ant-design",
@@ -54443,7 +54443,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -55047,7 +55047,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc. Es madura y muy activa (v3.2.7).",
+   "que_es": "Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.",
    "que_hace": "Combina la accesibilidad de React Aria (teclado, foco, lectores de pantalla conformes a WCAG) con estilos utilitarios de Tailwind CSS v4. Ofrece una API de componentes compuestos (`Card.Header`, `Card.Content`), no necesita un Provider envolvente y apunta a SaaS, paneles y tiendas. Es 'AI-native': incluye servidor MCP (`@heroui/react-mcp`), `llms.txt` y skills de agente.",
    "como_lo_hace": "Se instala con `npm install @heroui/styles @heroui/react`, con importaciones por componente disponibles. Requiere Tailwind CSS v4 y no usa CSS-in-JS en tiempo de ejecución. El servidor MCP se instala en Cursor, Claude Code, Windsurf u otros clientes MCP.",
    "combina_con": [
@@ -55148,7 +55148,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -55290,7 +55290,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather). Es muy activa (1.73.0).",
+   "que_es": "Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather).",
    "que_hace": "Ofrece iconos de trazo uniforme para proyectos digitales y no digitales, con paquetes oficiales para JavaScript puro, React, Vue, Svelte, Angular, Astro, Preact, Solid, React Native y SVG estático. Hay un plugin de Figma y una web para buscar y personalizar iconos (tamaño, grosor, color).",
    "como_lo_hace": "Se instala con el paquete del framework (por ejemplo, `lucide-react`) e importa solo los iconos usados, lo que permite el tree-shaking. Los iconos son componentes SVG configurables por props.",
    "combina_con": [
@@ -55825,7 +55825,7 @@
    "name": "daisyUI",
    "cat": 9,
    "sub": "estilos",
-   "desc": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
+   "desc": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
    "why": "Usos propuestos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo.",
    "how": "Es un plugin de estilos y clases de Tailwind; sigue la guía de la versión instalada para configurar el CSS",
    "install": "Comando documentado: `npm i -D daisyui@latest`. Fuente: https://daisyui.com/docs/install/ (sección «Install daisyUI as a Tailwind plugin»). Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente, úsalo dentro de ese agente. Guía original: https://daisyui.com/docs/install/",
@@ -56125,7 +56125,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework CSS utility-first (MIT) de Tailwind Labs. Es el estándar de facto en muchos stacks modernos de frontend, muy maduro y activo (v4.3.5).",
+   "que_es": "Framework CSS utility-first (MIT) de Tailwind Labs.",
    "que_hace": "Proporciona clases utilitarias (espaciado, color, tipografía, layout y otras) para construir interfaces directamente en el marcado. Genera solo el CSS que se usa. La v4 configura el tema con CSS (`@theme`), incluye Preflight (un reset basado en modern-normalize) y admite variantes, modo oscuro y plugins.",
    "como_lo_hace": "Se instala como plugin de Vite (`npm install tailwindcss @tailwindcss/vite`), mediante PostCSS o con la CLI, y se importa con `@import \"tailwindcss\"`. Funciona con cualquier framework. La migración de v3 a v4 cambia la configuración, que pasa de `tailwind.config.js` a CSS, así que conviene usar la herramienta de actualización oficial.",
    "combina_con": [
@@ -58249,7 +58249,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "SDK de tldraw para construir apps de lienzo infinito en React. Usa una licencia propia (GitHub la marca NOASSERTION): se puede usar libremente en desarrollo, pero **producción requiere una clave de licencia** de tldraw, así que no es open source OSI. Los starter kits sí son MIT. Es muy activo (v5.6.0).",
+   "que_es": "SDK de tldraw para construir apps de lienzo infinito en React. Usa una licencia propia (GitHub la marca NOASSERTION): se puede usar libremente en desarrollo, pero **producción requiere una clave de licencia** de tldraw, así que no es open source OSI. Los starter kits sí son MIT.",
    "que_hace": "Ofrece un motor de lienzo completo con dibujo sensible a la presión, formas, texto enriquecido, flechas, ajuste, imágenes y vídeo, y exportación. Permite crear formas, herramientas, enlaces y UI propios, y controlar el lienzo con su Editor API. Incluye multijugador autoalojable (`@tldraw/sync`). Los starter kits cubren multijugador, agentes de IA que leen y modifican el lienzo, constructores de workflows, chat con lienzo, pipelines de imágenes y shaders.",
    "como_lo_hace": "Se instala con `npm i tldraw` o arranca un proyecto con `npx create-tldraw@latest`. El kit multijugador usa Cloudflare Durable Objects, el mismo stack que tldraw.com. Al ser un lienzo DOM, permite embeber webs, YouTube o Figma.",
    "combina_con": [
@@ -58364,7 +58364,7 @@
    "sub": "diseno",
    "desc": "Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.",
    "why": "Usos propuestos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.",
-   "how": "Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado",
+   "how": "Conectas tu cuenta de Claude Code o de ChatGPT/Codex y ese agente edita una copia de trabajo del repositorio. Según su README, admite conectores MCP para sumar herramientas y contexto.",
    "install": "Ver README oficial (sin comando literal documentado): descarga la aplicación desde https://www.onlook.com/install (macOS o Windows x64). Para compilar desde código en Mac sigue https://github.com/onlook-dev/onlook/blob/main/SOURCE_BUILD.md. Durante la configuración conecta tu cuenta de Claude Code o Codex y crea un proyecto a partir de un repositorio de prueba.",
    "cases": [
     "Ajustar una interfaz React de forma visual",
@@ -58488,7 +58488,7 @@
     },
     {
      "id": "codex",
-     "motivo": "Alternativa a Claude Code como agente conectado: Onlook acepta tu cuenta de ChatGPT/Codex (README de Onlook).",
+     "motivo": "Onlook no trae modelo propio: si usas ChatGPT/Codex, conectas esa cuenta y Codex escribe los cambios que pides en el lienzo (README de Onlook).",
      "orden_instalacion": "Instala y autentica Codex antes de abrir Onlook."
     },
     {
@@ -58883,7 +58883,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Es muy activo (v1.88.0). Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje continuo.",
+   "que_es": "Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje continuo.",
    "que_hace": "Conecta un agente ya construido en cualquier framework con una interfaz de chat, UI generativa, estado compartido entre agente y app, y human-in-the-loop. Soporta AG-UI 1.0, A2UI y MCP Apps. Tiene integraciones documentadas con LangGraph, Mastra, CrewAI, Google ADK, AG2, Agno, LlamaIndex, Strands y Microsoft Agent Framework, entre otros.",
    "como_lo_hace": "Paquetes npm (`@copilotkit/react-core`, `@copilotkit/runtime`), un asistente de onboarding que puede ejecutar un agente de programación (`npx copilotkit@latest onboard start`) y plantillas (`npx copilotkit@latest create`). El runtime se despliega en tu backend y la UI va en React.",
    "combina_con": [
@@ -60137,7 +60137,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. Muy popular y activa (v2.15.0); el README promociona otros productos del mismo equipo.",
+   "que_es": "Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.",
    "que_hace": "Su generador de sistemas de diseño analiza los requisitos del proyecto y propone un sistema completo: estilo, paleta (192 paletas por tipo de producto), tipografías (74 combinaciones con Google Fonts), patrones y antipatrones. Cubre 22 stacks, entre ellos React, Next.js, Astro, Vue, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose y Angular.",
    "como_lo_hace": "Datos estructurados y un script de búsqueda en Python 3 (solo biblioteca estándar, sin red) que consulta el agente. Se instala como plugin de Claude Code (`/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill`) o con su CLI (`npx ui-ux-pro-max-cli init --ai claude` y otros agentes).",
    "combina_con": [
@@ -60365,7 +60365,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.",
+   "que_es": "Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.",
    "que_hace": "Parte de un único sistema (plantilla HTML y CSS con una sección por pantalla y bordes de contenido iguales), incluye fragmentos de interfaz reales y fotografías de archivos abiertos con crédito, y ejecuta un verificador antes de entregar. Incluye variantes como minimalista, brutalista industrial o una para Stitch.",
    "como_lo_hace": "Se instala con `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"` o como plugin de Claude Code. Sus scripts requieren Node 22+ y Chrome, Edge o Chromium instalado; ffmpeg es opcional para generar WebP.",
    "combina_con": [
@@ -60592,7 +60592,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).",
+   "que_es": "«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.",
    "que_hace": "Ofrece comandos para dirigir el diseño (`polish`, `bolder`), revisarlo (`critique` puntúa con heurísticas de usabilidad; `audit` revisa accesibilidad) y planificarlo (`shape`, `init` escribe PRODUCT.md, `document` escribe DESIGN.md). Incluye un detector determinista con 62 reglas, sin LLM, para los tics típicos de la IA: Inter en todo, degradados morado-azul, tarjetas anidadas.",
    "como_lo_hace": "Se instala con `npx impeccable install` en la raíz del proyecto y se inicia con `/impeccable init`. Funciona con Claude Code, Cursor, Codex CLI, Copilot, Gemini CLI, OpenCode, Kiro y muchos otros. `npx impeccable detect` analiza directorios o páginas renderizadas (usa Chrome o Edge) y emite JSON o anotaciones de GitHub Actions; guarda su estado en `.impeccable/`.",
    "combina_con": [
@@ -69867,7 +69867,7 @@
     "local_note": "El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma",
     "cost_note": "La ruta propia no exige API; GPU, datos y licencias de componentes aparte",
     "hardware_note": "Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "review": "documented",
     "sources": [
      "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
@@ -69898,7 +69898,7 @@
     "command_status": "documented",
     "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05"
    },
    "first_step": "Sintetiza una frase corta con una voz autorizada y compara inteligibilidad antes de entrenar",
    "one": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
@@ -69919,7 +69919,7 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
     "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
     "previous_source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
@@ -74768,7 +74768,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0. Es de nicho (~650 estrellas) y no cambia desde marzo de 2026.",
+   "que_es": "Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0. No cambia desde marzo de 2026.",
    "que_hace": "Obtiene el artículo, genera un guion corto, busca imágenes, produce narración y renderiza el vídeo con un flujo de revisión en una interfaz CMS.",
    "como_lo_hace": "Requiere Python 3.12, Node, uv y FFmpeg (`brew install uv node ffmpeg`). Renderiza con Remotion, cuya licencia el README pide revisar para uso comercial; las fuentes Reuters o AP requieren credenciales.",
    "combina_con": [
@@ -74968,7 +74968,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Remotion Superpowers, plugin que conecta voz en off, música, efectos, material de archivo, imágenes y clips de IA, subtítulos y un ciclo de revisión con Remotion a través del agente, de DojoCodingLabs. Licencia MIT. Es de nicho (~170 estrellas, v2.3.0).",
+   "que_es": "Remotion Superpowers, plugin que conecta voz en off, música, efectos, material de archivo, imágenes y clips de IA, subtítulos y un ciclo de revisión con Remotion a través del agente, de DojoCodingLabs. Licencia MIT.",
    "que_hace": "Convierte un prompt en un MP4 terminado orquestando servicios audiovisuales externos y las skills oficiales de Remotion y ElevenLabs.",
    "como_lo_hace": "Requiere Node.js 22.18+ y las skills oficiales, que instala `/setup`. El servidor opcional de ElevenLabs usa uv y está deprecado en origen; varias funciones requieren claves de servicios externos.",
    "combina_con": [
@@ -77004,7 +77004,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales; muy activa (serie 4.2).",
+   "que_es": "Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales.",
    "que_hace": "Analiza PDF, imágenes escaneadas, Word, PowerPoint y Excel con reconocimiento de fórmulas en línea, diseño complejo y fusión de tablas entre páginas, y aprovecha la estructura de PDF etiquetados. Un mismo modelo de documento se renderiza a nueve destinos (Markdown, HTML, LaTeX, DOCX, EPUB, PDF y otros). Incluye WebUI con navegación entre original y resultado, API de tareas asíncronas `/v1/tasks`, router multiservicio y una skill para agentes.",
    "como_lo_hace": "Paquete Python (recomendado en entorno uv con Python 3.12: `uv pip install -U \"mineru>=4.0,<5\"`) con SDK, API V1, conversión por lotes, router y WebUI Gradio. Funciona en CPU en Windows, Linux y macOS y acelera en GPU Intel, AMD, NVIDIA (ONNX) y Apple Silicon; los modelos pequeños usan ONNX o Torch y el VLM puede servirse con llama.cpp, vLLM o LMDeploy. En Windows con NVIDIA y `mineru[full]` hay que instalar aparte un torch con GPU.",
    "combina_con": [
@@ -77697,7 +77697,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.",
+   "que_es": "Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.",
    "que_hace": "Detecta en 10–50 ms si un PDF es de texto, escaneado, de imagen o mixto, con puntuación de confianza y decisión de OCR por página, y convierte los PDF de texto a Markdown limpio en local en menos de 200 ms (encabezados, listas, código, tablas, negritas, varias columnas, texto RTL). Según Firecrawl evita servicios de OCR caros en cerca del 54 % de los PDF. Marca codificaciones de fuente rotas para recurrir a OCR y puede ejecutar OCR selectivo con PP-OCRv6 Small solo en las páginas que lo necesitan.",
    "como_lo_hace": "Analiza el documento una sola vez y comparte el resultado entre detección y extracción; usa los flujos de contenido del PDF, coordenadas y fuentes, detección de tablas por rectángulos y por alineación, y decodificación CID/ToUnicode. Se instala con `pip install pdf-inspector`, `npm install @firecrawl/pdf-inspector` o como crate de Rust.",
    "combina_con": [
@@ -79265,7 +79265,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.",
+   "que_es": "Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.",
    "que_hace": "Según su documentación, ofrece más de 50 herramientas para editar, unir, dividir, firmar, censurar, convertir, aplicar OCR y comprimir PDF, con canalizaciones sin código en la interfaz y API REST para casi todas. Funciona como app de escritorio, en el navegador o autoalojado con API privada; interfaz en más de 40 idiomas, y SSO y auditoría en la oferta Enterprise.",
    "como_lo_hace": "Servidor Java (imagen basada en Eclipse Temurin) con frontend TypeScript, que incluye en su imagen herramientas como OCRmyPDF, Tesseract, LibreOffice (vía unoserver), QPDF, Ghostscript, Calibre e ImageMagick. Arranque rápido con `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`; también desktop y Kubernetes.",
    "combina_con": [
@@ -79485,7 +79485,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Muy activa (v1.9.11) y con servicio público gratuito en línea.",
+   "que_es": "Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Tiene servicio público gratuito en línea.",
    "que_hace": "Traduce PDF manteniendo fórmulas, gráficos, índice y anotaciones, y genera un PDF traducido y otro bilingüe. Admite varios idiomas y servicios de traducción (entre ellos Google, DeepL, OpenAI y MiniMax). En 2026 añadió un modo `--ultrafast` para PDF de texto, OCR experimental y un núcleo de traducción v2.0 en modo `--mode precise`.",
    "como_lo_hace": "Aplicación Python que se instala con `uv tool install --python 3.12 pdf2zh` y se usa por CLI (`pdf2zh documento.pdf`), interfaz interactiva en el puerto 7860 (`pdf2zh -i`) o Docker (`byaidu/pdf2zh`). El modo rápido usa pdf-inspector y se salta el análisis de diseño ONNX y el OCR.",
    "combina_con": [
@@ -82757,7 +82757,7 @@
     "local_note": "CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas",
     "cost_note": "La ejecución local no necesita API de pago; hardware y modelos tienen sus costes y condiciones; el servicio web tiene términos independientes",
     "hardware_note": "Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "review": "documented",
     "sources": [
      "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md"
@@ -82786,7 +82786,7 @@
     "command_status": "documented",
     "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05"
    },
    "first_step": "Genera una pieza muy corta y revisa duración, coherencia y recursos consumidos",
    "first_try": {
@@ -82806,7 +82806,7 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
     "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
     "previous_source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
@@ -87785,7 +87785,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación). Es de nicho (~880 estrellas, v3.0.0).",
+   "que_es": "BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación).",
    "que_hace": "Ofrece modelos acelerados con TransformerEngine (ESM-2, AMPLIFY, Llama 3, Mixtral, etc.) y recetas autocontenidas para escalar de una GPU a multinodo con FSDP y FP8. Está pensado para desarrolladores de modelos y científicos que ajustan modelos con datos propios.",
    "como_lo_hace": "Cada receta es un contenedor Docker (`docker build` y `docker run --gpus all … train.py`). Es compatible con HF Accelerate, PyTorch Lightning o PyTorch puro, y requiere GPU NVIDIA.",
    "combina_con": [
@@ -88594,7 +88594,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Última versión: v0.1.18 (27 de noviembre de 2026).",
+   "que_es": "MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.",
    "que_hace": "Mantiene las capacidades de OpenCode (múltiples proveedores, TUI, LSP, MCP, plugins) y añade memoria persistente, gestión inteligente de contexto, orquestación de subagentes, bucles autónomos guiados por objetivos y checkpoints automáticos. Incluye búsqueda web con Exa o Tavily.",
    "como_lo_hace": "Se instala con `curl -fsSL https://mimo.xiaomi.com/install | bash` o PowerShell. Admite cualquier proveedor de LLM y puede usar opcionalmente skills de `.opencode/skills`.",
    "combina_con": [
@@ -89879,7 +89879,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última release es la v0.8.2 (9 de marzo de 2025). Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).",
+   "que_es": "Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última versión publicada es la v0.8.2 (9 de marzo de 2025), aunque GitHub sigue marcando la v0.8.1 como la más reciente. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).",
    "que_hace": "Recibe un requisito de una línea y simula una empresa de software con roles de product manager, arquitecto, project manager e ingeniero. Produce historias de usuario, análisis competitivo, requisitos, estructuras de datos, APIs, documentos y código. Sigue procedimientos operativos estándar (SOPs) codificados como prompts. El repositorio también incluye código de los artículos de investigación del equipo.",
    "como_lo_hace": "Python 3.9 a 3.11 (no admite 3.12+), instalable con `pip install --upgrade metagpt`. Requiere Node.js y pnpm para algunas funciones. Se configura con `~/.metagpt/config2.yaml`, donde se define el proveedor de LLM: OpenAI, Azure, Ollama y otros según la documentación. Por la versión antigua de Python y la falta de releases, conviene aislarlo en un entorno propio.",
    "combina_con": [
@@ -89899,7 +89899,7 @@
      "orden_instalacion": "MetaGPT genera el esqueleto; después itera sobre él con un agente de programación."
     }
    ],
-   "descripcion_notas": "Alternativas (elige una): crewai. Mantenimiento bajo: sin releases desde 2024.",
+   "descripcion_notas": "Alternativas (elige una): crewai. Mantenimiento bajo: sin versiones desde marzo de 2025.",
    "descripcion_fuentes": [
     "https://github.com/FoundationAgents/MetaGPT/blob/main/README.md",
     "https://docs.deepwisdom.ai/main/en/guide/get_started/configuration/llm_api_configuration.html"
@@ -93538,7 +93538,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Es pequeño (~400 estrellas, v0.2.1) y su último cambio es de diciembre de 2025; su README está en chino.",
+   "que_es": "OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Su último cambio es de diciembre de 2025 y su README está en chino.",
    "que_hace": "Ofrece copy trading (seguir carteras) y trading automático en Solana, inspirado en GMGN Bot, con las claves privadas bajo tu control. El propio autor lo describe como práctica para aprendizaje, no apta para producción.",
    "como_lo_hace": "Se despliega con Docker o Podman Compose y se configura con una wallet y un RPC de Solana.",
    "combina_con": [
@@ -95213,7 +95213,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Open RV, visor de imágenes y secuencias para artistas de VFX y animación, de la Academy Software Foundation. Licencia Apache-2.0 con componentes bajo otras licencias (GitHub muestra NOASSERTION). Tiene ~800 estrellas (v4.0.2).",
+   "que_es": "Open RV, visor de imágenes y secuencias para artistas de VFX y animación, de la Academy Software Foundation. Licencia Apache-2.0 con componentes bajo otras licencias (GitHub muestra NOASSERTION).",
    "que_hace": "Reproduce y compara tomas, secuencias de imágenes y vídeo con aceleración por hardware, gestión de color y herramientas de revisión y anotación. Está pensado para integrarse en pipelines de estudio.",
    "como_lo_hace": "Se compila desde el código (clonado recursivo con submódulos) siguiendo las guías por plataforma; la compilación es compleja. CentOS 7 ya no está soportado desde 2025.",
    "combina_con": [
@@ -97681,7 +97681,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Es muy activo (v0.2.182), con publicaciones casi a diario, pero sigue en 0.x y su API puede cambiar.",
+   "que_es": "SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Publica versiones casi a diario, pero sigue en 0.x y su API puede cambiar.",
    "que_hace": "Ofrece `query()`, una función asíncrona para consultas puntuales, y `ClaudeSDKClient` para conversaciones interactivas con sesiones. Da acceso a todas las herramientas de Claude Code (Read, Write, Edit, Bash…), controladas con `allowed_tools` y modos de permiso. Permite definir herramientas propias como servidores MCP en proceso (`create_sdk_mcp_server`), conectar servidores MCP externos y usar hooks para interceptar el comportamiento del agente.",
    "como_lo_hace": "Se instala con `pip install claude-agent-sdk` y requiere Python 3.10+. El paquete incluye la CLI de Claude Code; también se puede usar una instalación propia con `cli_path`. Algunas funciones piden una versión mínima de la CLI (2.1.257+). Requiere credenciales de Anthropic y está atado a los modelos Claude.",
    "combina_con": [
@@ -99761,7 +99761,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible. Es madura, de nicho (~800 estrellas) y no cambia desde marzo de 2025.",
+   "que_es": "Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible. No cambia desde marzo de 2025.",
    "que_hace": "Cambia la duración sin alterar el tono, o el tono sin alterar la duración, con alta calidad, en tiempo real u offline. Se usa en numerosas aplicaciones de audio.",
    "como_lo_hace": "Se compila con Meson. La utilidad de línea de comandos requiere libsndfile (LGPL); hay bindings y plugins LADSPA/LV2.",
    "combina_con": [
@@ -101686,7 +101686,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. Muy activo; GitHub no detecta licencia de repositorio.",
+   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.",
    "que_hace": "Contiene unos 130 plugins: propios de Cursor (teaching, continual-learning para actualizar AGENTS.md, cursor-team-kit, thermos para revisiones profundas de ramas, create-plugin, ralph-loop, agent-compatibility…) e integraciones de terceros como Ashby o Workable, organizados por categoría.",
    "como_lo_hace": "Cada plugin es un directorio con su manifiesto `.cursor-plugin/plugin.json` que aparece en el marketplace de Cursor.",
    "combina_con": [
@@ -104964,7 +104964,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "«Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Muy activo (v1.99.4.0), con canal estable y releases frecuentes.",
+   "que_es": "«Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Ofrece un canal estable de versiones.",
    "que_hace": "Asigna roles especializados: un CEO que replantea el producto (`/office-hours` escribe un documento de diseño), un jefe de ingeniería que fija la arquitectura, un diseñador contra el «AI slop», un revisor que busca bugs que pasan CI (`/review`), QA que abre un navegador real y reproduce bugs (`/qa`), y `/autoplan` y `/ship` para revisar planes y publicar con tests y revisión.",
    "como_lo_hace": "Se clona en `~/.claude/skills/gstack` y se ejecuta `./setup`, que requiere Claude Code, Git y Bun 1.4.2+. Claude Code tiene soporte completo, con hooks que bloquean pasos indebidos. Codex CLI, OpenCode y Cursor tienen soporte experimental (`--host codex|opencode|cursor`), donde las reglas solo son orientativas. Algunas funciones usan Codex CLI con sesión iniciada como segunda opinión.",
    "combina_con": [
@@ -106647,7 +106647,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. Muy activo, sin releases.",
+   "que_es": "Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. No tiene releases.",
    "que_hace": "Ofrece skills para empezar en Google Cloud (autenticación IAM, onboarding, Foundation Builder), soluciones multiproducto (arquitectura, seguridad multiagente con Agent Gateway, analítica agéntica, lakehouse), IA/ML (incluida la skill de la API de Gemini en Vertex), infraestructura, bases de datos y analítica, herramientas de desarrollo, desarrollo de aplicaciones, gestión, Well-Architected Framework, seguridad, hosting y publicidad.",
    "como_lo_hace": "Se instala con `npx skills add google/skills`, eligiendo skills, agentes y alcance (proyecto o global), y se actualiza con `npx skills update`. Requiere Node.js.",
    "combina_con": [
@@ -110086,7 +110086,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. Muy activa (v2.72.0); K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.",
+   "que_es": "Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.",
    "que_hace": "Cubre biología, química, medicina, física, ingeniería, ciencias de la Tierra, datos y finanzas: búsqueda en más de 100 bases de datos científicas y financieras, integraciones con Benchling, DNAnexus, LatchBio, OMERO, Protocols.io, Open Notebook, Ginkgo Cloud Lab, LabArchives y Opentrons, análisis y generación de documentos e imágenes.",
    "como_lo_hace": "Skills en Markdown con scripts de apoyo; incluye las skills de documentos docx, pdf, pptx y xlsx copiadas de anthropics/skills bajo su licencia, y la generación de imágenes usa la API de OpenRouter. Se instala en el agente compatible según el README.",
    "combina_con": [
@@ -114086,7 +114086,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Reciente y muy activo (CLI 0.2.17), con app de escritorio y CLI.",
+   "que_es": "Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Tiene app de escritorio y CLI.",
    "que_hace": "Ejecuta modelos abiertos en Apple Silicon, NVIDIA, AMD, Intel o solo CPU, y según su README es en promedio más de 2 veces más rápido que Ollama en Mac y NVIDIA (medición del propio proyecto). Incluye decodificación especulativa con un modelo borrador por modelo, caché KV cuantizada, cachés de prefijo compartidas entre sesiones concurrentes y conexión en un clic con agentes como Pi, OpenCode, Hermes y Codex.",
    "como_lo_hace": "Ajusta los núcleos para cada modelo al descargarlo. Se instala con un script (macOS/Linux o PowerShell) o con instaladores DMG, EXE, deb, rpm o pkg.tar.zst, y puede funcionar como servidor remoto o en Docker. Expone una API compatible con OpenAI (Chat Completions, Responses) y con Anthropic Messages en `http://127.0.0.1:10100/inference/...`; en local no comprueba la clave de API.",
    "combina_con": [
@@ -115114,7 +115114,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Es reciente (enero de 2026) y de nicho (~240 estrellas).",
+   "que_es": "Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.",
    "que_hace": "Organiza por categorías proyectos de CAD prácticos y reutilizables: modeladores, kernels geométricos, parsers DXF/DWG, CAD en navegador, CAD programable y herramientas con IA.",
    "como_lo_hace": "Es un README en Markdown y no requiere instalación.",
    "combina_con": [
@@ -117013,7 +117013,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: tiene ~17 estrellas y su último push es de septiembre de 2026.",
+   "que_es": "Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: su último push es de septiembre de 2026.",
    "que_hace": "Clasifica 100 emails reales del dataset DIFrauD (50 fraudulentos y 50 legítimos) con el modelo Jev, que devuelve una puntuación de confianza. Las predicciones con confianza de al menos 95 % se aceptan y el resto pasa a Kimi K3 para una segunda revisión independiente. La interfaz muestra decisiones en vivo, precisión y coste de inferencia, permite ajustar el umbral y exportar resultados.",
    "como_lo_hace": "App con Next.js App Router, React, Tailwind CSS y Radix UI que requiere Node.js 22.13+ y npm. Usa Jev a través de Vercel AI Gateway y Kimi K3 en Together AI, con las claves en `.env.local`. `npm run benchmark` hace llamadas de pago y graba una ejecución nueva. Según su package.json no usa el AI SDK, sino llamadas HTTP directas.",
    "combina_con": [
@@ -118637,7 +118637,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Capa de conocimiento y contexto para equipos y agentes de IA de Onyx (antes Danswer). La Community Edition es MIT y la Enterprise Edition añade funciones para grandes organizaciones (GitHub marca la licencia como no estándar por esa mezcla); muy activa (v5.1.2).",
+   "que_es": "Capa de conocimiento y contexto para equipos y agentes de IA de Onyx (antes Danswer). La Community Edition es MIT y la Enterprise Edition añade funciones para grandes organizaciones (GitHub marca la licencia como no estándar por esa mezcla).",
    "que_hace": "Conecta más de 50 aplicaciones, indexa su contenido con metadatos y permisos y ofrece RAG agéntico con índice híbrido, investigación profunda, agentes personalizados con acciones externas y MCP, búsqueda web (Serper, Google PSE, Brave, SearXNG; rastreador propio, Firecrawl o Exa), sandbox de código, artefactos y bots de Slack y Discord. Defiende que su índice da contexto más fiable, rápido y barato que encadenar búsquedas MCP.",
    "como_lo_hace": "Aplicación Python con contenedores de trabajo en segundo plano que sincronizan los conectores. Se instala con un script de una línea o se despliega en Docker, Kubernetes o Helm/Terraform, con guías para las principales nubes. Admite proveedores autoalojados (Ollama, LiteLLM, vLLM) y propietarios (Anthropic, OpenAI, Gemini).",
    "combina_con": [
@@ -119855,7 +119855,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Muy activo (v3.4.2), con demo pública.",
+   "que_es": "Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Tiene demo pública.",
    "que_hace": "Convierte documentos físicos en un archivo en línea buscable: aplica OCR, extrae texto, clasifica con etiquetas, corresponsales y tipos de documento, y permite buscar y gestionar todo desde una interfaz web. La lista completa de funciones está en su documentación.",
    "como_lo_hace": "Aplicación Django con Celery y Redis/Valkey; el OCR se hace con OCRmyPDF (dependencia del proyecto). Se despliega con Docker Compose mediante un script de instalación o los archivos de `docker/compose`, con variantes para PostgreSQL, MariaDB o SQLite, y opcionalmente Tika y Gotenberg para procesar documentos de Office y correos.",
    "combina_con": [
@@ -121079,7 +121079,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT. Es reciente y pequeño (~150 estrellas, polymarket-client-v0.18.0).",
+   "que_es": "SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.",
    "que_hace": "Ofrece una interfaz unificada para datos públicos, cuenta autenticada, trading, atribución de builders y operaciones de wallet en Polymarket, con clientes síncrono y asíncrono.",
    "como_lo_hace": "Se instala con `uv add polymarket-client` o `pip install polymarket-client`. Operar requiere wallet y credenciales; revisa si Polymarket está permitido en tu jurisdicción.",
    "combina_con": [
@@ -123931,7 +123931,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0. Es muy activa (v1.6.1 publicada el 4 de diciembre de 2026).",
+   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0. La v1.6.1 se publicó el 4 de diciembre de 2026.",
    "que_hace": "Convierte un tema o documento en una clase interactiva con varios agentes: profesor y compañeros que hablan con TTS, dibujan en una pizarra y escriben fórmulas. Genera diapositivas, cuestionarios, simulaciones HTML interactivas y aprendizaje basado en proyectos, con un editor asistido por IA y chat sobre cualquier elemento de la clase. Una skill permite generar clases desde OpenClaw, Codex y otros entornos de agentes, incluso desde Feishu, Slack o Telegram.",
    "como_lo_hace": "Es una app TypeScript (Node.js ≥ 22.19, pnpm) con PostgreSQL; se despliega con `docker compose up --build` (dos contenedores, app y base de datos) o en desarrollo con `pnpm install`. Admite muchos proveedores de modelos (OpenAI, Anthropic, Gemini, DeepSeek, Qwen, Grok/xAI, OpenRouter, etc.), Ollama desde v0.1.1, IA local con Lemonade y reconocimiento de voz local con FunASR. Las claves y los modelos se configuran por variables de entorno o ajustes.",
    "combina_con": [
@@ -124746,7 +124746,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Es muy activo (v0.23.1, aún 0.x).",
+   "que_es": "Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.",
    "que_hace": "Defines un catálogo de componentes y acciones con esquemas; el modelo genera un JSON (o YAML) que cumple ese esquema y se renderiza de forma progresiva mientras llega. Sus puntos fuertes son las barreras de seguridad (solo componentes del catálogo) y la previsibilidad. Desde el mismo catálogo renderiza en React, Vue, Svelte, Solid y React Native, y también vídeos con Remotion, PDFs y emails. Incluye 36 componentes shadcn/ui listos, devtools e integración con MCP Apps para Claude, ChatGPT, Cursor y VS Code.",
    "como_lo_hace": "Paquetes npm por destino (`@json-render/core` más `@json-render/react`, `/shadcn`, `/react-native`, `/remotion`, `/react-pdf`, `/react-email`, `/mcp`, `/yaml`…). Funciona con cualquier modelo que produzca salida estructurada; el formato YAML incluye una transformación para el AI SDK.",
    "combina_con": [
@@ -127982,7 +127982,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA. Muy nuevo y con poca adopción (v1.0.1, 24 estrellas).",
+   "que_es": "Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.",
    "que_hace": "Produce fotos de producto, avatares de marca, UGC, animación y anuncios con estructura probada mediante un flujo en pasos que incluye revisar antipatrones y la fidelidad al producto real. Informa del coste estimado en créditos cuando el proveedor lo permite.",
    "como_lo_hace": "Se instala como plugin (`/plugin marketplace add Hainrixz/creative-architect`) y genera con el proveedor conectado: Higgsfield (conector MCP o CLI), Magnific (MCP HTTP), OpenAI u otros.",
    "combina_con": [
@@ -129102,7 +129102,7 @@
     "github_checked": "2026-11-16",
     "collection": "owner-additions-2026-11-16"
    },
-   "que_es": "Servidor MCP oficial de Neo4j (organización neo4j, Neo4j Sweden AB), escrito en Go. Licencia GPL-3.0 según LICENSE.txt y NOTICE.txt (GitHub muestra NOASSERTION); si se usa con Aura o con las ediciones comerciales de Neo4j, pasa a regirse por esos contratos. Versión v2.1.1 (noviembre de 2026), ~300 estrellas, activo.",
+   "que_es": "Servidor MCP oficial de Neo4j (organización neo4j, Neo4j Sweden AB), escrito en Go. Licencia GPL-3.0 según LICENSE.txt y NOTICE.txt (GitHub muestra NOASSERTION); si se usa con Aura o con las ediciones comerciales de Neo4j, pasa a regirse por esos contratos. Versión v2.1.1 (noviembre de 2026).",
    "que_hace": "Da a un asistente acceso estructurado a una base Neo4j: descubrir etiquetas, relaciones y propiedades (`get-schema`), ejecutar Cypher de solo lectura (`read-cypher`, validado con EXPLAIN), ejecutar escrituras (`write-cypher`, desactivable con `NEO4J_MCP_READ_ONLY=true`) y listar procedimientos de Graph Data Science.",
    "como_lo_hace": "Se instala con `pip install neo4j-mcp-server` (la documentación oficial cubre brew e instalación manual; el repositorio incluye un Dockerfile) y se registra como servidor stdio en el cliente MCP con las variables `NEO4J_MCP_URI`, `NEO4J_MCP_USERNAME`, `NEO4J_MCP_PASSWORD` y `NEO4J_MCP_DATABASE`. Requiere una instancia Neo4j accesible (local, Docker o Aura). El propio README advierte que procedimientos mal clasificados como de lectura pueden saltarse el control de solo lectura.",
    "combina_con": [
@@ -130022,7 +130022,7 @@
     "github_checked": "2026-11-16",
     "collection": "owner-additions-2026-11-16"
    },
-   "que_es": "Plataforma de CopilotKit (creadores de AG-UI) para «compañeros de trabajo» de IA autoalojables, en TypeScript. La plantilla es MIT, pero necesita CopilotKit Intelligence, con licencia aparte: gratuita en local para uso personal, de prueba para evaluar en Kubernetes y de pago en producción. Última versión: v1.2.11 (4 de diciembre de 2026).",
+   "que_es": "Plataforma de CopilotKit (creadores de AG-UI) para «compañeros de trabajo» de IA autoalojables, en TypeScript. La plantilla es MIT, pero necesita CopilotKit Intelligence, con licencia aparte: gratuita en local para uso personal, de prueba para evaluar en Kubernetes y de pago en producción.",
    "que_hace": "Da a cada Bot su propio «ordenador» (navegador, archivos y herramientas) y aplica a cada acción inicio de sesión, permisos por herramienta, políticas CEL, aprobaciones y auditoría. Permite traer agentes propios por AG-UI y herramientas por MCP (Google Drive, Notion, Parallel, Exa, Firecrawl, y cientos de apps vía Composio o Arcade), con clientes de escritorio, web, móvil, Slack y Teams.",
    "como_lo_hace": "Para una persona, la app de escritorio (Mac/Windows) incluye el backend en Docker. Desde el código usa Bun y Docker (PostgreSQL, API y Bots) y la CLI de CopilotKit para la licencia local. Para equipos se despliega con Helm en Kubernetes (amd64, StorageClass, licencia y clave de modelo). Los modelos pueden ser OpenAI, Claude, Gemini o cualquier endpoint compatible con OpenAI, incluso locales.",
    "combina_con": [
@@ -132325,7 +132325,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Proyecto muy activo que se posiciona como alternativa a Airtable sobre PostgreSQL.",
+   "que_es": "Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Se posiciona como alternativa a Airtable sobre PostgreSQL.",
    "que_hace": "Ofrece tablas con vistas de cuadrícula, formulario, kanban, galería y calendario; fórmulas, agrupación, historial de registros, colaboración en tiempo real, consultas SQL y millones de filas. En sus versiones recientes añade chat sobre los datos, automatizaciones disparadas por cambios, horarios o webhooks con pasos de IA, rellenado de campos con IA y un constructor de apps que despliega en contenedores aislados.",
    "como_lo_hace": "Está escrito en TypeScript y usa PostgreSQL como almacenamiento, de modo que los datos son tablas SQL reales. El README describe tres formas de ejecutarlo (nube, autoalojado con Docker y desarrollo con pnpm) y una arquitectura con sandbox de agentes en contenedores. Expone API REST y SDK.",
    "combina_con": [
@@ -133340,7 +133340,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior y tiene desarrollo muy activo.",
+   "que_es": "Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior.",
    "que_hace": "Permite construir agentes que razonan y usan herramientas: agentes ReAct, equipos con líder que delega (TeamPipeline), procedimientos operativos estándar, enrutado de modelos, agentes de voz en tiempo real por WebRTC y un servicio de agentes con historial compartido. Gestiona herramientas Python, servidores MCP y skills, con ejecución aislada local, Docker o en sandbox remoto.",
    "como_lo_hace": "Se instala con `uv pip install agentscope` (o desde el código con `uv pip install -e .`); el frontend del servicio usa pnpm. Los modelos se configuran por proveedor (OpenAI, Anthropic, Gemini, DashScope, Ollama, entre otros) y las herramientas MCP se registran en el toolkit. La documentación cubre bloques de construcción, despliegue y trazas.",
    "combina_con": [
@@ -135329,7 +135329,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.",
+   "que_es": "Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.",
    "que_hace": "Rastrea sitios de forma rápida y configurable: modo estándar y headless, análisis y rastreo de JavaScript, relleno automático de formularios, control de alcance por campos o expresiones regulares, clasificación de páginas y formularios con un modelo descargado automáticamente, y salidas filtrables en texto o JSON.",
    "como_lo_hace": "Escrito en Go; requiere una versión reciente de Go para `go install` (con CGO) o se usa con la imagen Docker. El modo headless usa Chrome del sistema y puede conectarse a una sesión de navegador ya autenticada con depuración remota; admite proxy.",
    "combina_con": [
@@ -135911,7 +135911,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Muy activo; desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.",
+   "que_es": "Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.",
    "que_hace": "Ofrece servidores especializados: documentación de AWS, infraestructura como código (CloudFormation y CDK), Amazon EKS y ECS, aplicaciones serverless con SAM, ejecución de funciones Lambda como herramientas, construcción de contenedores con Finch, bases de datos, costes y más. También enlaza el AWS MCP Server gestionado (en preview).",
    "como_lo_hace": "Cada servidor vive en `src/` y se ejecuta normalmente con `uvx awslabs.<servidor>@latest` usando el transporte stdio (el soporte SSE se retiró). La autenticación usa perfiles y credenciales estándar de AWS; el README incluye botones de instalación para varios clientes y configuraciones JSON.",
    "combina_con": [
@@ -136368,7 +136368,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Proyecto muy popular y maduro con nube gestionada.",
+   "que_es": "Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Ofrece nube gestionada.",
    "que_hace": "Ofrece búsqueda de texto completo, semántica e híbrida con tolerancia a erratas, facetas, filtros, ordenación, geobúsqueda, sinónimos y multi-tenencia, con respuestas de pocos milisegundos. Según el README funciona con LangChain y MCP para casos de IA.",
    "como_lo_hace": "Escrito en Rust; se instala con Docker, `curl -L https://install.meilisearch.com | sh`, paquetes o la nube. Se usa por API REST con SDK oficiales; la búsqueda semántica se activa configurando embedders.",
    "combina_con": [
@@ -137220,7 +137220,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Estándar de facto en el ecosistema Python, usado por proyectos como FastAPI, pandas o Apache Airflow.",
+   "que_es": "Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Lo usan proyectos como FastAPI, pandas o Apache Airflow.",
    "que_hace": "Analiza código Python con más de 900 reglas, según su README (equivalentes a Flake8 y muchos de sus plugins, isort, pyupgrade y otros), corrige automáticamente y formatea con paridad práctica con Black, entre 10 y 100 veces más rápido según el proyecto. Soporta cuadernos Jupyter y monorepos.",
    "como_lo_hace": "Escrito en Rust; se instala con `pip install ruff`, el instalador de Astral, `uvx ruff` o gestores de paquetes. Se configura en `pyproject.toml` o `ruff.toml` y se integra en editores (servidor de lenguaje), pre-commit y CI.",
    "combina_con": [
@@ -137619,7 +137619,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua. Muy activa.",
+   "que_es": "Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.",
    "que_hace": "Descubre secretos en Git, GitHub, GitLab, Docker, S3, GCS, Slack, Jira, Confluence, sistemas de archivos y más; los clasifica entre cientos de tipos, verifica si siguen siendo válidos y analiza los permisos de algunas credenciales.",
    "como_lo_hace": "Escrito en Go; se instala con Homebrew, Docker, script de instalación o desde el código. Se usa como CLI, hook de pre-commit o GitHub Action, con salida JSON.",
    "combina_con": [
@@ -137824,7 +137824,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome. Muy activa y adoptada en proyectos web.",
+   "que_es": "Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome.",
    "que_hace": "Formatea JavaScript, TypeScript, JSX, JSON, CSS, GraphQL, HTML, Markdown, YAML y SCSS con un 97 % de compatibilidad con Prettier según el proyecto, y analiza con más de 750 reglas que cubren casos de ESLint, typescript-eslint y otras fuentes, con diagnósticos detallados y correcciones automáticas.",
    "como_lo_hace": "Escrito en Rust; se instala con npm (`npm install --save-dev --save-exact @biomejs/biome`) u otros gestores, y se usa con `biome format`, `biome lint`, `biome check` y `biome ci`. Tiene extensiones oficiales para editores y servidor LSP.",
    "combina_con": [
@@ -138593,7 +138593,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores. Muy popular y activa.",
+   "que_es": "Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores.",
    "que_hace": "Facilita las operaciones de git más laboriosas: preparar fragmentos o líneas sueltas, rebase interactivo, cherry-pick, bisect, worktrees, filtrar commits, deshacer con reflog y resolver conflictos, todo con atajos de teclado y vistas de diff.",
    "como_lo_hace": "Binario Go que llama a git; se instala con Homebrew, `go install github.com/jesseduffield/lazygit@latest`, paquetes de distribución o binarios. Se configura con un archivo YAML y comandos personalizados.",
    "combina_con": [
@@ -139167,7 +139167,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web, muy popular. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.",
+   "que_es": "Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.",
    "que_hace": "Proporciona una interfaz rápida para conversar con varios proveedores, con plantillas de prompts (máscaras), compresión de historial, exportación, PWA y apps de escritorio. Admite modelos autoalojados compatibles (RWKV-Runner, LocalAI) y servidores MCP.",
    "como_lo_hace": "Escrito en TypeScript con Next.js; se despliega en Vercel con un clic, con Docker (`docker run -d -p 3000:3000 ...` y variables como `OPENAI_API_KEY` y `CODE`) o como app de escritorio. Los datos de chat se guardan localmente en el navegador.",
    "combina_con": [
@@ -139620,7 +139620,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp. Fork establecido y muy activo, con versiones frecuentes.",
+   "que_es": "Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp.",
    "que_hace": "Ejecuta modelos GGUF para chat, aventura, instrucciones o escritura; añade generación y edición de imágenes, vídeo, transcripción con Whisper, voz (Kokoro, Qwen3TTS y otros) y música, herramientas MCP, búsqueda web, RAG y un agente integrado. Expone endpoints compatibles con KoboldAI, OpenAI, Ollama, A1111/Forge, ComfyUI y clientes de voz.",
    "como_lo_hace": "Un único ejecutable para Windows, Linux y macOS sin instalación ni dependencias externas; funciona en CPU o GPU con descarga parcial de capas. Incluye la interfaz KoboldAI Lite; hay cuaderno de Colab e imágenes para GPU en la nube.",
    "combina_con": [
@@ -140487,7 +140487,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. Muy popular; el README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.",
+   "que_es": "Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.",
    "que_hace": "Busca cuentas por nombre de usuario en más de 400 redes sociales y sitios, informa de las URL encontradas y exporta resultados en texto, CSV o XLSX, con opciones de proxy, Tor y tiempo de espera.",
    "como_lo_hace": "Escrito en Python; se instala con pipx, pip, uv o Docker (`docker run -it --rm sherlock/sherlock`). La lista de sitios y sus reglas de detección vive en un archivo JSON mantenido por la comunidad, por lo que los falsos positivos y negativos cambian con el tiempo.",
    "combina_con": [
@@ -140901,7 +140901,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl. Muy popular y con versiones frecuentes (v2.15 según el README).",
+   "que_es": "Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl.",
    "que_hace": "Amplía y mejora imágenes de baja resolución con modelos de IA, en modo individual o por lotes, con varios modelos incluidos y soporte de modelos personalizados.",
    "como_lo_hace": "App Electron/TypeScript con backend upscayl-ncnn (Real-ESRGAN y Vulkan). Se instala con las releases, Flathub, Snap, AppImage o `brew install --cask upscayl`. Requiere una GPU compatible con Vulkan: muchas gráficas integradas y CPU no funcionan.",
    "combina_con": [
@@ -141781,7 +141781,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -141927,7 +141927,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective. Madura y muy activa.",
+   "que_es": "Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective.",
    "que_hace": "Ofrece más de 100 componentes y 50 hooks, gestión de formularios, gráficos (Mantine Charts, sobre Recharts), selectores de fecha, notificaciones, editor de texto enriquecido, spotlight y modales, con temas y modo oscuro.",
    "como_lo_hace": "Paquetes npm en TypeScript con estilos basados en CSS modules y variables CSS; plantillas para Next.js y Vite. Publica guías de integración (Storybook, entre otras) y documentación en formato llms.txt.",
    "combina_con": [
@@ -142027,7 +142027,7 @@
       "posicion": 3,
       "puntuacion": 70.2,
       "papel": "alternativa",
-      "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada."
+      "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
@@ -144231,7 +144231,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre. Muy activo.",
+   "que_es": "Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre.",
    "que_hace": "Extrae texto limpio, tablas, metadatos y datos estructurados de 107 formatos (PDF, Office, imágenes, HTML, correo, e-books, publicaciones científicas, código fuente), recorre archivos comprimidos anidados con límites de seguridad, descarga y rastrea URL, transcribe audio y vídeo, aplica OCR bajo demanda y genera embeddings.",
    "como_lo_hace": "Núcleo en Rust; se instala con `pip install xberg`, npm, Homebrew, Docker o Helm, y funciona en CPU sin GPU. Ofrece biblioteca, CLI de 14 comandos, API REST (`xberg serve`), servidor MCP y skills de agente (`npx skills add xberg-io/xberg`).",
    "combina_con": [
@@ -144716,7 +144716,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio canónico es ahora openbq-org/OpenBB. Muy popular y activo.",
+   "que_es": "Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio canónico es ahora openbq-org/OpenBB.",
    "que_hace": "Integra fuentes de datos públicas, propietarias y con licencia (acciones, ETF, renta fija, divisas, cripto, derivados, macroeconomía, noticias) y las expone a la vez a entornos Python, OpenBB Workspace y Excel, servidores MCP para agentes y APIs REST. Incluye extensiones de análisis cuantitativo, técnico y econométrico.",
    "como_lo_hace": "Se instala con `pip install openbb` (CLI aparte con `pip install openbb-cli`); los datos se consultan con `from openbb import obb`. Los proveedores se configuran con sus credenciales; la extensión `mcp_server` y `platform_api` publican los datos para agentes y aplicaciones.",
    "combina_con": [
@@ -144909,7 +144909,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.",
+   "que_es": "Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.",
    "que_hace": "Hace copia automática desde iOS y Android, organiza fotos y vídeos en línea temporal, álbumes y mapa, reconoce caras, permite búsqueda semántica por texto, comparte álbumes, gestiona varios usuarios y bibliotecas externas, y lee metadatos y RAW.",
    "como_lo_hace": "Se despliega con Docker Compose: servidor, servicio de machine learning, PostgreSQL con extensión vectorial y Redis. Los modelos se ejecutan en local, con aceleración opcional por GPU; los requisitos están en su documentación.",
    "combina_con": [
@@ -145517,7 +145517,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Aplicación de notas de código abierto (MIT) del proyecto usememos. Muy popular y activa; versiones con formato YY.MM.N.",
+   "que_es": "Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.",
    "que_hace": "Recoge pensamientos breves o entradas largas en Markdown en una línea temporal por días, conecta notas con etiquetas, controla qué es privado, compartido o público y permite espacios compartidos. Ofrece API y servidor MCP para scripts y herramientas de IA.",
    "como_lo_hace": "Escrito en Go con frontend web; se ejecuta con Docker (imagen neosmemo/memos), Docker Compose, Kubernetes o binario. Guarda los datos en SQLite por defecto o en MySQL/PostgreSQL.",
    "combina_con": [
@@ -147785,7 +147785,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Muy activo; algunas funciones de sincronización en la nube requieren suscripción.",
+   "que_es": "Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.",
    "que_hace": "Organiza el conocimiento en bloques con referencias bidireccionales, incrustaciones, consultas SQL, bases de datos, mapas mentales, PDF anotables, plantillas y espacio de trabajo colaborativo con agentes de IA; incluye escritura y preguntas con IA vía API de OpenAI.",
    "como_lo_hace": "Núcleo en Go y frontend TypeScript; se distribuye como app de escritorio, móvil y contenedor Docker (desde v3.7.0 hay que pasar `serve`), también con Helm. Los datos se guardan en local; la sincronización usa la nube de SiYuan, S3 o WebDAV.",
    "combina_con": [
@@ -148021,7 +148021,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. Muy popular; el equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.",
+   "que_es": "Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. El equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.",
    "que_hace": "Organiza notas como esquemas de bloques con enlaces bidireccionales, diario, etiquetas, consultas, tareas, pizarras y grafo de conocimiento, sobre archivos Markdown u Org-mode en tu equipo. Admite plugins y temas.",
    "como_lo_hace": "Escrita en Clojure/ClojureScript; apps para Windows, macOS, Linux, iOS y Android desde las releases (también con script de instalación en Linux). Los datos son archivos locales; la sincronización oficial es un servicio aparte.",
    "combina_con": [
@@ -148263,7 +148263,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Muy activa, con versiones estables y nightly.",
+   "que_es": "Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.",
    "que_hace": "Organiza notas en jerarquías profundas donde una nota puede vivir en varios lugares, con editor enriquecido y de código, atributos y relaciones, mapas de relaciones, notas de tipo lienzo y mapa mental, cifrado por nota, historial de versiones, scripting en JavaScript y publicación de notas.",
    "como_lo_hace": "Escrita en TypeScript con base SQLite; se distribuye como app Electron y como servidor (Docker o paquetes) que sincroniza con los clientes y ofrece acceso web. Tiene API REST ETAPI para automatizaciones.",
    "combina_con": [
@@ -150346,7 +150346,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Muy popular; mantenimiento continuo con traducciones automáticas.",
+   "que_es": "Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.",
    "que_hace": "Enseña machine learning clásico en 12 semanas: regresión, clasificación, clustering, procesamiento de lenguaje natural, series temporales y aprendizaje por refuerzo, con proyectos basados en datos de culturas de todo el mundo y cuestionarios antes y después de cada lección.",
    "como_lo_hace": "Lecciones en Markdown con cuadernos Jupyter en Python (Scikit-learn) y R; se clona el repositorio (recomienda descarga dispersa para evitar las traducciones) o se abre en Codespaces.",
    "combina_con": [
@@ -150542,7 +150542,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.",
+   "que_es": "Curso de código abierto (Apache-2.0) de Hugging Face. Contenido estable con unidades extra añadidas con el tiempo.",
    "que_hace": "Enseña qué son los agentes, cómo usan herramientas, los frameworks smolagents, LangGraph y LlamaIndex, ajuste fino para llamadas a funciones, observabilidad y evaluación, RAG agéntico y un proyecto final evaluado con benchmark.",
    "como_lo_hace": "El contenido está en MDX y se publica en la web de Hugging Face; los ejercicios usan cuadernos y Spaces. Requisitos: Python y nociones de LLM.",
    "combina_con": [
@@ -153114,7 +153114,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores). Muy popular; se añaden implementaciones con frecuencia.",
+   "que_es": "Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).",
    "que_hace": "Ofrece implementaciones anotadas de transformers (original, XL, Switch, ViT, RoPE, Flash Attention…), modelos de difusión, GAN, optimizadores, normalización, aprendizaje por refuerzo (PPO, DQN), LoRA y otros, con explicaciones línea a línea.",
    "como_lo_hace": "Código Python sobre PyTorch (alguna implementación en JAX y Triton); se instala con `pip install labml-nn` o se lee en la web. Algunos ejemplos grandes (NeoX) requieren GPU de 48 GB.",
    "combina_con": [
@@ -153484,7 +153484,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.",
+   "que_es": "Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.",
    "que_hace": "Planifica, escribe y revisa código en VS Code, JetBrains o la terminal, con cambio de modelo a mitad de tarea, modos especializados, marketplace para instalar agentes, skills, servidores MCP y plugins, y ejecución en la nube desde app.kilo.ai.",
    "como_lo_hace": "Escrito en TypeScript; se instala como extensión del marketplace de VS Code, plugin de JetBrains o CLI. Requiere cuenta de Kilo o claves de proveedor; el coste depende del modelo.",
    "combina_con": [
@@ -153705,7 +153705,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.",
+   "que_es": "Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.",
    "que_hace": "Trabaja en el repositorio desde la terminal, la app de escritorio o el editor: lee y edita archivos, ejecuta comandos, usa memoria automática, skills, subagentes y MCP, y ofrece funciones experimentales como equipos de agentes y un daemon (`qwen serve`) sobre ACP.",
    "como_lo_hace": "Se instala con npm (Node.js) y se configura con el proveedor de modelos; cambia de proveedor en ejecución. Se integra con VS Code, Zed y JetBrains y con clientes de chat.",
    "combina_con": [
@@ -153967,7 +153967,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.",
+   "que_es": "Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.",
    "que_hace": "Monitoriza HTTP(S), palabras clave, JSON, TCP, ping, DNS, Docker, bases de datos y más, con intervalos de hasta 20 segundos, notificaciones por Telegram, Discord, Slack, correo y más de 90 servicios, páginas de estado con dominio propio, certificados y 2FA.",
    "como_lo_hace": "Escrito en JavaScript/Node.js; se despliega con `docker run` o Docker Compose, o en local con Node.js. Expone métricas Prometheus.",
    "combina_con": [
@@ -154161,7 +154161,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Muy activo; ofrece Dokploy Cloud de pago.",
+   "que_es": "PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.",
    "que_hace": "Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, plantillas (más de 700, según su README), monitorización de recursos, notificaciones y API/CLI.",
    "como_lo_hace": "Se instala en un servidor Linux con un script que configura Docker, Swarm y Traefik; se gestiona desde la interfaz web. Escrito en TypeScript.",
    "combina_con": [
@@ -154377,7 +154377,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.",
+   "que_es": "Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.",
    "que_hace": "Expone servicios locales a internet a través de un servidor con IP pública: TCP, UDP, HTTP y HTTPS con dominios, modo P2P, multiplexación, cifrado y compresión, autenticación, panel del servidor, métricas Prometheus y plugins.",
    "como_lo_hace": "Escrito en Go; se descargan los binarios frps (servidor) y frpc (cliente) y se configuran con TOML, YAML o JSON. Requiere un servidor con IP pública para frps.",
    "combina_con": [
@@ -156698,7 +156698,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.",
+   "que_es": "Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.",
    "que_hace": "Edita código con alto rendimiento, colaboración multijugador, Tree-sitter, LSP, depuración, terminal integrada y control de versiones, y ofrece un panel de agente con modelos configurables y agentes externos compatibles con ACP.",
    "como_lo_hace": "Escrito en Rust; se descarga para macOS, Linux y Windows o se instala con gestores de paquetes. Los agentes externos se integran mediante Agent Client Protocol.",
    "combina_con": [
@@ -157596,7 +157596,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.",
+   "que_es": "Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.",
    "que_hace": "Proporciona autenticación, bases de datos (propias o PostgreSQL/MySQL gestionados), almacenamiento, funciones serverless, mensajería, tiempo real, hosting de frontends (Sites) y un servidor MCP para que los agentes de código operen proyectos vivos.",
    "como_lo_hace": "Se autoaloja con Docker (un `docker run` que instala la pila de contenedores) o se usa en Appwrite Cloud. Ofrece SDK cliente y servidor para web, móvil y backend.",
    "combina_con": [
@@ -158002,7 +158002,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Muy activa, con nube de pago.",
+   "que_es": "Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.",
    "que_hace": "Conecta máquinas mediante túneles WireGuard cifrados sin abrir puertos, con descubrimiento automático de pares, SSO y MFA, grupos y reglas de acceso, rutas de red, DNS, comprobaciones de postura y panel de administración.",
    "como_lo_hace": "Escrito en Go; el cliente se instala en Linux, Windows, macOS, Android e iOS. El servidor se autoaloja con Docker Compose siguiendo la guía de inicio rápido (incluye proveedor de identidad y proxy).",
    "combina_con": [
@@ -158419,7 +158419,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de evaluación de código abierto (MIT) de EleutherAI. Estándar de facto: es el motor del Open LLM Leaderboard de Hugging Face y lo usan muchos laboratorios. Activo.",
+   "que_es": "Framework de evaluación de código abierto (MIT) de EleutherAI. Es el motor del Open LLM Leaderboard de Hugging Face.",
    "que_hace": "Evalúa modelos de lenguaje en más de 60 benchmarks académicos con cientos de subtareas, en modos few-shot y generativos, con plantillas de prompt configurables, eliminación de trazas de razonamiento, modelos dirigidos (steering) y salida reproducible.",
    "como_lo_hace": "Se instala con pip; desde finales de 2025 los backends son extras (`lm_eval[hf]`, `lm_eval[vllm]`…). Las tareas se definen en YAML y Jinja; los modelos locales necesitan GPU según su tamaño.",
    "combina_con": [
@@ -158804,7 +158804,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de código abierto (Apache-2.0) de Axolotl AI. Muy activo y usado por la comunidad de ajuste fino.",
+   "que_es": "Framework de código abierto (Apache-2.0) de Axolotl AI.",
    "que_hace": "Entrena y ajusta LLM y modelos multimodales con ajuste completo, LoRA, QLoRA, cuantización, DPO, GRPO y otros métodos de RL, preparación de datos, optimizaciones de atención y entrenamiento distribuido o en la nube.",
    "como_lo_hace": "Se instala con uv o pip (o imágenes Docker) en Linux con GPU NVIDIA o AMD. Usa PyTorch, Transformers, PEFT, DeepSpeed y FSDP; los requisitos de VRAM dependen del modelo.",
    "combina_con": [
@@ -161029,7 +161029,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow. Muy activo.",
+   "que_es": "Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow.",
    "que_hace": "Permite construir flujos de post-entrenamiento por refuerzo (PPO, GRPO y variantes) con pocas líneas, mapeo flexible de modelos a GPU, integración con infraestructura existente y entrenamiento de modelos grandes, multimodales y agentes con herramientas.",
    "como_lo_hace": "Paquete Python sobre PyTorch y Ray; usa FSDP o Megatron-LM para entrenar y vLLM, SGLang o Hugging Face para generar. Requiere varias GPU para modelos medianos.",
    "combina_con": [
@@ -161850,7 +161850,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas. Muy activa.",
+   "que_es": "Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.",
    "que_hace": "Ofrece las estructuras DataFrame y Series para cargar, limpiar, transformar y resumir datos: manejo de valores faltantes, alineación por etiquetas, agrupaciones (split-apply-combine), uniones, pivotes, índices jerárquicos, series temporales (rangos de fechas, ventanas móviles) y lectura/escritura de CSV, Excel, bases de datos SQL, Parquet y HDF5.",
    "como_lo_hace": "Se instala con `pip install pandas` o desde conda-forge. Está escrita en Python, Cython y C sobre NumPy; desde la versión 2 puede usar tipos respaldados por PyArrow. Trabaja en memoria en un solo proceso, por lo que para datos mayores que la RAM conviene delegar en DuckDB, Polars o Spark.",
    "combina_con": [
@@ -163222,7 +163222,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), estándar en big data desde hace más de una década y base de plataformas como Databricks. Muy activo.",
+   "que_es": "Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.",
    "que_hace": "Procesa grandes volúmenes en paralelo con Spark SQL y DataFrames, la API de pandas sobre Spark, MLlib para aprendizaje automático, GraphX para grafos y Structured Streaming para flujos. Lee y escribe Parquet, ORC, JSON, JDBC y formatos de tabla como Delta Lake, Iceberg y Hudi.",
    "como_lo_hace": "Está escrito en Scala sobre la JVM; el optimizador Catalyst y el motor Tungsten generan planes eficientes. Se ejecuta en modo local o en clúster (standalone, YARN, Kubernetes). PySpark se instala con pip (requiere Java) y usa Apache Arrow para intercambiar datos con pandas. La API de R está marcada como obsoleta.",
    "combina_con": [
@@ -163431,7 +163431,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB, Spark y muchos otros. Muy activo.",
+   "que_es": "Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB y Spark.",
    "que_hace": "Proporciona el formato columnar de Arrow, el formato IPC para pasar datos entre procesos, el protocolo Flight RPC, ADBC para conectar con bases de datos, lectores y escritores de Parquet y CSV, datasets particionados, el motor de consultas Acero y Gandiva (compilador de expresiones con LLVM).",
    "como_lo_hace": "El repositorio contiene las bibliotecas de C++, Python (PyArrow), R, Ruby, C/GLib y MATLAB; Go, Java, JavaScript, Rust, Julia, Swift y .NET viven en repositorios aparte. En Python se instala con pip o conda (`pyarrow`).",
    "combina_con": [
@@ -164222,7 +164222,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro). El motor libre más popular; muy activo.",
+   "que_es": "Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).",
    "que_hace": "Ofrece un editor unificado para juegos 2D y 3D: escenas y nodos, scripting en GDScript, C# o extensiones nativas (GDExtension), animación, física (incluye Jolt), audio, interfaz, red, navegación y XR. Exporta con un clic a Linux, macOS, Windows, Android, iOS y web; las consolas requieren socios externos.",
    "como_lo_hace": "Está escrito en C++ con renderizadores Vulkan, Direct3D 12 y OpenGL. Importa glTF, FBX y archivos .blend (usando Blender instalado). Se descarga como un ejecutable ligero; también se compila desde el código con SCons.",
    "combina_con": [
@@ -164441,7 +164441,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Biblioteca de código abierto (MIT) para gráficos 2D en la web, una de las más usadas para juegos y experiencias interactivas en navegador. Activa (v8 con WebGPU).",
+   "que_es": "Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.",
    "que_hace": "Renderiza escenas 2D con sprites, texto, gráficos vectoriales y SVG, texturas dinámicas, máscaras, filtros y modos de fusión, con soporte de ratón y multitáctil y un cargador de recursos. Sirve para juegos, anuncios interactivos, visualizaciones y apps.",
    "como_lo_hace": "Se instala con npm (`pixi.js`) o se crea un proyecto con `npm create pixi.js@latest`. Usa un grafo de escena y renderizadores WebGL o WebGPU con agrupación de dibujado para alto rendimiento.",
    "combina_con": [
@@ -165064,7 +165064,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. Muy activo, pero el propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.",
+   "que_es": "Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. El propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.",
    "que_hace": "Ofrece un conjunto completo de funciones 2D y 3D: ECS paralelo, renderizado PBR, animación, interfaz, audio, entrada, escenas, recursos con recarga en caliente y despliegue a escritorio, web (WebAssembly/WebGPU) y móvil.",
    "como_lo_hace": "Se usa como dependencia de Cargo en un proyecto Rust. La lógica se escribe como sistemas que operan sobre componentes; el renderizado usa wgpu. Carga glTF de forma nativa. La versión mínima de Rust suele ser la última estable.",
    "combina_con": [
@@ -165651,7 +165651,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI. Muy activa (Genesis World 1.0).",
+   "que_es": "Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI.",
    "que_hace": "Simula robótica e IA física con un motor multifísica unificado (cuerpos rígidos, FEM, MPM, partículas PBD/SPH, IPC) en una misma escena; importa URDF, MJCF, OBJ, GLB y USD; ofrece sensores, controladores, entornos paralelos y heterogéneos, GUI integrada y renderizado fotorrealista para generar datos.",
    "como_lo_hace": "Se instala con pip (Python 3.12–3.14) después de instalar PyTorch. El compilador Quadrants traduce kernels de Python a CUDA, AMD ROCm, Apple Metal, Vulkan, x86 y ARM64, con diferenciación automática. Los renderizadores (Nyx, Luisa, Pyrender) se conectan como sensores de cámara.",
    "combina_con": [
@@ -165839,7 +165839,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022. Referencia en investigación de robótica y aprendizaje por refuerzo. Muy activo.",
+   "que_es": "Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022.",
    "que_hace": "Simula con rapidez y precisión estructuras articuladas que interactúan con su entorno mediante contactos: robots, cuerpos humanos, manipulación. Incluye un compilador de modelos XML (MJCF), visualización interactiva en escritorio y navegador, funciones de cálculo físico, plugin para Unity y tutoriales en Colab.",
    "como_lo_hace": "La biblioteca está en C con estructuras de datos preasignadas para máximo rendimiento. Los bindings de Python (`pip install mujoco`) incluyen el motor. MJX (MuJoCo XLA) lo reimplementa en JAX para ejecutar en GPU/TPU, y MuJoCo Warp (MJWarp, con NVIDIA) lo acelera en GPUs NVIDIA.",
    "combina_con": [
@@ -166026,7 +166026,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Muy popular y activa; su autor ofrece además una API gestionada (deepface.dev).",
+   "que_es": "Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Su autor ofrece además una API gestionada (deepface.dev).",
    "que_hace": "Verifica si dos caras son de la misma persona, busca una cara en una base de imágenes, extrae embeddings faciales y estima edad, género, emoción y origen étnico aparentes. Incluye detección facial con varios backends (OpenCV, SSD, Dlib, MTCNN, RetinaFace, MediaPipe, YOLO, YuNet, CenterFace), API REST y gRPC, y análisis en tiempo real con cámara.",
    "como_lo_hace": "Se instala con pip; usa ONNX Runtime por defecto o TensorFlow/PyTorch con extras. Descarga los pesos de cada modelo al primer uso. Funciona en CPU; la GPU acelera el análisis por lotes.",
    "combina_con": [
@@ -166418,7 +166418,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, una de las herramientas de anotación de datos más usadas en visión por computador desde 2018. Es la base de CVAT Online y CVAT Enterprise (comerciales). Muy activa.",
+   "que_es": "Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, herramienta de anotación de datos para visión por computador. Es la base de CVAT Online y CVAT Enterprise (comerciales).",
    "que_hace": "Permite anotar imágenes, vídeo, audio y nubes de puntos 3D con cajas, polígonos, máscaras, puntos y pistas, gestionar proyectos y tareas, colaborar en equipo, conectar almacenamiento en la nube, preanotar con modelos (SAM, YOLO, Detectron2, HRNet de MMPose…) y exportar o importar más de 20 formatos (COCO, YOLO, Pascal VOC…).",
    "como_lo_hace": "Se despliega con Docker Compose o Kubernetes. Backend Django con PostgreSQL y Redis, frontend React; las funciones de IA se ejecutan como serverless en Nuclio. Ofrece SDK (`cvat-sdk`) y CLI (`cvat-cli`) en Python y usa bibliotecas de FFmpeg para vídeo.",
    "combina_con": [
@@ -167002,7 +167002,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Muy activo y con muchos proyectos que lo usan en móviles y dispositivos embebidos.",
+   "que_es": "Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Funciona en móviles y dispositivos embebidos.",
    "que_hace": "Ofrece, sin conexión, reconocimiento de voz en streaming y por archivos, síntesis de voz, separación de fuentes, identificación, verificación y diarización de hablantes, identificación de idioma, etiquetado de audio, detección de actividad de voz (VAD), detección de palabras clave, puntuación y mejora de voz.",
    "como_lo_hace": "Usa ONNX Runtime para ejecutar modelos exportados en x86, ARM, RISC-V y NPUs. Tiene APIs en una docena de lenguajes y binarios para Android, iOS, HarmonyOS, Windows, macOS, Linux, WebAssembly y Flutter. Los modelos preentrenados se descargan desde su documentación o releases.",
    "combina_con": [
@@ -168068,7 +168068,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Muy activo. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.",
+   "que_es": "Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.",
    "que_hace": "Conecta en tiempo real reconocimiento de voz, LLM, síntesis de voz, detección de actividad de voz y de turnos (TEN VAD, TEN Turn Detection), avatares y herramientas en un grafo de extensiones. Incluye TMAN Designer para editar el grafo sin código, un agente de ejemplo con interfaz web y extensiones para muchos proveedores.",
    "como_lo_hace": "Runtime con extensiones en C++, Go, Python y Node.js. Los ejemplos se ejecutan en un contenedor de desarrollo con Docker Compose o en Codespaces y se despliegan como imagen Docker. El transporte en tiempo real usa Agora RTC por defecto.",
    "combina_con": [
@@ -168793,7 +168793,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Muy popular y activo. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.",
+   "que_es": "Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.",
    "que_hace": "Convierte descripciones de texto en diagramas (arquitectura, secuencia, tablas SQL, grids, clases) con temas oficiales, modo boceto, etiquetas LaTeX, autoformato y exportación a SVG, PNG, GIF, PDF y PPTX. Incluye modo `--watch` con vista previa en vivo.",
    "como_lo_hace": "Está escrito en Go; incluye tres motores de layout (Dagro, port de Dagre; elk-go, port de ELK; y TALA, opcional) sin dependencias externas. Se instala con un script, con Go o con gestores de paquetes, y también se usa como biblioteca Go.",
    "combina_con": [
@@ -169211,7 +169211,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Proyecto de código abierto veterano y muy activo, publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Muy integrado en wikis, IDEs y herramientas de documentación.",
+   "que_es": "Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.",
    "que_hace": "Genera diagramas de secuencia, casos de uso, clases, objetos, actividad, componentes, despliegue, estados y tiempo, además de diagramas no UML (JSON, YAML, redes, wireframes, arquitectura, Gantt, mapas mentales, WBS, EBNF) desde texto.",
    "como_lo_hace": "Es un programa Java que se ejecuta como JAR, servidor web o biblioteca; usa Graphviz para algunos layouts. El paquete `@plantuml/mcp-js` es un servidor MCP en Node.js que renderiza y valida diagramas sin Java.",
    "combina_con": [
@@ -169818,7 +169818,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. Muy activo; el propio README avisa de que está en desarrollo.",
+   "que_es": "Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. El propio README avisa de que está en desarrollo.",
    "que_hace": "Lanza un Firefox modificado con una identidad de dispositivo distinta y coherente en cada arranque (pantalla, GPU, WebGL, fuentes, audio, geolocalización según el proxy), reportada de forma nativa en lugar de con sobrescrituras en JavaScript, y lo expone como navegador de Playwright.",
    "como_lo_hace": "Parchea el código de Firefox y usa el protocolo Juggler en un mundo aislado para que la página no detecte la automatización. El lanzador toma la identidad de un generador de huellas (fpgen) y la pasa al navegador. Hay paquetes para Python y para Node.js (`camoufox` con `playwright-core`).",
    "combina_con": [
@@ -170005,7 +170005,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales. Muy activa.",
+   "que_es": "Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales.",
    "que_hace": "Recibe tareas en lenguaje natural en el panel lateral y las ejecuta en el navegador: lee páginas, hace clic, escribe y cambia de pestaña. Ejecuta varias tareas a la vez en grupos de pestañas, permite elegir modo Ask o Auto y reglas por sitio, y conserva historial.",
    "como_lo_hace": "Funciona por completo en el navegador; las claves se guardan localmente y solo se envían a su proveedor. Controla la página con la API `chrome.debugger` y usa Puppeteer para seguir los marcos. Se instala desde la Chrome Web Store o se compila con Node.js 24 y pnpm.",
    "combina_con": [
@@ -170207,7 +170207,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud. Muy activo.",
+   "que_es": "Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud.",
    "que_hace": "Ofrece navegadores Chrome como servicio: sesiones con estado (cookies, almacenamiento local), proxies con rotación de IP, extensiones de Chrome, registro de peticiones, interfaz para ver y repetir sesiones, y endpoints para scraping, capturas y PDF.",
    "como_lo_hace": "Servidor Node.js que controla Chrome con Puppeteer y CDP; los clientes se conectan por CDP con Puppeteer, Playwright o Selenium. Se ejecuta con Docker o Docker Compose y tiene SDK de Node y Python compatibles con la versión autoalojada.",
    "combina_con": [
@@ -170421,7 +170421,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Framework de pruebas de código abierto (MIT) de Cypress.io, uno de los más usados en pruebas de front-end. Muy activo. La empresa ofrece Cypress Cloud como servicio comercial.",
+   "que_es": "Framework de código abierto (MIT) de Cypress.io para pruebas de front-end. La empresa ofrece Cypress Cloud como servicio comercial.",
    "que_hace": "Ejecuta pruebas end-to-end y de componentes en Chrome, Edge, Electron, Firefox y WebKit (experimental), con viaje en el tiempo por los pasos, esperas automáticas, intercepción de red, capturas, grabación de vídeo y depuración con las herramientas del navegador. Incluye funciones de IA como Cypress Studio y `cy.prompt`.",
    "como_lo_hace": "Se instala como dependencia de desarrollo con npm, yarn o pnpm; la app de escritorio (Electron) lanza el navegador y ejecuta las pruebas en el mismo bucle que la aplicación. Graba vídeos con FFmpeg incluido. Cypress Cloud recibe resultados si conectas el proyecto.",
    "combina_con": [
@@ -170500,7 +170500,7 @@
       "posicion": 1,
       "puntuacion": 78.6,
       "papel": "recomendado",
-      "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia."
+      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
      },
      {
       "id": "puppeteer",
@@ -170656,7 +170656,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad. Muy activo.",
+   "que_es": "Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad.",
    "que_hace": "Automatiza navegadores y apps móviles para pruebas end-to-end, unitarias y de componentes en el navegador, con soporte de Mocha, Jasmine y Cucumber, servicios (Appium, DevTools, nubes como Sauce Labs o BrowserStack), reporters y un servidor MCP (`@wdio/mcp`) para que asistentes de IA controlen navegadores y apps.",
    "como_lo_hace": "Paquetes Node.js en un monorepo: `webdriver` implementa los protocolos W3C WebDriver y WebDriver BiDi, `webdriverio` ofrece la API de alto nivel y `@wdio/cli` el test runner. Se configura con el asistente `create-wdio`.",
    "combina_con": [
@@ -170745,7 +170745,7 @@
       "posicion": 1,
       "puntuacion": 78.6,
       "papel": "recomendado",
-      "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia."
+      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
      },
      {
       "id": "puppeteer",
@@ -170897,7 +170897,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Navegador de código abierto (BSD-2-Clause) desarrollado por Ladybird Browser Initiative, organización sin ánimo de lucro, a partir de componentes de SerenityOS. Muy popular y activo; está en pre-alfa.",
+   "que_es": "Navegador de código abierto (BSD-2-Clause) desarrollado por Ladybird Browser Initiative, organización sin ánimo de lucro, a partir de componentes de SerenityOS. Está en pre-alfa.",
    "que_hace": "Construye un navegador completo con motor propio: renderizado web (LibWeb), JavaScript (LibJS), WebAssembly (LibWasm), TLS, HTTP, gráficos, Unicode y reproducción multimedia, con aislamiento de procesos por sitio y un servicio WebDriver para pruebas automatizadas.",
    "como_lo_hace": "Está escrito en C++ con arquitectura multiproceso: proceso de interfaz, procesos WebContent aislados, y procesos auxiliares de red, decodificación de imágenes, composición y multimedia. Se compila desde el código; las dependencias de terceros (como FFmpeg) se gestionan con vcpkg.",
    "combina_con": [
@@ -171113,7 +171113,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Muy activo; sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.",
+   "que_es": "Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.",
    "que_hace": "Renderiza páginas web (HTML, CSS, JavaScript con SpiderMonkey, WebGL, WebGPU) con un motor paralelo y seguro en memoria, pensado para incrustarse en aplicaciones. Incluye un navegador de demostración, servidor WebDriver y soporte de devtools.",
    "como_lo_hace": "Está escrito en Rust y se compila con la herramienta `mach`. Se divide en componentes (layout, script, net, webgpu, webdriver_server…); la red admite configurar un proxy HTTP mediante preferencias (`network_http_proxy_uri`).",
    "combina_con": [
@@ -173730,7 +173730,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Motor IDS/IPS open source de la OISF, estándar de facto junto a Zeek en SOC.",
+   "que_es": "Motor IDS/IPS open source de la OISF, que puede usarse junto a Zeek en un SOC.",
    "que_hace": "Inspecciona tráfico en tiempo real, aplica firmas y registra metadatos/protocolos.",
    "como_lo_hace": "Se compila o instala por paquetes según la guía; se alimenta de SPAN/TAP o modo IPS.",
    "combina_con": [
@@ -177027,7 +177027,7 @@
    "name": "dirsearch",
    "cat": 16,
    "sub": "pruebas",
-   "desc": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+   "desc": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
    "how": "CLI Python; se clona o instala con pip desde GitHub; incluye wordlists propias.",
    "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/maurosoria/dirsearch/blob/master/README.md",
    "cases": [

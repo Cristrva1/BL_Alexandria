@@ -147,7 +147,7 @@
    }
   },
   "teable": {
-   "que_es": "Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Proyecto muy activo que se posiciona como alternativa a Airtable sobre PostgreSQL.",
+   "que_es": "Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Se posiciona como alternativa a Airtable sobre PostgreSQL.",
    "que_hace": "Ofrece tablas con vistas de cuadrícula, formulario, kanban, galería y calendario; fórmulas, agrupación, historial de registros, colaboración en tiempo real, consultas SQL y millones de filas. En sus versiones recientes añade chat sobre los datos, automatizaciones disparadas por cambios, horarios o webhooks con pasos de IA, rellenado de campos con IA y un constructor de apps que despliega en contenedores aislados.",
    "como_lo_hace": "Está escrito en TypeScript y usa PostgreSQL como almacenamiento, de modo que los datos son tablas SQL reales. El README describe tres formas de ejecutarlo (nube, autoalojado con Docker y desarrollo con pnpm) y una arquitectura con sandbox de agentes en contenedores. Expone API REST y SDK.",
    "combina_con": [
@@ -319,7 +319,7 @@
    }
   },
   "agentscope": {
-   "que_es": "Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior y tiene desarrollo muy activo.",
+   "que_es": "Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior.",
    "que_hace": "Permite construir agentes que razonan y usan herramientas: agentes ReAct, equipos con líder que delega (TeamPipeline), procedimientos operativos estándar, enrutado de modelos, agentes de voz en tiempo real por WebRTC y un servicio de agentes con historial compartido. Gestiona herramientas Python, servidores MCP y skills, con ejecución aislada local, Docker o en sandbox remoto.",
    "como_lo_hace": "Se instala con `uv pip install agentscope` (o desde el código con `uv pip install -e .`); el frontend del servicio usa pnpm. Los modelos se configuran por proveedor (OpenAI, Anthropic, Gemini, DashScope, Ollama, entre otros) y las herramientas MCP se registran en el toolkit. La documentación cubre bloques de construcción, despliegue y trazas.",
    "combina_con": [
@@ -513,7 +513,7 @@
    }
   },
   "gallery-dl": {
-   "que_es": "Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. El README anuncia que el desarrollo activo se ha trasladado a Codeberg; GitHub sigue recibiendo cambios.",
+   "que_es": "Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. Desde el 5 de abril de 2026 el desarrollo activo está en Codeberg; según el anuncio del autor, GitHub se conserva para CI, binarios e imágenes Docker y ya no recibe código nuevo.",
    "que_hace": "Descarga galerías, colecciones y publicaciones de cientos de sitios de alojamiento de imágenes y redes (lista de sitios soportados en la documentación), con opciones de filtrado, autenticación, archivo de descargas previas y plantillas de nombres de archivo.",
    "como_lo_hace": "Requiere Python 3.8+ y Requests; opcionalmente yt-dlp o youtube-dl para vídeos HLS/DASH y FFmpeg para convertir animaciones Ugoira. Se instala con pip, Homebrew, ejecutables o Docker, y se configura con un archivo JSON.",
    "combina_con": [
@@ -710,7 +710,7 @@
    }
   },
   "katana": {
-   "que_es": "Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.",
+   "que_es": "Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.",
    "que_hace": "Rastrea sitios de forma rápida y configurable: modo estándar y headless, análisis y rastreo de JavaScript, relleno automático de formularios, control de alcance por campos o expresiones regulares, clasificación de páginas y formularios con un modelo descargado automáticamente, y salidas filtrables en texto o JSON.",
    "como_lo_hace": "Escrito en Go; requiere una versión reciente de Go para `go install` (con CGO) o se usa con la imagen Docker. El modo headless usa Chrome del sistema y puede conectarse a una sesión de navegador ya autenticada con depuración remota; admite proxy.",
    "combina_con": [

@@ -46,7 +46,7 @@
    }
   },
   "scrapling": {
-   "que_es": "Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause. Es muy popular (~103k estrellas, v0.5.1) y muestra patrocinadores de proxies residenciales y resolución de CAPTCHA.",
+   "que_es": "Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause. Su README muestra patrocinadores de proxies residenciales y resolución de CAPTCHA.",
    "que_hace": "Descarga páginas estáticas, renderiza JavaScript, interactúa con sitios y extrae datos de las API que hay detrás. Selecciona con CSS, XPath, texto o regex y tiene extracción «adaptativa» que relocaliza elementos cuando cambia el HTML. Incluye spiders con rotación de proxies, CLI, servidor MCP y una Agent Skill; dice manejar Cloudflare Turnstile.",
    "como_lo_hace": "Se instala con pip (con extras para navegadores) y se usa desde Python, la terminal o un agente mediante su servidor MCP. Los fetchers sigilosos descargan navegadores adicionales. Su capacidad de evadir protecciones antibots exige especial cuidado legal.",
    "combina_con": [
@@ -82,7 +82,7 @@
    }
   },
   "scrapy": {
-   "que_es": "Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es el estándar veterano del sector (~65k estrellas, 2.20.0).",
+   "que_es": "Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).",
    "que_hace": "Recorre sitios y extrae datos estructurados con spiders, selectores CSS y XPath, pipelines de procesamiento, middlewares, control de concurrencia y exportación a JSON, CSV u otros formatos. Sirve para minería de datos, monitorización y pruebas automatizadas. Tiene un ecosistema amplio de plugins.",
    "como_lo_hace": "Requiere Python 3.11+ y se instala con `pip install scrapy`; se crea un proyecto con `scrapy startproject`. Está basado en Twisted (asíncrono). Para páginas con JavaScript se usa el plugin oficial scrapy-playwright.",
    "combina_con": [
@@ -131,7 +131,7 @@
    }
   },
   "crawlee": {
-   "que_es": "Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Es madura y activa (~26k estrellas, v3.18.2).",
+   "que_es": "Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.",
    "que_hace": "Cubre el crawling de principio a fin: cola de URLs, reintentos, almacenamiento de resultados, rotación de proxies y gestión de sesiones. Trabaja con HTTP plano (Cheerio, JSDOM) o con navegadores (Playwright, Puppeteer) con la misma interfaz. Por defecto intenta parecer humano para evitar protecciones antibots.",
    "como_lo_hace": "Requiere Node.js 22.13+; se crea un proyecto con `npx crawlee create my-crawler` o se instala con `npm install crawlee playwright`. Se ejecuta en local o en la plataforma Apify. Es TypeScript.",
    "combina_con": [
@@ -179,7 +179,7 @@
    }
   },
   "crawlee-python": {
-   "que_es": "Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Es activa (~10k estrellas, v1.11.2).",
+   "que_es": "Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.",
    "que_hace": "Ofrece cola de URLs, reintentos, almacenamiento, proxies y sesiones con varios crawlers, entre ellos uno HTTP con BeautifulSoup y otro de navegador con Playwright. Intenta parecer humano por defecto. Tiene tipado completo y estilo asíncrono.",
    "como_lo_hace": "Se instala con `pip install 'crawlee[all]'` y `playwright install` para los navegadores, o se crea un proyecto con `uvx 'crawlee[cli]' create my-crawler`. Se ejecuta en local o en Apify.",
    "combina_con": [
@@ -227,7 +227,7 @@
    }
   },
   "jina-reader": {
-   "que_es": "Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. Es popular (~12k estrellas, sin releases) y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.",
+   "que_es": "Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. No publica releases y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.",
    "que_hace": "Con `https://r.jina.ai/<url>` devuelve el contenido limpio en Markdown, y con `https://s.jina.ai/<consulta>` busca y devuelve los primeros resultados ya leídos. Sirve para agentes y RAG que necesitan leer páginas sin escribir un scraper. El servicio alojado tiene límites de uso y opciones con clave.",
    "como_lo_hace": "Se usa directamente por HTTP o se autoaloja con la imagen `ghcr.io/jina-ai/reader:oss` (Docker, modo sin estado). Algunos artefactos no redistribuibles en `licensed/` son necesarios para compilar o ejecutar, según el README.",
    "combina_con": [
@@ -263,7 +263,7 @@
    }
   },
   "scrapegraph-ai": {
-   "que_es": "Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. Es popular (~33k estrellas, v2.3.1) y el README promociona en primer plano su API comercial.",
+   "que_es": "Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. El README promociona en primer plano su API comercial.",
    "que_hace": "Describes en lenguaje natural qué datos quieres y la librería construye un pipeline (grafo) que descarga la página o documento y extrae la información estructurada con un LLM. Tiene grafos para una página, para varias páginas, para resultados de búsqueda y para generar un script Python de scraping. Funciona con OpenAI, Groq, Azure, Gemini y otros, o con modelos locales vía Ollama.",
    "como_lo_hace": "Se instala con `pip install scrapegraphai` y `playwright install` para la descarga de páginas. Se configura el modelo en un diccionario (`ollama/llama3.2`, etc.). Hay un servidor MCP y conectores de bajo código como Pipedream o Zapier vinculados a la API de pago.",
    "combina_con": [
@@ -305,7 +305,7 @@
    }
   },
   "maxun": {
-   "que_es": "Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Es activa (~18k estrellas) pero joven (v0.1.0) y muestra patrocinadores de proxies.",
+   "que_es": "Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones iniciales (v0.1.1, del 26 de noviembre de 2026) y muestra patrocinadores de proxies.",
    "que_hace": "Crea «robots» sin código que graban acciones en el navegador, o extrae datos describiendo en lenguaje natural lo que quieres (AI Mode). Convierte sitios en APIs estructuradas, programa ejecuciones, monitoriza cambios y exporta resultados. Se conecta a agentes mediante MCP.",
    "como_lo_hace": "Se autoaloja con Docker Compose según la documentación oficial (también hay versión en la nube). La extracción con IA requiere configurar un proveedor de modelos.",
    "combina_con": [
@@ -342,7 +342,7 @@
    }
   },
   "llm-scraper": {
-   "que_es": "Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. Es estable (~7k estrellas, sin releases) y su versión 2.0 usa el Vercel AI SDK 6.",
+   "que_es": "Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. No publica releases en GitHub y su versión 2.0 usa el Vercel AI SDK 6.",
    "que_hace": "Define un esquema (Zod o JSON Schema) y obtén datos tipados de una página abierta con Playwright. Admite modelos GPT, Claude, Gemini, Llama y Qwen, varios modos de formato (HTML, Markdown, texto, imagen) y streaming.",
    "como_lo_hace": "Se instala con `npm i zod playwright llm-scraper` y el proveedor del AI SDK que prefieras (`@ai-sdk/openai`, `@ai-sdk/anthropic`, `ollama-ai-provider-v2`…). Requiere Node.js y navegadores de Playwright.",
    "combina_con": [
@@ -383,7 +383,7 @@
    }
   },
   "defuddle": {
-   "que_es": "Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. Es activa (~10k estrellas, 0.19.6) y el propio README avisa de que sigue en desarrollo.",
+   "que_es": "Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.",
    "que_hace": "Elimina comentarios, barras laterales, cabeceras, pies y otros elementos accesorios, y devuelve HTML limpio o Markdown con metadatos (título, autor, fecha…). Normaliza notas al pie, código y fórmulas para producir una salida consistente. Es el motor de extracción de Obsidian Web Clipper.",
    "como_lo_hace": "Se usa con `npx defuddle parse <archivo|url> [--markdown|--json]` o como librería en navegador y Node.js (`npm install defuddle`). Funciona sin modelos de IA.",
    "combina_con": [
@@ -436,7 +436,7 @@
    }
   },
   "awesome-web-scraping": {
-   "que_es": "Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (~8k estrellas) que se sigue actualizando.",
+   "que_es": "Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (creada en 2015) que se sigue actualizando.",
    "que_hace": "Organiza los recursos por lenguaje (Python, PHP, Ruby, JavaScript, Go, Java y otros) en archivos separados, además de servicios, herramientas y manuales. Sirve para explorar opciones antes de elegir un framework.",
    "como_lo_hace": "Es un README con enlaces a subpáginas; no requiere instalación. Comprueba la vigencia de cada enlace, porque algunas herramientas antiguas ya no se mantienen.",
    "combina_con": [
@@ -470,7 +470,7 @@
    }
   },
   "searxng": {
-   "que_es": "Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario maduro y activo (~40k estrellas; publica desde la rama principal, sin releases en GitHub).",
+   "que_es": "Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.",
    "que_hace": "Consulta a la vez decenas de servicios de búsqueda y combina los resultados, sin guardar historial ni compartir datos con los motores. Puedes elegir motores, categorías e idiomas, y sacar resultados en JSON para otras aplicaciones. Es la búsqueda que usan muchas apps de IA autoalojadas.",
    "como_lo_hace": "Es una aplicación Python; se instala con Docker (searxng-docker), con el script de instalación o a mano según la guía de administración. Para que lo usen apps de IA hay que activar el formato `json` en `settings.yml`. Los motores públicos pueden limitar o bloquear peticiones frecuentes.",
    "combina_con": [
@@ -507,7 +507,7 @@
    }
   },
   "vane": {
-   "que_es": "Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Es popular (~38k estrellas, v1.12.2) y su último cambio es de septiembre de 2026.",
+   "que_es": "Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Su última versión es la v1.12.2 (10 de abril de 2026) y su último commit, del 1 de diciembre de 2026.",
    "que_hace": "Responde preguntas buscando en internet con SearXNG y citando fuentes, al estilo de un buscador con IA. Tiene modos rápido, equilibrado y de calidad, admite subir documentos (PDF, texto, imágenes) y también puede usar Tavily o Exa. Funciona con modelos locales vía Ollama o con OpenAI, Claude, Gemini, Groq y otros.",
    "como_lo_hace": "Se despliega con Docker: la imagen completa incluye SearXNG (`docker run -p 3000:3000 … itzcrazykns1337/vane:latest`) y la versión `slim` usa una instancia propia mediante `SEARXNG_API_URL`. Los proveedores y modelos se configuran en la interfaz web.",
    "combina_con": [
@@ -542,7 +542,7 @@
    }
   },
   "archivebox": {
-   "que_es": "Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Es madura y activa (~29k estrellas, v0.9.77).",
+   "que_es": "Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).",
    "que_hace": "Guarda cada URL como HTML original, SingleFile, captura PNG, PDF, WARC, texto del artículo, medios (con yt-dlp), repositorios git y metadatos. Acepta URLs sueltas o importaciones programadas desde marcadores, historial, redes sociales o RSS, y ofrece interfaz web, CLI y extensión de navegador. Por defecto también envía cada página a archive.org como redundancia (se puede desactivar).",
    "como_lo_hace": "Se instala con Docker Compose (recomendado) o `pip install archivebox` en Linux y macOS; usa Chrome, wget, yt-dlp y otras herramientas estándar. Se añaden URLs con `archivebox add` o desde la interfaz. Los archivos quedan en formatos abiertos legibles sin ArchiveBox.",
    "combina_con": [

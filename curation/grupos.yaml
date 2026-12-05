@@ -169,7 +169,7 @@ grupos:
     chakra-ui: Si priorizas accesibilidad y estilos por props.
     heroui: Si quieres componentes bonitos sobre Tailwind (antes NextUI).
     mantine: Si quieres componentes y hooks completos con buena documentación y poca configuración.
-    mui: Si quieres Material Design y la biblioteca de componentes React más usada.
+    mui: "Si quieres componentes React que sigan Material Design de Google."
     ui: Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui).
 - id: g-catalogos-de-skills-y-plugins-para-agentes
   titulo: Catálogos de skills y plugins para agentes
@@ -267,7 +267,7 @@ grupos:
   - webdriverio
   cuando:
     cypress: Si haces pruebas de componentes y E2E de frontend dentro del navegador.
-    playwright: 'Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia.'
+    playwright: "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
     puppeteer: Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas.
     selenium: Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes.
     webdriverio: Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js.
@@ -395,7 +395,7 @@ grupos:
   - stagehand
   cuando:
     browser-harness: Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión.
-    browser-use: Si quieres el framework Python más usado para que un LLM controle el navegador.
+    browser-use: "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
     skyvern: Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles.
     stagehand: Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural.
 - id: g-librerias-de-graficos

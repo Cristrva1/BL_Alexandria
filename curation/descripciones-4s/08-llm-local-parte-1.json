@@ -44,7 +44,7 @@
    }
   },
   "localai": {
-   "que_es": "Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». Muy activo; la versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.",
+   "que_es": "Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». La versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.",
    "que_hace": "Sirve texto, visión, voz, imágenes, video y embeddings desde una sola API en los formatos de OpenAI, Anthropic y ElevenLabs, con más de 80 backends. Incluye chats y agentes guardados que usan herramientas, servidores MCP, archivos y skills, un agente de terminal (`local-ai chat`) que pide aprobación para acciones con efectos y, en compilaciones de desarrollo, usuarios, roles, cuotas y complementos como Office, Sandbox o conectores de Telegram, Slack y Discord.",
    "como_lo_hace": "Servidor en Go que descarga cada backend como imagen separada solo cuando un modelo lo necesita y detecta la GPU (NVIDIA, AMD, Intel, Apple Silicon, Vulkan, Jetson) o funciona solo con CPU. Se instala con un script que verifica sumas de comprobación, con Docker (`localai/localai`, imágenes específicas por GPU) o con la app de escritorio para Linux y macOS. La interfaz y la API quedan en el puerto 8080; los modelos se cargan desde su galería o desde Hugging Face.",
    "combina_con": [
@@ -132,7 +132,7 @@
    }
   },
   "llmfit": {
-   "que_es": "Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Proyecto de 2026 muy activo (v1.1.20).",
+   "que_es": "Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Es un proyecto de 2026.",
    "que_hace": "Detecta CPU, RAM, GPU, VRAM y memoria unificada, puntúa cada modelo por calidad, velocidad, ajuste y contexto, y recomienda cuantizaciones (GGUF, AWQ, GPTQ, EXL2) que funcionarán bien. Admite varias GPU, modelos MoE, estimación de velocidad y planificación de modelos repartidos en varias máquinas (por ejemplo con Ray y vLLM). También permite medir tokens por segundo reales y aportar resultados al proyecto.",
    "como_lo_hace": "Ofrece una TUI interactiva (por defecto), un modo CLI clásico, un panel web y una API REST (`/api/v1/system`, `/api/v1/models`). Detecta NVIDIA CUDA, Apple Silicon, AMD ROCm e Intel OneAPI e integra proveedores locales como Ollama, llama.cpp, MLX, Docker Model Runner y LM Studio. Se instala con Homebrew, Scoop o desde sus binarios, en macOS, Linux y Windows.",
    "combina_con": [
@@ -291,7 +291,7 @@
    }
   },
   "cherry-studio": {
-   "que_es": "Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise); muy activa (v2.2.2).",
+   "que_es": "Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise).",
    "que_hace": "Reúne chat con varios modelos (incluida la comparación de respuestas en una misma conversación), agentes con instrucciones, espacios de trabajo, modelos y permisos propios que trabajan con archivos, ejecutan comandos y automatizan el navegador o el equipo. Permite ampliar con skills y servidores MCP, programar tareas, conectar agentes a mensajería («Channels»), crear bases de conocimiento locales desde archivos, carpetas y webs, y generar imágenes.",
    "como_lo_hace": "Aplicación de escritorio que conecta proveedores en la nube (OpenAI, Anthropic, Gemini y servicios compatibles) y modelos locales vía Ollama y LM Studio, con gestión centralizada de claves y modelos. Se descarga desde su web; la edición Enterprise añade gestión centralizada de modelos y despliegue privado.",
    "combina_con": [
@@ -367,7 +367,7 @@
    }
   },
   "librechat": {
-   "que_es": "Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. Muy activa (v0.8.8 descrita en el README; sin releases formales en GitHub).",
+   "que_es": "Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.",
    "que_hace": "Unifica en una interfaz OpenAI, Azure, Anthropic, AWS Bedrock, Google/Vertex y cualquier API compatible con OpenAI (Ollama, groq, Mistral, together.ai y otros) mediante endpoints personalizados. Incluye agentes con herramientas y MCP, artefactos, intérprete de código, búsqueda de archivos, generación de imágenes, búsqueda en conversaciones y, en la v0.8.8, una API de gestión de agentes (beta), espacios de trabajo adjuntos (muy experimental) con controles de aprobación de código, visor de trazas y exportación por OpenTelemetry con identidad de trazas para Langfuse.",
    "como_lo_hace": "Aplicación Node.js/React configurada con `librechat.yaml`. El Docker Compose del repositorio levanta la API con MongoDB, Meilisearch para búsqueda, PostgreSQL con pgvector y un servicio RAG API para archivos; la interfaz suele quedar en el puerto 3080 [DATO NO VERIFICADO: puerto por defecto, tomado de la documentación].",
    "combina_con": [
@@ -420,7 +420,7 @@
    }
   },
   "anything-llm": {
-   "que_es": "Aplicación de IA «todo en uno» de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android. Madura y activa (v1.19.0).",
+   "que_es": "Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.",
    "que_hace": "Permite chatear con tus documentos, crear agentes sin código, usar MCP, programar tareas con cron, enrutar conversaciones al mejor modelo según reglas, mantener memorias y seleccionar herramientas para reducir tokens. La versión Docker añade multiusuario con permisos y un widget de chat incrustable para sitios web.",
    "como_lo_hace": "Monorepo en Node.js: frontend Vite + React, servidor y un `collector` Express que procesa documentos. Trae un motor local de LLM opcional (CPU o GPU vía Lemonade), embebedor nativo y LanceDB como base vectorial por defecto, y admite muchos proveedores (Ollama, LM Studio, LocalAI, LiteLLM, etc.) y bases vectoriales (PGVector, Qdrant, Chroma, Weaviate, Milvus, Pinecone, entre otras).",
    "combina_con": [

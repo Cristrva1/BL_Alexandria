@@ -141,7 +141,7 @@
   },
   "claude-token-efficient": {
    "que_es": "Un archivo `CLAUDE.md` de drona23 (MIT) para que Claude responda de forma concisa y gaste menos tokens. Sin releases; último cambio en junio de 2026.",
-   "que_hace": "Elimina aperturas y cierres de cortesía, guiones largos y caracteres Unicode que rompen parsers, la repetición de la pregunta, las sugerencias no pedidas, la sobreingeniería y el dar la razón ante afirmaciones incorrectas. Su prueba con 5 prompts mide un 63 % menos de palabras [DATO NO VERIFICADO: indicador direccional, no estadístico según el propio README].",
+   "que_hace": "Elimina aperturas y cierres de cortesía, guiones largos y caracteres Unicode que rompen parsers, la repetición de la pregunta, las sugerencias no pedidas, la sobreingeniería y el dar la razón ante afirmaciones incorrectas. Según su README, una prueba con 5 prompts midió un 63 % menos de palabras; el autor la presenta como un indicador orientativo, no estadístico.",
    "como_lo_hace": "Se pega una regla corta en el chat o se coloca el `CLAUDE.md` en el proyecto. El README advierte que los archivos de instrucciones añaden tokens de entrada en cada turno y solo se probó con Claude.",
    "combina_con": [
     {
@@ -208,7 +208,7 @@
   },
   "gemini-skills": {
    "que_es": "Biblioteca oficial de Google (Apache 2.0) de skills para la API de Gemini, su SDK y la interacción con los modelos. Activa, sin releases.",
-   "que_hace": "Cubre el desfase de conocimiento de los modelos sobre la API de Gemini y sus buenas prácticas, por ejemplo la circulación de firmas de pensamiento o los cambios del SDK. Su skill principal, `gemini-api-dev`, sirve para construir apps con la API; según Google, eleva la generación de código correcto al 87 % con Gemini 3 Flash y al 96 % con Gemini 3.1 Pro [DATO NO VERIFICADO: evaluación propia]. La skill de Vertex AI se trasladó a google/skills.",
+   "que_hace": "Cubre el desfase de conocimiento de los modelos sobre la API de Gemini y sus buenas prácticas, por ejemplo la circulación de firmas de pensamiento o los cambios del SDK. Su skill principal, `gemini-api-dev`, sirve para construir apps con la API; según una evaluación de Google citada en el README, eleva la generación de código correcto al 87 % con Gemini 3 Flash y al 96 % con Gemini 3.1 Pro. La skill de Vertex AI se trasladó a google/skills.",
    "como_lo_hace": "Skills en formato Agent Skills instalables con `npx skills add google-gemini/gemini-skills` (con `--list` o `--skill`) y en otros asistentes y gestores de paquetes.",
    "combina_con": [
     {
@@ -274,7 +274,7 @@
    }
   },
   "plugins": {
-   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. Muy activo; GitHub no detecta licencia de repositorio.",
+   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.",
    "que_hace": "Contiene unos 130 plugins: propios de Cursor (teaching, continual-learning para actualizar AGENTS.md, cursor-team-kit, thermos para revisiones profundas de ramas, create-plugin, ralph-loop, agent-compatibility…) e integraciones de terceros como Ashby o Workable, organizados por categoría.",
    "como_lo_hace": "Cada plugin es un directorio con su manifiesto `.cursor-plugin/plugin.json` que aparece en el marketplace de Cursor.",
    "combina_con": [
@@ -340,7 +340,7 @@
    }
   },
   "gstack": {
-   "que_es": "«Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Muy activo (v1.99.4.0), con canal estable y releases frecuentes.",
+   "que_es": "«Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Ofrece un canal estable de versiones.",
    "que_hace": "Asigna roles especializados: un CEO que replantea el producto (`/office-hours` escribe un documento de diseño), un jefe de ingeniería que fija la arquitectura, un diseñador contra el «AI slop», un revisor que busca bugs que pasan CI (`/review`), QA que abre un navegador real y reproduce bugs (`/qa`), y `/autoplan` y `/ship` para revisar planes y publicar con tests y revisión.",
    "como_lo_hace": "Se clona en `~/.claude/skills/gstack` y se ejecuta `./setup`, que requiere Claude Code, Git y Bun 1.4.2+. Claude Code tiene soporte completo, con hooks que bloquean pasos indebidos. Codex CLI, OpenCode y Cursor tienen soporte experimental (`--host codex|opencode|cursor`), donde las reglas solo son orientativas. Algunas funciones usan Codex CLI con sesión iniciada como segunda opinión.",
    "combina_con": [
@@ -409,7 +409,7 @@
    }
   },
   "google-skills": {
-   "que_es": "Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. Muy activo, sin releases.",
+   "que_es": "Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. No tiene releases.",
    "que_hace": "Ofrece skills para empezar en Google Cloud (autenticación IAM, onboarding, Foundation Builder), soluciones multiproducto (arquitectura, seguridad multiagente con Agent Gateway, analítica agéntica, lakehouse), IA/ML (incluida la skill de la API de Gemini en Vertex), infraestructura, bases de datos y analítica, herramientas de desarrollo, desarrollo de aplicaciones, gestión, Well-Architected Framework, seguridad, hosting y publicidad.",
    "como_lo_hace": "Se instala con `npx skills add google/skills`, eligiendo skills, agentes y alcance (proyecto o global), y se actualiza con `npx skills update`. Requiere Node.js.",
    "combina_con": [

@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub) y de la documentación oficial enlazada; estado del repositorio (archivado, licencia, último push, última release) consultado con la API de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "openbb": {
-   "que_es": "Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio canónico es ahora openbq-org/OpenBB. Muy popular y activo.",
+   "que_es": "Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio canónico es ahora openbq-org/OpenBB.",
    "que_hace": "Integra fuentes de datos públicas, propietarias y con licencia (acciones, ETF, renta fija, divisas, cripto, derivados, macroeconomía, noticias) y las expone a la vez a entornos Python, OpenBB Workspace y Excel, servidores MCP para agentes y APIs REST. Incluye extensiones de análisis cuantitativo, técnico y econométrico.",
    "como_lo_hace": "Se instala con `pip install openbb` (CLI aparte con `pip install openbb-cli`); los datos se consultan con `from openbb import obb`. Los proveedores se configuran con sus credenciales; la extensión `mcp_server` y `platform_api` publican los datos para agentes y aplicaciones.",
    "combina_con": [
@@ -46,7 +46,7 @@
    }
   },
   "immich": {
-   "que_es": "Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.",
+   "que_es": "Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.",
    "que_hace": "Hace copia automática desde iOS y Android, organiza fotos y vídeos en línea temporal, álbumes y mapa, reconoce caras, permite búsqueda semántica por texto, comparte álbumes, gestiona varios usuarios y bibliotecas externas, y lee metadatos y RAW.",
    "como_lo_hace": "Se despliega con Docker Compose: servidor, servicio de machine learning, PostgreSQL con extensión vectorial y Redis. Los modelos se ejecutan en local, con aceleración opcional por GPU; los requisitos están en su documentación.",
    "combina_con": [
@@ -159,7 +159,7 @@
    }
   },
   "memos": {
-   "que_es": "Aplicación de notas de código abierto (MIT) del proyecto usememos. Muy popular y activa; versiones con formato YY.MM.N.",
+   "que_es": "Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.",
    "que_hace": "Recoge pensamientos breves o entradas largas en Markdown en una línea temporal por días, conecta notas con etiquetas, controla qué es privado, compartido o público y permite espacios compartidos. Ofrece API y servidor MCP para scripts y herramientas de IA.",
    "como_lo_hace": "Escrito en Go con frontend web; se ejecuta con Docker (imagen neosmemo/memos), Docker Compose, Kubernetes o binario. Guarda los datos en SQLite por defecto o en MySQL/PostgreSQL.",
    "combina_con": [
@@ -573,7 +573,7 @@
    }
   },
   "siyuan": {
-   "que_es": "Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Muy activo; algunas funciones de sincronización en la nube requieren suscripción.",
+   "que_es": "Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.",
    "que_hace": "Organiza el conocimiento en bloques con referencias bidireccionales, incrustaciones, consultas SQL, bases de datos, mapas mentales, PDF anotables, plantillas y espacio de trabajo colaborativo con agentes de IA; incluye escritura y preguntas con IA vía API de OpenAI.",
    "como_lo_hace": "Núcleo en Go y frontend TypeScript; se distribuye como app de escritorio, móvil y contenedor Docker (desde v3.7.0 hay que pasar `serve`), también con Helm. Los datos se guardan en local; la sincronización usa la nube de SiYuan, S3 o WebDAV.",
    "combina_con": [
@@ -609,7 +609,7 @@
    }
   },
   "logseq": {
-   "que_es": "Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. Muy popular; el equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.",
+   "que_es": "Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. El equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.",
    "que_hace": "Organiza notas como esquemas de bloques con enlaces bidireccionales, diario, etiquetas, consultas, tareas, pizarras y grafo de conocimiento, sobre archivos Markdown u Org-mode en tu equipo. Admite plugins y temas.",
    "como_lo_hace": "Escrita en Clojure/ClojureScript; apps para Windows, macOS, Linux, iOS y Android desde las releases (también con script de instalación en Linux). Los datos son archivos locales; la sincronización oficial es un servicio aparte.",
    "combina_con": [
@@ -651,7 +651,7 @@
    }
   },
   "trilium": {
-   "que_es": "Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Muy activa, con versiones estables y nightly.",
+   "que_es": "Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.",
    "que_hace": "Organiza notas en jerarquías profundas donde una nota puede vivir en varios lugares, con editor enriquecido y de código, atributos y relaciones, mapas de relaciones, notas de tipo lienzo y mapa mental, cifrado por nota, historial de versiones, scripting en JavaScript y publicación de notas.",
    "como_lo_hace": "Escrita en TypeScript con base SQLite; se distribuye como app Electron y como servidor (Docker o paquetes) que sincroniza con los clientes y ofrece acceso web. Tiene API REST ETAPI para automatizaciones.",
    "combina_con": [

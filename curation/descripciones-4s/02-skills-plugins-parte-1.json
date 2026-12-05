@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "anthropic-skills": {
-   "que_es": "Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. Muy activo y sin releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.",
+   "que_es": "Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. No tiene releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.",
    "que_hace": "Reúne skills de ejemplo que van de lo creativo (arte, música, diseño) a lo técnico (probar aplicaciones web, generar servidores MCP) y lo empresarial. Incluye las skills de documentos (docx, pdf, pptx, xlsx) que usa Claude para crear archivos, como referencia de skills complejas. Sirve de inspiración y como guía de patrones; el estándar abierto está en agentskills.io.",
    "como_lo_hace": "Cada skill es una carpeta con `SKILL.md` (instrucciones y metadatos) y recursos. Se instala como marketplace en Claude Code (`/plugin marketplace add anthropics/skills`, luego `document-skills` o `example-skills`). Las skills ya están disponibles en los planes de pago de Claude.ai y pueden usarse mediante la API de Claude.",
    "combina_con": [
@@ -130,7 +130,7 @@
    }
   },
   "awesome-claude-code": {
-   "que_es": "Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. Muy activa; GitHub marca su licencia como NOASSERTION.",
+   "que_es": "Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. GitHub marca su licencia como NOASSERTION.",
    "que_hace": "Selecciona recursos de la comunidad por categorías: empezar, recursos de Anthropic, documentación, Obsidian, visualización de datos, mantenimiento de código abierto, seguridad y más. Incluye una muestra de proyectos que usan Claude Code y una sección de novedades; la iteración actual prioriza recursos que no estaban en la anterior.",
    "como_lo_hace": "README estructurado con insignias de fecha de creación y actividad de cada recurso enlazado. No se instala: se consulta.",
    "combina_con": [
@@ -164,7 +164,7 @@
    }
   },
   "antigravity-awesome-skills": {
-   "que_es": "Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de más de 2.960 skills instalables y el componente AAS Core. Muy activa (v20.9.0); proyecto comunitario no afiliado a Google.",
+   "que_es": "Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core. Es un proyecto comunitario no afiliado a Google.",
    "que_hace": "Ofrece guías `SKILL.md` para Claude Code, Codex, Cursor, Gemini CLI y otros agentes. AAS Core permite que Codex o Claude busquen en el catálogo local completo, inspeccionen el proyecto, recomienden skills exactas y mantengan un conjunto revisable y reproducible.",
    "como_lo_hace": "Se instala desde GitHub; la publicación en npm está en pausa porque la cuenta del mantenedor está bloqueada. Puede instalarse una skill concreta con GitHub CLI (`gh skill`) y hay guías de plugin para Claude Code y Codex.",
    "combina_con": [
@@ -210,7 +210,7 @@
    }
   },
   "wshobson-agents": {
-   "que_es": "Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. Muy activa, sin releases.",
+   "que_es": "Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. No tiene releases.",
    "que_hace": "Su catálogo tiene 94 plugins (92 locales y 2 externos), con 202 agentes, 185 skills y 105 comandos. Cubre desarrollo en Python y JavaScript, revisión de código, testing, infraestructura, seguridad y más.",
    "como_lo_hace": "Cada componente se escribe una vez en Markdown con el formato de plugin de Claude Code. Adaptadores en `tools/adapters/` generan el formato de cada herramienta, mapean los alias de modelo y traducen permisos. Se instala por marketplace en Claude Code y Cursor, marketplace nativo o artefactos en Codex CLI y `make install-opencode` o `make install-antigravity` desde un clon; también soporta Copilot y Pi.",
    "combina_con": [
@@ -250,7 +250,7 @@
    }
   },
   "awesome-copilot": {
-   "que_es": "Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Muy activa; tiene web con búsqueda y un Learning Hub.",
+   "que_es": "Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.",
    "que_hace": "Ofrece agentes especializados de Copilot que se integran con servidores MCP, instrucciones de estilo que se aplican por patrón de archivo, skills autocontenidas y paquetes de plugins por flujo de trabajo. Publica un `llms.txt` para que los agentes lean el catálogo.",
    "como_lo_hace": "Archivos Markdown en el repositorio. Los plugins se instalan con la CLI de Copilot (`copilot plugin marketplace add github/awesome-copilot` y `copilot plugin install <plugin>@awesome-copilot`).",
    "combina_con": [
@@ -283,7 +283,7 @@
    }
   },
   "awesome-agent-skills": {
-   "que_es": "Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. Muy activa; el README lleva patrocinadores.",
+   "que_es": "Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.",
    "que_hace": "Recopila skills reales de equipos conocidos (por ejemplo Google Cloud, Cypress o las del SDK de Azure) y de la comunidad, con rutas de instalación para Claude Code, Codex, Antigravity, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Windsurf y otros.",
    "como_lo_hace": "Lista en Markdown con enlaces a cada `SKILL.md` y una tabla de rutas por agente.",
    "combina_con": [
@@ -409,7 +409,7 @@
    }
   },
   "superpowers": {
-   "que_es": "Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Muy activa (v7.0.2); Prime Radiant ofrece soporte comercial.",
+   "que_es": "Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Prime Radiant ofrece soporte comercial.",
    "que_hace": "Antes de programar, el agente pregunta qué quieres conseguir, redacta una especificación en partes legibles, pide aprobación, crea un plan, aísla el trabajo en git worktrees y ejecuta tareas con subagentes y revisión (`subagent-driven-development`), con TDD. Su componente visual opcional carga el logo de Prime Radiant desde su web por defecto, e incluye la versión instalada: es telemetría mínima que, según el README, no envía detalles del proyecto ni de los prompts.",
    "como_lo_hace": "Skills más instrucciones iniciales y hooks de sesión. Se instala por separado en cada herramienta: Claude Code (`/plugin install superpowers@claude-plugins-official`), Codex, Cursor, Gemini CLI (`gemini extensions install`), Copilot CLI, OpenCode, Hermes Agent y otros.",
    "combina_con": [
@@ -455,7 +455,7 @@
    }
   },
   "ecc": {
-   "que_es": "ECC, de affaan-m, se presenta como un «sistema operativo de harness» para agentes (MIT). Es open core: el producto ECC Pro es una GitHub App de pago para repositorios privados. Muy activo (v2.2.3), con un solo mantenedor financiado por patrocinadores.",
+   "que_es": "ECC, de affaan-m, se presenta como un «sistema operativo de harness» para agentes (MIT). Es open core: el producto ECC Pro es una GitHub App de pago para repositorios privados. Tiene un solo mantenedor financiado por patrocinadores.",
    "que_hace": "Da al agente un sistema de ingeniería coordinado: planifica antes de construir, verifica con tests, revisa su propio trabajo desde un contexto limpio, recuerda lo importante y aprende de forma continua. Incluye 71 agentes, 314 skills, 98 comandos heredados, hooks, reglas, memoria y el escáner de seguridad AgentShield.",
    "como_lo_hace": "Se instala como plugin `ecc@ecc` en Claude Code (asistente guiado o comandos nativos, sin mezclar ambos) y por los paquetes npm `ecc-universal` y `ecc-agentshield`. Funciona mejor con Claude Code; tiene vías nativas para Codex y Qoder y adaptadores limitados para Cursor, OpenCode, Gemini, Zed, Copilot y otros.",
    "combina_con": [
@@ -552,7 +552,7 @@
   },
   "ponytail": {
    "que_es": "Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.",
-   "que_hace": "Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. El README dice que, frente a no usarla, reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens [DATO NO VERIFICADO: benchmark propio en Claude Code, 39 tareas].",
+   "que_hace": "Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. Según el benchmark del propio autor (39 tareas en Claude Code, con y sin la skill), reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens; no es una medición independiente.",
    "como_lo_hace": "Se instala como plugin de Claude Code (`/plugin marketplace add DietrichGebert/ponytail`). En otros agentes se copia su `AGENTS.md` o se instala `skills/ponytail/SKILL.md`.",
    "combina_con": [
     {
@@ -586,7 +586,7 @@
    }
   },
   "spec-kit": {
-   "que_es": "Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados. Muy activo (v1.4.0).",
+   "que_es": "Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados.",
    "que_hace": "Ofrece desarrollo guiado por especificaciones (en el núcleo), corrección de errores y evaluación de ideas (como extensiones), además de primitivas para adaptar o crear procesos: integraciones, extensiones, overlays de flujos, paquetes por rol y catálogos autoalojados para trabajar sin conexión.",
    "como_lo_hace": "CLI en Python 3.11+ instalada con uv (`uv tool install specify-cli`, luego `specify init <proyecto> --integration <agente>`). Soporta decenas de agentes, entre ellos Claude Code (`claude`), Codex CLI (`codex`), Gemini CLI (`gemini`), GitHub Copilot, Cursor, opencode y Hermes. Las extensiones comunitarias deben revisarse antes de instalarlas.",
    "combina_con": [

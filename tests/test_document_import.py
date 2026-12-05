@@ -57,8 +57,7 @@ def test_import_snapshot_resolves_to_sourced_distinct_catalog_entries():
             continue
         repo=catalog.get(item["id"])
         assert repo["github_id"] == item["github_id"]
-        # Same GitHub identity; a later transfer or rename is recorded in descripcion_github.
-        assert item["full_name"] in {repo["gh"], (repo.get("descripcion_github") or {}).get("previous_name_with_owner")}
+        assert repo["gh"] == item["full_name"]
         assert item["readme_blob_sha"] in {repo["access"]["source_blob_sha"],repo.get('editorial_review',{}).get('previous_source_blob_sha')}
         assert repo["sources"]["root_tree_sha"]
         assert repo["added_at"] == snapshot["checked_at"]

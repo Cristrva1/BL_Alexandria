@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "vercel-ai": {
-   "que_es": "Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo maduro y muy activo, con publicaciones casi a diario de paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.",
+   "que_es": "Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo que publica casi a diario paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.",
    "que_hace": "Unifica la llamada a modelos de muchos proveedores (texto, objetos estructurados, herramientas, streaming) tras una sola API. Incluye la clase `ToolLoopAgent` para agentes que ejecutan herramientas en bucle. También trae AI SDK UI, hooks para React, Vue, Svelte y otros frameworks que gestionan el estado de chats con streaming. Por defecto enruta a través de Vercel AI Gateway, un servicio de pago de Vercel, aunque también se pueden instalar proveedores directos (`@ai-sdk/openai`, etc.).",
    "como_lo_hace": "Paquetes npm (`npm i ai` más el proveedor elegido) para Node.js, edge runtimes y frameworks como Next.js, Nuxt o SvelteKit. Las claves van por variables de entorno: la de AI Gateway o la del proveedor directo. Si se usa el gateway, conviene revisar costes y privacidad porque añade un intermediario. La documentación está en ai-sdk.dev.",
    "combina_con": [
@@ -55,7 +55,7 @@
    }
   },
   "agent-framework": {
-   "que_es": "Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Es muy activo: el SDK de Python va por la 1.26.0, y hay implementaciones en .NET y un SDK de Go en otro repositorio.",
+   "que_es": "Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Tiene SDK de Python, implementaciones en.NET y un SDK de Go en otro repositorio.",
    "que_hace": "Ofrece agentes con varios proveedores de LLM, un sistema de middleware para el procesamiento de peticiones y respuestas, y workflows basados en grafos (secuenciales, concurrentes, con checkpoints y human-in-the-loop). También incluye agentes declarativos en YAML y 'Agent Skills' construidas a partir de varias fuentes. Trae una DevUI para probar y depurar y paquetes experimentales en 'AF Labs' (benchmarks, aprendizaje por refuerzo). Además permite desplegar agentes alojados en Microsoft Foundry.",
    "como_lo_hace": "Paquetes `agent-framework` en PyPI (Python) y `Microsoft.Agents.AI` en NuGet (.NET), con una API coherente entre los dos lenguajes. Trae instrumentación OpenTelemetry integrada para trazas distribuidas. Funciona con Azure OpenAI, OpenAI y otros proveedores; parte de las funciones (Foundry Hosted Agents) dependen de servicios de Azure. La documentación está en Microsoft Learn.",
    "combina_con": [
@@ -160,7 +160,7 @@
    }
   },
   "sim": {
-   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Es muy activa (v0.9.58) y popular (~30k estrellas), aunque sigue en versiones 0.x.",
+   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x (la última, v0.9.75, del 5 de diciembre de 2026).",
    "que_hace": "Permite diseñar workflows y agentes conectando bloques en un lienzo, con integraciones (Slack y otras), bases de conocimiento, sandbox de ejecución, trabajos programados y chat. Incluye un servidor MCP que permite a Claude, Claude Code, Codex u otros clientes MCP gestionar espacios de trabajo y ejecutar y desplegar workflows. También admite modelos locales vía Ollama y vLLM.",
    "como_lo_hace": "Hecho con Next.js y Bun sobre PostgreSQL (Drizzle ORM) y Better Auth. El autoalojamiento requiere Node.js 20+ y Docker. `npx sim-setup` es un asistente que crea el despliegue, provisiona la base de datos, genera secretos y escribe `.env`; luego se añaden capacidades con `npx sim-setup add <capacidad>`. Hay modos de desarrollo local y Kubernetes (Helm) desde el código fuente.",
    "combina_con": [
@@ -204,7 +204,7 @@
    }
   },
   "autogpt": {
-   "que_es": "Plataforma de Significant-Gravitas para crear, desplegar y gestionar agentes de IA ('Experts') que automatizan flujos de trabajo. La licencia es mixta: `autogpt_platform/` usa Polyform Shield, que no es OSI y prohíbe competir con el producto, y `classic/` y el resto del repo son MIT. La plataforma está en beta (autogpt-platform-beta-v0.11.3), con ~188k estrellas heredadas del AutoGPT original.",
+   "que_es": "Plataforma de Significant-Gravitas para crear, desplegar y gestionar agentes de IA ('Experts') que automatizan flujos de trabajo. La licencia es mixta: `autogpt_platform/` usa Polyform Shield, que no es OSI y prohíbe competir con el producto, y `classic/` y el resto del repo son MIT. La plataforma está en beta y las estrellas del repositorio proceden en gran parte del AutoGPT original.",
    "que_hace": "Ofrece 'Experts', agentes con rol configurable mediante instrucciones, contexto, skills y apps conectadas, que pueden partir de plantillas. Tiene un constructor visual de bloques con lógica de ramificación, integraciones con herramientas de terceros, y una API y servidor MCP para lanzar workflows desde código o desde un agente de programación. El AutoGPT original sigue en `classic/` (con Forge y agbenchmark), separado de la plataforma.",
    "como_lo_hace": "La plataforma se puede usar en la nube (agpt.co) o autoalojada (frontend y backend en Python con Docker, según su documentación). La documentación de la plataforma incluye una guía para usar modelos locales con Ollama. Antes de desplegarla en una empresa hay que revisar la licencia Polyform Shield.",
    "combina_con": [
@@ -241,7 +241,7 @@
    }
   },
   "dify": {
-   "que_es": "Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que revisarla antes de ofrecer Dify como servicio multi-inquilino o quitar su marca. Es muy madura y activa (1.19.0, ~161k estrellas).",
+   "que_es": "Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que revisarla antes de ofrecer Dify como servicio multi-inquilino o quitar su marca.",
    "que_hace": "Combina en una interfaz visual workflows de IA, pipeline de RAG, agentes con sandbox propio que ejecutan comandos y gestionan archivos, gestión de modelos, Prompt IDE, LLMOps y Backend-as-a-Service (API para integrar las apps). Integra observabilidad con Opik, Langfuse y Arize Phoenix. Puede publicar sus aplicaciones como servidores MCP para Claude Desktop, Cursor y otras herramientas.",
    "como_lo_hace": "Se despliega con Docker Compose (v2.35.0+) desde `docker/` tras copiar `.env.example` y generar secretos con OpenSSL. Requisitos mínimos: 2 núcleos y 4 GiB de RAM. Incluye base de datos, Redis y un almacén vectorial configurable (la documentación de autoalojamiento incluye guías para Weaviate). Admite proveedores comerciales y locales (Ollama entre ellos) como plugins de modelo.",
    "combina_con": [
@@ -298,7 +298,7 @@
    }
   },
   "langflow": {
-   "que_es": "Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Es muy madura y activa (v1.13.2, ~157k estrellas).",
+   "que_es": "Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual.",
    "que_hace": "Ofrece un constructor visual, acceso al código Python de cada componente para personalizarlo, un playground interactivo para probar flujos paso a paso y orquestación multiagente con gestión de conversación y retrieval. Cada flujo se puede desplegar como API, exportar como JSON para apps Python o publicar como servidor MCP para que lo usen clientes MCP. Integra observabilidad con LangSmith, Langfuse y otros.",
    "como_lo_hace": "Paquete Python (Python 3.10–3.14) que se instala con `uv pip install langflow -U` y se ejecuta con `uv run langflow run`. También hay imagen Docker y Langflow Desktop, que incluye todas las dependencias. Los modelos se conectan por componentes, Ollama entre ellos.",
    "combina_con": [
@@ -341,7 +341,7 @@
    }
   },
   "mirofish": {
-   "que_es": "Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026), pese a sus ~86k estrellas.",
+   "que_es": "Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).",
    "que_hace": "Parte de material semilla (noticias, borradores de políticas, señales financieras o incluso novelas) y de una petición en lenguaje natural. Construye un grafo de conocimiento (GraphRAG) con memoria individual y colectiva, genera miles de agentes con personalidad y simula su interacción. Devuelve un informe de predicción y un 'mundo digital' con el que se puede interactuar. La validez predictiva de estas simulaciones no está demostrada [DATO NO VERIFICADO: no se encontró evaluación independiente].",
    "como_lo_hace": "El backend está en Python (3.11–3.12, con uv) y el frontend en Node.js 18+. También hay despliegue con Docker. Necesita una API de LLM compatible con el SDK de OpenAI (recomiendan qwen-plus de Alibaba Bailian) y una clave de Zep Cloud para la memoria en grafo. Las simulaciones grandes consumen muchas llamadas al LLM, así que conviene vigilar el coste.",
    "combina_con": [
@@ -532,7 +532,7 @@
    }
   },
   "metagpt": {
-   "que_es": "Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de abril de 2024 y el último push, de enero de 2026. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).",
+   "que_es": "Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última versión publicada es la v0.8.2 (9 de marzo de 2025), aunque GitHub sigue marcando la v0.8.1 como la más reciente. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).",
    "que_hace": "Recibe un requisito de una línea y simula una empresa de software con roles de product manager, arquitecto, project manager e ingeniero. Produce historias de usuario, análisis competitivo, requisitos, estructuras de datos, APIs, documentos y código. Sigue procedimientos operativos estándar (SOPs) codificados como prompts. El repositorio también incluye código de los artículos de investigación del equipo.",
    "como_lo_hace": "Python 3.9 a 3.11 (no admite 3.12+), instalable con `pip install --upgrade metagpt`. Requiere Node.js y pnpm para algunas funciones. Se configura con `~/.metagpt/config2.yaml`, donde se define el proveedor de LLM: OpenAI, Azure, Ollama y otros según la documentación. Por la versión antigua de Python y la falta de releases, conviene aislarlo en un entorno propio.",
    "combina_con": [
@@ -552,7 +552,7 @@
      "orden_instalacion": "MetaGPT genera el esqueleto; después itera sobre él con un agente de programación."
     }
    ],
-   "notas": "Alternativas (elige una): crewai. Mantenimiento bajo: sin releases desde 2024.",
+   "notas": "Alternativas (elige una): crewai. Mantenimiento bajo: sin versiones desde marzo de 2025.",
    "fuentes": [
     "https://github.com/FoundationAgents/MetaGPT/blob/main/README.md",
     "https://docs.deepwisdom.ai/main/en/guide/get_started/configuration/llm_api_configuration.html"
@@ -568,7 +568,7 @@
    }
   },
   "claude-agent-sdk-python": {
-   "que_es": "SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Es muy activo (v0.2.182), con publicaciones casi a diario, pero sigue en 0.x y su API puede cambiar.",
+   "que_es": "SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Publica versiones casi a diario, pero sigue en 0.x y su API puede cambiar.",
    "que_hace": "Ofrece `query()`, una función asíncrona para consultas puntuales, y `ClaudeSDKClient` para conversaciones interactivas con sesiones. Da acceso a todas las herramientas de Claude Code (Read, Write, Edit, Bash…), controladas con `allowed_tools` y modos de permiso. Permite definir herramientas propias como servidores MCP en proceso (`create_sdk_mcp_server`), conectar servidores MCP externos y usar hooks para interceptar el comportamiento del agente.",
    "como_lo_hace": "Se instala con `pip install claude-agent-sdk` y requiere Python 3.10+. El paquete incluye la CLI de Claude Code; también se puede usar una instalación propia con `cli_path`. Algunas funciones piden una versión mínima de la CLI (2.1.257+). Requiere credenciales de Anthropic y está atado a los modelos Claude.",
    "combina_con": [
@@ -622,7 +622,7 @@
    }
   },
   "jev-fraud": {
-   "que_es": "Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: tiene ~17 estrellas y su último push es de septiembre de 2026.",
+   "que_es": "Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: su último push es de septiembre de 2026.",
    "que_hace": "Clasifica 100 emails reales del dataset DIFrauD (50 fraudulentos y 50 legítimos) con el modelo Jev, que devuelve una puntuación de confianza. Las predicciones con confianza de al menos 95 % se aceptan y el resto pasa a Kimi K3 para una segunda revisión independiente. La interfaz muestra decisiones en vivo, precisión y coste de inferencia, permite ajustar el umbral y exportar resultados.",
    "como_lo_hace": "App con Next.js App Router, React, Tailwind CSS y Radix UI que requiere Node.js 22.13+ y npm. Usa Jev a través de Vercel AI Gateway y Kimi K3 en Together AI, con las claves en `.env.local`. `npm run benchmark` hace llamadas de pago y graba una ejecución nueva. Según su package.json no usa el AI SDK, sino llamadas HTTP directas.",
    "combina_con": [

@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "archify": {
-   "que_es": "Archify, skill que convierte ideas, preguntas o planes en visuales HTML interactivos, de @tt-a1i. Licencia Apache-2.0 (las concesiones MIT históricas siguen vigentes; servicios de terceros y planes de pago no son del proyecto). Creado en abril de 2026, tiene ~97k estrellas (v3.2.0), una cifra inusual.",
+   "que_es": "Archify, skill que convierte ideas, preguntas o planes en visuales HTML interactivos, de @tt-a1i. Licencia Apache-2.0 (las concesiones MIT históricas siguen vigentes; servicios de terceros y planes de pago no son del proyecto). Creado en abril de 2026.",
    "que_hace": "Describes lo que quieres entender o planificar (arquitecturas, mapas de aprendizaje, itinerarios) y el agente genera un HTML interactivo que se puede explorar, personalizar y compartir.",
    "como_lo_hace": "Funciona con Cursor, Claude Code, Codex CLI y OpenCode; en Claude.ai se sube `archify.zip` como skill (depende del acceso a Node.js en el sandbox).",
    "combina_con": [
@@ -39,7 +39,7 @@
    }
   },
   "diagram-design": {
-   "que_es": "diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, tiene ~67k estrellas y sin releases.",
+   "que_es": "diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.",
    "que_hace": "Ofrece 50 tipos de diagrama con estética cuidada (sin sombras, a diferencia del «Mermaid genérico») y exportación a PNG.",
    "como_lo_hace": "Se instala con `npx skills add cathrynlavery/diagram-design`. La exportación a PNG usa Playwright (`pip install playwright && playwright install chromium`).",
    "combina_con": [
@@ -73,7 +73,7 @@
    }
   },
   "stagehand": {
-   "que_es": "Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT. Es maduro y activo (~26k estrellas, v3.x).",
+   "que_es": "Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT.",
    "que_hace": "Combina código y lenguaje natural con primitivas `act`, `extract`, `observe` y agentes, para automatizar navegadores de forma robusta frente a cambios del DOM.",
    "como_lo_hace": "Disponible para TypeScript (npm) y Python (`pip install stagehand`), más la CLI `browse`. Requiere la clave de un proveedor de modelos (por ejemplo, OpenAI). Funciona en local o en la nube de Browserbase, que también ofrece un servidor MCP alojado.",
    "combina_con": [
@@ -115,7 +115,7 @@
    }
   },
   "browser-use": {
-   "que_es": "Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago. Es muy popular (~121k estrellas, v1.0.6).",
+   "que_es": "Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago.",
    "que_hace": "Le das una tarea y el modelo la ejecuta en un navegador real escribiendo Python en un REPL persistente con los helpers de browser-harness. Incluye CLI, login y servidor MCP.",
    "como_lo_hace": "Requiere Python 3.11+ y se instala con `pip install browser-use` o uv. Soporta modelos propios, Anthropic, Google o cualquier modelo de Pydantic AI. Tiene telemetría anónima configurable.",
    "combina_con": [
@@ -169,7 +169,7 @@
    }
   },
   "playwright": {
-   "que_es": "Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0. Es maduro y estándar en la industria (~100k estrellas, v1.65.1).",
+   "que_es": "Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0.",
    "que_hace": "Controla Chromium, Firefox y WebKit con una sola API para pruebas end-to-end (Playwright Test), scripts de automatización y como herramienta para agentes (CLI y MCP).",
    "como_lo_hace": "Se instala con `npm init playwright@latest` (pruebas), `npm i playwright` (librería) o `npm i -g @playwright/cli@latest` (agentes). También tiene bindings para Python, .NET y Java.",
    "combina_con": [
@@ -210,7 +210,7 @@
    }
   },
   "puppeteer": {
-   "que_es": "Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0. Es madura (~96k estrellas).",
+   "que_es": "Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0.",
    "que_hace": "Automatiza navegación, capturas de pantalla, PDF, scraping, pruebas y rendimiento, en modo headless por defecto.",
    "como_lo_hace": "Se instala con `npm i puppeteer` (descarga un Chrome compatible) o `npm i puppeteer-core` (sin navegador).",
    "combina_con": [
@@ -258,7 +258,7 @@
    }
   },
   "lightpanda": {
-   "que_es": "Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0. Tiene ~42k estrellas (v1.0.4).",
+   "que_es": "Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0.",
    "que_hace": "Ejecuta JavaScript con bajo consumo de memoria y alta velocidad, y expone un servidor CDP compatible con clientes como Puppeteer y Playwright.",
    "como_lo_hace": "Se instala con `brew install lightpanda-io/browser/lightpanda`, binario o `docker run -p 127.0.0.1:9222:9222 lightpanda/browser`. Envía telemetría por defecto (se desactiva con `LIGHTPANDA_DISABLE_TELEMETRY=true`).",
    "combina_con": [
@@ -305,7 +305,7 @@
    }
   },
   "selenium": {
-   "que_es": "Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Es el veterano del sector (repo desde 2013, ~35k estrellas, 4.52).",
+   "que_es": "Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Su repositorio en GitHub existe desde 2013.",
    "que_hace": "Controla todos los navegadores principales con WebDriver para pruebas y automatización, y escala con Selenium Grid.",
    "como_lo_hace": "Tiene bindings para Java, Python, C#, Ruby y JavaScript, y Selenium Manager gestiona los drivers automáticamente. El repo se construye con Bazel.",
    "combina_con": [
@@ -359,7 +359,7 @@
    }
   },
   "skyvern": {
-   "que_es": "Skyvern, automatización de flujos web con LLMs y visión por computador, de Skyvern-AI. Licencia AGPL-3.0, con versión cloud gestionada. Tiene ~23k estrellas (v1.0.58).",
+   "que_es": "Skyvern, automatización de flujos web con LLMs y visión por computador, de Skyvern-AI. Licencia AGPL-3.0, con versión cloud gestionada.",
    "que_hace": "Navega sitios nunca vistos sin XPath frágiles: rellena formularios y completa flujos. Ofrece un SDK compatible con Playwright que añade IA y un constructor de workflows.",
    "como_lo_hace": "Requiere Python 3.11–3.13 y `pip install \"skyvern[server]\"` (servidor local; la interfaz va aparte o con Docker). Recoge estadísticas de uso por defecto (opt-out).",
    "combina_con": [
@@ -396,7 +396,7 @@
    }
   },
   "browser-harness": {
-   "que_es": "Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026 (~19k estrellas, v0.1.13); ahora es el motor de Browser Use y se recomienda usar la CLI `browser-use`.",
+   "que_es": "Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026. En diciembre de 2026 su README indica que es el motor de Browser Use y recomienda usar la CLI `browser-use`; el comando `browser-harness` sigue funcionando.",
    "que_hace": "Abre páginas, hace clic, escribe, lee y descarga en tu navegador real mediante el protocolo de depuración remota.",
    "como_lo_hace": "Se instala con `uv tool install browser-use` y `browser-use skill install`, y luego activando la depuración remota en `chrome://inspect`. Al usar tu sesión real, el agente actúa con tus credenciales.",
    "combina_con": [
@@ -431,7 +431,7 @@
    }
   },
   "playwright-cli": {
-   "que_es": "Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0. Tiene ~15k estrellas (v0.1.x).",
+   "que_es": "Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0.",
    "que_hace": "Expone la automatización del navegador como comandos (más eficientes en tokens que MCP, según el README): navegar, hacer snapshots, clic, trazas, etc.",
    "como_lo_hace": "Requiere Node.js 20+ y se instala con `npm install -g @playwright/cli@latest`. Funciona con Claude Code, GitHub Copilot y otros agentes, y puede conectarse a un navegador abierto con la extensión Playwright MCP Bridge.",
    "combina_con": [
@@ -466,7 +466,7 @@
    }
   },
   "agent-browser": {
-   "que_es": "agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026, tiene ~52k estrellas (v0.43.0).",
+   "que_es": "agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026.",
    "que_hace": "`snapshot` devuelve la página como árbol de accesibilidad compacto con referencias (@e1) y el agente actúa sobre ellas: clic, escribir y navegar.",
    "como_lo_hace": "Se instala con `npm install -g agent-browser` o `brew install agent-browser`, y después `agent-browser install` (descarga Chrome for Testing). Un daemon controla el navegador por CDP.",
    "combina_con": [
@@ -501,7 +501,7 @@
    }
   },
   "awesome-chrome-devtools": {
-   "que_es": "Awesome Chrome DevTools, lista curada de herramientas y recursos del ecosistema Chrome DevTools y del protocolo CDP, mantenida en la organización ChromeDevTools. Licencia CC0-1.0. Existe desde 2016 (~7k estrellas).",
+   "que_es": "Awesome Chrome DevTools, lista curada de herramientas y recursos del ecosistema Chrome DevTools y del protocolo CDP, mantenida en la organización ChromeDevTools. Licencia CC0-1.0. Existe desde 2016.",
    "que_hace": "Recopila drivers del protocolo (Puppeteer, Playwright, chrome-remote-interface), visores de trazas, frontends y guías de depuración, incluido Node.js.",
    "como_lo_hace": "Es solo Markdown, no se instala.",
    "combina_con": [

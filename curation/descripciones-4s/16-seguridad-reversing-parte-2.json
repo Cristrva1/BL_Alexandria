@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "skillspector": {
-   "que_es": "Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Es activo (~26k estrellas, v2.13.4) y forma parte de la canalización NVIDIA Verified Skills.",
+   "que_es": "Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Según su README, forma parte de la canalización NVIDIA Verified Skills, que analiza, evalúa y firma skills antes de publicarlas.",
    "que_hace": "Detecta vulnerabilidades, patrones maliciosos y riesgos en skills antes de instalarlas: 71 patrones en 17 categorías, como inyección de prompts, exfiltración de datos, escalada de privilegios, cadena de suministro y agencia excesiva. Combina un análisis estático rápido con una evaluación semántica opcional por LLM. El README cita un estudio en el que el 26,1 % de 31.132 skills analizadas tenían vulnerabilidades.",
    "como_lo_hace": "Es una herramienta Python que se instala con `uv tool install` desde el repo (con el extra `[mcp]` si quieres `skillspector mcp`) o se ejecuta con Docker (`docker run … skillspector scan ./skill --no-llm`). El análisis por LLM requiere credenciales de un proveedor (p. ej. Anthropic) en un `.env`. Avisa de que descarga e instala software de terceros con sus propias licencias.",
    "combina_con": [
@@ -40,7 +40,7 @@
    }
   },
   "semgrep": {
-   "que_es": "Herramienta de análisis estático rápida y open source para buscar código, encontrar bugs y aplicar normas de seguridad. La edición comunitaria es LGPL-2.1; la empresa Semgrep vende la AppSec Platform con reglas y análisis propietarios. Es muy madura y activa (~18k estrellas, v1.185.0).",
+   "que_es": "Herramienta de análisis estático rápida y open source para buscar código, encontrar bugs y aplicar normas de seguridad. La edición comunitaria es LGPL-2.1; la empresa Semgrep vende la AppSec Platform con reglas y análisis propietarios.",
    "que_hace": "Busca patrones con reglas que se parecen al propio código, en más de 30 lenguajes, y se usa en local, en el editor o en CI. Tiene un registro público de reglas. El README admite que, en seguridad, la edición comunitaria pierde muchos verdaderos positivos porque solo analiza dentro de una función o archivo; el análisis entre archivos, SCA y secretos con más de 20.000 reglas propietarias es de pago.",
    "como_lo_hace": "Está escrito en OCaml con envoltorio Python; se instala con `brew install semgrep`, `pip install semgrep` o Docker, y se ejecuta con `semgrep scan` o `semgrep ci`. El servidor MCP para escanear desde agentes vive ahora dentro del propio binario `semgrep` (el repo independiente semgrep/mcp está archivado). Las reglas propias se escriben en YAML.",
    "combina_con": [
@@ -95,8 +95,8 @@
    }
   },
   "defending-code-reference-harness": {
-   "que_es": "Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview. El archivo LICENSE es Apache-2.0, aunque GitHub muestra NOASSERTION. Es una referencia para adaptar, no un producto (~8k estrellas, sin releases).",
-   "que_hace": "Sigue el ciclo reconocimiento → búsqueda → triaje → informe → parche, con verificación en varias etapas para reducir falsos positivos y gestión de hallazgos (triaje, validación de la corrección, generación rápida de parches). Incluye skills de Claude Code (`/quickstart`, `/threat-model`, `/vuln-scan`, entre otras) y un arnés con agentes en contenedores. Comprueba que la prueba de concepto deja de fallar y que los tests del objetivo siguen pasando.",
+   "que_es": "Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview. El archivo LICENSE es Apache-2.0, aunque GitHub muestra NOASSERTION. Es una referencia para adaptar, no un producto, y el README indica que no se mantiene ni acepta contribuciones.",
+   "que_hace": "Sigue el ciclo reconocimiento → búsqueda → verificación → informe → parche. El arnés autónomo viene configurado para vulnerabilidades de memoria en C/C++ con Docker y ASAN, y se adapta a otros lenguajes con `/customize`. Incluye skills de Claude Code (`/quickstart`, `/threat-model`, `/vuln-scan`, entre otras) y un arnés con agentes en contenedores. Comprueba que la prueba de concepto deja de fallar y que los tests del objetivo siguen pasando.",
    "como_lo_hace": "Es Python (`pip install -e .`) con Docker y gVisor para aislar los agentes (`scripts/setup_sandbox.sh`). Funciona con cualquier acceso a la API de Claude (API key, token OAuth de Claude Code, Bedrock, Vertex o Azure). Las skills se pueden usar sin sandbox solo si revisas y apruebas cada uso de herramientas en Claude Code.",
    "combina_con": [
     {
@@ -131,7 +131,7 @@
    }
   },
   "security-audit-skill": {
-   "que_es": "Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Es muy popular (~73k estrellas, sin releases) y fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.",
+   "que_es": "Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.",
    "que_hace": "Convierte al agente en auditor: orquesta agentes aislados en reconocimiento, búsqueda guiada por cobertura, validación de candidatos, salida estructurada y verificación independiente de cada hallazgo. Exige que la severidad dependa del impacto (probabilidad × impacto) y no de desviarse de una checklist. Los reemplazos importantes pasan por otro verificador independiente.",
    "como_lo_hace": "Se instala con `npx skills add https://github.com/cloudflare/security-audit-skill` eligiendo el agente. Requiere un agente con un modelo que soporte herramientas y subagentes en paralelo. Una auditoría completa consume muchos tokens.",
    "combina_con": [
@@ -166,7 +166,7 @@
    }
   },
   "k6": {
-   "que_es": "Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0. Es muy madura y activa (~32k estrellas, v2.4.0).",
+   "que_es": "Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0.",
    "que_hace": "Ejecuta pruebas de carga escritas en JavaScript con el rendimiento de Go, sobre HTTP, WebSockets, gRPC, navegador y otros protocolos. Permite umbrales y checks para usarlas en CI, y tiene un amplio ecosistema de extensiones. Se integra de forma nativa con Grafana Cloud k6 y exporta resultados a distintos backends.",
    "como_lo_hace": "Es un binario en Go: se instala con gestores de paquetes, Docker o el binario oficial, y se ejecuta con `k6 run script.js`. Los scripts usan módulos ES; el módulo de navegador permite pruebas basadas en Chromium. Hay un servidor MCP oficial (grafana/mcp-k6, no catalogado) para agentes.",
    "combina_con": [
@@ -204,7 +204,7 @@
    }
   },
   "shannon": {
-   "que_es": "Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0. Es muy activo (~52k estrellas, v3.5.1).",
+   "que_es": "Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.",
    "que_hace": "Analiza el código fuente, identifica rutas de ataque y ejecuta exploits reales para demostrar las vulnerabilidades antes de producción, con la regla «sin exploit, no hay informe». Incluye sondas experimentales (por ejemplo, para verificar el parche de la cadena RCE php2shell). Genera informes con pruebas reproducibles.",
    "como_lo_hace": "Se lanza con `npx @keygraph/shannon@latest setup` y `start`, y requiere Docker y Docker Compose v2. Es agnóstico de proveedor (BYOK): Anthropic, OpenAI, xAI (también con suscripción), Bedrock, APIs compatibles y modelos locales vía Ollama, vLLM o LM Studio; no admite suscripciones de Claude Code. El README advierte que ejecuta exploits: solo contra entornos propios o con autorización escrita, y nunca en producción.",
    "combina_con": [
@@ -240,7 +240,7 @@
    }
   },
   "strix": {
-   "que_es": "Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. Es muy activa (~76k estrellas, v1.7.1); el README distingue la versión open source de otras opciones en strix.ai.",
+   "que_es": "Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.",
    "que_hace": "Sus agentes ejecutan tu aplicación dinámicamente, buscan vulnerabilidades, las validan con pruebas de concepto reales y proponen correcciones. Incluye un runtime Python aislado para exploits, integración con GitHub Actions para escanear cada PR y conexión a servidores MCP que tú declares. También se distribuye como skill (`npx skills add usestrix/strix`).",
    "como_lo_hace": "Se instala con pipx, uv o pip (`strix-agent`) y necesita Docker en marcha; la primera ejecución descarga la imagen sandbox. Usa tu propia clave de LLM o un modelo local mediante `LLM_API_BASE` (Ollama, LM Studio). Los resultados se guardan en `strix_runs/`. El README exige autorización escrita y dentro del alcance acordado.",
    "combina_con": [
@@ -283,7 +283,7 @@
    }
   },
   "cybersecurity-skills": {
-   "que_es": "Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre. Tiene ~36k estrellas (v1.3.0) y su último cambio es de agosto de 2026.",
+   "que_es": "Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.",
    "que_hace": "Dice reunir 818 skills en 34 dominios, mapeadas a seis marcos como MITRE ATT&CK v19.1 y ATLAS, para más de 26 plataformas de agentes [DATO NO VERIFICADO sobre la calidad de cada skill]. Cubre defensa, respuesta a incidentes, seguridad de IA (red teaming de LLM, inyección de prompts, seguridad MCP) y técnicas ofensivas y de doble uso (C2, phishing simulado, explotación). El README exige uso autorizado y legal.",
    "como_lo_hace": "Son carpetas `SKILL.md` que se instalan con `npx skills add mukul975/Anthropic-Cybersecurity-Skills` o copiándolas al directorio de skills del agente. Algunas skills invocan herramientas externas que hay que instalar aparte.",
    "combina_con": [
@@ -319,7 +319,7 @@
    }
   },
   "rea": {
-   "que_es": "REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Su número de estrellas es anómalo (~462k en siete meses, desde abril de 2026), sin explicación pública [DATO NO VERIFICADO sobre su origen].",
+   "que_es": "REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.",
    "que_hace": "Registra herramientas MCP e instrucciones de flujo de trabajo para analizar instalaciones de escritorio, binarios nativos (pseudocódigo, ensamblado, cadenas, símbolos), APK Android, WASM, apps Electron y JavaScript, ejecutables PyInstaller, firmware y fallos de Linux. Valida cada resultado del lado del servidor y ofrece esquemas compactos para gastar menos contexto. También permite crear entornos de aprendizaje por refuerzo a partir de los análisis.",
    "como_lo_hace": "Requiere Node.js y npm: `npx rea-agents setup` registra el servidor en el agente (Claude Code, Codex, Cursor y otros) con copias de seguridad de la configuración previa. El análisis nativo usa una instalación existente de Hopper, Ghidra, IDA o Kuna; los APK, JADX headless con un JDK completo; otros análisis, pwntools o WABT aportados por el usuario.",
    "combina_con": [
@@ -344,16 +344,16 @@
      "orden_instalacion": "Ejecuta el setup y elige Codex."
     },
     {
-     "id": "awesome-ai-reverse-engineering",
-     "motivo": "Combinación recíproca: awesome-ai-reverse-engineering lo enlaza como «Listado como herramienta destacada».",
-     "orden_instalacion": "Orden indicado desde awesome-ai-reverse-engineering: Consulta su ficha antes de instalarlo.",
-     "reciproca_de": "awesome-ai-reverse-engineering"
-    },
-    {
      "id": "awesome-reverse-engineering",
      "motivo": "Combinación recíproca: awesome-reverse-engineering lo enlaza como «Herramienta destacada por los mismos autores».",
      "orden_instalacion": "Orden indicado desde awesome-reverse-engineering: Lee la sección de REA y su documentación antes de instalarlo.",
      "reciproca_de": "awesome-reverse-engineering"
+    },
+    {
+     "id": "bla",
+     "motivo": "Combinación recíproca: bla lo enlaza como «Probar las defensas contra el agente de análisis al que dice responder».",
+     "orden_instalacion": "Orden indicado desde bla: Endurece una build de prueba y analízala con REA en un entorno aislado.",
+     "reciproca_de": "bla"
     }
    ],
    "notas": "Sin alternativas declaradas. Revisa qué escribe el setup en la configuración de tu agente. Úsalo solo con software propio o con autorización escrita.",
@@ -372,7 +372,7 @@
    }
   },
   "bla": {
-   "que_es": "BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Es muy reciente (creado en octubre de 2026, ~6k estrellas, bla-agents-3.4.1).",
+   "que_es": "BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Creado en octubre de 2026.",
    "que_hace": "Endurece artefactos JS/TS, Electron ASAR, WASM, Python, binarios nativos, SQLite, modelos GGUF/Safetensors y DEX de Android. Aplica entrelazado de lógica, cifrado de cadenas y detección en tiempo de ejecución de CDP, Node Inspector, Frida o WebDriver. Su objetivo declarado es envenenar, agotar y hacer alucinar a los agentes de análisis. El propio README marca qué defensas están verificadas y cuáles dependen de herramientas externas no probadas.",
    "como_lo_hace": "Requiere Node.js: `npx bla-agents harden .` para endurecer un proyecto, o `npx bla-agents setup` para registrar el MCP y la skill en agentes como Claude Code, Cursor, Codex o Gemini CLI. El README pide instalar solo desde el repo o el paquete npm oficial. La ofuscación puede romper builds o depuración y no sustituye a una seguridad real.",
    "combina_con": [
@@ -408,7 +408,7 @@
    }
   },
   "craft-anything": {
-   "que_es": "Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0. Es muy reciente (creado en octubre de 2026) y crece muy rápido (~34k estrellas, v0.6.1).",
+   "que_es": "Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0. Creado en octubre de 2026.",
    "que_hace": "Inspecciona el objetivo con herramientas reales (320 herramientas, cada una disponible como comando CLI y herramienta MCP), hace que un agente de programación construya un proyecto nuevo, lo compara con el original y lo refina. Cada comprobación indica el parecido y tú apruebas lo que quede fuera de las reglas. El modo profundo usa Ghidra si está instalado, y genera imágenes y modelos 3D de forma opcional con tu clave de fal.ai.",
    "como_lo_hace": "Tiene app de escritorio (egui), CLI y servidor MCP (`craft-anything-cli mcp`); compilarlo requiere Rust 1.97+ (`cargo install --path apps/craft-anything-cli`). Construir requiere un agente local: Claude Code primero (usa tu propio programa y sesión), adaptador de Codex sin verificar, y GitHub Copilot o Grok Build vía ACP. El README aclara que la «sala limpia» es una regla de lo que la herramienta ofrece, no un sandbox del sistema.",
    "combina_con": [
@@ -444,7 +444,7 @@
    }
   },
   "awesome-reverse-engineering": {
-   "que_es": "Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Es reciente y activa (~2k estrellas) y destaca REA en primer plano.",
+   "que_es": "Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Creada en octubre de 2026, presenta REA al inicio de la lista.",
    "que_hace": "Organiza herramientas por tarea: aprendizaje, identificación de ejecutables, desensamblado y decompilación, depuración, análisis dinámico, .NET, Java/Android, memoria, firmware, protocolos y más. Cada entrada describe su propósito, marca las comerciales y advierte de proyectos archivados (p. ej. de4dot). Se presenta como una selección inicial abierta a correcciones.",
    "como_lo_hace": "Es un README con enlaces; no requiere instalación. Las herramientas listadas tienen sus propias licencias y requisitos.",
    "combina_con": [
@@ -474,40 +474,6 @@
     "pushed_at": "2026-11-15",
     "license": "CC0-1.0",
     "primary_language": "Python",
-    "checked_at": "2026-11-15"
-   }
-  },
-  "awesome-ai-reverse-engineering": {
-   "que_es": "Lista de herramientas de ingeniería inversa con IA para Claude Code, Codex y otros agentes, de @zhuyansen. GitHub muestra licencia NOASSERTION. Es pequeña (~100 estrellas) y se genera a partir de agentskillshub.top, que la actualiza cada 8 horas y añade etiquetas propias como «SAFE».",
-   "que_hace": "Agrupa repos por tipo: servidores MCP para desensambladores y decompiladores (Ghidra, IDA Pro, Binary Ninja, radare2), herramientas móviles (jadx, Frida), skills de ingeniería inversa, REA y programas reconstruidos con él. Ordena por estrellas y enlaza a fichas del sitio.",
-   "como_lo_hace": "Es un README generado automáticamente; no requiere instalación. Las etiquetas de seguridad del sitio no son una auditoría independiente [DATO NO VERIFICADO].",
-   "combina_con": [
-    {
-     "id": "ghidramcp",
-     "motivo": "Servidor MCP de Ghidra que encabeza la sección de MCP.",
-     "orden_instalacion": "Revisa su README e instálalo en Ghidra."
-    },
-    {
-     "id": "rea",
-     "motivo": "Listado como herramienta destacada.",
-     "orden_instalacion": "Consulta su ficha antes de instalarlo."
-    },
-    {
-     "id": "jadx",
-     "motivo": "Herramienta móvil de la lista. (combinación por arquitectura)",
-     "orden_instalacion": "Úsalo con un servidor MCP de Android si lo necesitas."
-    }
-   ],
-   "notas": "Sin alternativas declaradas. Calidad editorial baja: lista autogenerada que redirige tráfico a un sitio externo.",
-   "fuentes": [
-    "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md",
-    "https://agentskillshub.top/best/ai-reverse-engineering/"
-   ],
-   "github": {
-    "name_with_owner": "zhuyansen/awesome-ai-reverse-engineering",
-    "archived": false,
-    "pushed_at": "2026-11-15",
-    "license": "no estándar (NOASSERTION)",
     "checked_at": "2026-11-15"
    }
   }

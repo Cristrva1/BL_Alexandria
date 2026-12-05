@@ -1185,10 +1185,13 @@
       "cat": 16,
       "retired_at": "2026-12-05",
       "reason": "archivado",
-      "evidence": "GitHub marca el repo como archivado desde el 2026-12-01, tras publicar la v9.9 el 2026-11-27. Ni el README ni las notas de la v9.9 anuncian un sucesor, y ningún repo del catálogo cubre la misma función (pruebas de acceso por red). Comprobado con gh api el 2026-12-05 (archived=true). https://github.com/vanhauser-thc/thc-hydra https://github.com/vanhauser-thc/thc-hydra/releases/tag/v9.9",
+      "evidence": "GitHub marca el repo como archivado desde el 2026-12-01, tras publicar la v9.9 el 2026-11-27. Ni el README ni las notas de la v9.9 anuncian un sucesor. En el catálogo, netexec (credenciales en protocolos de red de Windows) y metasploit (módulos auxiliares de fuerza bruta) cubren parte de su función; ninguno lo sustituye por completo. Comprobado con gh api el 2026-12-05 (archived=true, archivedAt 2026-12-01). https://github.com/vanhauser-thc/thc-hydra https://github.com/vanhauser-thc/thc-hydra/releases/tag/v9.9",
       "last_commit": "2026-11-27",
       "archived": true,
-      "replaced_by": [],
+      "replaced_by": [
+        "netexec",
+        "metasploit"
+      ],
       "historical_url": "https://github.com/vanhauser-thc/thc-hydra"
     },
     {

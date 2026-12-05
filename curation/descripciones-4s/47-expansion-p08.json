@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub) y de la documentación oficial enlazada; estado del repositorio (archivado, licencia, último push, última release) consultado con la API de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "pandas": {
-   "que_es": "Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas. Muy activa.",
+   "que_es": "Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.",
    "que_hace": "Ofrece las estructuras DataFrame y Series para cargar, limpiar, transformar y resumir datos: manejo de valores faltantes, alineación por etiquetas, agrupaciones (split-apply-combine), uniones, pivotes, índices jerárquicos, series temporales (rangos de fechas, ventanas móviles) y lectura/escritura de CSV, Excel, bases de datos SQL, Parquet y HDF5.",
    "como_lo_hace": "Se instala con `pip install pandas` o desde conda-forge. Está escrita en Python, Cython y C sobre NumPy; desde la versión 2 puede usar tipos respaldados por PyArrow. Trabaja en memoria en un solo proceso, por lo que para datos mayores que la RAM conviene delegar en DuckDB, Polars o Spark.",
    "combina_con": [
@@ -232,7 +232,7 @@
    }
   },
   "clickhouse": {
-   "que_es": "Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Muy activo, con versiones mensuales; en enero de 2026 la empresa adquirió Langfuse, que usa ClickHouse como almacén analítico.",
+   "que_es": "Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Publica versiones mensuales. Según el README de Langfuse, que usa ClickHouse como almacén analítico, Langfuse forma parte de ClickHouse desde enero de 2026.",
    "que_hace": "Ejecuta consultas analíticas (OLAP) muy rápidas sobre grandes volúmenes: agregaciones, ventanas, joins y funciones especializadas para series temporales, logs y eventos. Lee y escribe muchos formatos (CSV, Parquet, JSON) y tablas externas (S3, Iceberg, Delta), y replica y fragmenta datos en clúster.",
    "como_lo_hace": "Servidor C++ con almacenamiento columnar comprimido, ejecución vectorizada y motores de tabla de la familia MergeTree. Se instala con el script oficial, paquetes o Docker; `clickhouse-local` permite consultar archivos sin servidor. Requiere más operación que una base embebida como DuckDB.",
    "combina_con": [
@@ -288,7 +288,7 @@
    }
   },
   "spark": {
-   "que_es": "Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), estándar en big data desde hace más de una década y base de plataformas como Databricks. Muy activo.",
+   "que_es": "Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.",
    "que_hace": "Procesa grandes volúmenes en paralelo con Spark SQL y DataFrames, la API de pandas sobre Spark, MLlib para aprendizaje automático, GraphX para grafos y Structured Streaming para flujos. Lee y escribe Parquet, ORC, JSON, JDBC y formatos de tabla como Delta Lake, Iceberg y Hudi.",
    "como_lo_hace": "Está escrito en Scala sobre la JVM; el optimizador Catalyst y el motor Tungsten generan planes eficientes. Se ejecuta en modo local o en clúster (standalone, YARN, Kubernetes). PySpark se instala con pip (requiere Java) y usa Apache Arrow para intercambiar datos con pandas. La API de R está marcada como obsoleta.",
    "combina_con": [
@@ -327,7 +327,7 @@
    "notas": "Para datos que caben en una máquina, DuckDB o Polars suelen ser más simples y rápidos; Spark compensa en clúster.",
    "fuentes": [
     "https://github.com/apache/spark/blob/master/README.md",
-    "https://spark.apache.org/docs/latest/api/python/user_guide/sql/arrow_pandas.html",
+    "https://spark.apache.org/docs/latest/api/python/tutorial/sql/arrow_pandas.html",
     "https://docs.delta.io/latest/quick-start.html",
     "https://iceberg.apache.org/docs/latest/spark-getting-started/"
    ],
@@ -341,7 +341,7 @@
    }
   },
   "arrow": {
-   "que_es": "Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB, Spark y muchos otros. Muy activo.",
+   "que_es": "Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB y Spark.",
    "que_hace": "Proporciona el formato columnar de Arrow, el formato IPC para pasar datos entre procesos, el protocolo Flight RPC, ADBC para conectar con bases de datos, lectores y escritores de Parquet y CSV, datasets particionados, el motor de consultas Acero y Gandiva (compilador de expresiones con LLVM).",
    "como_lo_hace": "El repositorio contiene las bibliotecas de C++, Python (PyArrow), R, Ruby, C/GLib y MATLAB; Go, Java, JavaScript, Rust, Julia, Swift y .NET viven en repositorios aparte. En Python se instala con pip o conda (`pyarrow`).",
    "combina_con": [
@@ -524,7 +524,7 @@
    }
   },
   "godot": {
-   "que_es": "Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro). El motor libre más popular; muy activo.",
+   "que_es": "Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).",
    "que_hace": "Ofrece un editor unificado para juegos 2D y 3D: escenas y nodos, scripting en GDScript, C# o extensiones nativas (GDExtension), animación, física (incluye Jolt), audio, interfaz, red, navegación y XR. Exporta con un clic a Linux, macOS, Windows, Android, iOS y web; las consolas requieren socios externos.",
    "como_lo_hace": "Está escrito en C++ con renderizadores Vulkan, Direct3D 12 y OpenGL. Importa glTF, FBX y archivos .blend (usando Blender instalado). Se descarga como un ejecutable ligero; también se compila desde el código con SCons.",
    "combina_con": [
@@ -562,7 +562,7 @@
    }
   },
   "pixijs": {
-   "que_es": "Biblioteca de código abierto (MIT) para gráficos 2D en la web, una de las más usadas para juegos y experiencias interactivas en navegador. Activa (v8 con WebGPU).",
+   "que_es": "Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.",
    "que_hace": "Renderiza escenas 2D con sprites, texto, gráficos vectoriales y SVG, texturas dinámicas, máscaras, filtros y modos de fusión, con soporte de ratón y multitáctil y un cargador de recursos. Sirve para juegos, anuncios interactivos, visualizaciones y apps.",
    "como_lo_hace": "Se instala con npm (`pixi.js`) o se crea un proyecto con `npm create pixi.js@latest`. Usa un grafo de escena y renderizadores WebGL o WebGPU con agrupación de dibujado para alto rendimiento.",
    "combina_con": [
@@ -672,7 +672,7 @@
    }
   },
   "bevy": {
-   "que_es": "Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. Muy activo, pero el propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.",
+   "que_es": "Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. El propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.",
    "que_hace": "Ofrece un conjunto completo de funciones 2D y 3D: ECS paralelo, renderizado PBR, animación, interfaz, audio, entrada, escenas, recursos con recarga en caliente y despliegue a escritorio, web (WebAssembly/WebGPU) y móvil.",
    "como_lo_hace": "Se usa como dependencia de Cargo en un proyecto Rust. La lógica se escribe como sistemas que operan sobre componentes; el renderizado usa wgpu. Carga glTF de forma nativa. La versión mínima de Rust suele ser la última estable.",
    "combina_con": [
@@ -744,7 +744,7 @@
    }
   },
   "openscad": {
-   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Muy usado en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo.",
+   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Muy usado en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.",
    "que_hace": "Convierte un script que describe un objeto en un modelo 3D: geometría sólida constructiva (uniones, diferencias, intersecciones) y extrusión de contornos 2D (incluidos DXF). Permite diseños parametrizables y exporta STL, 3MF, OFF, AMF, DXF y SVG.",
    "como_lo_hace": "No es un modelador interactivo, sino un \"compilador 3D\": interpreta el lenguaje OpenSCAD y renderiza con CGAL o, en las instantáneas de desarrollo, con el backend Manifold (más rápido). Se instala con paquetes oficiales; también funciona por línea de comandos para generar modelos en lote.",
    "combina_con": [
@@ -780,7 +780,7 @@
    }
   },
   "genesis-world": {
-   "que_es": "Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI. Muy activa (Genesis World 1.0).",
+   "que_es": "Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI.",
    "que_hace": "Simula robótica e IA física con un motor multifísica unificado (cuerpos rígidos, FEM, MPM, partículas PBD/SPH, IPC) en una misma escena; importa URDF, MJCF, OBJ, GLB y USD; ofrece sensores, controladores, entornos paralelos y heterogéneos, GUI integrada y renderizado fotorrealista para generar datos.",
    "como_lo_hace": "Se instala con pip (Python 3.12–3.14) después de instalar PyTorch. El compilador Quadrants traduce kernels de Python a CUDA, AMD ROCm, Apple Metal, Vulkan, x86 y ARM64, con diferenciación automática. Los renderizadores (Nyx, Luisa, Pyrender) se conectan como sensores de cámara.",
    "combina_con": [
@@ -816,7 +816,7 @@
    }
   },
   "mujoco": {
-   "que_es": "Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022. Referencia en investigación de robótica y aprendizaje por refuerzo. Muy activo.",
+   "que_es": "Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022.",
    "que_hace": "Simula con rapidez y precisión estructuras articuladas que interactúan con su entorno mediante contactos: robots, cuerpos humanos, manipulación. Incluye un compilador de modelos XML (MJCF), visualización interactiva en escritorio y navegador, funciones de cálculo físico, plugin para Unity y tutoriales en Colab.",
    "como_lo_hace": "La biblioteca está en C con estructuras de datos preasignadas para máximo rendimiento. Los bindings de Python (`pip install mujoco`) incluyen el motor. MJX (MuJoCo XLA) lo reimplementa en JAX para ejecutar en GPU/TPU, y MuJoCo Warp (MJWarp, con NVIDIA) lo acelera en GPUs NVIDIA.",
    "combina_con": [
