@@ -47,9 +47,9 @@ Grupo **Sandboxes para agentes**: sandbox ocupa la posición 3 de 3 (alternativa
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [NemoClaw](nemoclaw.md) ⭐ recomendado | 69 | Si buscas esto: stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de forma más segura en sandboxes. |
-| 2 | [E2B](e2b.md) | 65 | Si buscas esto: sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. |
-| 3 | **sandbox** (esta ficha) | 52 | Si buscas esto: entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
+| 1 | [NemoClaw](nemoclaw.md) ⭐ recomendado | 69 | Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell. |
+| 2 | [E2B](e2b.md) | 65 | Si tu aplicación necesita ejecutar en la nube, de forma aislada, el código que genera un agente. |
+| 3 | **sandbox** (esta ficha) | 52 | Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro. |
 
 ## Acceso, coste y equipo
 

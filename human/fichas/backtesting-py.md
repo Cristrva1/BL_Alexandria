@@ -47,8 +47,8 @@ Grupo **Backtesting en Python**: Backtesting.py ocupa la posición 2 de 2 (alter
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [vectorbt](vectorbt.md) ⭐ recomendado | 56 | Si buscas esto: biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado. |
-| 2 | **Backtesting.py** (esta ficha) | 52 | Si buscas esto: framework ligero de Python para hacer backtesting de estrategias de trading sobre datos OHLC, con optimización y gráficos interactivos. |
+| 1 | [vectorbt](vectorbt.md) ⭐ recomendado | 56 | Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados. |
+| 2 | **Backtesting.py** (esta ficha) | 52 | Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos. |
 
 ## Acceso, coste y equipo
 

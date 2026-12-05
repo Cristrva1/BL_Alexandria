@@ -4,7 +4,7 @@
 
 Revisa código, investiga software y prepara pruebas con un alcance definido. Elige entre defensa, auditoría y análisis.
 
-156 repos únicos · 13 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ciberseguridad).
+155 repos únicos · 13 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ciberseguridad).
 
 ## Opciones para empezar
 
@@ -223,11 +223,10 @@ Gestionar contraseñas y proteger servicios personales.
 
 Directorios y material de referencia para orientar el análisis.
 
-[Explorar 17 repos](../../docs/index.html#/explorar?area=ciberseguridad&topic=seguridad-recursos)
+[Explorar 16 repos](../../docs/index.html#/explorar?area=ciberseguridad&topic=seguridad-recursos)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
-| [awesome-ai-reverse-engineering](../fichas/awesome-ai-reverse-engineering.md) | Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA. | Sin clave propia de API de IA en la ruta básica |
 | [awesome-reverse-engineering](../fichas/awesome-reverse-engineering.md) | Directorio de herramientas y recursos para aprender análisis de binarios, aplicaciones, firmware y protocolos. | Sin clave propia de API de IA en la ruta básica |
 | [Cybersecurity Skills (comunidad)](../fichas/cybersecurity-skills.md) | Biblioteca comunitaria de skills para análisis de seguridad, defensa y pruebas autorizadas con Claude Code, Codex y otros agentes. | Sin clave propia de API de IA en la ruta básica |
 | [HackTricks](../fichas/hacktricks.md) | Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con técnicas actualizadas por la comunidad. | Sin clave propia de API de IA en la ruta básica |

@@ -82,7 +82,7 @@
     {
       "num": 14,
       "title": "Investigar finanzas y mercados",
-      "count": 25
+      "count": 24
     },
     {
       "num": 15,
@@ -92,7 +92,7 @@
     {
       "num": 16,
       "title": "Analizar software y comprobar su seguridad",
-      "count": 145
+      "count": 144
     },
     {
       "num": 17,
@@ -2245,7 +2245,6 @@
           "repo_ids": [
             "aisvs",
             "asvs",
-            "awesome-ai-reverse-engineering",
             "awesome-reverse-engineering",
             "cheatsheetseries",
             "cybersecurity-skills",
@@ -2261,7 +2260,7 @@
             "seclists",
             "wstg"
           ],
-          "count": 17
+          "count": 16
         },
         {
           "id": "seguridad-ir",
@@ -2382,7 +2381,6 @@
         "atomic-red-team",
         "authentik",
         "autopsy",
-        "awesome-ai-reverse-engineering",
         "awesome-reverse-engineering",
         "bandit",
         "bettercap",
@@ -2526,7 +2524,7 @@
         "zaproxy",
         "zeek"
       ],
-      "count": 156
+      "count": 155
     },
     {
       "id": "audiovisual",
@@ -3254,14 +3252,13 @@
             "ccxt"
           ],
           "repo_ids": [
-            "binance-trader",
             "ccxt",
             "freqtrade",
             "hummingbot",
             "open-sol-bot",
             "py-sdk"
           ],
-          "count": 6
+          "count": 5
         },
         {
           "id": "trading-aprender",
@@ -3290,7 +3287,6 @@
       "repo_ids": [
         "autohedge",
         "backtesting-py",
-        "binance-trader",
         "ccxt",
         "daily-stock-analysis",
         "dexter",
@@ -3316,7 +3312,7 @@
         "vibe-trading",
         "yfinance"
       ],
-      "count": 27
+      "count": 26
     },
     {
       "id": "automatizacion",
@@ -29182,8 +29178,7 @@
       "combines_with": [
         "ghidra",
         "claude-code",
-        "angr",
-        "awesome-ai-reverse-engineering"
+        "angr"
       ],
       "alt": []
     },
@@ -57662,129 +57657,6 @@
       ]
     },
     {
-      "id": "binance-trader",
-      "name": "binance-trader",
-      "cat": 14,
-      "role": "app",
-      "exec": "cloud",
-      "setup": "medium",
-      "complejidad": 2,
-      "puntuacion": 33,
-      "grupo": null,
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "finanzas",
-        "arbitrage",
-        "binance",
-        "bitcoin",
-        "btc",
-        "cryptocurrency",
-        "trade",
-        "python"
-      ],
-      "routes": [
-        "no_api"
-      ],
-      "access": {
-        "mode": "software",
-        "api": "not_required",
-        "local_model": "not_applicable",
-        "claude_code": "not_documented",
-        "codex": "not_documented",
-        "cost": "choice",
-        "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "No usa LLM; operaciones, datos, red y exchange tienen costes propios",
-        "subscription_note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "local_note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "cost_note": "No usa LLM; operaciones, datos, red y exchange tienen costes propios",
-        "hardware_note": "Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado",
-        "checked_at": "2026-11-15",
-        "review": "documented",
-        "sources": [
-          "https://github.com/yasinkuyu/binance-trader/blob/master/README.md"
-        ],
-        "source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "antigravity": "not_documented"
-      },
-      "getting_started": {
-        "kind": "source",
-        "audience": "setup",
-        "entry_url": "",
-        "prerequisites": [
-          "Python y dependencias históricas",
-          "API Binance solo para funciones privadas",
-          "entorno aislado"
-        ],
-        "steps": [
-          "Abre la guía original enlazada y elige tu sistema y la ruta de aplicación, plugin o código fuente que corresponda.",
-          "Prepara los requisitos de la lista y sigue esa ruta paso a paso en un entorno de prueba. Esta ficha no propone un comando cuando no se seleccionó uno verificable."
-        ],
-        "command": "",
-        "command_language": "",
-        "command_status": "readme",
-        "source": "https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-        "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-        "checked_at": "2026-11-16"
-      },
-      "first_try": {
-        "action": "Examina la configuración y localiza las llamadas de lectura y de creación de órdenes sin activar el bot",
-        "success": "Puedes identificar qué credenciales y acciones afectarán una cuenta",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "Estudiar una estrategia de ejemplo",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "Analizar cómo se conecta un bot a un exchange",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-        "source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "previous_source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "previous_category": [
-          14,
-          "bots"
-        ],
-        "category_verdict": "confirmed",
-        "note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-      "desc": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-      "stack": "Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado",
-      "repo": "https://github.com/yasinkuyu/binance-trader",
-      "install": "Seguir la instalación original: https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-      "install_conf": "clone",
-      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar una estrategia de ejemplo; Analizar cómo se conecta un bot a un exchange",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-      "combines_with": [
-        "ccxt",
-        "vectorbt",
-        "coolify"
-      ],
-      "alt": []
-    },
-    {
       "id": "ccxt",
       "name": "ccxt",
       "cat": 14,
@@ -67715,123 +67587,6 @@
       "alt": []
     },
     {
-      "id": "awesome-ai-reverse-engineering",
-      "name": "awesome-ai-reverse-engineering",
-      "cat": 16,
-      "role": "directory",
-      "exec": "local",
-      "setup": "easy",
-      "complejidad": 1,
-      "puntuacion": 44,
-      "grupo": null,
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "referencias",
-        "reference"
-      ],
-      "routes": [
-        "no_api",
-        "reference"
-      ],
-      "access": {
-        "api": "not_required",
-        "local_model": "not_applicable",
-        "claude_code": "depends",
-        "codex": "depends",
-        "cost": "no_model_fee",
-        "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "Leer no requiere API; cada herramienta y modelo puede tener costes propios",
-        "subscription_note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "local_note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "cost_note": "Leer no requiere API; cada herramienta y modelo puede tener costes propios",
-        "hardware_note": "Navegador; formato y cliente objetivo",
-        "checked_at": "2026-11-15",
-        "review": "documented",
-        "sources": [
-          "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md"
-        ],
-        "mode": "reference",
-        "source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "antigravity": "depends"
-      },
-      "getting_started": {
-        "kind": "reference",
-        "audience": "reading",
-        "entry_url": "",
-        "prerequisites": [
-          "Navegador",
-          "formato y cliente objetivo"
-        ],
-        "steps": [
-          "Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio.",
-          "Comprueba: Puedes distinguir la evaluación del recopilador de la evidencia del autor."
-        ],
-        "command": "",
-        "command_language": "",
-        "command_status": "reference",
-        "source": "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md",
-        "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-        "checked_at": "2026-11-16"
-      },
-      "first_try": {
-        "action": "Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio",
-        "success": "Puedes distinguir la evaluación del recopilador de la evidencia del autor",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "Encontrar una integración MCP para análisis",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "Comparar herramientas con backends locales",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md",
-        "source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "previous_source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "previous_category": [
-          16,
-          "referencias"
-        ],
-        "category_verdict": "confirmed",
-        "note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-      "desc": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-      "stack": "Navegador; formato y cliente objetivo",
-      "repo": "https://github.com/zhuyansen/awesome-ai-reverse-engineering",
-      "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
-      "install_conf": "clone",
-      "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una integración MCP para análisis; Comparar herramientas con backends locales",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-      "combines_with": [
-        "ghidramcp",
-        "rea",
-        "jadx"
-      ],
-      "alt": []
-    },
-    {
       "id": "awesome-reverse-engineering",
       "name": "awesome-reverse-engineering",
       "cat": 16,
@@ -73950,7 +73705,6 @@
         "apktool",
         "ghidra",
         "rea",
-        "awesome-ai-reverse-engineering",
         "mastg"
       ],
       "alt": []
@@ -79213,8 +78967,8 @@
         "ghidra",
         "jadx",
         "codex",
-        "awesome-ai-reverse-engineering",
-        "awesome-reverse-engineering"
+        "awesome-reverse-engineering",
+        "bla"
       ],
       "alt": []
     },

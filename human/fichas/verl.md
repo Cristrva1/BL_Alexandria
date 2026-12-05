@@ -47,8 +47,8 @@ Grupo **Aprendizaje por refuerzo para LLM**: verl ocupa la posición 1 de 2 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **verl** (esta ficha) ⭐ recomendado | 68 | Si buscas esto: framework flexible y eficiente de post-entrenamiento por refuerzo para LLM (HybridFlow): PPO, GRPO y otros algoritmos con FSDP/Megatron y vLLM/SGLang. |
-| 2 | [OpenRLHF](openrlhf.md) | 58 | Si buscas esto: framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entrenamiento asíncrono. |
+| 1 | **verl** (esta ficha) ⭐ recomendado | 68 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
+| 2 | [OpenRLHF](openrlhf.md) | 58 | Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono. |
 
 ## Acceso, coste y equipo
 

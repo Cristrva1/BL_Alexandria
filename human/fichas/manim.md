@@ -54,8 +54,8 @@ Grupo **Animaciones matemáticas (Manim)**: Manim (ManimGL) ocupa la posición 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [manim](manim-community.md) ⭐ recomendado | 71 | Si buscas esto: motor de animación de Python para producir videos explicativos de matemáticas mediante escenas programadas. |
-| 2 | **Manim (ManimGL)** (esta ficha) | 54 | Si buscas esto: motor de animación en Python para videos matemáticos explicativos, creado por 3Blue1Brown, con render en OpenGL. |
+| 1 | [manim](manim-community.md) ⭐ recomendado | 71 | Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad. |
+| 2 | **Manim (ManimGL)** (esta ficha) | 54 | Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl). |
 
 ## Acceso, coste y equipo
 

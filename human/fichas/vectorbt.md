@@ -38,9 +38,9 @@ Se instala con `pip install -U vectorbt` (extras `[full]` y `[rust]`). Usa NumPy
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (8). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (7). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[AutoHedge](autohedge.md) · [binance-trader](binance-trader.md) · [FinRL](finrl.md) · [lumibot](lumibot.md) · [machine-learning-for-trading](machine-learning-for-trading.md) · [OpenBB Open Data Platform](openbb.md) · [Vibe-Trading](vibe-trading.md) · [yfinance](yfinance.md)
+[AutoHedge](autohedge.md) · [FinRL](finrl.md) · [lumibot](lumibot.md) · [machine-learning-for-trading](machine-learning-for-trading.md) · [OpenBB Open Data Platform](openbb.md) · [Vibe-Trading](vibe-trading.md) · [yfinance](yfinance.md)
 
 **Notas:** Sin alternativas declaradas. Commons Clause: no es open source según la OSI.
 
@@ -54,8 +54,8 @@ Grupo **Backtesting en Python**: vectorbt ocupa la posición 1 de 2 (recomendado
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **vectorbt** (esta ficha) ⭐ recomendado | 56 | Si buscas esto: biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado. |
-| 2 | [Backtesting.py](backtesting-py.md) | 52 | Si buscas esto: framework ligero de Python para hacer backtesting de estrategias de trading sobre datos OHLC, con optimización y gráficos interactivos. |
+| 1 | **vectorbt** (esta ficha) ⭐ recomendado | 56 | Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados. |
+| 2 | [Backtesting.py](backtesting-py.md) | 52 | Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos. |
 
 ## Acceso, coste y equipo
 

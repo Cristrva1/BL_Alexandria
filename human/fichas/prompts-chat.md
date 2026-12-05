@@ -48,8 +48,8 @@ Grupo **Colecciones de prompts**: prompts.chat ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable. |
-| 2 | [Fabric](fabric.md) | 63 | Si buscas esto: cLI con cientos de patrones de prompts para resumir, extraer y transformar texto desde la terminal. |
+| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 69 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
+| 2 | [Fabric](fabric.md) | 63 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
 
 ## Acceso, coste y equipo
 

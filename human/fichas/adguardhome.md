@@ -55,8 +55,8 @@ Grupo **Bloqueo de anuncios por DNS**: AdGuardHome ocupa la posición 2 de 2 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Pi-hole](pi-hole.md) ⭐ recomendado | 68 | Si buscas esto: sumidero DNS para bloquear anuncios y rastreadores en toda la red sin instalar nada en los dispositivos, con panel web y DHCP opcional. |
-| 2 | **AdGuardHome** (esta ficha) | 59 | Si buscas esto: servidor DNS para filtrar anuncios y rastreadores de los dispositivos de una red desde una configuración central. |
+| 1 | [Pi-hole](pi-hole.md) ⭐ recomendado | 68 | Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo. |
+| 2 | **AdGuardHome** (esta ficha) | 59 | Si priorizas DNS cifrado o el control parental integrado. |
 
 ## Acceso, coste y equipo
 

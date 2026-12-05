@@ -110,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: app con interfaz gráfica; hay que saber leer código Java; Java y release apropiada; APK o DEX propio; hardware prerequisites; API de IA: no; Java y release apropiada; APK o DEX propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install jadx` — fuente: https://github.com/skylot/jadx/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre una app Android de prueba y navega por una clase y sus recursos Éxito: Puedes identificar métodos y líneas que no se reconstruyen correctamente
-- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `awesome-ai-reverse-engineering` [16/referencias], `mastg` [16/referencias]
+- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. El Java reconstruido no es necesariamente el código original ni compila de nuevo sin cambios.
 
 ### capa (`capa`)

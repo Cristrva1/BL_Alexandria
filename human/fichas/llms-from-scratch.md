@@ -50,8 +50,8 @@ Grupo **Aprender LLM desde cero**: LLMs from Scratch ocupa la posición 1 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **LLMs from Scratch** (esta ficha) ⭐ recomendado | 71 | Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso. |
-| 2 | [LLM Course](llm-course.md) | 53 | Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción. |
+| 1 | **LLMs from Scratch** (esta ficha) ⭐ recomendado | 71 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
+| 2 | [LLM Course](llm-course.md) | 53 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
 
 ## Acceso, coste y equipo
 

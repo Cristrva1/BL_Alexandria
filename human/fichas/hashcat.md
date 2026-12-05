@@ -53,8 +53,8 @@ Grupo **Cracking de contraseñas**: hashcat ocupa la posición 1 de 2 (recomenda
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **hashcat** (esta ficha) ⭐ recomendado | 62 | Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. |
-| 2 | [John the Ripper (jumbo)](john.md) | 54 | Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. |
+| 1 | **hashcat** (esta ficha) ⭐ recomendado | 62 | Si tienes GPU y auditas la robustez de hashes propios o autorizados con muchos tipos de hash y modos de ataque. |
+| 2 | [John the Ripper (jumbo)](john.md) | 54 | Si trabajas sin GPU o necesitas sus utilidades *2john para extraer hashes de archivos ZIP, PDF o capturas WPA en una auditoría autorizada. |
 
 ## Acceso, coste y equipo
 

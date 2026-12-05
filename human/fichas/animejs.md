@@ -47,9 +47,9 @@ Grupo **Animación web en JavaScript**: Anime.js ocupa la posición 2 de 3 (alte
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [motion](motion.md) ⭐ recomendado | 77 | Si buscas esto: librería de animación declarativa para React/JS (antes Framer Motion) que añade transiciones y microinteracciones con muy poco código. |
-| 2 | **Anime.js** (esta ficha) | 61 | Si buscas esto: motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. |
-| 3 | [GSAP](gsap.md) | 55 | Si buscas esto: librería de animación de alto rendimiento para la web, capaz de orquestar timelines complejos y efectos sincronizados sobre cualquier propiedad del DOM. |
+| 1 | [motion](motion.md) ⭐ recomendado | 77 | Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas. |
+| 2 | **Anime.js** (esta ficha) | 61 | Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera. |
+| 3 | [GSAP](gsap.md) | 55 | Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI. |
 
 ## Acceso, coste y equipo
 

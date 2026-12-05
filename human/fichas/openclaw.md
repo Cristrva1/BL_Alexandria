@@ -53,9 +53,9 @@ Grupo **Asistentes personales autónomos**: OpenClaw ocupa la posición 1 de 3 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OpenClaw** (esta ficha) ⭐ recomendado | 83 | Si buscas esto: asistente personal de IA que corre en tus dispositivos y te atiende por WhatsApp, Telegram, Slack y más. |
-| 2 | [hermes-agent](hermes-agent.md) | 74 | Si buscas esto: asistente de Nous Research con memoria, skills y herramientas; usa proveedores remotos o endpoints locales configurados. |
-| 3 | [Mercury Agent](mercury-agent.md) | 49 | Si buscas esto: agente personal 24/7 con permisos estrictos, presupuesto de tokens y acceso por CLI, Telegram o web. |
+| 1 | **OpenClaw** (esta ficha) ⭐ recomendado | 83 | Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales. |
+| 2 | [hermes-agent](hermes-agent.md) | 74 | Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local. |
+| 3 | [Mercury Agent](mercury-agent.md) | 49 | Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar. |
 
 ## Acceso, coste y equipo
 

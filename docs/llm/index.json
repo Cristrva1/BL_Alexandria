@@ -162,8 +162,8 @@
    "titulo": "Servidores MCP destacados",
    "repos": 17,
    "archivo": "categoria-5-servidores.md",
-   "caracteres": 30022,
-   "tokens_estimados": 8578
+   "caracteres": 29971,
+   "tokens_estimados": 8564
   },
   {
    "cat": 5,
@@ -180,8 +180,8 @@
    "titulo": "Conectar herramientas con MCP",
    "repos": 27,
    "archivo": "categoria-5.md",
-   "caracteres": 45293,
-   "tokens_estimados": 12941
+   "caracteres": 45242,
+   "tokens_estimados": 12927
   },
   {
    "cat": 6,
@@ -538,10 +538,10 @@
    "cat": 14,
    "sub": "bots",
    "titulo": "Bots y conexiones a exchanges",
-   "repos": 6,
+   "repos": 5,
    "archivo": "categoria-14-bots.md",
-   "caracteres": 12178,
-   "tokens_estimados": 3480
+   "caracteres": 10557,
+   "tokens_estimados": 3017
   },
   {
    "cat": 14,
@@ -556,10 +556,10 @@
    "cat": 14,
    "sub": null,
    "titulo": "Investigar finanzas y mercados",
-   "repos": 25,
+   "repos": 24,
    "archivo": "categoria-14.md",
-   "caracteres": 42263,
-   "tokens_estimados": 12076
+   "caracteres": 40635,
+   "tokens_estimados": 11611
   },
   {
    "cat": 15,
@@ -639,8 +639,8 @@
    "titulo": "Ingeniería inversa y formatos binarios",
    "repos": 11,
    "archivo": "categoria-16-reversing.md",
-   "caracteres": 18156,
-   "tokens_estimados": 5188
+   "caracteres": 18105,
+   "tokens_estimados": 5173
   },
   {
    "cat": 16,
@@ -711,8 +711,8 @@
    "titulo": "Análisis y pruebas con agentes",
    "repos": 5,
    "archivo": "categoria-16-agentes.md",
-   "caracteres": 11789,
-   "tokens_estimados": 3369
+   "caracteres": 11758,
+   "tokens_estimados": 3360
   },
   {
    "cat": 16,
@@ -727,10 +727,10 @@
    "cat": 16,
    "sub": "referencias",
    "titulo": "Directorios y aprendizaje",
-   "repos": 16,
+   "repos": 15,
    "archivo": "categoria-16-referencias.md",
-   "caracteres": 21359,
-   "tokens_estimados": 6103
+   "caracteres": 19648,
+   "tokens_estimados": 5614
   },
   {
    "cat": 16,
@@ -763,45 +763,45 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 144,
    "archivo": "categoria-16.md",
    "partes": [
     "categoria-16-parte-1.md",
     "categoria-16-parte-2.md",
     "categoria-16-parte-3.md"
    ],
-   "caracteres": 29219,
-   "tokens_estimados": 8349
+   "caracteres": 29001,
+   "tokens_estimados": 8287
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 144,
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
-   "caracteres": 59748,
-   "tokens_estimados": 17071
+   "caracteres": 61173,
+   "tokens_estimados": 17479
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 144,
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
-   "caracteres": 60838,
-   "tokens_estimados": 17383
+   "caracteres": 60741,
+   "tokens_estimados": 17355
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 144,
    "archivo": "categoria-16-parte-3.md",
    "parte": 3,
-   "caracteres": 47104,
-   "tokens_estimados": 13459
+   "caracteres": 44153,
+   "tokens_estimados": 12616
   },
   {
    "cat": 17,

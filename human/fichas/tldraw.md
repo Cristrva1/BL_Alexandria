@@ -54,8 +54,8 @@ Grupo **Pizarras y diagramas a mano alzada**: tldraw ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Excalidraw](excalidraw.md) ⭐ recomendado | 70 | Si buscas esto: pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa. |
-| 2 | **tldraw** (esta ficha) | 54 | Si buscas esto: sDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas. |
+| 1 | [Excalidraw](excalidraw.md) ⭐ recomendado | 70 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
+| 2 | **tldraw** (esta ficha) | 54 | Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción. |
 
 ## Acceso, coste y equipo
 

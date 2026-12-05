@@ -55,8 +55,8 @@ Grupo **Notebooks**: JupyterLab ocupa la posición 2 de 2 (alternativa). Orden p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [marimo](marimo.md) ⭐ recomendado | 76 | Si buscas esto: notebook reactivo de Python que se guarda como script, se versiona en Git y se publica como app. |
-| 2 | **JupyterLab** (esta ficha) | 65 | Si buscas esto: entorno web de Project Jupyter con notebooks, terminal, editor de texto y explorador de archivos, ampliable mediante extensiones. |
+| 1 | [marimo](marimo.md) ⭐ recomendado | 76 | Si quieres notebooks guardados como archivos .py, fáciles de versionar en Git, reactivos y publicables como app. |
+| 2 | **JupyterLab** (esta ficha) | 65 | Si necesitas el formato .ipynb estándar, sus extensiones o compatibilidad con cursos y servidores que usan Jupyter. |
 
 ## Acceso, coste y equipo
 

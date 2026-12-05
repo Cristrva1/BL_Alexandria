@@ -47,8 +47,8 @@ Grupo **Skills para quitar el tono de IA a los textos**: Humanizer ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Humanizer** (esta ficha) ⭐ recomendado | 70 | Si buscas esto: skill para revisar estilo y claridad de texto conservando su sentido; no prueba autoría humana. |
-| 2 | [Stop Slop](stop-slop.md) | 40 | Si buscas esto: skill con reglas para eliminar las señales de escritura IA: frases prohibidas, estructuras cliché y una rúbrica de calidad. |
+| 1 | **Humanizer** (esta ficha) ⭐ recomendado | 70 | Si quieres una primera skill general para revisar y reescribir textos conservando su sentido. |
+| 2 | [Stop Slop](stop-slop.md) | 40 | Si prefieres una lista de frases y estructuras a evitar para editar tú mismo, más que una reescritura automática. |
 
 ## Acceso, coste y equipo
 

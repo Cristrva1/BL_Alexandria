@@ -46,8 +46,8 @@ Grupo **Cursos de Microsoft para principiantes**: Generative AI for Beginners oc
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AI Agents for Beginners](ai-agents-for-beginners.md) ⭐ recomendado | 65 | Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español. |
-| 2 | **Generative AI for Beginners** (esta ficha) | 65 | Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa. |
+| 1 | [AI Agents for Beginners](ai-agents-for-beginners.md) ⭐ recomendado | 65 | Si ya tienes los fundamentos y quieres un curso centrado en construir agentes. |
+| 2 | **Generative AI for Beginners** (esta ficha) | 65 | Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto. |
 
 ## Acceso, coste y equipo
 

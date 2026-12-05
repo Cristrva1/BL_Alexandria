@@ -52,8 +52,8 @@ Grupo **Detección de secretos en repos**: TruffleHog ocupa la posición 2 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Gitleaks](gitleaks.md) ⭐ recomendado | 63 | Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI. |
-| 2 | **TruffleHog** (esta ficha) | 61 | Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos. |
+| 1 | [Gitleaks](gitleaks.md) ⭐ recomendado | 63 | Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git. |
+| 2 | **TruffleHog** (esta ficha) | 61 | Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas. |
 
 ## Acceso, coste y equipo
 

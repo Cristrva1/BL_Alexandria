@@ -46,8 +46,8 @@ Grupo **Lectores RSS auto-hospedados**: FreshRSS ocupa la posición 1 de 2 (reco
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **FreshRSS** (esta ficha) ⭐ recomendado | 65 | Si buscas esto: agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps móviles, WebSub, extracción por XPath y extensiones. |
-| 2 | [Miniflux](miniflux.md) | 58 | Si buscas esto: lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios. |
+| 1 | **FreshRSS** (esta ficha) ⭐ recomendado | 65 | Si quieres un lector RSS para varios usuarios, con extensiones y compatibilidad con apps móviles. |
+| 2 | [Miniflux](miniflux.md) | 58 | Si prefieres un lector minimalista sobre PostgreSQL con pocas funciones que mantener. |
 
 ## Acceso, coste y equipo
 

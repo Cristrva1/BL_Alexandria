@@ -49,9 +49,9 @@ Grupo **Editores de video**: Kdenlive ocupa la posición 3 de 3 (alternativa). O
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [OpenCut](opencut.md) ⭐ recomendado | 63 | Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe. |
-| 2 | [Shotcut](shotcut.md) | 60 | Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz. |
-| 3 | **Kdenlive** (esta ficha) | 59 | Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz. |
+| 1 | [OpenCut](opencut.md) ⭐ recomendado | 63 | Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe. |
+| 2 | [Shotcut](shotcut.md) | 60 | Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz. |
+| 3 | **Kdenlive** (esta ficha) | 59 | Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy. |
 
 ## Acceso, coste y equipo
 

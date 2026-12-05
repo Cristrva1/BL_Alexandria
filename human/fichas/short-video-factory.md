@@ -46,8 +46,8 @@ Grupo **Generación automática de videos cortos**: short-video-factory ocupa la
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [MoneyPrinterTurbo](moneyprinterturbo.md) ⭐ recomendado | 74 | Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso. |
-| 2 | **short-video-factory** (esta ficha) | 47 | Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos. |
+| 1 | [MoneyPrinterTurbo](moneyprinterturbo.md) ⭐ recomendado | 74 | Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local. |
+| 2 | **short-video-factory** (esta ficha) | 47 | Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino. |
 
 ## Acceso, coste y equipo
 

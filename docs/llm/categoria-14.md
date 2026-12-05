@@ -1,6 +1,6 @@
 # Alexandría para agentes · Investigar finanzas y mercados
 
-Categoría 14 completa (25 repos, 4 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 completa (24 repos, 4 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -41,7 +41,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `hummingbot` | bots | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `py-sdk` | bots | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
 | `open-sol-bot` | bots | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `binance-trader` | bots | Bot experimental de Python para estudiar estrategias y automatización con la… | 2 Intermedio | 33 | — (sin licencia detectada) | sin grupo |
 | `machine-learning-for-trading` | aprender | Material y código de Machine Learning for Trading para estudiar datos, modelos… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -341,17 +340,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Examina configuración y rutas de órdenes antes de conectar una wallet o habilitar seguimiento Éxito: Puedes identificar las acciones que consultarían datos y las que moverían fondos
 - **Combina con:** `grafana` [10/bi], `activepieces` [1/motores], `coolify` [22/infraestructura]
 - **Riesgos y avisos:** Sin alternativas declaradas. No apto para producción, según su autor. Riesgo muy alto con claves privadas. Riesgo financiero: no es asesoramiento de inversión. Es un bot con capacidad de ejecución; no se confirma una ruta de paper trading en las fuentes revisadas.
-
-### binance-trader (`binance-trader`)
-
-- **Repo:** https://github.com/yasinkuyu/binance-trader · — · nivel 2 · 33/100
-- **Qué es:** Binance Trader, bot experimental de Python para operar en Binance, de @yasinkuyu. El README declara MIT pero el repo no tiene archivo de licencia que GitHub detecte. Tiene ~3k estrellas y su última versión (v1.1.0) es de enero de 2026.
-- **Cuándo elegirlo:** Casos: Estudiar una estrategia de ejemplo; Analizar cómo se conecta un bot a un exchange.
-- **Requisitos:** nivel 2: preparación media; Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado; hardware prerequisites; API de IA: no; Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/yasinkuyu/binance-trader/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Examina la configuración y localiza las llamadas de lectura y de creación de órdenes sin activar el bot Éxito: Puedes identificar qué credenciales y acciones afectarán una cuenta
-- **Combina con:** `ccxt`, `vectorbt` [14/cuant], `coolify` [22/infraestructura]
-- **Riesgos y avisos:** Sin alternativas declaradas. Proyecto experimental. Riesgo financiero: no es asesoramiento de inversión. Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa.
 
 ### machine-learning-for-trading (`machine-learning-for-trading`)
 

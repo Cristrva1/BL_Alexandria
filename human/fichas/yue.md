@@ -46,9 +46,9 @@ Grupo **Generación de música**: YuE2 ocupa la posición 2 de 3 (alternativa). 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si buscas esto: modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
-| 2 | **YuE2** (esta ficha) | 67 | Si buscas esto: modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
-| 3 | [AudioCraft](audiocraft.md) | 52 | Si buscas esto: librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec. |
+| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
+| 2 | **YuE2** (esta ficha) | 67 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
+| 3 | [AudioCraft](audiocraft.md) | 52 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
 
 ## Acceso, coste y equipo
 

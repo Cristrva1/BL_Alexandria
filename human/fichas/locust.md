@@ -46,8 +46,8 @@ Grupo **Pruebas de carga**: Locust ocupa la posición 1 de 2 (recomendado). Orde
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Locust** (esta ficha) ⭐ recomendado | 78 | Si buscas esto: herramienta de pruebas de carga y rendimiento donde los escenarios de usuario se escriben en Python normal, con interfaz web en tiempo real. |
-| 2 | [k6](k6.md) | 70 | Si buscas esto: herramienta de pruebas de carga para medir cómo responden aplicaciones y servicios bajo distintos niveles de tráfico. |
+| 1 | **Locust** (esta ficha) ⭐ recomendado | 78 | Si tu equipo programa en Python y quiere escribir los escenarios de usuario como código Python, con una interfaz web para seguir la prueba. |
+| 2 | [k6](k6.md) | 70 | Si prefieres escribir los escenarios en JavaScript, fijar umbrales para CI o enviar resultados a Grafana. |
 
 ## Acceso, coste y equipo
 

@@ -4,7 +4,7 @@
 
 Investiga mercados, compara estrategias y conecta herramientas financieras. Las demos y el backtesting se distinguen de la operación real.
 
-27 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
+26 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
 
 ## Opciones para empezar
 
@@ -56,11 +56,10 @@ Analizar datos históricos y evaluar estrategias cuantitativas.
 
 Código y SDKs para conectar plataformas y automatizar operaciones.
 
-[Explorar 6 repos](../../docs/index.html#/explorar?area=trading&topic=trading-bots)
+[Explorar 5 repos](../../docs/index.html#/explorar?area=trading&topic=trading-bots)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
-| [binance-trader](../fichas/binance-trader.md) | Bot experimental de Python para estudiar estrategias y automatización con la API de Binance. | Sin clave propia de API de IA en la ruta básica |
 | [ccxt](../fichas/ccxt.md) | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar integraciones de trading. | Sin clave propia de API de IA en la ruta básica |
 | [freqtrade](../fichas/freqtrade.md) | Bot de trading de criptomonedas con herramientas para preparar estrategias, hacer backtesting y operar en simulación. | API de IA opcional |
 | [hummingbot](../fichas/hummingbot.md) | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante conectores y estrategias configurables. | Sin clave propia de API de IA en la ruta básica |

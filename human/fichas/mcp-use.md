@@ -47,8 +47,8 @@ Grupo **SDKs de MCP en TypeScript**: mcp-use ocupa la posición 1 de 2 (recomend
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **mcp-use** (esta ficha) ⭐ recomendado | 64 | Si buscas esto: framework fullstack para construir MCP Apps y MCP Servers en TypeScript o Python, con utilidades para pasar de un prototipo local a una app desplegable. |
-| 2 | [MCP TypeScript SDK](mcp-typescript-sdk.md) | 60 | Si buscas esto: sDK oficial de TypeScript para crear servidores y clientes del Model Context Protocol. |
+| 1 | **mcp-use** (esta ficha) ⭐ recomendado | 64 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
+| 2 | [MCP TypeScript SDK](mcp-typescript-sdk.md) | 60 | Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo
 

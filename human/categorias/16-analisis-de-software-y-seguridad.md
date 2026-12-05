@@ -4,7 +4,7 @@
 
 Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, detección y seguridad de nube. Trabaja sobre sistemas propios o con autorización escrita y separa análisis, pruebas activas y defensa.
 
-145 repos · 14 secciones
+144 repos · 14 secciones
 
 ## Puntos de partida
 
@@ -27,7 +27,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Nube, contenedores e IaC](#nube-contenedores-e-iac) — 11 repos
 - [Análisis y pruebas con agentes](#análisis-y-pruebas-con-agentes) — 5 repos
 - [Protección y verificación de software](#protección-y-verificación-de-software) — 18 repos
-- [Directorios y aprendizaje](#directorios-y-aprendizaje) — 16 repos
+- [Directorios y aprendizaje](#directorios-y-aprendizaje) — 15 repos
 - [Skills de análisis y seguridad](#skills-de-análisis-y-seguridad) — 4 repos
 - [Respuesta a incidentes y forense](#respuesta-a-incidentes-y-forense) — 5 repos
 - [Inteligencia de amenazas](#inteligencia-de-amenazas) — 2 repos
@@ -219,7 +219,6 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [OWASP Top 10 for LLM Applications](../fichas/owasp-llm-top10.md) | Top 10 de riesgos de seguridad en aplicaciones con LLM y GenAI (inyección de prompts, fuga de datos, agencia excesiva) del GenAI Security Project. | Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente | Sin clave propia de API de IA en la ruta básica |
 | [OWASP AI Testing Guide](../fichas/owasp-ai-testing-guide.md) | Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA: casos de prueba para aplicación, modelo, infraestructura y datos. | Tu objetivo encaja con estos ejemplos: planificar una evaluación de seguridad de un chatbot con LLM; verificar controles de un pipeline de entrenamiento | Sin clave propia de API de IA en la ruta básica |
 | [OWASP AISVS](../fichas/aisvs.md) | Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos verificables para datos, modelos, agentes e infraestructura. | Tu objetivo encaja con estos ejemplos: definir requisitos de seguridad para una aplicación con LLM y agentes; auditar controles de un pipeline de ML | Sin clave propia de API de IA en la ruta básica |
-| [awesome-ai-reverse-engineering](../fichas/awesome-ai-reverse-engineering.md) | Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA. | Tu objetivo encaja con estos ejemplos: Encontrar una integración MCP para análisis; Comparar herramientas con backends locales | Sin clave propia de API de IA en la ruta básica |
 
 ## Skills de análisis y seguridad
 

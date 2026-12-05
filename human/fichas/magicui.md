@@ -54,8 +54,8 @@ Grupo **Componentes animados para React**: magicui ocupa la posición 2 de 2 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [React Bits](react-bits.md) ⭐ recomendado | 59 | Si buscas esto: efectos de texto, fondos gráficos y componentes interactivos para añadir animaciones puntuales a una interfaz React. |
-| 2 | **magicui** (esta ficha) | 53 | Si buscas esto: componentes React para componer secciones de página con shadcn y Tailwind, como una cuadrícula Bento o un bloque de video. |
+| 1 | [React Bits](react-bits.md) ⭐ recomendado | 59 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
+| 2 | **magicui** (esta ficha) | 53 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
 
 ## Acceso, coste y equipo
 

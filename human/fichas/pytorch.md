@@ -54,9 +54,9 @@ Grupo **Frameworks de deep learning**: PyTorch ocupa la posición 2 de 3 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si buscas esto: framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos. |
-| 2 | **PyTorch** (esta ficha) | 78 | Si buscas esto: framework de deep learning con tensores y redes neuronales dinámicas acelerados en GPU. |
-| 3 | [JAX](jax.md) | 65 | Si buscas esto: biblioteca de Google para cómputo numérico de alto rendimiento: NumPy diferenciable, compilación JIT con XLA y vectorización en CPU, GPU y TPU. |
+| 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
+| 2 | **PyTorch** (esta ficha) | 78 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
+| 3 | [JAX](jax.md) | 65 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

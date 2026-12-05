@@ -295,7 +295,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media; Ghidra y su plugin; uv; binario propio de prueba; hardware prerequisites; API de IA: no; Ghidra y su plugin; uv; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add ghidra -- uvx --from git+https://github.com/LaurieWired/GhidraMCP ghidra-mcp --ghidra-server http://127.0.0.1:8080/` — fuente: https://github.com/LaurieWired/GhidraMCP/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Carga un programa de prueba y pide enumerar funciones sin modificar el análisis Éxito: Obtienes nombres y ubicaciones verificables en Ghidra
-- **Combina con:** `ghidra` [16/reversing], `claude-code` [20/terminal], `angr` [16/reversing], `awesome-ai-reverse-engineering` [16/referencias]
+- **Combina con:** `ghidra` [16/reversing], `claude-code` [20/terminal], `angr` [16/reversing]
 - **Riesgos y avisos:** Sin alternativas declaradas. Analiza solo software que tengas derecho a analizar. La integración de los clientes se basa en stdio o HTTP documentados; esta revisión no prueba su instalación ni el análisis de binarios.
 
 ### annas-mcp (`annas-mcp`)

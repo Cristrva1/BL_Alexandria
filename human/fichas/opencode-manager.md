@@ -46,8 +46,8 @@ Grupo **Gestores de sesiones de agentes de código**: opencode-manager ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [T3 Code](t3code.md) ⭐ recomendado | 72 | Si buscas esto: interfaz para controlar desde web, móvil o escritorio los agentes de código que ya corren en tu máquina. |
-| 2 | **opencode-manager** (esta ficha) | 44 | Si buscas esto: interfaz autoalojada para gestionar sesiones de OpenCode, repositorios, terminal y tareas desde web o móvil. |
+| 1 | [T3 Code](t3code.md) ⭐ recomendado | 72 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
+| 2 | **opencode-manager** (esta ficha) | 44 | Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas. |
 
 ## Acceso, coste y equipo
 

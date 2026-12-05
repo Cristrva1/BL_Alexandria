@@ -46,8 +46,8 @@ Grupo **Finanzas personales**: Actual Budget ocupa la posición 1 de 2 (recomend
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Actual Budget** (esta ficha) ⭐ recomendado | 73 | Si buscas esto: app de finanzas personales local-first basada en presupuesto por sobres, con sincronización entre dispositivos y servidor autoalojable. |
-| 2 | [Firefly III](firefly-iii.md) | 62 | Si buscas esto: gestor autoalojado de finanzas personales con contabilidad de doble entrada, presupuestos, reglas, informes y API, sin IA ni nube. |
+| 1 | **Actual Budget** (esta ficha) ⭐ recomendado | 73 | Si quieres un presupuesto doméstico por sobres, local y con sincronización opcional. |
+| 2 | [Firefly III](firefly-iii.md) | 62 | Si necesitas contabilidad de doble entrada, reglas automáticas e informes en un servidor propio. |
 
 ## Acceso, coste y equipo
 

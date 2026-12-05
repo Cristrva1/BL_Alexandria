@@ -49,8 +49,8 @@ Grupo **Proxies inversos con HTTPS automático**: Traefik Proxy ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Caddy](caddy.md) ⭐ recomendado | 70 | Si buscas esto: servidor web y proxy inverso extensible con HTTPS automático por defecto, configurable con Caddyfile o JSON y API. |
-| 2 | **Traefik Proxy** (esta ficha) | 70 | Si buscas esto: proxy inverso y balanceador de carga dinámico para contenedores y microservicios que se configura automáticamente desde Docker, Kubernetes y otros. |
+| 1 | [Caddy](caddy.md) ⭐ recomendado | 70 | Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile. |
+| 2 | **Traefik Proxy** (esta ficha) | 70 | Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo. |
 
 ## Acceso, coste y equipo
 

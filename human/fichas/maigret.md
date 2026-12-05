@@ -46,8 +46,8 @@ Grupo **Búsqueda de usuarios en redes sociales**: Maigret ocupa la posición 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Sherlock](sherlock.md) ⭐ recomendado | 67 | Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas. |
-| 2 | **Maigret** (esta ficha) | 63 | Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles. |
+| 1 | [Sherlock](sherlock.md) ⭐ recomendado | 67 | Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet. |
+| 2 | **Maigret** (esta ficha) | 63 | Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización. |
 
 ## Acceso, coste y equipo
 

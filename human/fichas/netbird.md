@@ -46,8 +46,8 @@ Grupo **Redes privadas tipo mesh (WireGuard)**: NetBird ocupa la posición 2 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Headscale](headscale.md) ⭐ recomendado | 67 | Si buscas esto: implementación abierta y autoalojada del servidor de control de Tailscale para crear tu propia red privada WireGuard con los clientes oficiales. |
-| 2 | **NetBird** (esta ficha) | 63 | Si buscas esto: red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso granular, autoalojable o en la nube. |
+| 1 | [Headscale](headscale.md) ⭐ recomendado | 67 | Si ya usas los clientes de Tailscale y quieres alojar tú el servidor de control. |
+| 2 | **NetBird** (esta ficha) | 63 | Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso. |
 
 ## Acceso, coste y equipo
 

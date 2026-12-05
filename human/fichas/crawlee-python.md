@@ -48,8 +48,8 @@ Grupo **Crawlee (Node.js y Python)**: crawlee-python ocupa la posición 1 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **crawlee-python** (esta ficha) ⭐ recomendado | 66 | Si buscas esto: versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y crawlers HTTP/navegador al ecosistema de datos de Python. |
-| 2 | [crawlee](crawlee.md) | 65 | Si buscas esto: framework moderno de crawling para Node.js con antibloqueo integrado, que unifica scraping de HTTP y de navegador bajo una misma API con colas y reintentos. |
+| 1 | **crawlee-python** (esta ficha) ⭐ recomendado | 66 | Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos. |
+| 2 | [crawlee](crawlee.md) | 65 | Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee. |
 
 ## Acceso, coste y equipo
 

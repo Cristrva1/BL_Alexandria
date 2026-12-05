@@ -55,7 +55,7 @@ Grupo **Observabilidad y trazas de LLM**: langfuse ocupa la posición 1 de 5 (re
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **langfuse** (esta ficha) ⭐ recomendado | 79 | Si quieres trazas, prompts y evaluaciones de LLM auto-hospedables con la comunidad más grande. |
+| 1 | **langfuse** (esta ficha) ⭐ recomendado | 79 | Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable. |
 | 2 | [Opik](opik.md) | 75 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
 | 3 | [MLflow](mlflow.md) | 70 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
 | 4 | [Phoenix](phoenix.md) | 53 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |

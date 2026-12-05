@@ -46,8 +46,8 @@ Grupo **Componentes de chat y copilotos para React**: assistant-ui ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [CopilotKit](copilotkit.md) ⭐ recomendado | 69 | Si buscas esto: stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. |
-| 2 | **assistant-ui** (esta ficha) | 62 | Si buscas esto: librería React y TypeScript para interfaces de chat con IA de calidad producción. |
+| 1 | [CopilotKit](copilotkit.md) ⭐ recomendado | 69 | Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear. |
+| 2 | **assistant-ui** (esta ficha) | 62 | Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA. |
 
 ## Acceso, coste y equipo
 

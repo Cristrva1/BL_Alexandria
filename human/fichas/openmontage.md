@@ -47,9 +47,9 @@ Grupo **Skills y flujos de producción de video**: OpenMontage ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OpenMontage** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
-| 2 | [video-use](video-use.md) | 60 | Si buscas esto: edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. |
-| 3 | [Remotion Superpowers](remotion-superpowers.md) | 47 | Si buscas esto: orquestación de video con Remotion y servicios audiovisuales externos; requiere claves y revisar costes por etapa. |
+| 1 | **OpenMontage** (esta ficha) ⭐ recomendado | 72 | Si quieres que un agente produzca un video completo, del guion al montaje en Remotion. |
+| 2 | [video-use](video-use.md) | 60 | Si ya tienes material grabado y quieres que el agente lo corte y subtitule con FFmpeg. |
+| 3 | [Remotion Superpowers](remotion-superpowers.md) | 47 | Si ya usas Remotion y quieres sumar servicios externos de voz, música o imagen con sus claves. |
 
 ## Acceso, coste y equipo
 

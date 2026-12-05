@@ -46,9 +46,9 @@ Grupo **Agentes de investigación autónoma**: local-deep-research ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [gpt-researcher](gpt-researcher.md) ⭐ recomendado | 61 | Si buscas esto: agente autónomo que investiga en línea y consolida reportes citados y estructurados. |
-| 2 | [STORM](storm.md) | 60 | Si buscas esto: sistema de Stanford que investiga un tema en la web y escribe un informe largo con citas, al estilo Wikipedia. |
-| 3 | **local-deep-research** (esta ficha) | 55 | Si buscas esto: agente de investigación que combina buscadores, documentos y modelos locales o remotos para elaborar informes con fuentes. |
+| 1 | [gpt-researcher](gpt-researcher.md) ⭐ recomendado | 61 | Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada. |
+| 2 | [STORM](storm.md) | 60 | Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025. |
+| 3 | **local-deep-research** (esta ficha) | 55 | Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo. |
 
 ## Acceso, coste y equipo
 

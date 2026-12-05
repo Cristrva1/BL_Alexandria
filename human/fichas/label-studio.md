@@ -46,8 +46,8 @@ Grupo **Etiquetado de datos para visión**: Label Studio ocupa la posición 1 de
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Label Studio** (esta ficha) ⭐ recomendado | 71 | Si buscas esto: herramienta de etiquetado de datos multi-tipo: imágenes, texto, audio y video. |
-| 2 | [CVAT Community](cvat.md) | 68 | Si buscas esto: plataforma autoalojable para anotar imágenes, vídeo, audio y 3D con equipos, preanotación con modelos y exportación a más de 20 formatos de datasets. |
+| 1 | **Label Studio** (esta ficha) ⭐ recomendado | 71 | Si etiquetas imagen, texto, audio o series temporales y quieres empezar con un solo contenedor. |
+| 2 | [CVAT Community](cvat.md) | 68 | Si tu equipo anota mucho video, imagen o 3D con preanotación por modelos y exporta a COCO o YOLO. |
 
 ## Acceso, coste y equipo
 

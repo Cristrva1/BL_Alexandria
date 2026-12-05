@@ -48,7 +48,7 @@ Grupo **Motores para correr LLM en local**: llamafile ocupa la posición 4 de 5 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Ollama](ollama.md) ⭐ recomendado | 85 | Si quieres la forma más sencilla de descargar y servir modelos locales con API compatible. |
+| 1 | [Ollama](ollama.md) ⭐ recomendado | 85 | Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI. |
 | 2 | [llama.cpp](llama-cpp.md) | 78 | Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento. |
 | 3 | [LocalAI](localai.md) | 72 | Si quieres un servidor compatible con OpenAI para texto, imagen y voz en un contenedor. |
 | 4 | **llamafile** (esta ficha) | 53 | Si quieres distribuir un modelo como un solo ejecutable que funciona en cualquier sistema. |

@@ -47,9 +47,9 @@ Grupo **Presentaciones desde Markdown**: reveal.js ocupa la posición 2 de 3 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si buscas esto: presentaciones para desarrolladores escritas en Markdown, con código en vivo y componentes Vue. |
-| 2 | **reveal.js** (esta ficha) | 59 | Si buscas esto: framework veterano para crear presentaciones (slides) en HTML, con transiciones, temas, fragmentos y modo orador integrados. |
-| 3 | [Marp](marp.md) | 47 | Si buscas esto: entrada al ecosistema Marp de presentaciones Markdown; el CLI y extensión de editor se distribuyen por separado. |
+| 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado. |
+| 2 | **reveal.js** (esta ficha) | 59 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
+| 3 | [Marp](marp.md) | 47 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
 
 ## Acceso, coste y equipo
 

@@ -53,8 +53,8 @@ Grupo **Proxies de pruebas de aplicaciones web**: ZAP (Zed Attack Proxy) ocupa l
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **ZAP (Zed Attack Proxy)** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo. |
-| 2 | [Caido](caido.md) | 39 | Si buscas esto: proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic); Individual/Team/Enterprise de pago. No es open source. |
+| 1 | **ZAP (Zed Attack Proxy)** (esta ficha) ⭐ recomendado | 74 | Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web. |
+| 2 | [Caido](caido.md) | 39 | Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo. |
 
 ## Acceso, coste y equipo
 

@@ -53,9 +53,9 @@ Grupo **Ingeniería inversa y desensambladores**: ghidra ocupa la posición 1 de
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **ghidra** (esta ficha) ⭐ recomendado | 71 | Si buscas esto: conjunto de herramientas para desensamblar, descompilar y analizar programas y su estructura binaria. |
-| 2 | [radare2](radare2.md) | 69 | Si buscas esto: conjunto de herramientas de consola para inspeccionar, desensamblar y depurar programas y archivos binarios. |
-| 3 | [rizin](rizin.md) | 48 | Si buscas esto: herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones de consola. |
+| 1 | **ghidra** (esta ficha) ⭐ recomendado | 71 | Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido. |
+| 2 | [radare2](radare2.md) | 69 | Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2. |
+| 3 | [rizin](rizin.md) | 48 | Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin. |
 
 ## Acceso, coste y equipo
 

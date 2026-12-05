@@ -55,8 +55,8 @@ Grupo **Servidores de inferencia de alto rendimiento**: SGLang ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [vLLM](vllm.md) ⭐ recomendado | 79 | Si buscas esto: motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de memoria en GPU. |
-| 2 | **SGLang** (esta ficha) | 68 | Si buscas esto: framework de servicio de alto rendimiento para LLM y modelos multimodales. |
+| 1 | [vLLM](vllm.md) ⭐ recomendado | 79 | Si necesitas un servidor general de inferencia de LLM en GPU. |
+| 2 | **SGLang** (esta ficha) | 68 | Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime. |
 
 ## Acceso, coste y equipo
 

@@ -47,8 +47,8 @@ Grupo **Servidores MCP de Neo4j**: Neo4j MCP (oficial) ocupa la posición 1 de 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Neo4j MCP (oficial)** (esta ficha) ⭐ recomendado | 60 | Si buscas esto: servidor MCP oficial de Neo4j para que un asistente lea el esquema de un grafo y ejecute consultas Cypher de lectura o escritura. |
-| 2 | [mcp-neo4j](mcp-neo4j.md) | 52 | Si buscas esto: servidores experimentales de Neo4j Labs para consultar grafos, memoria y recursos Aura desde clientes MCP. |
+| 1 | **Neo4j MCP (oficial)** (esta ficha) ⭐ recomendado | 60 | Si quieres el servidor oficial de Neo4j para leer el esquema del grafo y ejecutar consultas Cypher. |
+| 2 | [mcp-neo4j](mcp-neo4j.md) | 52 | Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs. |
 
 ## Acceso, coste y equipo
 

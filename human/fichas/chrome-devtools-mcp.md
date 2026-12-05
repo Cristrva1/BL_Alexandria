@@ -55,8 +55,8 @@ Grupo **Servidores MCP de navegador**: Chrome DevTools MCP ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Chrome DevTools MCP** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: servidor MCP oficial de Chrome que da a los agentes las DevTools: consola, red y rendimiento. |
-| 2 | [Playwright MCP](playwright-mcp.md) | 63 | Si buscas esto: servidor MCP oficial de Microsoft que permite a los agentes navegar y operar páginas con Playwright. |
+| 1 | **Chrome DevTools MCP** (esta ficha) ⭐ recomendado | 72 | Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real. |
+| 2 | [Playwright MCP](playwright-mcp.md) | 63 | Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright. |
 
 ## Acceso, coste y equipo
 

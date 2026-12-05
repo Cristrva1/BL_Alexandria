@@ -303,36 +303,6 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `hayabusa`, `wazuh`, `sleuthkit`
 
-## `awesome-ai-reverse-engineering`
-role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=referencias,reference
-
-**Qué es:** Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.
-**Stack:** Navegador; formato y cliente objetivo
-**Acceso y costes:**
-- API de IA: Sin clave propia de API de IA en la ruta básica. Leer no requiere API; cada herramienta y modelo puede tener costes propios
-- Claude Code: Depende del recurso o la configuración
-- Codex: Depende del recurso o la configuración
-- Antigravity: Depende del recurso o la configuración
-- Modelos locales: La función básica no necesita un modelo. Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría
-- Coste: Sin pago a un modelo en la ruta básica. Leer no requiere API; cada herramienta y modelo puede tener costes propios
-- Equipo: Preparación según la ruta elegida. Navegador; formato y cliente objetivo
-**Repo:** https://github.com/zhuyansen/awesome-ai-reverse-engineering
-
-**Instalación** [?]:
-
-```
-Consultar el material original; elegir un ejemplo antes de instalar.
-```
-
-_Una referencia no se instala como un servicio único._
-
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una integración MCP para análisis; Comparar herramientas con backends locales
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio
-**Qué comprobar:** Puedes distinguir la evaluación del recopilador de la evidencia del autor
-Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ghidramcp`, `rea`, `jadx`
-
 ## `awesome-reverse-engineering`
 role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=referencias,reference,python
 
@@ -1912,7 +1882,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Abre una app Android de prueba y navega por una clase y sus recursos
 **Qué comprobar:** Puedes identificar métodos y líneas que no se reconstruyen correctamente
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `frida`, `apktool`, `ghidra`, `rea`, `awesome-ai-reverse-engineering`, `mastg`
+**Combina con:** `frida`, `apktool`, `ghidra`, `rea`, `mastg`
 
 ## `java-html-sanitizer`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=security,xss,java,library
@@ -3272,7 +3242,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Analiza estáticamente un pequeño proyecto JavaScript propio y revisa el informe y sus rutas de archivos
 **Qué comprobar:** Puedes contrastar cada elemento con el código del proyecto
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `ghidra`, `jadx`, `codex`, `awesome-ai-reverse-engineering`, `awesome-reverse-engineering`
+**Combina con:** `claude-code`, `ghidra`, `jadx`, `codex`, `awesome-reverse-engineering`, `bla`
 
 ## `responder`
 role=app · exec=local · setup=medium · mcp=False · prov=— · tags=security

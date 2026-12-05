@@ -46,9 +46,9 @@ Grupo **Diagramas como código**: PlantUML ocupa la posición 3 de 3 (alternativ
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Mermaid](mermaid.md) ⭐ recomendado | 78 | Si buscas esto: genera diagramas de flujo, secuencia, Gantt y más a partir de texto similar a Markdown. |
-| 2 | [D2](d2.md) | 58 | Si buscas esto: lenguaje declarativo de diagramas que convierte texto en diagramas SVG, PNG, PDF o PPTX, con temas, modo boceto y tres motores de layout incluidos. |
-| 3 | **PlantUML** (esta ficha) | 55 | Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto. |
+| 1 | [Mermaid](mermaid.md) ⭐ recomendado | 78 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
+| 2 | [D2](d2.md) | 58 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
+| 3 | **PlantUML** (esta ficha) | 55 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
 
 ## Acceso, coste y equipo
 

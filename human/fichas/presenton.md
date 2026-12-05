@@ -46,8 +46,8 @@ Grupo **Generación de presentaciones con IA**: Presenton ocupa la posición 2 d
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ppt-master](ppt-master.md) ⭐ recomendado | 69 | Si buscas esto: herramientas e instrucciones para que un agente cree presentaciones PowerPoint editables a partir de documentos. |
-| 2 | **Presenton** (esta ficha) | 60 | Si buscas esto: generador de presentaciones con IA, open source y con API, alternativa a Gamma o Beautiful.ai. |
+| 1 | [ppt-master](ppt-master.md) ⭐ recomendado | 69 | Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable. |
+| 2 | **Presenton** (esta ficha) | 60 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
 
 ## Acceso, coste y equipo
 

@@ -52,8 +52,8 @@ Grupo **Suites de herramientas PDF**: pdfcraft ocupa la posición 2 de 2 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Stirling-PDF](stirling-pdf.md) ⭐ recomendado | 76 | Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs. |
-| 2 | **pdfcraft** (esta ficha) | 55 | Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada. |
+| 1 | [Stirling-PDF](stirling-pdf.md) ⭐ recomendado | 76 | Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API. |
+| 2 | **pdfcraft** (esta ficha) | 55 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
 
 ## Acceso, coste y equipo
 

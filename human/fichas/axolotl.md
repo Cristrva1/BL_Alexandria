@@ -49,7 +49,7 @@ Grupo **Fine-tuning de LLM**: Axolotl ocupa la posición 2 de 3 (alternativa). O
 |---:|---|---:|---|
 | 1 | [Unsloth](unsloth.md) ⭐ recomendado | 82 | Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU. |
 | 2 | **Axolotl** (esta ficha) | 65 | Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU. |
-| 3 | [LLaMA-Factory](llama-factory.md) | 60 | Si quieres una interfaz web para afinar cientos de modelos sin programar. |
+| 3 | [LLaMA-Factory](llama-factory.md) | 60 | Si quieres una interfaz web para afinar modelos sin programar. |
 
 ## Acceso, coste y equipo
 

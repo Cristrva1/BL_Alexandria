@@ -48,8 +48,8 @@ Grupo **Espacios de trabajo local-first tipo Notion**: Anytype Desktop ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AppFlowy](appflowy.md) ⭐ recomendado | 64 | Si buscas esto: espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones de IA y opciones de alojamiento propio. |
-| 2 | **Anytype Desktop** (esta ficha) | 48 | Si buscas esto: cliente de escritorio de Anytype para organizar notas, objetos y relaciones en un espacio de conocimiento personal. |
+| 1 | [AppFlowy](appflowy.md) ⭐ recomendado | 64 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
+| 2 | **Anytype Desktop** (esta ficha) | 48 | Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos. |
 
 ## Acceso, coste y equipo
 

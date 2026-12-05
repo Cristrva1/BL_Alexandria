@@ -47,8 +47,8 @@ Grupo **Paneles para coordinar equipos de agentes**: paperclip ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **paperclip** (esta ficha) ⭐ recomendado | 67 | Si buscas esto: servidor y panel para organizar equipos de agentes con objetivos, tareas, presupuestos e historial de trabajo. |
-| 2 | [multica](multica.md) | 56 | Si buscas esto: workspace para asignar y revisar trabajo de agentes de código mediante sus CLI y cuentas propias. |
+| 1 | **paperclip** (esta ficha) ⭐ recomendado | 67 | Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio. |
+| 2 | [multica](multica.md) | 56 | Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso. |
 
 ## Acceso, coste y equipo
 

@@ -46,9 +46,9 @@ Grupo **Motores 3D para la web**: Babylon.js ocupa la posición 2 de 3 (alternat
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [three.js](three-js.md) ⭐ recomendado | 70 | Si buscas esto: biblioteca JavaScript para escenas 3D interactivas con renderizadores WebGL y WebGPU. |
-| 2 | **Babylon.js** (esta ficha) | 67 | Si buscas esto: motor 3D completo para la web de Microsoft y la comunidad, con física, materiales PBR, WebXR, editor de nodos y playground en línea. |
-| 3 | [PlayCanvas Engine](playcanvas.md) | 66 | Si buscas esto: motor gráfico web de código abierto sobre WebGPU y WebGL2 para apps, juegos y visualizaciones 2D y 3D, con soporte de Gaussian splats y glTF. |
+| 1 | [three.js](three-js.md) ⭐ recomendado | 70 | Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos. |
+| 2 | **Babylon.js** (esta ficha) | 67 | Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor. |
+| 3 | [PlayCanvas Engine](playcanvas.md) | 66 | Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats. |
 
 ## Acceso, coste y equipo
 

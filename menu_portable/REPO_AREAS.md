@@ -126,7 +126,7 @@ Gestionar contraseñas y proteger servicios personales.
 
 Directorios y material de referencia para orientar el análisis.
 
-`aisvs`, `asvs`, `awesome-ai-reverse-engineering`, `awesome-reverse-engineering`, `cheatsheetseries`, `cybersecurity-skills`, `hacktricks`, `mastg`, `masvs`, `owasp-ai-testing-guide`, `owasp-api-security`, `owasp-devguide`, `owasp-llm-top10`, `owasp-top10`, `payloadsallthethings`, `seclists`, `wstg`
+`aisvs`, `asvs`, `awesome-reverse-engineering`, `cheatsheetseries`, `cybersecurity-skills`, `hacktricks`, `mastg`, `masvs`, `owasp-ai-testing-guide`, `owasp-api-security`, `owasp-devguide`, `owasp-llm-top10`, `owasp-top10`, `payloadsallthethings`, `seclists`, `wstg`
 
 ### Respuesta a incidentes y forense
 
@@ -260,7 +260,7 @@ Analizar datos históricos y evaluar estrategias cuantitativas.
 
 Código y SDKs para conectar plataformas y automatizar operaciones.
 
-`binance-trader`, `ccxt`, `freqtrade`, `hummingbot`, `open-sol-bot`, `py-sdk`
+`ccxt`, `freqtrade`, `hummingbot`, `open-sol-bot`, `py-sdk`
 
 ### Aprendizaje y simulaciones
 

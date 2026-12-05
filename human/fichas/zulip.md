@@ -42,9 +42,9 @@ Grupo **Chat de equipo auto-hospedado**: Zulip ocupa la posición 3 de 3 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 75 | Si buscas esto: plataforma de comunicación autoalojable para equipos y atención al cliente, con chat, llamadas, federación, omnicanal y marketplace de apps. |
-| 2 | [Mattermost](mattermost.md) | 71 | Si buscas esto: plataforma de colaboración autoalojada y open core, alternativa a Slack: chat, automatización de flujos, llamadas, pantalla compartida e integración con IA. |
-| 3 | **Zulip** (esta ficha) | 63 | Si buscas esto: chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto. |
+| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 75 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
+| 2 | [Mattermost](mattermost.md) | 71 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
+| 3 | **Zulip** (esta ficha) | 63 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
 
 ## Acceso, coste y equipo
 

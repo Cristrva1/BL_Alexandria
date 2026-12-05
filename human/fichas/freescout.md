@@ -46,8 +46,8 @@ Grupo **Help desk y tickets**: FreeScout ocupa la posición 1 de 2 (recomendado)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **FreeScout** (esta ficha) ⭐ recomendado | 59 | Si buscas esto: helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help Scout y Zendesk, en PHP y desplegable incluso en hosting compartido. |
-| 2 | [Zammad](zammad.md) | 58 | Si buscas esto: sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y redes sociales en una sola interfaz web. |
+| 1 | **FreeScout** (esta ficha) ⭐ recomendado | 59 | Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido. |
+| 2 | [Zammad](zammad.md) | 58 | Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda. |
 
 ## Acceso, coste y equipo
 

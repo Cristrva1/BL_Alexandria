@@ -55,8 +55,8 @@ Grupo **Obsidian como segundo cerebro para agentes**: obsidian-second-brain ocup
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **obsidian-second-brain** (esta ficha) ⭐ recomendado | 62 | Si buscas esto: sistema de memoria y notas en Markdown para compartir contexto de trabajo entre agentes y una bóveda de Obsidian. |
-| 2 | [claude-obsidian](claude-obsidian.md) | 60 | Si buscas esto: instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro de una bóveda de notas de Obsidian. |
+| 1 | **obsidian-second-brain** (esta ficha) ⭐ recomendado | 62 | Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda. |
+| 2 | [claude-obsidian](claude-obsidian.md) | 60 | Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada. |
 
 ## Acceso, coste y equipo
 
