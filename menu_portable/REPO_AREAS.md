@@ -160,7 +160,7 @@ Encuentra las piezas para producir imágenes, audio y video: desde una voz o un 
 
 Montar material existente, capturar pantalla y preparar subtítulos.
 
-`cap`, `concat`, `davinci-resolve-mcp`, `ffmpeg`, `handbrake`, `kdenlive`, `libass`, `lossless-cut`, `obs-studio`, `opencut`, `openrv`, `pysubs2`, `shotcut`, `video-use`, `videolingo`
+`auto-editor`, `cap`, `concat`, `davinci-resolve-mcp`, `ffmpeg`, `handbrake`, `kdenlive`, `libass`, `lossless-cut`, `obs-studio`, `opencut`, `openrv`, `pysubs2`, `shotcut`, `video-use`, `videolingo`
 
 ### Video: generación con IA
 
@@ -572,7 +572,7 @@ Explorar datos y compartir una interfaz de análisis.
 
 Consultar indicadores y explorar información de negocio.
 
-`evidence`, `grafana`, `metabase`, `redash`, `superset`, `wrenai`
+`auto-ontology`, `evidence`, `grafana`, `metabase`, `redash`, `superset`, `wrenai`
 
 ### Gráficos y visualización
 

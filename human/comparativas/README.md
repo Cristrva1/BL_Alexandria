@@ -2,7 +2,7 @@
 
 # ⚖️ Comparativas
 
-61 comparaciones directas: la opción recomendada de cada subcategoría frente a su rival principal.
+62 comparaciones directas: la opción recomendada de cada subcategoría frente a su rival principal.
 
 ## 🤖 Automatizar procesos y crear herramientas internas
 
@@ -53,6 +53,7 @@
 
 ## 📊 Dashboards, analítica y mapas
 
+- [NVIDIA Auto Ontology vs WrenAI](auto-ontology-vs-wrenai.md)
 - [Chart.js vs Recharts](chart-js-vs-recharts.md)
 - [metabase vs Apache Superset](metabase-vs-superset.md)
 - [Plausible Analytics vs Umami](plausible-vs-umami.md)

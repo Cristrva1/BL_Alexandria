@@ -92,11 +92,13 @@
         "Escribe en AGENTS.md cómo arrancar y verificar el proyecto.",
         "Usa una skill para procedimientos repetidos y un conector o MCP para datos vivos; añade solo lo que necesites.",
         "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.",
-        "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio."
+        "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
+        "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish."
       ],
       "limits": [
         "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
-        "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta."
+        "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.",
+        "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud."
       ],
       "sources": [
         {
@@ -118,6 +120,11 @@
           "title": "Disponibilidad de plugins por aplicación",
           "url": "https://learn.chatgpt.com/docs/plugins",
           "checked_at": "2026-12-03"
+        },
+        {
+          "title": "Entornos de Codex Cloud",
+          "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
+          "checked_at": "2026-12-05"
         }
       ],
       "repo_ids": [
@@ -5009,6 +5016,183 @@
         "url": "https://code.claude.com/docs/en/permissions"
       },
       "checked_at": "2026-11-27"
+    },
+    {
+      "id": "auditar-consumo-de-agente",
+      "title": "Auditar qué consume un agente que trabaja solo",
+      "topic": "operar",
+      "level": "intermedio",
+      "technique": "Inventario antes de recortar",
+      "when": "Cuando un bot o agente programado gasta su cupo antes de tiempo y no sabes qué rutina lo provoca.",
+      "inputs": [
+        "Agente o bots que quieres revisar",
+        "Porcentaje del cupo ya usado y fecha de reinicio"
+      ],
+      "body": "Quiero saber qué está gastando el cupo de [agente o bots]. No cambies nada todavía.\n1. Haz una tabla con cada rutina: dueño, nombre, horario o disparador, ejecuciones por semana y última ejecución.\n2. Estima cuánto contexto carga cada una: largo del hilo y memoria o perfil que lee en cada paso.\n3. Señala tareas de navegador que una app conectada haría con menos pasos y chats donde responde más de un bot.\n4. Ordena las cinco que más consumen según activaciones, contexto, pasos y ramificaciones, con una línea de explicación para cada una.\n5. Propón para cada rutina el horario más lento que siga cumpliendo su trabajo. Nada más frecuente que cada hora sin mi permiso; une las que leen la misma fuente y marca «pasar a disparador» las que solo esperan un evento.\nSi ya usé más del [porcentaje] % del cupo, añade un modo de bajo uso hasta [fecha de reinicio] con la lista de lo que pausarías.\nMuestra una tabla de antes y después y espera mi aprobación.",
+      "expect": "Una tabla de rutinas con su consumo estimado, las cinco más costosas explicadas y una propuesta que no se aplica hasta que la apruebas.",
+      "works_with": [
+        "Grok Bot",
+        "Hermes Agent",
+        "OpenClaw"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Publicación en X sobre reducir el consumo de un bot",
+        "url": "https://x.com/vartekxx/status/2119888915557671408"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "aprender-vocabulario-experto",
+      "title": "Pedir un glosario del oficio antes de encargar un proyecto",
+      "topic": "aprender",
+      "level": "inicial",
+      "technique": "Glosario aplicado a tu proyecto",
+      "when": "Cuando sabes qué quieres hacer pero no cómo lo llamaría alguien del oficio, y tus pedidos al agente quedan vagos.",
+      "inputs": [
+        "Descripción de lo que quieres construir",
+        "Archivos o notas del proyecto, si existen"
+      ],
+      "body": "Voy a construir [descripción]. Revisa [archivos o notas] y, antes de escribir nada, ayúdame a hablar como alguien del oficio.\n- En una frase, dime cómo se llama este tipo de proyecto y qué disciplina lo estudia.\n- Arma un glosario corto con los términos que necesito para pedirte cambios precisos. Para cada uno: qué significa con mis palabras, dónde aparece en mi proyecto y una documentación oficial o libro de referencia para leer más.\n- Señala dos o tres decisiones que tendré que tomar y que hoy no sabría nombrar.\n- Reescribe mi descripción con esos términos y marca en negrita lo que cambiaste.\nSi dudas de un término o de una fuente, dilo en lugar de inventarlo.",
+      "expect": "Un glosario conectado con tu proyecto, las decisiones que te faltaba nombrar y tu descripción reescrita con los cambios marcados.",
+      "works_with": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Skill reframe de pstack en el repositorio de plugins de Cursor",
+        "url": "https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/pstack/skills/reframe/SKILL.md"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "profundizar-una-tarea",
+      "title": "Subir el nivel de un encargo sin ampliar su alcance",
+      "topic": "mejorar",
+      "level": "intermedio",
+      "technique": "Comparar la versión mínima con la versión de oficio",
+      "when": "Antes de enviar un encargo a un agente, cuando sospechas que la respuesta se quedará en lo básico.",
+      "inputs": [
+        "El encargo que pensabas enviar"
+      ],
+      "body": "Antes de ejecutar este encargo, revísalo conmigo: [encargo].\n1. Describe en dos columnas qué entregaría una versión mínima y qué entregaría una versión hecha con oficio, con el mismo alcance.\n2. Para la versión con oficio, indica de qué fuentes primarias partirías y qué comprobación final convencería a alguien que no confía en ti: una prueba, una medición o un dato oficial.\n3. Separa las dudas que puedes despejar probando algo pequeño de las que dependen de mi criterio.\nDespués reescribe el encargo en su versión con oficio, sin añadir tareas. Las dudas que se pueden probar, resuélvelas tú; las de criterio, déjamelas marcadas.",
+      "expect": "Una comparación entre la versión mínima y la versión con oficio, y un encargo reescrito que te deja solo las decisiones de criterio.",
+      "works_with": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Skill sharpen de pstack en el repositorio de plugins de Cursor",
+        "url": "https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/pstack/skills/sharpen/SKILL.md"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "norma-con-articulo-citado",
+      "title": "Entender qué te exige una norma, con el artículo citado",
+      "topic": "negocio",
+      "level": "intermedio",
+      "technique": "Investigación con fuente oficial",
+      "when": "Cuando necesitas saber si una ley o un reglamento se aplica a tu actividad antes de consultar a un especialista.",
+      "inputs": [
+        "Norma o tema",
+        "Actividad concreta",
+        "País o estado y fecha"
+      ],
+      "body": "Necesito entender cómo se aplica [norma o tema] a [actividad concreta] en [país o estado] a fecha de [fecha].\nUsa solo el texto oficial vigente y publicaciones de la autoridad que la aplica. Cita el artículo exacto que respalda cada obligación, con enlace.\nPresenta una tabla con quién debe cumplir, qué debe hacer, en qué plazo y qué consecuencia prevé la norma. Marca como «interpretación» lo que el texto no diga de forma literal.\nSeñala las excepciones y los datos de mi caso que podrían cambiar la respuesta, y dime qué preguntas debería llevar a un abogado o contador.\nSi no encuentras el texto oficial, dilo en lugar de suponer su contenido.",
+      "expect": "Una tabla de obligaciones con su artículo enlazado, las interpretaciones marcadas y una lista de dudas para un profesional.",
+      "works_with": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Carrusel con diez prompts de investigación profunda",
+        "url": "https://www.instagram.com/p/DgQpB_0GFkP/"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "comparar-estudios",
+      "title": "Comparar estudios antes de creer una conclusión",
+      "topic": "aprender",
+      "level": "intermedio",
+      "technique": "Lectura crítica de evidencia",
+      "when": "Cuando lees que «un estudio demuestra» algo y quieres saber qué dicen de verdad las investigaciones.",
+      "inputs": [
+        "Pregunta concreta",
+        "Estudios, enlaces o DOI que ya tienes"
+      ],
+      "body": "Mi pregunta es: [pregunta]. Parte de estos estudios: [enlaces o DOI] y añade otros solo si están publicados y puedes enlazarlos.\nCompara en una tabla el método, el tamaño de la muestra, el hallazgo principal y la limitación de cada estudio.\nExplica en lenguaje sencillo dónde coinciden, dónde discrepan y qué podría explicar la diferencia.\nSepara lo que el estudio mide de lo que interpretan sus autores o la prensa.\nTermina con lo que se puede concluir hoy, con qué nivel de confianza, y qué sigue sin respuesta.\nNo cites un estudio que no hayas podido abrir.",
+      "expect": "Una tabla comparativa, una explicación sencilla de acuerdos y desacuerdos y una conclusión con su nivel de confianza.",
+      "works_with": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Carrusel con diez prompts de investigación profunda",
+        "url": "https://www.instagram.com/p/DgQpB_0GFkP/"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "ideas-para-redes-sin-datos-inventados",
+      "title": "Pedir ideas para redes sin datos inventados",
+      "topic": "contenido",
+      "level": "inicial",
+      "technique": "Encargo con contexto y revisión antes de publicar",
+      "when": "Cuando usas un asistente para planear publicaciones de Instagram u otra red y quieres que pregunte antes de suponer.",
+      "inputs": [
+        "Marca o tema",
+        "Audiencia",
+        "Objetivo",
+        "Formato que necesitas"
+      ],
+      "body": "Actúa como [rol, por ejemplo estratega de contenido]. Necesito [resultado: ideas, calendario o guion] para [marca o tema].\nContexto: [qué vendes, dónde y qué ya publicaste]. Audiencia: [a quién le hablas]. Objetivo: [qué debe pasar después de ver la publicación]. Entrégalo como [tabla, lista o guion].\nNo inventes cifras, testimonios ni tendencias. Si falta algo importante, hazme hasta tres preguntas antes de empezar.\nSepara los datos que te di de las hipótesis que propones.\nAntes de entregar, revisa cada pieza: ¿el gancho promete lo que la publicación cumple?, ¿alguna cifra queda sin fuente?, ¿habla a una persona real sin estereotipos?, ¿la llamada a la acción pide un solo paso?, ¿suena a mi marca y no a una plantilla?",
+      "expect": "Propuestas que separan tus datos de las hipótesis y pasan una revisión de gancho, cifras, audiencia, llamada a la acción y tono.",
+      "works_with": [
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Carrusel con prompts de Claude para Instagram",
+        "url": "https://www.instagram.com/p/DgL-PErs2Px/"
+      },
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "preguntas-largas-de-search-console",
+      "title": "Responder las preguntas largas que ya llegan desde Google",
+      "topic": "contenido",
+      "level": "intermedio",
+      "technique": "Datos propios antes de escribir",
+      "when": "Cuando tu sitio recibe impresiones en Search Console y quieres mejorar páginas para preguntas concretas sin escribir para el algoritmo.",
+      "inputs": [
+        "Exportación de consultas de cuatro palabras o más",
+        "URL del sitio o carpeta con su contenido"
+      ],
+      "body": "Tengo una exportación de Search Console con las consultas de cuatro palabras o más de los últimos tres meses: [archivo]. La obtuve en el informe de rendimiento con un filtro de consultas Custom (regex) y la expresión ^\\S+(\\s+\\S+){3,}$. Mi sitio es [URL o carpeta].\n1. Agrupa las consultas por la pregunta que hay detrás y suma impresiones y clics de cada grupo.\n2. Para cada grupo, dime qué página responde hoy, si lo hace bien y qué le falta: un dato, un paso, una comparación o una respuesta directa al inicio.\n3. Propón un orden de trabajo y detente para que yo elija los grupos.\n4. Para los grupos elegidos, escribe las secciones nuevas en un archivo aparte y marca con [TODO] lo que necesite un dato mío.\nNo inventes cifras, precios ni experiencias. No modifiques el sitio ni publiques nada.",
+      "expect": "Grupos de preguntas con su página actual, una lista priorizada que esperas aprobar y secciones en borrador con los huecos marcados.",
+      "works_with": [
+        "Claude Code",
+        "Codex",
+        "Claude"
+      ],
+      "authorship": "Plantilla original de Alexandría",
+      "inspired_by": {
+        "title": "Reel sobre SEO con preguntas largas y Claude",
+        "url": "https://www.instagram.com/reel/DgewYKvCTvY/"
+      },
+      "checked_at": "2026-12-05"
     }
   ],
   "paths": [

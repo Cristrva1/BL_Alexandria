@@ -33,6 +33,7 @@ Escrito en C++ con Qt y QML sobre MLT, con FFmpeg, frei0r y otras bibliotecas co
 | [FFmpeg](ffmpeg.md) | Shotcut depende de las bibliotecas de FFmpeg (a través de MLT) para leer y codificar formatos. | Viene incluido en los binarios; usa FFmpeg aparte solo para tareas por script. |
 | [whisper.cpp](whisper-cpp.md) | Shotcut incluye una extensión de modelos Whisper para su función de voz a texto y subtítulos. | Descarga el modelo desde Shotcut; después genera subtítulos desde el menú correspondiente. |
 | [OBS Studio](obs-studio.md) | Las grabaciones de OBS Studio se editan en Shotcut antes de publicarlas (combinación por arquitectura). | Graba con OBS; después importa los archivos en Shotcut. |
+| [Auto-Editor](auto-editor.md) | Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export shotcut`». | Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Shotcut. |
 
 **Notas:** Alternativas (elige una): kdenlive, opencut.
 

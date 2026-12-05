@@ -31,10 +31,12 @@ Un hook Stop puede obligar a Claude Code a seguir trabajando cuando una verifica
 2. Configura un hook Stop que ejecute esa verificación y envíe su salida a stderr.
 3. Haz que el script termine con código 2 cuando falle, para que Claude reciba el error y lo corrija.
 4. Rompe algo a propósito y comprueba que el agente vuelve a intentarlo.
+5. En Antigravity el mecanismo es otro: declara el hook Stop en .agents/hooks.json y haz que el script escriba en su salida {"decision": "continue", "reason": "…"} cuando la verificación falle. Revisa antes el campo continuationActive para no encerrar al agente en un bucle.
+6. Añade una revisión en solo lectura del diff de las pruebas que liste las aserciones eliminadas, relajadas u omitidas y los mocks nuevos que ocultan llamadas reales. Una prueba en verde que perdió sus aserciones no demuestra nada.
 
 **Por qué ayuda:** Convierte una instrucción que el modelo podría pasar por alto en un control que se ejecuta siempre.
 
-**Antes de usarla:** Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar.
+**Antes de usarla:** Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.
 
 **Comando — Patrón de verificación con código de salida 2** (Dentro del comando de un hook Stop en la configuración de Claude Code (settings.json)):
 
@@ -44,7 +46,7 @@ Un hook Stop puede obligar a Claude Code a seguir trabajando cuando una verifica
 
 Ejecuta tu verificación, manda su salida a stderr y, si falla, termina con código 2 para que Claude vea el error y reintente. Sustituye [tu comando] por tu verificación real; no instala nada.
 
-Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks)
+Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Documentación de hooks de Google Antigravity](https://antigravity.google/docs/hooks/)
 
 ### Auditar CLAUDE.md y AGENTS.md cada vez que cambias de modelo
 
@@ -113,6 +115,32 @@ Lo que escribes en CLAUDE.md orienta al modelo, pero puede pasarlo por alto. Par
 
 Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Plugins oficiales de Claude Code](https://github.com/anthropics/claude-plugins-official) · [Ejemplos y guía de hooks de Claude Code](https://github.com/disler/claude-code-hooks-mastery)
 
+### Regla de dos: qué no debe reunir un agente en una misma sesión
+
+*Técnica · nivel intermedio*
+
+Un agente que lee texto ajeno, accede a datos privados y puede actuar o enviar información queda a merced de una instrucción escondida. Limita cada sesión a dos de esas tres capacidades y autoriza cada acción con la identidad del usuario.
+
+1. Anota, para cada agente o automatización, qué texto no confiable lee (correos, webs, tickets, archivos subidos o resultados de herramientas), a qué datos privados o sistemas accede y qué puede cambiar o enviar hacia fuera.
+2. Si una misma sesión reúne las tres capacidades, quita una: por ejemplo, resume correos ajenos en una sesión sin herramientas de envío. Si de verdad necesitas las tres, exige aprobación humana antes de cada acción.
+3. Revisa todas las salidas, no solo el correo: una petición HTTP, una imagen cargada desde una URL o un enlace que alguien puede pulsar también sirven para sacar datos.
+4. En cada herramienta que el agente pueda llamar, toma el usuario y la cuenta de la sesión autenticada y comprueba su permiso sobre el registro pedido. Un user_id o un order_id escrito por el modelo no autoriza nada. Si construyes un servidor MCP, no reenvíes tokens que no se emitieron para él.
+5. Para revisar un proyecto propio, instala la skill vulnerability-scanner de claude-code-templates en una copia de prueba y pide una auditoría en solo lectura. Trata cada hallazgo como una pista hasta que lo reproduzcas.
+
+**Por qué ayuda:** Hoy no se puede detectar de forma fiable la inyección de instrucciones. Limitar lo que el agente combina reduce el daño aunque un texto malicioso logre engañarlo.
+
+**Antes de usarla:** La regla reduce el riesgo, no lo elimina. La skill es de terceros y el comando instala la versión más reciente: lee sus tres archivos antes y úsala solo en código propio o con autorización. Sus hallazgos no sustituyen una revisión humana.
+
+**Comando — Instalar la skill vulnerability-scanner en el proyecto** (Terminal, en la raíz de una copia de prueba del proyecto):
+
+```text
+npx claude-code-templates@latest --skill security/vulnerability-scanner
+```
+
+Descarga claude-code-templates con npx y escribe tres archivos en .claude/skills/vulnerability-scanner/: SKILL.md y dos referencias. No ejecuta ningún escaneo.
+
+Fuentes: [Meta AI: Agents Rule of Two, un enfoque práctico para la seguridad de agentes](https://ai.meta.com/blog/practical-ai-agent-security/) · [Simon Willison: la tríada letal para agentes de IA](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) · [OWASP API Security: autorización rota a nivel de objeto (API1:2023)](https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization) · [Model Context Protocol: buenas prácticas de seguridad](https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices) · [Skill vulnerability-scanner en Claude Code Templates](https://www.aitmpl.com/component/skills/security/vulnerability-scanner)
+
 ### Contarle al agente el problema, no la solución, con tu vocabulario
 
 *Técnica · nivel inicial*
@@ -123,13 +151,32 @@ Si empiezas pidiendo una solución concreta, el agente la da por decidida. Descr
 2. Deja que el agente pregunte y proponga opciones antes de elegir una.
 3. Crea un glosario breve con los términos de tu negocio y pide que los use en nombres y explicaciones.
 4. Si el código usa otros nombres, pide una refactorización para que refleje ese glosario.
-5. Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar.
+5. Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar. La técnica «Doce términos de ingeniería para pedir cambios revisables» reúne los más útiles.
 
 **Por qué ayuda:** El agente tiene margen para encontrar una solución mejor y el código queda alineado con cómo habla tu equipo.
 
 **Antes de usarla:** Es una recomendación de práctica, no un resultado medido; en cambios muy pequeños puede bastar con pedirlos directamente.
 
 Fuentes: [Publicación en X: describir el problema y no la solución](https://x.com/mattpocockuk/status/2119888414736859356) · [Publicación en X: diseño guiado por el dominio con agentes](https://x.com/mattpocockuk/status/2120503390333768170) · [Criterios de éxito y ejemplos de prompts de Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
+
+### Doce términos de ingeniería para pedir cambios revisables
+
+*Técnica · nivel intermedio*
+
+Nombrar el término técnico adecuado, como idempotencia, invariante o interruptor de función (feature flag), le dice al agente qué garantía debe cumplir el cambio y te deja algo concreto que comprobar en el diff y en las pruebas.
+
+1. Antes de pedir el cambio, decide qué no puede fallar y nómbralo: idempotencia (idempotency: repetir la operación no duplica su efecto), invariante (invariant: una regla que nunca se rompe), fuente única de verdad (single source of truth: cada dato vive en un solo lugar) o cláusulas de guarda (guard clauses: salir pronto ante una entrada inválida).
+2. Para una función nueva, pide una bala trazadora (tracer bullet): el recorrido más corto que funcione de punta a punta, por ejemplo del formulario de contacto a la base de datos y de vuelta, antes de añadir el resto.
+3. Para un cambio arriesgado, limita el radio de impacto (blast radius: lo que se rompería si algo falla) a un módulo y entrega el código detrás de un interruptor de función (feature flag) apagado por defecto, para activarlo o revertirlo sin volver a desplegar.
+4. Para refactorizar o probar, pide pruebas de referencia (golden tests) que congelen la salida actual antes de tocar el código; una costura (seam: un punto donde cambiar un servicio externo por uno falso sin editar el resto); un módulo profundo (deep module: mucha lógica detrás de una interfaz pequeña), y pruebas basadas en propiedades (property-based tests) que comprueben una regla con muchas entradas generadas.
+5. Para llamadas a otros servicios, pide reintentos con espera exponencial y una variación aleatoria (exponential backoff con jitter, para que los clientes no reintenten todos a la vez), con un máximo de intentos, y una clave de idempotencia (idempotency key: un identificador con el que el servidor reconoce una petición repetida) si la operación cobra o crea registros.
+6. Combina dos o tres términos en un mismo encargo y comprueba en el diff que se cumplen. Por ejemplo: «Haz idempotente el endpoint de reservas con una clave de idempotencia y añade una prueba que envíe dos veces la misma petición y verifique que solo queda una reserva».
+
+**Por qué ayuda:** Un término preciso convierte una petición vaga en un criterio verificable y evita cambios tan grandes que nadie puede revisarlos.
+
+**Antes de usarla:** La lista procede de una publicación con ejemplos ilustrativos, sin resultados medidos. Si no conoces un término, pide primero al agente que te lo explique con un ejemplo de tu proyecto: nombrarlo no garantiza que el código lo cumpla.
+
+Fuentes: [Publicación en X con doce términos y ejemplos de prompts](https://x.com/vineerpasam/status/2128536866387636702) · [Stripe: peticiones idempotentes](https://docs.stripe.com/api/idempotent_requests) · [AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · [Martin Fowler: Feature Toggles (feature flags)](https://martinfowler.com/articles/feature-toggles.html) · [Hypothesis: pruebas basadas en propiedades para Python](https://hypothesis.readthedocs.io/en/latest/)
 
 ### Agentes siempre activos: eventos, memoria mínima y permisos fuera
 
@@ -403,14 +450,15 @@ Dar al agente lo que necesita saber sin gastar tokens de más ni repetir explica
 
 Trabaja con un modelo más barato en la sesión principal y deja que uno superior actúe como asesor solo al cerrar un plan, ante errores que se repiten y antes de dar el trabajo por terminado.
 
-1. Actualiza Claude Code: el modo advisor requiere la v2.1.321 o superior.
-2. Inicia la sesión con un modelo principal y un asesor, por ejemplo Sonnet con Opus como asesor.
-3. Añade en CLAUDE.md una línea que diga cuándo consultar al asesor; sin ella puede no activarse nunca.
+1. Actualiza Claude Code. Fable 5.2 como asesor requiere la v2.1.321 o superior; la documentación indica la versión mínima de cada pareja de modelos.
+2. Inicia la sesión con un modelo principal y un asesor del mismo nivel o superior, por ejemplo Sonnet con Opus como asesor.
+3. Claude decide cuándo consultar al asesor. Si lo quieres en un momento concreto, pídelo en el mensaje o deja la regla en CLAUDE.md.
 4. Haz una copia de tu configuración y pide ver el diff antes de aplicar cambios a settings.json.
+5. Para apagarlo, usa /advisor off o elige No advisor en el selector de /advisor. Con CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1 queda desactivado por completo y se ignora advisorModel.
 
 **Por qué ayuda:** Reservas los tokens caros para los momentos en que más valen.
 
-**Antes de usarla:** El ahorro de 3,4 veces y la afirmación de que el asesor Fable no consume el límite semanal no están verificados; confírmalo en la documentación oficial y en la de tu plan.
+**Antes de usarla:** El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas. El ahorro de 3,4 veces es del autor y no está verificado.
 
 **Comando — Actualizar antes de configurar** (Terminal):
 
@@ -434,7 +482,15 @@ Abre Claude Code con Sonnet como modelo principal y Opus como asesor; no modific
 /advisor
 ```
 
-Accede al modo advisor desde la sesión; consulta en la documentación oficial qué opciones ofrece.
+Abre el selector para elegir el modelo asesor o No advisor. La elección se guarda en advisorModel de tu configuración de usuario.
+
+**Comando — Apagar el asesor en la sesión** (Dentro de una sesión de Claude Code):
+
+```text
+/advisor off
+```
+
+Desactiva el asesor. Activarlo o desactivarlo no invalida la caché del modelo principal.
 
 **Comando — Aplicar la plantilla con Fable 5.2 como asesor** (Terminal, en la carpeta del proyecto):
 
@@ -535,10 +591,11 @@ Fuentes: [Publicación en X: seis líneas para AGENTS.md](https://x.com/Voxyz_ai
 
 El gasto de un agente autónomo depende de cuántas veces se activa, cuánto contexto carga, cuántos pasos da y cuánto se ramifica. Sumar varios ajustes modestos suele ahorrar más que un solo cambio drástico.
 
-1. Cambia rutinas programadas por disparadores reales, como un correo, una mención o un evento de GitHub.
-2. Recorta el perfil y la memoria que viajan en cada paso y sustituye conversaciones largas por una nota de traspaso breve.
-3. Da a cada tarea una meta y una regla de parada: si falla dos veces, que se detenga y pregunte.
-4. Fija un tope de gasto y pasa a un modo de bajo uso si a mitad de semana ya consumiste casi todo.
+1. Antes de cambiar nada, pide al agente una tabla de sus rutinas con ejecuciones por semana y una lista de lo que más consume, y aprueba los cambios uno a uno. El prompt «Auditar qué consume un agente que trabaja solo» del manual sirve de punto de partida.
+2. Cambia rutinas programadas por disparadores reales, como un correo, una mención o un evento de GitHub.
+3. Recorta el perfil y la memoria que viajan en cada paso y sustituye conversaciones largas por una nota de traspaso breve.
+4. Da a cada tarea una meta y una regla de parada: si falla dos veces, que se detenga y pregunte.
+5. Fija un tope de gasto y pasa a un modo de bajo uso si a mitad de semana ya consumiste casi todo.
 
 **Por qué ayuda:** Atacar a la vez cada factor del consumo multiplica el ahorro.
 
@@ -1484,7 +1541,7 @@ Antes de gastar más, confirma que la medición funciona, entiende la atribució
 1. Verifica que el píxel y la API de conversiones registren los eventos que te importan.
 2. Revisa la ventana de atribución y compara CPA, ROAS y MER, además del valor de vida del cliente frente a su costo de adquisición.
 3. Empieza con un presupuesto diario pequeño y busca ángulos creativos en las reseñas de tus clientes.
-4. Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia.
+4. Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia. Meta describe la fatiga creativa como una tasa de clics que baja y un costo por acción que sube cuando el mismo público ve la misma pieza; en ese caso prueba otra imagen o video antes de subir el presupuesto.
 5. Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.
 6. Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto.
 
@@ -1492,7 +1549,7 @@ Antes de gastar más, confirma que la medición funciona, entiende la atribució
 
 **Antes de usarla:** El recorrido manual comprueba que el destino y la confirmación funcionan. La atribución y el rendimiento se evalúan por separado con las métricas de campaña.
 
-Fuentes: [Normas de publicidad y páginas de destino de Meta](https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices) · [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/)
+Fuentes: [Normas de publicidad y páginas de destino de Meta](https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices) · [Meta Marketing API: aviso de fatiga creativa](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ads-webhooks/creative-fatigue) · [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/)
 
 ### Explicar tu servicio en una página con lenguaje claro
 
@@ -1571,15 +1628,16 @@ Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/ree
 Con los datos de Search Console y el mapa del sitio de la competencia, encuentra huecos y refuerza páginas que ya reciben impresiones en posiciones intermedias.
 
 1. Exporta de Search Console las consultas con impresiones en posiciones 5 a 15 o en la segunda página.
-2. Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.
-3. Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.
-4. Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas.
+2. Para encontrar preguntas largas, filtra las consultas con la opción Custom (regex) y la expresión ^\S+(\s+\S+){3,}$, que deja las de cuatro palabras o más. Search Console usa la sintaxis RE2.
+3. Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.
+4. Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.
+5. Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas.
 
 **Por qué ayuda:** Actualizar lo que casi funciona suele rendir más que crear contenido nuevo desde cero.
 
 **Antes de usarla:** No copies textos de la competencia y, si conectas un servicio externo a Search Console, revisa qué permisos pide.
 
-Fuentes: [Reel sobre analizar el SEO de la competencia](https://www.instagram.com/reel/De95jXvMeT7/) · [Carrusel sobre Claude y Search Console](https://www.instagram.com/p/Des4QLOkzYN/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/)
+Fuentes: [Ayuda de Search Console: filtros avanzados del informe de rendimiento](https://support.google.com/webmasters/answer/17011165) · [Reel sobre analizar el SEO de la competencia](https://www.instagram.com/reel/De95jXvMeT7/) · [Carrusel sobre Claude y Search Console](https://www.instagram.com/p/Des4QLOkzYN/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/)
 
 ### Preparar tus páginas para buscadores con IA (AEO y GEO)
 
@@ -1958,13 +2016,13 @@ Antes de automatizar una empresa, diagnostica qué falla, dibuja el proceso actu
 2. Dibuja paso a paso el proceso actual y el futuro.
 3. Escribe un documento de requisitos con lo que se construye y los resultados esperados, y un plan de implementación por etapas.
 4. Planea la capacitación y un ciclo de revisión periódica para que la automatización no se abandone.
-5. Si usas n8n, prueba un borrador con una solicitud de visita ficticia y otra con un dato obligatorio vacío. Introduce los ejemplos con Edit Fields y fija la salida del nodo para repetir la prueba manual. Comprueba que una solicitud continúa y la otra queda para revisión. Sustituye el CRM y la mensajería por salidas de prueba.
+5. Antes de activar el flujo, pruébalo con una solicitud ficticia completa y otra con un dato obligatorio vacío. Comprueba que la primera continúa y la segunda queda para revisión humana. En Activepieces, cada paso se prueba con Test Step y el flujo no se ejecuta hasta pulsar Publish.
 
 **Por qué ayuda:** Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.
 
-**Antes de usarla:** Los datos fijados sirven para ejecuciones manuales en desarrollo. n8n los ignora al ejecutar el flujo en producción. Antes de activar el flujo, comprueba las conexiones y la autorización para escribir o enviar.
+**Antes de usarla:** Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.
 
-Fuentes: [Reel sobre seis documentos previos a automatizar](https://www.instagram.com/reel/DcUgnzEPm0l/) · [Reel sobre automatizaciones por industria](https://www.instagram.com/reel/Dbb34dLEvl0/) · [Datos de prueba y fijación de salidas en n8n](https://docs.n8n.io/build/work-with-data/pin-and-mock-data)
+Fuentes: [Reel sobre seis documentos previos a automatizar](https://www.instagram.com/reel/DcUgnzEPm0l/) · [Reel sobre automatizaciones por industria](https://www.instagram.com/reel/Dbb34dLEvl0/) · [Activepieces: probar cada paso al construir un flujo](https://www.activepieces.com/docs/flows/passing-data) · [Activepieces: publicar un flujo](https://www.activepieces.com/docs/flows/publishing-flows)
 
 ### Convertir una tarea repetitiva en una automatización reutilizable
 
@@ -2108,6 +2166,7 @@ Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [E
 - [Seguridad de agentes persistentes](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai): Artículo de OpenAI sobre cómo proteger agentes que funcionan de forma continua.
 - [Teachable Machine](https://teachablemachine.withgoogle.com/): Herramienta web de Google para entrenar sin programar un reconocedor sencillo de imágenes, sonidos o posturas con tus propios ejemplos.
 - [ByteByteGo Big Archive · Diseño de sistemas](https://blog.bytebytego.com/p/free-system-design-pdf-158-pages): Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.
+- [LLM Visualization](https://bbycroft.net/llm): Recorrido interactivo en 3D por un modelo tipo GPT, capa por capa, desde el navegador y sin cuenta; el código es abierto (MIT).
 
 ### 🧪 Modelos y proveedores
 

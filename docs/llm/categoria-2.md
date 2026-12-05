@@ -1,6 +1,6 @@
 # Alexandría para agentes · Skills, plugins y métodos para agentes
 
-Categoría 2 completa (34 repos, 2 subcategorías). Generado el 2026-12-04 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 2 completa (34 repos, 2 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -359,27 +359,27 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).
 - **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
-- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Elige una skill de ingeniería e invócala sobre una tarea acotada Éxito: El agente aplica la skill y produce el artefacto que esa tarea pide
+- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
 - **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
 - **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
 
 ### Agent Skills (Addy Osmani) (`agent-skills`)
 
 - **Repo:** https://github.com/addyosmani/agent-skills · MIT · nivel 1 · 61/100 · alternativa en «Metodologías y harness para agentes de código»
-- **Qué es:** Skills de ingeniería de Addy Osmani (MIT) para agentes de código, centradas en procesos de nivel producción. Activas (0.6.16).
+- **Qué es:** Skills de ingeniería de Addy Osmani (MIT) para agentes de código, centradas en procesos de nivel producción. Activas (0.6.19).
 - **Cuándo elegirlo:** Casos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node.js y un agente compatible;  instalar solo las skills necesarias; hardware prerequisites; API de IA: no; Node.js y un agente compatible; instalar solo las skills necesarias.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/addyosmani/agent-skills/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md
 
   ```bash
-  npx skills add addyosmani/agent-skills            # install all 25 skills
-  npx skills add addyosmani/agent-skills --list     # browse before installing
+  npx skills add addyosmani/agent-skills --skill interview-me   # una sola skill
+  npx skills add addyosmani/agent-skills --list                 # ver las 26 antes de instalar
   ```
-- **Primera prueba propuesta (no ejecutada):** Pide una revisión de calidad sobre un cambio pequeño del proyecto Éxito: La revisión aplica los criterios de la skill y señala archivos concretos
+- **Primera prueba propuesta (no ejecutada):** Instala solo la skill interview-me y pídele que te entreviste sobre una función pequeña antes de escribir código Éxito: El agente hace una pregunta cada vez y termina con un resumen de lo que quieres construir
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `plugins` [2/catalogos]
 - **Alternativas:** `ecc`, `gstack`, `superpowers`
-- **Riesgos y avisos:** Alternativa (elige una): superpowers. Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda.
+- **Riesgos y avisos:** Alternativa (elige una): superpowers. Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos….
 
 ### BMAD Method (`bmad-method`)
 

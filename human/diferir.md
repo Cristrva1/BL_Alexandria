@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**103 repos.**
+**104 repos.**
 
 ## ⏳ Diferir
 
@@ -27,6 +27,7 @@ _Pesado: solo si llega a finalista._
 | [magnitude](fichas/magnitude.md) | 🏠 Chats, modelos locales y espacios privados | Motor de inferencia local que adapta su ejecución al hardware y ofrece conexiones para agentes y aplicaciones. |
 | [InferSSD](fichas/inferssd.md) | 🏠 Chats, modelos locales y espacios privados | Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM. |
 | [penpot](fichas/penpot.md) | 🎨 Diseñar y construir interfaces web | Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que quieren soberanía sobre sus archivos. |
+| [NVIDIA Auto Ontology](fichas/auto-ontology.md) | 📊 Dashboards, analítica y mapas | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL. |
 | [WebODM](fichas/webodm.md) | 📊 Dashboards, analítica y mapas | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. |
 | [Pythia](fichas/pythia.md) | 📊 Dashboards, analítica y mapas | Plataforma local que reúne fuentes de actualidad y genera escenarios con motores de inteligencia y predicción. |
 | [ComfyUI](fichas/comfyui.md) | 🖼️ Generar y editar imágenes con IA | Motor local para crear pipelines de generación de imagen y video con IA mediante un grafo de nodos. |

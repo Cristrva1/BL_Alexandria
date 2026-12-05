@@ -699,7 +699,7 @@ pip install notebooklm-mcp-cli
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Evita si:** Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 **Primera prueba propuesta:** Ejecuta el asistente de setup, conecta un cliente y consulta una fuente ficticia en un notebook de prueba
 **Qué comprobar:** Puedes contrastar la respuesta y comprobar el estado de autenticación
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -729,7 +729,7 @@ uv tool install "notebooklm-py[browser]"
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Automatizar consultas documentales; Exportar mapas o resúmenes propios
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Evita si:** Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 **Primera prueba propuesta:** Crea un notebook con una fuente propia breve y pregunta por un dato verificable
 **Qué comprobar:** La consulta y las referencias aparecen en el mismo notebook de Google
 Revisión documental individual; instalación no ejecutada por Alexandría.

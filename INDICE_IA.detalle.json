@@ -7638,7 +7638,7 @@
    "sub": "metodologia",
    "desc": "Colección de Addy Osmani con skills de ingeniería para especificar, planificar, construir, verificar y revisar software con agentes.",
    "why": "Usos propuestos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas.",
-   "how": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+   "how": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
    "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/addyosmani/agent-skills/blob/main/README.md",
    "cases": [
     "Preparar una especificación antes de escribir una funcionalidad",
@@ -7648,7 +7648,7 @@
    "models": "El repositorio aporta instrucciones; el modelo se factura por el acceso del agente",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas",
    "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-   "limits": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+   "limits": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
    "combines_with": [
     "claude-code",
     "codex",
@@ -7674,16 +7674,16 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "El repositorio aporta instrucciones; el modelo se factura por el acceso del agente",
-    "subscription_note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
-    "local_note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+    "subscription_note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
+    "local_note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
     "cost_note": "El repositorio aporta instrucciones; el modelo se factura por el acceso del agente",
     "hardware_note": "Node.js y un agente compatible;  instalar solo las skills necesarias",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "review": "documented",
     "sources": [
-     "https://github.com/addyosmani/agent-skills/blob/main/README.md"
+     "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md"
     ],
-    "source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
+    "source_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
     "antigravity": "host"
    },
    "getting_started": {
@@ -7695,22 +7695,22 @@
      " instalar solo las skills necesarias"
     ],
     "steps": [
-     "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-     "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-     "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-     "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+     "Elige una ruta de instalación: npx skills para copiar skills sueltas, o el plugin de tu agente. Los 10 comandos existen en Claude Code y Gemini CLI; en Codex (CLI v0.122 o superior) las skills se invocan con @, por ejemplo @spec-driven-development, y en Antigravity o Copilot se llaman por su nombre.",
+     "En un proyecto de prueba, instala primero una sola skill, por ejemplo interview-me.",
+     "Pide al agente que te entreviste sobre una función pequeña y responde una pregunta cada vez.",
+     "Cuando el resumen te parezca correcto, pide la especificación y el plan (/spec y /plan en Claude Code, o las skills spec-driven-development y planning-and-task-breakdown en otros agentes) antes de dejar que escriba código."
     ],
-    "command": "npx skills add addyosmani/agent-skills            # install all 25 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
+    "command": "npx skills add addyosmani/agent-skills --skill interview-me   # una sola skill\nnpx skills add addyosmani/agent-skills --list                 # ver las 26 antes de instalar",
     "command_language": "bash",
     "command_status": "documented",
-    "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
+    "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05"
    },
-   "first_step": "Pide una revisión de calidad sobre un cambio pequeño del proyecto",
+   "first_step": "Instala solo la skill interview-me y pídele que te entreviste sobre una función pequeña antes de escribir código",
    "first_try": {
-    "action": "Pide una revisión de calidad sobre un cambio pequeño del proyecto",
-    "success": "La revisión aplica los criterios de la skill y señala archivos concretos",
+    "action": "Instala solo la skill interview-me y pídele que te entreviste sobre una función pequeña antes de escribir código",
+    "success": "El agente hace una pregunta cada vez y termina con un resumen de lo que quieres construir",
     "execution": "proposed_not_executed"
    },
    "practical_examples": [
@@ -7725,16 +7725,16 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
-    "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-    "source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
+    "checked_at": "2026-12-05",
+    "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+    "source_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
     "previous_source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
     "previous_category": [
      2,
      "metodologia"
     ],
     "category_verdict": "confirmed",
-    "note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+    "note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
     "checks": [
      "identity",
      "category",
@@ -7749,9 +7749,9 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skills de ingeniería de Addy Osmani (MIT) para agentes de código, centradas en procesos de nivel producción. Activas (0.6.16).",
-   "que_hace": "25 skills y 9 comandos que cubren el ciclo de desarrollo: `/spec`, `/plan`, `/build`, `/test`, `/constraints`, `/review`, `/webperf`, `/code-simplify` y `/ship`. Incluyen revisión en cinco ejes, entrevista de requisitos y TDD obligatorio.",
-   "como_lo_hace": "Se instalan con `npx skills add addyosmani/agent-skills` (todas o `--skill` por separado), como plugin de Claude Code (`/plugin marketplace add addyosmani/agent-skills`) o a mano en Cursor (`.cursor/skills` y reglas `.mdc`) y Gemini CLI.",
+   "que_es": "Skills de ingeniería de Addy Osmani (MIT) para agentes de código, centradas en procesos de nivel producción. Activas (0.6.19).",
+   "que_hace": "26 skills (25 del ciclo de desarrollo y la meta-skill `using-agent-skills`) y 10 comandos: `/spec`, `/plan`, `/build`, `/test`, `/constraints`, `/review`, `/webperf`, `/a11y`, `/code-simplify` y `/ship`. `/build auto` pide aprobar el plan una sola vez, implementa cada tarea con pruebas y commit propio, y se detiene ante fallos o pasos arriesgados. Incluye `interview-me`, que pregunta de una en una hasta entender lo que quieres, y `constraint-driven-development`, que acuerda un nivel de calidad y lo deja en CONSTRAINTS.md.",
+   "como_lo_hace": "Se instalan con `npx skills add addyosmani/agent-skills` (todas o `--skill` por separado); como plugin de Claude Code (`/plugin marketplace add addyosmani/agent-skills` y `/plugin install agent-skills@addy-agent-skills`), donde `/review` se usa como `/agent-skills:review`; en Codex con `codex plugin marketplace add addyosmani/agent-skills` y `codex plugin add agent-skills@agent-skills`; en Antigravity con `agy plugin install https://github.com/addyosmani/agent-skills.git`, y en Gemini CLI con `gemini skills install` y `--path skills`.",
    "combina_con": [
     {
      "id": "claude-code",
@@ -7760,8 +7760,8 @@
     },
     {
      "id": "codex",
-     "motivo": "Instalable con skills CLI.",
-     "orden_instalacion": "`npx skills add addyosmani/agent-skills`."
+     "motivo": "Plugin documentado para Codex, además de la instalación con skills CLI.",
+     "orden_instalacion": "`codex plugin marketplace add addyosmani/agent-skills` y `codex plugin add agent-skills@agent-skills`."
     },
     {
      "id": "gemini-cli",
@@ -7777,11 +7777,11 @@
    ],
    "descripcion_notas": "Alternativa (elige una): superpowers.",
    "descripcion_fuentes": [
-    "https://github.com/addyosmani/agent-skills/blob/main/README.md"
+    "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md"
    ],
    "descripcion_revision": {
     "batch": "10-skills-plugins-parte-1",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "status": "source_reviewed",
     "installation_tested": false
    },
@@ -7905,10 +7905,10 @@
     "local_note": "El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar",
     "cost_note": "Las skills consumen el agente; no suministran un modelo ni créditos de API",
     "hardware_note": "Claude Code o Codex;  carpeta de prueba para la primera skill",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "review": "documented",
     "sources": [
-     "https://github.com/mattpocock/skills/blob/main/README.md"
+     "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md"
     ],
     "source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
     "antigravity": "not_documented"
@@ -7922,24 +7922,24 @@
      " carpeta de prueba para la primera skill"
     ],
     "steps": [
-     "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-     "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-     "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-     "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+     "Instala el plugin en tu agente o copia las skills con npx skills; usa un solo método por agente.",
+     "En un repositorio de prueba, ejecuta /setup-matt-pocock-skills una vez para elegir gestor de incidencias, etiquetas y documentación de dominio.",
+     "Describe una función pequeña y ejecuta /grill-with-docs; responde sus preguntas hasta cerrar el plan.",
+     "Convierte el plan con /to-spec y /to-tickets, y revisa los tickets antes de pedir /implement."
     ],
     "command": "claude plugin install mattpocock-skills@claude-plugins-official",
     "command_language": "bash",
     "command_status": "documented",
-    "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+    "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05"
    },
-   "first_step": "Elige una skill de ingeniería e invócala sobre una tarea acotada",
+   "first_step": "Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña",
    "role": "skill",
    "one": "Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño, implementación y revisión, con plugins para Claude Code y Codex.",
    "first_try": {
-    "action": "Elige una skill de ingeniería e invócala sobre una tarea acotada",
-    "success": "El agente aplica la skill y produce el artefacto que esa tarea pide",
+    "action": "Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña",
+    "success": "El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR",
     "execution": "proposed_not_executed"
    },
    "practical_examples": [
@@ -7954,8 +7954,8 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
-    "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+    "checked_at": "2026-12-05",
+    "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
     "source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
     "previous_source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
     "previous_category": [
@@ -7980,7 +7980,7 @@
    "source_archived": false,
    "que_es": "Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).",
    "que_hace": "Incluye skills para preguntar qué flujo conviene (`ask-matt`), sesiones de interrogatorio que generan documentación, triaje de incidencias, mejora de arquitectura, convertir conversaciones en especificaciones y tickets, implementar especificaciones, planificar trabajos grandes, retrospectivas y prototipos desechables. El autor las presenta como alternativa a procesos más rígidos como GSD, BMAD o Spec-Kit.",
-   "como_lo_hace": "Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. Recomienda elegir un solo método por agente e incluir `setup-matt-pocock-skills`.",
+   "como_lo_hace": "Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. El flujo de ingeniería empieza con `/setup-matt-pocock-skills`, una vez por repositorio, para fijar el gestor de incidencias, las etiquetas y la documentación de dominio. Sigue con `/grill-with-docs`, que interroga el plan y actualiza GLOSSARY.md y los ADR; `/to-spec`, que publica la especificación en el gestor; `/to-tickets`, que la divide en tickets con sus bloqueos, y `/implement`, que aplica `/tdd` y cierra con `/code-review` antes del commit.",
    "combina_con": [
     {
      "id": "claude-code",
@@ -8006,11 +8006,11 @@
    ],
    "descripcion_notas": "Se quitó awesome-agent-skills: es un catálogo, no una integración.",
    "descripcion_fuentes": [
-    "https://github.com/mattpocock/skills/blob/main/README.md"
+    "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md"
    ],
    "descripcion_revision": {
     "batch": "10-skills-plugins-parte-1",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-05",
     "status": "source_reviewed",
     "installation_tested": false
    },
@@ -25636,7 +25636,7 @@
     "posicion": 2,
     "total": 3,
     "papel": "alternativa",
-    "cuando": "Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
+    "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
     "ranking": [
      {
       "id": "crawl4ai",
@@ -25650,7 +25650,7 @@
       "posicion": 2,
       "puntuacion": 70.8,
       "papel": "alternativa",
-      "cuando": "Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript."
+      "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl."
      },
      {
       "id": "jina-reader",
@@ -26062,7 +26062,7 @@
       "posicion": 2,
       "puntuacion": 70.8,
       "papel": "alternativa",
-      "cuando": "Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript."
+      "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl."
      },
      {
       "id": "jina-reader",
@@ -26694,7 +26694,7 @@
       "posicion": 2,
       "puntuacion": 70.8,
       "papel": "alternativa",
-      "cuando": "Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript."
+      "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl."
      },
      {
       "id": "jina-reader",
@@ -48780,10 +48780,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.4,
+    "puntuacion": 55.3,
     "ejes": {
-     "adopcion": 14.1,
-     "mantenimiento": 10.4,
+     "adopcion": 14.0,
+     "mantenimiento": 10.3,
      "madurez": 8.5,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -53346,8 +53346,8 @@
    "stack": "Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba",
    "models": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Automatizar consultas documentales; Exportar mapas o resúmenes propios",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-   "limits": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
+   "avoid_if": "Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.",
+   "limits": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
    "combines_with": [
     "claude-code",
     "codex",
@@ -53371,7 +53371,7 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
-    "subscription_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
+    "subscription_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
     "local_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
     "cost_note": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
     "hardware_note": "Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba",
@@ -53379,7 +53379,9 @@
     "review": "documented",
     "sources": [
      "https://github.com/teng-lin/notebooklm-py/blob/main/README.md",
-     "https://antigravity.google/docs/ide-mcp"
+     "https://antigravity.google/docs/ide-mcp",
+     "https://developers.google.com/notebook/docs",
+     "https://developers.google.com/notebook/docs/mcp"
     ],
     "source_blob_sha": "9517d87a7467a95613b598c187392ea1bf34f827",
     "antigravity": "connector"
@@ -53469,9 +53471,12 @@
      "orden_instalacion": "Configura la bóveda primero; ejecuta la CLI desde su carpeta raíz."
     }
    ],
-   "descripcion_notas": "Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno.",
+   "descripcion_notas": "Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno. Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).",
    "descripcion_fuentes": [
-    "https://github.com/teng-lin/notebooklm-py/blob/main/README.md"
+    "https://github.com/teng-lin/notebooklm-py/blob/main/README.md",
+    "https://developers.google.com/notebook/docs",
+    "https://developers.google.com/notebook/docs/mcp",
+    "https://developers.google.com/notebook/docs/rate-limits"
    ],
    "descripcion_revision": {
     "batch": "04-llm-local-parte-2",
@@ -53549,8 +53554,8 @@
    "stack": "Python; cuenta Google; cliente MCP; sesión del navegador",
    "models": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-   "limits": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
+   "avoid_if": "Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.",
+   "limits": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
    "combines_with": [
     "claude-code",
     "codex",
@@ -53574,14 +53579,16 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
-    "subscription_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
+    "subscription_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
     "local_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
     "cost_note": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
     "hardware_note": "Python; cuenta Google; cliente MCP; sesión del navegador",
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md"
+     "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md",
+     "https://developers.google.com/notebook/docs",
+     "https://developers.google.com/notebook/docs/mcp"
     ],
     "source_blob_sha": "135773a47139ec4886db3e01e82aeb6c54e707eb",
     "antigravity": "connector"
@@ -53671,9 +53678,12 @@
      "orden_instalacion": "Igual que arriba."
     }
    ],
-   "descripcion_notas": "Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración).",
+   "descripcion_notas": "Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración). Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).",
    "descripcion_fuentes": [
-    "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md"
+    "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md",
+    "https://developers.google.com/notebook/docs",
+    "https://developers.google.com/notebook/docs/mcp",
+    "https://developers.google.com/notebook/docs/rate-limits"
    ],
    "descripcion_revision": {
     "batch": "04-llm-local-parte-2",
@@ -61253,10 +61263,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 74.4,
+    "puntuacion": 74.2,
     "ejes": {
-     "adopcion": 14.4,
-     "mantenimiento": 16.5,
+     "adopcion": 14.3,
+     "mantenimiento": 16.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -61289,21 +61299,21 @@
      {
       "id": "umami",
       "posicion": 1,
-      "puntuacion": 74.4,
+      "puntuacion": 74.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
      },
      {
       "id": "plausible",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 59.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
      },
      {
       "id": "matomo",
       "posicion": 3,
-      "puntuacion": 57.9,
+      "puntuacion": 57.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
      }
@@ -61490,9 +61500,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 71.5,
+    "puntuacion": 71.3,
     "ejes": {
-     "adopcion": 15.9,
+     "adopcion": 15.7,
      "mantenimiento": 19.3,
      "madurez": 10.0,
      "licencia": 10.0,
@@ -61678,7 +61688,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.9,
+    "puntuacion": 59.8,
     "ejes": {
      "adopcion": 13.8,
      "mantenimiento": 9.7,
@@ -61717,21 +61727,21 @@
      {
       "id": "umami",
       "posicion": 1,
-      "puntuacion": 74.4,
+      "puntuacion": 74.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
      },
      {
       "id": "plausible",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 59.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
      },
      {
       "id": "matomo",
       "posicion": 3,
-      "puntuacion": 57.9,
+      "puntuacion": 57.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
      }
@@ -61897,9 +61907,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.9,
+    "puntuacion": 57.8,
     "ejes": {
-     "adopcion": 7.4,
+     "adopcion": 7.3,
      "mantenimiento": 14.5,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -61941,21 +61951,21 @@
      {
       "id": "umami",
       "posicion": 1,
-      "puntuacion": 74.4,
+      "puntuacion": 74.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
      },
      {
       "id": "plausible",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 59.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
      },
      {
       "id": "matomo",
       "posicion": 3,
-      "puntuacion": 57.9,
+      "puntuacion": 57.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
      }
@@ -62142,9 +62152,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 82.5,
+    "puntuacion": 82.4,
     "ejes": {
-     "adopcion": 20.0,
+     "adopcion": 19.9,
      "mantenimiento": 16.8,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -62185,7 +62195,7 @@
      {
       "id": "superset",
       "posicion": 1,
-      "puntuacion": 82.5,
+      "puntuacion": 82.4,
       "papel": "recomendado",
       "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
      },
@@ -62199,7 +62209,7 @@
      {
       "id": "redash",
       "posicion": 3,
-      "puntuacion": 58.0,
+      "puntuacion": 57.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
      }
@@ -62229,7 +62239,9 @@
     "langchain",
     "superset"
    ],
-   "alternatives": [],
+   "alternatives": [
+    "auto-ontology"
+   ],
    "repo": "https://github.com/Canner/WrenAI",
    "homepage": "https://www.getwren.ai/en/open-core",
    "license": "Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0)",
@@ -62370,10 +62382,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.4,
+    "puntuacion": 56.2,
     "ejes": {
-     "adopcion": 14.5,
-     "mantenimiento": 9.8,
+     "adopcion": 12.8,
+     "mantenimiento": 10.4,
      "madurez": 7.6,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -62559,8 +62571,8 @@
    "calidad": {
     "puntuacion": 80.1,
     "ejes": {
-     "adopcion": 17.7,
-     "mantenimiento": 20.7,
+     "adopcion": 17.0,
+     "mantenimiento": 21.4,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -62751,7 +62763,7 @@
    "calidad": {
     "puntuacion": 67.0,
     "ejes": {
-     "adopcion": 13.2,
+     "adopcion": 13.1,
      "mantenimiento": 19.3,
      "madurez": 10.0,
      "licencia": 10.0,
@@ -62798,7 +62810,7 @@
      {
       "id": "superset",
       "posicion": 1,
-      "puntuacion": 82.5,
+      "puntuacion": 82.4,
       "papel": "recomendado",
       "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
      },
@@ -62812,7 +62824,7 @@
      {
       "id": "redash",
       "posicion": 3,
-      "puntuacion": 58.0,
+      "puntuacion": 57.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
      }
@@ -62977,9 +62989,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.0,
+    "puntuacion": 57.9,
     "ejes": {
-     "adopcion": 8.4,
+     "adopcion": 8.3,
      "mantenimiento": 5.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -63022,7 +63034,7 @@
      {
       "id": "superset",
       "posicion": 1,
-      "puntuacion": 82.5,
+      "puntuacion": 82.4,
       "papel": "recomendado",
       "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
      },
@@ -63036,7 +63048,7 @@
      {
       "id": "redash",
       "posicion": 3,
-      "puntuacion": 58.0,
+      "puntuacion": 57.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
      }
@@ -63217,9 +63229,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.5,
+    "puntuacion": 69.4,
     "ejes": {
-     "adopcion": 12.9,
+     "adopcion": 12.8,
      "mantenimiento": 16.0,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -63259,21 +63271,21 @@
      {
       "id": "d3",
       "posicion": 2,
-      "puntuacion": 70.2,
+      "puntuacion": 70.0,
       "papel": "alternativa",
       "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
      },
      {
       "id": "recharts",
       "posicion": 3,
-      "puntuacion": 69.5,
+      "puntuacion": 69.4,
       "papel": "alternativa",
       "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
      },
      {
       "id": "chart-js",
       "posicion": 4,
-      "puntuacion": 64.7,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
      }
@@ -63437,10 +63449,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 70.2,
+    "puntuacion": 70.0,
     "ejes": {
-     "adopcion": 21.5,
-     "mantenimiento": 11.2,
+     "adopcion": 21.3,
+     "mantenimiento": 11.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -63487,21 +63499,21 @@
      {
       "id": "d3",
       "posicion": 2,
-      "puntuacion": 70.2,
+      "puntuacion": 70.0,
       "papel": "alternativa",
       "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
      },
      {
       "id": "recharts",
       "posicion": 3,
-      "puntuacion": 69.5,
+      "puntuacion": 69.4,
       "papel": "alternativa",
       "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
      },
      {
       "id": "chart-js",
       "posicion": 4,
-      "puntuacion": 64.7,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
      }
@@ -63666,9 +63678,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.7,
+    "puntuacion": 64.6,
     "ejes": {
-     "adopcion": 14.9,
+     "adopcion": 14.8,
      "mantenimiento": 8.9,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -63716,21 +63728,21 @@
      {
       "id": "d3",
       "posicion": 2,
-      "puntuacion": 70.2,
+      "puntuacion": 70.0,
       "papel": "alternativa",
       "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
      },
      {
       "id": "recharts",
       "posicion": 3,
-      "puntuacion": 69.5,
+      "puntuacion": 69.4,
       "papel": "alternativa",
       "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
      },
      {
       "id": "chart-js",
       "posicion": 4,
-      "puntuacion": 64.7,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
      }
@@ -63920,7 +63932,7 @@
    "calidad": {
     "puntuacion": 70.9,
     "ejes": {
-     "adopcion": 14.5,
+     "adopcion": 14.4,
      "mantenimiento": 13.4,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -63968,21 +63980,21 @@
      {
       "id": "d3",
       "posicion": 2,
-      "puntuacion": 70.2,
+      "puntuacion": 70.0,
       "papel": "alternativa",
       "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
      },
      {
       "id": "recharts",
       "posicion": 3,
-      "puntuacion": 69.5,
+      "puntuacion": 69.4,
       "papel": "alternativa",
       "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
      },
      {
       "id": "chart-js",
       "posicion": 4,
-      "puntuacion": 64.7,
+      "puntuacion": 64.6,
       "papel": "alternativa",
       "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
      }
@@ -64144,9 +64156,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 56.7,
+    "puntuacion": 56.4,
     "ejes": {
-     "adopcion": 11.2,
+     "adopcion": 11.0,
      "mantenimiento": 11.4,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -65185,9 +65197,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 56.7,
+    "puntuacion": 56.6,
     "ejes": {
-     "adopcion": 7.2,
+     "adopcion": 7.1,
      "mantenimiento": 12.5,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -72207,10 +72219,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.9,
+    "puntuacion": 70.3,
     "ejes": {
-     "adopcion": 14.1,
-     "mantenimiento": 21.2,
+     "adopcion": 14.8,
+     "mantenimiento": 20.9,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -72645,7 +72657,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.7,
+    "puntuacion": 62.6,
     "ejes": {
      "adopcion": 22.1,
      "mantenimiento": 6.2,
@@ -72698,21 +72710,21 @@
      {
       "id": "opencut",
       "posicion": 1,
-      "puntuacion": 62.7,
+      "puntuacion": 62.6,
       "papel": "recomendado",
       "cuando": "Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe."
      },
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 60.0,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.4,
+      "puntuacion": 59.3,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -72897,10 +72909,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.2,
+    "puntuacion": 68.8,
     "ejes": {
-     "adopcion": 17.8,
-     "mantenimiento": 16.3,
+     "adopcion": 18.2,
+     "mantenimiento": 15.5,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -73104,10 +73116,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.9,
+    "puntuacion": 63.1,
     "ejes": {
-     "adopcion": 15.2,
-     "mantenimiento": 13.9,
+     "adopcion": 15.8,
+     "mantenimiento": 13.4,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -73296,10 +73308,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.9,
+    "puntuacion": 64.8,
     "ejes": {
-     "adopcion": 18.5,
-     "mantenimiento": 9.8,
+     "adopcion": 18.9,
+     "mantenimiento": 9.4,
      "madurez": 9.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -73481,10 +73493,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.7,
+    "puntuacion": 58.6,
     "ejes": {
      "adopcion": 7.5,
-     "mantenimiento": 18.5,
+     "mantenimiento": 18.3,
      "madurez": 5.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -75458,10 +75470,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 73.9,
+    "puntuacion": 73.8,
     "ejes": {
      "adopcion": 20.8,
-     "mantenimiento": 19.1,
+     "mantenimiento": 18.9,
      "madurez": 6.6,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -75495,7 +75507,7 @@
      {
       "id": "moneyprinterturbo",
       "posicion": 1,
-      "puntuacion": 73.9,
+      "puntuacion": 73.8,
       "papel": "recomendado",
       "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso."
      },
@@ -75681,10 +75693,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 67.2,
+    "puntuacion": 67.3,
     "ejes": {
-     "adopcion": 20.1,
-     "mantenimiento": 8.4,
+     "adopcion": 20.2,
+     "mantenimiento": 8.3,
      "madurez": 6.2,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -75718,21 +75730,21 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.2,
+      "puntuacion": 67.3,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
      {
       "id": "hunyuanvideo",
       "posicion": 2,
-      "puntuacion": 56.7,
+      "puntuacion": 56.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia."
      },
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.5,
+      "puntuacion": 41.6,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -75898,10 +75910,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 56.7,
+    "puntuacion": 56.9,
     "ejes": {
-     "adopcion": 13.4,
-     "mantenimiento": 10.7,
+     "adopcion": 13.7,
+     "mantenimiento": 10.6,
      "madurez": 7.1,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -75961,21 +75973,21 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.2,
+      "puntuacion": 67.3,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
      {
       "id": "hunyuanvideo",
       "posicion": 2,
-      "puntuacion": 56.7,
+      "puntuacion": 56.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia."
      },
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.5,
+      "puntuacion": 41.6,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -76161,8 +76173,8 @@
    "calidad": {
     "puntuacion": 52.8,
     "ejes": {
-     "adopcion": 14.9,
-     "mantenimiento": 15.1,
+     "adopcion": 15.1,
+     "mantenimiento": 14.9,
      "madurez": 3.3,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -82664,10 +82676,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.2,
+    "puntuacion": 48.4,
     "ejes": {
-     "adopcion": 6.2,
-     "mantenimiento": 6.9,
+     "adopcion": 6.4,
+     "mantenimiento": 6.8,
      "madurez": 7.7,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -83279,8 +83291,8 @@
    "calidad": {
     "puntuacion": 46.7,
     "ejes": {
-     "adopcion": 8.2,
-     "mantenimiento": 8.2,
+     "adopcion": 8.4,
+     "mantenimiento": 8.1,
      "madurez": 7.8,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -83319,7 +83331,7 @@
      {
       "id": "moneyprinterturbo",
       "posicion": 1,
-      "puntuacion": 73.9,
+      "puntuacion": 73.8,
       "papel": "recomendado",
       "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso."
      },
@@ -85942,7 +85954,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 33.0,
+    "puntuacion": 32.9,
     "ejes": {
      "adopcion": 3.3,
      "mantenimiento": 2.7,
@@ -86609,9 +86621,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 47.7,
+    "puntuacion": 47.5,
     "ejes": {
-     "adopcion": 13.1,
+     "adopcion": 12.9,
      "mantenimiento": 3.1,
      "madurez": 2.0,
      "licencia": 15.0,
@@ -88899,9 +88911,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.2,
+    "puntuacion": 52.9,
     "ejes": {
-     "adopcion": 12.6,
+     "adopcion": 12.3,
      "mantenimiento": 8.4,
      "madurez": 6.7,
      "licencia": 15.0,
@@ -88936,14 +88948,14 @@
      {
       "id": "gods-eye-view",
       "posicion": 1,
-      "puntuacion": 68.6,
+      "puntuacion": 68.7,
       "papel": "recomendado",
       "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador."
      },
      {
       "id": "osiris",
       "posicion": 2,
-      "puntuacion": 53.2,
+      "puntuacion": 52.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales."
      }
@@ -95447,10 +95459,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 47.3,
+    "puntuacion": 46.7,
     "ejes": {
-     "adopcion": 3.8,
-     "mantenimiento": 9.0,
+     "adopcion": 3.5,
+     "mantenimiento": 8.7,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -99368,7 +99380,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 68.6,
+    "puntuacion": 68.7,
     "ejes": {
      "adopcion": 21.0,
      "mantenimiento": 15.6,
@@ -99413,14 +99425,14 @@
      {
       "id": "gods-eye-view",
       "posicion": 1,
-      "puntuacion": 68.6,
+      "puntuacion": 68.7,
       "papel": "recomendado",
       "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador."
      },
      {
       "id": "osiris",
       "posicion": 2,
-      "puntuacion": 53.2,
+      "puntuacion": 52.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales."
      }
@@ -110124,10 +110136,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.0,
+    "puntuacion": 62.2,
     "ejes": {
-     "adopcion": 20.6,
-     "mantenimiento": 13.6,
+     "adopcion": 20.9,
+     "mantenimiento": 13.4,
      "madurez": 4.3,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -119514,7 +119526,7 @@
      {
       "id": "webodm",
       "posicion": 1,
-      "puntuacion": 60.3,
+      "puntuacion": 60.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap."
      },
@@ -126205,7 +126217,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 60.3,
+    "puntuacion": 60.2,
     "ejes": {
      "adopcion": 4.2,
      "mantenimiento": 15.6,
@@ -126250,7 +126262,7 @@
      {
       "id": "webodm",
       "posicion": 1,
-      "puntuacion": 60.3,
+      "puntuacion": 60.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap."
      },
@@ -130722,10 +130734,10 @@
     "installation_tested": false
    },
    "calidad": {
-    "puntuacion": 41.5,
+    "puntuacion": 41.6,
     "ejes": {
-     "adopcion": 7.4,
-     "mantenimiento": 7.8,
+     "adopcion": 7.6,
+     "mantenimiento": 7.7,
      "madurez": 5.8,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -130768,21 +130780,21 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.2,
+      "puntuacion": 67.3,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
      {
       "id": "hunyuanvideo",
       "posicion": 2,
-      "puntuacion": 56.7,
+      "puntuacion": 56.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia."
      },
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.5,
+      "puntuacion": 41.6,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -140714,9 +140726,9 @@
     "latest_release": "v1.9.4 (2023-05-18)"
    },
    "calidad": {
-    "puntuacion": 70.8,
+    "puntuacion": 70.6,
     "ejes": {
-     "adopcion": 18.0,
+     "adopcion": 17.9,
      "mantenimiento": 12.2,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -140759,14 +140771,14 @@
      {
       "id": "leaflet",
       "posicion": 1,
-      "puntuacion": 70.8,
+      "puntuacion": 70.6,
       "papel": "recomendado",
       "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins."
      },
      {
       "id": "maplibre",
       "posicion": 2,
-      "puntuacion": 67.5,
+      "puntuacion": 67.4,
       "papel": "alternativa",
       "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia."
      }
@@ -140932,9 +140944,9 @@
     "latest_release": "v0.16.2 (2026-09-08)"
    },
    "calidad": {
-    "puntuacion": 67.1,
+    "puntuacion": 66.9,
     "ejes": {
-     "adopcion": 19.0,
+     "adopcion": 18.8,
      "mantenimiento": 9.4,
      "madurez": 8.0,
      "licencia": 15.0,
@@ -140966,14 +140978,14 @@
      {
       "id": "sherlock",
       "posicion": 1,
-      "puntuacion": 67.1,
+      "puntuacion": 66.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas."
      },
      {
       "id": "maigret",
       "posicion": 2,
-      "puntuacion": 63.3,
+      "puntuacion": 63.2,
       "papel": "alternativa",
       "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles."
      }
@@ -141140,10 +141152,10 @@
     "latest_release": "v0.6.6 (2026-09-18)"
    },
    "calidad": {
-    "puntuacion": 63.3,
+    "puntuacion": 63.2,
     "ejes": {
-     "adopcion": 10.7,
-     "mantenimiento": 14.1,
+     "adopcion": 10.6,
+     "mantenimiento": 14.0,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -141174,14 +141186,14 @@
      {
       "id": "sherlock",
       "posicion": 1,
-      "puntuacion": 67.1,
+      "puntuacion": 66.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas."
      },
      {
       "id": "maigret",
       "posicion": 2,
-      "puntuacion": 63.3,
+      "puntuacion": 63.2,
       "papel": "alternativa",
       "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles."
      }
@@ -141549,10 +141561,10 @@
     "latest_release": "1.11.2 (2026-06-07)"
    },
    "calidad": {
-    "puntuacion": 60.1,
+    "puntuacion": 60.2,
     "ejes": {
-     "adopcion": 9.8,
-     "mantenimiento": 15.6,
+     "adopcion": 10.7,
+     "mantenimiento": 14.8,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -141745,8 +141757,8 @@
    "calidad": {
     "puntuacion": 68.5,
     "ejes": {
-     "adopcion": 17.6,
-     "mantenimiento": 11.2,
+     "adopcion": 17.8,
+     "mantenimiento": 11.0,
      "madurez": 7.2,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -142617,10 +142629,10 @@
     "latest_release": "@evidence-dev/evidence@40.1.8 (2026-02-06)"
    },
    "calidad": {
-    "puntuacion": 57.8,
+    "puntuacion": 57.4,
     "ejes": {
-     "adopcion": 5.5,
-     "mantenimiento": 11.9,
+     "adopcion": 4.8,
+     "mantenimiento": 12.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -142817,10 +142829,10 @@
     "latest_release": "final-3_44_15 (2026-09-25)"
    },
    "calidad": {
-    "puntuacion": 64.2,
+    "puntuacion": 64.3,
     "ejes": {
-     "adopcion": 7.7,
-     "mantenimiento": 17.0,
+     "adopcion": 7.6,
+     "mantenimiento": 17.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -143024,9 +143036,9 @@
     "latest_release": "v9.3.12 (2026-10-30)"
    },
    "calidad": {
-    "puntuacion": 68.7,
+    "puntuacion": 68.5,
     "ejes": {
-     "adopcion": 13.7,
+     "adopcion": 13.6,
      "mantenimiento": 14.1,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -143209,10 +143221,10 @@
     "latest_release": "v6.18.0 (2026-11-11)"
    },
    "calidad": {
-    "puntuacion": 67.5,
+    "puntuacion": 67.4,
     "ejes": {
-     "adopcion": 8.3,
-     "mantenimiento": 18.0,
+     "adopcion": 8.1,
+     "mantenimiento": 17.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -143251,14 +143263,14 @@
      {
       "id": "leaflet",
       "posicion": 1,
-      "puntuacion": 70.8,
+      "puntuacion": 70.6,
       "papel": "recomendado",
       "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins."
      },
      {
       "id": "maplibre",
       "posicion": 2,
-      "puntuacion": 67.5,
+      "puntuacion": 67.4,
       "papel": "alternativa",
       "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia."
      }
@@ -143430,9 +143442,9 @@
     "latest_release": "v3.3.0-alpha.21 (2026-11-13)"
    },
    "calidad": {
-    "puntuacion": 68.8,
+    "puntuacion": 68.7,
     "ejes": {
-     "adopcion": 12.4,
+     "adopcion": 12.3,
      "mantenimiento": 15.3,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -143627,10 +143639,10 @@
     "latest_release": "4.11.1 (2026-06-03)"
    },
    "calidad": {
-    "puntuacion": 65.9,
+    "puntuacion": 65.7,
     "ejes": {
-     "adopcion": 9.1,
-     "mantenimiento": 17.8,
+     "adopcion": 9.0,
+     "mantenimiento": 17.7,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -144058,7 +144070,8 @@
    "combines_with": [
     "ffmpeg",
     "whisper-cpp",
-    "obs-studio"
+    "obs-studio",
+    "auto-editor"
    ],
    "alternatives": [
     "kdenlive",
@@ -144178,6 +144191,12 @@
      "id": "obs-studio",
      "motivo": "Las grabaciones de OBS Studio se editan en Shotcut antes de publicarlas (combinación por arquitectura).",
      "orden_instalacion": "Graba con OBS; después importa los archivos en Shotcut."
+    },
+    {
+     "id": "auto-editor",
+     "motivo": "Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export shotcut`».",
+     "orden_instalacion": "Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Shotcut.",
+     "reciproca_de": "auto-editor"
     }
    ],
    "descripcion_notas": "Alternativas (elige una): kdenlive, opencut.",
@@ -144202,10 +144221,10 @@
     "latest_release": "v26.9.27 (2026-09-28)"
    },
    "calidad": {
-    "puntuacion": 59.9,
+    "puntuacion": 60.0,
     "ejes": {
-     "adopcion": 10.0,
-     "mantenimiento": 15.4,
+     "adopcion": 10.4,
+     "mantenimiento": 15.1,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -144245,21 +144264,21 @@
      {
       "id": "opencut",
       "posicion": 1,
-      "puntuacion": 62.7,
+      "puntuacion": 62.6,
       "papel": "recomendado",
       "cuando": "Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe."
      },
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 60.0,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.4,
+      "puntuacion": 59.3,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -144284,7 +144303,8 @@
    "combines_with": [
     "ffmpeg",
     "whisper",
-    "obs-studio"
+    "obs-studio",
+    "auto-editor"
    ],
    "alternatives": [
     "shotcut",
@@ -144404,6 +144424,12 @@
      "id": "obs-studio",
      "motivo": "Las grabaciones de OBS Studio se montan en Kdenlive (combinación por arquitectura).",
      "orden_instalacion": "Graba con OBS; después importa los clips en Kdenlive."
+    },
+    {
+     "id": "auto-editor",
+     "motivo": "Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export kdenlive` para revisar los cortes».",
+     "orden_instalacion": "Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Kdenlive.",
+     "reciproca_de": "auto-editor"
     }
    ],
    "descripcion_notas": "Alternativas (elige una): shotcut, opencut. Reporta incidencias y contribuye en invent.kde.org, no en el espejo de GitHub.",
@@ -144438,10 +144464,10 @@
     "checked_at": "2026-11-16"
    },
    "calidad": {
-    "puntuacion": 59.4,
+    "puntuacion": 59.3,
     "ejes": {
-     "adopcion": 4.4,
-     "mantenimiento": 18.8,
+     "adopcion": 4.3,
+     "mantenimiento": 18.7,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -144481,21 +144507,21 @@
      {
       "id": "opencut",
       "posicion": 1,
-      "puntuacion": 62.7,
+      "puntuacion": 62.6,
       "papel": "recomendado",
       "cuando": "Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe."
      },
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 59.9,
+      "puntuacion": 60.0,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.4,
+      "puntuacion": 59.3,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -170137,7 +170163,7 @@
    "calidad": {
     "puntuacion": 59.7,
     "ejes": {
-     "adopcion": 5.0,
+     "adopcion": 5.1,
      "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -201523,10 +201549,10 @@
     "checked_at": "2026-11-24"
    },
    "calidad": {
-    "puntuacion": 50.3,
+    "puntuacion": 50.4,
     "ejes": {
-     "adopcion": 5.7,
-     "mantenimiento": 6.9,
+     "adopcion": 6.0,
+     "mantenimiento": 6.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -202066,10 +202092,10 @@
     "latest_release": "0.17.5 (2026-06-24)"
    },
    "calidad": {
-    "puntuacion": 47.0,
+    "puntuacion": 46.6,
     "ejes": {
-     "adopcion": 3.1,
-     "mantenimiento": 10.9,
+     "adopcion": 2.8,
+     "mantenimiento": 10.8,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -202702,8 +202728,8 @@
    "calidad": {
     "puntuacion": 67.7,
     "ejes": {
-     "adopcion": 18.3,
-     "mantenimiento": 16.9,
+     "adopcion": 18.7,
+     "mantenimiento": 16.5,
      "madurez": 10.0,
      "licencia": 10.0,
      "respaldo": 8.0,
@@ -204120,6 +204146,405 @@
     "nombre": "Básico",
     "motivos": [
      "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
+   }
+  },
+  "auto-ontology": {
+   "name": "NVIDIA Auto Ontology",
+   "cat": 10,
+   "sub": "bi",
+   "desc": "Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.",
+   "how": "Lee esquemas, metadatos e historial de consultas, propone términos de negocio que una persona revisa y responde cada pregunta con la consulta SQL y las filas que la respaldan.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+   "cases": [
+    "Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL",
+    "Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla"
+   ],
+   "stack": "Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL; Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla",
+   "avoid_if": "Solo necesitas un panel de gráficos o no puedes mantener una pila Docker con varios servicios y puertos expuestos.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Mantén los puertos 3001 y 3002 en una red privada: el servicio de ingesta no tiene autenticación propia y el backend confía en la identidad que le reenvía la web. La versión 1.3.0 solo tiene una ejecución de publicación, que falló; la revisión usa el commit d1bc33e, cuya CI con pruebas pasó.",
+   "combines_with": [
+    "claude-code",
+    "codex",
+    "mcp-inspector",
+    "vllm",
+    "litellm"
+   ],
+   "alternatives": [
+    "wrenai"
+   ],
+   "repo": "https://github.com/NVIDIA/auto-ontology",
+   "homepage": null,
+   "license": "Apache-2.0",
+   "lang": "Python",
+   "updated": "2026-12-05",
+   "doc": "human/fichas/auto-ontology.md",
+   "access": {
+    "api": "depends",
+    "local_model": "supported",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "cost": "choice",
+    "hardware": "prerequisites",
+    "scope": "Revisión documental del README y del estado de CI del commit d1bc33e. Alexandría no instaló la pila ni conectó clientes MCP.",
+    "api_note": "Necesita cuatro modelos (razonamiento, rápido, embeddings y reordenación). Por defecto usa la clave de build.nvidia.com; también acepta NIM autoalojado o cualquier endpoint compatible con OpenAI que admita salida estructurada.",
+    "subscription_note": "El servidor MCP de solo lectura usa HTTP; su documentación muestra Cursor y Claude Desktop, y otros clientes MCP como Claude Code o Codex pueden conectarse del mismo modo. Cada llamada se ejecuta con los permisos del usuario que inició sesión en Auto Ontology; el modelo del agente y los modelos de la ontología se pagan por separado.",
+    "local_note": "Puedes apuntar cada rol a modelos propios con <ROLE>_ENDPOINT, <ROLE>_API_KEY y <ROLE>_MODEL. Usa el mismo modelo de embeddings para la ingesta y las consultas.",
+    "cost_note": "El código es Apache-2.0. build.nvidia.com anuncia inferencia gratuita con sus modelos, sujeta a límites de uso; revisa sus condiciones. Los endpoints propios consumen tu hardware o tu proveedor.",
+    "hardware_note": "Docker con Compose v2, uv y una base de datos de prueba. Con modelos remotos funciona sin GPU local.",
+    "checked_at": "2026-12-05",
+    "review": "documented",
+    "sources": [
+     "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+     "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md",
+     "https://github.com/NVIDIA/auto-ontology/actions/runs/47274669889",
+     "https://build.nvidia.com"
+    ],
+    "mode": "software",
+    "source_blob_sha": "dab30a8564e8eea1205c651467329b12615e368d"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "setup",
+    "prerequisites": [
+     "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+    ],
+    "steps": [
+     "En una máquina de confianza con Docker Compose v2 y uv, clona el repositorio y copia .env.example como .env.",
+     "Escribe la clave de modelos y sustituye cada contraseña de ejemplo: Compose publica todos los servicios en el equipo.",
+     "Arranca solo Postgres con docker compose up -d --wait postgres, carga la base de ejemplo con el script de auto-ontology-eval y arranca el resto con docker compose up -d --build.",
+     "Entra con la cuenta de administrador, activa la compilación semántica en Settings y espera a que termine antes de preguntar en Chat."
+    ],
+    "command": "docker compose up -d --build",
+    "command_status": "documented",
+    "entry_url": "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md#quickstart",
+    "source": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+    "checked_at": "2026-12-05",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "En una máquina de confianza con Docker Compose v2 y uv, clona el repositorio y copia .env.example como .env.",
+   "sources": {
+    "readme_blob_sha": "dab30a8564e8eea1205c651467329b12615e368d",
+    "root_tree_sha": "d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755",
+    "readme_url": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+    "github_checked": "2026-12-05",
+    "collection": "altas-drive-2026-12-05"
+   },
+   "why": "Usos propuestos: Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL; Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla.",
+   "models": "Necesita cuatro modelos (razonamiento, rápido, embeddings y reordenación). Por defecto usa la clave de build.nvidia.com; también acepta NIM autoalojado o cualquier endpoint compatible con OpenAI que admita salida estructurada.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Con la base de ejemplo Wide World Importers cargada, pregunta en Chat por los ingresos de USB food flash drive - sushi roll en Pennsylvania en junio de 2015",
+    "success": "La respuesta indica 588,80 dólares a partir de 3 líneas de factura y muestra la consulta SQL que la produjo",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-05",
+    "source": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+    "source_blob_sha": "dab30a8564e8eea1205c651467329b12615e368d",
+    "previous_category": [
+     10,
+     "bi"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Revisión documental del README en el commit d1bc33e, con la CI de ese commit en verde (pruebas con Postgres y construcción de imagen). La primera prueba y la respuesta esperada salen del README; Alexandría no las ejecutó.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Biblioteca abierta de NVIDIA (Apache-2.0) que redacta una ontología a partir del contexto que ya existe en tus sistemas y la sirve a agentes. Su primer caso de uso es responder preguntas sobre datos estructurados con SQL (text-to-SQL).",
+   "que_hace": "Lee esquemas, metadatos e historial de consultas, propone términos de negocio con sus relaciones y concilia definiciones distintas entre sistemas. Las personas revisan el borrador y lo certifican con preguntas reales. En Chat, cada respuesta muestra su SQL y las filas, y el agente comprueba antes si la pregunta se puede responder con esos datos.",
+   "como_lo_hace": "Se despliega con Docker Compose: web en Next.js, backend e ingesta en FastAPI, Postgres con pgvector y un servidor MCP de solo lectura (FastMCP) con herramientas como `check_answerable` y `ask_question`. Usa cuatro roles de modelo configurables con modelos NVIDIA NIM o endpoints compatibles con OpenAI, y es compatible con Apache Ossie para intercambiar modelos semánticos.",
+   "combina_con": [
+    {
+     "id": "claude-code",
+     "motivo": "Cliente MCP para consultar la ontología con `ask_question` y `check_answerable` desde el agente.",
+     "orden_instalacion": "Arranca Auto Ontology y después registra su servidor MCP en el agente."
+    },
+    {
+     "id": "codex",
+     "motivo": "Cliente MCP que puede usar las mismas herramientas de solo lectura.",
+     "orden_instalacion": "Arranca Auto Ontology y después registra su servidor MCP en Codex."
+    },
+    {
+     "id": "mcp-inspector",
+     "motivo": "Permite comprobar qué herramientas expone el servidor MCP antes de dárselas a un agente.",
+     "orden_instalacion": "Arranca el servidor MCP y ábrelo con el inspector."
+    },
+    {
+     "id": "vllm",
+     "motivo": "Sirve modelos propios con una API compatible con OpenAI y salida estructurada para los roles de Auto Ontology.",
+     "orden_instalacion": "Levanta vLLM y apunta las variables <ROLE>_ENDPOINT a su URL."
+    },
+    {
+     "id": "litellm",
+     "motivo": "Pasarela compatible con OpenAI para repartir los cuatro roles de modelo entre proveedores.",
+     "orden_instalacion": "Configura LiteLLM y usa su URL como endpoint de cada rol."
+    }
+   ],
+   "descripcion_notas": "Alternativa (elige una): wrenai, otra capa semántica para preguntas sobre datos.",
+   "descripcion_fuentes": [
+    "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md",
+    "https://github.com/NVIDIA/auto-ontology/actions/runs/47274669889"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-05",
+    "checked_at": "2026-12-05",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "NVIDIA/auto-ontology",
+    "archived": false,
+    "pushed_at": "2026-12-04",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-05",
+    "latest_release": "v1.3.0 (2026-11-24)"
+   },
+   "calidad": {
+    "puntuacion": 69.1,
+    "ejes": {
+     "adopcion": 20.3,
+     "mantenimiento": 11.5,
+     "madurez": 3.8,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 8.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-05"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación pesada",
+     "varios servicios con Docker Compose"
+    ],
+    "origen": "auto",
+    "auto": 3
+   }
+  },
+  "auto-editor": {
+   "name": "Auto-Editor",
+   "cat": 12,
+   "sub": "edicion",
+   "desc": "Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.",
+   "how": "Analiza el volumen del audio o el movimiento de la imagen, marca qué tramos conservar y renderiza el video recortado o un proyecto para Premiere, DaVinci Resolve, Final Cut Pro, Shotcut o Kdenlive.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+   "cases": [
+    "Quitar los silencios de una clase grabada antes de editarla a mano",
+    "Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos"
+   ],
+   "stack": "Nim",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos",
+   "avoid_if": "Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Sin clave de licencia, el render se limita a 3200×1800 (y a 720×576 con varias fuentes) y se reduce la escala con un aviso. Exportar líneas de tiempo con varias fuentes y la acción add requieren una clave de pago. Los binarios no están firmados y el sistema puede avisar de un desarrollador no identificado.",
+   "combines_with": [
+    "kdenlive",
+    "shotcut",
+    "claude-code",
+    "whisperx"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/WyattBlue/auto-editor",
+   "homepage": "https://auto-editor.com",
+   "license": "Unlicense",
+   "lang": "Nim",
+   "updated": "2026-12-05",
+   "doc": "human/fichas/auto-editor.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "supported",
+    "claude_code": "host",
+    "codex": "host",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Revisión documental del README, la página de instalación y el código de licencias de la versión 31.11.0. Alexandría no ejecutó el programa.",
+    "api_note": "Cortar por silencio o por movimiento no usa IA. La orden auto-editor whisper transcribe en tu equipo con un modelo de Whisper o Parakeet que descargas aparte, y con eso puedes cortar según lo que se dice.",
+    "subscription_note": "El repositorio publica una skill que se instala con npx skills add WyattBlue/auto-editor para que un agente use la CLI; el agente consume su propio plan.",
+    "local_note": "El corte básico y el render ocurren en tu equipo sin modelo. Para transcribir, descarga un modelo ggml de Whisper o Parakeet; en macOS 26 también puede usar el transcriptor de Apple.",
+    "cost_note": "El código es de dominio público (Unlicense). Sin clave de pago, el ejecutable reduce el render a 3200×1800 como máximo (720×576 con varias fuentes); exportar líneas de tiempo con varias fuentes y la acción add exigen clave. La app en línea y la de escritorio tienen recursos propietarios.",
+    "hardware_note": "Equipo con Windows, macOS o Linux y espacio para el video de salida.",
+    "checked_at": "2026-12-05",
+    "review": "documented",
+    "sources": [
+     "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/license.nim",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/render/format.nim",
+     "https://github.com/WyattBlue/auto-editor/actions/runs/46186873243",
+     "https://auto-editor.com/installing",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/skills/auto-editor-transcribe/SKILL.md"
+    ],
+    "mode": "software",
+    "source_blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "setup",
+    "prerequisites": [
+     "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+    ],
+    "steps": [
+     "Descarga el ejecutable de tu sistema desde la página de versiones o instálalo con brew install auto-editor; la página de instalación explica el aviso de desarrollador no identificado.",
+     "Copia un video corto de prueba en una carpeta nueva y ejecuta auto-editor seguido del nombre del archivo.",
+     "Revisa el archivo _ALTERED y ajusta el margen con --margin si los cortes quedan bruscos.",
+     "Si prefieres revisar los cortes en tu editor, repite con --export kdenlive, --export shotcut u otra opción de exportación."
+    ],
+    "command": "auto-editor path/to/your/video.mp4",
+    "command_status": "documented",
+    "entry_url": "https://auto-editor.com/installing",
+    "source": "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+    "checked_at": "2026-12-05",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Descarga el ejecutable de tu sistema desde la página de versiones o instálalo con brew install auto-editor; la página de instalación explica el aviso de desarrollador no identificado.",
+   "sources": {
+    "readme_blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f",
+    "root_tree_sha": "1d679c922b4148d989c2da5b2c378bdcaf347dcb",
+    "readme_url": "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+    "github_checked": "2026-12-05",
+    "collection": "altas-drive-2026-12-05"
+   },
+   "why": "Usos propuestos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos.",
+   "models": "Cortar por silencio o por movimiento no usa IA. La orden auto-editor whisper transcribe en tu equipo con un modelo de Whisper o Parakeet que descargas aparte, y con eso puedes cortar según lo que se dice.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Quitar los silencios de una clase grabada antes de editarla a mano",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas",
+    "success": "Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-05",
+    "source": "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+    "source_blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f",
+    "previous_category": [
+     12,
+     "edicion"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Revisión documental del README, de la skill de transcripción y del código de licencias de la versión 31.11.0 (commit 5a4a5ee). La CI de ese commit compiló en Linux, macOS y Windows y ejecutó las pruebas en Linux y macOS. Alexandría no ejecutó el programa.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Aplicación de línea de comandos de dominio público (Unlicense) que hace la primera pasada de edición de un video o audio: quita el «espacio muerto», normalmente los silencios.",
+   "que_hace": "Detecta tramos silenciosos o sin movimiento y los corta, deja un margen ajustable para que los cortes no sean bruscos, permite acelerar tramos en lugar de cortarlos y exporta el resultado como video, como clips sueltos o como proyecto para Premiere, DaVinci Resolve, Final Cut Pro, Shotcut o Kdenlive.",
+   "como_lo_hace": "Es un ejecutable escrito en Nim que se distribuye como binario y por Homebrew; la página de instalación desaconseja pip. El método de corte se elige con `--edit` (por ejemplo `audio:-19dB` o `motion:threshold=0.02`) y se combinan varios con `or`. También transcribe con modelos locales de Whisper o Parakeet (`auto-editor whisper`). Sin clave de licencia limita la resolución de render y algunas funciones de varias fuentes.",
+   "combina_con": [
+    {
+     "id": "kdenlive",
+     "motivo": "Abre la línea de tiempo que genera `--export kdenlive` para revisar los cortes.",
+     "orden_instalacion": "Corta primero con auto-editor y abre el proyecto en Kdenlive."
+    },
+    {
+     "id": "shotcut",
+     "motivo": "Abre la línea de tiempo que genera `--export shotcut`.",
+     "orden_instalacion": "Corta primero con auto-editor y abre el proyecto en Shotcut."
+    },
+    {
+     "id": "claude-code",
+     "motivo": "El repositorio publica una skill para que el agente ejecute la CLI con las opciones adecuadas.",
+     "orden_instalacion": "Instala auto-editor y después la skill con npx skills add WyattBlue/auto-editor."
+    },
+    {
+     "id": "whisperx",
+     "motivo": "Añade marcas de tiempo por palabra y separación de hablantes cuando la transcripción integrada no basta.",
+     "orden_instalacion": "Corta con auto-editor y transcribe el archivo _ALTERED."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/README.md",
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/license.nim",
+    "https://auto-editor.com/installing",
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/skills/auto-editor-transcribe/SKILL.md"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-05",
+    "checked_at": "2026-12-05",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "WyattBlue/auto-editor",
+    "archived": false,
+    "pushed_at": "2026-12-05",
+    "license": "Unlicense",
+    "primary_language": "Nim",
+    "checked_at": "2026-12-05",
+    "latest_release": "31.11.0 (2026-11-28)"
+   },
+   "calidad": {
+    "puntuacion": 60.4,
+    "ejes": {
+     "adopcion": 8.2,
+     "mantenimiento": 18.1,
+     "madurez": 10.0,
+     "licencia": 15.0,
+     "respaldo": 5.0,
+     "seguridad": 2.1,
+     "encaje": 2.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [],
+    "fecha": "2026-12-05"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
     ],
     "origen": "auto",
     "auto": 1

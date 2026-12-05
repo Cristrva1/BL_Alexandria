@@ -240,7 +240,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [agent-browser](https://github.com/vercel-labs/agent-browser/blob/main/README.md), revisado el 2026-11-15.
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop/blob/main/README.md), revisado el 2026-11-15.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework/blob/main/README.md), revisado el 2026-11-15.
-- [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills/blob/main/README.md), revisado el 2026-11-15.
+- [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md), revisado el 2026-12-05.
 - [agent-toolkit](https://github.com/softaworks/agent-toolkit/blob/main/README.md), revisado el 2026-11-15.
 - [agentmemory](https://github.com/rohitg00/agentmemory/blob/main/README.md), revisado el 2026-11-15.
 - [Agno](https://github.com/agno-agi/agno/blob/main/README.md), revisado el 2026-11-15.

@@ -37,9 +37,9 @@ Se instala con `pip install whisperx`. La diarización requiere aceptar las cond
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (9). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (10). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Fish Speech](fish-speech.md) · [GPT-SoVITS](gpt-sovits.md) · [HyperFrames](hyperframes.md) · [IndexTTS](index-tts.md) · [LosslessCut](lossless-cut.md) · [OpenCut](opencut.md) · [srt-whiteboard-animation](srt-whiteboard-animation.md) · [VoiceStudio](omnivoice-studio.md) · [yt-dlp](yt-dlp.md)
+[Auto-Editor](auto-editor.md) · [Fish Speech](fish-speech.md) · [GPT-SoVITS](gpt-sovits.md) · [HyperFrames](hyperframes.md) · [IndexTTS](index-tts.md) · [LosslessCut](lossless-cut.md) · [OpenCut](opencut.md) · [srt-whiteboard-animation](srt-whiteboard-animation.md) · [VoiceStudio](omnivoice-studio.md) · [yt-dlp](yt-dlp.md)
 
 **Notas:** Alternativas (elige una): nemo.
 

@@ -38,6 +38,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `faster-whisper`, `yt-dlp`, `ffmpeg`
 
+## `auto-editor`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=video,silencios,edición automática,cli,nim
+
+**Qué es:** Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.
+**Stack:** Nim
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. Cortar por silencio o por movimiento no usa IA. La orden auto-editor whisper transcribe en tu equipo con un modelo de Whisper o Parakeet que descargas aparte, y con eso puedes cortar según lo que se dice.
+- Claude Code: Dentro del agente: skills o instrucciones
+- Codex: Dentro del agente: skills o instrucciones
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. El corte básico y el render ocurren en tu equipo sin modelo. Para transcribir, descarga un modelo ggml de Whisper o Parakeet; en macOS 26 también puede usar el transcriptor de Apple.
+- Coste: Sin pago a un modelo en la ruta básica. El código es de dominio público (Unlicense). Sin clave de pago, el ejecutable reduce el render a 3200×1800 como máximo (720×576 con varias fuentes); exportar líneas de tiempo con varias fuentes y la acción add exigen clave. La app en línea y la de escritorio tienen recursos propietarios.
+- Equipo: Equipo normal; revisar dependencias. Equipo con Windows, macOS o Linux y espacio para el video de salida.
+**Repo:** https://github.com/WyattBlue/auto-editor
+
+**Instalación** [+]:
+
+```
+auto-editor path/to/your/video.mp4
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos
+**Evita si:** Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.
+**Primera prueba propuesta:** Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas
+**Qué comprobar:** Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `kdenlive`, `shotcut`, `claude-code`, `whisperx`
+
 ## `cap`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=grabar pantalla,edición de video,tutoriales,enlaces para compartir
 
@@ -279,7 +309,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Instala Kdenlive desde kdenlive.org, crea un proyecto, añade clips a la línea de tiempo y renderiza un MP4.
 **Qué comprobar:** El render termina y el archivo reproduce el montaje.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ffmpeg`, `whisper`, `obs-studio`
+**Combina con:** `ffmpeg`, `whisper`, `obs-studio`, `auto-editor`
 **Alternativas (elige una):** `shotcut`, `opencut`
 
 ## `libass`
@@ -584,7 +614,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Instala Shotcut desde shotcut.org, importa dos clips, córtalos en la línea de tiempo y exporta un MP4.
 **Qué comprobar:** El MP4 exportado reproduce los dos clips con el corte aplicado.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ffmpeg`, `whisper-cpp`, `obs-studio`
+**Combina con:** `ffmpeg`, `whisper-cpp`, `obs-studio`, `auto-editor`
 **Alternativas (elige una):** `kdenlive`, `opencut`
 
 ## `videolingo`

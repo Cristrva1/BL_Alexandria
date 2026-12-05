@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -45,8 +45,8 @@
    "titulo": "Metodologías y harness para agentes de código",
    "repos": 18,
    "archivo": "categoria-2-metodologia.md",
-   "caracteres": 32797,
-   "tokens_estimados": 9371
+   "caracteres": 33059,
+   "tokens_estimados": 9446
   },
   {
    "cat": 2,
@@ -54,8 +54,8 @@
    "titulo": "Skills, plugins y métodos para agentes",
    "repos": 34,
    "archivo": "categoria-2.md",
-   "caracteres": 59921,
-   "tokens_estimados": 17121
+   "caracteres": 60183,
+   "tokens_estimados": 17196
   },
   {
    "cat": 3,
@@ -288,8 +288,8 @@
    "titulo": "NotebookLM: alternativas y clientes",
    "repos": 4,
    "archivo": "categoria-8-notebooklm.md",
-   "caracteres": 9575,
-   "tokens_estimados": 2736
+   "caracteres": 10111,
+   "tokens_estimados": 2889
   },
   {
    "cat": 8,
@@ -297,8 +297,8 @@
    "titulo": "Chats, modelos locales y espacios privados",
    "repos": 33,
    "archivo": "categoria-8.md",
-   "caracteres": 57351,
-   "tokens_estimados": 16387
+   "caracteres": 57887,
+   "tokens_estimados": 16540
   },
   {
    "cat": 9,
@@ -358,10 +358,10 @@
    "cat": 10,
    "sub": "bi",
    "titulo": "BI, dashboards y chat con datos",
-   "repos": 6,
+   "repos": 7,
    "archivo": "categoria-10-bi.md",
-   "caracteres": 12419,
-   "tokens_estimados": 3549
+   "caracteres": 14286,
+   "tokens_estimados": 4082
   },
   {
    "cat": 10,
@@ -403,10 +403,10 @@
    "cat": 10,
    "sub": null,
    "titulo": "Dashboards, analítica y mapas",
-   "repos": 33,
+   "repos": 34,
    "archivo": "categoria-10.md",
-   "caracteres": 54125,
-   "tokens_estimados": 15465
+   "caracteres": 55997,
+   "tokens_estimados": 16000
   },
   {
    "cat": 11,
@@ -448,10 +448,10 @@
    "cat": 12,
    "sub": "edicion",
    "titulo": "Edición, grabación y subtítulos",
-   "repos": 14,
+   "repos": 15,
    "archivo": "categoria-12-edicion.md",
-   "caracteres": 23520,
-   "tokens_estimados": 6721
+   "caracteres": 24871,
+   "tokens_estimados": 7107
   },
   {
    "cat": 12,
@@ -466,10 +466,10 @@
    "cat": 12,
    "sub": null,
    "titulo": "Editar, grabar y generar video",
-   "repos": 22,
+   "repos": 23,
    "archivo": "categoria-12.md",
-   "caracteres": 38286,
-   "tokens_estimados": 10939
+   "caracteres": 39647,
+   "tokens_estimados": 11328
   },
   {
    "cat": 13,

@@ -225,9 +225,12 @@
      "orden_instalacion": "Configura la bóveda primero; ejecuta la CLI desde su carpeta raíz."
     }
    ],
-   "notas": "Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno.",
+   "notas": "Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno. Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).",
    "fuentes": [
-    "https://github.com/teng-lin/notebooklm-py/blob/main/README.md"
+    "https://github.com/teng-lin/notebooklm-py/blob/main/README.md",
+    "https://developers.google.com/notebook/docs",
+    "https://developers.google.com/notebook/docs/mcp",
+    "https://developers.google.com/notebook/docs/rate-limits"
    ],
    "github": {
     "name_with_owner": "teng-lin/notebooklm-py",
@@ -260,9 +263,12 @@
      "orden_instalacion": "Igual que arriba."
     }
    ],
-   "notas": "Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración).",
+   "notas": "Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración). Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).",
    "fuentes": [
-    "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md"
+    "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md",
+    "https://developers.google.com/notebook/docs",
+    "https://developers.google.com/notebook/docs/mcp",
+    "https://developers.google.com/notebook/docs/rate-limits"
    ],
    "github": {
     "name_with_owner": "jacob-bd/gemini-notebook-mcp-cli",
