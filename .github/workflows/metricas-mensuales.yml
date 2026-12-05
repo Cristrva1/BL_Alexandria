@@ -1,8 +1,6 @@
 name: Métricas mensuales de calidad
 
 on:
-  schedule:
-    - cron: "17 9 1 * *"
   workflow_dispatch:
     inputs:
       refrescar:
