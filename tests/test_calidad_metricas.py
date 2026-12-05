@@ -159,7 +159,11 @@ def test_catalog_scores_are_synced_and_documented():
 def test_monthly_workflow_opens_a_pr_and_never_pushes_to_main():
     wf = (ROOT / ".github/workflows/metricas-mensuales.yml").read_text(encoding="utf8")
     spec = yaml.safe_load(wf)
-    assert spec[True]["schedule"][0]["cron"].split()[2:] == ["1", "*", "*"]  # mensual
+    triggers = spec[True]
+    # La ejecución programada se retiró a propósito (8361f2a); si vuelve, debe ser mensual.
+    assert "workflow_dispatch" in triggers
+    for entry in triggers.get("schedule") or []:
+        assert entry["cron"].split()[2:] == ["1", "*", "*"]  # mensual
     assert spec["permissions"] == {"contents": "write", "pull-requests": "write"}
     assert "gh pr create" in wf and "repo-intelligence score --refrescar" in wf
     assert "push origin main" not in wf and "push --force" not in wf and 'git push origin "$BRANCH"' in wf
