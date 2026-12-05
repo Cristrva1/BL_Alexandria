@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Muy popular y activa; su autor ofrece además una API gestionada (deepface.dev).
+Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Su autor ofrece además una API gestionada (deepface.dev).
 
 ## ¿Qué hace?
 

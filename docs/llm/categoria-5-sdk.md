@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP Inspector (`mcp-inspector`)
 
 - **Repo:** https://github.com/modelcontextprotocol/inspector · Apache-2.0 (en transición desde MIT) · nivel 1 · 68/100
-- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: 2.18.0 (5 de diciembre de 2026).
+- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Depurar un esquema MCP; Reproducir un fallo de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx @modelcontextprotocol/inspector                   # web UI (default)` — fuente: https://github.com/modelcontextprotocol/inspector/blob/main/README.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mcp-use (`mcp-use`)
 
 - **Repo:** https://github.com/mcp-use/mcp-use · MIT · nivel 2 · 64/100 · recomendado en «SDKs de MCP en TypeScript»
-- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Última versión: mcp-use@2.13.1 (3 de diciembre de 2026).
+- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Construir una herramienta con interfaz embebida; Desplegar un servidor MCP para una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; plantilla elegida; Python solo para su ruta correspondiente; hardware prerequisites; API de IA: opcional; Node.js; plantilla elegida; Python solo para su ruta correspondiente.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx -y create-mcp-use-app@latest` — fuente: https://github.com/mcp-use/mcp-use/blob/main/README.md

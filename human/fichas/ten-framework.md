@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Muy activo. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.
+Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.
 
 ## ¿Qué hace?
 

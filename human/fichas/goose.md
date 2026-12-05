@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-goose, agente de IA open source de propósito general (escritorio, CLI y API) escrito en Rust, ahora bajo la organización aaif-goose y con métricas de salud de la Linux Foundation. Licencia Apache-2.0. Última versión: v1.62.0 (4 de diciembre de 2026).
+goose, agente de IA open source de propósito general (escritorio, CLI y API) escrito en Rust, ahora bajo la organización aaif-goose y con métricas de salud de la Linux Foundation. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

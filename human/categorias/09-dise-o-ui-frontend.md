@@ -13,7 +13,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | Repo | Qué hace | Acceso básico |
 |---|---|---|
 | [ui](../fichas/ui.md) | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives dentro de tu repo en lugar de instalar como dependencia cerrada. | Sin clave propia de API de IA en la ruta básica |
-| [daisyUI](../fichas/daisyui.md) | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. | Sin clave propia de API de IA en la ruta básica |
+| [daisyUI](../fichas/daisyui.md) | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. | Sin clave propia de API de IA en la ruta básica |
 | [Excalidraw](../fichas/excalidraw.md) | Pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa. | Sin clave propia de API de IA en la ruta básica |
 | [CopilotKit](../fichas/copilotkit.md) | Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. | Depende de la ruta elegida |
 
@@ -48,7 +48,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 | Repo | Para qué sirve | Elígelo si… | API de IA |
 |---|---|---|---|
-| [daisyUI](../fichas/daisyui.md) | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. | Tu objetivo encaja con estos ejemplos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo | Sin clave propia de API de IA en la ruta básica |
+| [daisyUI](../fichas/daisyui.md) | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. | Tu objetivo encaja con estos ejemplos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo | Sin clave propia de API de IA en la ruta básica |
 | [tailwindcss](../fichas/tailwindcss.md) | Framework CSS utility-first para construir interfaces rápido y consistente aplicando clases atómicas directamente en el marcado. | Tu objetivo encaja con estos ejemplos: Diseñar un formulario responsive; Definir colores y espaciado consistentes | Sin clave propia de API de IA en la ruta básica |
 | [normalize.css](../fichas/normalize-css.md) | Hoja de estilos que normaliza los defaults entre navegadores para partir de una base de rendering uniforme. | Tu objetivo encaja con estos ejemplos: Unificar una base de estilos; Reducir diferencias iniciales de formularios | Sin clave propia de API de IA en la ruta básica |
 | [flexoki](../fichas/flexoki.md) | Paleta de color para texto, código e interfaces que puede servir de referencia al definir un sistema visual. | Tu objetivo encaja con estos ejemplos: Definir una paleta para una app de notas; Crear un tema de editor | Sin clave propia de API de IA en la ruta básica |

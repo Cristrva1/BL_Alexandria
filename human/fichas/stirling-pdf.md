@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.
+Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.
 
 ## ¿Qué hace?
 

@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenHands (`openhands`)
 
 - **Repo:** https://github.com/OpenHands/OpenHands · MIT · nivel 2 · 74/100 · recomendado en «Agentes que resuelven issues de software»
-- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Última versión: v1.49.0 (5 de diciembre de 2026).
+- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Centralizar sesiones de agentes; Preparar una automatización de ingeniería.
 - **Requisitos:** nivel 2: preparación media; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend; hardware prerequisites; API de IA: opcional; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenHands/OpenHands/blob/main/README.md

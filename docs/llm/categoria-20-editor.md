@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cline (`cline`)
 
 - **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Agentes de código en el editor»
-- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Última versión: v4.1.28 (26 de noviembre de 2026).
+- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explicar un error de código; Comparar una propuesta antes de editar.
 - **Requisitos:** nivel 1: preparación sencilla; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g cline` — fuente: https://github.com/cline/cline/blob/main/README.md
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Zed (`zed`)
 
 - **Repo:** https://github.com/zed-industries/zed · GPL-3.0 (Apache-2.0 en componentes marcados) · nivel 1 · 64/100
-- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.
+- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.
 - **Cuándo elegirlo:** Casos: editar código con un editor rápido y colaborar en tiempo real; usar Claude Code, Gemini CLI o Codex dentro del editor por ACP.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask zed` — fuente: https://github.com/zed-industries/zed/blob/main/docs/src/installation.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kilo Code (`kilocode`)
 
 - **Repo:** https://github.com/Kilo-Org/kilocode · MIT · nivel 2 · 60/100 · alternativa en «Agentes de código en el editor»
-- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
+- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
 - **Cuándo elegirlo:** Casos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, package.json; API de IA: sí.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @kilocode/cli` — fuente: https://github.com/Kilo-Org/kilocode/blob/main/README.md

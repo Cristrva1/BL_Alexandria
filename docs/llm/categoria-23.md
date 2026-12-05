@@ -360,7 +360,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LM Evaluation Harness (`lm-eval-harness`)
 
 - **Repo:** https://github.com/EleutherAI/lm-evaluation-harness · MIT · nivel 2 · 57/100
-- **Qué es:** Framework de evaluación de código abierto (MIT) de EleutherAI. Estándar de facto: es el motor del Open LLM Leaderboard de Hugging Face y lo usan muchos laboratorios. Activo.
+- **Qué es:** Framework de evaluación de código abierto (MIT) de EleutherAI. Es el motor del Open LLM Leaderboard de Hugging Face.
 - **Cuándo elegirlo:** Casos: comparar un modelo ajustado con su base en MMLU, HellaSwag o GSM8K; reproducir resultados de tablas de clasificación con la misma configuración.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "lm_eval[hf]"` — fuente: https://github.com/EleutherAI/lm-evaluation-harness/blob/main/README.md

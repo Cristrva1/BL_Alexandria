@@ -152,7 +152,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### D2 (`d2`)
 
 - **Repo:** https://github.com/d2lang/d2 · MPL-2.0 · nivel 1 · 58/100 · alternativa en «Diagramas como código»
-- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Muy popular y activo. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
+- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
 - **Cuándo elegirlo:** Casos: mantener diagramas de arquitectura como texto versionado junto al código; generar diagramas desde scripts o documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://d2lang.com/install.sh | sh -s --` — fuente: https://github.com/d2lang/d2/blob/master/README.md
@@ -176,7 +176,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PlantUML (`plantuml`)
 
 - **Repo:** https://github.com/plantuml/plantuml · Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) · nivel 1 · 55/100 · alternativa en «Diagramas como código»
-- **Qué es:** Proyecto de código abierto veterano y muy activo, publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Muy integrado en wikis, IDEs y herramientas de documentación.
+- **Qué es:** Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.
 - **Cuándo elegirlo:** Casos: documentar diagramas de secuencia y clases como texto en el repositorio; generar diagramas automáticamente en la documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Java, Dockerfile; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/plantuml/plantuml.git` — fuente: https://github.com/plantuml/plantuml/blob/master/README.md

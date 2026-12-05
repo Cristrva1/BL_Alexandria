@@ -318,7 +318,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Sherlock (`sherlock`)
 
 - **Repo:** https://github.com/sherlock-project/sherlock · MIT · nivel 1 · 67/100 · recomendado en «Búsqueda de usuarios en redes sociales»
-- **Qué es:** Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. Muy popular; el README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
+- **Qué es:** Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
 - **Cuándo elegirlo:** Casos: comprobar dónde está registrado un nombre de usuario propio o de tu marca; iniciar una investigación OSINT autorizada a partir de un alias.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pipx install sherlock-project` — fuente: https://github.com/sherlock-project/sherlock/blob/master/docs/README.md

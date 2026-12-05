@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago; última versión: 0.71.1 (30 de noviembre de 2026).
+Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.
 
 ## ¿Qué hace?
 

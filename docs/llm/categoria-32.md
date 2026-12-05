@@ -75,7 +75,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cypress (`cypress`)
 
 - **Repo:** https://github.com/cypress-io/cypress · MIT · nivel 2 · 65/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Framework de pruebas de código abierto (MIT) de Cypress.io, uno de los más usados en pruebas de front-end. Muy activo. La empresa ofrece Cypress Cloud como servicio comercial.
+- **Qué es:** Framework de código abierto (MIT) de Cypress.io para pruebas de front-end. La empresa ofrece Cypress Cloud como servicio comercial.
 - **Cuándo elegirlo:** Casos: probar los flujos críticos de una web (registro, compra) en cada cambio; probar componentes de React, Vue o Angular de forma aislada.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install cypress --save-dev` — fuente: https://github.com/cypress-io/cypress/blob/develop/README.md
@@ -99,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### WebdriverIO (`webdriverio`)
 
 - **Repo:** https://github.com/webdriverio/webdriverio · MIT · nivel 2 · 60/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad. Muy activo.
+- **Qué es:** Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad.
 - **Cuándo elegirlo:** Casos: probar una web en varios navegadores reales con protocolos estándar; automatizar pruebas de apps iOS y Android con Appium.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/webdriverio/webdriverio/blob/main/README.md
@@ -186,7 +186,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Nanobrowser (`nanobrowser`)
 
 - **Repo:** https://github.com/nanobrowser/nanobrowser · Apache-2.0 · nivel 1 · 59/100
-- **Qué es:** Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales. Muy activa.
+- **Qué es:** Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales.
 - **Cuándo elegirlo:** Casos: automatizar tareas repetitivas en webs donde ya tienes la sesión iniciada; investigar y resumir información de varias páginas desde el panel lateral. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; hardware model_dependent; API de IA: opcional; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/nanobrowser/nanobrowser.git` — fuente: https://github.com/nanobrowser/nanobrowser/blob/master/README.md
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Steel Browser (`steel-browser`)
 
 - **Repo:** https://github.com/steel-dev/steel-browser · Apache-2.0 · nivel 2 · 56/100
-- **Qué es:** Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud. Muy activo.
+- **Qué es:** Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud.
 - **Cuándo elegirlo:** Casos: dar a un agente de IA un navegador aislado y persistente sin montar infraestructura; extraer páginas o capturas mediante una API REST propia.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 3000:3000 -p 9223:9223 ghcr.io/steel-dev/steel-browser` — fuente: https://github.com/steel-dev/steel-browser/blob/main/README.md
@@ -236,7 +236,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ladybird (`ladybird`)
 
 - **Repo:** https://github.com/LadybirdBrowser/ladybird · BSD-2-Clause · nivel 4 · 72/100 · recomendado en «Motores de navegador independientes»
-- **Qué es:** Navegador de código abierto (BSD-2-Clause) desarrollado por Ladybird Browser Initiative, organización sin ánimo de lucro, a partir de componentes de SerenityOS. Muy popular y activo; está en pre-alfa.
+- **Qué es:** Navegador de código abierto (BSD-2-Clause) desarrollado por Ladybird Browser Initiative, organización sin ánimo de lucro, a partir de componentes de SerenityOS. Está en pre-alfa.
 - **Cuándo elegirlo:** Casos: seguir o contribuir al desarrollo de un motor de navegador independiente; probar la compatibilidad de una web con un motor nuevo.
 - **Requisitos:** nivel 4: preparación difícil; Rust, CMakeLists.txt, Cargo.toml, pyproject.toml, requirements.txt; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/LadybirdBrowser/ladybird/blob/master/README.md
@@ -248,7 +248,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Servo (`servo`)
 
 - **Repo:** https://github.com/servo/servo · MPL-2.0 · nivel 4 · 58/100 · alternativa en «Motores de navegador independientes»
-- **Qué es:** Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Muy activo; sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
+- **Qué es:** Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
 - **Cuándo elegirlo:** Casos: incrustar renderizado web en una aplicación Rust sin depender de Chromium; experimentar con un motor de navegador moderno y seguro en memoria. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 4: preparación difícil, necesita GPU; Rust, Cargo.toml, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/servo/servo/blob/main/README.md
@@ -270,7 +270,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Camoufox (`camoufox`)
 
 - **Repo:** https://github.com/daijro/camoufox · MPL-2.0 (navegador) y MIT (paquetes de Python) · nivel 2 · 49/100
-- **Qué es:** Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. Muy activo; el propio README avisa de que está en desarrollo.
+- **Qué es:** Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. El propio README avisa de que está en desarrollo.
 - **Cuándo elegirlo:** Casos: automatizar navegación en sitios propios o autorizados que bloquean navegadores headless; probar cómo responde tu web a distintas huellas de navegador.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; C; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U "camoufox[geoip]"` — fuente: https://github.com/daijro/camoufox/blob/main/README.md

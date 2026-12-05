@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome GitHub Copilot (`awesome-copilot`)
 
 - **Repo:** https://github.com/github/awesome-copilot · MIT · nivel 1 · 66/100
-- **Qué es:** Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Muy activa; tiene web con búsqueda y un Learning Hub.
+- **Qué es:** Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.
 - **Cuándo elegirlo:** Casos: Añadir instrucciones de equipo al asistente de programación; Estudiar un agente especializado antes de adaptarlo a un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub Copilot y un plugin elegido del catálogo; hardware prerequisites; API de IA: no; GitHub Copilot y un plugin elegido del catálogo.
 - **Instalación (documentada en la fuente; no ejecutada):** `copilot plugin install <plugin-name>@awesome-copilot` — fuente: https://github.com/github/awesome-copilot/blob/main/README.md
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### skills (`google-skills`)
 
 - **Repo:** https://github.com/google/skills · Apache-2.0 · nivel 2 · 57/100
-- **Qué es:** Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. Muy activo, sin releases.
+- **Qué es:** Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. No tiene releases.
 - **Cuándo elegirlo:** Casos: Revisar la configuración de un servicio Cloud en un entorno de prueba; Aprender a consultar métricas de Ads sin crear campañas.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible;  elegir una skill del producto de Google que usarás; hardware prerequisites; API de IA: no; Agente compatible; elegir una skill del producto de Google que usarás.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add google/skills` — fuente: https://github.com/google/skills/blob/main/README.md
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome Agent Skills (`awesome-agent-skills`)
 
 - **Repo:** https://github.com/VoltAgent/awesome-agent-skills · MIT · nivel 1 · 53/100 · alternativa en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. Muy activa; el README lleva patrocinadores.
+- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
 - **Cuándo elegirlo:** Casos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  identificar el cliente donde usarás el recurso elegido; hardware prerequisites; API de IA: no; Navegador; identificar el cliente donde usarás el recurso elegido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md
@@ -145,7 +145,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Anthropic Skills (`anthropic-skills`)
 
 - **Repo:** https://github.com/anthropics/skills · — · nivel 1 · 52/100
-- **Qué es:** Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. Muy activo y sin releases.
+- **Qué es:** Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. No tiene releases.
 - **Cuándo elegirlo:** Casos: Extraer campos de un formulario PDF propio; Crear una presentación usando las instrucciones de la skill de diapositivas.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code activo;  dependencias de la skill de documentos elegida; hardware prerequisites; API de IA: no; Claude Code activo; dependencias de la skill de documentos elegida.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/anthropics/skills/blob/main/README.md
@@ -173,7 +173,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### wshobson/agents (`wshobson-agents`)
 
 - **Repo:** https://github.com/wshobson/agents · MIT · nivel 1 · 50/100 · alternativa en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. Muy activa, sin releases.
+- **Qué es:** Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. No tiene releases.
 - **Cuándo elegirlo:** Casos: Aplicar patrones de pruebas a un módulo Python; Adaptar el mismo conjunto de agentes a otra herramienta mediante sus generadores.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente destino;  dependencias del plugin seleccionado; hardware prerequisites; API de IA: no; Agente destino; dependencias del plugin seleccionado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/wshobson/agents/blob/main/README.md
@@ -190,7 +190,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome Claude Code (`awesome-claude-code`)
 
 - **Repo:** https://github.com/hesreallyhim/awesome-claude-code · CC-BY-NC-ND-4.0 · nivel 1 · 48/100 · alternativa en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. Muy activa; GitHub marca su licencia como NOASSERTION.
+- **Qué es:** Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. GitHub marca su licencia como NOASSERTION.
 - **Cuándo elegirlo:** Casos: Encontrar ejemplos para personalizar una sesión de Claude Code; Comparar herramientas que muestran el uso del agente.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  una necesidad concreta de configuración; hardware prerequisites; API de IA: no; Navegador; una necesidad concreta de configuración.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/hesreallyhim/awesome-claude-code/blob/main/README.md
@@ -213,7 +213,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### plugins (`plugins`)
 
 - **Repo:** https://github.com/cursor/plugins · — · nivel 1 · 47/100
-- **Qué es:** Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. Muy activo; GitHub no detecta licencia de repositorio.
+- **Qué es:** Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.
 - **Cuándo elegirlo:** Casos: Encontrar una integración de un servicio que ya utiliza tu equipo; Estudiar cómo empaquetar reglas y skills para Cursor.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Cursor;  revisar el plugin concreto y sus credenciales; hardware prerequisites; API de IA: no; Cursor; revisar el plugin concreto y sus credenciales.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/cursor/plugins/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.
+Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.
 
 ## ¿Qué hace?
 

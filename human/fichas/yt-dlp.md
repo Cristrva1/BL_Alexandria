@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC. Última versión: 2026.11.23 (23 de noviembre de 2026).
+Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC.
 
 ## ¿Qué hace?
 

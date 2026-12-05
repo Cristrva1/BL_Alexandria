@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 27.2k | Apache-2.0 | TypeScript | 2026-11-10 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟢 fácil
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟢 fácil · **MCP** 🔌 sí
 
 **Nivel:** 2 Intermedio — preparación sencilla; varios servicios con Docker Compose
 
@@ -31,7 +31,7 @@ Es una app Electron que no incluye modelo propio: conectas tu cuenta de Claude C
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
 | [Claude Code](claude-code.md) | Onlook no trae modelo propio: conectas Claude Code y ese agente escribe los cambios que pides en el lienzo (README de Onlook). | Instala y autentica Claude Code antes de abrir Onlook. |
-| [Codex CLI](codex.md) | Alternativa a Claude Code como agente conectado: Onlook acepta tu cuenta de ChatGPT/Codex (README de Onlook). | Instala y autentica Codex antes de abrir Onlook. |
+| [Codex CLI](codex.md) | Onlook no trae modelo propio: si usas ChatGPT/Codex, conectas esa cuenta y Codex escribe los cambios que pides en el lienzo (README de Onlook). | Instala y autentica Codex antes de abrir Onlook. |
 | [tailwindcss](tailwindcss.md) | Stack de estilos habitual en las apps web que se editan visualmente. | Configura Tailwind en el proyecto antes de abrirlo en Onlook. |
 | [ui](ui.md) | Componentes base para las apps que diseñas. (combinación por arquitectura) | Inicializa shadcn/ui en el proyecto antes de editarlo visualmente. |
 

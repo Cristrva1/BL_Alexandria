@@ -354,7 +354,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### videofy_minimal (`videofy-minimal`)
 
 - **Repo:** https://github.com/schibsted/videofy_minimal · Apache-2.0 · nivel 2 · 42/100
-- **Qué es:** Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0.
+- **Qué es:** Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0. No cambia desde marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una noticia para señalización; Probar una pieza informativa breve.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado; hardware prerequisites; API de IA: sí; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/schibsted/videofy_minimal/blob/main/README.md

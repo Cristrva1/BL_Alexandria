@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TEN Framework (`ten-framework`)
 
 - **Repo:** https://github.com/TEN-framework/ten-framework · Apache-2.0 con condiciones adicionales (Agora) · nivel 3 · 46/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Muy activo. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.
+- **Qué es:** Framework de código abierto impulsado por Agora para agentes de voz conversacionales. Se publica con licencia Apache-2.0 con restricciones adicionales, por lo que no es una licencia OSI.
 - **Cuándo elegirlo:** Casos: montar un asistente de voz que conversa en tiempo real con un LLM; construir un agente de voz con avatar o con transcripción en vivo.
 - **Requisitos:** nivel 3: framework de voz con diseñador visual y varios proveedores; Python, package.json; API de IA: sí; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/TEN-framework/ten-framework/blob/main/README.md

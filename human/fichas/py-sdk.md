@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT. Es reciente y pequeño (~150 estrellas, polymarket-client-v0.18.0).
+SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PixiJS (`pixijs`)
 
 - **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 73/100
-- **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, una de las más usadas para juegos y experiencias interactivas en navegador. Activa (v8 con WebGPU).
+- **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.
 - **Cuándo elegirlo:** Casos: crear un juego 2D o una experiencia interactiva para navegador; dibujar miles de elementos animados en una visualización web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm create pixi.js@latest` — fuente: https://github.com/pixijs/pixijs/blob/dev/README.md
@@ -234,7 +234,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Godot Engine (`godot`)
 
 - **Repo:** https://github.com/godotengine/godot · MIT · nivel 2 · 77/100 · recomendado en «Motores de videojuegos»
-- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro). El motor libre más popular; muy activo.
+- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
 - **Cuándo elegirlo:** Casos: crear un juego 2D o 3D y exportarlo a Windows, Android y web; construir una visualización interactiva o una simulación con editor visual.
 - **Requisitos:** nivel 2: instalación simple, pero crear juegos exige aprender el motor y GDScript; C++, pyproject.toml; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/godotengine/godot/blob/master/README.md
@@ -267,7 +267,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Bevy (`bevy`)
 
 - **Repo:** https://github.com/bevyengine/bevy · MIT OR Apache-2.0 · nivel 2 · 66/100 · alternativa en «Motores de videojuegos»
-- **Qué es:** Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. Muy activo, pero el propio README advierte que está en una fase temprana, con funciones importantes ausentes y…
+- **Qué es:** Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. El propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios…
 - **Cuándo elegirlo:** Casos: programar un juego 2D o 3D en Rust con alto rendimiento; crear una simulación o herramienta visual que compile también a WebAssembly.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Rust, Cargo.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `cargo run --example breakout` — fuente: https://github.com/bevyengine/bevy/blob/main/README.md
@@ -321,7 +321,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-cad (`awesome-cad`)
 
 - **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 36/100
-- **Qué es:** Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Es reciente (enero de 2026) y de nicho (~240 estrellas).
+- **Qué es:** Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.
 - **Cuándo elegirlo:** Casos: Encontrar software CAD; Comparar bibliotecas de geometría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de diseño que necesitas; hardware prerequisites; API de IA: no; Navegador; tipo de diseño que necesitas.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mlightcad/awesome-cad/blob/main/README.md
@@ -342,7 +342,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Genesis World (`genesis-world`)
 
 - **Repo:** https://github.com/Genesis-Embodied-AI/genesis-world · Apache-2.0 · nivel 3 · 75/100
-- **Qué es:** Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI. Muy activa (Genesis World 1.0).
+- **Qué es:** Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI.
 - **Cuándo elegirlo:** Casos: entrenar políticas de robots con miles de entornos paralelos en GPU; generar datos sintéticos de manipulación con cuerpos rígidos y deformables.
 - **Requisitos:** nivel 3: pip install; simulación física con GPU; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install genesis-world` — fuente: https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/README.md
@@ -353,7 +353,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MuJoCo (`mujoco`)
 
 - **Repo:** https://github.com/google-deepmind/mujoco · Apache-2.0 · nivel 2 · 75/100
-- **Qué es:** Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022. Referencia en investigación de robótica y aprendizaje por refuerzo. Muy activo.
+- **Qué es:** Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022.
 - **Cuándo elegirlo:** Casos: simular un robot o un brazo para probar controladores antes del hardware; entrenar políticas de aprendizaje por refuerzo en entornos físicos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; C++, CMakeLists.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mujoco` — fuente: https://github.com/google-deepmind/mujoco/blob/main/README.md

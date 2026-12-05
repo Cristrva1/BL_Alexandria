@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Es muy activo (v0.2.182), con publicaciones casi a diario, pero sigue en 0.x y su API puede cambiar.
+SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Publica versiones casi a diario, pero sigue en 0.x y su API puede cambiar.
 
 ## ¿Qué hace?
 

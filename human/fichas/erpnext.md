@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. Es maduro y muy activo (serie v16 en 2026), con hospedaje gestionado opcional en Frappe Cloud.
+Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.
 
 ## ¿Qué hace?
 

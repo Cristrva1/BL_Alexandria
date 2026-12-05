@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Proyecto de código abierto veterano y muy activo, publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Muy integrado en wikis, IDEs y herramientas de documentación.
+Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.
 
 ## ¿Qué hace?
 

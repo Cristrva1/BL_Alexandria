@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». Muy activo; la versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.
+Motor de IA de código abierto (MIT) creado por Ettore Di Giacinto y mantenido por el equipo de LocalAI, que se presenta como «tu propia IA en tu propio hardware». La versión estable en noviembre de 2026 es la 4.12.1 y algunas funciones nuevas solo están en compilaciones de desarrollo.
 
 ## ¿Qué hace?
 

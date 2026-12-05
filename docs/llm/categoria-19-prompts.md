@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Fabric (`fabric`)
 
 - **Repo:** https://github.com/danielmiessler/Fabric · MIT · nivel 1 · 63/100 · alternativa en «Colecciones de prompts»
-- **Qué es:** Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Es muy activo (v1.4.576, publicaciones casi diarias) y maduro.
+- **Qué es:** Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Extraer acciones de una reunión; Convertir notas en un esquema de artículo.
 - **Requisitos:** nivel 1: preparación sencilla; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio; hardware prerequisites; API de IA: opcional; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/danielmiessler/fabric/cmd/fabric@latest` — fuente: https://github.com/danielmiessler/Fabric/blob/main/README.md

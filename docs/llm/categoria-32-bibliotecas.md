@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cypress (`cypress`)
 
 - **Repo:** https://github.com/cypress-io/cypress · MIT · nivel 2 · 65/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Framework de pruebas de código abierto (MIT) de Cypress.io, uno de los más usados en pruebas de front-end. Muy activo. La empresa ofrece Cypress Cloud como servicio comercial.
+- **Qué es:** Framework de código abierto (MIT) de Cypress.io para pruebas de front-end. La empresa ofrece Cypress Cloud como servicio comercial.
 - **Cuándo elegirlo:** Casos: probar los flujos críticos de una web (registro, compra) en cada cambio; probar componentes de React, Vue o Angular de forma aislada.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install cypress --save-dev` — fuente: https://github.com/cypress-io/cypress/blob/develop/README.md
@@ -85,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### WebdriverIO (`webdriverio`)
 
 - **Repo:** https://github.com/webdriverio/webdriverio · MIT · nivel 2 · 60/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad. Muy activo.
+- **Qué es:** Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad.
 - **Cuándo elegirlo:** Casos: probar una web en varios navegadores reales con protocolos estándar; automatizar pruebas de apps iOS y Android con Appium.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/webdriverio/webdriverio/blob/main/README.md

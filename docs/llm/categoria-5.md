@@ -40,7 +40,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 | `claude-context` | servidores | Permite que asistentes busquen funciones y conceptos por significado en una… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `ghidramcp` | servidores | Servidor MCP que conecta asistentes con funciones de Ghidra para consultar y… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `annas-mcp` | servidores | Servidor MCP y CLI de Go para buscar y recuperar documentos desde Anna's… | 2 Intermedio | 27 | — (sin licencia detectada) | sin grupo |
-| `public-apis` | directorios | Directorio masivo y muy popular que lista por categorías miles de APIs públicas… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
+| `public-apis` | directorios | Directorio que lista por categorías miles de APIs públicas gratuitas para usar… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-servers` | directorios | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `mcp-for-beginners` | directorios | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-clients` | directorios | Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y… | 1 Básico | 42 | MIT (OSI permisiva) | sin grupo |
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP Inspector (`mcp-inspector`)
 
 - **Repo:** https://github.com/modelcontextprotocol/inspector · Apache-2.0 (en transición desde MIT) · nivel 1 · 68/100
-- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: 2.18.0 (5 de diciembre de 2026).
+- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Depurar un esquema MCP; Reproducir un fallo de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx @modelcontextprotocol/inspector                   # web UI (default)` — fuente: https://github.com/modelcontextprotocol/inspector/blob/main/README.md
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mcp-use (`mcp-use`)
 
 - **Repo:** https://github.com/mcp-use/mcp-use · MIT · nivel 2 · 64/100 · recomendado en «SDKs de MCP en TypeScript»
-- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Última versión: mcp-use@2.13.1 (3 de diciembre de 2026).
+- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Construir una herramienta con interfaz embebida; Desplegar un servidor MCP para una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; plantilla elegida; Python solo para su ruta correspondiente; hardware prerequisites; API de IA: opcional; Node.js; plantilla elegida; Python solo para su ruta correspondiente.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx -y create-mcp-use-app@latest` — fuente: https://github.com/mcp-use/mcp-use/blob/main/README.md
@@ -112,7 +112,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### servers (`servers`)
 
 - **Repo:** https://github.com/modelcontextprotocol/servers · Apache-2.0 (en transición desde MIT) · nivel 1 · 79/100
-- **Qué es:** Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: v2.7.0 (5 de diciembre de 2026).
+- **Qué es:** Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender cómo se implementa memoria MCP; Estudiar acceso a un repositorio Git de prueba.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Node o Python según el servidor elegido; hardware prerequisites; API de IA: no; Navegador; Node o Python según el servidor elegido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/modelcontextprotocol/servers/blob/main/README.md
@@ -134,7 +134,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chrome DevTools MCP (`chrome-devtools-mcp`)
 
 - **Repo:** https://github.com/ChromeDevTools/chrome-devtools-mcp · Apache-2.0 · nivel 1 · 72/100 · recomendado en «Servidores MCP de navegador»
-- **Qué es:** Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Última versión: v1.15.0 (2 de diciembre de 2026).
+- **Qué es:** Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Diagnosticar una pantalla que falla; Inspeccionar rendimiento de una página propia.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js LTS; npm; Chrome estable; cliente MCP; hardware prerequisites; API de IA: no; Node.js LTS; npm; Chrome estable; cliente MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` — fuente: https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md
@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### GitHub MCP Server (`github-mcp-server`)
 
 - **Repo:** https://github.com/github/github-mcp-server · MIT · nivel 1 · 68/100
-- **Qué es:** Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Última versión: v2.3.0 (24 de noviembre de 2026).
+- **Qué es:** Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar una base de código; Revisar el estado de una pull request.
 - **Requisitos:** nivel 1: preparación sencilla; Cuenta GitHub; cliente MCP; token con permisos adecuados o autenticación remota; hardware prerequisites; API de IA: no; Cuenta GitHub; cliente MCP; token con permisos adecuados o autenticación remota.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/github/github-mcp-server/blob/main/README.md
@@ -218,7 +218,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP servers for AWS (`aws-mcp`)
 
 - **Repo:** https://github.com/awslabs/mcp · Apache-2.0 · nivel 2 · 60/100
-- **Qué es:** Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Muy activo; desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y…
+- **Qué es:** Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando…
 - **Cuándo elegirlo:** Casos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; API de IA: no; Un cliente MCP compatible y el programa o servicio que va a controlar la herramienta..
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest` — fuente: https://github.com/awslabs/mcp/blob/main/README.md

@@ -77,7 +77,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### py-sdk (`py-sdk`)
 
 - **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 54/100
-- **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT. Es reciente y pequeño (~150 estrellas, polymarket-client-v0.18.0).
+- **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv o pip; API y permisos según función; consulta de datos públicos; hardware prerequisites; API de IA: no; Python y uv o pip; API y permisos según función; consulta de datos públicos.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add polymarket-client` — fuente: https://github.com/Polymarket/py-sdk/blob/main/README.md
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### open-sol-bot (`open-sol-bot`)
 
 - **Repo:** https://github.com/ChainBuff/open-sol-bot · Apache-2.0 · nivel 3 · 43/100
-- **Qué es:** OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Es pequeño (~400 estrellas, v0.2.1) y su último cambio es de diciembre de 2025; su README está en chino.
+- **Qué es:** OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Su último cambio es de diciembre de 2025 y su README está en chino.
 - **Cuándo elegirlo:** Casos: Estudiar un bot de seguimiento on-chain; Revisar una integración de Telegram con blockchain.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones; hardware prerequisites; API de IA: no; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/ChainBuff/open-sol-bot/blob/main/README.md

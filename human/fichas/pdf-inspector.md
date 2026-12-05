@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
+Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
 
 ## ¿Qué hace?
 

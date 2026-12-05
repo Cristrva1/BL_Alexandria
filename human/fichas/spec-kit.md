@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados. Muy activo (v1.4.0).
+Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados.
 
 ## ¿Qué hace?
 

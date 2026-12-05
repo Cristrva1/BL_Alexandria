@@ -238,7 +238,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NocoDB (`nocodb`)
 
 - **Repo:** https://github.com/nocodb/nocodb · Sustainable Use License (no OSI) · nivel 1 · 70/100 · alternativa en «Herramientas internas y bases de datos no-code»
-- **Qué es:** Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde enero de 2026 usa la Sustainable Use License (no es OSI) en sus ramas master y develop; su última versión es la 2026.11.0…
+- **Qué es:** Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde enero de 2026 usa la Sustainable Use License (no es OSI) en sus ramas master y develop.
 - **Cuándo elegirlo:** Casos: Mantener un inventario sencillo con vistas para distintas personas; Revisar datos de clientes en una interfaz tabular.
 - **Requisitos:** nivel 1: preparación sencilla; Docker;  carpeta de datos;  navegador; hardware prerequisites; API de IA: no; Docker; carpeta de datos; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nocodb/nocodb/blob/develop/README.md

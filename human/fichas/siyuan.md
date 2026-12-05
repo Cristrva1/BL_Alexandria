@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Muy activo; algunas funciones de sincronización en la nube requieren suscripción.
+Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.
 
 ## ¿Qué hace?
 

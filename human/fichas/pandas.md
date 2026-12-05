@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas. Muy activa.
+Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.
 
 ## ¿Qué hace?
 

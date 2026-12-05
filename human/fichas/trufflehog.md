@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua. Muy activa.
+Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.
 
 ## ¿Qué hace?
 

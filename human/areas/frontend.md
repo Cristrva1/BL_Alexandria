@@ -37,7 +37,7 @@ Piezas de interfaz y CSS para construir una web.
 | [Ant Design](../fichas/ant-design.md) | Lenguaje de diseño empresarial y librería de componentes React de Ant Group. | Sin clave propia de API de IA en la ruta básica |
 | [Astryx](../fichas/astryx.md) | Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero. | Sin clave propia de API de IA en la ruta básica |
 | [Chakra UI](../fichas/chakra-ui.md) | Sistema de componentes React accesibles para crear productos y sistemas de diseño con rapidez, compatible con Next.js RSC. | Sin clave propia de API de IA en la ruta básica |
-| [daisyUI](../fichas/daisyui.md) | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. | Sin clave propia de API de IA en la ruta básica |
+| [daisyUI](../fichas/daisyui.md) | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. | Sin clave propia de API de IA en la ruta básica |
 | [flexoki](../fichas/flexoki.md) | Paleta de color para texto, código e interfaces que puede servir de referencia al definir un sistema visual. | Sin clave propia de API de IA en la ruta básica |
 | [heroui](../fichas/heroui.md) | Librería de componentes React accesibles y lista para producción (React Aria + Tailwind), orientada a SaaS, dashboards y landings consistentes. | Sin clave propia de API de IA en la ruta básica |
 | [Lucide](../fichas/lucide.md) | Librería de más de 1500 iconos SVG consistentes, con paquetes para React, Vue y más. | Sin clave propia de API de IA en la ruta básica |

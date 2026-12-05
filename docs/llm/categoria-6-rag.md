@@ -36,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RAGFlow (`ragflow`)
 
 - **Repo:** https://github.com/infiniflow/ragflow · Apache-2.0 · nivel 3 · 82/100 · recomendado en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. Muy activo: la versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go…
+- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. La versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene…
 - **Cuándo elegirlo:** Casos: Consultar manuales de una organización; Combinar documentos en una base de conocimiento.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos; hardware prerequisites; API de IA: depends; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose -f docker-compose.yml up -d` — fuente: https://github.com/infiniflow/ragflow/blob/main/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LightRAG (`lightrag`)
 
 - **Repo:** https://github.com/HKUDS/LightRAG · MIT · nivel 2 · 66/100 · alternativa en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). MIT y muy activo; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal…
+- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). Licencia MIT; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.
 - **Cuándo elegirlo:** Casos: Consultar relaciones entre conceptos; Combinar búsqueda de grafos y vectores.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv; LLM; embeddings; almacenamiento; configuración .env; hardware prerequisites; API de IA: depends; Python y uv; LLM; embeddings; almacenamiento; configuración .env.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/LightRAG/blob/main/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Meilisearch (`meilisearch`)
 
 - **Repo:** https://github.com/meilisearch/meilisearch · MIT · nivel 1 · 58/100
-- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Proyecto muy popular y maduro con nube gestionada.
+- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Ofrece nube gestionada.
 - **Cuándo elegirlo:** Casos: añadir búsqueda instantánea con facetas a una web o aplicación; combinar búsqueda por palabras y semántica como capa de recuperación para RAG.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -it --rm -p 7700:7700 -v $(pwd)/meili_data:/meili_data getmeili/meilisearch:latest` — fuente: https://github.com/meilisearch/meilisearch/blob/main/README.md

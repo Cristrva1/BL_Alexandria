@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. Muy popular y activa (v4.0.0); el README lleva un patrocinio.
+Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.
 
 ## ¿Qué hace?
 

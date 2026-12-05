@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mem0 (`mem0`)
 
 - **Repo:** https://github.com/mem0ai/mem0 · Apache-2.0 · nivel 2 · 77/100 · recomendado en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. Muy activa; en abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con…
+- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. En abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco…
 - **Cuándo elegirlo:** Casos: Recordar preferencias de atención; Mantener contexto de una app entre conversaciones.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; LLM; embeddings; almacén; identificador ficticio de usuario; hardware prerequisites; API de IA: depends; Python; LLM; embeddings; almacén; identificador ficticio de usuario.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mem0ai` — fuente: https://github.com/mem0ai/mem0/blob/main/README.md
@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-mem (`claude-mem`)
 
 - **Repo:** https://github.com/thedotmack/claude-mem · Apache-2.0 · nivel 1 · 74/100 · recomendado en «Memoria persistente para agentes de código»
-- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
+- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
 - **Cuándo elegirlo:** Casos: Conservar decisiones entre sesiones; Recuperar el motivo de un cambio de código.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador; hardware prerequisites; API de IA: opcional; Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx claude-mem install` — fuente: https://github.com/thedotmack/claude-mem/blob/main/README.md
@@ -84,7 +84,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mempalace (`mempalace`)
 
 - **Repo:** https://github.com/MemPalace/mempalace · MIT · nivel 2 · 67/100
-- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
+- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
 - **Cuándo elegirlo:** Casos: Recuperar decisiones antiguas; Consultar archivos de contexto sin resúmenes destructivos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python o Docker; modelo de embeddings descargado; directorio de prueba; hardware prerequisites; API de IA: opcional; Python o Docker; modelo de embeddings descargado; directorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/MemPalace/mempalace/blob/develop/README.md
@@ -100,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Engram (`engram`)
 
 - **Repo:** https://github.com/Gentleman-Programming/engram · MIT · nivel 1 · 63/100 · alternativa en «Memoria persistente para agentes de código»
-- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Muy activa (v3.7.2) y parte del ecosistema Gentle-AI.
+- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.
 - **Cuándo elegirlo:** Casos: Recordar decisiones técnicas; Hacer una entrega de contexto entre sesiones.
 - **Requisitos:** nivel 1: preparación sencilla; Binario oficial o Go; cliente MCP; directorio de memoria de prueba; hardware prerequisites; API de IA: no; Binario oficial o Go; cliente MCP; directorio de memoria de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gentleman-programming/tap/engram` — fuente: https://github.com/Gentleman-Programming/engram/blob/main/README.md

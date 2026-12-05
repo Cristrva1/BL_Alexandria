@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Immich (`immich`)
 
 - **Repo:** https://github.com/immich-app/immich · AGPL-3.0 · nivel 2 · 81/100 · recomendado en «Gestión de fotos auto-hospedada»
-- **Qué es:** Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.
+- **Qué es:** Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.
 - **Cuándo elegirlo:** Casos: hacer copia automática de las fotos del móvil a tu propio servidor; buscar fotos por personas, lugares o descripciones sin enviar datos a la nube.
 - **Requisitos:** nivel 2: Docker Compose documentado paso a paso; app móvil lista; TypeScript, package.json; hardware model_dependent; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/immich-app/immich/blob/main/README.md

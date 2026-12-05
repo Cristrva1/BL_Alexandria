@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee-python (`crawlee-python`)
 
 - **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 66/100 · recomendado en «Crawlee (Node.js y Python)»
-- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Última versión: v1.11.5 (1 de diciembre de 2026).
+- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee (`crawlee`)
 
 - **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
-- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Última versión: v3.18.3 (3 de diciembre de 2026).
+- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js >=22.13; npm; navegador si eliges Playwright; hardware prerequisites; API de IA: no; Node.js >=22.13; npm; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx crawlee create my-crawler` — fuente: https://github.com/apify/crawlee/blob/master/README.md
@@ -118,7 +118,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Katana (`katana`)
 
 - **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 63/100
-- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.
+- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 - **Cuándo elegirlo:** Casos: descubrir los endpoints de una aplicación propia antes de una auditoría autorizada; mapear rutas generadas por JavaScript en un sitio de pruebas.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/projectdiscovery/katana/cmd/katana@latest` — fuente: https://github.com/projectdiscovery/katana/blob/dev/README.md

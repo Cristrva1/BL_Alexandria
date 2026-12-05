@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rubberband (`rubberband`)
 
 - **Repo:** https://github.com/breakfastquay/rubberband · GPL-2.0 · nivel 2 · 42/100
-- **Qué es:** Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible.
+- **Qué es:** Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible. No cambia desde marzo de 2025.
 - **Cuándo elegirlo:** Casos: Ajustar duración de una narración; Explorar cambio de tono.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Biblioteca o utilidad compilada; libsndfile; audio de prueba; hardware prerequisites; API de IA: no; Biblioteca o utilidad compilada; libsndfile; audio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/breakfastquay/rubberband/blob/default/README.md

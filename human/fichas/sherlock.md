@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. Muy popular; el README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
+Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
 
 ## ¿Qué hace?
 

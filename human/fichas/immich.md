@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.
+Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Estándar de facto en el ecosistema Python, usado por proyectos como FastAPI, pandas o Apache Airflow.
+Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Lo usan proyectos como FastAPI, pandas o Apache Airflow.
 
 ## ¿Qué hace?
 

@@ -150,7 +150,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### verl (`verl`)
 
 - **Repo:** https://github.com/verl-project/verl · Apache-2.0 · nivel 4 · 68/100 · recomendado en «Aprendizaje por refuerzo para LLM»
-- **Qué es:** Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow. Muy activo.
+- **Qué es:** Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow.
 - **Cuándo elegirlo:** Casos: entrenar un modelo de razonamiento con GRPO sobre problemas verificables; investigar nuevos algoritmos de RL para LLM a escala.
 - **Requisitos:** nivel 4: preparación pesada, requiere programar con él, necesita GPU, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --recursive https://github.com/verl-project/verl.git` — fuente: https://github.com/verl-project/verl/blob/main/docs/ascend_tutorial/en/get_start/install_guidance.rst
@@ -162,7 +162,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Axolotl (`axolotl`)
 
 - **Repo:** https://github.com/axolotl-ai-cloud/axolotl · Apache-2.0 · nivel 3 · 65/100 · alternativa en «Fine-tuning de LLM»
-- **Qué es:** Framework de código abierto (Apache-2.0) de Axolotl AI. Muy activo y usado por la comunidad de ajuste fino.
+- **Qué es:** Framework de código abierto (Apache-2.0) de Axolotl AI.
 - **Cuándo elegirlo:** Casos: ajustar un modelo abierto con QLoRA a partir de un archivo YAML; entrenar con GRPO o DPO en varias GPU.
 - **Requisitos:** nivel 3: fine-tuning por YAML; necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install axolotl[deepspeed]` — fuente: https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md
@@ -239,7 +239,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### bionemo-recipes (`bionemo-recipes`)
 
 - **Repo:** https://github.com/NVIDIA-BioNeMo/bionemo-recipes · — · nivel 1 · 37/100
-- **Qué es:** BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación). Es de nicho (~880 estrellas, v3.0.0).
+- **Qué es:** BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación).
 - **Cuándo elegirlo:** Casos: Estudiar modelos de secuencias biológicas; Reproducir un entrenamiento de investigación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados; hardware prerequisites; API de IA: no; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md

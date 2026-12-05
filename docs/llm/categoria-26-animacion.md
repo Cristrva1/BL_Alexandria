@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PixiJS (`pixijs`)
 
 - **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 73/100
-- **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, una de las más usadas para juegos y experiencias interactivas en navegador. Activa (v8 con WebGPU).
+- **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.
 - **Cuándo elegirlo:** Casos: crear un juego 2D o una experiencia interactiva para navegador; dibujar miles de elementos animados en una visualización web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm create pixi.js@latest` — fuente: https://github.com/pixijs/pixijs/blob/dev/README.md

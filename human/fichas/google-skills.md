@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. Muy activo, sin releases.
+Repositorio oficial de Google (Apache 2.0) con Agent Skills para sus productos, sobre todo Google Cloud. No tiene releases.
 
 ## ¿Qué hace?
 

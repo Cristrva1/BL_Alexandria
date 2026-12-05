@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CopilotKit (`copilotkit`)
 
 - **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 69/100 · recomendado en «Componentes de chat y copilotos para React»
-- **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Es muy activo (v1.88.0).
+- **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje…
 - **Cuándo elegirlo:** Casos: Añadir asistencia contextual a una app; Mostrar componentes generados a partir de respuestas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework compatible; backend de agente; proveedor del modelo; hardware prerequisites; API de IA: depends; Node; framework compatible; backend de agente; proveedor del modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx copilotkit@latest create` — fuente: https://github.com/CopilotKit/CopilotKit/blob/main/README.md
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### json-render (`json-render`)
 
 - **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 59/100
-- **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Es muy activo (v0.23.1, aún 0.x).
+- **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/vercel-labs/json-render/blob/main/README.md

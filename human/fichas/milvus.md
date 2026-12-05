@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.
+Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.
 
 ## ¿Qué hace?
 

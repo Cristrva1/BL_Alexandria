@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Muy activa; tiene web con búsqueda y un Learning Hub.
+Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.
 
 ## ¿Qué hace?
 

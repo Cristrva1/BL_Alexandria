@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores. Muy popular y activa.
+Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores.
 
 ## ¿Qué hace?
 

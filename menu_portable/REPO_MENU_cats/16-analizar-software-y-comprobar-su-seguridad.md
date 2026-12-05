@@ -1128,7 +1128,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `dirsearch`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=security
 
-**Qué es:** Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.
+**Qué es:** Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.
 **Stack:** Python, Dockerfile, pyproject.toml, requirements.txt, setup.py
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.

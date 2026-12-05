@@ -305,7 +305,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 | 2026-11-16 | [dlt (data load tool)](fichas/dlt.md) | Biblioteca Python para cargar datos de APIs, bases de datos y archivos en destinos como DuckDB, Postgres o almacenes en la nube, con esquema y carga incremental. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-16 | [dlib](fichas/dlib.md) | Toolkit C++ con bindings de Python para aprendizaje automático y visión: detección de caras, 68 puntos faciales, seguimiento de objetos y optimización. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-16 | [discord.js](fichas/discord-js.md) | Módulo Node.js de referencia para interactuar con la API de Discord y crear bots, con paquetes para voz, REST y gateway. | Sin clave propia de API de IA en la ruta básica |
-| 2026-11-16 | [dirsearch](fichas/dirsearch.md) | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio. | Sin clave propia de API de IA en la ruta básica |
+| 2026-11-16 | [dirsearch](fichas/dirsearch.md) | Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-16 | [Detectron2](fichas/detectron2.md) | Biblioteca de Meta AI para detección de objetos y segmentación (instancias, panóptica, keypoints) sobre PyTorch, con un zoo de modelos preentrenados. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-16 | [Elastic detection-rules](fichas/detection-rules.md) | Reglas de detección de Elastic Security (ELv2): punto de partida para SIEM Elastic; licencia no OSI. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-16 | [Dependency-Track](fichas/dependency-track.md) | Plataforma OWASP que ingiere SBOM CycloneDX y vigila de forma continua vulnerabilidades, licencias y riesgo de los componentes de tus proyectos. | Sin clave propia de API de IA en la ruta básica |
@@ -756,7 +756,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 | 2026-11-10 | [DSPy](fichas/dspy.md) | Framework de Stanford para programar modelos de lenguaje en vez de escribir prompts a mano. | Depende de la ruta elegida |
 | 2026-11-10 | [Docling](fichas/docling.md) | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON listos para IA. | API de IA opcional |
 | 2026-11-10 | [DeepEval](fichas/deepeval.md) | Framework de evaluación de LLM al estilo pytest, con decenas de métricas listas. | API de IA opcional |
-| 2026-11-10 | [daisyUI](fichas/daisyui.md) | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. | Sin clave propia de API de IA en la ruta básica |
+| 2026-11-10 | [daisyUI](fichas/daisyui.md) | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-10 | [D3.js](fichas/d3.md) | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y HTML. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-10 | [CosyVoice](fichas/cosyvoice.md) | Modelo de voz multilingüe del equipo Qwen con inferencia, entrenamiento y despliegue. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-10 | [CopilotKit](fichas/copilotkit.md) | Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. | Depende de la ruta elegida |
@@ -879,7 +879,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 | 2026-06-23 | [remotion](fichas/remotion.md) | Framework de React para crear videos por código y renderizar composiciones con contenido y tiempos definidos. | API de IA opcional |
 | 2026-06-23 | [Real-ESRGAN](fichas/real-esrgan.md) | Modelo y herramientas de superresolución para ampliar y mejorar visualmente imágenes o video, con posible generación de detalles nuevos. | Sin clave propia de API de IA en la ruta básica |
 | 2026-06-23 | [react-three-fiber](fichas/react-three-fiber.md) | Renderer de React para three.js que expresa escenas 3D como componentes declarativos y reactivos. | Sin clave propia de API de IA en la ruta básica |
-| 2026-06-23 | [public-apis](fichas/public-apis.md) | Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos. | Sin clave propia de API de IA en la ruta básica |
+| 2026-06-23 | [public-apis](fichas/public-apis.md) | Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos. | Sin clave propia de API de IA en la ruta básica |
 | 2026-06-23 | [prompt-master](fichas/prompt-master.md) | Skill de Claude que ayuda a formular encargos para distintas herramientas de IA; no garantiza ahorro de tokens. | Sin clave propia de API de IA en la ruta básica |
 | 2026-06-23 | [ppt-master](fichas/ppt-master.md) | Herramientas e instrucciones para que un agente cree presentaciones PowerPoint editables a partir de documentos. | API de IA opcional |
 | 2026-06-23 | [posthog](fichas/posthog.md) | Plataforma de product analytics y eventos para entender el comportamiento de usuarios, con funnels, session replay y feature flags en una sola suite. | API de IA opcional |

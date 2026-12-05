@@ -189,7 +189,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `daisyui`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=ui,design,javascript
 
-**Qué es:** La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.
+**Qué es:** Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.
 **Stack:** Proyecto con Tailwind compatible; Node y gestor de paquetes
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La biblioteca no requiere IA; plantillas o servicios comerciales relacionados son opcionales
@@ -524,7 +524,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `radix-primitives`, `flexoki`, `lucide`
 
 ## `onlook`
-role=app · exec=local · setup=easy · mcp=False · prov=anthropic · tags=design,ui,coding-agent,typescript
+role=app · exec=local · setup=easy · mcp=True · prov=anthropic · tags=design,ui,coding-agent,typescript
 
 **Qué es:** Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.
 **Stack:** Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex

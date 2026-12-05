@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Última versión: v4.1.28 (26 de noviembre de 2026).
+Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.
+Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
 
 ## ¿Qué hace?
 

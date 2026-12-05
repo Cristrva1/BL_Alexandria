@@ -66,7 +66,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NetBird (`netbird`)
 
 - **Repo:** https://github.com/netbirdio/netbird · BSD-3-Clause + AGPL-3.0 (management, signal, relay) · nivel 2 · 63/100 · alternativa en «Redes privadas tipo mesh (WireGuard)»
-- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Muy activa, con nube de pago.
+- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.
 - **Cuándo elegirlo:** Casos: conectar servidores y equipos remotos sin abrir puertos; dar acceso a la red interna con SSO y políticas por grupo.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://pkgs.netbird.io/install.sh | sh` — fuente: https://docs.netbird.io/get-started/install/linux
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### frp (`frp`)
 
 - **Repo:** https://github.com/fatedier/frp · Apache-2.0 · nivel 2 · 59/100
-- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.
+- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.
 - **Cuándo elegirlo:** Casos: acceder por SSH a un equipo de casa detrás de NAT; publicar temporalmente un servicio web local usando tu propio VPS.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/fatedier/frp/blob/dev/README.md

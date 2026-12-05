@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de código abierto (Apache-2.0) de Axolotl AI. Muy activo y usado por la comunidad de ajuste fino.
+Framework de código abierto (Apache-2.0) de Axolotl AI.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Muy activo; sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
+Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
 
 ## ¿Qué hace?
 

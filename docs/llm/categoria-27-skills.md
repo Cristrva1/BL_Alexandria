@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ui-ux-pro-max-skill (`ui-ux-pro-max-skill`)
 
 - **Repo:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · MIT · nivel 1 · 73/100 · recomendado en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. Muy popular y activa (v2.15.0); el README promociona otros productos del mismo equipo.
+- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.
 - **Cuándo elegirlo:** Casos: Preparar un sistema de diseño; Revisar un formulario.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; Python para las utilidades según ruta; agente; brief; hardware prerequisites; API de IA: no; Node; Python para las utilidades según ruta; agente; brief.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### taste-skill (`taste-skill`)
 
 - **Repo:** https://github.com/Leonxlnx/taste-skill · MIT · nivel 1 · 70/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.
+- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.
 - **Cuándo elegirlo:** Casos: Preparar una web de empresa; Revisar dirección visual de una landing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 22+; Chrome, Edge o Chromium; agente; brief de sitio; hardware prerequisites; API de IA: no; Node 22+; Chrome, Edge o Chromium; agente; brief de sitio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` — fuente: https://github.com/Leonxlnx/taste-skill/blob/main/README.md
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### impeccable (`impeccable`)
 
 - **Repo:** https://github.com/pbakaus/impeccable · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).
+- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Auditar una interfaz; Pulir un componente concreto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node para instalador; agente; Chrome o Edge para revisión de página; hardware prerequisites; API de IA: opcional; Node para instalador; agente; Chrome o Edge para revisión de página.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx impeccable install` — fuente: https://github.com/pbakaus/impeccable/blob/main/README.md
@@ -295,7 +295,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Creative Architect (`creative-architect`)
 
 - **Repo:** https://github.com/Hainrixz/creative-architect · MIT · nivel 1 · 40/100
-- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA. Muy nuevo y con poca adopción (v1.0.1, 24 estrellas).
+- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.
 - **Cuándo elegirlo:** Casos: Preparar una foto de producto; Planificar un anuncio UGC.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto; hardware prerequisites; API de IA: opcional; Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/creative-architect/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros. Es uno de los proyectos más populares del ecosistema y está en desarrollo activo (langchain-core 1.8.1).
+Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros.
 
 ## ¿Qué hace?
 

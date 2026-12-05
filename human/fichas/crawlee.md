@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Última versión: v3.18.3 (3 de diciembre de 2026).
+Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

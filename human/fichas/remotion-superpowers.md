@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Remotion Superpowers, plugin que conecta voz en off, música, efectos, material de archivo, imágenes y clips de IA, subtítulos y un ciclo de revisión con Remotion a través del agente, de DojoCodingLabs. Licencia MIT. Es de nicho (~170 estrellas, v2.3.0).
+Remotion Superpowers, plugin que conecta voz en off, música, efectos, material de archivo, imágenes y clips de IA, subtítulos y un ciclo de revisión con Remotion a través del agente, de DojoCodingLabs. Licencia MIT.
 
 ## ¿Qué hace?
 

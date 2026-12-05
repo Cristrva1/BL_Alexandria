@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de código abierto (MIT) para gráficos 2D en la web, una de las más usadas para juegos y experiencias interactivas en navegador. Activa (v8 con WebGPU).
+Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.
 
 ## ¿Qué hace?
 

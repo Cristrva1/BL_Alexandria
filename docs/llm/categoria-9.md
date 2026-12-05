@@ -34,7 +34,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `radix-primitives` | componentes | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
 | `magicui` | componentes | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
 | `tailwindcss` | estilos | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 76 | MIT (OSI permisiva) | sin grupo |
-| `daisyui` | estilos | La librería de componentes más popular para Tailwind CSS, con clases semánticas… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
+| `daisyui` | estilos | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
 | `normalize.css` | estilos | Hoja de estilos que normaliza los defaults entre navegadores para partir de una… | 2 Intermedio | 49 | MIT (OSI permisiva) | sin grupo |
 | `flexoki` | estilos | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 45 | MIT (OSI permisiva) | sin grupo |
 | `open-design` | diseno | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 78 | Apache-2.0 (OSI permisiva) | recomendado |
@@ -128,7 +128,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Lucide (`lucide`)
 
 - **Repo:** https://github.com/lucide-icons/lucide · ISC · nivel 2 · 65/100
-- **Qué es:** Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather). Es muy activa (1.73.0).
+- **Qué es:** Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather).
 - **Cuándo elegirlo:** Casos: Unificar iconos de navegación; Ilustrar acciones en una interfaz.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Paquete para tu framework o archivos SVG; proyecto web; hardware prerequisites; API de IA: no; Paquete para tu framework o archivos SVG; proyecto web.
 - **Instalación (documentada en la fuente; no ejecutada):** `pnpm add lucide-static` — fuente: https://github.com/lucide-icons/lucide/blob/main/docs/guide/installation.md
@@ -151,7 +151,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### heroui (`heroui`)
 
 - **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc. Es madura y muy activa (v3.2.7).
+- **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.
 - **Cuándo elegirlo:** Casos: Construir formularios accesibles; Crear una interfaz con temas compartidos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Tailwind CSS v4 y configuración según guía; Node; hardware prerequisites; API de IA: no; React; Tailwind CSS v4 y configuración según guía; Node.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install @heroui/styles @heroui/react` — fuente: https://github.com/heroui-inc/heroui/blob/v3/README.md
@@ -198,7 +198,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mantine (`mantine`)
 
 - **Repo:** https://github.com/mantinedev/mantine · MIT · nivel 2 · 58/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective. Madura y muy activa.
+- **Qué es:** Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective.
 - **Cuándo elegirlo:** Casos: montar un panel de administración con formularios, tablas y gráficos; prototipar una app React con componentes accesibles y modo oscuro.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mantinedev/mantine/blob/master/README.md
@@ -233,7 +233,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### tailwindcss (`tailwindcss`)
 
 - **Repo:** https://github.com/tailwindlabs/tailwindcss · MIT · nivel 2 · 76/100
-- **Qué es:** Framework CSS utility-first (MIT) de Tailwind Labs. Es el estándar de facto en muchos stacks modernos de frontend, muy maduro y activo (v4.3.5).
+- **Qué es:** Framework CSS utility-first (MIT) de Tailwind Labs.
 - **Cuándo elegirlo:** Casos: Diseñar un formulario responsive; Definir colores y espaciado consistentes.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto Vite u otra integración elegida; Node; hardware prerequisites; API de IA: no; Proyecto Vite u otra integración elegida; Node.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://tailwindcss.com/docs/installation/using-vite
@@ -357,7 +357,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CopilotKit (`copilotkit`)
 
 - **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 69/100 · recomendado en «Componentes de chat y copilotos para React»
-- **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Es muy activo (v1.88.0).
+- **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje…
 - **Cuándo elegirlo:** Casos: Añadir asistencia contextual a una app; Mostrar componentes generados a partir de respuestas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework compatible; backend de agente; proveedor del modelo; hardware prerequisites; API de IA: depends; Node; framework compatible; backend de agente; proveedor del modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx copilotkit@latest create` — fuente: https://github.com/CopilotKit/CopilotKit/blob/main/README.md
@@ -415,7 +415,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### json-render (`json-render`)
 
 - **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 59/100
-- **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Es muy activo (v0.23.1, aún 0.x).
+- **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/vercel-labs/json-render/blob/main/README.md

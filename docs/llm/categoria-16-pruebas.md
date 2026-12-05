@@ -33,7 +33,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `hashcat` | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara… | 2 Intermedio | 62 | MIT (sin licencia detectada) | recomendado |
 | `wrongsecrets` | Aplicación vulnerable de OWASP con retos sobre cómo no gestionar secretos en… | 1 Básico | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `nettacker` | Marco OWASP de pruebas de penetración automatizadas: escaneo de puertos… | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `dirsearch` | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en… | 1 Básico | 58 | — (OSI copyleft) | alternativa |
+| `dirsearch` | Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en… | 1 Básico | 58 | — (OSI copyleft) | alternativa |
 | `feroxbuster` | Dirbuster rápido en Rust con recursión, filtros y salidas flexibles para… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
 | `securecodebox` | Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en… | 4 Experto | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `webgoat` | Aplicación web deliberadamente insegura de OWASP con lecciones guiadas para… | 1 Básico | 58 | GPL-2.0-or-later (OSI copyleft) | alternativa |

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Última versión: v4.9.0 (2 de diciembre de 2026).
+Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.
 
 ## ¿Qué hace?
 

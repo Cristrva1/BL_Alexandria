@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MinerU (`mineru`)
 
 - **Repo:** https://github.com/opendatalab/MinerU · Apache-2.0 con condiciones adicionales · nivel 2 · 68/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales; muy activa…
+- **Qué es:** Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales.
 - **Cuándo elegirlo:** Casos: Preparar PDFs complejos para un índice; Extraer tablas y fórmulas de un documento propio.
 - **Requisitos:** nivel 2: preparación media; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido; hardware prerequisites; API de IA: opcional; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install -U "mineru>=4.0,<5"` — fuente: https://github.com/opendatalab/MinerU/blob/master/README.md
@@ -84,7 +84,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Xberg (antes Kreuzberg) (`xberg`)
 
 - **Repo:** https://github.com/xberg-io/xberg · MIT · nivel 2 · 63/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre. Muy activo.
+- **Qué es:** Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre.
 - **Cuándo elegirlo:** Casos: preparar documentos variados (PDF, Office, correos, archivos comprimidos) para un sistema RAG; extraer texto y tablas de escaneos con OCR en lote sin GPU.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Rust, Cargo.toml, composer.json, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install xberg` — fuente: https://github.com/xberg-io/xberg/blob/main/README.md
@@ -143,7 +143,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PDF Inspector (`pdf-inspector`)
 
 - **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 56/100
-- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
+- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
 - **Cuándo elegirlo:** Casos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba; hardware prerequisites; API de IA: no; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pdf-inspector` — fuente: https://github.com/firecrawl/pdf-inspector/blob/main/README.md
@@ -241,7 +241,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Stirling-PDF (`stirling-pdf`)
 
 - **Repo:** https://github.com/Stirling-Tools/Stirling-PDF · MIT + licencia propietaria (app/proprietary/, app/saas/) · nivel 1 · 76/100 · recomendado en «Suites de herramientas PDF»
-- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.
+- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.
 - **Cuándo elegirlo:** Casos: Preparar un expediente de prueba; Separar y convertir documentos desde una interfaz.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor; hardware prerequisites; API de IA: no; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` — fuente: https://github.com/Stirling-Tools/Stirling-PDF/blob/main/README.md
@@ -253,7 +253,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PDFMathTranslate (`pdfmathtranslate`)
 
 - **Repo:** https://github.com/PDFMathTranslate/PDFMathTranslate · AGPL-3.0 · nivel 1 · 68/100
-- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Muy activa (v1.9.11) y con servicio público gratuito en línea.
+- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Tiene servicio público gratuito en línea.
 - **Cuándo elegirlo:** Casos: Leer un artículo en otro idioma; Crear una versión bilingüe de documentación propia.
 - **Requisitos:** nivel 1: preparación sencilla; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba; hardware prerequisites; API de IA: depends; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md
@@ -305,7 +305,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### paperless-ngx (`paperless-ngx`)
 
 - **Repo:** https://github.com/paperless-ngx/paperless-ngx · GPL-3.0 · nivel 2 · 79/100
-- **Qué es:** Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Muy activo (v3.4.2), con demo pública.
+- **Qué es:** Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Tiene demo pública.
 - **Cuándo elegirlo:** Casos: Organizar recibos de prueba; Construir un archivo documental buscable.
 - **Requisitos:** nivel 2: Docker Compose con script de instalación; Docker o entorno de la guía; directorio persistente; idiomas OCR; documentos ficticios; hardware prerequisites; API de IA: no; Docker o entorno de la guía; directorio persistente; idiomas OCR; documentos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/setup.md

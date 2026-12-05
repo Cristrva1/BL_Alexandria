@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. Muy activa; el README lleva patrocinadores.
+Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
 
 ## ¿Qué hace?
 

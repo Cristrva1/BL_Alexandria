@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Última versión: v2.3.0 (24 de noviembre de 2026).
+Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.
 
 ## ¿Qué hace?
 

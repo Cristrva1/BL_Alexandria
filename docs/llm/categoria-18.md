@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### twenty-main (`twenty-main`)
 
 - **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 75/100 · recomendado en «CRM y ERP auto-hospedados»
-- **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. Es muy activo (versión 2.58 en 2026); su licencia no figura como estándar en GitHub y combina…
+- **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código…
 - **Cuándo elegirlo:** Casos: Modelar un proceso comercial propio; Desarrollar una app sobre un CRM.
 - **Requisitos:** nivel 3: preparación pesada; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI; hardware prerequisites; API de IA: opcional; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g twenty` — fuente: https://github.com/twentyhq/twenty/blob/main/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ERPNext (`erpnext`)
 
 - **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 74/100 · alternativa en «CRM y ERP auto-hospedados»
-- **Qué es:** Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. Es maduro y muy activo (serie v16 en 2026), con hospedaje gestionado opcional en Frappe Cloud.
+- **Qué es:** Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.
 - **Cuándo elegirlo:** Casos: Evaluar inventario y ventas; Estudiar un ERP con datos de muestra.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba; hardware prerequisites; API de IA: no; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/frappe/erpnext/blob/develop/README.md

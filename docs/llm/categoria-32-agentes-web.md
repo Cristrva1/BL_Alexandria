@@ -99,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Nanobrowser (`nanobrowser`)
 
 - **Repo:** https://github.com/nanobrowser/nanobrowser · Apache-2.0 · nivel 1 · 59/100
-- **Qué es:** Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales. Muy activa.
+- **Qué es:** Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales.
 - **Cuándo elegirlo:** Casos: automatizar tareas repetitivas en webs donde ya tienes la sesión iniciada; investigar y resumir información de varias páginas desde el panel lateral. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; hardware model_dependent; API de IA: opcional; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/nanobrowser/nanobrowser.git` — fuente: https://github.com/nanobrowser/nanobrowser/blob/master/README.md
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Steel Browser (`steel-browser`)
 
 - **Repo:** https://github.com/steel-dev/steel-browser · Apache-2.0 · nivel 2 · 56/100
-- **Qué es:** Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud. Muy activo.
+- **Qué es:** Proyecto de código abierto (Apache-2.0) de Steel, la base autoalojable de su servicio comercial Steel Cloud.
 - **Cuándo elegirlo:** Casos: dar a un agente de IA un navegador aislado y persistente sin montar infraestructura; extraer páginas o capturas mediante una API REST propia.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 3000:3000 -p 9223:9223 ghcr.io/steel-dev/steel-browser` — fuente: https://github.com/steel-dev/steel-browser/blob/main/README.md

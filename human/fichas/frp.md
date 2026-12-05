@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.
+Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.
 
 ## ¿Qué hace?
 

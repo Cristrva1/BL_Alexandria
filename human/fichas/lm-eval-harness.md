@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de evaluación de código abierto (MIT) de EleutherAI. Estándar de facto: es el motor del Open LLM Leaderboard de Hugging Face y lo usan muchos laboratorios. Activo.
+Framework de evaluación de código abierto (MIT) de EleutherAI. Es el motor del Open LLM Leaderboard de Hugging Face.
 
 ## ¿Qué hace?
 

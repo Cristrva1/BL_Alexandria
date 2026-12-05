@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCode (`opencode`)
 
 - **Repo:** https://github.com/anomalyco/opencode · MIT · nivel 1 · 82/100 · recomendado en «Agentes de programación en terminal»
-- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Última versión: v2.4.5 (4 de diciembre de 2026).
+- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comprender un repositorio nuevo; Planificar una corrección pequeña.
 - **Requisitos:** nivel 1: preparación sencilla; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama; hardware prerequisites; API de IA: opcional; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @opencode/cli@latest      # or bun/pnpm/yarn` — fuente: https://github.com/anomalyco/opencode/blob/dev/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qwen Code (`qwen-code`)
 
 - **Repo:** https://github.com/QwenLM/qwen-code · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 - **Cuándo elegirlo:** Casos: pedir desde la terminal cambios y pruebas en un repositorio; usar un modelo local o de Qwen como agente de código sin depender de un único proveedor. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; hardware model_dependent; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @qwen-code/qwen-code@latest` — fuente: https://github.com/QwenLM/qwen-code/blob/main/README.md
@@ -152,7 +152,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiMo-Code (`mimo-code`)
 
 - **Repo:** https://github.com/XiaomiMiMo/MiMo-Code · MIT · nivel 2 · 50/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Última versión: v0.1.18 (27 de noviembre de 2026).
+- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente de terminal; Estudiar memoria y herramientas del proyecto.
 - **Requisitos:** nivel 2: preparación media; Terminal; cuenta o proveedor admitido; carpeta de prueba; hardware prerequisites; API de IA: opcional; Terminal; cuenta o proveedor admitido; carpeta de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/XiaomiMiMo/MiMo-Code/blob/main/README.md
@@ -193,7 +193,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cline (`cline`)
 
 - **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Agentes de código en el editor»
-- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Última versión: v4.1.28 (26 de noviembre de 2026).
+- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explicar un error de código; Comparar una propuesta antes de editar.
 - **Requisitos:** nivel 1: preparación sencilla; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g cline` — fuente: https://github.com/cline/cline/blob/main/README.md
@@ -205,7 +205,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Zed (`zed`)
 
 - **Repo:** https://github.com/zed-industries/zed · GPL-3.0 (Apache-2.0 en componentes marcados) · nivel 1 · 64/100
-- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.
+- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.
 - **Cuándo elegirlo:** Casos: editar código con un editor rápido y colaborar en tiempo real; usar Claude Code, Gemini CLI o Codex dentro del editor por ACP.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask zed` — fuente: https://github.com/zed-industries/zed/blob/main/docs/src/installation.md
@@ -227,7 +227,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kilo Code (`kilocode`)
 
 - **Repo:** https://github.com/Kilo-Org/kilocode · MIT · nivel 2 · 60/100 · alternativa en «Agentes de código en el editor»
-- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
+- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
 - **Cuándo elegirlo:** Casos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, package.json; API de IA: sí.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @kilocode/cli` — fuente: https://github.com/Kilo-Org/kilocode/blob/main/README.md
@@ -250,7 +250,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenHands (`openhands`)
 
 - **Repo:** https://github.com/OpenHands/OpenHands · MIT · nivel 2 · 74/100 · recomendado en «Agentes que resuelven issues de software»
-- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Última versión: v1.49.0 (5 de diciembre de 2026).
+- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Centralizar sesiones de agentes; Preparar una automatización de ingeniería.
 - **Requisitos:** nivel 2: preparación media; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend; hardware prerequisites; API de IA: opcional; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenHands/OpenHands/blob/main/README.md

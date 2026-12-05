@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. Muy activo, pero el propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.
+Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. El propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.
 
 ## ¿Qué hace?
 

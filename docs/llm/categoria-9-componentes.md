@@ -110,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Lucide (`lucide`)
 
 - **Repo:** https://github.com/lucide-icons/lucide · ISC · nivel 2 · 65/100
-- **Qué es:** Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather). Es muy activa (1.73.0).
+- **Qué es:** Biblioteca open source de más de 1.600 iconos SVG consistentes. El LICENSE es ISC (GitHub lo marca NOASSERTION porque incluye partes heredadas de Feather).
 - **Cuándo elegirlo:** Casos: Unificar iconos de navegación; Ilustrar acciones en una interfaz.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Paquete para tu framework o archivos SVG; proyecto web; hardware prerequisites; API de IA: no; Paquete para tu framework o archivos SVG; proyecto web.
 - **Instalación (documentada en la fuente; no ejecutada):** `pnpm add lucide-static` — fuente: https://github.com/lucide-icons/lucide/blob/main/docs/guide/installation.md
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### heroui (`heroui`)
 
 - **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc. Es madura y muy activa (v3.2.7).
+- **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.
 - **Cuándo elegirlo:** Casos: Construir formularios accesibles; Crear una interfaz con temas compartidos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Tailwind CSS v4 y configuración según guía; Node; hardware prerequisites; API de IA: no; React; Tailwind CSS v4 y configuración según guía; Node.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install @heroui/styles @heroui/react` — fuente: https://github.com/heroui-inc/heroui/blob/v3/README.md
@@ -180,7 +180,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mantine (`mantine`)
 
 - **Repo:** https://github.com/mantinedev/mantine · MIT · nivel 2 · 58/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective. Madura y muy activa.
+- **Qué es:** Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective.
 - **Cuándo elegirlo:** Casos: montar un panel de administración con formularios, tablas y gráficos; prototipar una app React con componentes accesibles y modo oscuro.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mantinedev/mantine/blob/master/README.md

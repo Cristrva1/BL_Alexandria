@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
+Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
 
 ## ¿Qué hace?
 

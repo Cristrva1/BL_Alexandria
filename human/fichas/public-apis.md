@@ -2,7 +2,7 @@
 
 # 🌍 public-apis
 
-> Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
+> Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
 
 ## Cuándo elegir esta ficha
 

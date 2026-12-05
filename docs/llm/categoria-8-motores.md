@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### magnitude (`magnitude`)
 
 - **Repo:** https://github.com/magnitudedev/magnitude · Apache-2.0 · nivel 3 · 63/100
-- **Qué es:** Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Reciente y muy activo (CLI 0.2.17), con app de escritorio y CLI.
+- **Qué es:** Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Tiene app de escritorio y CLI.
 - **Cuándo elegirlo:** Casos: Servir un modelo local a Codex; Comparar backends de inferencia en tu equipo.
 - **Requisitos:** nivel 3: preparación pesada; Sistema y acelerador compatibles; pesos; espacio de caché para optimización; hardware prerequisites; API de IA: no; Sistema y acelerador compatibles; pesos; espacio de caché para optimización.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://magnitude.dev/install.sh | sh` — fuente: https://github.com/magnitudedev/magnitude/blob/main/README.md
@@ -98,7 +98,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### llmfit (`llmfit`)
 
 - **Repo:** https://github.com/AlexsJones/llmfit · MIT · nivel 1 · 62/100
-- **Qué es:** Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Proyecto de 2026 muy activo (v1.1.20).
+- **Qué es:** Herramienta de terminal de código abierto (MIT) escrita en Rust por Alex Jones que calcula qué LLM puede ejecutar tu hardware. Es un proyecto de 2026.
 - **Cuándo elegirlo:** Casos: Elegir un modelo antes de descargarlo; Comparar requisitos de dos cuantizaciones.
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; acceso a datos de hardware; hardware prerequisites; API de IA: no; Binario para tu sistema; acceso a datos de hardware.
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install --exact --id AlexsJones.llmfit` — fuente: https://github.com/AlexsJones/llmfit/blob/main/README.md
@@ -186,7 +186,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### KoboldCpp (`koboldcpp`)
 
 - **Repo:** https://github.com/LostRuins/koboldcpp · AGPL-3.0 · nivel 3 · 47/100 · alternativa en «Motores para correr LLM en local»
-- **Qué es:** Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp. Fork establecido y muy activo, con versiones frecuentes.
+- **Qué es:** Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp.
 - **Cuándo elegirlo:** Casos: chatear o escribir historias con un modelo local sin instalar dependencias; dar a otras apps una API local compatible con OpenAI u Ollama. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación sencilla, necesita GPU; C++, CMakeLists.txt, requirements.txt; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/LostRuins/koboldcpp.git` — fuente: https://github.com/LostRuins/koboldcpp/blob/concedo/README.md

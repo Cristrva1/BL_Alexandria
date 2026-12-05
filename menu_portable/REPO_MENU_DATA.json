@@ -30742,8 +30742,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
-      "desc": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+      "one": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+      "desc": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
       "stack": "Navegador; necesidad concreta de datos",
       "repo": "https://github.com/public-apis/public-apis",
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
@@ -43026,8 +43026,8 @@
         ],
         "installation_tested": false
       },
-      "one": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
-      "desc": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
+      "one": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
+      "desc": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
       "stack": "Proyecto con Tailwind compatible; Node y gestor de paquetes",
       "repo": "https://github.com/saadeghi/daisyui",
       "install": "npm i -D daisyui@latest",
@@ -44268,7 +44268,7 @@
       "complejidad": 2,
       "puntuacion": 56,
       "grupo": "g-editores-visuales-de-diseno-con-ia",
-      "mcp": false,
+      "mcp": true,
       "prov": [
         "anthropic"
       ],
@@ -70880,8 +70880,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
-      "desc": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+      "one": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+      "desc": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
       "stack": "Python, Dockerfile, pyproject.toml, requirements.txt, setup.py",
       "repo": "https://github.com/maurosoria/dirsearch",
       "install": "pip3 install git+https://github.com/maurosoria/dirsearch.git",
@@ -120503,7 +120503,7 @@
         "local_note": "CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas",
         "cost_note": "La ejecución local no necesita API de pago; hardware y modelos tienen sus costes y condiciones; el servicio web tiene términos independientes",
         "hardware_note": "Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
           "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md"
@@ -120532,7 +120532,7 @@
         "command_status": "documented",
         "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
         "action": "Genera una pieza muy corta y revisa duración, coherencia y recursos consumidos",
@@ -120551,7 +120551,7 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
         "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
         "previous_source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
@@ -122124,7 +122124,7 @@
         "local_note": "El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma",
         "cost_note": "La ruta propia no exige API; GPU, datos y licencias de componentes aparte",
         "hardware_note": "Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
           "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
@@ -122155,7 +122155,7 @@
         "command_status": "documented",
         "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
         "action": "Sintetiza una frase corta con una voz autorizada y compara inteligibilidad antes de entrenar",
@@ -122174,7 +122174,7 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
         "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
         "previous_source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",

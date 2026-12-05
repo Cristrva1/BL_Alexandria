@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mem0 (`mem0`)
 
 - **Repo:** https://github.com/mem0ai/mem0 · Apache-2.0 · nivel 2 · 77/100 · recomendado en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. Muy activa; en abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con…
+- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. En abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco…
 - **Cuándo elegirlo:** Casos: Recordar preferencias de atención; Mantener contexto de una app entre conversaciones.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; LLM; embeddings; almacén; identificador ficticio de usuario; hardware prerequisites; API de IA: depends; Python; LLM; embeddings; almacén; identificador ficticio de usuario.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mem0ai` — fuente: https://github.com/mem0ai/mem0/blob/main/README.md
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-mem (`claude-mem`)
 
 - **Repo:** https://github.com/thedotmack/claude-mem · Apache-2.0 · nivel 1 · 74/100 · recomendado en «Memoria persistente para agentes de código»
-- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
+- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
 - **Cuándo elegirlo:** Casos: Conservar decisiones entre sesiones; Recuperar el motivo de un cambio de código.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador; hardware prerequisites; API de IA: opcional; Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx claude-mem install` — fuente: https://github.com/thedotmack/claude-mem/blob/main/README.md
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mempalace (`mempalace`)
 
 - **Repo:** https://github.com/MemPalace/mempalace · MIT · nivel 2 · 67/100
-- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
+- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
 - **Cuándo elegirlo:** Casos: Recuperar decisiones antiguas; Consultar archivos de contexto sin resúmenes destructivos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python o Docker; modelo de embeddings descargado; directorio de prueba; hardware prerequisites; API de IA: opcional; Python o Docker; modelo de embeddings descargado; directorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/MemPalace/mempalace/blob/develop/README.md
@@ -119,7 +119,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Engram (`engram`)
 
 - **Repo:** https://github.com/Gentleman-Programming/engram · MIT · nivel 1 · 63/100 · alternativa en «Memoria persistente para agentes de código»
-- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Muy activa (v3.7.2) y parte del ecosistema Gentle-AI.
+- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.
 - **Cuándo elegirlo:** Casos: Recordar decisiones técnicas; Hacer una entrega de contexto entre sesiones.
 - **Requisitos:** nivel 1: preparación sencilla; Binario oficial o Go; cliente MCP; directorio de memoria de prueba; hardware prerequisites; API de IA: no; Binario oficial o Go; cliente MCP; directorio de memoria de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gentleman-programming/tap/engram` — fuente: https://github.com/Gentleman-Programming/engram/blob/main/README.md
@@ -190,7 +190,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RAGFlow (`ragflow`)
 
 - **Repo:** https://github.com/infiniflow/ragflow · Apache-2.0 · nivel 3 · 82/100 · recomendado en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. Muy activo: la versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go…
+- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. La versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene…
 - **Cuándo elegirlo:** Casos: Consultar manuales de una organización; Combinar documentos en una base de conocimiento.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos; hardware prerequisites; API de IA: depends; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose -f docker-compose.yml up -d` — fuente: https://github.com/infiniflow/ragflow/blob/main/README.md
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LightRAG (`lightrag`)
 
 - **Repo:** https://github.com/HKUDS/LightRAG · MIT · nivel 2 · 66/100 · alternativa en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). MIT y muy activo; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal…
+- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). Licencia MIT; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.
 - **Cuándo elegirlo:** Casos: Consultar relaciones entre conceptos; Combinar búsqueda de grafos y vectores.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv; LLM; embeddings; almacenamiento; configuración .env; hardware prerequisites; API de IA: depends; Python y uv; LLM; embeddings; almacenamiento; configuración .env.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/LightRAG/blob/main/README.md
@@ -258,7 +258,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Meilisearch (`meilisearch`)
 
 - **Repo:** https://github.com/meilisearch/meilisearch · MIT · nivel 1 · 58/100
-- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Proyecto muy popular y maduro con nube gestionada.
+- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Ofrece nube gestionada.
 - **Cuándo elegirlo:** Casos: añadir búsqueda instantánea con facetas a una web o aplicación; combinar búsqueda por palabras y semántica como capa de recuperación para RAG.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -it --rm -p 7700:7700 -v $(pwd)/meili_data:/meili_data getmeili/meilisearch:latest` — fuente: https://github.com/meilisearch/meilisearch/blob/main/README.md
@@ -313,7 +313,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Milvus (`milvus`)
 
 - **Repo:** https://github.com/milvus-io/milvus · Apache-2.0 · nivel 3 · 78/100 · recomendado en «Bases y librerías vectoriales»
-- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.
+- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.
 - **Cuándo elegirlo:** Casos: Buscar productos por similitud; Indexar embeddings a gran escala.
 - **Requisitos:** nivel 3: preparación pesada; Python para cliente; servidor o modo local según guía; vectores de prueba; hardware prerequisites; API de IA: no; Python para cliente; servidor o modo local según guía; vectores de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/milvus-io/milvus.git` — fuente: https://github.com/milvus-io/milvus/blob/master/README.md
@@ -337,7 +337,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chroma (`chroma`)
 
 - **Repo:** https://github.com/chroma-core/chroma · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
+- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
 - **Cuándo elegirlo:** Casos: Prototipar búsqueda semántica local; Filtrar fragmentos por metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Python; entorno virtual; dos documentos de prueba; hardware prerequisites; API de IA: no; Python; entorno virtual; dos documentos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install chromadb # python client` — fuente: https://github.com/chroma-core/chroma/blob/main/README.md

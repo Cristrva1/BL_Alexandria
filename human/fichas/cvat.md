@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, una de las herramientas de anotación de datos más usadas en visión por computador desde 2018. Es la base de CVAT Online y CVAT Enterprise (comerciales). Muy activa.
+Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, herramienta de anotación de datos para visión por computador. Es la base de CVAT Online y CVAT Enterprise (comerciales).
 
 ## ¿Qué hace?
 

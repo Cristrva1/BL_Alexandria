@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 
 ## ¿Qué hace?
 

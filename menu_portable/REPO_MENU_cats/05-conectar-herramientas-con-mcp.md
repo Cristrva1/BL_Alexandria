@@ -704,7 +704,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `public-apis`
 role=directory · exec=cloud · setup=easy · mcp=False · prov=— · tags=mcp,python
 
-**Qué es:** Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
+**Qué es:** Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
 **Stack:** Navegador; necesidad concreta de datos
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. Consultar el directorio es gratuito; algunas APIs solo tienen un cupo gratuito o requieren una cuenta comercial

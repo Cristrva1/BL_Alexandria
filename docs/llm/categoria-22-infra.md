@@ -153,7 +153,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agent Protocol (`agent-protocol`)
 
 - **Repo:** https://github.com/langchain-ai/agent-protocol · MIT · nivel 1 · 47/100
-- **Qué es:** Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT. Es una especificación de nicho (~700 estrellas).
+- **Qué es:** Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Diseñar una API de agentes; Comparar protocolos antes de implementar.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; nociones de HTTP; hardware prerequisites; API de IA: no; Navegador; nociones de HTTP.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/langchain-ai/agent-protocol/blob/main/README.md

@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Uptime Kuma (`uptime-kuma`)
 
 - **Repo:** https://github.com/louislam/uptime-kuma · MIT · nivel 1 · 76/100
-- **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.
+- **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
 - **Cuándo elegirlo:** Casos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios.
 - **Requisitos:** nivel 1: preparación sencilla; JavaScript, compose.yaml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` — fuente: https://github.com/louislam/uptime-kuma/blob/master/README.md
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Appwrite (`appwrite`)
 
 - **Repo:** https://github.com/appwrite/appwrite · BSD-3-Clause · nivel 2 · 72/100 · alternativa en «Backends como servicio auto-hospedados»
-- **Qué es:** Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.
+- **Qué es:** Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.
 - **Cuándo elegirlo:** Casos: dar backend completo a una app web o móvil sin escribir servidor; dejar que un agente de código opere un proyecto de backend vía MCP.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Cargo.toml, Dockerfile, composer.json, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/appwrite/appwrite/blob/main/README.md
@@ -122,7 +122,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Dokploy (`dokploy`)
 
 - **Repo:** https://github.com/Dokploy/dokploy · Apache-2.0 + licencia propietaria (/proprietary) · nivel 2 · 67/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Muy activo; ofrece Dokploy Cloud de pago.
+- **Qué es:** PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.
 - **Cuándo elegirlo:** Casos: desplegar tus aplicaciones y bases de datos en un VPS propio con interfaz web; levantar con un clic plantillas como Plausible o Cal.com.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Dockerfile, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -sSL https://dokploy.com/install.sh | bash` — fuente: https://github.com/Dokploy/dokploy/blob/canary/README.md

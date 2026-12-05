@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepFace (`deepface`)
 
 - **Repo:** https://github.com/serengil/deepface · MIT · nivel 3 · 70/100
-- **Qué es:** Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Muy popular y activa; su autor ofrece además una API gestionada (deepface.dev).
+- **Qué es:** Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Su autor ofrece además una API gestionada (deepface.dev).
 - **Cuándo elegirlo:** Casos: verificar si dos fotos propias o autorizadas corresponden a la misma persona; buscar una cara dentro de una carpeta de imágenes con consentimiento de las personas.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, necesita GPU; Python, Dockerfile, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install deepface` — fuente: https://github.com/serengil/deepface/blob/master/README.md

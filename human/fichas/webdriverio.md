@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad. Muy activo.
+Proyecto de código abierto (MIT) de la OpenJS Foundation, mantenido por la comunidad.
 
 ## ¿Qué hace?
 
@@ -47,7 +47,7 @@ Grupo **Automatización de navegador y pruebas E2E**: WebdriverIO ocupa la posic
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [playwright](playwright.md) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia. |
+| 1 | [playwright](playwright.md) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API. |
 | 2 | [Puppeteer](puppeteer.md) | 72 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
 | 3 | [Cypress](cypress.md) | 65 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
 | 4 | **WebdriverIO** (esta ficha) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |

@@ -129,7 +129,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Suricata (`suricata`)
 
 - **Repo:** https://github.com/OISF/suricata · GPL-2.0 · nivel 4 · 62/100
-- **Qué es:** Motor IDS/IPS open source de la OISF, estándar de facto junto a Zeek en SOC.
+- **Qué es:** Motor IDS/IPS open source de la OISF, que puede usarse junto a Zeek en un SOC.
 - **Cuándo elegirlo:** Casos: desplegar un sensor IDS en el perímetro de un lab; validar firmas contra tráfico de un ejercicio Red Team.
 - **Requisitos:** nivel 4: preparación difícil; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OISF/suricata/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Muy activo (v2.68.0). Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).
+SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).
 
 ## ¿Qué hace?
 

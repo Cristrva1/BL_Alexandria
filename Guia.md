@@ -1613,7 +1613,7 @@ uvx mcp-for-blender setup` (comprobar los pasos completos en la ficha).<br>
 
 #### 🌍 public-apis
 **Etiquetas:** Ejecución ☁️ cloud/API · Rol 📂 catálogo/recurso · Setup 🟢 fácil · ⭐ 499k<br>
-**Qué es:** Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.<br>
+**Qué es:** Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/public-apis/public-apis/blob/master/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar datos de clima para una demo; Comparar APIs públicas de geocodificación — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2762,7 +2762,7 @@ Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la ba
 
 #### 🎨 daisyUI ⭐
 **Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 42.8k<br>
-**Qué es:** La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.<br>
+**Qué es:** Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm i -D daisyui@latest` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2840,7 +2840,7 @@ docker compose up -d
 **Más:** [ficha completa](human/fichas/tldraw.md) · [GitHub](https://github.com/tldraw/tldraw)
 
 #### ✏️ Onlook
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 27.2k<br>
+**Etiquetas:** Ejecución 🏠 local · MCP 🔌 · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 27.2k<br>
 **Qué es:** Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/onlook-dev/onlook/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -5110,7 +5110,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 
 #### 🖥️ dirsearch
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 15.1k<br>
-**Qué es:** Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.<br>
+**Qué es:** Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip3 install git+https://github.com/maurosoria/dirsearch.git` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: enumerar paneles admin en un lab; fuzzear extensiones de ficheros — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>

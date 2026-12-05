@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales. Muy activa.
+Extensión de código abierto (Apache-2.0), gratuita y alternativa abierta a agentes web comerciales.
 
 ## ¿Qué hace?
 

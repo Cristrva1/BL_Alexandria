@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCode (`opencode`)
 
 - **Repo:** https://github.com/anomalyco/opencode · MIT · nivel 1 · 82/100 · recomendado en «Agentes de programación en terminal»
-- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Última versión: v2.4.5 (4 de diciembre de 2026).
+- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comprender un repositorio nuevo; Planificar una corrección pequeña.
 - **Requisitos:** nivel 1: preparación sencilla; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama; hardware prerequisites; API de IA: opcional; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @opencode/cli@latest      # or bun/pnpm/yarn` — fuente: https://github.com/anomalyco/opencode/blob/dev/README.md
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qwen Code (`qwen-code`)
 
 - **Repo:** https://github.com/QwenLM/qwen-code · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 - **Cuándo elegirlo:** Casos: pedir desde la terminal cambios y pruebas en un repositorio; usar un modelo local o de Qwen como agente de código sin depender de un único proveedor. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; hardware model_dependent; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @qwen-code/qwen-code@latest` — fuente: https://github.com/QwenLM/qwen-code/blob/main/README.md
@@ -142,7 +142,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiMo-Code (`mimo-code`)
 
 - **Repo:** https://github.com/XiaomiMiMo/MiMo-Code · MIT · nivel 2 · 50/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Última versión: v0.1.18 (27 de noviembre de 2026).
+- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente de terminal; Estudiar memoria y herramientas del proyecto.
 - **Requisitos:** nivel 2: preparación media; Terminal; cuenta o proveedor admitido; carpeta de prueba; hardware prerequisites; API de IA: opcional; Terminal; cuenta o proveedor admitido; carpeta de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/XiaomiMiMo/MiMo-Code/blob/main/README.md

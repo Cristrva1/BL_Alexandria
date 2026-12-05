@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core. Es un proyecto comunitario no afiliado a Google; su última versión es la v21.10.0 (5 de diciembre de 2026).
+Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core. Es un proyecto comunitario no afiliado a Google.
 
 ## ¿Qué hace?
 

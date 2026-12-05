@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Última versión: v1.13.5 (1 de diciembre de 2026).
+Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual.
 
 ## ¿Qué hace?
 

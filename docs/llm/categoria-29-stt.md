@@ -75,7 +75,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### sherpa-onnx (`sherpa-onnx`)
 
 - **Repo:** https://github.com/k2-fsa/sherpa-onnx · Apache-2.0 · nivel 3 · 65/100
-- **Qué es:** Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Muy activo y con muchos proyectos que lo usan en móviles y dispositivos embebidos.
+- **Qué es:** Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Funciona en móviles y dispositivos embebidos.
 - **Cuándo elegirlo:** Casos: añadir dictado o transcripción sin conexión a una app Android o iOS; poner reconocimiento y síntesis de voz en una Raspberry Pi sin nube. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; C++, CMakeLists.txt, pom.xml, setup.py; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/k2-fsa/sherpa-onnx/blob/master/README.md

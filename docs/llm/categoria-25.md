@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pandas (`pandas`)
 
 - **Repo:** https://github.com/pandas-dev/pandas · BSD-3-Clause · nivel 2 · 77/100 · recomendado en «Procesamiento de datos tabulares»
-- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas.
+- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.
 - **Cuándo elegirlo:** Casos: limpiar y cruzar varios CSV o Excel antes de un informe; preparar un conjunto de datos para entrenar un modelo de scikit-learn.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pandas` — fuente: https://github.com/pandas-dev/pandas/blob/main/README.md
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apache Spark (`spark`)
 
 - **Repo:** https://github.com/apache/spark · Apache-2.0 · nivel 3 · 74/100
-- **Qué es:** Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), estándar en big data desde hace más de una década y base de plataformas como Databricks. Muy activo.
+- **Qué es:** Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.
 - **Cuándo elegirlo:** Casos: procesar terabytes de logs o eventos en un clúster con SQL o PySpark; alimentar un lakehouse con Delta Lake o Iceberg mediante trabajos batch y streaming. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: motor distribuido; en local basta pip, en clúster es avanzado; Scala, pom.xml, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/apache/spark/blob/master/README.md
@@ -105,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apache Arrow (`arrow`)
 
 - **Repo:** https://github.com/apache/arrow · Apache-2.0 · nivel 2 · 66/100
-- **Qué es:** Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB, Spark y muchos otros. Muy activo.
+- **Qué es:** Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB y Spark.
 - **Cuándo elegirlo:** Casos: mover datos entre pandas, Polars, DuckDB y Spark sin serializar; leer y escribir Parquet o datasets particionados desde Python.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; C++, compose.yaml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/apache/arrow/blob/main/README.md

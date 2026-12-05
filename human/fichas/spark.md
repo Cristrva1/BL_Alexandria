@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), estándar en big data desde hace más de una década y base de plataformas como Databricks. Muy activo.
+Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.
 
 ## ¿Qué hace?
 

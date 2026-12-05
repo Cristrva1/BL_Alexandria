@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Memos (`memos`)
 
 - **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 82/100
-- **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Muy popular y activa; versiones con formato YY.MM.N.
+- **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.
 - **Cuándo elegirlo:** Casos: registrar ideas y notas breves del día en tu propio servidor; conectar tus notas con scripts o agentes mediante su API o MCP.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name memos -p 5230:5230 -v ~/.memos:/var/opt/memos neosmemo/memos:stable` — fuente: https://github.com/usememos/memos/blob/main/README.md
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### SiYuan (`siyuan`)
 
 - **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 79/100 · recomendado en «Notas y bases de conocimiento personales»
-- **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Muy activo; algunas funciones de sincronización en la nube requieren suscripción.
+- **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal con referencias entre bloques; autoalojar un espacio de notas accesible desde el navegador.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/siyuan-note/siyuan/blob/master/README.md
@@ -83,7 +83,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Trilium Notes (`trilium`)
 
 - **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 65/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Muy activa, con versiones estables y nightly.
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
@@ -168,7 +168,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Logseq (`logseq`)
 
 - **Repo:** https://github.com/logseq/logseq · AGPL-3.0 · nivel 1 · 59/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. Muy popular; el equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
+- **Qué es:** Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. El equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
 - **Cuándo elegirlo:** Casos: llevar un diario y notas enlazadas en archivos de texto propios; organizar investigación con bloques, referencias y consultas.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Clojure, Dockerfile, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash` — fuente: https://github.com/logseq/logseq/blob/master/README.md

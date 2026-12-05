@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Última versión: v2.4.5 (4 de diciembre de 2026).
+OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.
 
 ## ¿Qué hace?
 

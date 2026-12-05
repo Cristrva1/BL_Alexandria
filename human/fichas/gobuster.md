@@ -123,7 +123,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
 | [feroxbuster](feroxbuster.md) | 8.2k | Dirbuster rápido en Rust con recursión, filtros y salidas flexibles para descubrimiento de contenidos web. |
-| [dirsearch](dirsearch.md) | 15.1k | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio. |
+| [dirsearch](dirsearch.md) | 15.1k | Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio. |
 | [ffuf](ffuf.md) | 17.1k | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros, con filtros, modo interactivo y proxy. |
 
 ## Enlaces

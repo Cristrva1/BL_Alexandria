@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ML for Beginners (`ml-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/ML-For-Beginners · MIT · nivel 1 · 67/100
-- **Qué es:** Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Muy popular; mantenimiento continuo con traducciones automáticas.
+- **Qué es:** Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.
 - **Cuándo elegirlo:** Casos: aprender regresión, clasificación y clustering desde cero; preparar un temario de ML clásico para una clase.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Jupyter Notebook, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/ML-For-Beginners.git` — fuente: https://github.com/microsoft/ML-For-Beginners/blob/main/README.md
@@ -69,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### labml.ai Annotated Paper Implementations (`annotated-dl-papers`)
 
 - **Repo:** https://github.com/labmlai/annotated_deep_learning_paper_implementations · MIT · nivel 1 · 59/100
-- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores). Muy popular; se añaden implementaciones con frecuencia.
+- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).
 - **Cuándo elegirlo:** Casos: entender un mecanismo como la atención o RoPE leyendo código comentado; reutilizar una implementación de referencia como punto de partida para experimentos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install labml-nn` — fuente: https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/master/readme.md

@@ -69,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Fabric (`fabric`)
 
 - **Repo:** https://github.com/danielmiessler/Fabric · MIT · nivel 1 · 63/100 · alternativa en «Colecciones de prompts»
-- **Qué es:** Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Es muy activo (v1.4.576, publicaciones casi diarias) y maduro.
+- **Qué es:** Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Extraer acciones de una reunión; Convertir notas en un esquema de artículo.
 - **Requisitos:** nivel 1: preparación sencilla; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio; hardware prerequisites; API de IA: opcional; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/danielmiessler/fabric/cmd/fabric@latest` — fuente: https://github.com/danielmiessler/Fabric/blob/main/README.md
@@ -226,7 +226,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Hugging Face Agents Course (`agents-course`)
 
 - **Repo:** https://github.com/huggingface/agents-course · Apache-2.0 · nivel 1 · 57/100
-- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.
+- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Contenido estable con unidades extra añadidas con el tiempo.
 - **Cuándo elegirlo:** Casos: aprender a construir agentes con distintos frameworks de forma guiada; obtener un certificado tras un proyecto evaluado automáticamente.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; MDX; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/huggingface/agents-course/blob/main/README.md
@@ -282,7 +282,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agents Towards Production (`agents-towards-production`)
 
 - **Repo:** https://github.com/NirDiamant/agents-towards-production · Licencia propia no comercial · nivel 1 · 49/100
-- **Qué es:** Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. Es muy activa y el README promociona un libro del autor.
+- **Qué es:** Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. El README promociona un libro del autor.
 - **Cuándo elegirlo:** Casos: Aprender a desplegar un agente; Comparar un servicio LLM con Ollama on-prem.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; dependencias por tutorial; servicios o GPU según ejercicio; hardware prerequisites; API de IA: opcional; Python; dependencias por tutorial; servicios o GPU según ejercicio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NirDiamant/agents-towards-production/blob/main/README.md
@@ -332,7 +332,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ML for Beginners (`ml-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/ML-For-Beginners · MIT · nivel 1 · 67/100
-- **Qué es:** Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Muy popular; mantenimiento continuo con traducciones automáticas.
+- **Qué es:** Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.
 - **Cuándo elegirlo:** Casos: aprender regresión, clasificación y clustering desde cero; preparar un temario de ML clásico para una clase.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Jupyter Notebook, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/ML-For-Beginners.git` — fuente: https://github.com/microsoft/ML-For-Beginners/blob/main/README.md
@@ -354,7 +354,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### labml.ai Annotated Paper Implementations (`annotated-dl-papers`)
 
 - **Repo:** https://github.com/labmlai/annotated_deep_learning_paper_implementations · MIT · nivel 1 · 59/100
-- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores). Muy popular; se añaden implementaciones con frecuencia.
+- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).
 - **Cuándo elegirlo:** Casos: entender un mecanismo como la atención o RoPE leyendo código comentado; reutilizar una implementación de referencia como punto de partida para experimentos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install labml-nn` — fuente: https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/master/readme.md

@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Upscayl (`upscayl`)
 
 - **Repo:** https://github.com/upscayl/upscayl · AGPL-3.0 · nivel 1 · 70/100
-- **Qué es:** Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl. Muy popular y con versiones frecuentes (v2.15 según el README).
+- **Qué es:** Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl.
 - **Cuándo elegirlo:** Casos: ampliar fotos antiguas o de baja resolución para imprimirlas; escalar en lote una carpeta de imágenes para una web.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask upscayl` — fuente: https://github.com/upscayl/upscayl/blob/main/README.md

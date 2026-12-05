@@ -2,7 +2,7 @@
 
 # 🎨 daisyUI
 
-> La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.
+> Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|

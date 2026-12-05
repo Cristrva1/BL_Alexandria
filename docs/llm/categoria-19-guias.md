@@ -126,7 +126,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Hugging Face Agents Course (`agents-course`)
 
 - **Repo:** https://github.com/huggingface/agents-course · Apache-2.0 · nivel 1 · 57/100
-- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.
+- **Qué es:** Curso de código abierto (Apache-2.0) de Hugging Face. Contenido estable con unidades extra añadidas con el tiempo.
 - **Cuándo elegirlo:** Casos: aprender a construir agentes con distintos frameworks de forma guiada; obtener un certificado tras un proyecto evaluado automáticamente.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; MDX; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/huggingface/agents-course/blob/main/README.md
@@ -182,7 +182,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agents Towards Production (`agents-towards-production`)
 
 - **Repo:** https://github.com/NirDiamant/agents-towards-production · Licencia propia no comercial · nivel 1 · 49/100
-- **Qué es:** Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. Es muy activa y el README promociona un libro del autor.
+- **Qué es:** Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. El README promociona un libro del autor.
 - **Cuándo elegirlo:** Casos: Aprender a desplegar un agente; Comparar un servicio LLM con Ollama on-prem.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; dependencias por tutorial; servicios o GPU según ejercicio; hardware prerequisites; API de IA: opcional; Python; dependencias por tutorial; servicios o GPU según ejercicio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NirDiamant/agents-towards-production/blob/main/README.md

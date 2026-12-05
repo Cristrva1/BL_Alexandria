@@ -35,7 +35,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Milvus (`milvus`)
 
 - **Repo:** https://github.com/milvus-io/milvus · Apache-2.0 · nivel 3 · 78/100 · recomendado en «Bases y librerías vectoriales»
-- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.
+- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.
 - **Cuándo elegirlo:** Casos: Buscar productos por similitud; Indexar embeddings a gran escala.
 - **Requisitos:** nivel 3: preparación pesada; Python para cliente; servidor o modo local según guía; vectores de prueba; hardware prerequisites; API de IA: no; Python para cliente; servidor o modo local según guía; vectores de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/milvus-io/milvus.git` — fuente: https://github.com/milvus-io/milvus/blob/master/README.md
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chroma (`chroma`)
 
 - **Repo:** https://github.com/chroma-core/chroma · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
+- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
 - **Cuándo elegirlo:** Casos: Prototipar búsqueda semántica local; Filtrar fragmentos por metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Python; entorno virtual; dos documentos de prueba; hardware prerequisites; API de IA: no; Python; entorno virtual; dos documentos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install chromadb # python client` — fuente: https://github.com/chroma-core/chroma/blob/main/README.md

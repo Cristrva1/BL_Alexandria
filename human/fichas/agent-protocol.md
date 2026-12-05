@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT. Es una especificación de nicho (~700 estrellas).
+Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT.
 
 ## ¿Qué hace?
 

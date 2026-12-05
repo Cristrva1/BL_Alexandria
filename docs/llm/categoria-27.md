@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ui-ux-pro-max-skill (`ui-ux-pro-max-skill`)
 
 - **Repo:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · MIT · nivel 1 · 73/100 · recomendado en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. Muy popular y activa (v2.15.0); el README promociona otros productos del mismo equipo.
+- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.
 - **Cuándo elegirlo:** Casos: Preparar un sistema de diseño; Revisar un formulario.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; Python para las utilidades según ruta; agente; brief; hardware prerequisites; API de IA: no; Node; Python para las utilidades según ruta; agente; brief.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### taste-skill (`taste-skill`)
 
 - **Repo:** https://github.com/Leonxlnx/taste-skill · MIT · nivel 1 · 70/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.
+- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.
 - **Cuándo elegirlo:** Casos: Preparar una web de empresa; Revisar dirección visual de una landing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 22+; Chrome, Edge o Chromium; agente; brief de sitio; hardware prerequisites; API de IA: no; Node 22+; Chrome, Edge o Chromium; agente; brief de sitio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` — fuente: https://github.com/Leonxlnx/taste-skill/blob/main/README.md
@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### impeccable (`impeccable`)
 
 - **Repo:** https://github.com/pbakaus/impeccable · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).
+- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Auditar una interfaz; Pulir un componente concreto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node para instalador; agente; Chrome o Edge para revisión de página; hardware prerequisites; API de IA: opcional; Node para instalador; agente; Chrome o Edge para revisión de página.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx impeccable install` — fuente: https://github.com/pbakaus/impeccable/blob/main/README.md
@@ -311,7 +311,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Creative Architect (`creative-architect`)
 
 - **Repo:** https://github.com/Hainrixz/creative-architect · MIT · nivel 1 · 40/100
-- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA. Muy nuevo y con poca adopción (v1.0.1, 24 estrellas).
+- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.
 - **Cuándo elegirlo:** Casos: Preparar una foto de producto; Planificar un anuncio UGC.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto; hardware prerequisites; API de IA: opcional; Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/creative-architect/blob/main/README.md
@@ -327,7 +327,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Humanizer (`humanizer`)
 
 - **Repo:** https://github.com/blader/humanizer · MIT · nivel 1 · 70/100 · recomendado en «Skills para quitar el tono de IA a los textos»
-- **Qué es:** Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. Muy popular y activa (v4.0.0); el README lleva un patrocinio.
+- **Qué es:** Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.
 - **Cuándo elegirlo:** Casos: Mejorar claridad de un correo; Revisar prosa repetitiva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; texto propio breve; hardware prerequisites; API de IA: no; Agente con skills; texto propio breve.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add blader/humanizer --global --agent codex` — fuente: https://github.com/blader/humanizer/blob/main/README.md
@@ -373,7 +373,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Marketing Skills (`marketingskills`)
 
 - **Repo:** https://github.com/coreyhaines31/marketingskills · MIT · nivel 1 · 72/100
-- **Qué es:** Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados. Muy activa (v2.14.12).
+- **Qué es:** Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.
 - **Cuándo elegirlo:** Casos: Revisar el texto de una landing; Preparar un plan de medición.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas; hardware prerequisites; API de IA: opcional; Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add coreyhaines31/marketingskills --skill cro copywriting` — fuente: https://github.com/coreyhaines31/marketingskills/blob/main/README.md
@@ -401,7 +401,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### The Agency (agency-agents) (`agency-agents`)
 
 - **Repo:** https://github.com/msitarzewski/agency-agents · MIT · nivel 1 · 66/100
-- **Qué es:** Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit; uno de los repos más populares del catálogo. Sin releases; tiene app de escritorio aparte para instalarla.
+- **Qué es:** Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.
 - **Cuándo elegirlo:** Casos: Seleccionar un perfil de frontend; Revisar un brief de marketing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible o app del catálogo; encargo concreto; hardware prerequisites; API de IA: no; Agente compatible o app del catálogo; encargo concreto.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask msitarzewski/agency-agents/agency-agents` — fuente: https://github.com/msitarzewski/agency-agents/blob/main/README.md

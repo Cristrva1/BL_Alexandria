@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Última versión: v2.7.0 (5 de diciembre de 2026).
+Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 

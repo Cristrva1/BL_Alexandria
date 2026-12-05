@@ -4045,7 +4045,9 @@ Entrega capturas antes y después de cada corrección y marca lo que no pudiste 
 
 **Resultado esperado:** Una lista priorizada de problemas, las correcciones aprobadas aplicadas y capturas que muestran cada cambio.
 
-Idea de partida: [Claude Code: subagentes en paralelo y con herramientas limitadas](https://code.claude.com/docs/en/sub-agents). Texto reescrito por Alexandría.
+Idea de partida: [Revisión previa al lanzamiento con subagentes](https://x.com/Voxyz_ai/status/2118720058872701273). Texto reescrito por Alexandría.
+
+Referencia oficial: [Claude Code: subagentes en paralelo y con herramientas limitadas](https://code.claude.com/docs/en/sub-agents) · 2026-12-05.
 
 ### Encontrar por qué una web carga lenta
 
@@ -4062,7 +4064,9 @@ Al final, mide igual que al principio y entrégame una tabla con los números de
 
 **Resultado esperado:** Una tabla de métricas antes y después, con los cambios aplicados y su efecto medido.
 
-Idea de partida: [Lighthouse: variabilidad y mediana de varias ejecuciones](https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md). Texto reescrito por Alexandría.
+Idea de partida: [Auditoría de lentitud de un sitio](https://x.com/Voxyz_ai/status/2118720058872701273). Texto reescrito por Alexandría.
+
+Referencia oficial: [Lighthouse: variabilidad y mediana de varias ejecuciones](https://github.com/GoogleChrome/lighthouse/blob/main/docs/variability.md) · 2026-12-05.
 
 ### Recuperar espacio que dejó el trabajo de desarrollo
 
@@ -4097,7 +4101,9 @@ Enséñame el plan antes de editar y no toques nada relacionado con pagos sin mi
 
 **Resultado esperado:** Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.
 
-Idea de partida: [Amazon Builders' Library: tiempos límite, reintentos y espera con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter). Texto reescrito por Alexandría.
+Idea de partida: [Llamadas colgadas y cobros dobles](https://x.com/Voxyz_ai/status/2118720058872701273). Texto reescrito por Alexandría.
+
+Referencia oficial: [Amazon Builders' Library: tiempos límite, reintentos y espera con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · 2026-12-05.
 
 ### Convertir tus correcciones de diseño en reglas
 
@@ -4129,7 +4135,9 @@ No crees archivos ni ramas hasta que apruebe la especificación.
 
 **Resultado esperado:** Una especificación de una página con criterios de aceptación comprobables y las dudas importantes resueltas.
 
-Idea de partida: [Claude Code: pedir que te entreviste antes de escribir la especificación](https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first). Texto reescrito por Alexandría.
+Idea de partida: [Prompts prácticos para Codex](https://x.com/LDT0545/status/2118441074683445641). Texto reescrito por Alexandría.
+
+Referencia oficial: [Claude Code: pedir que te entreviste antes de escribir la especificación](https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first) · 2026-12-05.
 
 ### Revisar la accesibilidad con una tabla de antes y después
 
@@ -4145,7 +4153,9 @@ Tras aplicar los aprobados, entrega una tabla con problema, estado previo, estad
 
 **Resultado esperado:** Una tabla de problemas de accesibilidad con su corrección y la forma de verificar cada uno.
 
-Idea de partida: [W3C: WCAG 2.2, Recomendación del 12 de diciembre de 2024](https://www.w3.org/TR/WCAG22/). Texto reescrito por Alexandría.
+Idea de partida: [Prompts concretos de UI/UX](https://x.com/AIExplorerTim/status/2121031543229677574). Texto reescrito por Alexandría.
+
+Referencia oficial: [W3C: WCAG 2.2, Recomendación del 12 de diciembre de 2024](https://www.w3.org/TR/WCAG22/) · 2026-12-05.
 
 ### Planificar con un modelo potente y delegar la ejecución
 
@@ -4162,7 +4172,9 @@ Ningún agente puede borrar datos, cambiar dependencias o publicar sin mi aproba
 
 **Resultado esperado:** Una especificación clara, trabajo delegado revisado contra ella y un resumen de quién hizo qué con las comprobaciones superadas.
 
-Idea de partida: [Claude Code: opusplan y modelo de cada subagente](https://code.claude.com/docs/en/model-config). Texto reescrito por Alexandría.
+Idea de partida: [Planificar caro y ejecutar barato](https://x.com/Voxyz_ai/status/2120260216046727370). Texto reescrito por Alexandría.
+
+Referencia oficial: [Claude Code: opusplan y modelo de cada subagente](https://code.claude.com/docs/en/model-config) · 2026-12-05.
 
 ### Atacar tu plan antes de ejecutarlo (pre-mortem)
 
@@ -4179,7 +4191,9 @@ Termina con un veredicto: seguir, correr antes un experimento concreto o replant
 
 **Resultado esperado:** Tres riesgos concretos con su señal, coste y experimento, y un veredicto claro sobre el plan.
 
-Idea de partida: [Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)](https://hbr.org/2007/09/performing-a-project-premortem). Texto reescrito por Alexandría.
+Idea de partida: [Red team del plan antes de empezar](https://x.com/Voxyz_ai/status/2120260216046727370). Texto reescrito por Alexandría.
+
+Referencia oficial: [Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)](https://hbr.org/2007/09/performing-a-project-premortem) · 2026-12-05.
 
 ### Auditar instrucciones obsoletas de tus agentes
 
@@ -4196,7 +4210,9 @@ Entrega una tabla (regla, qué encontraste, prueba, edición sugerida), indica q
 
 **Resultado esperado:** Una tabla de reglas contrastadas con el código, diffs de permisos o hooks y una frase de prioridad lista para aprobar.
 
-Idea de partida: [Claude Code: CLAUDE.md y AGENTS.md son contexto; los hooks imponen reglas](https://code.claude.com/docs/en/memory). Texto reescrito por Alexandría.
+Idea de partida: [Instrucciones obsoletas y frase de precedencia](https://x.com/LimestoneHQ/status/2119808229236699466). Texto reescrito por Alexandría.
+
+Referencia oficial: [Claude Code: CLAUDE.md y AGENTS.md son contexto; los hooks imponen reglas](https://code.claude.com/docs/en/memory) · 2026-12-05.
 
 ### Compartir la memoria del proyecto entre agentes
 
@@ -4213,7 +4229,9 @@ Para verificar, abre una sesión nueva en cada agente y comprueba que ambos cita
 
 **Resultado esperado:** Una carpeta de memoria común sin secretos, enlazada desde las instrucciones y comprobada en sesiones nuevas de ambos agentes.
 
-Idea de partida: [Claude Code: memoria, AGENTS.md e importaciones](https://code.claude.com/docs/en/memory). Texto reescrito por Alexandría.
+Idea de partida: [Memoria compartida entre Claude Code y Codex](https://x.com/Voxyz_ai/status/2118448272742486490). Texto reescrito por Alexandría.
+
+Referencia oficial: [Claude Code: memoria, AGENTS.md e importaciones](https://code.claude.com/docs/en/memory) · 2026-12-05.
 
 ### Crear un repositorio central para skills y guías
 
@@ -4247,6 +4265,8 @@ Al final, repite la misma medición y muéstrame la diferencia.
 
 **Resultado esperado:** Una explicación clara de qué frena el equipo, cambios aplicados solo con tu permiso y una medición antes y después.
 
+Idea de partida: [Diagnóstico de una computadora lenta](https://x.com/0xKento_/status/2120596502540382661). Texto reescrito por Alexandría.
+
 ### Diagnosticar una conexión WiFi lenta o que se corta
 
 Cuando internet va más lento de lo contratado o se desconecta y no sabes si es el equipo, el WiFi o el proveedor.
@@ -4260,6 +4280,8 @@ Entrega un resumen: dónde está la causa más probable, qué pruebas la respald
 ```
 
 **Resultado esperado:** La causa más probable con pruebas medidas y una forma de comprobar si el cambio mejoró la conexión.
+
+Idea de partida: [Diagnóstico del WiFi con un asistente](https://x.com/HeyAirahAi/status/2119046142189269333). Texto reescrito por Alexandría.
 
 ### Aprender un tema a fondo con un tutor exigente
 
@@ -4276,6 +4298,8 @@ Al final, pídeme que explique el tema con mis palabras y señala qué me falta.
 
 **Resultado esperado:** Una explicación por capas con preguntas de control y una comprobación final de lo que realmente entendiste.
 
+Idea de partida: [Prompts para aprender en profundidad](https://www.instagram.com/p/DeSdMhBicI8/). Texto reescrito por Alexandría.
+
 ### Probar tu app con cinco usuarios simulados
 
 Antes de lanzar una app, para descubrir dónde se confundirían o abandonarían tus primeras personas usuarias.
@@ -4290,6 +4314,8 @@ Tras corregir, repite la prueba con los mismos perfiles y compara con la primera
 ```
 
 **Resultado esperado:** Una lista priorizada de fricciones con capturas, una segunda ronda comparada con la primera y las fricciones que conviene confirmar con personas reales.
+
+Idea de partida: [Simular a los primeros usuarios con subagentes](https://www.instagram.com/reel/DeuoJOdOdU7/). Texto reescrito por Alexandría.
 
 ### Rediseñar un panel con un sistema visual limitado
 
@@ -4306,6 +4332,8 @@ Entrega capturas en cada ancho y una lista de lo que se rompió y cómo lo arreg
 
 **Resultado esperado:** Una pantalla rehecha con un sistema visual corto y capturas en cada ancho que lo demuestran.
 
+Idea de partida: [Prompts concretos de UI/UX](https://x.com/AIExplorerTim/status/2121031543229677574). Texto reescrito por Alexandría.
+
 ### Mejorar un formulario para que más gente lo termine
 
 Cuando la gente empieza tu formulario pero lo abandona o comete errores.
@@ -4321,7 +4349,9 @@ Verifica con datos de prueba un envío correcto y tres con errores, y entrega ca
 
 **Resultado esperado:** Un formulario más claro con todos sus estados visibles y pruebas de envío correcto y con errores.
 
-Idea de partida: [web.dev: buenas prácticas para formularios](https://web.dev/articles/sign-in-form-best-practices). Texto reescrito por Alexandría.
+Idea de partida: [Formulario orientado a la tasa de finalización](https://x.com/AIExplorerTim/status/2121031543229677574). Texto reescrito por Alexandría.
+
+Referencia oficial: [web.dev: buenas prácticas para formularios](https://web.dev/articles/sign-in-form-best-practices) · 2026-12-05.
 
 ### Dibujar un mapa sencillo de cómo funciona tu app
 
@@ -4388,7 +4418,9 @@ Entrega los MP4 y un manifiesto con cada archivo, su formato y la variante usada
 
 **Resultado esperado:** Plantillas de video reutilizables, una demo revisada y un manifiesto con cada archivo entregado.
 
-Idea de partida: [Remotion: animar solo a partir de useCurrentFrame()](https://www.remotion.dev/docs/flickering). Texto reescrito por Alexandría.
+Idea de partida: [Sistema automatizado de motion design](https://x.com/e1genqq/status/2118440874883391727). Texto reescrito por Alexandría.
+
+Referencia oficial: [Remotion: animar solo a partir de useCurrentFrame()](https://www.remotion.dev/docs/flickering) · 2026-12-05.
 
 ### Convertir un pedido creativo en un brief completo
 
@@ -4405,6 +4437,8 @@ Entrega el brief y los prompts listos para [herramienta de imagen o video], con 
 
 **Resultado esperado:** Un brief claro, tres variantes comparables y una lista para comprobar que cada pieza respeta el producto.
 
+Idea de partida: [Agente creativo con preguntas aclaratorias](https://www.instagram.com/reel/DfLoqUWOuvy/). Texto reescrito por Alexandría.
+
 ### Analizar videos que funcionan sin copiarlos
 
 Cuando quieres entender por qué ciertos videos de tu nicho funcionan antes de planear los tuyos.
@@ -4419,6 +4453,8 @@ Entrega una tabla de análisis y, para cada idea, qué patrón usa y qué métri
 ```
 
 **Resultado esperado:** Una tabla de patrones de videos exitosos y varias ideas originales con la métrica para evaluarlas.
+
+Idea de partida: [Matriz para analizar videos virales](https://www.instagram.com/reel/Deo5tVWxA3X/). Texto reescrito por Alexandría.
 
 ### Convertir la foto de un producto en piezas de anuncio
 
@@ -4435,6 +4471,8 @@ Entrega los prompts y una lista para comparar cada imagen generada con la foto o
 
 **Resultado esperado:** Un menú de estilos reutilizables con sus prompts y una lista de control para validar cada imagen.
 
+Idea de partida: [Comandos para diseños de producto](https://www.instagram.com/reel/De45-O4Nelr/). Texto reescrito por Alexandría.
+
 ### Convertir un plano 2D en un recorrido 3D en el navegador
 
 Cuando tienes el plano de una vivienda o local y quieres un recorrido navegable fiel a sus medidas.
@@ -4450,7 +4488,9 @@ Pregúntame antes de publicar el recorrido o usar fotos de terceros. Entrega el 
 
 **Resultado esperado:** Un recorrido 3D fiel al plano, revisado por un crítico independiente, con capturas y notas de revisión.
 
-Idea de partida: [Anthropic: flujo evaluador-optimizador](https://www.anthropic.com/research/building-effective-agents). Texto reescrito por Alexandría.
+Idea de partida: [Planos 2D a recorridos 3D](https://x.com/VisualconAI/status/2121591290790052030). Texto reescrito por Alexandría.
+
+Referencia oficial: [Anthropic: flujo evaluador-optimizador](https://www.anthropic.com/research/building-effective-agents) · 2026-12-05.
 
 ### Estudiar decisiones de mercado sin arriesgar dinero
 
@@ -4499,6 +4539,8 @@ Para verificar, elige una nota antigua y demuestra que ahora lleva a la informac
 
 **Resultado esperado:** Notas nuevas o ampliadas, enlazadas con las existentes, con contradicciones señaladas y una lista de archivos para revisar.
 
+Idea de partida: [Segundo cerebro compilado con un agente](https://x.com/rvaniaaaa/status/2119056971298980112). Texto reescrito por Alexandría.
+
 ### Preparar una presentación breve de tu idea
 
 Cuando tienes que explicar un proyecto o negocio en pocos minutos ante clientes, socios o un jurado.
@@ -4514,6 +4556,8 @@ Entrega el archivo y una lista de comprobación: una idea por diapositiva, cada 
 
 **Resultado esperado:** Un esquema aprobado y una presentación breve sin datos inventados, con notas para quien presenta.
 
+Idea de partida: [Prompts prácticos con herramientas de un asistente](https://x.com/free_ai_guides/status/2118991880914645303). Texto reescrito por Alexandría.
+
 ### Investigar a fondo antes de tomar una decisión
 
 Cuando debes elegir entre proveedores, herramientas, mercados o competidores y quieres un informe con fuentes.
@@ -4528,6 +4572,8 @@ Cierra con una recomendación de una línea y el dato concreto que la haría cam
 ```
 
 **Resultado esperado:** Un informe con afirmaciones enlazadas, una tabla con datos marcados y una recomendación que dice qué la cambiaría.
+
+Idea de partida: [Prompts prácticos con herramientas de un asistente](https://x.com/free_ai_guides/status/2118991880914645303). Texto reescrito por Alexandría.
 
 ### Decidir qué partes de un proceso automatizar
 
@@ -4678,7 +4724,9 @@ Muestra una tabla de antes y después y espera mi aprobación.
 
 **Resultado esperado:** Una tabla de rutinas con su consumo estimado, las cinco más costosas explicadas y una propuesta que no se aplica hasta que la apruebas.
 
-Idea de partida: [FAQ de Grok Bot: uso medido por pasos y tokens](https://docs.grok.com/grok-bot/faq). Texto reescrito por Alexandría.
+Idea de partida: [Publicación en X sobre reducir el consumo de un bot](https://x.com/vartekxx/status/2119888915557671408). Texto reescrito por Alexandría.
+
+Referencia oficial: [FAQ de Grok Bot: uso medido por pasos y tokens](https://docs.grok.com/grok-bot/faq) · 2026-12-05.
 
 ### Pedir un glosario del oficio antes de encargar un proyecto
 
@@ -4727,6 +4775,8 @@ Si no encuentras el texto oficial, dilo en lugar de suponer su contenido.
 
 **Resultado esperado:** Una tabla de obligaciones con su artículo enlazado, las interpretaciones marcadas y una lista de dudas para un profesional.
 
+Idea de partida: [Carrusel con diez prompts de investigación profunda](https://www.instagram.com/p/DgQpB_0GFkP/). Texto reescrito por Alexandría.
+
 ### Comparar estudios antes de creer una conclusión
 
 Cuando lees que «un estudio demuestra» algo y quieres saber qué dicen de verdad las investigaciones.
@@ -4742,6 +4792,8 @@ No cites un estudio que no hayas podido abrir.
 
 **Resultado esperado:** Una tabla comparativa, una explicación sencilla de acuerdos y desacuerdos y una conclusión con su nivel de confianza.
 
+Idea de partida: [Carrusel con diez prompts de investigación profunda](https://www.instagram.com/p/DgQpB_0GFkP/). Texto reescrito por Alexandría.
+
 ### Pedir ideas para redes sin datos inventados
 
 Cuando usas un asistente para planear publicaciones de Instagram u otra red y quieres que pregunte antes de suponer.
@@ -4755,6 +4807,8 @@ Antes de entregar, revisa cada pieza: ¿el gancho promete lo que la publicación
 ```
 
 **Resultado esperado:** Propuestas que separan tus datos de las hipótesis y pasan una revisión de gancho, cifras, audiencia, llamada a la acción y tono.
+
+Idea de partida: [Carrusel con prompts de Claude para Instagram](https://www.instagram.com/p/DgL-PErs2Px/). Texto reescrito por Alexandría.
 
 ### Responder las preguntas largas que ya llegan desde Google
 
@@ -4771,4 +4825,6 @@ No inventes cifras, precios ni experiencias. No modifiques el sitio ni publiques
 
 **Resultado esperado:** Grupos de preguntas con su página actual, una lista priorizada que esperas aprobar y secciones en borrador con los huecos marcados.
 
-Idea de partida: [Ayuda de Search Console: filtros Custom (regex) con sintaxis RE2](https://support.google.com/webmasters/answer/17011165?hl=en). Texto reescrito por Alexandría.
+Idea de partida: [Reel sobre SEO con preguntas largas y Claude](https://www.instagram.com/reel/DgewYKvCTvY/). Texto reescrito por Alexandría.
+
+Referencia oficial: [Ayuda de Search Console: filtros Custom (regex) con sintaxis RE2](https://support.google.com/webmasters/answer/17011165?hl=en) · 2026-12-05.
