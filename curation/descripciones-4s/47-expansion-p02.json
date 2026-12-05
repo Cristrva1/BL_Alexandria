@@ -326,7 +326,7 @@
    }
   },
   "gitleaks": {
-   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. Muy usada; el README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
+   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
    "que_hace": "Detecta secretos como contraseñas, claves de API y tokens en repositorios git (historial completo o rangos de commits), directorios, archivos y entrada estándar. Genera informes en JSON, CSV, SARIF y otros, y admite listas de excepciones y una línea base.",
    "como_lo_hace": "Escrito en Go; se instala con Homebrew, Docker, Go o binarios. Se usa como CLI, como hook de pre-commit o como GitHub Action (Gitleaks-Action); las reglas se configuran en TOML.",
    "combina_con": [

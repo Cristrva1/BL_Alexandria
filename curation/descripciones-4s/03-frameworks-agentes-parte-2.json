@@ -160,7 +160,7 @@
    }
   },
   "sim": {
-   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x (la última, v0.9.75, del 5 de diciembre de 2026).",
+   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x.",
    "que_hace": "Permite diseñar workflows y agentes conectando bloques en un lienzo, con integraciones (Slack y otras), bases de conocimiento, sandbox de ejecución, trabajos programados y chat. Incluye un servidor MCP que permite a Claude, Claude Code, Codex u otros clientes MCP gestionar espacios de trabajo y ejecutar y desplegar workflows. También admite modelos locales vía Ollama y vLLM.",
    "como_lo_hace": "Hecho con Next.js y Bun sobre PostgreSQL (Drizzle ORM) y Better Auth. El autoalojamiento requiere Node.js 20+ y Docker. `npx sim-setup` es un asistente que crea el despliegue, provisiona la base de datos, genera secretos y escribe `.env`; luego se añaden capacidades con `npx sim-setup add <capacidad>`. Hay modos de desarrollo local y Kubernetes (Helm) desde el código fuente.",
    "combina_con": [
@@ -416,7 +416,7 @@
    }
   },
   "openevolve": {
-   "que_es": "Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. Es activa (v0.4.1) y el README lista artículos científicos que la han usado para obtener nuevos resultados.",
+   "que_es": "Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. El README lista artículos científicos que la han usado para obtener nuevos resultados.",
    "que_hace": "Usa LLMs para mutar programas y los hace evolucionar con MAP-Elites y poblaciones en islas. Optimiza cualquier problema que se pueda puntuar con un evaluador (algoritmos, rendimiento de sistemas, matemáticas). Parte de un programa inicial y una función de evaluación, e itera para descubrir variantes mejores.",
    "como_lo_hace": "Python 3.10+, instalable desde el código fuente (`pip install -e .`) o como biblioteca (`pip install openevolve`). Se ejecuta con `openevolve-run.py` pasando el programa inicial, el evaluador y un `config.yaml`. Usa cualquier API compatible con OpenAI, configurando `api_base` y el modelo: Gemini, Ollama, vLLM u OptiLLM, según su guía de proveedores. Las ejecuciones largas pueden suponer muchas llamadas al LLM.",
    "combina_con": [

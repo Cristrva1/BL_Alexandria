@@ -285,7 +285,7 @@
    }
   },
   "compai-crm": {
-   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas. Es reciente y activo (v1.16 en 2026).",
+   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.",
    "que_hace": "Un agente que corre en su propio despliegue, con su calendario y cola de trabajo, decide qué investigar, programa sus propios seguimientos, gasta un presupuesto de investigación y se detiene al agotarlo. Identifica contactos, investiga personas y empresas y registra hechos solo con evidencia observada: la evidencia fuerte se escribe en la ficha y la débil queda como sugerencia para que una persona decida. Sin claves de API también funciona leyendo el historial de tus propios hilos de correo.",
    "como_lo_hace": "Monorepo TypeScript: front end Next.js (puerto 3000), API NestJS con tRPC, autenticación y sincronización de buzones (puerto 3001) y un agente sobre el framework eve con 18 herramientas propias, 4 skills en Markdown y un único programador. Los modelos pasan por Vercel AI Gateway; el agente usa un sandbox (Vercel Sandbox en producción, Docker o microsandbox en local) sin salida a internet por defecto. Datos en Prisma con PostgreSQL (Neon) y Redis opcional (Upstash); autenticación con Better Auth (Google, Microsoft o tu IdP).",
    "combina_con": [
@@ -355,7 +355,7 @@
    }
   },
   "open-seo": {
-   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Es reciente y activa (v0.1.x en 2026), con versión alojada de pago opcional.",
+   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.",
    "que_hace": "Cubre investigación de palabras clave, seguimiento de posiciones, análisis de competidores, backlinks, auditorías de sitio y visibilidad en IA. Funciona por consumo: usas tu propia clave de DataForSEO y pagas solo lo que consultas. Expone un servidor MCP y skills para que agentes como Claude Code, OpenClaw o Hermes usen tus datos SEO; también se integra con ChatGPT y Codex.",
    "como_lo_hace": "Aplicación en TypeScript con dos vías de autoalojamiento: Docker con imagen precompilada (compatible con Coolify, Portainer y Dokploy) o un despliegue de un comando en tu cuenta de Cloudflare, opcionalmente detrás de Cloudflare Access. Usa cuentas con email y contraseña: el primer visitante es administrador y el resto entra por invitación.",
    "combina_con": [
@@ -457,7 +457,7 @@
    }
   },
   "cloud-mail": {
-   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés; publica versiones activas (v3.5 en 2026).",
+   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.",
    "que_hace": "Crea múltiples direcciones de correo con tu dominio, recibe y envía emails (incluido envío masivo) con adjuntos, y reenvía correos recibidos a un bot de Telegram u otro buzón. Incluye administración de usuarios y correos con permisos RBAC, API abierta para crear usuarios en lote y consultar correos, reconocimiento automático de códigos de verificación con Workers AI y gráficos de uso con ECharts.",
    "como_lo_hace": "Se despliega en Cloudflare Workers para reducir costes de servidor: backend con el framework Hono y el ORM Drizzle, frontend Vue 3 con Element Plus, base de datos Cloudflare D1, caché KV y archivos en R2. El envío usa Cloudflare Email o Resend.",
    "combina_con": [

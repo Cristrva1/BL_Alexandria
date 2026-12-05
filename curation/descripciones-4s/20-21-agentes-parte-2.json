@@ -188,7 +188,7 @@
    }
   },
   "deeptutor": {
-   "que_es": "DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Publica versiones con frecuencia (la última, v1.7.5, del 3 de diciembre de 2026) y busca mantenedores.",
+   "que_es": "DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Busca mantenedores.",
    "que_hace": "Personaliza el aprendizaje a partir de tus documentos con chat, rutas de aprendizaje, evaluaciones, cuadernos por bloques, lecciones en vídeo narradas, lectura y edición de libros, y exportación a Anki y calendario. Se amplía con personas, skills, servicios MCP y apps CLI.",
    "como_lo_hace": "Se instala con `pip install -U \"deeptutor[full]\"` (web y CLI; la instalación base es solo el núcleo), con Docker o con apps de escritorio (las de Windows no están firmadas). La ingesta usa LlamaIndex y admite modelos de rol LightRAG; hubo refactorizaciones incompatibles (v1.6.3).",
    "combina_con": [

@@ -548,7 +548,7 @@
    }
   },
   "drawio": {
-   "que_es": "Editor de diagramas de código abierto (Apache-2.0) de JGraph, muy usado y activo. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.",
+   "que_es": "Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.",
    "que_hace": "Permite crear diagramas de flujo, UML, ER, redes, arquitectura cloud, BPMN y organigramas con más de 10.000 formas, importar Mermaid, PlantUML y CSV, colaborar mediante almacenamiento en la nube y exportar a PNG, SVG, PDF y XML.",
    "como_lo_hace": "Funciona por completo en el cliente (navegador o draw.io Desktop con Electron); los diagramas se guardan como XML en archivos .drawio. El servidor oficial `jgraph/drawio-mcp` permite a asistentes de IA crear y abrir diagramas.",
    "combina_con": [
@@ -671,7 +671,7 @@
    }
   },
   "flaresolverr": {
-   "que_es": "Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), muy usado junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.",
+   "que_es": "Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), que se usa junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.",
    "que_hace": "Recibe peticiones por una API HTTP, abre la URL en un Chrome automatizado, espera a que se resuelva el desafío de Cloudflare o DDoS-GUARD (o a que expire) y devuelve el HTML y las cookies. Admite sesiones persistentes, proxies y peticiones POST.",
    "como_lo_hace": "Está escrito en Python y usa Selenium con undetected-chromedriver para controlar Chrome. Se ejecuta normalmente con Docker; también hay binarios y ejecución desde el código con Python 3.11 o superior.",
    "combina_con": [

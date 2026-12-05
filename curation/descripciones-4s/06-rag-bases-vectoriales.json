@@ -230,13 +230,13 @@
    }
   },
   "faiss": {
-   "que_es": "Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.",
+   "que_es": "Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.",
    "que_hace": "Busca en conjuntos de vectores de cualquier tamaño, incluso mayores que la RAM, con distancias L2, producto interno o coseno. Ofrece búsqueda exacta y aproximada, índices comprimidos (cuantización, códigos binarios) que no necesitan guardar los vectores originales, y código de evaluación y ajuste de parámetros.",
    "como_lo_hace": "Implementación en C++ con wrappers de Python/NumPy y una implementación GPU (CUDA) que funciona como reemplazo directo de los índices de CPU (por ejemplo `GpuIndexFlatL2`) y admite varias GPU. Se instala con paquetes precompilados de conda (`faiss-cpu`, `faiss-gpu`) o compilando desde código.",
    "combina_con": [
     {
      "id": "langchain",
-     "motivo": "Almacén vectorial en memoria muy usado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain).",
+     "motivo": "Almacén vectorial en memoria integrado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain).",
      "orden_instalacion": "Instala faiss-cpu o faiss-gpu antes del paquete de integración."
     },
     {
@@ -301,7 +301,7 @@
    }
   },
   "pgvector": {
-   "que_es": "Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); madura y activa (v0.8.7), sin releases en GitHub.",
+   "que_es": "Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); no publica releases en GitHub.",
    "que_hace": "Guarda vectores junto al resto de tus datos y ofrece búsqueda exacta y aproximada, vectores de precisión simple, media, binarios y dispersos, y distancias L2, producto interno, coseno, L1, Hamming y Jaccard. Mantiene ACID, recuperación a un punto en el tiempo y JOIN de Postgres, y permite escalar con cuantización.",
    "como_lo_hace": "Extensión en C para Postgres 13+ que se compila e instala o se obtiene por Docker, Homebrew, PGXN, APT, Yum, conda-forge y otros (viene preinstalada en Postgres.app). Se activa con `CREATE EXTENSION vector;` en cada base y ofrece índices HNSW (mejor relación velocidad/recuperación, construcción más lenta) e IVFFlat. Funciona con cualquier lenguaje con cliente Postgres.",
    "combina_con": [
@@ -380,7 +380,7 @@
    }
   },
   "agentic-rag-for-dummies": {
-   "que_es": "Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.",
+   "que_es": "Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.",
    "que_hace": "Muestra paso a paso indexación jerárquica (busca en trozos pequeños y recupera el trozo padre), memoria de conversación, aclaración de consultas ambiguas con intervención humana, orquestación con agentes, descomposición map-reduce en subconsultas paralelas, autocorrección, compresión de contexto, observabilidad con Langfuse y evaluación con RAGAS.",
    "como_lo_hace": "Ofrece dos rutas: un cuaderno Jupyter para aprender y un proyecto modular donde se cambian proveedor de LLM, modelo de embeddings, conversor de PDF y flujo del agente. La app ejecutable usa Ollama por defecto (por ejemplo `granite4.1:8b`) y Qdrant como base vectorial, y puede adaptarse a cualquier proveedor de LangChain.",
    "combina_con": [

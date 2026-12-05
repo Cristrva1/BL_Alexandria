@@ -368,7 +368,7 @@
    }
   },
   "skills": {
-   "que_es": "Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).",
+   "que_es": "Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.",
    "que_hace": "Incluye skills para preguntar qué flujo conviene (`ask-matt`), sesiones de interrogatorio que generan documentación, triaje de incidencias, mejora de arquitectura, convertir conversaciones en especificaciones y tickets, implementar especificaciones, planificar trabajos grandes, retrospectivas y prototipos desechables. El autor las presenta como alternativa a procesos más rígidos como GSD, BMAD o Spec-Kit.",
    "como_lo_hace": "Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. El flujo de ingeniería empieza con `/setup-matt-pocock-skills`, una vez por repositorio, para fijar el gestor de incidencias, las etiquetas y la documentación de dominio. Sigue con `/grill-with-docs`, que interroga el plan y actualiza GLOSSARY.md y los ADR; `/to-spec`, que publica la especificación en el gestor; `/to-tickets`, que la divide en tickets con sus bloqueos, y `/implement`, que aplica `/tdd` y cierra con `/code-review` antes del commit.",
    "combina_con": [
@@ -551,7 +551,7 @@
    }
   },
   "ponytail": {
-   "que_es": "Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.",
+   "que_es": "Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.",
    "que_hace": "Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. Según el benchmark del propio autor (39 tareas en Claude Code, con y sin la skill), reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens; no es una medición independiente.",
    "como_lo_hace": "Se instala como plugin de Claude Code (`/plugin marketplace add DietrichGebert/ponytail`). En otros agentes se copia su `AGENTS.md` o se instala `skills/ponytail/SKILL.md`.",
    "combina_con": [

@@ -412,7 +412,7 @@
    }
   },
   "loop-engineering": {
-   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos. Es activa (v1.6.0) y reciente.",
+   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos.",
    "que_hace": "Ofrece patrones y plantillas: triaje diario de issues, CI y dependencias, vigilancia de PRs, refactorizaciones y otros. Cada patrón descubre trabajo, lo delega en agentes, verifica resultados con una puntuación y persiste el estado (`STATE.md`). La primera semana funciona en modo 'solo informe' para limitar riesgos. Incluye un selector de patrones y un starter mínimo como GitHub Action.",
    "como_lo_hace": "CLI npm (`npx @cobusgreyling/loop init . --pattern daily-triage --tool claude`) con comandos `doctor` y `cost` para estimar gasto. El agente por defecto es Claude Code, y también admite Grok, Codex y opencode. Requiere tener instalado y autenticado el agente elegido. Los bucles automatizados pueden generar costes recurrentes, así que conviene revisar `cost` antes de activarlos.",
    "combina_con": [

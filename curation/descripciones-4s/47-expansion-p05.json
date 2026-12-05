@@ -785,7 +785,7 @@
    }
   },
   "bloodhound": {
-   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. Muy usada por equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
+   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. La usan equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
    "que_hace": "Revela relaciones ocultas y no intencionadas en sistemas de identidad y acceso mediante teoría de grafos, mostrando rutas de ataque en Active Directory y Entra ID, y extensible con OpenGraph a otras plataformas.",
    "como_lo_hace": "Backend en Go con frontend React; se despliega con Docker Compose (PostgreSQL y base de grafos) según la guía rápida. Los colectores se ejecutan en el entorno a analizar.",
    "combina_con": [

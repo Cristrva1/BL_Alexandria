@@ -489,7 +489,7 @@
    }
   },
   "openmaic": {
-   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0. La v1.6.1 se publicó el 4 de diciembre de 2026.",
+   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.",
    "que_hace": "Convierte un tema o documento en una clase interactiva con varios agentes: profesor y compañeros que hablan con TTS, dibujan en una pizarra y escriben fórmulas. Genera diapositivas, cuestionarios, simulaciones HTML interactivas y aprendizaje basado en proyectos, con un editor asistido por IA y chat sobre cualquier elemento de la clase. Una skill permite generar clases desde OpenClaw, Codex y otros entornos de agentes, incluso desde Feishu, Slack o Telegram.",
    "como_lo_hace": "Es una app TypeScript (Node.js ≥ 22.19, pnpm) con PostgreSQL; se despliega con `docker compose up --build` (dos contenedores, app y base de datos) o en desarrollo con `pnpm install`. Admite muchos proveedores de modelos (OpenAI, Anthropic, Gemini, DeepSeek, Qwen, Grok/xAI, OpenRouter, etc.), Ollama desde v0.1.1, IA local con Lemonade y reconocimiento de voz local con FunASR. Las claves y los modelos se configuran por variables de entorno o ajustes.",
    "combina_con": [

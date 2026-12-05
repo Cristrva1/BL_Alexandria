@@ -328,7 +328,7 @@
    }
   },
   "t3code": {
-   "que_es": "T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x (la última, v0.1.14, del 5 de diciembre de 2026).",
+   "que_es": "T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.",
    "que_hace": "Ejecuta los agentes en tu máquina y les da una interfaz común en escritorio, web, iOS y Android: empiezas un hilo en el ordenador y apruebas el siguiente paso desde el móvil. Funciona con Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro y cualquier agente ACP, usando tus suscripciones.",
    "como_lo_hace": "Se instala con `brew install --cask t3-code` o las descargas por plataforma, o se prueba con `npx t3@latest`. Puede exponerse a agentes externos por MCP.",
    "combina_con": [

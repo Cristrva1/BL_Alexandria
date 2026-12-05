@@ -73,7 +73,7 @@
    }
   },
   "autoskills": {
-   "que_es": "CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION. Activo (v0.4.1).",
+   "que_es": "CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION.",
    "que_hace": "Con `npx autoskills` analiza `package.json`, los archivos de Gradle y la configuración del proyecto, elige las skills más adecuadas de su registro auditado y solo descarga y verifica esas. Su modelo de seguridad evita descargar en vivo de repositorios de terceros: los mantenedores sincronizan las skills en un registro propio que revisa una IA en busca de inyección de prompts y ataques a la cadena de suministro.",
    "como_lo_hace": "Paquete npm con opciones `-y`, `--dry-run` y `-a/--agent` para instalar solo en ciertos agentes, como cursor o claude-code.",
    "combina_con": [
@@ -447,7 +447,7 @@
    }
   },
   "book-to-skill": {
-   "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada. Activa (v1.4.0).",
+   "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.",
    "que_hace": "Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.",
    "como_lo_hace": "Combina un extractor determinista en Python (documento → texto limpio y metadatos) con un generador guiado por especificación que sigue el agente. Para PDF usa pdftotext (poppler) en textos y Docling para contenido técnico con tablas, código o fórmulas; `extract.py --check` muestra qué extractores hay. Se instala con `npx skills add virgiliojr94/book-to-skill` en Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode y otros.",
    "combina_con": [

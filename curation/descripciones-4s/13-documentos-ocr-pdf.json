@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "markitdown": {
-   "que_es": "Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. Activa (v0.1.9); el repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.",
+   "que_es": "Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. El repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.",
    "que_hace": "Convierte PDF, PowerPoint, Word, Excel, imágenes (metadatos EXIF y descripción), audio (metadatos y transcripción), HTML, CSV/JSON/XML, ZIP (recorre su contenido), URLs de YouTube y EPUB a Markdown que conserva la estructura (títulos, listas, tablas, enlaces). La descripción de imágenes y la transcripción dependen de servicios web. Advierte que hace E/S con los privilegios del proceso: hay que sanear las entradas en entornos no confiables.",
    "como_lo_hace": "Requiere Python 3.10–3.14; se instala con `pip install 'markitdown[all]'` o solo con los extras necesarios (`[pdf, docx, pptx]`, `[az-doc-intel]`, `[az-content-understanding]`). Ofrece CLI, API Python, complementos de terceros (desactivados por defecto) y el paquete `markitdown-mcp` para exponerlo a agentes.",
    "combina_con": [
@@ -126,7 +126,7 @@
    }
   },
   "marker": {
-   "que_es": "Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML. El código es Apache 2.0, pero los pesos de los modelos usan una licencia OpenRAIL-M modificada (gratuita para investigación, uso personal y empresas pequeñas, con condiciones para el resto); activo (v2.2.0) y con API gestionada de pago.",
+   "que_es": "Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML. El código es Apache 2.0, pero los pesos de los modelos usan una licencia OpenRAIL-M modificada (gratuita para investigación, uso personal y empresas pequeñas, con condiciones para el resto); tiene API gestionada de pago.",
    "que_hace": "Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según el benchmark publicado por el propio proyecto, supera a MinerU y docling en precisión y velocidad.",
    "como_lo_hace": "Biblioteca Python 3.10+ con PyTorch (`pip install marker-pdf`, `[full]` para formatos no PDF) que funciona en GPU, CPU o MPS. El modo `balanced` enruta páginas sencillas a extracción de texto con un modelo de diseño ONNX y las complejas al VLM Surya 2.5 (0,69B); el modo `vllm` aplica OCR por VLM a todas las páginas. Surya lanza su servidor automáticamente y necesita vLLM (GPU NVIDIA) o llama.cpp (CPU / Apple Silicon).",
    "combina_con": [
@@ -241,7 +241,7 @@
    }
   },
   "paddleocr": {
-   "que_es": "Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).",
+   "que_es": "Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Según su insignia, más de 6.000 repositorios dependen de él.",
    "que_hace": "Convierte PDF e imágenes en JSON o Markdown listos para LLM: el VLM PaddleOCR-VL-1.6 (0,9B) para análisis de documentos, PP-StructureV3 para conversión con estructura más fina, y PP-OCRv6 para reconocimiento de texto en escenas en muchos idiomas. Según el README lo usan proyectos como Dify y RAGFlow.",
    "como_lo_hace": "Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM.",
    "combina_con": [
@@ -557,7 +557,7 @@
    }
   },
   "pdfding": {
-   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo (v1.15.1, publicada el 1 de diciembre de 2026); el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
+   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde publicó la v1.15.1 el 1 de diciembre de 2026; el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
    "que_hace": "Permite leer PDF en el navegador desde varios dispositivos y recuerda la posición para continuar donde se dejó. Organiza la colección con espacios de trabajo, colecciones, etiquetas multinivel, favoritos, archivo y acciones masivas, y muestra barras de progreso de lectura. Permite editar PDF añadiendo texto, resaltados, dibujos y firmas reutilizables, y gestionar o exportar resaltados y comentarios en secciones propias. Comparte colecciones o PDF con público externo mediante enlace o código QR con control de acceso opcional. Incluye modo oscuro, modo de color invertido, SSO por OIDC y 2FA (TOTP y WebAuthn). No incluye OCR ni funciones de IA.",
    "como_lo_hace": "Aplicación web en Python con Django (según su pyproject.toml en Codeberg, Python ≥3.12), distribuida como imagen Docker `mrmn/pdfding` para amd64 y arm64. La guía oficial la arranca con `docker run` en el puerto 8000, con volúmenes para la base de datos SQLite y los archivos, y variables como `HOST_NAME` y `SECRET_KEY`. También documenta Docker Compose, Podman y Helm, y existe hosting gestionado en PikaPods. Las opciones de configuración están en docs.pdfding.com/configuration. Las instrucciones antiguas que apuntan a GitHub ya no reciben cambios.",
    "combina_con": [
@@ -644,7 +644,7 @@
    }
   },
   "pdf-craft": {
-   "que_es": "Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.",
+   "que_es": "Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.",
    "que_hace": "Convierte PDF escaneados en Markdown editable o EPUB con metadatos e índice, y traduce PDF y EPUB durante la conversión (modos solo traducción o bilingüe). Expone API Python y archivos de extracción reutilizables para renderizar o traducir después. Los resultados dependen de la calidad del escaneo y del modelo OCR.",
    "como_lo_hace": "Requiere Python 3.11–3.13 y Poppler, y un servicio de OCR compatible con DeepSeek OCR: remoto (con URL y credenciales, sin CUDA) o local (GPU NVIDIA con CUDA, VRAM suficiente y archivos del modelo). La traducción y el análisis del índice usan un LLM, que si es remoto recibe el contenido.",
    "combina_con": [

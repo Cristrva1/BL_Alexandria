@@ -777,7 +777,7 @@
    },
    "source_archived": false,
    "que_es": "Herramienta de programación low-code para aplicaciones basadas en eventos, proyecto de la OpenJS Foundation con licencia Apache 2.0. Existe desde 2013 y sigue publicando versiones (serie 5.x en 2026).",
-   "que_hace": "Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Es muy usado en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.",
+   "que_hace": "Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Se usa en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.",
    "como_lo_hace": "Es una aplicación Node.js: se instala con `npm install -g node-red`, se lanza con `node-red` y el editor web queda en el puerto 1880. Cada flujo es un grafo de nodos que intercambian mensajes JavaScript; los flujos se guardan como JSON y se amplían con nodos de la comunidad instalados por npm. También hay imágenes de Docker y guías para Raspberry Pi y la nube en su documentación.",
    "combina_con": [
     {
@@ -7978,7 +7978,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).",
+   "que_es": "Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.",
    "que_hace": "Incluye skills para preguntar qué flujo conviene (`ask-matt`), sesiones de interrogatorio que generan documentación, triaje de incidencias, mejora de arquitectura, convertir conversaciones en especificaciones y tickets, implementar especificaciones, planificar trabajos grandes, retrospectivas y prototipos desechables. El autor las presenta como alternativa a procesos más rígidos como GSD, BMAD o Spec-Kit.",
    "como_lo_hace": "Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. El flujo de ingeniería empieza con `/setup-matt-pocock-skills`, una vez por repositorio, para fijar el gestor de incidencias, las etiquetas y la documentación de dominio. Sigue con `/grill-with-docs`, que interroga el plan y actualiza GLOSSARY.md y los ADR; `/to-spec`, que publica la especificación en el gestor; `/to-tickets`, que la divide en tickets con sus bloqueos, y `/implement`, que aplica `/tdd` y cierra con `/code-review` antes del commit.",
    "combina_con": [
@@ -8845,7 +8845,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.",
+   "que_es": "Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.",
    "que_hace": "Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. Según el benchmark del propio autor (39 tareas en Claude Code, con y sin la skill), reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens; no es una medición independiente.",
    "como_lo_hace": "Se instala como plugin de Claude Code (`/plugin marketplace add DietrichGebert/ponytail`). En otros agentes se copia su `AGENTS.md` o se instala `skills/ponytail/SKILL.md`.",
    "combina_con": [
@@ -13167,7 +13167,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos. Es activa (v1.6.0) y reciente.",
+   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos.",
    "que_hace": "Ofrece patrones y plantillas: triaje diario de issues, CI y dependencias, vigilancia de PRs, refactorizaciones y otros. Cada patrón descubre trabajo, lo delega en agentes, verifica resultados con una puntuación y persiste el estado (`STATE.md`). La primera semana funciona en modo 'solo informe' para limitar riesgos. Incluye un selector de patrones y un starter mínimo como GitHub Action.",
    "como_lo_hace": "CLI npm (`npx @cobusgreyling/loop init . --pattern daily-triage --tool claude`) con comandos `doctor` y `cost` para estimar gasto. El agente por defecto es Claude Code, y también admite Grok, Codex y opencode. Requiere tener instalado y autenticado el agente elegido. Los bucles automatizados pueden generar costes recurrentes, así que conviene revisar `cost` antes de activarlos.",
    "combina_con": [
@@ -15533,7 +15533,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x (la última, v0.1.14, del 5 de diciembre de 2026).",
+   "que_es": "T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.",
    "que_hace": "Ejecuta los agentes en tu máquina y les da una interfaz común en escritorio, web, iOS y Android: empiezas un hilo en el ordenador y apruebas el siguiente paso desde el móvil. Funciona con Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro y cualquier agente ACP, usando tus suscripciones.",
    "como_lo_hace": "Se instala con `brew install --cask t3-code` o las descargas por plataforma, o se prueba con `npx t3@latest`. Puede exponerse a agentes externos por MCP.",
    "combina_con": [
@@ -17030,7 +17030,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. Activo (v0.14.26), pero el README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.",
+   "que_es": "Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.",
    "que_hace": "Conecta LLM con documentos y datos: ingesta, indexación, recuperación, motores de consulta y agentes. Tiene más de 300 paquetes de integración para LLM, embeddings y almacenes vectoriales.",
    "como_lo_hace": "Python. Se instala como `llama-index` (núcleo más una selección de integraciones) o como `llama-index-core` más integraciones sueltas (por ejemplo `llama-index-llms-ollama` o `llama-index-embeddings-huggingface`).",
    "combina_con": [
@@ -18275,7 +18275,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas. Activa (v1.26.0).",
+   "que_es": "Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.",
    "que_hace": "Su `CodeAgent` escribe sus acciones como código Python en lugar de JSON. También hay agentes de tool calling. Permite compartir y descargar herramientas y agentes del Hub, admite texto, visión, vídeo y audio, y usa herramientas de cualquier servidor MCP o de LangChain.",
    "como_lo_hace": "Se instala con `pip install \"smolagents[toolkit]\"`. Es agnóstico de modelo: `transformers` u Ollama en local, proveedores del Hub, LiteLLM para más de 100 LLM, OpenAI o Anthropic. Como ejecuta código, recomienda sandboxes (E2B, Blaxel, Modal o Docker): su `LocalPythonExecutor` no es una frontera de seguridad.",
    "combina_con": [
@@ -18543,7 +18543,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Maduro y activo (v3.5.0); deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).",
+   "que_es": "Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).",
    "que_hace": "Permite diseñar pipelines modulares y flujos de agentes con control explícito sobre recuperación, enrutamiento, memoria y generación: RAG escalable, aplicaciones multimodales, búsqueda semántica, preguntas y respuestas. Los agentes tienen hooks de ciclo de vida para guardrails y métricas de pasos y tokens. Hayhooks despliega pipelines como API REST o servidores MCP.",
    "como_lo_hace": "Se instala con `pip install haystack-ai` (también hay imágenes Docker) y las integraciones van en `haystack-core-integrations`. Recoge telemetría anónima de uso de componentes por defecto; se puede desactivar.",
    "combina_con": [
@@ -20634,7 +20634,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x (la última, v0.9.75, del 5 de diciembre de 2026).",
+   "que_es": "Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x.",
    "que_hace": "Permite diseñar workflows y agentes conectando bloques en un lienzo, con integraciones (Slack y otras), bases de conocimiento, sandbox de ejecución, trabajos programados y chat. Incluye un servidor MCP que permite a Claude, Claude Code, Codex u otros clientes MCP gestionar espacios de trabajo y ejecutar y desplegar workflows. También admite modelos locales vía Ollama y vLLM.",
    "como_lo_hace": "Hecho con Next.js y Bun sobre PostgreSQL (Drizzle ORM) y Better Auth. El autoalojamiento requiere Node.js 20+ y Docker. `npx sim-setup` es un asistente que crea el despliegue, provisiona la base de datos, genera secretos y escribe `.env`; luego se añaden capacidades con `npx sim-setup add <capacidad>`. Hay modos de desarrollo local y Kubernetes (Helm) desde el código fuente.",
    "combina_con": [
@@ -22265,7 +22265,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Publica versiones con frecuencia (la última, v1.7.5, del 3 de diciembre de 2026) y busca mantenedores.",
+   "que_es": "DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Busca mantenedores.",
    "que_hace": "Personaliza el aprendizaje a partir de tus documentos con chat, rutas de aprendizaje, evaluaciones, cuadernos por bloques, lecciones en vídeo narradas, lectura y edición de libros, y exportación a Anki y calendario. Se amplía con personas, skills, servicios MCP y apps CLI.",
    "como_lo_hace": "Se instala con `pip install -U \"deeptutor[full]\"` (web y CLI; la instalación base es solo el núcleo), con Docker o con apps de escritorio (las de Windows no están firmadas). La ingesta usa LlamaIndex y admite modelos de rol LightRAG; hubo refactorizaciones incompatibles (v1.6.3).",
    "combina_con": [
@@ -25366,7 +25366,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. Es activa (v0.4.1) y el README lista artículos científicos que la han usado para obtener nuevos resultados.",
+   "que_es": "Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. El README lista artículos científicos que la han usado para obtener nuevos resultados.",
    "que_hace": "Usa LLMs para mutar programas y los hace evolucionar con MAP-Elites y poblaciones en islas. Optimiza cualquier problema que se pueda puntuar con un evaluador (algoritmos, rendimiento de sistemas, matemáticas). Parte de un programa inicial y una función de evaluación, e itera para descubrir variantes mejores.",
    "como_lo_hace": "Python 3.10+, instalable desde el código fuente (`pip install -e .`) o como biblioteca (`pip install openevolve`). Se ejecuta con `openevolve-run.py` pasando el programa inicial, el evaluador y un `config.yaml`. Usa cualquier API compatible con OpenAI, configurando `api_base` y el modelo: Gemini, Ollama, vLLM u OptiLLM, según su guía de proveedores. Las ejecuciones largas pueden suponer muchas llamadas al LLM.",
    "combina_con": [
@@ -27275,7 +27275,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones iniciales (v0.1.1, del 26 de noviembre de 2026) y muestra patrocinadores de proxies.",
+   "que_es": "Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.",
    "que_hace": "Crea «robots» sin código que graban acciones en el navegador, o extrae datos describiendo en lenguaje natural lo que quieres (AI Mode). Convierte sitios en APIs estructuradas, programa ejecuciones, monitoriza cambios y exporta resultados. Se conecta a agentes mediante MCP.",
    "como_lo_hace": "Se autoaloja con Docker Compose según la documentación oficial (también hay versión en la nube). La extracción con IA requiere configurar un proveedor de modelos.",
    "combina_con": [
@@ -32580,7 +32580,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x (la última, v0.0.86, del 18 de noviembre de 2026).",
+   "que_es": "Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x.",
    "que_hace": "Permite a un modelo navegar, hacer clic, rellenar formularios y leer páginas a través del árbol de accesibilidad (instantáneas estructuradas), sin depender de capturas de pantalla ni modelos de visión. El README recomienda Playwright CLI + skills para agentes de programación (más eficiente en tokens) y reserva el MCP para bucles que se benefician de estado persistente e inspección rica.",
    "como_lo_hace": "Se añade al cliente MCP con `npx @playwright/mcp@latest` (VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie y otros); requiere Node.js. Tiene opciones de navegador, perfil, modo headless y capacidades adicionales.",
    "combina_con": [
@@ -35864,7 +35864,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Activa (v1.6.8) y con servicio gestionado Cognee Cloud.",
+   "que_es": "Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Tiene servicio gestionado Cognee Cloud.",
    "que_hace": "Convierte documentos, código y conversaciones en un grafo de conocimiento autoalojado que los agentes pueden consultar y mejorar. Casos de uso: un «cerebro de empresa» que une documentación, tickets, código y trabajo de agentes; memoria entre ejecuciones con decisiones y reglas aprendidas; y memoria estructurada con modelos de datos y ontologías propias. Funciona en local sin clave de API usando modelos pequeños en CPU.",
    "como_lo_hace": "Biblioteca Python 3.10–3.14 (`uv pip install \"cognee[gliner]\"`): sin clave de LLM extrae el grafo con un modelo local (GLiNER) y las etapas que requieren LLM se saltan; con clave usa OpenAI por defecto u otro proveedor. Ofrece plugins de memoria para Claude Code, Codex y OpenClaw, servidor MCP, SDK de TypeScript y Rust, API REST (imagen Docker en el puerto 8000, multiinquilino con autenticación por defecto) y una interfaz local con `cognee-cli -ui`.",
    "combina_con": [
@@ -36103,7 +36103,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Activo (v0.31.2); Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.",
+   "que_es": "Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.",
    "que_hace": "Construye grafos de entidades, relaciones y hechos en los que cada hecho tiene una ventana de validez (cuándo fue cierto y cuándo se sustituyó) y se remonta a los «episodios» de datos originales. Integra de forma incremental interacciones de usuarios y datos estructurados o no, sin recalcular el grafo completo, y consulta por tiempo, significado y relaciones con recuperación híbrida (semántica, palabras clave y recorrido del grafo).",
    "como_lo_hace": "Biblioteca Python 3.10+ (`pip install graphiti-core`) que necesita una base de grafos: Neo4j 5.26, FalkorDB 1.1.2 o Amazon Neptune con OpenSearch. Usa OpenAI por defecto para LLM y embeddings y funciona mejor con proveedores con salida estructurada (OpenAI, Anthropic, Gemini; también Groq como extra). El repositorio incluye un servidor MCP y un servidor REST.",
    "combina_con": [
@@ -38757,13 +38757,13 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.",
+   "que_es": "Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.",
    "que_hace": "Busca en conjuntos de vectores de cualquier tamaño, incluso mayores que la RAM, con distancias L2, producto interno o coseno. Ofrece búsqueda exacta y aproximada, índices comprimidos (cuantización, códigos binarios) que no necesitan guardar los vectores originales, y código de evaluación y ajuste de parámetros.",
    "como_lo_hace": "Implementación en C++ con wrappers de Python/NumPy y una implementación GPU (CUDA) que funciona como reemplazo directo de los índices de CPU (por ejemplo `GpuIndexFlatL2`) y admite varias GPU. Se instala con paquetes precompilados de conda (`faiss-cpu`, `faiss-gpu`) o compilando desde código.",
    "combina_con": [
     {
      "id": "langchain",
-     "motivo": "Almacén vectorial en memoria muy usado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain).",
+     "motivo": "Almacén vectorial en memoria integrado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain).",
      "orden_instalacion": "Instala faiss-cpu o faiss-gpu antes del paquete de integración."
     },
     {
@@ -39250,7 +39250,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); madura y activa (v0.8.7), sin releases en GitHub.",
+   "que_es": "Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); no publica releases en GitHub.",
    "que_hace": "Guarda vectores junto al resto de tus datos y ofrece búsqueda exacta y aproximada, vectores de precisión simple, media, binarios y dispersos, y distancias L2, producto interno, coseno, L1, Hamming y Jaccard. Mantiene ACID, recuperación a un punto en el tiempo y JOIN de Postgres, y permite escalar con cuantización.",
    "como_lo_hace": "Extensión en C para Postgres 13+ que se compila e instala o se obtiene por Docker, Homebrew, PGXN, APT, Yum, conda-forge y otros (viene preinstalada en Postgres.app). Se activa con `CREATE EXTENSION vector;` en cada base y ofrece índices HNSW (mejor relación velocidad/recuperación, construcción más lenta) e IVFFlat. Funciona con cualquier lenguaje con cliente Postgres.",
    "combina_con": [
@@ -50842,7 +50842,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo (v2.3.3).",
+   "que_es": "Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo.",
    "que_hace": "Añade agentes a los chats que el equipo ya usa; estos asumen trabajo por su cuenta y mejoran con el tiempo. Ofrece un marketplace de agentes, servidores MCP y skills que puedes añadir o publicar, guías para más de 40 proveedores de modelos y modelos locales, y autenticación con Better Auth y SSO.",
    "como_lo_hace": "Aplicación full-stack en TypeScript (Next.js con SPA de Vite, Bun en desarrollo). El Docker Compose recomendado levanta LobeHub con PostgreSQL, Redis, almacenamiento RustFS, búsqueda SearXNG y el gateway de agentes, accesible en el puerto 3210; funciona en Linux, macOS o Windows con WSL 2. También se despliega en Vercel con una base PostgreSQL, almacenamiento compatible con S3 y secretos.",
    "combina_con": [
@@ -52777,7 +52777,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo activo (v0.7.8), con funciones que pueden cambiar.",
+   "que_es": "Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo, con funciones que pueden cambiar.",
    "que_hace": "Guía la instalación de Hermes Agent y la configuración de proveedores (OpenRouter, Anthropic, OpenAI, Gemini, xAI, Nous Portal, Qwen, MiniMax, Hugging Face, Groq y endpoints locales compatibles con OpenAI como LM Studio, Ollama o vLLM). Ofrece chat con streaming, 22 comandos de barra, sesiones con búsqueda de texto completo, perfiles aislados, 14 conjuntos de herramientas, memoria con proveedores como Mem0 o Honcho, editor de personalidad (SOUL.md), tareas cron con 15 destinos y 16 pasarelas de mensajería (Telegram, Discord, Slack, WhatsApp, Signal, Matrix, email, SMS y otras).",
    "como_lo_hace": "App Electron que usa el script oficial de instalación de Hermes y guarda los datos en `~/.hermes`, sustituyendo la gestión manual de la CLI. Se descarga desde hermesone.org o GitHub Releases; el instalador de Windows no está firmado y el .rpm de Fedora no está firmado con GPG ni se actualiza solo. En WSL el instalador puede bloquearse esperando sudo para Playwright.",
    "combina_con": [
@@ -52976,7 +52976,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Activa (v2.3.1); algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.",
+   "que_es": "Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.",
    "que_hace": "Un agente investiga, transforma y edita tus documentos en tu máquina: respuestas con citas sobre PDF (incluido escaneado con OCR), Word, Excel (lee fórmulas), PowerPoint y CSV; crea documentos desde plantillas, edita Word con control de cambios y comentarios, rellena formularios PDF, une o divide páginas y analiza datos con pandas. Los complementos propios leen Google, la web, YouTube, TikTok, Reddit, Instagram, Google Maps, Amazon, Walmart e Indeed; los de terceros son servidores MCP (por ejemplo DeepWiki o Notion).",
    "como_lo_hace": "Backend en Python con frontend en TypeScript, empaquetado como app para Windows, macOS (Apple Silicon) y Linux, o autoalojado con Docker mediante script de instalación. El índice queda en tu disco; usa cualquier API compatible con OpenAI o un modelo local, y los documentos solo salen de tu equipo si eliges un modelo remoto. La conversión a PDF requiere activar LibreOffice y la generación de imágenes necesita un modelo de imagen.",
    "combina_con": [
@@ -53197,7 +53197,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Activa (v1.15.1), con interfaz en 14 idiomas.",
+   "que_es": "Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Tiene interfaz en 14 idiomas.",
    "que_hace": "Organiza contenido multimodal (PDF, video, audio, páginas web) en cuadernos, con búsqueda de texto completo y vectorial, chat con el contexto de tu investigación, transformaciones de contenido propias y podcasts con 1 a 4 voces configurables. Permite elegir entre más de 20 proveedores (OpenAI, Anthropic, Google, Mistral, Ollama y servidores compatibles con OpenAI como LM Studio o vLLM) y expone una API REST completa.",
    "como_lo_hace": "Backend en Python con LangChain, frontend Next.js/React y SurrealDB como base de datos. El Docker Compose oficial levanta dos servicios (`surrealdb` y `open_notebook`), con interfaz en el puerto 8502 y API en el 5055; requiere definir `OPEN_NOTEBOOK_ENCRYPTION_KEY`. Por defecto no tiene contraseña y publica los puertos en todas las interfaces.",
    "combina_con": [
@@ -55743,7 +55743,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Es madura y muy usada como base de sistemas de diseño, aunque su ritmo de cambios es moderado: el último push es de octubre de 2026.",
+   "que_es": "Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.",
    "que_hace": "Ofrece primitivas como diálogos, menús, popovers, pestañas, tooltips y selects que resuelven la accesibilidad (WAI-ARIA, foco, teclado) y el comportamiento, dejando los estilos al desarrollador. Se usa como capa base de un sistema de diseño o de forma incremental.",
    "como_lo_hace": "Paquetes npm (paquete unificado `radix-ui` o `@radix-ui/react-*` por componente). El README describe el desarrollo del monorepo con pnpm; la documentación de uso está en radix-ui.com. Como no trae estilos, hace falta CSS propio o Tailwind.",
    "combina_con": [
@@ -76810,7 +76810,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. Activa (v0.1.9); el repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.",
+   "que_es": "Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. El repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.",
    "que_hace": "Convierte PDF, PowerPoint, Word, Excel, imágenes (metadatos EXIF y descripción), audio (metadatos y transcripción), HTML, CSV/JSON/XML, ZIP (recorre su contenido), URLs de YouTube y EPUB a Markdown que conserva la estructura (títulos, listas, tablas, enlaces). La descripción de imágenes y la transcripción dependen de servicios web. Advierte que hace E/S con los privilegios del proceso: hay que sanear las entradas en entornos no confiables.",
    "como_lo_hace": "Requiere Python 3.10–3.14; se instala con `pip install 'markitdown[all]'` o solo con los extras necesarios (`[pdf, docx, pptx]`, `[az-doc-intel]`, `[az-content-understanding]`). Ofrece CLI, API Python, complementos de terceros (desactivados por defecto) y el paquete `markitdown-mcp` para exponerlo a agentes.",
    "combina_con": [
@@ -77455,7 +77455,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML. El código es Apache 2.0, pero los pesos de los modelos usan una licencia OpenRAIL-M modificada (gratuita para investigación, uso personal y empresas pequeñas, con condiciones para el resto); activo (v2.2.0) y con API gestionada de pago.",
+   "que_es": "Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML. El código es Apache 2.0, pero los pesos de los modelos usan una licencia OpenRAIL-M modificada (gratuita para investigación, uso personal y empresas pequeñas, con condiciones para el resto); tiene API gestionada de pago.",
    "que_hace": "Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según el benchmark publicado por el propio proyecto, supera a MinerU y docling en precisión y velocidad.",
    "como_lo_hace": "Biblioteca Python 3.10+ con PyTorch (`pip install marker-pdf`, `[full]` para formatos no PDF) que funciona en GPU, CPU o MPS. El modo `balanced` enruta páginas sencillas a extracción de texto con un modelo de diseño ONNX y las complejas al VLM Surya 2.5 (0,69B); el modo `vllm` aplica OCR por VLM a todas las páginas. Surya lanza su servidor automáticamente y necesita vLLM (GPU NVIDIA) o llama.cpp (CPU / Apple Silicon).",
    "combina_con": [
@@ -78134,7 +78134,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).",
+   "que_es": "Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Según su insignia, más de 6.000 repositorios dependen de él.",
    "que_hace": "Convierte PDF e imágenes en JSON o Markdown listos para LLM: el VLM PaddleOCR-VL-1.6 (0,9B) para análisis de documentos, PP-StructureV3 para conversión con estructura más fina, y PP-OCRv6 para reconocimiento de texto en escenas en muchos idiomas. Según el README lo usan proyectos como Dify y RAGFlow.",
    "como_lo_hace": "Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM.",
    "combina_con": [
@@ -79904,7 +79904,7 @@
     "previous_source": "https://github.com/mrmn2/PdfDing/blob/master/README.md"
    },
    "source_archived": false,
-   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo (v1.15.1, publicada el 1 de diciembre de 2026); el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
+   "que_es": "Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde publicó la v1.15.1 el 1 de diciembre de 2026; el repositorio de GitHub (mrmn2/PdfDing) está archivado y solo conserva la historia hasta agosto de 2026. Es un proyecto maduro mantenido principalmente por una persona, que se sostiene con donaciones.",
    "que_hace": "Permite leer PDF en el navegador desde varios dispositivos y recuerda la posición para continuar donde se dejó. Organiza la colección con espacios de trabajo, colecciones, etiquetas multinivel, favoritos, archivo y acciones masivas, y muestra barras de progreso de lectura. Permite editar PDF añadiendo texto, resaltados, dibujos y firmas reutilizables, y gestionar o exportar resaltados y comentarios en secciones propias. Comparte colecciones o PDF con público externo mediante enlace o código QR con control de acceso opcional. Incluye modo oscuro, modo de color invertido, SSO por OIDC y 2FA (TOTP y WebAuthn). No incluye OCR ni funciones de IA.",
    "como_lo_hace": "Aplicación web en Python con Django (según su pyproject.toml en Codeberg, Python ≥3.12), distribuida como imagen Docker `mrmn/pdfding` para amd64 y arm64. La guía oficial la arranca con `docker run` en el puerto 8000, con volúmenes para la base de datos SQLite y los archivos, y variables como `HOST_NAME` y `SECRET_KEY`. También documenta Docker Compose, Podman y Helm, y existe hosting gestionado en PikaPods. Las opciones de configuración están en docs.pdfding.com/configuration. Las instrucciones antiguas que apuntan a GitHub ya no reciben cambios.",
    "combina_con": [
@@ -84295,7 +84295,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas. Es reciente y activo (v1.16 en 2026).",
+   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.",
    "que_hace": "Un agente que corre en su propio despliegue, con su calendario y cola de trabajo, decide qué investigar, programa sus propios seguimientos, gasta un presupuesto de investigación y se detiene al agotarlo. Identifica contactos, investiga personas y empresas y registra hechos solo con evidencia observada: la evidencia fuerte se escribe en la ficha y la débil queda como sugerencia para que una persona decida. Sin claves de API también funciona leyendo el historial de tus propios hilos de correo.",
    "como_lo_hace": "Monorepo TypeScript: front end Next.js (puerto 3000), API NestJS con tRPC, autenticación y sincronización de buzones (puerto 3001) y un agente sobre el framework eve con 18 herramientas propias, 4 skills en Markdown y un único programador. Los modelos pasan por Vercel AI Gateway; el agente usa un sandbox (Vercel Sandbox en producción, Docker o microsandbox en local) sin salida a internet por defecto. Datos en Prisma con PostgreSQL (Neon) y Redis opcional (Upstash); autenticación con Better Auth (Google, Microsoft o tu IdP).",
    "combina_con": [
@@ -86763,7 +86763,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Apache 2.0, madura y activa (v4.3.2); funcionalmente equivalente a la biblioteca `transformers` de Python.",
+   "que_es": "Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.",
    "que_hace": "Ejecuta modelos preentrenados para NLP (clasificación, entidades, preguntas y respuestas, resumen, traducción, generación de texto), visión (clasificación, detección, segmentación, profundidad), audio (reconocimiento de voz, clasificación, texto a voz) y tareas multimodales (embeddings, clasificación zero-shot). Usa la misma API `pipeline` que la versión de Python.",
    "como_lo_hace": "Ejecuta los modelos con ONNX Runtime: por defecto en CPU vía WebAssembly y en GPU con WebGPU (`device: 'webgpu'`). Los modelos de PyTorch, TensorFlow o JAX se convierten a ONNX con Optimum. Se instala con `npm i @huggingface/transformers` o se importa desde CDN como módulo ES.",
    "combina_con": [
@@ -92458,7 +92458,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION. Activo (v0.4.1).",
+   "que_es": "CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION.",
    "que_hace": "Con `npx autoskills` analiza `package.json`, los archivos de Gradle y la configuración del proyecto, elige las skills más adecuadas de su registro auditado y solo descarga y verifica esas. Su modelo de seguridad evita descargar en vivo de repositorios de terceros: los mantenedores sincronizan las skills en un registro propio que revisa una IA en busca de inyección de prompts y ataques a la cadena de suministro.",
    "como_lo_hace": "Paquete npm con opciones `-y`, `--dry-run` y `-a/--agent` para instalar solo en ciertos agentes, como cursor o claude-code.",
    "combina_con": [
@@ -94337,7 +94337,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro. Activo (v1.24.4).",
+   "que_es": "Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro.",
    "que_hace": "Ofrece chat con varios proveedores (OpenAI, Azure OpenAI, Claude, Gemini, Ollama y otros), generación de imágenes con DALL-E 3, Markdown, LaTeX y resaltado de código, atajos de teclado y respuestas en streaming. Guarda los datos en el dispositivo y se instala sin despliegue.",
    "como_lo_hace": "Aplicación Electron con interfaz React (procesos main, renderer y preload) y pruebas con Vitest. Se descarga para Windows 10+, macOS 11+ y Linux (AppImage), además de iOS y Android.",
    "combina_con": [
@@ -95620,7 +95620,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es maduro; tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.",
+   "que_es": "Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.",
    "que_hace": "Actúa como servidor DNS de la red y bloquea dominios de anuncios, rastreo y malware para todos los dispositivos sin instalar nada en ellos. Admite listas de bloqueo, reglas propias, control parental, búsqueda segura y estadísticas por cliente. Ofrece DNS cifrado (DNS-over-HTTPS, DNS-over-TLS, DNSCrypt), reescrituras DNS locales y servidor DHCP opcional.",
    "como_lo_hace": "Es un binario único en Go con interfaz web (TypeScript). Se instala con el script oficial, con Docker (`adguard/adguardhome`), con Snap o descargando el binario; después un asistente web configura los puertos. Requiere que los dispositivos o el router usen su IP como DNS, y expone una API HTTP documentada en OpenAPI.",
    "combina_con": [
@@ -95675,11 +95675,11 @@
    "descripcion_github": {
     "name_with_owner": "AdguardTeam/AdGuardHome",
     "archived": false,
-    "pushed_at": "2026-11-13",
+    "pushed_at": "2026-12-05",
     "license": "GPL-3.0",
     "primary_language": "TypeScript",
-    "latest_release": "v0.107.80 (2026-11-03)",
-    "checked_at": "2026-11-15"
+    "latest_release": "v1.0.1 (2026-12-02)",
+    "checked_at": "2026-12-05"
    },
    "calidad": {
     "puntuacion": 59.2,
@@ -96500,7 +96500,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.",
+   "que_es": "Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.",
    "que_hace": "Ejecuta una auditoría SEO completa en 10–15 minutos y entrega un plan priorizado: SEO técnico (rastreo, indexación, sitemaps, redirecciones, Core Web Vitals), calidad de contenido (E-E-A-T, páginas pobres), datos estructurados Schema.org, visibilidad en buscadores con IA (GEO), SEO local y de comercio electrónico. Hasta 17 agentes trabajan en paralelo y cada recomendación explica por qué importa.",
    "como_lo_hace": "Plugin de Claude Code (marketplace e instalación del plugin) con unos 30 comandos `/seo` en seis grupos, más extensiones opcionales como datos en vivo, generación de imágenes y análisis con PostHog.",
    "combina_con": [
@@ -97891,7 +97891,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Cliente de escritorio de Anytype, una base de conocimiento local-first, P2P y cifrada de extremo a extremo, de Any, una asociación suiza (organización anyproto). Su licencia es la Any Source Available License 1.0, que no es OSI (GitHub muestra NOASSERTION). Sigue en alfa (v0.57.12-alpha, publicada el 4 de diciembre de 2026).",
+   "que_es": "Cliente de escritorio de Anytype, una base de conocimiento local-first, P2P y cifrada de extremo a extremo, de Any, una asociación suiza (organización anyproto). Su licencia es la Any Source Available License 1.0, que no es OSI (GitHub muestra NOASSERTION). Sigue en alfa.",
    "que_hace": "Permite crear páginas, tareas, wikis, diarios y bases de datos con bloques componibles (texto, bases, kanban, calendario) y tipos de objeto propios. Funciona sin conexión con almacenamiento local, y sincroniza opcionalmente entre dispositivos P2P con cifrado de conocimiento cero (any-sync). Se extiende mediante una API gRPC.",
    "como_lo_hace": "Es una app Electron con TypeScript para macOS, Windows y Linux; el núcleo (anytype-heart) está en Go y se comunica por gRPC/protobuf. Los usuarios descargan los instaladores; compilarlo requiere Node.js, el middleware y, en ARM, un compilador de C++ para recompilar `keytar`. El repo incluye `AGENTS.md` con instrucciones para agentes de programación que contribuyan.",
    "combina_con": [
@@ -98726,7 +98726,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar. Activo (v4.2.1).",
+   "que_es": "Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar.",
    "que_hace": "Tres skills: `cast` anima una interfaz, `paint` diseña el aspecto de un producto y `bunshin` construye un sitio completo con un equipo de agentes. Cubre web (React, Vue, Svelte, Astro, CSS, Three.js, Canvas) y otros entornos, y mantiene un catálogo de los «tics» por defecto de los modelos (como tres tarjetas iguales) con un comando que los localiza en un proyecto.",
    "como_lo_hace": "Se instala con `npx skills add https://genjutsu.athevon.dev -g` o como plugin de Claude Code (`/plugin marketplace add AThevon/genjutsu`), que añade `/genjutsu:cast`, `/genjutsu:paint` y `/genjutsu:bunshin`. Publica ejemplos con registros de ejecución, incluidos casos que salieron flojos.",
    "combina_con": [
@@ -98932,7 +98932,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»). Popular y activo (v0.4.1).",
+   "que_es": "Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).",
    "que_hace": "Evita que el asistente entierre la respuesta: primero la acción, pasos numerados, referencias a archivo y línea, y sin relleno como «¡Espero que ayude!». Cambia el formato de las respuestas, no las capacidades del agente.",
    "como_lo_hace": "Instrucciones en formato skill/plugin; se instala pidiéndole al agente que siga el `AGENTS.md` del repositorio o con la guía `INSTALL.md` (incluye plugin de Claude Code).",
    "combina_con": [
@@ -103958,7 +103958,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Es reciente y activa (v0.1.x en 2026), con versión alojada de pago opcional.",
+   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.",
    "que_hace": "Cubre investigación de palabras clave, seguimiento de posiciones, análisis de competidores, backlinks, auditorías de sitio y visibilidad en IA. Funciona por consumo: usas tu propia clave de DataForSEO y pagas solo lo que consultas. Expone un servidor MCP y skills para que agentes como Claude Code, OpenClaw o Hermes usen tus datos SEO; también se integra con ChatGPT y Codex.",
    "como_lo_hace": "Aplicación en TypeScript con dos vías de autoalojamiento: Docker con imagen precompilada (compatible con Coolify, Portainer y Dokploy) o un despliegue de un comando en tu cuenta de Cloudflare, opcionalmente detrás de Cloudflare Access. Usa cuentas con email y contraseña: el primer visitante es administrador y el resto entra por invitación.",
    "combina_con": [
@@ -104374,7 +104374,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Apache 2.0, reciente y activo (v0.2.2).",
+   "que_es": "Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.",
    "que_hace": "Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva, según el propio proyecto. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.",
    "como_lo_hace": "Trata GPU, CPU, memoria del host y almacenamiento como un sistema de memoria jerárquico: ejecución conjunta CPU–GPU adaptada al ancho de banda, prefill en streaming con doble búfer, caché LRU global de expertos, puntos de control semánticos de la caché KV para ediciones de contexto agénticas y reasignación de VRAM en caliente. Admite MXFP4, NVFP4, FP8, BF16 y GGUF en GPU NVIDIA RTX 30/40/50. Se instala con `uv pip install \"freetoken[accel]\"`; `ft serve` expone una API compatible con OpenAI (`/v1/chat/completions`, `/v1/responses`) en 127.0.0.1:1919.",
    "combina_con": [
@@ -105619,7 +105619,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.",
+   "que_es": "Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.",
    "que_hace": "Muestra paso a paso indexación jerárquica (busca en trozos pequeños y recupera el trozo padre), memoria de conversación, aclaración de consultas ambiguas con intervención humana, orquestación con agentes, descomposición map-reduce en subconsultas paralelas, autocorrección, compresión de contexto, observabilidad con Langfuse y evaluación con RAGAS.",
    "como_lo_hace": "Ofrece dos rutas: un cuaderno Jupyter para aprender y un proyecto modular donde se cambian proveedor de LLM, modelo de embeddings, conversor de PDF y flujo del agente. La app ejecutable usa Ollama por defecto (por ejemplo `granite4.1:8b`) y Qdrant como base vectorial, y puede adaptarse a cualquier proveedor de LangChain.",
    "combina_con": [
@@ -110282,7 +110282,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).",
+   "que_es": "Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).",
    "que_hace": "Convierte al agente en diseñador de identidad, desde el brief hasta SVG de producción y guía de marca: proceso, construcción geométrica, correcciones ópticas, color, tipografía y presentación. Incluye una biblioteca de referencia con más de 1.400 logotipos SVG reales clasificados, para estudiar convenciones y evitar parecidos, no para copiar.",
    "como_lo_hace": "Herramientas Python 3.8+ sin dependencias que auditan un SVG contra principios de logotipos, generan hojas de concepto y de prueba (16 px, una tinta, invertido, espejo, estantería de competidores), tableros de presentación con mockups y el set de favicon/app-icon/manifest. La exportación a PNG/ICO usa el renderizador disponible (cairosvg u otros). Se instala como plugin de Claude Code.",
    "combina_con": [
@@ -114275,7 +114275,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés; publica versiones activas (v3.5 en 2026).",
+   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.",
    "que_hace": "Crea múltiples direcciones de correo con tu dominio, recibe y envía emails (incluido envío masivo) con adjuntos, y reenvía correos recibidos a un bot de Telegram u otro buzón. Incluye administración de usuarios y correos con permisos RBAC, API abierta para crear usuarios en lote y consultar correos, reconocimiento automático de códigos de verificación con Workers AI y gráficos de uso con ECharts.",
    "como_lo_hace": "Se despliega en Cloudflare Workers para reducir costes de servidor: backend con el framework Hono y el ORM Drizzle, frontend Vue 3 con Element Plus, base de datos Cloudflare D1, caché KV y archivos en R2. El envío usa Cloudflare Email o Resend.",
    "combina_con": [
@@ -118848,7 +118848,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.",
+   "que_es": "Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.",
    "que_hace": "Convierte PDF escaneados en Markdown editable o EPUB con metadatos e índice, y traduce PDF y EPUB durante la conversión (modos solo traducción o bilingüe). Expone API Python y archivos de extracción reutilizables para renderizar o traducir después. Los resultados dependen de la calidad del escaneo y del modelo OCR.",
    "como_lo_hace": "Requiere Python 3.11–3.13 y Poppler, y un servicio de OCR compatible con DeepSeek OCR: remoto (con URL y credenciales, sin CUDA) o local (GPU NVIDIA con CUDA, VRAM suficiente y archivos del modelo). La traducción y el análisis del índice usan un LLM, que si es remoto recibe el contenido.",
    "combina_con": [
@@ -123931,7 +123931,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0. La v1.6.1 se publicó el 4 de diciembre de 2026.",
+   "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.",
    "que_hace": "Convierte un tema o documento en una clase interactiva con varios agentes: profesor y compañeros que hablan con TTS, dibujan en una pizarra y escriben fórmulas. Genera diapositivas, cuestionarios, simulaciones HTML interactivas y aprendizaje basado en proyectos, con un editor asistido por IA y chat sobre cualquier elemento de la clase. Una skill permite generar clases desde OpenClaw, Codex y otros entornos de agentes, incluso desde Feishu, Slack o Telegram.",
    "como_lo_hace": "Es una app TypeScript (Node.js ≥ 22.19, pnpm) con PostgreSQL; se despliega con `docker compose up --build` (dos contenedores, app y base de datos) o en desarrollo con `pnpm install`. Admite muchos proveedores de modelos (OpenAI, Anthropic, Gemini, DeepSeek, Qwen, Grok/xAI, OpenRouter, etc.), Ollama desde v0.1.1, IA local con Lemonade y reconocimiento de voz local con FunASR. Las claves y los modelos se configuran por variables de entorno o ajustes.",
    "combina_con": [
@@ -125564,7 +125564,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada. Activa (v1.4.0).",
+   "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.",
    "que_hace": "Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.",
    "como_lo_hace": "Combina un extractor determinista en Python (documento → texto limpio y metadatos) con un generador guiado por especificación que sigue el agente. Para PDF usa pdftotext (poppler) en textos y Docling para contenido técnico con tablas, código o fórmulas; `extract.py --check` muestra qué extractores hay. Se instala con `npx skills add virgiliojr94/book-to-skill` en Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode y otros.",
    "combina_con": [
@@ -125755,7 +125755,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Activa (v0.5.5), con un servicio alojado por Volcengine y un Studio web.",
+   "que_es": "Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.",
    "que_hace": "Organiza conocimiento, memoria y skills de un agente como un sistema de archivos virtual bajo `viking://`, que el agente recorre como carpetas. Limita la búsqueda semántica a un subárbol, genera resúmenes por directorio (L0) y vistas generales (L1) antes del contenido completo (L2), y archiva cada sesión extrayendo memorias en Markdown editables. Según su benchmark eleva la precisión en LoCoMo de OpenClaw, Hermes y Claude Code [DATO NO VERIFICADO: benchmark propio].",
    "como_lo_hace": "Servidor Python 3.10+ instalado con `uv tool install openviking` y configurado con `openviking-server init`, que escribe `~/.openviking/ov.conf` y admite Volcengine, OpenAI, Codex OAuth, Kimi, GLM y Ollama local. Incluye CLI `ov`, un instalador de plugin de memoria para Claude Code, Codex, Cursor, TRAE, OpenCode y otros, y Web Studio autoalojable.",
    "combina_con": [
@@ -126381,7 +126381,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code. Activa (v1.1.0).",
+   "que_es": "Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code.",
    "que_hace": "Para explicar un concepto técnico, inventa un objeto físico cuyo funcionamiento es el concepto (por ejemplo, una caché como una cerradura de pines) y lo construye con decenas de piezas isométricas sombreadas, en una tarjeta con título, pista y lectura en vivo, animada con el puntero y el teclado.",
    "como_lo_hace": "Se instala con `npx skills add wheresryan22/anatomy -g` (con `-a` para elegir agente). No necesita claves de API ni `npm install`: el kit usa solo módulos integrados de Node. Las figuras combinan SVG y, a veces, shaders WebGL.",
    "combina_con": [
@@ -129319,7 +129319,7 @@
     "github_checked": "2026-11-16",
     "collection": "owner-additions-2026-11-16"
    },
-   "que_es": "Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026; publica versiones alfa en GitHub (la última, dsh-v0.2.3-alpha.4, del 5 de diciembre de 2026).",
+   "que_es": "Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026; publica versiones alfa como prerreleases en GitHub, sin versión estable.",
    "que_hace": "Ofrece un entorno de agente con Web UI local en el que todo, incluidos proveedores de modelos, herramientas y memoria, es un plugin. Ejecuta código y comandos generados por el modelo, carga plugins de terceros (tema `dsh-plugin`) y puede conectarse a servidores MCP.",
    "como_lo_hace": "Se arranca con `npx @deepseek-ai/dsh web` (Node.js), que sirve la Web UI en `http://127.0.0.1:3080`, o desde el código con pnpm. Está construido sobre el framework de plugins Cordis. El modelo se configura en Settings → Models: clave de DeepSeek, proveedores incluidos como `anthropic`, `openai`, `moonshotai` o `zai`, o una «Custom model API» compatible (pasarela o servidor propio). Las claves se guardan en `$DSH_HOME/.credentials.yaml`. Recomienda ejecutarlo con mínimos privilegios, en una VM o contenedor desechable.",
    "combina_con": [
@@ -134120,7 +134120,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Muy usado (más de 5.000 instancias según el proyecto) y en desarrollo continuo.",
+   "que_es": "Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Según el proyecto, tiene más de 5.000 instancias.",
    "que_hace": "Convierte contenidos de redes sociales, webs de noticias, plataformas de vídeo y otros servicios en feeds RSS, Atom o JSON mediante rutas parametrizables. Se complementa con extensiones como RSSHub Radar para descubrir feeds y con lectores como Folo.",
    "como_lo_hace": "Escrito en TypeScript sobre Node.js; se usa la instancia pública rsshub.app o se autoaloja con Docker (imagen diygod/rsshub) o npm. Algunas rutas necesitan cookies, claves o un navegador sin interfaz configurados por variables de entorno; admite caché con Redis.",
    "combina_con": [
@@ -137408,7 +137408,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. Muy usada; el README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
+   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
    "que_hace": "Detecta secretos como contraseñas, claves de API y tokens en repositorios git (historial completo o rangos de commits), directorios, archivos y entrada estándar. Genera informes en JSON, CSV, SARIF y otros, y admite listas de excepciones y una línea base.",
    "como_lo_hace": "Escrito en Go; se instala con Homebrew, Docker, Go o binarios. Se usa como CLI, como hook de pre-commit o como GitHub Action (Gitleaks-Action); las reglas se configuran en TOML.",
    "combina_con": [
@@ -146129,7 +146129,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, muy usada en investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.",
+   "que_es": "Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, pensada para investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.",
    "que_hace": "Ofrece una forma pythónica de obtener datos de Yahoo Finance: históricos de precios, dividendos y splits, fundamentales, calendarios, opciones, noticias y búsqueda, para uno o varios símbolos, con caché.",
    "como_lo_hace": "Se instala con `pip install yfinance`; usa `Ticker`, `Tickers` y `download` y devuelve DataFrames de pandas. Depende de endpoints no documentados que Yahoo puede limitar o cambiar.",
    "combina_con": [
@@ -152904,7 +152904,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. Muy usada por equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
+   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. La usan equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
    "que_hace": "Revela relaciones ocultas y no intencionadas en sistemas de identidad y acceso mediante teoría de grafos, mostrando rutas de ataque en Active Directory y Entra ID, y extensible con OpenGraph a otras plataformas.",
    "como_lo_hace": "Backend en Go con frontend React; se despliega con Docker Compose (PostgreSQL y base de grafos) según la guía rápida. Los colectores se ejecutan en el entorno a analizar.",
    "combina_con": [
@@ -164031,7 +164031,7 @@
    "combina_con": [
     {
      "id": "duckdb",
-     "motivo": "DuckDB es el destino local más usado de dlt (`destination=\"duckdb\"`).",
+     "motivo": "DuckDB es un destino local de dlt (`destination=\"duckdb\"`).",
      "orden_instalacion": "Instala `dlt[duckdb]`; después ejecuta el pipeline con destino DuckDB."
     },
     {
@@ -165463,7 +165463,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Muy usado en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.",
+   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Se usa en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.",
    "que_hace": "Convierte un script que describe un objeto en un modelo 3D: geometría sólida constructiva (uniones, diferencias, intersecciones) y extrusión de contornos 2D (incluidos DXF). Permite diseños parametrizables y exporta STL, 3MF, OFF, AMF, DXF y SVG.",
    "como_lo_hace": "No es un modelador interactivo, sino un \"compilador 3D\": interpreta el lenguaje OpenSCAD y renderiza con CGAL o, en las instantáneas de desarrollo, con el backend Manifold (más rápido). Se instala con paquetes oficiales; también funciona por línea de comandos para generar modelos en lote.",
    "combina_con": [
@@ -169014,7 +169014,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Editor de diagramas de código abierto (Apache-2.0) de JGraph, muy usado y activo. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.",
+   "que_es": "Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.",
    "que_hace": "Permite crear diagramas de flujo, UML, ER, redes, arquitectura cloud, BPMN y organigramas con más de 10.000 formas, importar Mermaid, PlantUML y CSV, colaborar mediante almacenamiento en la nube y exportar a PNG, SVG, PDF y XML.",
    "como_lo_hace": "Funciona por completo en el cliente (navegador o draw.io Desktop con Electron); los diagramas se guardan como XML en archivos .drawio. El servidor oficial `jgraph/drawio-mcp` permite a asistentes de IA crear y abrir diagramas.",
    "combina_con": [
@@ -169626,7 +169626,7 @@
     ],
     "installation_tested": false
    },
-   "que_es": "Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), muy usado junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.",
+   "que_es": "Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), que se usa junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.",
    "que_hace": "Recibe peticiones por una API HTTP, abre la URL en un Chrome automatizado, espera a que se resuelva el desafío de Cloudflare o DDoS-GUARD (o a que expire) y devuelve el HTML y las cookies. Admite sesiones persistentes, proxies y peticiones POST.",
    "como_lo_hace": "Está escrito en Python y usa Selenium con undetected-chromedriver para controlar Chrome. Se ejecuta normalmente con Docker; también hay binarios y ejecución desde el código con Python 3.11 o superior.",
    "combina_con": [
@@ -176704,7 +176704,7 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Dirbuster/fuzzer en Go muy usado en pentest.",
+   "que_es": "Dirbuster/fuzzer en Go para pentest.",
    "que_hace": "Fuerza rutas, DNS y vhosts con diccionarios.",
    "como_lo_hace": "`go install` o Docker ghcr.io/oj/gobuster.",
    "combina_con": [

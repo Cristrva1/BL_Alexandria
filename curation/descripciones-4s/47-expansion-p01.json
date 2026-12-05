@@ -472,7 +472,7 @@
    }
   },
   "rsshub": {
-   "que_es": "Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Muy usado (más de 5.000 instancias según el proyecto) y en desarrollo continuo.",
+   "que_es": "Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Según el proyecto, tiene más de 5.000 instancias.",
    "que_hace": "Convierte contenidos de redes sociales, webs de noticias, plataformas de vídeo y otros servicios en feeds RSS, Atom o JSON mediante rutas parametrizables. Se complementa con extensiones como RSSHub Radar para descubrir feeds y con lectores como Folo.",
    "como_lo_hace": "Escrito en TypeScript sobre Node.js; se usa la instancia pública rsshub.app o se autoaloja con Docker (imagen diygod/rsshub) o npm. Algunas rutas necesitan cookies, claves o un navegador sin interfaz configurados por variables de entorno; admite caché con Redis.",
    "combina_con": [

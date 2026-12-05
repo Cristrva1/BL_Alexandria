@@ -124,7 +124,7 @@
   },
   "node-red": {
    "que_es": "Herramienta de programación low-code para aplicaciones basadas en eventos, proyecto de la OpenJS Foundation con licencia Apache 2.0. Existe desde 2013 y sigue publicando versiones (serie 5.x en 2026).",
-   "que_hace": "Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Es muy usado en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.",
+   "que_hace": "Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Se usa en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.",
    "como_lo_hace": "Es una aplicación Node.js: se instala con `npm install -g node-red`, se lanza con `node-red` y el editor web queda en el puerto 1880. Cada flujo es un grafo de nodos que intercambian mensajes JavaScript; los flujos se guardan como JSON y se amplían con nodos de la comunidad instalados por npm. También hay imágenes de Docker y guías para Raspberry Pi y la nube en su documentación.",
    "combina_con": [
     {

@@ -273,7 +273,7 @@
    }
   },
   "yfinance": {
-   "que_es": "Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, muy usada en investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.",
+   "que_es": "Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, pensada para investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.",
    "que_hace": "Ofrece una forma pythónica de obtener datos de Yahoo Finance: históricos de precios, dividendos y splits, fundamentales, calendarios, opciones, noticias y búsqueda, para uno o varios símbolos, con caché.",
    "como_lo_hace": "Se instala con `pip install yfinance`; usa `Ticker`, `Tickers` y `download` y devuelve DataFrames de pandas. Depende de endpoints no documentados que Yahoo puede limitar o cambiar.",
    "combina_con": [

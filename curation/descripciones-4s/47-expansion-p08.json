@@ -484,7 +484,7 @@
    "combina_con": [
     {
      "id": "duckdb",
-     "motivo": "DuckDB es el destino local más usado de dlt (`destination=\"duckdb\"`).",
+     "motivo": "DuckDB es un destino local de dlt (`destination=\"duckdb\"`).",
      "orden_instalacion": "Instala `dlt[duckdb]`; después ejecuta el pipeline con destino DuckDB."
     },
     {
@@ -744,7 +744,7 @@
    }
   },
   "openscad": {
-   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Muy usado en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.",
+   "que_es": "Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Se usa en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.",
    "que_hace": "Convierte un script que describe un objeto en un modelo 3D: geometría sólida constructiva (uniones, diferencias, intersecciones) y extrusión de contornos 2D (incluidos DXF). Permite diseños parametrizables y exporta STL, 3MF, OFF, AMF, DXF y SVG.",
    "como_lo_hace": "No es un modelador interactivo, sino un \"compilador 3D\": interpreta el lenguaje OpenSCAD y renderiza con CGAL o, en las instantáneas de desarrollo, con el backend Manifold (más rápido). Se instala con paquetes oficiales; también funciona por línea de comandos para generar modelos en lote.",
    "combina_con": [

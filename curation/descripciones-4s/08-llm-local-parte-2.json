@@ -77,7 +77,7 @@
    }
   },
   "hermes-desktop": {
-   "que_es": "Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo activo (v0.7.8), con funciones que pueden cambiar.",
+   "que_es": "Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo, con funciones que pueden cambiar.",
    "que_hace": "Guía la instalación de Hermes Agent y la configuración de proveedores (OpenRouter, Anthropic, OpenAI, Gemini, xAI, Nous Portal, Qwen, MiniMax, Hugging Face, Groq y endpoints locales compatibles con OpenAI como LM Studio, Ollama o vLLM). Ofrece chat con streaming, 22 comandos de barra, sesiones con búsqueda de texto completo, perfiles aislados, 14 conjuntos de herramientas, memoria con proveedores como Mem0 o Honcho, editor de personalidad (SOUL.md), tareas cron con 15 destinos y 16 pasarelas de mensajería (Telegram, Discord, Slack, WhatsApp, Signal, Matrix, email, SMS y otras).",
    "como_lo_hace": "App Electron que usa el script oficial de instalación de Hermes y guarda los datos en `~/.hermes`, sustituyendo la gestión manual de la CLI. Se descarga desde hermesone.org o GitHub Releases; el instalador de Windows no está firmado y el .rpm de Fedora no está firmado con GPG ni se actualiza solo. En WSL el instalador puede bloquearse esperando sudo para Playwright.",
    "combina_con": [
@@ -117,7 +117,7 @@
    }
   },
   "surfsense": {
-   "que_es": "Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Activa (v2.3.1); algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.",
+   "que_es": "Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.",
    "que_hace": "Un agente investiga, transforma y edita tus documentos en tu máquina: respuestas con citas sobre PDF (incluido escaneado con OCR), Word, Excel (lee fórmulas), PowerPoint y CSV; crea documentos desde plantillas, edita Word con control de cambios y comentarios, rellena formularios PDF, une o divide páginas y analiza datos con pandas. Los complementos propios leen Google, la web, YouTube, TikTok, Reddit, Instagram, Google Maps, Amazon, Walmart e Indeed; los de terceros son servidores MCP (por ejemplo DeepWiki o Notion).",
    "como_lo_hace": "Backend en Python con frontend en TypeScript, empaquetado como app para Windows, macOS (Apple Silicon) y Linux, o autoalojado con Docker mediante script de instalación. El índice queda en tu disco; usa cualquier API compatible con OpenAI o un modelo local, y los documentos solo salen de tu equipo si eliges un modelo remoto. La conversión a PDF requiere activar LibreOffice y la generación de imágenes necesita un modelo de imagen.",
    "combina_con": [
@@ -152,7 +152,7 @@
    }
   },
   "open-notebook": {
-   "que_es": "Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Activa (v1.15.1), con interfaz en 14 idiomas.",
+   "que_es": "Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Tiene interfaz en 14 idiomas.",
    "que_hace": "Organiza contenido multimodal (PDF, video, audio, páginas web) en cuadernos, con búsqueda de texto completo y vectorial, chat con el contexto de tu investigación, transformaciones de contenido propias y podcasts con 1 a 4 voces configurables. Permite elegir entre más de 20 proveedores (OpenAI, Anthropic, Google, Mistral, Ollama y servidores compatibles con OpenAI como LM Studio o vLLM) y expone una API REST completa.",
    "como_lo_hace": "Backend en Python con LangChain, frontend Next.js/React y SurrealDB como base de datos. El Docker Compose oficial levanta dos servicios (`surrealdb` y `open_notebook`), con interfaz en el puerto 8502 y API en el 5055; requiere definir `OPEN_NOTEBOOK_ENCRYPTION_KEY`. Por defecto no tiene contraseña y publica los puertos en todas las interfaces.",
    "combina_con": [
@@ -281,7 +281,7 @@
    }
   },
   "transformers.js": {
-   "que_es": "Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Apache 2.0, madura y activa (v4.3.2); funcionalmente equivalente a la biblioteca `transformers` de Python.",
+   "que_es": "Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.",
    "que_hace": "Ejecuta modelos preentrenados para NLP (clasificación, entidades, preguntas y respuestas, resumen, traducción, generación de texto), visión (clasificación, detección, segmentación, profundidad), audio (reconocimiento de voz, clasificación, texto a voz) y tareas multimodales (embeddings, clasificación zero-shot). Usa la misma API `pipeline` que la versión de Python.",
    "como_lo_hace": "Ejecuta los modelos con ONNX Runtime: por defecto en CPU vía WebAssembly y en GPU con WebGPU (`device: 'webgpu'`). Los modelos de PyTorch, TensorFlow o JAX se convierten a ONNX con Optimum. Se instala con `npm i @huggingface/transformers` o se importa desde CDN como módulo ES.",
    "combina_con": [
@@ -317,7 +317,7 @@
    }
   },
   "freetoken": {
-   "que_es": "Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Apache 2.0, reciente y activo (v0.2.2).",
+   "que_es": "Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.",
    "que_hace": "Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva, según el propio proyecto. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.",
    "como_lo_hace": "Trata GPU, CPU, memoria del host y almacenamiento como un sistema de memoria jerárquico: ejecución conjunta CPU–GPU adaptada al ancho de banda, prefill en streaming con doble búfer, caché LRU global de expertos, puntos de control semánticos de la caché KV para ediciones de contexto agénticas y reasignación de VRAM en caliente. Admite MXFP4, NVFP4, FP8, BF16 y GGUF en GPU NVIDIA RTX 30/40/50. Se instala con `uv pip install \"freetoken[accel]\"`; `ft serve` expone una API compatible con OpenAI (`/v1/chat/completions`, `/v1/responses`) en 127.0.0.1:1919.",
    "combina_con": [
