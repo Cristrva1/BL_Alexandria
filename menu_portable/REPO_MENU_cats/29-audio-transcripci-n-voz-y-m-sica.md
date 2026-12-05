@@ -16,7 +16,7 @@ role=platform · exec=local · setup=heavy · mcp=False · prov=— · tags=musi
 - Modelos locales: Modelos locales documentados. CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas
 - Coste: Sin pago a un modelo en la ruta básica. La ejecución local no necesita API de pago; hardware y modelos tienen sus costes y condiciones; el servicio web tiene términos independientes
 - Equipo: Preparación según la ruta elegida. Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga
-**Repo:** https://github.com/ace-step/ACE-Step-1.5
+**Repo:** https://github.com/ACE-Music/ACE-Step-1.5
 
 **Instalación** [+]:
 
@@ -424,7 +424,7 @@ role=app · exec=local · setup=medium · mcp=False · prov=local · tags=tts,au
 - Modelos locales: Modelos locales documentados. El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma
 - Coste: Sin pago a un modelo en la ruta básica. La ruta propia no exige API; GPU, datos y licencias de componentes aparte
 - Equipo: Preparación según la ruta elegida. Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea
-**Repo:** https://github.com/RVC-Boss/GPT-SoVITS
+**Repo:** https://github.com/bilibili/GPT-SoVITS
 
 **Instalación** [+]:
 

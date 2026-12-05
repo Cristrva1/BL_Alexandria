@@ -96,7 +96,7 @@ Comprender procesos y examinar cómo se comporta el software.
 
 Revisar tráfico, aplicaciones web, contraseñas, rendimiento y endurecimiento.
 
-`aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `thc-hydra`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
+`aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
 
 ### Pruebas de intrusión autorizadas
 
@@ -474,7 +474,7 @@ Modelos publicados por sus autores para evaluar e integrar.
 
 Bibliotecas para entrenar o adaptar modelos a tus datos.
 
-`accelerate`, `axolotl`, `bionemo-recipes`, `deepspeed`, `jax`, `keras`, `llama-factory`, `openrlhf`, `peft`, `pytorch`, `pytorch-lightning`, `scikit-learn`, `tensorflow`, `torchtune`, `transformers`, `trl`, `unsloth`, `verl`
+`accelerate`, `axolotl`, `bionemo-recipes`, `deepspeed`, `jax`, `keras`, `llama-factory`, `openrlhf`, `peft`, `pytorch`, `pytorch-lightning`, `scikit-learn`, `tensorflow`, `transformers`, `trl`, `unsloth`, `verl`
 
 ### Inferencia, servidores y gateways
 

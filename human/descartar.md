@@ -319,14 +319,13 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [rtk](fichas/rtk.md) | [headroom](fichas/headroom.md) |
 | [SGLang](fichas/sglang.md) | [vLLM](fichas/vllm.md) |
 | [vLLM](fichas/vllm.md) | [SGLang](fichas/sglang.md) |
-| [Axolotl](fichas/axolotl.md) | [torchtune](fichas/torchtune.md), [LLaMA-Factory](fichas/llama-factory.md), [Unsloth](fichas/unsloth.md) |
+| [Axolotl](fichas/axolotl.md) | [LLaMA-Factory](fichas/llama-factory.md), [Unsloth](fichas/unsloth.md) |
 | [JAX](fichas/jax.md) | [PyTorch](fichas/pytorch.md), [tensorflow](fichas/tensorflow.md) |
-| [LLaMA-Factory](fichas/llama-factory.md) | [Unsloth](fichas/unsloth.md), [Axolotl](fichas/axolotl.md), [torchtune](fichas/torchtune.md) |
+| [LLaMA-Factory](fichas/llama-factory.md) | [Unsloth](fichas/unsloth.md), [Axolotl](fichas/axolotl.md) |
 | [OpenRLHF](fichas/openrlhf.md) | [verl](fichas/verl.md) |
 | [PyTorch](fichas/pytorch.md) | [tensorflow](fichas/tensorflow.md), [JAX](fichas/jax.md) |
 | [tensorflow](fichas/tensorflow.md) | [PyTorch](fichas/pytorch.md), [JAX](fichas/jax.md) |
-| [torchtune](fichas/torchtune.md) | [Axolotl](fichas/axolotl.md), [LLaMA-Factory](fichas/llama-factory.md), [Unsloth](fichas/unsloth.md) |
-| [Unsloth](fichas/unsloth.md) | [LLaMA-Factory](fichas/llama-factory.md), [Axolotl](fichas/axolotl.md), [torchtune](fichas/torchtune.md) |
+| [Unsloth](fichas/unsloth.md) | [LLaMA-Factory](fichas/llama-factory.md), [Axolotl](fichas/axolotl.md) |
 | [verl](fichas/verl.md) | [OpenRLHF](fichas/openrlhf.md) |
 | [Apache Iceberg](fichas/apache-iceberg.md) | [Delta Lake](fichas/delta-lake.md), [hudi](fichas/hudi.md) |
 | [Delta Lake](fichas/delta-lake.md) | [Apache Iceberg](fichas/apache-iceberg.md), [hudi](fichas/hudi.md) |

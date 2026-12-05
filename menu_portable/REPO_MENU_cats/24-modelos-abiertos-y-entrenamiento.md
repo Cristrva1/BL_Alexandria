@@ -62,7 +62,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** El entrenamiento arranca y guarda el adaptador al final.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `deepspeed`, `peft`, `transformers`, `vllm`
-**Alternativas (elige una):** `torchtune`, `llama-factory`, `unsloth`
+**Alternativas (elige una):** `llama-factory`, `unsloth`
 
 ## `bionemo-recipes`
 role=directory · exec=local · setup=heavy · mcp=False · prov=— · tags=entrenamiento,drug-discovery,gpu,machine-learning,pytorch,python
@@ -367,7 +367,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes identificar modelo base, datos y parámetros de entrenamiento
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `peft`, `transformers`, `vllm`, `sglang`, `gradio`
-**Alternativas (elige una):** `unsloth`, `axolotl`, `torchtune`
+**Alternativas (elige una):** `unsloth`, `axolotl`
 
 ## `nemotron`
 role=directory · exec=local · setup=heavy · mcp=False · prov=local · tags=training,inference
@@ -613,37 +613,6 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `polars`, `duckdb`, `pytorch`
 
-## `torchtune`
-role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=training,python,pytorch,llm
-
-**Qué es:** Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.
-**Stack:** Python, pyproject.toml
-**Acceso y costes:**
-- API de IA: Sin clave propia de API de IA en la ruta básica. La inferencia o el entrenamiento local documentado no necesita una API de IA alojada; sí necesita preparar sus modelos y dependencias.
-- Claude Code: Integración no documentada
-- Codex: Integración no documentada
-- Antigravity: Integración no documentada
-- Modelos locales: Modelos locales documentados. El proyecto documenta ejecución local de modelos. Descarga pesos compatibles y revisa sus condiciones de uso.
-- Coste: Sin pago a un modelo en la ruta básica. La ruta local no tiene factura por llamada a un modelo remoto. Sí consume hardware, energía y almacenamiento, y puede requerir licencias o acceso a pesos.
-- Equipo: Memoria y GPU según el modelo. RAM, disco, VRAM y aceleración dependen del modelo y del backend; no se promete rendimiento sin una prueba.
-**Repo:** https://github.com/meta-pytorch/torchtune
-
-**Instalación** [+]:
-
-```
-pip install torchtune
-```
-
-_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
-
-**Elige si:** Tu objetivo encaja con estos ejemplos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
-**Primera prueba propuesta:** Instala con `pip install torchtune` (junto a torch, torchvision y torchao) y lista las recetas con `tune ls`.
-**Qué comprobar:** La CLI muestra las recetas y configuraciones disponibles.
-Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `pytorch`, `lm-eval-harness`, `transformers`
-**Alternativas (elige una):** `axolotl`, `llama-factory`, `unsloth`
-
 ## `transformers`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=training,inference,python
 
@@ -734,7 +703,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes identificar modelo, formato y memoria utilizada
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `trl`, `ollama`, `llama-cpp`, `claude-code`, `llm-course`, `sglang`
-**Alternativas (elige una):** `llama-factory`, `axolotl`, `torchtune`
+**Alternativas (elige una):** `llama-factory`, `axolotl`
 
 ## `verl`
 role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=training,python,rl,gpu

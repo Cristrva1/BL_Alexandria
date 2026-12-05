@@ -435,7 +435,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala con `pip install "lm_eval[hf]"` y evalúa un modelo pequeño de Hugging Face en una tarea ligera con `lm_eval --model hf --tasks ...`.
 **Qué comprobar:** Obtienes una tabla con la métrica de la tarea y su error estándar.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `vllm`, `sglang`, `transformers`, `torchtune`, `gemma`
+**Combina con:** `vllm`, `sglang`, `transformers`, `gemma`
 
 ## `loguru`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=observability,evaluation,python

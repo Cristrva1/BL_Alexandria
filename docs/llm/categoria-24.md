@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos abiertos y entrenamiento
 
-Categoría 24 completa (25 repos, 2 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 24 completa (24 repos, 2 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=24 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -34,7 +34,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `llama-factory` | entrenamiento | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pytorch-lightning` | entrenamiento | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `openrlhf` | entrenamiento | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `torchtune` | entrenamiento | Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de… | 3 Avanzado | 52 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `bionemo-recipes` | entrenamiento | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 37 | — (sin licencia detectada) | sin grupo |
 | `timesfm` | modelos | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `laya` | modelos | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -73,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install --id UnslothAI.Unsloth -e` — fuente: https://github.com/unslothai/unsloth/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Carga un modelo pequeño compatible y prueba una pregunta conocida antes de iniciar fine-tuning Éxito: Puedes identificar modelo, formato y memoria utilizada
 - **Combina con:** `trl`, `ollama` [8/motores], `llama-cpp` [8/motores], `claude-code` [20/terminal], `llm-course` [19/aprender], `sglang` [23/serving]
-- **Alternativas:** `axolotl`, `llama-factory`, `torchtune`
+- **Alternativas:** `axolotl`, `llama-factory`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): llama-factory. La AGPL de Studio importa si redistribuyes la UI. Unsloth Start conecta Claude Code y Codex a modelos locales; los porcentajes de velocidad y memoria publicados dependen del modelo y hardware.
 
 ### tensorflow (`tensorflow`)
@@ -176,8 +175,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install axolotl[deepspeed]` — fuente: https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Sigue la instalación con uv del README en una máquina con GPU y lanza uno de los ejemplos de configuración QLoRA pequeños. Éxito: El entrenamiento arranca y guarda el adaptador al final.
 - **Combina con:** `deepspeed`, `peft`, `transformers`, `vllm` [23/serving]
-- **Alternativas:** `unsloth`, `llama-factory`, `torchtune`
-- **Riesgos y avisos:** Alternativas (elige una): llama-factory, unsloth, torchtune.
+- **Alternativas:** `unsloth`, `llama-factory`
+- **Riesgos y avisos:** Alternativas (elige una): llama-factory, unsloth.
 
 ### JAX (`jax`)
 
@@ -218,7 +217,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Abre la interfaz y revisa un dataset pequeño antes de lanzar un ajuste LoRA Éxito: Puedes identificar modelo base, datos y parámetros de entrenamiento
 - **Combina con:** `peft`, `transformers`, `vllm` [23/serving], `sglang` [23/serving], `gradio` [25/apps]
-- **Alternativas:** `unsloth`, `axolotl`, `torchtune`
+- **Alternativas:** `unsloth`, `axolotl`
 - **Riesgos y avisos:** Alternativas (elige una): unsloth. La interfaz reduce programación pero no elimina requisitos de memoria, licencia o evaluación de datos; no todas las configuraciones caben en un portátil.
 
 ### PyTorch Lightning (`pytorch-lightning`)
@@ -243,18 +242,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ray` [23/serving], `vllm` [23/serving], `deepspeed`
 - **Alternativas:** `verl`
 - **Riesgos y avisos:** Alternativas (elige una): verl.
-
-### torchtune (`torchtune`)
-
-- **Repo:** https://github.com/meta-pytorch/torchtune · BSD-3-Clause · nivel 3 · 52/100 · alternativa en «Fine-tuning de LLM»
-- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) de Meta/PyTorch. Su README avisa de que ya no se mantiene activamente: el desarrollo terminó en 2025. Sigue siendo una referencia útil de recetas en PyTorch puro.
-- **Cuándo elegirlo:** Casos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes.
-- **Requisitos:** nivel 3: recetas de fine-tuning; necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install torchtune` — fuente: https://github.com/meta-pytorch/torchtune/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install torchtune` (junto a torch, torchvision y torchao) y lista las recetas con `tune ls`. Éxito: La CLI muestra las recetas y configuraciones disponibles.
-- **Combina con:** `pytorch`, `lm-eval-harness` [23/observabilidad], `transformers`
-- **Alternativas:** `unsloth`, `axolotl`, `llama-factory`
-- **Riesgos y avisos:** Alternativas (elige una): axolotl, llama-factory, unsloth, todas con mantenimiento activo.
 
 ### bionemo-recipes (`bionemo-recipes`)
 

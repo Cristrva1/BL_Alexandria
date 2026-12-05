@@ -33,7 +33,6 @@ Se instala con pip; desde finales de 2025 los backends son extras (`lm_eval[hf]`
 | [vLLM](vllm.md) | lm-eval-harness incluye un backend vLLM para evaluar más rápido. | Instala `lm_eval[vllm]`; después usa `--model vllm`. |
 | [SGLang](sglang.md) | Desde 2025 incluye soporte para SGLang como backend de evaluación. | Instala SGLang; después usa el backend sglang. |
 | [Transformers](transformers.md) | El backend hf carga modelos de Hugging Face Transformers. | Instala `lm_eval[hf]`; después indica el modelo con `--model_args pretrained=...`. |
-| [torchtune](torchtune.md) | Combinación recíproca: torchtune lo enlaza como «torchtune incluye una receta para evaluar modelos con LM Evaluation Harness de EleutherAI». | Orden indicado desde torchtune: Instala lm-eval; después ejecuta la receta eleuther_eval. |
 | [Gemma (biblioteca JAX)](gemma.md) | Combinación recíproca: Gemma (biblioteca JAX) lo enlaza como «LM Evaluation Harness puede medir el rendimiento de un Gemma ajustado frente al original (combinación por arquitectura)». | Orden indicado desde Gemma (biblioteca JAX): Exporta o carga el modelo en un backend compatible; después evalúa. |
 
 **Notas:** Las puntuaciones dependen de la versión de la tarea y del prompt; regístralas junto a los resultados.

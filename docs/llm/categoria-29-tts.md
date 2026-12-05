@@ -50,11 +50,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GPT-SoVITS (`gpt-sovits`)
 
-- **Repo:** https://github.com/RVC-Boss/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
+- **Repo:** https://github.com/bilibili/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
 - **Qué es:** GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).
 - **Cuándo elegirlo:** Casos: Prototipar una voz para contenido propio; Estudiar adaptación con pocos ejemplos.
 - **Requisitos:** nivel 2: preparación media; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea; hardware prerequisites; API de IA: no; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bilibili/GPT-SoVITS/blob/main/README.md
 
   ```bash
   conda create -n GPTSoVits python=3.10

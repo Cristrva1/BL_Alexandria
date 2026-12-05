@@ -4,7 +4,7 @@
 
 Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, detección y seguridad de nube. Trabaja sobre sistemas propios o con autorización escrita y separa análisis, pruebas activas y defensa.
 
-146 repos · 14 secciones
+145 repos · 14 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Ingeniería inversa y formatos binarios](#ingeniería-inversa-y-formatos-binarios) — 11 repos
 - [Depuración e inspección de procesos](#depuración-e-inspección-de-procesos) — 4 repos
-- [Tráfico, rendimiento y pruebas](#tráfico-rendimiento-y-pruebas) — 28 repos
+- [Tráfico, rendimiento y pruebas](#tráfico-rendimiento-y-pruebas) — 27 repos
 - [Reconocimiento y superficie de ataque](#reconocimiento-y-superficie-de-ataque) — 9 repos
 - [Explotación, C2 y post-explotación](#explotación-c2-y-post-explotación) — 10 repos
 - [Active Directory y red interna](#active-directory-y-red-interna) — 8 repos
@@ -75,7 +75,6 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Gobuster](../fichas/gobuster.md) | Fuzzing y descubrimiento de directorios, DNS y buckets en Go; clásico de pentest web autorizado. | Tu objetivo encaja con estos ejemplos: descubrir rutas ocultas en una app de lab; enumerar vhosts de un dominio propio | Sin clave propia de API de IA en la ruta básica |
 | [John the Ripper (jumbo)](../fichas/john.md) | Crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. | Tu objetivo encaja con estos ejemplos: auditar contraseñas débiles a partir de hashes autorizados; extraer el hash de un archivo cifrado propio para recuperarlo | Sin clave propia de API de IA en la ruta básica |
 | [pwntools](../fichas/pwntools.md) | Framework Python para CTF y desarrollo de exploits: tubos, packing, ROP y utilidades de binarios. | Tu objetivo encaja con estos ejemplos: escribir un exploit de un challenge CTF; automatizar I/O con un servicio de lab | Sin clave propia de API de IA en la ruta básica |
-| [THC Hydra](../fichas/thc-hydra.md) | Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita. | Tu objetivo encaja con estos ejemplos: probar passwords de un lab SSH; validar lockout de un portal de prueba | Sin clave propia de API de IA en la ruta básica |
 | [Wireshark](../fichas/wireshark.md) | Analizador de protocolos de red de referencia: captura y decodifica paquetes de cientos de protocolos, con TShark para línea de comandos. | Tu objetivo encaja con estos ejemplos: depurar por qué una aplicación no se conecta a un servidor; aprender cómo funcionan protocolos como DNS, TLS o HTTP observando el tráfico | Sin clave propia de API de IA en la ruta básica |
 | [WPScan](../fichas/wpscan.md) | Escáner de WordPress: usuarios, temas, plugins y vulns vía API (25 req/día gratis; DB Enterprise de pago). | Tu objetivo encaja con estos ejemplos: auditar un WordPress de staging propio; enumerar plugins desactualizados | Sin clave propia de API de IA en la ruta básica |
 | [WebGoat](../fichas/webgoat.md) | Aplicación web deliberadamente insegura de OWASP con lecciones guiadas para aprender y practicar vulnerabilidades del Top 10. | Tu objetivo encaja con estos ejemplos: practicar inyección SQL y XSS siguiendo lecciones paso a paso; formar a desarrolladores en errores comunes de seguridad web | Sin clave propia de API de IA en la ruta básica |

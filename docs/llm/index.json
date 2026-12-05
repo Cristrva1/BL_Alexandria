@@ -655,10 +655,10 @@
    "cat": 16,
    "sub": "pruebas",
    "titulo": "Tráfico, rendimiento y pruebas",
-   "repos": 28,
+   "repos": 27,
    "archivo": "categoria-16-pruebas.md",
-   "caracteres": 37959,
-   "tokens_estimados": 10846
+   "caracteres": 36872,
+   "tokens_estimados": 10535
   },
   {
    "cat": 16,
@@ -763,45 +763,45 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 146,
+   "repos": 145,
    "archivo": "categoria-16.md",
    "partes": [
     "categoria-16-parte-1.md",
     "categoria-16-parte-2.md",
     "categoria-16-parte-3.md"
    ],
-   "caracteres": 29394,
-   "tokens_estimados": 8399
+   "caracteres": 29225,
+   "tokens_estimados": 8351
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 146,
+   "repos": 145,
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
-   "caracteres": 60206,
-   "tokens_estimados": 17202
+   "caracteres": 60133,
+   "tokens_estimados": 17181
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 146,
+   "repos": 145,
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
-   "caracteres": 60688,
-   "tokens_estimados": 17340
+   "caracteres": 60900,
+   "tokens_estimados": 17401
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 146,
+   "repos": 145,
    "archivo": "categoria-16-parte-3.md",
    "parte": 3,
-   "caracteres": 48217,
-   "tokens_estimados": 13777
+   "caracteres": 47137,
+   "tokens_estimados": 13468
   },
   {
    "cat": 17,
@@ -1061,8 +1061,8 @@
    "titulo": "Observabilidad, evaluación y guardrails",
    "repos": 14,
    "archivo": "categoria-23-observabilidad.md",
-   "caracteres": 25570,
-   "tokens_estimados": 7306
+   "caracteres": 25538,
+   "tokens_estimados": 7297
   },
   {
    "cat": 23,
@@ -1070,17 +1070,17 @@
    "titulo": "Operar, evaluar y medir modelos de IA",
    "repos": 30,
    "archivo": "categoria-23.md",
-   "caracteres": 50462,
-   "tokens_estimados": 14418
+   "caracteres": 50430,
+   "tokens_estimados": 14409
   },
   {
    "cat": 24,
    "sub": "entrenamiento",
    "titulo": "Entrenar y afinar modelos",
-   "repos": 18,
+   "repos": 17,
    "archivo": "categoria-24-entrenamiento.md",
-   "caracteres": 29613,
-   "tokens_estimados": 8461
+   "caracteres": 28037,
+   "tokens_estimados": 8011
   },
   {
    "cat": 24,
@@ -1095,10 +1095,10 @@
    "cat": 24,
    "sub": null,
    "titulo": "Modelos abiertos y entrenamiento",
-   "repos": 25,
+   "repos": 24,
    "archivo": "categoria-24.md",
-   "caracteres": 41299,
-   "tokens_estimados": 11800
+   "caracteres": 39707,
+   "tokens_estimados": 11345
   },
   {
    "cat": 25,
@@ -1259,8 +1259,8 @@
    "titulo": "Música y audio generativo",
    "repos": 3,
    "archivo": "categoria-29-musica.md",
-   "caracteres": 8090,
-   "tokens_estimados": 2312
+   "caracteres": 8092,
+   "tokens_estimados": 2313
   },
   {
    "cat": 29,
@@ -1277,8 +1277,8 @@
    "titulo": "Audio, transcripción, voz y música",
    "repos": 34,
    "archivo": "categoria-29.md",
-   "caracteres": 58854,
-   "tokens_estimados": 16816
+   "caracteres": 58856,
+   "tokens_estimados": 16817
   },
   {
    "cat": 30,

@@ -123,7 +123,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [ACE-Step-1.5](ace-step-1-5.md) | 14.8k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
+| [ACE-Step-1.5](ace-step-1-5.md) | 15.5k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
 | [AudioCraft](audiocraft.md) | 23.9k | Librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec. |
 
 ## Enlaces

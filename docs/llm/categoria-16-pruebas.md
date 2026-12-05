@@ -1,6 +1,6 @@
 # Alexandría para agentes · Tráfico, rendimiento y pruebas
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `pruebas`. 28 repos. Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `pruebas`. 27 repos. Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=pruebas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -41,7 +41,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `owtf` | Offensive Web Testing Framework de OWASP: orquesta herramientas de pentest web… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `syzkaller` | Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran… | 4 Experto | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `john` | Crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo… | 2 Intermedio | 54 | GPL-2.0 (con partes bajo otras licencias) (OSI copyleft) | alternativa |
-| `thc-hydra` | Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con… | 1 Básico | 53 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `wpscan` | Escáner de WordPress: usuarios, temas, plugins y vulns vía API (25 req/día… | 2 Intermedio | 52 | WPScan Public Source License (no OSI) (source-available) | sin grupo |
 | `aircrack-ng` | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 51 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `crapi` | API deliberadamente vulnerable de OWASP (completely ridiculous API) para… | 2 Intermedio | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -320,17 +319,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `metasploit` [16/explotacion-c2], `wireshark`, `bloodhound` [16/ad-interno]
 - **Alternativas:** `hashcat`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Alternativas (elige una): hashcat.
-
-### THC Hydra (`thc-hydra`)
-
-- **Repo:** https://github.com/vanhauser-thc/thc-hydra · AGPL-3.0 · nivel 1 · 53/100
-- **Qué es:** Login cracker multi-protocolo (AGPL).
-- **Cuándo elegirlo:** Casos: probar passwords de un lab SSH; validar lockout de un portal de prueba.
-- **Requisitos:** nivel 1: preparación sencilla; C, Dockerfile, Makefile; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker pull vanhauser/hydra` — fuente: https://github.com/vanhauser-thc/thc-hydra/blob/master/README
-- **Primera prueba propuesta (no ejecutada):** `docker pull vanhauser/hydra` o compila y lanza un ataque de diccionario contra un servicio de lab. Éxito: Éxitos/fracasos según el diccionario.
-- **Combina con:** `seclists` [16/referencias], `nmap` [16/reconocimiento]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
 ### WPScan (`wpscan`)
 

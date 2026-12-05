@@ -3981,36 +3981,6 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `aflplusplus`, `radare2`
 
-## `thc-hydra`
-role=app · exec=local · setup=easy · mcp=False · prov=— · tags=security
-
-**Qué es:** Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.
-**Stack:** C, Dockerfile, Makefile
-**Acceso y costes:**
-- API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.
-- Claude Code: Integración no documentada
-- Codex: Integración no documentada
-- Antigravity: Integración no documentada
-- Modelos locales: La función básica no necesita un modelo. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
-- Coste: Sin pago a un modelo en la ruta básica. No exige consumo de un modelo en esa ruta. Revisar licencia, alojamiento, cuentas y servicios externos.
-- Equipo: Equipo normal; revisar dependencias. Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.
-**Repo:** https://github.com/vanhauser-thc/thc-hydra
-
-**Instalación** [+]:
-
-```
-docker pull vanhauser/hydra
-```
-
-_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
-
-**Elige si:** Tu objetivo encaja con estos ejemplos: probar passwords de un lab SSH; validar lockout de un portal de prueba
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
-**Primera prueba propuesta:** `docker pull vanhauser/hydra` o compila y lanza un ataque de diccionario contra un servicio de lab.
-**Qué comprobar:** Éxitos/fracasos según el diccionario.
-Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `seclists`, `nmap`
-
 ## `threat-dragon`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=security,threat-modeling,stride,javascript
 

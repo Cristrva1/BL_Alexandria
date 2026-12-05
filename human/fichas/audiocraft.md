@@ -130,7 +130,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
 | [YuE2](yue.md) | 13.5k | Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
-| [ACE-Step-1.5](ace-step-1-5.md) | 14.8k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
+| [ACE-Step-1.5](ace-step-1-5.md) | 15.5k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
 
 ## Enlaces
 

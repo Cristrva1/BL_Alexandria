@@ -159,11 +159,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GPT-SoVITS (`gpt-sovits`)
 
-- **Repo:** https://github.com/RVC-Boss/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
+- **Repo:** https://github.com/bilibili/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
 - **Qué es:** GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).
 - **Cuándo elegirlo:** Casos: Prototipar una voz para contenido propio; Estudiar adaptación con pocos ejemplos.
 - **Requisitos:** nivel 2: preparación media; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea; hardware prerequisites; API de IA: no; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bilibili/GPT-SoVITS/blob/main/README.md
 
   ```bash
   conda create -n GPTSoVits python=3.10
@@ -389,11 +389,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ACE-Step-1.5 (`ace-step-1.5`)
 
-- **Repo:** https://github.com/ace-step/ACE-Step-1.5 · MIT · nivel 3 · 70/100 · recomendado en «Generación de música»
+- **Repo:** https://github.com/ACE-Music/ACE-Step-1.5 · MIT · nivel 3 · 70/100 · recomendado en «Generación de música»
 - **Qué es:** ACE-Step 1.5, modelo y herramientas open source para generar música en local, de ace-step (ACE Studio y StepFun). Licencia MIT. Tiene ~15k estrellas (v0.1.8); la serie XL (DiT de 4B) salió en abril de 2026.
 - **Cuándo elegirlo:** Casos: Explorar una base musical de prueba; Comparar variantes de generación local.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga; hardware prerequisites; API de IA: no; Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md
 
   ```bash
   # 2. Clone & install

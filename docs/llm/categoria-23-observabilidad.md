@@ -157,7 +157,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "lm_eval[hf]"` — fuente: https://github.com/EleutherAI/lm-evaluation-harness/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install "lm_eval[hf]"` y evalúa un modelo pequeño de Hugging Face en una tarea ligera con `lm_eval --model hf --tasks ...`. Éxito: Obtienes una tabla con la métrica de la tarea y su error estándar.
-- **Combina con:** `vllm` [23/serving], `sglang` [23/serving], `transformers` [24/entrenamiento], `torchtune` [24/entrenamiento], `gemma` [24/modelos]
+- **Combina con:** `vllm` [23/serving], `sglang` [23/serving], `transformers` [24/entrenamiento], `gemma` [24/modelos]
 - **Riesgos y avisos:** Las puntuaciones dependen de la versión de la tarea y del prompt; regístralas junto a los resultados.
 
 ### Phoenix (`phoenix`)

@@ -37,9 +37,9 @@ Requiere Python 3.11+ y PyTorch 2.6+. Se instala con `pip install "transformers[
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (24). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (23). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Accelerate](accelerate.md) · [airllm](airllm.md) · [awesome-machine-learning](awesome-machine-learning.md) · [Axolotl](axolotl.md) · [BentoML](bentoml.md) · [bionemo-recipes](bionemo-recipes.md) · [DeepSpeed](deepspeed.md) · [diffusers](diffusers.md) · [Faiss](faiss.md) · [FinGPT](fingpt.md) · [Gradio](gradio.md) · [LLaMA-Factory](llama-factory.md) · [LLMs from Scratch](llms-from-scratch.md) · [LM Evaluation Harness](lm-eval-harness.md) · [MLC LLM](mlc-llm.md) · [MLflow](mlflow.md) · [smolagents](smolagents.md) · [tensorflow](tensorflow.md) · [TensorRT-LLM](tensorrt-llm.md) · [torchtune](torchtune.md) · [txtai](txtai.md) · [Unlimited-OCR](unlimited-ocr.md) · [verl](verl.md) · [VibeVoice](vibevoice.md)
+[Accelerate](accelerate.md) · [airllm](airllm.md) · [awesome-machine-learning](awesome-machine-learning.md) · [Axolotl](axolotl.md) · [BentoML](bentoml.md) · [bionemo-recipes](bionemo-recipes.md) · [DeepSpeed](deepspeed.md) · [diffusers](diffusers.md) · [Faiss](faiss.md) · [FinGPT](fingpt.md) · [Gradio](gradio.md) · [LLaMA-Factory](llama-factory.md) · [LLMs from Scratch](llms-from-scratch.md) · [LM Evaluation Harness](lm-eval-harness.md) · [MLC LLM](mlc-llm.md) · [MLflow](mlflow.md) · [smolagents](smolagents.md) · [tensorflow](tensorflow.md) · [TensorRT-LLM](tensorrt-llm.md) · [txtai](txtai.md) · [Unlimited-OCR](unlimited-ocr.md) · [verl](verl.md) · [VibeVoice](vibevoice.md)
 
 **Notas:** Sin alternativas declaradas.
 

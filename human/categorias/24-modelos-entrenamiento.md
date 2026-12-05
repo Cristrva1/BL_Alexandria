@@ -4,7 +4,7 @@
 
 Modelos, bibliotecas de entrenamiento y ajuste fino. Revisa la licencia de los pesos, la memoria necesaria y la opción de inferencia antes de descargar o entrenar.
 
-25 repos · 2 secciones
+24 repos · 2 secciones
 
 ## Puntos de partida
 
@@ -17,7 +17,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Entrenar y afinar modelos](#entrenar-y-afinar-modelos) — 18 repos
+- [Entrenar y afinar modelos](#entrenar-y-afinar-modelos) — 17 repos
 - [Modelos abiertos y fundacionales](#modelos-abiertos-y-fundacionales) — 7 repos
 
 ## Entrenar y afinar modelos
@@ -40,7 +40,6 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Axolotl](../fichas/axolotl.md) | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimodal y entrenamiento distribuido. | Tu objetivo encaja con estos ejemplos: ajustar un modelo abierto con QLoRA a partir de un archivo YAML; entrenar con GRPO o DPO en varias GPU | Sin clave propia de API de IA en la ruta básica |
 | [OpenRLHF](../fichas/openrlhf.md) | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entrenamiento asíncrono. | Tu objetivo encaja con estos ejemplos: entrenar un modelo con PPO o GRPO a partir de un modelo de recompensa; experimentar con RL para agentes con varios turnos | Sin clave propia de API de IA en la ruta básica |
 | [Accelerate](../fichas/accelerate.md) | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU, varias, TPU o con DeepSpeed y FSDP, con precisión mixta, cambiando pocas líneas. | Tu objetivo encaja con estos ejemplos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración | Sin clave propia de API de IA en la ruta básica |
-| [torchtune](../fichas/torchtune.md) | Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo. | Tu objetivo encaja con estos ejemplos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes | Sin clave propia de API de IA en la ruta básica |
 | [bionemo-recipes](../fichas/bionemo-recipes.md) | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. | Tu objetivo encaja con estos ejemplos: Estudiar modelos de secuencias biológicas; Reproducir un entrenamiento de investigación | Sin clave propia de API de IA en la ruta básica |
 
 ## Modelos abiertos y fundacionales
