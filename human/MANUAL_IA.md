@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-04. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-05. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -314,11 +314,25 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Añade una skill o plugin por necesidad y verifica que se carga.
 - Usa hooks para comprobaciones concretas después de probarlos en una copia.
 - Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.
+- Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.
 
 ### Límites
 
 - Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.
 - Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios.
+- Claude Code documenta el comando desde la versión 2.1.335. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.
+
+### Comando: Revisar supuestos antiguos del código que coordina a un agente
+
+Dónde: En Claude Code, dentro de una copia del proyecto de prueba
+
+```text
+/claude-api harness-audit
+```
+
+Busca decisiones de implementación para modelos anteriores, como límites de bucle o manejo del contexto. Propone cambios en forma de diff para que los revises.
+
+[Fuente del comando](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
 
 Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-official](fichas/claude-plugins-official.md) · [awesome-claude-code](fichas/awesome-claude-code.md)
 
@@ -327,6 +341,7 @@ Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-of
 - [Documentación oficial del proyecto o servicio](https://code.claude.com/docs/en/overview) · 2026-11-15
 - [Cursos oficiales de Claude Academy](https://academy.claude.com/courses) · 2026-12-04
 - [Acceso gratuito a Claude Academy](https://academy.claude.com/help/mcp) · 2026-12-04
+- [Notas oficiales de Claude Code 2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · 2026-12-05
 
 <a id="antigravity"></a>
 

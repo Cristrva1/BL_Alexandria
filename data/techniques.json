@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "areas": [
     {
       "id": "agentes",
@@ -1929,8 +1929,9 @@
       "steps": [
         "Enumera qué lleva la pieza: textos animados, pixel art, escenas 3D, personajes o tomas realistas.",
         "Si todo es gráfico o tipográfico, describe el video como una página web y renderízalo con HyperFrames o Remotion.",
-        "Reserva una GPU propia o alquilada para Blender, físicas o modelos abiertos como Wan 2.2 y LTX-2.",
-        "Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render."
+        "Para una escena 3D o generativa, revisa los requisitos de cada motor y mide una muestra en tu equipo antes de renderizar el video completo.",
+        "Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render.",
+        "Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender."
       ],
       "why": "Evita comprar o alquilar hardware que el proyecto no necesita y hace que los renders sean repetibles.",
       "caution": "Revisa la licencia de cada herramienta (la gratuita de Remotion cubre a personas y equipos de hasta tres) y lee el código de una skill antes de instalarla.",
@@ -1968,6 +1969,18 @@
         {
           "title": "Publicación sobre proyectos de motion design",
           "url": "https://x.com/e1genqq/status/2118440874883391727"
+        },
+        {
+          "title": "Galería oficial de estilos de Lemo-Opuscar",
+          "url": "https://lemomo-ai.github.io/lemo-opuscar/"
+        },
+        {
+          "title": "Integrar escenas 3D con ThreeCanvas en Remotion",
+          "url": "https://www.remotion.dev/docs/three-canvas"
+        },
+        {
+          "title": "Iluminación en el manual de Blender",
+          "url": "https://docs.blender.org/manual/en/latest/render/workbench/lighting.html"
         }
       ],
       "commands": [
@@ -2524,10 +2537,11 @@
         "Instala Google Analytics y crea o completa el perfil de empresa en Google.",
         "En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.",
         "Incluye en cada título de página el servicio y el nombre del negocio.",
-        "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS."
+        "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.",
+        "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta."
       ],
       "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
-      "caution": "La prueba en directo ayuda a comprobar si Google puede acceder a la página. Solicitar indexación no garantiza que se publique en los resultados ni que mejore su posición.",
+      "caution": "La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.",
       "tools": [
         "Google Analytics",
         "Google Search Console",
@@ -2542,6 +2556,14 @@
         {
           "title": "Inspección de URLs en Google Search Console",
           "url": "https://support.google.com/webmasters/answer/9012289/"
+        },
+        {
+          "title": "Cómo interpretar una actualización principal de Google",
+          "url": "https://developers.google.com/search/docs/ranking/core-updates?hl=es"
+        },
+        {
+          "title": "Registro oficial de la actualización de diciembre de 2026",
+          "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
         }
       ],
       "commands": []
@@ -3152,10 +3174,11 @@
         "Mapea qué mensajes, solicitudes o datos quedan hoy sin respuesta o se pierden.",
         "Dibuja paso a paso el proceso actual y el futuro.",
         "Escribe un documento de requisitos con lo que se construye y los resultados esperados, y un plan de implementación por etapas.",
-        "Planea la capacitación y un ciclo de revisión periódica para que la automatización no se abandone."
+        "Planea la capacitación y un ciclo de revisión periódica para que la automatización no se abandone.",
+        "Si usas n8n, prueba un borrador con una solicitud de visita ficticia y otra con un dato obligatorio vacío. Introduce los ejemplos con Edit Fields y fija la salida del nodo para repetir la prueba manual. Comprueba que una solicitud continúa y la otra queda para revisión. Sustituye el CRM y la mensajería por salidas de prueba."
       ],
       "why": "Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.",
-      "caution": "Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto.",
+      "caution": "Los datos fijados sirven para ejecuciones manuales en desarrollo. n8n los ignora al ejecutar el flujo en producción. Antes de activar el flujo, comprueba las conexiones y la autorización para escribir o enviar.",
       "tools": [],
       "github": [],
       "sources": [
@@ -3166,6 +3189,10 @@
         {
           "title": "Reel sobre automatizaciones por industria",
           "url": "https://www.instagram.com/reel/Dbb34dLEvl0/"
+        },
+        {
+          "title": "Datos de prueba y fijación de salidas en n8n",
+          "url": "https://docs.n8n.io/build/work-with-data/pin-and-mock-data"
         }
       ],
       "commands": []
@@ -4076,6 +4103,12 @@
       "url": "https://agentskills.io/",
       "purpose": "Especificación abierta del formato de skills que leen varios agentes: estructura de SKILL.md, metadatos y carga progresiva.",
       "area": "herramientas"
+    },
+    {
+      "name": "ByteByteGo Big Archive · Diseño de sistemas",
+      "url": "https://blog.bytebytego.com/p/free-system-design-pdf-158-pages",
+      "purpose": "Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.",
+      "area": "aprender"
     }
   ]
 }

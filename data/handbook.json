@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "groups": [
     {
       "id": "agentes",
@@ -159,11 +159,13 @@
         "Mantén CLAUDE.md breve, con comandos y decisiones del proyecto.",
         "Añade una skill o plugin por necesidad y verifica que se carga.",
         "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
-        "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras."
+        "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.",
+        "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios."
       ],
       "limits": [
         "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
-        "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios."
+        "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios.",
+        "Claude Code documenta el comando desde la versión 2.1.335. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto."
       ],
       "sources": [
         {
@@ -180,6 +182,11 @@
           "title": "Acceso gratuito a Claude Academy",
           "url": "https://academy.claude.com/help/mcp",
           "checked_at": "2026-12-04"
+        },
+        {
+          "title": "Notas oficiales de Claude Code 2.1.335",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "checked_at": "2026-12-05"
         }
       ],
       "repo_ids": [
@@ -188,7 +195,15 @@
         "awesome-claude-code"
       ],
       "aliases": [],
-      "commands": []
+      "commands": [
+        {
+          "title": "Revisar supuestos antiguos del código que coordina a un agente",
+          "text": "/claude-api harness-audit",
+          "where": "En Claude Code, dentro de una copia del proyecto de prueba",
+          "effect": "Busca decisiones de implementación para modelos anteriores, como límites de bucle o manejo del contexto. Propone cambios en forma de diff para que los revises.",
+          "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        }
+      ]
     },
     {
       "id": "antigravity",
