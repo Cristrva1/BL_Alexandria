@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/GiovanniPasq/
 
 ## ¿Qué es?
 
-Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.
+Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.
 
 ## ¿Qué hace?
 

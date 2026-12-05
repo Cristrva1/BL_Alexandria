@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Apache 2.0, reciente y activo (v0.2.2).
+Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.
 
 ## ¿Qué hace?
 

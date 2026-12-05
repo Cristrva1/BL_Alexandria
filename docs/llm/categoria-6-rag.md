@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agentic-rag-for-dummies (`agentic-rag-for-dummies`)
 
 - **Repo:** https://github.com/GiovanniPasq/agentic-rag-for-dummies · MIT · nivel 2 · 47/100
-- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.
+- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.
 - **Cuándo elegirlo:** Casos: Aprender RAG por pasos; Comparar un pipeline local con otro proveedor.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook; hardware prerequisites; API de IA: depends; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -r requirements.txt` — fuente: https://github.com/GiovanniPasq/agentic-rag-for-dummies/blob/main/README.md

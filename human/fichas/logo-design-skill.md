@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).
+Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
 
 ## ¿Qué hace?
 

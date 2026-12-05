@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-seo (`claude-seo`)
 
 - **Repo:** https://github.com/AgriciDaniel/claude-seo · MIT · nivel 2 · 67/100
-- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.
+- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.
 - **Cuándo elegirlo:** Casos: Preparar una auditoría SEO inicial; Revisar indexabilidad de una landing.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python 3.11–3.14; web propia; dependencias de navegador; hardware prerequisites; API de IA: opcional; Claude Code; Python 3.11–3.14; web propia; dependencias de navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AgriciDaniel/claude-seo/blob/main/README.md

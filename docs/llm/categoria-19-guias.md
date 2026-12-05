@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Loop Engineering (`loop-engineering`)
 
 - **Repo:** https://github.com/cobusgreyling/loop-engineering · MIT · nivel 1 · 67/100
-- **Qué es:** Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos. Es activa (v1.6.0) y reciente.
+- **Qué es:** Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos.
 - **Cuándo elegirlo:** Casos: Diseñar un ciclo de revisión de issues; Estimar el coste de un bucle antes de automatizarlo.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; proyecto de prueba; Claude Code o Codex configurado; hardware prerequisites; API de IA: no; Node; proyecto de prueba; Claude Code o Codex configurado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/cobusgreyling/loop-engineering/blob/main/README.md

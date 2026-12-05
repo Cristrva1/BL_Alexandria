@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/every-app/ope
 
 ## ¿Qué es?
 
-Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Es reciente y activa (v0.1.x en 2026), con versión alojada de pago opcional.
+Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026; publica versiones alfa en GitHub (la última, dsh-v0.2.3-alpha.4, del 5 de diciembre de 2026).
+Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026; publica versiones alfa como prerreleases en GitHub, sin versión estable.
 
 ## ¿Qué hace?
 

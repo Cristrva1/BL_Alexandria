@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/maillab/cloud
 
 ## ¿Qué es?
 
-Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés; publica versiones activas (v3.5 en 2026).
+Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
 
 ## ¿Qué hace?
 

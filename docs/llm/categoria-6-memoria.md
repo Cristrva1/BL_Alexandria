@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenViking (`openviking`)
 
 - **Repo:** https://github.com/volcengine/OpenViking · AGPL-3.0 · nivel 3 · 69/100
-- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Activa (v0.5.5), con un servicio alojado por Volcengine y un Studio web.
+- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
 - **Cuándo elegirlo:** Casos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común.
 - **Requisitos:** nivel 3: preparación pesada; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins; hardware prerequisites; API de IA: depends; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install openviking --upgrade && openviking-server init` — fuente: https://github.com/volcengine/OpenViking/blob/main/README.md
@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cognee (`cognee`)
 
 - **Repo:** https://github.com/topoteretes/cognee · Apache-2.0 · nivel 2 · 68/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Activa (v1.6.8) y con servicio gestionado Cognee Cloud.
+- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Tiene servicio gestionado Cognee Cloud.
 - **Cuándo elegirlo:** Casos: Construir memoria de documentos; Recuperar contexto desde Claude Code o Codex.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; modelos locales iniciales; plugins opcionales; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; modelos locales iniciales; plugins opcionales.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install "cognee[gliner]"` — fuente: https://github.com/topoteretes/cognee/blob/main/README.md
@@ -112,7 +112,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Graphiti (`graphiti`)
 
 - **Repo:** https://github.com/getzep/graphiti · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Activo (v0.31.2); Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
+- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
 - **Cuándo elegirlo:** Casos: Representar cambios de una relación comercial; Conservar hechos de conversaciones con fechas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Neo4j o FalkorDB; LLM y embeddings configurados; hardware prerequisites; API de IA: depends; Python; Neo4j o FalkorDB; LLM y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install graphiti-core` — fuente: https://github.com/getzep/graphiti/blob/main/README.md

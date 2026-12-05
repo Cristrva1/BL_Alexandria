@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Activa (v1.15.1), con interfaz en 14 idiomas.
+Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Tiene interfaz en 14 idiomas.
 
 ## ¿Qué hace?
 

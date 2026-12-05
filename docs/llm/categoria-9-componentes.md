@@ -192,7 +192,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Radix Primitives (`radix-primitives`)
 
 - **Repo:** https://github.com/radix-ui/primitives · MIT · nivel 2 · 54/100
-- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Es madura y muy usada como base de sistemas de diseño, aunque su ritmo de cambios es moderado: el último push es de octubre de 2026.
+- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
 - **Cuándo elegirlo:** Casos: Construir un menú accesible; Crear un sistema de diseño sin estilos impuestos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; estilos propios; hardware prerequisites; API de IA: no; React; Node; estilos propios.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.radix-ui.com/primitives/docs/overview/getting-started

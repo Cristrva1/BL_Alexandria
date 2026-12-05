@@ -271,7 +271,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gobuster (`gobuster`)
 
 - **Repo:** https://github.com/OJ/gobuster · Apache-2.0 · nivel 1 · 56/100 · alternativa en «Fuzzing de rutas y contenido web»
-- **Qué es:** Dirbuster/fuzzer en Go muy usado en pentest.
+- **Qué es:** Dirbuster/fuzzer en Go para pentest.
 - **Cuándo elegirlo:** Casos: descubrir rutas ocultas en una app de lab; enumerar vhosts de un dominio propio.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/OJ/gobuster/v3@latest` — fuente: https://github.com/OJ/gobuster/blob/master/README.md

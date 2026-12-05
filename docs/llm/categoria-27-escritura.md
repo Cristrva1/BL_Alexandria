@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### i-have-adhd (`i-have-adhd`)
 
 - **Repo:** https://github.com/ayghri/i-have-adhd · MIT · nivel 2 · 66/100
-- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»). Popular y activo (v0.4.1).
+- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).
 - **Cuándo elegirlo:** Casos: Reducir distracciones en instrucciones; Organizar una explicación de trabajo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente soportado; preferencia personal de presentación; hardware prerequisites; API de IA: no; Agente soportado; preferencia personal de presentación.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install i-have-adhd@i-have-adhd` — fuente: https://github.com/ayghri/i-have-adhd/blob/main/README.md

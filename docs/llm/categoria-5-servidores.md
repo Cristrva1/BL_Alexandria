@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Playwright MCP (`playwright-mcp`)
 
 - **Repo:** https://github.com/microsoft/playwright-mcp · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Servidores MCP de navegador»
-- **Qué es:** Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x (la última, v0.0.86, del 18 de noviembre de 2026).
+- **Qué es:** Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Casos: Probar una navegación de tu app; Inspeccionar un formulario de desarrollo.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js; npm; cliente MCP; navegador de prueba; hardware prerequisites; API de IA: no; Node.js; npm; cliente MCP; navegador de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add playwright npx @playwright/mcp@latest` — fuente: https://github.com/microsoft/playwright-mcp/blob/main/README.md

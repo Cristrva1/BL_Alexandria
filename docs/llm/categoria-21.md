@@ -67,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepTutor (`deeptutor`)
 
 - **Repo:** https://github.com/HKUDS/DeepTutor · Apache-2.0 · nivel 2 · 72/100
-- **Qué es:** DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Publica versiones con frecuencia (la última, v1.7.5, del 3 de diciembre de 2026) y busca mantenedores.
+- **Qué es:** DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Busca mantenedores.
 - **Cuándo elegirlo:** Casos: Estudiar un tema desde apuntes propios; Preparar preguntas de repaso.
 - **Requisitos:** nivel 2: preparación media; Python y paquete completo o Docker; modelo y embeddings; documento corto propio; hardware prerequisites; API de IA: opcional; Python y paquete completo o Docker; modelo y embeddings; documento corto propio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/DeepTutor/blob/main/README.md

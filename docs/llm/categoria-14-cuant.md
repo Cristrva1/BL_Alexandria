@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### yfinance (`yfinance`)
 
 - **Repo:** https://github.com/ranaroussi/yfinance · Apache-2.0 · nivel 2 · 70/100
-- **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, muy usada en investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.
+- **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, pensada para investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.
 - **Cuándo elegirlo:** Casos: descargar históricos de precios para un estudio o backtest; obtener fundamentales y dividendos de una cartera en un cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install yfinance` — fuente: https://github.com/ranaroussi/yfinance/blob/main/README.md

@@ -128,7 +128,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### transformers.js (`transformers.js`)
 
 - **Repo:** https://github.com/huggingface/transformers.js · Apache-2.0 · nivel 2 · 60/100
-- **Qué es:** Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Apache 2.0, madura y activa (v4.3.2); funcionalmente equivalente a la biblioteca `transformers` de Python.
+- **Qué es:** Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.
 - **Cuándo elegirlo:** Casos: Clasificar texto en el navegador; Procesar audio o imágenes sin servidor de modelos externo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial; hardware prerequisites; API de IA: no; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i @huggingface/transformers` — fuente: https://github.com/huggingface/transformers.js/blob/main/README.md
@@ -139,7 +139,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FreeToken (`freetoken`)
 
 - **Repo:** https://github.com/FlashML-org/FreeToken · Apache-2.0 · nivel 3 · 58/100
-- **Qué es:** Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Apache 2.0, reciente y activo (v0.2.2).
+- **Qué es:** Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Experimentar con inferencia de modelos MoE; Evaluar un backend de aceleración local.
 - **Requisitos:** nivel 3: preparación pesada; Python y uv; acelerador compatible; pesos y espacio según modelo; hardware prerequisites; API de IA: no; Python y uv; acelerador compatible; pesos y espacio según modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install "freetoken[accel]"` — fuente: https://github.com/FlashML-org/FreeToken/blob/main/README.md
@@ -299,7 +299,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### chatbox (`chatbox`)
 
 - **Repo:** https://github.com/chatboxai/chatbox · GPL-3.0 · nivel 1 · 52/100 · alternativa en «Interfaces de chat con LLM»
-- **Qué es:** Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro. Activo (v1.24.4).
+- **Qué es:** Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro.
 - **Cuándo elegirlo:** Casos: Conversar con varios proveedores; Probar un modelo local desde escritorio.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador Community para tu sistema; proveedor o instancia Ollama; hardware prerequisites; API de IA: opcional; Instalador Community para tu sistema; proveedor o instancia Ollama.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/chatboxai/chatbox.git` — fuente: https://github.com/chatboxai/chatbox/blob/main/README.md
@@ -376,7 +376,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Hermes Desktop (`hermes-desktop`)
 
 - **Repo:** https://github.com/fathah/hermes-desktop · MIT · nivel 1 · 60/100
-- **Qué es:** Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo activo (v0.7.8), con funciones que pueden cambiar.
+- **Qué es:** Aplicación de escritorio nativa mantenida por la comunidad (Hermes One, de fathah) para instalar, configurar y usar Hermes Agent de Nous Research. Licencia MIT; en desarrollo, con funciones que pueden cambiar.
 - **Cuándo elegirlo:** Casos: Usar Hermes desde una interfaz de escritorio; Consultar una instancia remota de Hermes.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador oficial del proyecto; backend Hermes local o remoto; proveedor o endpoint local; hardware prerequisites; API de IA: depends; Instalador oficial del proyecto; backend Hermes local o remoto; proveedor o endpoint local.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install hermes-desktop` — fuente: https://github.com/fathah/hermes-desktop/blob/main/README.md
@@ -409,7 +409,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### open-notebook (`open-notebook`)
 
 - **Repo:** https://github.com/lfnovo/open-notebook · MIT · nivel 2 · 68/100 · recomendado en «Alternativas a NotebookLM»
-- **Qué es:** Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Activa (v1.15.1), con interfaz en 14 idiomas.
+- **Qué es:** Alternativa de código abierto (MIT) a NotebookLM de Google, centrada en la privacidad y creada por Luis Novo (lfnovo). Tiene interfaz en 14 idiomas.
 - **Cuándo elegirlo:** Casos: Estudiar documentos en una libreta; Generar un resumen o audio sobre material propio.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; proveedores de chat, embeddings y audio según función; fuentes de prueba; hardware prerequisites; API de IA: depends; Docker; proveedores de chat, embeddings y audio según función; fuentes de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/lfnovo/open-notebook/blob/main/README.md

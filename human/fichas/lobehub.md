@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo (v2.3.3).
+Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo.
 
 ## ¿Qué hace?
 

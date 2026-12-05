@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. Muy usada; el README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
+Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
 
 ## ¿Qué hace?
 

@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PaddleOCR (`paddleocr`)
 
 - **Repo:** https://github.com/PaddlePaddle/PaddleOCR · Apache-2.0 · nivel 2 · 73/100 · recomendado en «OCR de documentos»
-- **Qué es:** Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).
+- **Qué es:** Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Según su insignia, más de 6.000 repositorios dependen de él.
 - **Cuándo elegirlo:** Casos: Digitalizar un formulario propio; Extraer texto y estructura de una página escaneada.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba; hardware prerequisites; API de IA: no; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install paddleocr` — fuente: https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version3.x/installation.md
@@ -96,7 +96,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pdf-craft (`pdf-craft`)
 
 - **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 58/100
-- **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.
+- **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.
 - **Cuándo elegirlo:** Casos: Crear una versión editable de un escaneo propio; Preparar un EPUB desde material autorizado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota; hardware prerequisites; API de IA: depends; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install "pdf-craft[local]"` — fuente: https://github.com/oomol-lab/pdf-craft/blob/main/README.md

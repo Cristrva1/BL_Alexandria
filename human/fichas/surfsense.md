@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Activa (v2.3.1); algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.
+Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.
 
 ## ¿Qué hace?
 

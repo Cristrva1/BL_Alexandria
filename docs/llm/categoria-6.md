@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenViking (`openviking`)
 
 - **Repo:** https://github.com/volcengine/OpenViking · AGPL-3.0 · nivel 3 · 69/100
-- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Activa (v0.5.5), con un servicio alojado por Volcengine y un Studio web.
+- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
 - **Cuándo elegirlo:** Casos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común.
 - **Requisitos:** nivel 3: preparación pesada; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins; hardware prerequisites; API de IA: depends; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install openviking --upgrade && openviking-server init` — fuente: https://github.com/volcengine/OpenViking/blob/main/README.md
@@ -91,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cognee (`cognee`)
 
 - **Repo:** https://github.com/topoteretes/cognee · Apache-2.0 · nivel 2 · 68/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Activa (v1.6.8) y con servicio gestionado Cognee Cloud.
+- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Tiene servicio gestionado Cognee Cloud.
 - **Cuándo elegirlo:** Casos: Construir memoria de documentos; Recuperar contexto desde Claude Code o Codex.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; modelos locales iniciales; plugins opcionales; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; modelos locales iniciales; plugins opcionales.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install "cognee[gliner]"` — fuente: https://github.com/topoteretes/cognee/blob/main/README.md
@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Graphiti (`graphiti`)
 
 - **Repo:** https://github.com/getzep/graphiti · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Activo (v0.31.2); Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
+- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
 - **Cuándo elegirlo:** Casos: Representar cambios de una relación comercial; Conservar hechos de conversaciones con fechas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Neo4j o FalkorDB; LLM y embeddings configurados; hardware prerequisites; API de IA: depends; Python; Neo4j o FalkorDB; LLM y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install graphiti-core` — fuente: https://github.com/getzep/graphiti/blob/main/README.md
@@ -302,7 +302,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agentic-rag-for-dummies (`agentic-rag-for-dummies`)
 
 - **Repo:** https://github.com/GiovanniPasq/agentic-rag-for-dummies · MIT · nivel 2 · 47/100
-- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.
+- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.
 - **Cuándo elegirlo:** Casos: Aprender RAG por pasos; Comparar un pipeline local con otro proveedor.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook; hardware prerequisites; API de IA: depends; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -r requirements.txt` — fuente: https://github.com/GiovanniPasq/agentic-rag-for-dummies/blob/main/README.md
@@ -384,7 +384,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Faiss (`faiss`)
 
 - **Repo:** https://github.com/facebookresearch/faiss · MIT · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.
+- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.
 - **Cuándo elegirlo:** Casos: Comparar embeddings de imágenes; Experimentar con índices y compresión.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Paquete CPU o GPU compatible con tu sistema; vectores en memoria; hardware prerequisites; API de IA: no; Paquete CPU o GPU compatible con tu sistema; vectores en memoria.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
@@ -406,7 +406,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pgvector (`pgvector`)
 
 - **Repo:** https://github.com/pgvector/pgvector · PostgreSQL · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); madura y activa (v0.8.7), sin releases en GitHub.
+- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); no publica releases en GitHub.
 - **Cuándo elegirlo:** Casos: Buscar similitud junto a datos SQL; Filtrar resultados vectoriales por columnas del negocio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema; hardware prerequisites; API de IA: no; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install pgvector` — fuente: https://github.com/pgvector/pgvector/blob/master/README.md

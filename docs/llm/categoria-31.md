@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### draw.io (`drawio`)
 
 - **Repo:** https://github.com/jgraph/drawio · Apache-2.0 · nivel 1 · 69/100
-- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph, muy usado y activo. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
+- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
 - **Cuándo elegirlo:** Casos: dibujar diagramas de arquitectura o redes con iconos de AWS, Azure o GCP; convertir un diagrama Mermaid en uno editable a mano.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jgraph/drawio/blob/dev/README.md

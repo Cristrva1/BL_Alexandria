@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. Es activa (v0.4.1) y el README lista artículos científicos que la han usado para obtener nuevos resultados.
+Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. El README lista artículos científicos que la han usado para obtener nuevos resultados.
 
 ## ¿Qué hace?
 

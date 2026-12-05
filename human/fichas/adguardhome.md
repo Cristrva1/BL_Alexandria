@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es maduro; tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
+Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
 
 ## ¿Qué hace?
 
@@ -45,7 +45,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se 
 
 **Notas:** Sin alternativas declaradas en el catálogo (Pi-hole no está catalogado). Bloquear por DNS no sustituye a un bloqueador en el navegador.
 
-Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v0.107.80 (2026-11-03) · licencia declarada GPL-3.0 (consultado el 2026-11-15).
+Estado en GitHub: activo · último push 2026-12-05 · última versión publicada v1.0.1 (2026-12-02) · licencia declarada GPL-3.0 (consultado el 2026-12-05).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md) · [2](https://adguard-dns.io/kb/adguard-home/getting-started/) · [3](https://github.com/AdguardTeam/AdGuardHome/wiki/Getting-Started) · [4](https://github.com/AdguardTeam/AdGuardHome/tree/master/openapi) · [5](https://www.home-assistant.io/integrations/adguard/)</sub>
 

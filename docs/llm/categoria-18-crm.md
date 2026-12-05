@@ -66,7 +66,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crm (`compai-crm`)
 
 - **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 66/100
-- **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas. Es reciente y activo (v1.16 en 2026).
+- **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.
 - **Cuándo elegirlo:** Casos: Estudiar un CRM con investigación de contactos; Organizar tareas con evidencia de su origen.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel; hardware prerequisites; API de IA: opcional; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/trycompai/crm/blob/release/README.md

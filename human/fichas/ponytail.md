@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.
+Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.
 
 ## ¿Qué hace?
 

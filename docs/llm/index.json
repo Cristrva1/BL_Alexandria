@@ -36,8 +36,8 @@
    "titulo": "Catálogos y marketplaces de skills",
    "repos": 16,
    "archivo": "categoria-2-catalogos.md",
-   "caracteres": 29555,
-   "tokens_estimados": 8445
+   "caracteres": 29538,
+   "tokens_estimados": 8440
   },
   {
    "cat": 2,
@@ -45,8 +45,8 @@
    "titulo": "Metodologías y harness para agentes de código",
    "repos": 18,
    "archivo": "categoria-2-metodologia.md",
-   "caracteres": 33046,
-   "tokens_estimados": 9442
+   "caracteres": 32994,
+   "tokens_estimados": 9427
   },
   {
    "cat": 2,
@@ -54,8 +54,8 @@
    "titulo": "Skills, plugins y métodos para agentes",
    "repos": 34,
    "archivo": "categoria-2.md",
-   "caracteres": 60071,
-   "tokens_estimados": 17164
+   "caracteres": 60002,
+   "tokens_estimados": 17144
   },
   {
    "cat": 3,
@@ -63,8 +63,8 @@
    "titulo": "Frameworks de agentes en Python",
    "repos": 21,
    "archivo": "categoria-3-py.md",
-   "caracteres": 36481,
-   "tokens_estimados": 10424
+   "caracteres": 36439,
+   "tokens_estimados": 10412
   },
   {
    "cat": 3,
@@ -81,8 +81,8 @@
    "titulo": "Builders visuales y plataformas de agentes",
    "repos": 4,
    "archivo": "categoria-3-visual.md",
-   "caracteres": 10382,
-   "tokens_estimados": 2967
+   "caracteres": 10406,
+   "tokens_estimados": 2974
   },
   {
    "cat": 3,
@@ -90,8 +90,8 @@
    "titulo": "Simulación, evolución y debate entre modelos",
    "repos": 5,
    "archivo": "categoria-3-experimentos.md",
-   "caracteres": 11591,
-   "tokens_estimados": 3312
+   "caracteres": 11570,
+   "tokens_estimados": 3306
   },
   {
    "cat": 3,
@@ -99,8 +99,8 @@
    "titulo": "Construir agentes y coordinar equipos de IA",
    "repos": 36,
    "archivo": "categoria-3.md",
-   "caracteres": 62543,
-   "tokens_estimados": 17870
+   "caracteres": 62504,
+   "tokens_estimados": 17859
   },
   {
    "cat": 4,
@@ -117,8 +117,8 @@
    "titulo": "Scraping guiado por LLM",
    "repos": 3,
    "archivo": "categoria-4-llm.md",
-   "caracteres": 8046,
-   "tokens_estimados": 2299
+   "caracteres": 8010,
+   "tokens_estimados": 2289
   },
   {
    "cat": 4,
@@ -126,8 +126,8 @@
    "titulo": "Búsqueda, monitoreo y research web",
    "repos": 10,
    "archivo": "categoria-4-busqueda.md",
-   "caracteres": 17530,
-   "tokens_estimados": 5009
+   "caracteres": 17500,
+   "tokens_estimados": 5001
   },
   {
    "cat": 4,
@@ -144,8 +144,8 @@
    "titulo": "Buscar, extraer y monitorear información web",
    "repos": 28,
    "archivo": "categoria-4.md",
-   "caracteres": 45715,
-   "tokens_estimados": 13062
+   "caracteres": 45649,
+   "tokens_estimados": 13043
   },
   {
    "cat": 5,
@@ -162,8 +162,8 @@
    "titulo": "Servidores MCP destacados",
    "repos": 17,
    "archivo": "categoria-5-servidores.md",
-   "caracteres": 29820,
-   "tokens_estimados": 8521
+   "caracteres": 29770,
+   "tokens_estimados": 8506
   },
   {
    "cat": 5,
@@ -180,8 +180,8 @@
    "titulo": "Conectar herramientas con MCP",
    "repos": 27,
    "archivo": "categoria-5.md",
-   "caracteres": 44984,
-   "tokens_estimados": 12853
+   "caracteres": 44934,
+   "tokens_estimados": 12839
   },
   {
    "cat": 6,
@@ -189,8 +189,8 @@
    "titulo": "Memoria persistente para agentes",
    "repos": 11,
    "archivo": "categoria-6-memoria.md",
-   "caracteres": 21555,
-   "tokens_estimados": 6159
+   "caracteres": 21506,
+   "tokens_estimados": 6145
   },
   {
    "cat": 6,
@@ -198,8 +198,8 @@
    "titulo": "RAG y motores de conocimiento",
    "repos": 10,
    "archivo": "categoria-6-rag.md",
-   "caracteres": 19222,
-   "tokens_estimados": 5493
+   "caracteres": 19209,
+   "tokens_estimados": 5489
   },
   {
    "cat": 6,
@@ -207,8 +207,8 @@
    "titulo": "Bases vectoriales y búsqueda semántica",
    "repos": 9,
    "archivo": "categoria-6-vectores.md",
-   "caracteres": 16959,
-   "tokens_estimados": 4846
+   "caracteres": 16922,
+   "tokens_estimados": 4835
   },
   {
    "cat": 6,
@@ -216,8 +216,8 @@
    "titulo": "Memoria, RAG y búsqueda de conocimiento",
    "repos": 30,
    "archivo": "categoria-6.md",
-   "caracteres": 52239,
-   "tokens_estimados": 14926
+   "caracteres": 52140,
+   "tokens_estimados": 14898
   },
   {
    "cat": 7,
@@ -234,7 +234,7 @@
    "titulo": "Calidad, seguridad y benchmarks de código",
    "repos": 9,
    "archivo": "categoria-7-calidad.md",
-   "caracteres": 15202,
+   "caracteres": 15203,
    "tokens_estimados": 4344
   },
   {
@@ -252,8 +252,8 @@
    "titulo": "Entender código y comprobar su calidad",
    "repos": 27,
    "archivo": "categoria-7.md",
-   "caracteres": 40897,
-   "tokens_estimados": 11685
+   "caracteres": 40898,
+   "tokens_estimados": 11686
   },
   {
    "cat": 8,
@@ -261,8 +261,8 @@
    "titulo": "Motores para correr modelos en local",
    "repos": 14,
    "archivo": "categoria-8-motores.md",
-   "caracteres": 24573,
-   "tokens_estimados": 7021
+   "caracteres": 24537,
+   "tokens_estimados": 7011
   },
   {
    "cat": 8,
@@ -270,8 +270,8 @@
    "titulo": "Interfaces de chat auto-hospedadas",
    "repos": 9,
    "archivo": "categoria-8-chats.md",
-   "caracteres": 18737,
-   "tokens_estimados": 5354
+   "caracteres": 18719,
+   "tokens_estimados": 5349
   },
   {
    "cat": 8,
@@ -279,8 +279,8 @@
    "titulo": "Workspaces privados y segundos cerebros",
    "repos": 6,
    "archivo": "categoria-8-workspaces.md",
-   "caracteres": 12689,
-   "tokens_estimados": 3626
+   "caracteres": 12673,
+   "tokens_estimados": 3621
   },
   {
    "cat": 8,
@@ -288,8 +288,8 @@
    "titulo": "NotebookLM: alternativas y clientes",
    "repos": 4,
    "archivo": "categoria-8-notebooklm.md",
-   "caracteres": 10090,
-   "tokens_estimados": 2883
+   "caracteres": 10074,
+   "tokens_estimados": 2879
   },
   {
    "cat": 8,
@@ -297,8 +297,8 @@
    "titulo": "Chats, modelos locales y espacios privados",
    "repos": 33,
    "archivo": "categoria-8.md",
-   "caracteres": 57738,
-   "tokens_estimados": 16497
+   "caracteres": 57652,
+   "tokens_estimados": 16473
   },
   {
    "cat": 9,
@@ -306,8 +306,8 @@
    "titulo": "Componentes, iconos y sistemas de diseño",
    "repos": 15,
    "archivo": "categoria-9-componentes.md",
-   "caracteres": 25151,
-   "tokens_estimados": 7187
+   "caracteres": 25095,
+   "tokens_estimados": 7171
   },
   {
    "cat": 9,
@@ -342,8 +342,8 @@
    "titulo": "Diseñar y construir interfaces web",
    "repos": 33,
    "archivo": "categoria-9.md",
-   "caracteres": 54152,
-   "tokens_estimados": 15473
+   "caracteres": 54096,
+   "tokens_estimados": 15457
   },
   {
    "cat": 10,
@@ -477,8 +477,8 @@
    "titulo": "Conversión de documentos para IA",
    "repos": 9,
    "archivo": "categoria-13-conversion.md",
-   "caracteres": 17752,
-   "tokens_estimados": 5073
+   "caracteres": 17735,
+   "tokens_estimados": 5068
   },
   {
    "cat": 13,
@@ -486,8 +486,8 @@
    "titulo": "OCR",
    "repos": 7,
    "archivo": "categoria-13-ocr.md",
-   "caracteres": 14256,
-   "tokens_estimados": 4074
+   "caracteres": 14179,
+   "tokens_estimados": 4052
   },
   {
    "cat": 13,
@@ -504,8 +504,8 @@
    "titulo": "Gestión y archivo de documentos",
    "repos": 2,
    "archivo": "categoria-13-gestion.md",
-   "caracteres": 6361,
-   "tokens_estimados": 1818
+   "caracteres": 6359,
+   "tokens_estimados": 1817
   },
   {
    "cat": 13,
@@ -513,8 +513,8 @@
    "titulo": "PDF, OCR y procesamiento de documentos",
    "repos": 23,
    "archivo": "categoria-13.md",
-   "caracteres": 41265,
-   "tokens_estimados": 11791
+   "caracteres": 41169,
+   "tokens_estimados": 11763
   },
   {
    "cat": 14,
@@ -585,8 +585,8 @@
    "titulo": "Credenciales y privacidad",
    "repos": 10,
    "archivo": "categoria-15-privacidad.md",
-   "caracteres": 15957,
-   "tokens_estimados": 4560
+   "caracteres": 15946,
+   "tokens_estimados": 4557
   },
   {
    "cat": 15,
@@ -630,8 +630,8 @@
    "titulo": "Organizar notas, archivos y servicios personales",
    "repos": 51,
    "archivo": "categoria-15.md",
-   "caracteres": 78568,
-   "tokens_estimados": 22449
+   "caracteres": 78557,
+   "tokens_estimados": 22445
   },
   {
    "cat": 16,
@@ -657,8 +657,8 @@
    "titulo": "Tráfico, rendimiento y pruebas",
    "repos": 27,
    "archivo": "categoria-16-pruebas.md",
-   "caracteres": 36655,
-   "tokens_estimados": 10473
+   "caracteres": 36647,
+   "tokens_estimados": 10471
   },
   {
    "cat": 16,
@@ -684,8 +684,8 @@
    "titulo": "Active Directory y red interna",
    "repos": 8,
    "archivo": "categoria-16-ad-interno.md",
-   "caracteres": 12255,
-   "tokens_estimados": 3502
+   "caracteres": 12249,
+   "tokens_estimados": 3500
   },
   {
    "cat": 16,
@@ -780,8 +780,8 @@
    "repos": 144,
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
-   "caracteres": 61173,
-   "tokens_estimados": 17479
+   "caracteres": 61165,
+   "tokens_estimados": 17476
   },
   {
    "cat": 16,
@@ -790,8 +790,8 @@
    "repos": 144,
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
-   "caracteres": 60743,
-   "tokens_estimados": 17356
+   "caracteres": 60737,
+   "tokens_estimados": 17354
   },
   {
    "cat": 16,
@@ -845,8 +845,8 @@
    "titulo": "CRM, ERP y soporte al cliente",
    "repos": 9,
    "archivo": "categoria-18-crm.md",
-   "caracteres": 17314,
-   "tokens_estimados": 4947
+   "caracteres": 17276,
+   "tokens_estimados": 4937
   },
   {
    "cat": 18,
@@ -854,8 +854,8 @@
    "titulo": "Email, marketing y notificaciones",
    "repos": 7,
    "archivo": "categoria-18-marketing.md",
-   "caracteres": 14559,
-   "tokens_estimados": 4160
+   "caracteres": 14513,
+   "tokens_estimados": 4147
   },
   {
    "cat": 18,
@@ -881,8 +881,8 @@
    "titulo": "CRM, ventas y marketing",
    "repos": 19,
    "archivo": "categoria-18.md",
-   "caracteres": 33440,
-   "tokens_estimados": 9555
+   "caracteres": 33356,
+   "tokens_estimados": 9531
   },
   {
    "cat": 19,
@@ -899,8 +899,8 @@
    "titulo": "Guías, cursos y cookbooks",
    "repos": 15,
    "archivo": "categoria-19-guias.md",
-   "caracteres": 27209,
-   "tokens_estimados": 7775
+   "caracteres": 27178,
+   "tokens_estimados": 7766
   },
   {
    "cat": 19,
@@ -917,8 +917,8 @@
    "titulo": "Aprender IA y escribir mejores prompts",
    "repos": 31,
    "archivo": "categoria-19.md",
-   "caracteres": 53279,
-   "tokens_estimados": 15223
+   "caracteres": 53248,
+   "tokens_estimados": 15214
   },
   {
    "cat": 20,
@@ -953,8 +953,8 @@
    "titulo": "Interfaces para gestionar sesiones",
    "repos": 2,
    "archivo": "categoria-20-sesiones.md",
-   "caracteres": 6073,
-   "tokens_estimados": 1736
+   "caracteres": 6024,
+   "tokens_estimados": 1722
   },
   {
    "cat": 20,
@@ -962,8 +962,8 @@
    "titulo": "Programar con agentes de código",
    "repos": 21,
    "archivo": "categoria-20.md",
-   "caracteres": 37581,
-   "tokens_estimados": 10738
+   "caracteres": 37532,
+   "tokens_estimados": 10724
   },
   {
    "cat": 21,
@@ -971,8 +971,8 @@
    "titulo": "Asistentes autónomos y equipos de agentes",
    "repos": 12,
    "archivo": "categoria-21-asistentes.md",
-   "caracteres": 23122,
-   "tokens_estimados": 6607
+   "caracteres": 23039,
+   "tokens_estimados": 6583
   },
   {
    "cat": 21,
@@ -989,8 +989,8 @@
    "titulo": "Asistentes e investigación con agentes",
    "repos": 17,
    "archivo": "categoria-21.md",
-   "caracteres": 31761,
-   "tokens_estimados": 9075
+   "caracteres": 31678,
+   "tokens_estimados": 9051
   },
   {
    "cat": 22,
@@ -1142,8 +1142,8 @@
    "titulo": "Creación, renderizado y animación 3D",
    "repos": 11,
    "archivo": "categoria-26-creacion-3d.md",
-   "caracteres": 18034,
-   "tokens_estimados": 5153
+   "caracteres": 18031,
+   "tokens_estimados": 5152
   },
   {
    "cat": 26,
@@ -1160,8 +1160,8 @@
    "titulo": "Animación, gráficos y creación 3D",
    "repos": 32,
    "archivo": "categoria-26.md",
-   "caracteres": 47584,
-   "tokens_estimados": 13596
+   "caracteres": 47581,
+   "tokens_estimados": 13595
   },
   {
    "cat": 27,
@@ -1169,8 +1169,8 @@
    "titulo": "Skills de diseño para agentes",
    "repos": 22,
    "archivo": "categoria-27-skills.md",
-   "caracteres": 37702,
-   "tokens_estimados": 10773
+   "caracteres": 37651,
+   "tokens_estimados": 10758
   },
   {
    "cat": 27,
@@ -1178,8 +1178,8 @@
    "titulo": "Escritura y calidad de texto",
    "repos": 3,
    "archivo": "categoria-27-escritura.md",
-   "caracteres": 7503,
-   "tokens_estimados": 2144
+   "caracteres": 7476,
+   "tokens_estimados": 2137
   },
   {
    "cat": 27,
@@ -1187,8 +1187,8 @@
    "titulo": "Skills de dominio: marketing, SEO y negocio",
    "repos": 13,
    "archivo": "categoria-27-dominio.md",
-   "caracteres": 24183,
-   "tokens_estimados": 6910
+   "caracteres": 24170,
+   "tokens_estimados": 6906
   },
   {
    "cat": 27,
@@ -1196,8 +1196,8 @@
    "titulo": "Skills de diseño, contenido y especialidades",
    "repos": 38,
    "archivo": "categoria-27.md",
-   "caracteres": 63949,
-   "tokens_estimados": 18272
+   "caracteres": 63858,
+   "tokens_estimados": 18246
   },
   {
    "cat": 28,
@@ -1331,8 +1331,8 @@
    "titulo": "Diagramas y documentación",
    "repos": 7,
    "archivo": "categoria-31-diagramas.md",
-   "caracteres": 13015,
-   "tokens_estimados": 3719
+   "caracteres": 12995,
+   "tokens_estimados": 3713
   },
   {
    "cat": 31,
@@ -1340,8 +1340,8 @@
    "titulo": "Presentaciones, diagramas y explicación visual",
    "repos": 12,
    "archivo": "categoria-31.md",
-   "caracteres": 21013,
-   "tokens_estimados": 6004
+   "caracteres": 20993,
+   "tokens_estimados": 5999
   },
   {
    "cat": 32,
@@ -1349,7 +1349,7 @@
    "titulo": "Automatización y pruebas por código",
    "repos": 6,
    "archivo": "categoria-32-bibliotecas.md",
-   "caracteres": 12244,
+   "caracteres": 12245,
    "tokens_estimados": 3499
   },
   {
@@ -1385,8 +1385,8 @@
    "titulo": "Navegadores y automatización web",
    "repos": 20,
    "archivo": "categoria-32.md",
-   "caracteres": 34509,
-   "tokens_estimados": 9860
+   "caracteres": 34510,
+   "tokens_estimados": 9861
   }
  ]
 }

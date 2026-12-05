@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### anatomy (`anatomy`)
 
 - **Repo:** https://github.com/wheresryan22/anatomy · MIT · nivel 2 · 71/100
-- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code. Activa (v1.1.0).
+- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code.
 - **Cuándo elegirlo:** Casos: Explicar un mecanismo; Crear una ilustración isométrica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente soportado; objeto o sistema definido; hardware prerequisites; API de IA: no; Node; agente soportado; objeto o sistema definido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add wheresryan22/anatomy -g` — fuente: https://github.com/wheresryan22/anatomy/blob/main/README.md
@@ -144,7 +144,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### logo-design-skill (`logo-design-skill`)
 
 - **Repo:** https://github.com/kaankiziltug/logo-design-skill · MIT · nivel 2 · 60/100
-- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).
+- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
 - **Cuándo elegirlo:** Casos: Explorar un logotipo; Preparar variantes monocromas.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; brief de marca; Python para utilidades; renderer opcional; hardware prerequisites; API de IA: no; Agente compatible; brief de marca; Python para utilidades; renderer opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add kaankiziltug/logo-design-skill` — fuente: https://github.com/kaankiziltug/logo-design-skill/blob/main/README.md
@@ -177,7 +177,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### genjutsu (`genjutsu`)
 
 - **Repo:** https://github.com/AThevon/genjutsu · MIT · nivel 2 · 55/100
-- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar. Activo (v4.2.1).
+- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar.
 - **Cuándo elegirlo:** Casos: Diseñar una microinteracción; Planificar movimiento en una app.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea; hardware prerequisites; API de IA: no; Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://genjutsu.athevon.dev -g` — fuente: https://github.com/AThevon/genjutsu/blob/main/README.md

@@ -242,7 +242,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### autoskills (`autoskills`)
 
 - **Repo:** https://github.com/midudev/autoskills · CC-BY-NC-4.0 · nivel 1 · 39/100
-- **Qué es:** CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION. Activo (v0.4.1).
+- **Qué es:** CLI de midudev que detecta el stack de un proyecto e instala skills de agente seleccionadas. Licencia CC BY-NC 4.0, que no es de código abierto y prohíbe el uso comercial, y que GitHub marca como NOASSERTION.
 - **Cuándo elegirlo:** Casos: Encontrar skills adecuadas para un proyecto React existente; Revisar qué archivos de skills se incorporarían sin descargarlos todos.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js;  un proyecto con sus manifiestos de dependencias; hardware prerequisites; API de IA: no; Node.js; un proyecto con sus manifiestos de dependencias.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx autoskills` — fuente: https://github.com/midudev/autoskills/blob/main/README.md
@@ -277,7 +277,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ponytail (`ponytail`)
 
 - **Repo:** https://github.com/DietrichGebert/ponytail · MIT · nivel 1 · 73/100
-- **Qué es:** Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.
+- **Qué es:** Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.
 - **Cuándo elegirlo:** Casos: Revisar deuda técnica y detectar código que se puede eliminar; Evaluar alternativas sencillas antes de crear una abstracción nueva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible;  proyecto donde comparar un cambio pequeño; hardware prerequisites; API de IA: no; Agente compatible; proyecto donde comparar un cambio pequeño.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/DietrichGebert/ponytail/blob/main/README.md
@@ -322,7 +322,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### book-to-skill (`book-to-skill`)
 
 - **Repo:** https://github.com/virgiliojr94/book-to-skill · MIT · nivel 2 · 64/100
-- **Qué es:** Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada. Activa (v1.4.0).
+- **Qué es:** Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.
 - **Cuándo elegirlo:** Casos: Preparar una guía de consulta a partir de documentación interna; Convertir notas técnicas propias en instrucciones reutilizables del agente.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con Agent Skills;  un documento propio o autorizado de pocas páginas; hardware prerequisites; API de IA: no; Agente con Agent Skills; un documento propio o autorizado de pocas páginas.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/virgiliojr94/book-to-skill/blob/master/README.md
@@ -356,7 +356,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### skills (`skills`)
 
 - **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 62/100
-- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).
+- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
 - **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md

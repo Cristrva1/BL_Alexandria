@@ -115,7 +115,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AdGuardHome (`adguardhome`)
 
 - **Repo:** https://github.com/AdguardTeam/AdGuardHome · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Bloqueo de anuncios por DNS»
-- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es maduro; tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
+- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
 - **Cuándo elegirlo:** Casos: Filtrar dominios en una red propia; Estudiar consultas y reglas DNS.
 - **Requisitos:** nivel 1: un binario o contenedor con asistente web de configuración; Equipo servidor; acceso de configuración DNS; cliente de prueba; hardware prerequisites; API de IA: no; Equipo servidor; acceso de configuración DNS; cliente de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v` — fuente: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md

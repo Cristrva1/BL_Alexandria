@@ -30,7 +30,7 @@ Se instala con pip o uv con extras por destino. Un pipeline se define en Python 
 
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
-| [DuckDB](duckdb.md) | DuckDB es el destino local más usado de dlt (`destination="duckdb"`). | Instala `dlt[duckdb]`; después ejecuta el pipeline con destino DuckDB. |
+| [DuckDB](duckdb.md) | DuckDB es un destino local de dlt (`destination="duckdb"`). | Instala `dlt[duckdb]`; después ejecuta el pipeline con destino DuckDB. |
 | [Apache Airflow](airflow.md) | dlt se ejecuta dentro de DAGs de Airflow; su documentación incluye una guía de despliegue en Airflow. | Instala dlt en el entorno de Airflow; después llama al pipeline desde una tarea del DAG. |
 | [Ibis](ibis.md) | Las tablas cargadas pueden convertirse en expresiones de Ibis (`to_ibis()`) que dlt compila al SQL del destino. | Carga los datos con dlt; después usa `pipeline.dataset().tabla.to_ibis()`. |
 | [marimo](marimo.md) | dlt documenta cómo visualizar los datos cargados en notebooks marimo. | Instala marimo; después abre el dataset del pipeline en un notebook. |

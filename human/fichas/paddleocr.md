@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).
+Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Según su insignia, más de 6.000 repositorios dependen de él.
 
 ## ¿Qué hace?
 

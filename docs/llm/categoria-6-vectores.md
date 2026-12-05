@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Faiss (`faiss`)
 
 - **Repo:** https://github.com/facebookresearch/faiss · MIT · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.
+- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.
 - **Cuándo elegirlo:** Casos: Comparar embeddings de imágenes; Experimentar con índices y compresión.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Paquete CPU o GPU compatible con tu sistema; vectores en memoria; hardware prerequisites; API de IA: no; Paquete CPU o GPU compatible con tu sistema; vectores en memoria.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
@@ -128,7 +128,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pgvector (`pgvector`)
 
 - **Repo:** https://github.com/pgvector/pgvector · PostgreSQL · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); madura y activa (v0.8.7), sin releases en GitHub.
+- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); no publica releases en GitHub.
 - **Cuándo elegirlo:** Casos: Buscar similitud junto a datos SQL; Filtrar resultados vectoriales por columnas del negocio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema; hardware prerequisites; API de IA: no; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install pgvector` — fuente: https://github.com/pgvector/pgvector/blob/master/README.md

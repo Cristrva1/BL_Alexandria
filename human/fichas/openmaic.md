@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0. La v1.6.1 se publicó el 4 de diciembre de 2026.
+OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.
 
 ## ¿Qué hace?
 

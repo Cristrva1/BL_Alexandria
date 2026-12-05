@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.
+Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.
 
 ## ¿Qué hace?
 
@@ -30,7 +30,7 @@ Implementación en C++ con wrappers de Python/NumPy y una implementación GPU (C
 
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
-| [langchain](langchain.md) | Almacén vectorial en memoria muy usado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain). | Instala faiss-cpu o faiss-gpu antes del paquete de integración. |
+| [langchain](langchain.md) | Almacén vectorial en memoria integrado en LangChain (combinación por arquitectura; integración ampliamente documentada por LangChain). | Instala faiss-cpu o faiss-gpu antes del paquete de integración. |
 | [LlamaIndex](llama-index.md) | Índice local para prototipos de RAG (combinación por arquitectura). | Igual que arriba. |
 | [Transformers](transformers.md) | Generar embeddings con modelos de Hugging Face e indexarlos en FAISS (combinación por arquitectura). | Fija el modelo de embeddings: su dimensión define el índice. |
 

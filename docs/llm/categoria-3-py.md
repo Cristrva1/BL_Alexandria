@@ -147,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Haystack (`haystack`)
 
 - **Repo:** https://github.com/deepset-ai/haystack · Apache-2.0 · nivel 2 · 66/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
-- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Maduro y activo (v3.5.0); deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
+- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
 - **Cuándo elegirlo:** Casos: Responder sobre manuales propios; Comparar recuperación de dos consultas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; documentos; componentes de recuperación y generación; hardware prerequisites; API de IA: depends; Python; documentos; componentes de recuperación y generación.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install haystack-ai` — fuente: https://github.com/deepset-ai/haystack/blob/main/README.md
@@ -193,7 +193,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LlamaIndex (`llama-index`)
 
 - **Repo:** https://github.com/run-llama/llama_index · MIT · nivel 2 · 63/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
-- **Qué es:** Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. Activo (v0.14.26), pero el README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma…
+- **Qué es:** Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a…
 - **Cuándo elegirlo:** Casos: Consultar políticas internas; Encontrar cláusulas en contratos ficticios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dos documentos; modelo generativo y embeddings; hardware prerequisites; API de IA: depends; Python; dos documentos; modelo generativo y embeddings.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/run-llama/llama_index/blob/main/README.md
@@ -286,7 +286,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### smolagents (`smolagents`)
 
 - **Repo:** https://github.com/huggingface/smolagents · Apache-2.0 · nivel 2 · 55/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas. Activa (v1.26.0).
+- **Qué es:** Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.
 - **Cuándo elegirlo:** Casos: Calcular indicadores de un CSV; Transformar datos consultados en un resumen.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; modelo; ejecutor aislado; hardware prerequisites; API de IA: depends; Python; modelo; ejecutor aislado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "smolagents[toolkit]"` — fuente: https://github.com/huggingface/smolagents/blob/main/README.md

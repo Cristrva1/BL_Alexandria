@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Es madura y muy usada como base de sistemas de diseño, aunque su ritmo de cambios es moderado: el último push es de octubre de 2026.
+Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
 
 ## ¿Qué hace?
 

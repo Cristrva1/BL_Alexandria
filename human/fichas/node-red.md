@@ -20,7 +20,7 @@ Herramienta de programación low-code para aplicaciones basadas en eventos, proy
 
 ## ¿Qué hace?
 
-Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Es muy usado en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.
+Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Se usa en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.
 
 ## ¿Cómo lo hace?
 

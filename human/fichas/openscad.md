@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Muy usado en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.
+Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Se usa en impresión 3D (p. ej. el personalizador de Thingiverse). El código es activo, pero la última versión estable publicada es 2021.01; las novedades llegan en instantáneas de desarrollo y el 7 de noviembre de 2026 se publicó la candidata 2026.11-RC0.
 
 ## ¿Qué hace?
 

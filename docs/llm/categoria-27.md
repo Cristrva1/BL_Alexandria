@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### anatomy (`anatomy`)
 
 - **Repo:** https://github.com/wheresryan22/anatomy · MIT · nivel 2 · 71/100
-- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code. Activa (v1.1.0).
+- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code.
 - **Cuándo elegirlo:** Casos: Explicar un mecanismo; Crear una ilustración isométrica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente soportado; objeto o sistema definido; hardware prerequisites; API de IA: no; Node; agente soportado; objeto o sistema definido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add wheresryan22/anatomy -g` — fuente: https://github.com/wheresryan22/anatomy/blob/main/README.md
@@ -160,7 +160,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### logo-design-skill (`logo-design-skill`)
 
 - **Repo:** https://github.com/kaankiziltug/logo-design-skill · MIT · nivel 2 · 60/100
-- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).
+- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
 - **Cuándo elegirlo:** Casos: Explorar un logotipo; Preparar variantes monocromas.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; brief de marca; Python para utilidades; renderer opcional; hardware prerequisites; API de IA: no; Agente compatible; brief de marca; Python para utilidades; renderer opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add kaankiziltug/logo-design-skill` — fuente: https://github.com/kaankiziltug/logo-design-skill/blob/main/README.md
@@ -193,7 +193,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### genjutsu (`genjutsu`)
 
 - **Repo:** https://github.com/AThevon/genjutsu · MIT · nivel 2 · 55/100
-- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar. Activo (v4.2.1).
+- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar.
 - **Cuándo elegirlo:** Casos: Diseñar una microinteracción; Planificar movimiento en una app.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea; hardware prerequisites; API de IA: no; Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://genjutsu.athevon.dev -g` — fuente: https://github.com/AThevon/genjutsu/blob/main/README.md
@@ -339,7 +339,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### i-have-adhd (`i-have-adhd`)
 
 - **Repo:** https://github.com/ayghri/i-have-adhd · MIT · nivel 2 · 66/100
-- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»). Popular y activo (v0.4.1).
+- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).
 - **Cuándo elegirlo:** Casos: Reducir distracciones en instrucciones; Organizar una explicación de trabajo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente soportado; preferencia personal de presentación; hardware prerequisites; API de IA: no; Agente soportado; preferencia personal de presentación.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install i-have-adhd@i-have-adhd` — fuente: https://github.com/ayghri/i-have-adhd/blob/main/README.md
@@ -384,7 +384,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-seo (`claude-seo`)
 
 - **Repo:** https://github.com/AgriciDaniel/claude-seo · MIT · nivel 2 · 67/100
-- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.
+- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.
 - **Cuándo elegirlo:** Casos: Preparar una auditoría SEO inicial; Revisar indexabilidad de una landing.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python 3.11–3.14; web propia; dependencias de navegador; hardware prerequisites; API de IA: opcional; Claude Code; Python 3.11–3.14; web propia; dependencias de navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AgriciDaniel/claude-seo/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Dirbuster/fuzzer en Go muy usado en pentest.
+Dirbuster/fuzzer en Go para pentest.
 
 ## ¿Qué hace?
 

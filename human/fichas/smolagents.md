@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas. Activa (v1.26.0).
+Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.
 
 ## ¿Qué hace?
 

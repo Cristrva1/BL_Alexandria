@@ -36,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RSSHub (`rsshub`)
 
 - **Repo:** https://github.com/DIYgod/RSSHub · AGPL-3.0 · nivel 1 · 73/100
-- **Qué es:** Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Muy usado (más de 5.000 instancias según el proyecto) y en desarrollo continuo.
+- **Qué es:** Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Según el proyecto, tiene más de 5.000 instancias.
 - **Cuándo elegirlo:** Casos: seguir canales, perfiles o webs sin RSS desde tu lector de feeds; alimentar un flujo de monitorización de fuentes con feeds uniformes.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name rsshub -p 1200:1200 diygod/rsshub` — fuente: https://docs.rsshub.app/deploy/

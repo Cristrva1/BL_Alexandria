@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openevolve (`openevolve`)
 
 - **Repo:** https://github.com/algorithmicsuperintelligence/openevolve · Apache-2.0 · nivel 3 · 53/100
-- **Qué es:** Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. Es activa (v0.4.1) y el README lista artículos científicos que la han usado para obtener nuevos resultados.
+- **Qué es:** Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. El README lista artículos científicos que la han usado para obtener nuevos resultados.
 - **Cuándo elegirlo:** Casos: Optimizar una función medible; Buscar mejores reglas de ordenación.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.10+; evaluador de calidad; API o CLI compatible autenticado; hardware prerequisites; API de IA: depends; Python 3.10+; evaluador de calidad; API o CLI compatible autenticado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/algorithmicsuperintelligence/openevolve/blob/main/README.md
