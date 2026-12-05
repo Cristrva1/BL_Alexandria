@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-05",
   "note": "Repos retirados del catálogo por estar archivados, abandonados, sustituidos o inactivos. scripts/daily_stars.py no los propone de nuevo aunque sigan con star. Para recuperar uno, quítalo de esta lista y vuelve a revisarlo como incorporación nueva.",
   "reasons": {
     "archivado": "Archivado en GitHub por sus autores.",
@@ -1176,6 +1176,37 @@
       ],
       "historical_url": "https://github.com/Neo23x0/Loki",
       "successor_url": "https://github.com/Neo23x0/Loki-RS"
+    },
+    {
+      "id": "thc-hydra",
+      "gh": "vanhauser-thc/thc-hydra",
+      "github_id": 19112091,
+      "name": "THC Hydra",
+      "cat": 16,
+      "retired_at": "2026-12-05",
+      "reason": "archivado",
+      "evidence": "GitHub marca el repo como archivado desde el 2026-12-01 (archivedAt 2026-12-01T06:27:15Z), tras publicar la v9.9 el 2026-11-27 con correcciones de seguridad. El README y las notas de la v9.9 no anuncian sucesor; los repos del autor y los forks más seguidos (2 estrellas como máximo) no lo continúan. Ningún repo del catálogo cubre la misma función. Confirmado con gh api el 2026-12-05: archived=true. https://github.com/vanhauser-thc/thc-hydra https://github.com/vanhauser-thc/thc-hydra/releases/tag/v9.9 https://github.com/vanhauser-thc/thc-hydra/forks",
+      "last_commit": "2026-11-27",
+      "archived": true,
+      "replaced_by": [],
+      "historical_url": "https://github.com/vanhauser-thc/thc-hydra"
+    },
+    {
+      "id": "torchtune",
+      "gh": "meta-pytorch/torchtune",
+      "github_id": 707869465,
+      "name": "torchtune",
+      "cat": 24,
+      "retired_at": "2026-12-05",
+      "reason": "abandonado",
+      "evidence": "El README declara «Torchtune is no longer actively maintained» (aviso añadido el 2026-04-23, commit bd2a0fc, PR #2961) y remite al issue #2883 del 2025-07-15, donde el equipo anunció el fin del desarrollo activo «effective immediately», con parches críticos solo durante 2025. No está archivado; último commit 2026-11-19 y última release v0.6.1 (2025-04-07). El issue anuncia un producto nuevo en otro repo, pero no lo nombra. Ojo: la revisión del 2026-11-27 lo conservó como alternativa del grupo de fine-tuning cuando el aviso ya estaba publicado, así que decide el propietario. Confirmado en el README el 2026-12-05: «Torchtune is no longer actively maintained». La revisión del 2026-11-27 lo conservaba como alternativa sin mencionar el aviso. https://github.com/meta-pytorch/torchtune https://github.com/meta-pytorch/torchtune/issues/2883 https://github.com/meta-pytorch/torchtune/commit/bd2a0fc7c3",
+      "last_commit": "2026-11-19",
+      "archived": false,
+      "replaced_by": [
+        "axolotl",
+        "unsloth"
+      ],
+      "historical_url": "https://github.com/meta-pytorch/torchtune"
     }
   ]
 }

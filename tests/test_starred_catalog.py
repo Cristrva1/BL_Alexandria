@@ -24,7 +24,9 @@ def test_verified_stars_resolve_to_their_github_identity():
         repo = catalog.get(star["catalog_id"])
         assert repo is not None, star["full_name"]
         assert repo["github_id"] == star["github_id"]
-        assert repo["gh"].lower() == star["full_name"].lower()
+        # Same GitHub identity; a later transfer or rename is recorded in descripcion_github.
+        previous = (repo.get("descripcion_github") or {}).get("previous_name_with_owner") or ""
+        assert star["full_name"].lower() in {repo["gh"].lower(), previous.lower()}
         assert repo["starred_by"] == snapshot["user"]
 
 

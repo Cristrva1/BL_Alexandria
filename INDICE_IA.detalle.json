@@ -44644,8 +44644,7 @@
    ],
    "alternatives": [
     "llama-factory",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "repo": "https://github.com/unslothai/unsloth",
    "homepage": "https://unsloth.ai/docs",
@@ -44825,7 +44824,7 @@
     "grupo": "g-fine-tuning-de-llm",
     "titulo": "Fine-tuning de LLM",
     "posicion": 1,
-    "total": 4,
+    "total": 3,
     "papel": "recomendado",
     "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU.",
     "ranking": [
@@ -44849,13 +44848,6 @@
       "puntuacion": 60.5,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar."
-     },
-     {
-      "id": "torchtune",
-      "posicion": 4,
-      "puntuacion": 52.4,
-      "papel": "alternativa",
-      "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar."
      }
     ]
    }
@@ -45306,8 +45298,7 @@
    ],
    "alternatives": [
     "unsloth",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "repo": "https://github.com/hiyouga/LlamaFactory",
    "homepage": "https://llamafactory.readthedocs.io",
@@ -45482,7 +45473,7 @@
     "grupo": "g-fine-tuning-de-llm",
     "titulo": "Fine-tuning de LLM",
     "posicion": 3,
-    "total": 4,
+    "total": 3,
     "papel": "alternativa",
     "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar.",
     "ranking": [
@@ -45506,13 +45497,6 @@
       "puntuacion": 60.5,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar."
-     },
-     {
-      "id": "torchtune",
-      "posicion": 4,
-      "puntuacion": 52.4,
-      "papel": "alternativa",
-      "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar."
      }
     ]
    }
@@ -69839,7 +69823,7 @@
    "desc": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
    "why": "Usos propuestos: Prototipar una voz para contenido propio; Estudiar adaptación con pocos ejemplos.",
    "how": "El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma",
-   "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+   "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
    "cases": [
     "Prototipar una voz para contenido propio",
     "Estudiar adaptación con pocos ejemplos"
@@ -69858,7 +69842,7 @@
    "alternatives": [
     "fish-speech"
    ],
-   "repo": "https://github.com/RVC-Boss/GPT-SoVITS",
+   "repo": "https://github.com/bilibili/GPT-SoVITS",
    "homepage": "",
    "license": "MIT",
    "lang": "Python",
@@ -69881,7 +69865,7 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
+     "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
     ],
     "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
     "antigravity": "not_documented"
@@ -69907,7 +69891,7 @@
     "command": "conda create -n GPTSoVits python=3.10\nconda activate GPTSoVits\n\npip install -r extra-req.txt --no-deps\npip install -r requirements.txt",
     "command_language": "bash",
     "command_status": "documented",
-    "source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+    "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
     "checked_at": "2026-11-15"
    },
@@ -69931,7 +69915,7 @@
    "editorial_review": {
     "status": "source_reviewed",
     "checked_at": "2026-11-15",
-    "source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+    "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
     "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
     "previous_source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
     "previous_category": [
@@ -69951,7 +69935,8 @@
      "antigravity",
      "local_model"
     ],
-    "installation_tested": false
+    "installation_tested": false,
+    "previous_source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
    },
    "source_archived": false,
    "que_es": "GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).",
@@ -69982,7 +69967,7 @@
    ],
    "descripcion_notas": "Alternativas (elige una): fish-speech. Riesgo de suplantación de voz: usa voces con consentimiento.",
    "descripcion_fuentes": [
-    "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
+    "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
    ],
    "descripcion_revision": {
     "batch": "40-mocap-y-voz-parte-1",
@@ -69991,13 +69976,14 @@
     "installation_tested": false
    },
    "descripcion_github": {
-    "name_with_owner": "RVC-Boss/GPT-SoVITS",
+    "name_with_owner": "bilibili/GPT-SoVITS",
     "archived": false,
     "pushed_at": "2026-11-11",
     "license": "MIT",
     "primary_language": "Python",
     "latest_release": "20250606v2pro (2025-06-06)",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05",
+    "previous_name_with_owner": "RVC-Boss/GPT-SoVITS"
    },
    "calidad": {
     "puntuacion": 69.0,
@@ -82720,7 +82706,7 @@
    "desc": "Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño.",
    "why": "Usos propuestos: Explorar una base musical de prueba; Comparar variantes de generación local.",
    "how": "CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas",
-   "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+   "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
    "cases": [
     "Explorar una base musical de prueba",
     "Comparar variantes de generación local"
@@ -82739,7 +82725,7 @@
     "yue",
     "audiocraft"
    ],
-   "repo": "https://github.com/ace-step/ACE-Step-1.5",
+   "repo": "https://github.com/ACE-Music/ACE-Step-1.5",
    "homepage": "https://acemusic.ai/",
    "license": "MIT",
    "lang": "Python",
@@ -82747,7 +82733,7 @@
    "doc": "human/fichas/ace-step-1-5.md",
    "sources": {
     "checked_at": "2026-11-14",
-    "readme_url": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+    "readme_url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
     "readme_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
     "root_tree_sha": "ca1e85fe9430179831e6bc6be790c332190a3866",
     "method": "README y estructura raíz de GitHub; sin ejecución ni instalación del proyecto."
@@ -82769,7 +82755,7 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md"
+     "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md"
     ],
     "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
     "antigravity": "not_documented"
@@ -82793,7 +82779,7 @@
     "command": "# 2. Clone & install\ngit clone https://github.com/ACE-Step/ACE-Step-1.5.git\ncd ACE-Step-1.5\nuv sync\n\n# 3. Launch Gradio UI (models auto-download on first run)\nuv run acestep",
     "command_language": "bash",
     "command_status": "documented",
-    "source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+    "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
     "checked_at": "2026-11-15"
    },
@@ -82816,7 +82802,7 @@
    "editorial_review": {
     "status": "source_reviewed",
     "checked_at": "2026-11-15",
-    "source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+    "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
     "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
     "previous_source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
     "previous_category": [
@@ -82836,7 +82822,8 @@
      "antigravity",
      "local_model"
     ],
-    "installation_tested": false
+    "installation_tested": false,
+    "previous_source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md"
    },
    "source_archived": false,
    "que_es": "ACE-Step 1.5, modelo y herramientas open source para generar música en local, de ace-step (ACE Studio y StepFun). Licencia MIT. Tiene ~15k estrellas (v0.1.8); la serie XL (DiT de 4B) salió en abril de 2026.",
@@ -82861,7 +82848,7 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas.",
    "descripcion_fuentes": [
-    "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md"
+    "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md"
    ],
    "descripcion_revision": {
     "batch": "41-voz-y-audio-parte-2",
@@ -82870,13 +82857,14 @@
     "installation_tested": false
    },
    "descripcion_github": {
-    "name_with_owner": "ace-step/ACE-Step-1.5",
+    "name_with_owner": "ACE-Music/ACE-Step-1.5",
     "archived": false,
     "pushed_at": "2026-11-08",
     "license": "MIT",
     "primary_language": "Python",
     "latest_release": "v0.1.8 (2026-05-18)",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-12-05",
+    "previous_name_with_owner": "ace-step/ACE-Step-1.5"
    },
    "calidad": {
     "puntuacion": 69.5,
@@ -158737,7 +158725,6 @@
     "vllm",
     "sglang",
     "transformers",
-    "torchtune",
     "gemma"
    ],
    "alternatives": [],
@@ -158855,12 +158842,6 @@
      "id": "transformers",
      "motivo": "El backend hf carga modelos de Hugging Face Transformers.",
      "orden_instalacion": "Instala `lm_eval[hf]`; después indica el modelo con `--model_args pretrained=...`."
-    },
-    {
-     "id": "torchtune",
-     "motivo": "Combinación recíproca: torchtune lo enlaza como «torchtune incluye una receta para evaluar modelos con LM Evaluation Harness de EleutherAI».",
-     "orden_instalacion": "Orden indicado desde torchtune: Instala lm-eval; después ejecuta la receta eleuther_eval.",
-     "reciproca_de": "torchtune"
     },
     {
      "id": "gemma",
@@ -159128,7 +159109,6 @@
     "vllm"
    ],
    "alternatives": [
-    "torchtune",
     "llama-factory",
     "unsloth"
    ],
@@ -159254,7 +159234,7 @@
      "orden_instalacion": "Instala vLLM; después arranca `axolotl vllm-serve` antes del entrenamiento."
     }
    ],
-   "descripcion_notas": "Alternativas (elige una): llama-factory, unsloth, torchtune.",
+   "descripcion_notas": "Alternativas (elige una): llama-factory, unsloth.",
    "descripcion_fuentes": [
     "https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md",
     "https://docs.axolotl.ai/docs/rlhf.html"
@@ -159318,7 +159298,7 @@
     "grupo": "g-fine-tuning-de-llm",
     "titulo": "Fine-tuning de LLM",
     "posicion": 2,
-    "total": 4,
+    "total": 3,
     "papel": "alternativa",
     "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU.",
     "ranking": [
@@ -159342,13 +159322,6 @@
       "puntuacion": 60.5,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar."
-     },
-     {
-      "id": "torchtune",
-      "posicion": 4,
-      "puntuacion": 52.4,
-      "papel": "alternativa",
-      "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar."
      }
     ]
    }
@@ -161971,250 +161944,6 @@
     ],
     "origen": "auto",
     "auto": 3
-   }
-  },
-  "torchtune": {
-   "name": "torchtune",
-   "cat": 24,
-   "sub": "entrenamiento",
-   "desc": "Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.",
-   "how": "Biblioteca Python con recetas configurables en YAML y una CLI (`tune`) para descargar modelos, ajustar y evaluar sobre PyTorch puro.",
-   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-   "cases": [
-    "estudiar recetas limpias de ajuste fino en PyTorch puro",
-    "reproducir un ajuste LoRA con configuraciones existentes"
-   ],
-   "stack": "Python, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Sin mantenimiento activo: según su README, el desarrollo terminó en 2025; no esperes soporte para modelos nuevos.",
-   "combines_with": [
-    "pytorch",
-    "lm-eval-harness",
-    "transformers"
-   ],
-   "alternatives": [
-    "axolotl",
-    "llama-factory",
-    "unsloth"
-   ],
-   "repo": "https://github.com/meta-pytorch/torchtune",
-   "homepage": "https://pytorch.org/torchtune/main/",
-   "license": "BSD-3-Clause",
-   "lang": "Python",
-   "updated": "2026-11-16",
-   "doc": "human/fichas/torchtune.md",
-   "access": {
-    "api": "not_required",
-    "local_model": "supported",
-    "claude_code": "not_documented",
-    "codex": "not_documented",
-    "antigravity": "not_documented",
-    "cost": "no_model_fee",
-    "hardware": "model_dependent",
-    "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
-    "api_note": "La inferencia o el entrenamiento local documentado no necesita una API de IA alojada; sí necesita preparar sus modelos y dependencias.",
-    "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-    "local_note": "El proyecto documenta ejecución local de modelos. Descarga pesos compatibles y revisa sus condiciones de uso.",
-    "cost_note": "La ruta local no tiene factura por llamada a un modelo remoto. Sí consume hardware, energía y almacenamiento, y puede requerir licencias o acceso a pesos.",
-    "hardware_note": "RAM, disco, VRAM y aceleración dependen del modelo y del backend; no se promete rendimiento sin una prueba.",
-    "checked_at": "2026-11-16",
-    "review": "documented",
-    "sources": [
-     "https://github.com/meta-pytorch/torchtune/blob/main/README.md"
-    ],
-    "mode": "software",
-    "source_blob_sha": "ad44a8d6006a405940af040ded29ce3c2f21922f"
-   },
-   "getting_started": {
-    "kind": "source",
-    "audience": "developer",
-    "prerequisites": [
-     "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
-    ],
-    "steps": [
-     "Prepara un proyecto o una copia de ejemplo siguiendo los requisitos originales.",
-     "Instala las dependencias documentadas y configura los datos, modelos o servicios necesarios para ese ejemplo.",
-     "Ejecuta la prueba mínima y revisa la salida antes de integrar la pieza en tu aplicación."
-    ],
-    "command": "pip install torchtune",
-    "command_status": "documented",
-    "entry_url": "",
-    "source": "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-    "checked_at": "2026-11-16",
-    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
-   },
-   "first_step": "Prepara un proyecto o una copia de ejemplo siguiendo los requisitos originales.",
-   "sources": {
-    "readme_blob_sha": "ad44a8d6006a405940af040ded29ce3c2f21922f",
-    "root_tree_sha": "ef542e46285f9b68b37de938d4a59ca2d6dc1ef1",
-    "readme_url": "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-    "github_checked": "2026-11-16",
-    "collection": "catalog-expansion-2026-11-16"
-   },
-   "why": "Usos propuestos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes.",
-   "models": "Modelos abiertos como Llama, Qwen, Gemma, Mistral y Phi",
-   "source_archived": false,
-   "practical_examples": [
-    {
-     "scenario": "estudiar recetas limpias de ajuste fino en PyTorch puro",
-     "status": "illustrative"
-    },
-    {
-     "scenario": "reproducir un ajuste LoRA con configuraciones existentes",
-     "status": "illustrative"
-    }
-   ],
-   "first_try": {
-    "action": "Instala con `pip install torchtune` (junto a torch, torchvision y torchao) y lista las recetas con `tune ls`.",
-    "success": "La CLI muestra las recetas y configuraciones disponibles.",
-    "execution": "proposed_not_executed"
-   },
-   "editorial_review": {
-    "status": "source_reviewed",
-    "checked_at": "2026-11-16",
-    "source": "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-    "source_blob_sha": "ad44a8d6006a405940af040ded29ce3c2f21922f",
-    "previous_category": [
-     24,
-     "entrenamiento"
-    ],
-    "category_verdict": "confirmed",
-    "note": "La inferencia o el entrenamiento local documentado no necesita una API de IA alojada; sí necesita preparar sus modelos y dependencias.",
-    "checks": [
-     "identity",
-     "category",
-     "examples",
-     "installation_source",
-     "api_costs",
-     "claude_code",
-     "codex",
-     "antigravity",
-     "local_model"
-    ],
-    "installation_tested": false
-   },
-   "que_es": "Biblioteca de código abierto (BSD-3-Clause) de Meta/PyTorch. Su README avisa de que ya no se mantiene activamente: el desarrollo terminó en 2025. Sigue siendo una referencia útil de recetas en PyTorch puro.",
-   "que_hace": "Ofrece recetas de ajuste completo, LoRA, QLoRA, DPO, PPO, destilación y cuantización para modelos como Llama, Qwen y Gemma, con configuraciones YAML, checkpoints compatibles con Hugging Face y evaluación con EleutherAI Eval.",
-   "como_lo_hace": "Se instala con pip junto a torch, torchvision y torchao; la CLI `tune` descarga modelos y ejecuta recetas en una o varias GPU.",
-   "combina_con": [
-    {
-     "id": "pytorch",
-     "motivo": "torchtune está construida sobre PyTorch nativo.",
-     "orden_instalacion": "Instala PyTorch, torchvision y torchao; después torchtune."
-    },
-    {
-     "id": "lm-eval-harness",
-     "motivo": "torchtune incluye una receta para evaluar modelos con LM Evaluation Harness de EleutherAI.",
-     "orden_instalacion": "Instala lm-eval; después ejecuta la receta eleuther_eval."
-    },
-    {
-     "id": "transformers",
-     "motivo": "Los checkpoints se pueden cargar y guardar en formato Hugging Face para usarlos con Transformers.",
-     "orden_instalacion": "Usa el checkpointer de Hugging Face en la configuración."
-    }
-   ],
-   "descripcion_notas": "Alternativas (elige una): axolotl, llama-factory, unsloth, todas con mantenimiento activo.",
-   "descripcion_fuentes": [
-    "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-    "https://pytorch.org/torchtune/main/tutorials/e2e_flow.html",
-    "https://github.com/meta-pytorch/torchtune/issues/2883"
-   ],
-   "descripcion_revision": {
-    "batch": "47-expansion-p07",
-    "checked_at": "2026-11-16",
-    "status": "source_reviewed",
-    "installation_tested": false
-   },
-   "descripcion_github": {
-    "name_with_owner": "meta-pytorch/torchtune",
-    "archived": false,
-    "pushed_at": "2026-11-09",
-    "license": "BSD-3-Clause",
-    "primary_language": "Python",
-    "checked_at": "2026-11-16",
-    "latest_release": "v0.6.1 (2025-04-07)"
-   },
-   "calidad": {
-    "puntuacion": 52.4,
-    "ejes": {
-     "adopcion": 5.8,
-     "mantenimiento": 6.1,
-     "madurez": 8.0,
-     "licencia": 15.0,
-     "respaldo": 8.0,
-     "seguridad": 2.5,
-     "encaje": 7.0
-    },
-    "licencia": "osi_permisiva",
-    "notas": [
-     "Sin OpenSSF Scorecard publicado: seguridad neutral"
-    ],
-    "fecha": "2026-11-16"
-   },
-   "audit_guidance": {
-    "note": "Dejar como referencia para reproducir recetas PyTorch existentes. El aviso del mantenedor pesa más que un commit aislado. PEFT cubre adaptadores y Axolotl recetas configurables. Se perderían configuraciones y conversiones del flujo torchtune para usuarios existentes si se retira.",
-    "sources": [
-     "https://raw.githubusercontent.com/meta-pytorch/torchtune/adf8db3311f433ad0cf1cd4cf2792e9aa284ea52/README.md",
-     "https://api.github.com/repos/meta-pytorch/torchtune",
-     "https://github.com/meta-pytorch/torchtune/commit/adf8db3311f433ad0cf1cd4cf2792e9aa284ea52"
-    ],
-    "checked_at": "2026-11-27",
-    "reference_only": true,
-    "placement": "24/entrenamiento como referencia histórica para proyectos existentes"
-   },
-   "complejidad_detalle": {
-    "nivel": 3,
-    "nombre": "Avanzado",
-    "motivos": [
-     "recetas de fine-tuning; necesita GPU"
-    ],
-    "origen": "manual",
-    "auto": 4,
-    "motivos_auto": [
-     "preparación pesada",
-     "requiere programar con él",
-     "necesita GPU",
-     "dominio especializado"
-    ]
-   },
-   "similares": {
-    "grupo": "g-fine-tuning-de-llm",
-    "titulo": "Fine-tuning de LLM",
-    "posicion": 4,
-    "total": 4,
-    "papel": "alternativa",
-    "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar.",
-    "ranking": [
-     {
-      "id": "unsloth",
-      "posicion": 1,
-      "puntuacion": 81.8,
-      "papel": "recomendado",
-      "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU."
-     },
-     {
-      "id": "axolotl",
-      "posicion": 2,
-      "puntuacion": 64.9,
-      "papel": "alternativa",
-      "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU."
-     },
-     {
-      "id": "llama-factory",
-      "posicion": 3,
-      "puntuacion": 60.5,
-      "papel": "alternativa",
-      "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar."
-     },
-     {
-      "id": "torchtune",
-      "posicion": 4,
-      "puntuacion": 52.4,
-      "papel": "alternativa",
-      "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar."
-     }
-    ]
    }
   },
   "gemma": {
@@ -183314,182 +183043,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   }
-  },
-  "thc-hydra": {
-   "name": "THC Hydra",
-   "cat": 16,
-   "sub": "pruebas",
-   "desc": "Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.",
-   "how": "Binario/Docker; diccionarios externos (SecLists).",
-   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-   "cases": [
-    "probar passwords de un lab SSH",
-    "validar lockout de un portal de prueba"
-   ],
-   "stack": "C, Dockerfile, Makefile",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: probar passwords de un lab SSH; validar lockout de un portal de prueba",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
-   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Uso exclusivo sobre sistemas propios o con autorización escrita y dentro del alcance acordado. Acceder sin permiso a sistemas ajenos es delito en la mayoría de países (en México, Código Penal Federal, arts. 211 bis 1 a 211 bis 7); revisa la ley local antes de cada encargo.",
-   "combines_with": [
-    "seclists",
-    "nmap"
-   ],
-   "alternatives": [],
-   "repo": "https://github.com/vanhauser-thc/thc-hydra",
-   "homepage": null,
-   "license": "AGPL-3.0",
-   "lang": "C",
-   "updated": "2026-11-16",
-   "doc": "human/fichas/thc-hydra.md",
-   "access": {
-    "api": "not_required",
-    "local_model": "not_applicable",
-    "claude_code": "not_documented",
-    "codex": "not_documented",
-    "antigravity": "not_documented",
-    "cost": "no_model_fee",
-    "hardware": "ordinary",
-    "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
-    "api_note": "La función básica es software o material que no necesita llamar a un modelo de IA.",
-    "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-    "local_note": "La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.",
-    "cost_note": "No exige consumo de un modelo en esa ruta. Revisar licencia, alojamiento, cuentas y servicios externos.",
-    "hardware_note": "Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.",
-    "checked_at": "2026-11-16",
-    "review": "documented",
-    "sources": [
-     "https://github.com/vanhauser-thc/thc-hydra/blob/master/README"
-    ],
-    "mode": "software",
-    "source_blob_sha": "1fc930f198ce42712a9d47f84829ff8db525770b"
-   },
-   "getting_started": {
-    "kind": "source",
-    "audience": "setup",
-    "prerequisites": [
-     "Un entorno de instalación o servidor y las dependencias indicadas por el README.",
-     "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
-    ],
-    "steps": [
-     "Elige la instalación documentada: aplicación, paquete, contenedor o despliegue desde código.",
-     "Prepara sus dependencias y configura el acceso y los servicios descritos en la ficha.",
-     "Arranca un ejemplo pequeño y verifica el resultado antes de importar datos, conectar servicios reales o programar tareas."
-    ],
-    "command": "docker pull vanhauser/hydra",
-    "command_status": "documented",
-    "entry_url": "",
-    "source": "https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-    "checked_at": "2026-11-16",
-    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
-   },
-   "first_step": "Elige la instalación documentada: aplicación, paquete, contenedor o despliegue desde código.",
-   "sources": {
-    "readme_blob_sha": "1fc930f198ce42712a9d47f84829ff8db525770b",
-    "root_tree_sha": "707c822e88938c526279fcabc10a8a265bbc53c4",
-    "readme_url": "https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-    "github_checked": "2026-11-16",
-    "collection": "altas-ciber-segundo-2"
-   },
-   "why": "Usos propuestos: probar passwords de un lab SSH; validar lockout de un portal de prueba.",
-   "models": "No usa LLM ni API de IA",
-   "source_archived": false,
-   "practical_examples": [
-    {
-     "scenario": "probar passwords de un lab SSH",
-     "status": "illustrative"
-    },
-    {
-     "scenario": "validar lockout de un portal de prueba",
-     "status": "illustrative"
-    }
-   ],
-   "first_try": {
-    "action": "`docker pull vanhauser/hydra` o compila y lanza un ataque de diccionario contra un servicio de lab.",
-    "success": "Éxitos/fracasos según el diccionario.",
-    "execution": "proposed_not_executed"
-   },
-   "editorial_review": {
-    "status": "source_reviewed",
-    "checked_at": "2026-11-16",
-    "source": "https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-    "source_blob_sha": "1fc930f198ce42712a9d47f84829ff8db525770b",
-    "previous_category": [
-     16,
-     "pruebas"
-    ],
-    "category_verdict": "confirmed",
-    "note": "La función básica es software o material que no necesita llamar a un modelo de IA.",
-    "checks": [
-     "identity",
-     "category",
-     "examples",
-     "installation_source",
-     "api_costs",
-     "claude_code",
-     "codex",
-     "antigravity",
-     "local_model"
-    ],
-    "installation_tested": false
-   },
-   "nivel": "ligero",
-   "que_es": "Login cracker multi-protocolo (AGPL).",
-   "que_hace": "Prueba credenciales en masa sobre protocolos soportados.",
-   "como_lo_hace": "Docker / make.",
-   "combina_con": [
-    {
-     "id": "seclists",
-     "motivo": "Diccionarios SecLists.",
-     "orden_instalacion": "SecLists → Hydra."
-    },
-    {
-     "id": "nmap",
-     "motivo": "Nmap encuentra el servicio.",
-     "orden_instalacion": "Nmap → Hydra."
-    }
-   ],
-   "descripcion_fuentes": [
-    "https://github.com/vanhauser-thc/thc-hydra#readme"
-   ],
-   "descripcion_revision": {
-    "batch": "altas-ciber-segundo-2",
-    "checked_at": "2026-11-16",
-    "status": "source_reviewed",
-    "installation_tested": false
-   },
-   "descripcion_github": {
-    "name_with_owner": "vanhauser-thc/thc-hydra",
-    "archived": false,
-    "pushed_at": "2026-11-15",
-    "license": "AGPL-3.0",
-    "primary_language": "C",
-    "checked_at": "2026-11-16",
-    "latest_release": "v9.7 (2026-05-03)"
-   },
-   "calidad": {
-    "puntuacion": 53.3,
-    "ejes": {
-     "adopcion": 10.8,
-     "mantenimiento": 11.2,
-     "madurez": 7.0,
-     "licencia": 12.0,
-     "respaldo": 5.0,
-     "seguridad": 2.3,
-     "encaje": 5.0
-    },
-    "licencia": "osi_copyleft",
-    "notas": [],
-    "fecha": "2026-11-16"
-   },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "preparación sencilla"
-    ],
-    "origen": "auto",
-    "auto": 1
    }
   },
   "fail2ban": {

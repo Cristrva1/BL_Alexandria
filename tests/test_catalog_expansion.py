@@ -6,6 +6,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SPECS = sorted((ROOT / "curation/expansion-2026-11-16").glob("p*.json"))
 
 
+def _retired_ids():
+    """Retiros aprobados con entrada en el registro (p. ej. torchtune, 2026-12-05)."""
+    return {r["id"] for r in json.loads((ROOT / "data/retired.json").read_text(encoding="utf8"))["repos"]}
+
+
 def _load():
     compact = json.loads((ROOT / "INDICE_IA.json").read_text(encoding="utf8"))
     detail = json.loads((ROOT / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
@@ -15,6 +20,7 @@ def _load():
 def test_every_batch_entry_is_catalogued_with_four_sections_and_sources():
     repos, detail = _load()
     retired = {r["github_id"] for r in json.loads((ROOT / "data/retired.json").read_text(encoding="utf8"))["repos"]}
+    retired_ids = _retired_ids()
     seen = set()
     for spec_file in SPECS:
         spec = json.loads(spec_file.read_text(encoding="utf8"))
@@ -22,6 +28,9 @@ def test_every_batch_entry_is_catalogued_with_four_sections_and_sources():
             rid = s["id"]
             assert rid not in seen, rid
             seen.add(rid)
+            if rid in retired_ids:
+                assert rid not in repos and rid not in detail, rid
+                continue
             repo, d = repos[rid], detail[rid]
             assert repo["gh"].lower() == s["gh"].lower() and repo["github_id"] not in retired, rid
             assert (repo["cat"], repo["sub"]) == (s["cat"], s["sub"]), rid
@@ -37,8 +46,10 @@ def test_every_batch_entry_is_catalogued_with_four_sections_and_sources():
 
 def test_alternative_groups_are_symmetric_and_not_combined():
     repos, detail = _load()
+    retired_ids = _retired_ids()
     for spec_file in SPECS:
         for group in json.loads(spec_file.read_text(encoding="utf8")).get("alt_groups", []):
+            group = [i for i in group if i not in retired_ids]
             for left in group:
                 for right in group:
                     if left != right:

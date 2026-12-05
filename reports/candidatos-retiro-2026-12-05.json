@@ -1,0 +1,579 @@
+{
+  "fecha": "2026-12-05",
+  "umbral": 45.0,
+  "nota": "Propuesta para revisión. El informe no retira nada; los retiros los decide el propietario y se registran en data/retired.json.",
+  "criterios": [
+    "puntuación < umbral",
+    "sin commits en 365 días (propios en derivados) o archivado",
+    "sin caso de uso único: en un grupo, no recomendado y sin marca caso_unico"
+  ],
+  "evaluados": 974,
+  "sin_datos": [],
+  "candidatos": [],
+  "cerca": [
+    {
+      "id": "antigravity-cli",
+      "nombre": "Antigravity CLI",
+      "gh": "google-antigravity/antigravity-cli",
+      "cat": 20,
+      "sub": "terminal",
+      "puntuacion": 23.6,
+      "ejes": {
+        "adopcion": 2.0,
+        "mantenimiento": 6.4,
+        "madurez": 3.7,
+        "licencia": 1.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 0.0
+      },
+      "licencia": "propietaria",
+      "commits_365d": 109,
+      "commits_90d": 66,
+      "ultimo_push": "2026-11-14",
+      "archivado": false,
+      "estrellas": 2857,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-agentes-de-programacion-en-terminal",
+        "titulo": "Agentes de programación en terminal",
+        "posicion": 9,
+        "total": 9,
+        "papel": "alternativa",
+        "cuando": "Si usas Antigravity de Google y quieres su agente desde la terminal.",
+        "cuando_origen": "curado",
+        "recomendado": "opencode",
+        "puntuacion_recomendado": 82.4
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "data-analyst-roadmap",
+      "nombre": "data-analyst-roadmap",
+      "gh": "mtahiraslan/data-analyst-roadmap",
+      "cat": 10,
+      "sub": "recursos",
+      "puntuacion": 36.6,
+      "ejes": {
+        "adopcion": 2.3,
+        "mantenimiento": 4.3,
+        "madurez": 5.5,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 2.5,
+        "encaje": 2.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2025-10-14",
+      "archivado": false,
+      "estrellas": 1136,
+      "fork_de": null,
+      "grupo": null,
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": true,
+        "sin_caso_unico": false
+      },
+      "caso_unico_motivo": "sin grupo de similares"
+    },
+    {
+      "id": "caido",
+      "nombre": "Caido",
+      "gh": "caido/caido",
+      "cat": 16,
+      "sub": "pruebas",
+      "puntuacion": 38.9,
+      "ejes": {
+        "adopcion": 5.2,
+        "mantenimiento": 7.2,
+        "madurez": 10.0,
+        "licencia": 1.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 5.0
+      },
+      "licencia": "propietaria",
+      "commits_365d": 14,
+      "commits_90d": 2,
+      "ultimo_push": "2026-11-13",
+      "archivado": false,
+      "estrellas": 2738,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-proxies-de-pruebas-de-aplicaciones-web",
+        "titulo": "Proxies de pruebas de aplicaciones web",
+        "posicion": 2,
+        "total": 2,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic); Individual/Team/Enterprise de pago. No es open source.",
+        "cuando_origen": "plantilla",
+        "recomendado": "zaproxy",
+        "puntuacion_recomendado": 73.7
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "stop-slop",
+      "nombre": "Stop Slop",
+      "gh": "hardikpandya/stop-slop",
+      "cat": 27,
+      "sub": "escritura",
+      "puntuacion": 40.0,
+      "ejes": {
+        "adopcion": 9.4,
+        "mantenimiento": 5.4,
+        "madurez": 2.6,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 2.5,
+        "encaje": 0.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 12,
+      "commits_90d": 0,
+      "ultimo_push": "2026-03-17",
+      "archivado": false,
+      "estrellas": 18992,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-skills-para-quitar-el-tono-de-ia-a-los-textos",
+        "titulo": "Skills para quitar el tono de IA a los textos",
+        "posicion": 2,
+        "total": 2,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: skill con reglas para eliminar las señales de escritura IA: frases prohibidas, estructuras cliché y una rúbrica de calidad.",
+        "cuando_origen": "plantilla",
+        "recomendado": "humanizer",
+        "puntuacion_recomendado": 70.3
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "rnnoise",
+      "nombre": "rnnoise",
+      "gh": "xiph/rnnoise",
+      "cat": 29,
+      "sub": "audio",
+      "puntuacion": 41.0,
+      "ejes": {
+        "adopcion": 4.7,
+        "mantenimiento": 3.4,
+        "madurez": 5.0,
+        "licencia": 15.0,
+        "respaldo": 8.0,
+        "seguridad": 0.8,
+        "encaje": 4.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2025-02-22",
+      "archivado": false,
+      "estrellas": 5966,
+      "fork_de": null,
+      "grupo": null,
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": true,
+        "sin_caso_unico": false
+      },
+      "caso_unico_motivo": "sin grupo de similares"
+    },
+    {
+      "id": "hunyuanvideo-1-5",
+      "nombre": "HunyuanVideo 1.5",
+      "gh": "Tencent-Hunyuan/HunyuanVideo-1.5",
+      "cat": 12,
+      "sub": "generativo",
+      "puntuacion": 41.6,
+      "ejes": {
+        "adopcion": 7.6,
+        "mantenimiento": 7.7,
+        "madurez": 5.8,
+        "licencia": 5.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 5.0
+      },
+      "licencia": "source_available",
+      "commits_365d": 120,
+      "commits_90d": 0,
+      "ultimo_push": "2026-04-10",
+      "archivado": false,
+      "estrellas": 4607,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-modelos-abiertos-de-video-generativo",
+        "titulo": "Modelos abiertos de video generativo",
+        "posicion": 3,
+        "total": 3,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más.",
+        "cuando_origen": "plantilla",
+        "recomendado": "wan2-2",
+        "puntuacion_recomendado": 67.3
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "calibre-web",
+      "nombre": "Calibre-Web",
+      "gh": "janeczku/calibre-web",
+      "cat": 15,
+      "sub": "lectura",
+      "puntuacion": 42.0,
+      "ejes": {
+        "adopcion": 6.3,
+        "mantenimiento": 6.7,
+        "madurez": 5.0,
+        "licencia": 12.0,
+        "respaldo": 5.0,
+        "seguridad": 2.0,
+        "encaje": 5.0
+      },
+      "licencia": "osi_copyleft",
+      "commits_365d": 272,
+      "commits_90d": 13,
+      "ultimo_push": "2026-11-15",
+      "archivado": false,
+      "estrellas": 18570,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-bibliotecas-de-libros-y-comics",
+        "titulo": "Bibliotecas de libros y cómics",
+        "posicion": 2,
+        "total": 2,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: aplicación web para explorar, leer y descargar libros electrónicos de una base de datos de Calibre, con usuarios, OPDS y lector en el navegador.",
+        "cuando_origen": "plantilla",
+        "recomendado": "kavita",
+        "puntuacion_recomendado": 57.3
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "wham",
+      "nombre": "WHAM",
+      "gh": "yohanshin/WHAM",
+      "cat": 28,
+      "sub": "vision",
+      "puntuacion": 42.0,
+      "ejes": {
+        "adopcion": 0.7,
+        "mantenimiento": 3.4,
+        "madurez": 5.4,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 2.5,
+        "encaje": 10.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2024-04-18",
+      "archivado": false,
+      "estrellas": 1178,
+      "fork_de": null,
+      "grupo": null,
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": true,
+        "sin_caso_unico": false
+      },
+      "caso_unico_motivo": "sin grupo de similares"
+    },
+    {
+      "id": "rubberband",
+      "nombre": "rubberband",
+      "gh": "breakfastquay/rubberband",
+      "cat": 29,
+      "sub": "audio",
+      "puntuacion": 42.4,
+      "ejes": {
+        "adopcion": 1.1,
+        "mantenimiento": 6.8,
+        "madurez": 10.0,
+        "licencia": 12.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 2.0
+      },
+      "licencia": "osi_copyleft",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2025-03-03",
+      "archivado": false,
+      "estrellas": 814,
+      "fork_de": null,
+      "grupo": null,
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": true,
+        "sin_caso_unico": false
+      },
+      "caso_unico_motivo": "sin grupo de similares"
+    },
+    {
+      "id": "opencode-manager",
+      "nombre": "opencode-manager",
+      "gh": "chriswritescode-dev/opencode-manager",
+      "cat": 20,
+      "sub": "sesiones",
+      "puntuacion": 44.2,
+      "ejes": {
+        "adopcion": 3.4,
+        "mantenimiento": 8.0,
+        "madurez": 7.3,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 2.5,
+        "encaje": 3.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 1375,
+      "commits_90d": 594,
+      "ultimo_push": "2026-11-16",
+      "archivado": false,
+      "estrellas": 1088,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-gestores-de-sesiones-de-agentes-de-codigo",
+        "titulo": "Gestores de sesiones de agentes de código",
+        "posicion": 2,
+        "total": 2,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: interfaz autoalojada para gestionar sesiones de OpenCode, repositorios, terminal y tareas desde web o móvil.",
+        "cuando_origen": "plantilla",
+        "recomendado": "t3code",
+        "puntuacion_recomendado": 72.4
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "llm-scraper",
+      "nombre": "llm-scraper",
+      "gh": "mishushakov/llm-scraper",
+      "cat": 4,
+      "sub": "llm",
+      "puntuacion": 44.3,
+      "ejes": {
+        "adopcion": 4.6,
+        "mantenimiento": 7.3,
+        "madurez": 4.9,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 2.5,
+        "encaje": 5.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 5,
+      "commits_90d": 0,
+      "ultimo_push": "2026-10-26",
+      "archivado": false,
+      "estrellas": 6956,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-scraping-guiado-por-llm",
+        "titulo": "Scraping guiado por LLM",
+        "posicion": 3,
+        "total": 3,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: librería TypeScript que convierte cualquier página web en datos estructurados definiendo un esquema Zod que el LLM rellena a partir del contenido extraído.",
+        "cuando_origen": "plantilla",
+        "recomendado": "scrapegraph-ai",
+        "puntuacion_recomendado": 70.2
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "suitecrm",
+      "nombre": "SuiteCRM",
+      "gh": "SuiteCRM/SuiteCRM",
+      "cat": 18,
+      "sub": "crm",
+      "puntuacion": 44.8,
+      "ejes": {
+        "adopcion": 6.2,
+        "mantenimiento": 4.1,
+        "madurez": 10.0,
+        "licencia": 12.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 2.0
+      },
+      "licencia": "osi_copyleft",
+      "commits_365d": 199,
+      "commits_90d": 47,
+      "ultimo_push": "2026-11-04",
+      "archivado": false,
+      "estrellas": 5865,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-crm-y-erp-auto-hospedados",
+        "titulo": "CRM y ERP auto-hospedados",
+        "posicion": 5,
+        "total": 5,
+        "papel": "alternativa",
+        "cuando": "Si vienes de SugarCRM o necesitas un CRM clásico con muchos módulos.",
+        "cuando_origen": "curado",
+        "recomendado": "twenty-main",
+        "puntuacion_recomendado": 74.9
+      },
+      "condiciones": {
+        "puntuacion_baja": true,
+        "sin_actividad": false,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "kokoro",
+      "nombre": "Kokoro",
+      "gh": "hexgrad/kokoro",
+      "cat": 29,
+      "sub": "tts",
+      "puntuacion": 48.5,
+      "ejes": {
+        "adopcion": 9.9,
+        "mantenimiento": 6.2,
+        "madurez": 4.0,
+        "licencia": 15.0,
+        "respaldo": 5.0,
+        "seguridad": 1.4,
+        "encaje": 7.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2025-08-06",
+      "archivado": false,
+      "estrellas": 10162,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-tts-ligero-y-rapido",
+        "titulo": "TTS ligero y rápido",
+        "posicion": 3,
+        "total": 3,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: modelo y biblioteca de texto a voz para generar narración localmente con distintas voces e idiomas compatibles.",
+        "cuando_origen": "plantilla",
+        "recomendado": "edge-tts",
+        "puntuacion_recomendado": 60.0
+      },
+      "condiciones": {
+        "puntuacion_baja": false,
+        "sin_actividad": true,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "audiocraft",
+      "nombre": "AudioCraft",
+      "gh": "facebookresearch/audiocraft",
+      "cat": 29,
+      "sub": "musica",
+      "puntuacion": 51.5,
+      "ejes": {
+        "adopcion": 9.9,
+        "mantenimiento": 5.1,
+        "madurez": 7.0,
+        "licencia": 15.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 4.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2026-03-03",
+      "archivado": false,
+      "estrellas": 23890,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-generacion-de-musica",
+        "titulo": "Generación de música",
+        "posicion": 3,
+        "total": 3,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec.",
+        "cuando_origen": "plantilla",
+        "recomendado": "ace-step-1.5",
+        "puntuacion_recomendado": 69.5
+      },
+      "condiciones": {
+        "puntuacion_baja": false,
+        "sin_actividad": true,
+        "sin_caso_unico": true
+      }
+    },
+    {
+      "id": "storm",
+      "nombre": "STORM",
+      "gh": "stanford-oval/storm",
+      "cat": 21,
+      "sub": "research",
+      "puntuacion": 60.0,
+      "ejes": {
+        "adopcion": 15.6,
+        "mantenimiento": 6.4,
+        "madurez": 9.5,
+        "licencia": 15.0,
+        "respaldo": 8.0,
+        "seguridad": 2.5,
+        "encaje": 3.0
+      },
+      "licencia": "osi_permisiva",
+      "commits_365d": 0,
+      "commits_90d": 0,
+      "ultimo_push": "2025-09-30",
+      "archivado": false,
+      "estrellas": 31898,
+      "fork_de": null,
+      "grupo": {
+        "id": "g-agentes-de-investigacion-autonoma",
+        "titulo": "Agentes de investigación autónoma",
+        "posicion": 2,
+        "total": 3,
+        "papel": "alternativa",
+        "cuando": "Si buscas esto: sistema de Stanford que investiga un tema en la web y escribe un informe largo con citas, al estilo Wikipedia.",
+        "cuando_origen": "plantilla",
+        "recomendado": "gpt-researcher",
+        "puntuacion_recomendado": 60.9
+      },
+      "condiciones": {
+        "puntuacion_baja": false,
+        "sin_actividad": true,
+        "sin_caso_unico": true
+      }
+    }
+  ]
+}

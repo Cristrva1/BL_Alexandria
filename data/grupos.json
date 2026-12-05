@@ -1616,7 +1616,6 @@
    "miembros": [
     "axolotl",
     "llama-factory",
-    "torchtune",
     "unsloth"
    ],
    "ranking": [
@@ -1646,22 +1645,12 @@
      "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar.",
      "cuando_origen": "curado",
      "caso_unico": false
-    },
-    {
-     "id": "torchtune",
-     "posicion": 4,
-     "puntuacion": 52.4,
-     "papel": "alternativa",
-     "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar.",
-     "cuando_origen": "curado",
-     "caso_unico": false
     }
    ],
    "recomendado": "unsloth",
    "alternativas": [
     "axolotl",
-    "llama-factory",
-    "torchtune"
+    "llama-factory"
    ]
   },
   {

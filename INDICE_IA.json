@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 976 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -750,7 +750,7 @@
      "title": "Inteligencia de amenazas"
     }
    ],
-   "count": 146,
+   "count": 145,
    "question": "¿Necesitas inspeccionar software o comprobar su seguridad?"
   },
   {
@@ -939,7 +939,7 @@
      "title": "Modelos abiertos y fundacionales"
     }
    ],
-   "count": 25
+   "count": 24
   },
   {
    "num": 25,
@@ -10649,8 +10649,7 @@
    "one": "App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcionales.",
    "alt": [
     "llama-factory",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "doc": "human/fichas/unsloth.md",
    "github_id": 725205304,
@@ -10764,8 +10763,7 @@
    "one": "Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código.",
    "alt": [
     "unsloth",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "doc": "human/fichas/llama-factory.md",
    "github_id": 646410686,
@@ -15362,8 +15360,8 @@
     "audio",
     "python"
    ],
-   "stars": 65074,
-   "gh": "RVC-Boss/GPT-SoVITS",
+   "stars": 64418,
+   "gh": "bilibili/GPT-SoVITS",
    "lib": false,
    "pick": false,
    "one": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
@@ -20038,8 +20036,8 @@
     "text2music",
     "python"
    ],
-   "stars": 14766,
-   "gh": "ace-step/ACE-Step-1.5",
+   "stars": 15532,
+   "gh": "ACE-Music/ACE-Step-1.5",
    "github_id": 1050131556,
    "lib": false,
    "pick": false,
@@ -32297,7 +32295,6 @@
    "pick": false,
    "one": "Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimodal y entrenamiento distribuido.",
    "alt": [
-    "torchtune",
     "llama-factory",
     "unsloth"
    ],
@@ -32830,50 +32827,6 @@
    ],
    "puntuacion": 64,
    "complejidad": 3
-  },
-  {
-   "id": "torchtune",
-   "name": "torchtune",
-   "cat": 24,
-   "sub": "entrenamiento",
-   "role": "library",
-   "exec": "local",
-   "setup": "heavy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "training",
-    "python",
-    "pytorch",
-    "llm"
-   ],
-   "stars": 5817,
-   "gh": "meta-pytorch/torchtune",
-   "lib": false,
-   "pick": false,
-   "one": "Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.",
-   "alt": [
-    "axolotl",
-    "llama-factory",
-    "unsloth"
-   ],
-   "doc": "human/fichas/torchtune.md",
-   "github_id": 707869465,
-   "lang": "Python",
-   "license": "BSD-3-Clause",
-   "added_at": "2026-11-16",
-   "github_checked": "2026-11-16",
-   "goals": [
-    "programar"
-   ],
-   "source_archived": false,
-   "routes": [
-    "no_api",
-    "local_model"
-   ],
-   "puntuacion": 52,
-   "complejidad": 3,
-   "grupo": "g-fine-tuning-de-llm"
   },
   {
    "id": "gemma",
@@ -36915,42 +36868,6 @@
    ],
    "puntuacion": 64,
    "complejidad": 2
-  },
-  {
-   "id": "thc-hydra",
-   "name": "THC Hydra",
-   "cat": 16,
-   "sub": "pruebas",
-   "role": "app",
-   "exec": "local",
-   "setup": "easy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "security"
-   ],
-   "stars": 12516,
-   "gh": "vanhauser-thc/thc-hydra",
-   "lib": false,
-   "pick": false,
-   "one": "Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.",
-   "alt": [],
-   "doc": "human/fichas/thc-hydra.md",
-   "github_id": 19112091,
-   "lang": "C",
-   "license": "AGPL-3.0",
-   "added_at": "2026-11-16",
-   "github_checked": "2026-11-16",
-   "goals": [
-    "seguridad"
-   ],
-   "source_archived": false,
-   "nivel": "ligero",
-   "routes": [
-    "no_api"
-   ],
-   "puntuacion": 53,
-   "complejidad": 1
   },
   {
    "id": "fail2ban",

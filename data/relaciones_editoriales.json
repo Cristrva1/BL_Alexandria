@@ -11,7 +11,7 @@
      "kind": "compatibilidad condicionada",
      "note": "Genere un WAV con modelo autorizado e impórtelo para editar y mezclar en Audacity. Compruebe clipping, muestreo y coherencia de la letra.",
      "sources": [
-      "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+      "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
       "https://github.com/audacity/audacity/blob/master/README.md"
      ]
     }
