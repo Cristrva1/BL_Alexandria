@@ -40,11 +40,11 @@ Se instala con `uv tool install notebooklm-mcp-cli` y se autentica con `nlm logi
 | [Codex CLI](codex.md) | Cliente soportado (`nlm setup add codex`). | Igual que arriba. |
 | [Gemini CLI](gemini-cli.md) | Cliente MCP soportado por el asistente de configuración. | Igual que arriba. |
 
-**Notas:** Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración).
+**Notas:** Activa el almacenamiento protegido en equipos personales. Se retiraron las combinaciones con notebooklm-py (solapamiento) y awesome-mcp-servers (es una lista, no una integración). Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).
 
 Estado en GitHub: activo · último push 2026-11-14 · última versión publicada v0.16.5 (2026-11-14) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-05); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md) · [2](https://developers.google.com/notebook/docs) · [3](https://developers.google.com/notebook/docs/mcp) · [4](https://developers.google.com/notebook/docs/rate-limits)</sub>
 
 ## Acceso, coste y equipo
 
@@ -60,7 +60,7 @@ Estado en GitHub: activo · último push 2026-11-14 · última versión publicad
 | Coste | El coste depende del proveedor o la ruta. No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas |
 | Equipo | Preparación según la ruta elegida. Python; cuenta Google; cliente MCP; sesión del navegador |
 
-Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM
+Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.
 
 ## Cómo empezar
 
@@ -108,9 +108,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| Tu objetivo encaja con estos ejemplos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM | Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook. |
 
-**Limitaciones:** Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM
+**Limitaciones:** Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.
 
 ## Stack y modelos
 
@@ -124,11 +124,13 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-05. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md)
+- [Fuente 2](https://developers.google.com/notebook/docs)
+- [Fuente 3](https://developers.google.com/notebook/docs/mcp)
 
 ---
 

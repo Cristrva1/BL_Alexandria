@@ -3,6 +3,37 @@
 > Abre este archivo SOLO si tienes finalistas en esta categoría.
 > Cada entrada: desc, stack, instalación, choose/avoid, combina/compite.
 
+## `auto-ontology`
+role=platform · exec=hybrid · setup=heavy · mcp=True · prov=— · tags=ontología,text-to-sql,capa semántica,mcp,postgres
+
+**Qué es:** Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.
+**Stack:** Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml
+**Acceso y costes:**
+- API de IA: Depende de la ruta elegida. Necesita cuatro modelos (razonamiento, rápido, embeddings y reordenación). Por defecto usa la clave de build.nvidia.com; también acepta NIM autoalojado o cualquier endpoint compatible con OpenAI que admita salida estructurada.
+- Claude Code: Herramienta MCP para el agente
+- Codex: Herramienta MCP para el agente
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. Puedes apuntar cada rol a modelos propios con <ROLE>_ENDPOINT, <ROLE>_API_KEY y <ROLE>_MODEL. Usa el mismo modelo de embeddings para la ingesta y las consultas.
+- Coste: El coste depende del proveedor o la ruta. El código es Apache-2.0. build.nvidia.com anuncia inferencia gratuita con sus modelos, sujeta a límites de uso; revisa sus condiciones. Los endpoints propios consumen tu hardware o tu proveedor.
+- Equipo: Preparación según la ruta elegida. Docker con Compose v2, uv y una base de datos de prueba. Con modelos remotos funciona sin GPU local.
+**Repo:** https://github.com/NVIDIA/auto-ontology
+
+**Instalación** [+]:
+
+```
+docker compose up -d --build
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL; Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla
+**Evita si:** Solo necesitas un panel de gráficos o no puedes mantener una pila Docker con varios servicios y puertos expuestos.
+**Primera prueba propuesta:** Con la base de ejemplo Wide World Importers cargada, pregunta en Chat por los ingresos de USB food flash drive - sushi roll en Pennsylvania en junio de 2015
+**Qué comprobar:** La respuesta indica 588,80 dólares a partir de 3 líneas de factura y muestra la consulta SQL que la produjo
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `claude-code`, `codex`, `mcp-inspector`, `vllm`, `litellm`
+**Alternativas (elige una):** `wrenai`
+
 ## `awesome-bigdata`
 role=directory · exec=cloud · setup=easy · mcp=False · prov=— · tags=data
 
@@ -1023,3 +1054,4 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes revisar definición, SQL y resultado sobre la muestra
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `duckdb`, `langchain`, `superset`
+**Alternativas (elige una):** `auto-ontology`

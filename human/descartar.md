@@ -146,12 +146,14 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [MapLibre GL JS](fichas/maplibre.md) | [Leaflet](fichas/leaflet.md) |
 | [Matomo](fichas/matomo.md) | [Umami](fichas/umami.md), [Plausible Analytics](fichas/plausible.md) |
 | [metabase](fichas/metabase.md) | [Apache Superset](fichas/superset.md), [Redash](fichas/redash.md) |
+| [NVIDIA Auto Ontology](fichas/auto-ontology.md) | [WrenAI](fichas/wrenai.md) |
 | [osiris](fichas/osiris.md) | [gods-eye-view](fichas/gods-eye-view.md) |
 | [Plausible Analytics](fichas/plausible.md) | [Umami](fichas/umami.md), [Matomo](fichas/matomo.md) |
 | [Recharts](fichas/recharts.md) | [Chart.js](fichas/chart-js.md), [echarts](fichas/echarts.md) |
 | [Redash](fichas/redash.md) | [metabase](fichas/metabase.md), [Apache Superset](fichas/superset.md) |
 | [Sherlock](fichas/sherlock.md) | [Maigret](fichas/maigret.md) |
 | [Umami](fichas/umami.md) | [Plausible Analytics](fichas/plausible.md), [Matomo](fichas/matomo.md) |
+| [WrenAI](fichas/wrenai.md) | [NVIDIA Auto Ontology](fichas/auto-ontology.md) |
 | [ComfyUI](fichas/comfyui.md) | [WanGP](fichas/wan2gp.md) |
 | [InvokeAI](fichas/invokeai.md) | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) |
 | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) | [InvokeAI](fichas/invokeai.md) |

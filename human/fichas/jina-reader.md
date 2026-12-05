@@ -47,7 +47,7 @@ Grupo **Crawlers que entregan contenido listo para LLM**: Jina Reader ocupa la p
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [crawl4ai](crawl4ai.md) ⭐ recomendado | 72 | Si buscas esto: librería open-source de crawling y extracción web a gran escala con foco en fiabilidad, velocidad y costo, pensada explícitamente para generar datos listos para IA. |
-| 2 | [firecrawl](firecrawl.md) | 71 | Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript. |
+| 2 | [firecrawl](firecrawl.md) | 71 | Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl. |
 | 3 | **Jina Reader** (esta ficha) | 52 | Si buscas esto: servicio que convierte cualquier URL en Markdown listo para LLM con solo anteponer r.jina.ai. |
 
 ## Acceso, coste y equipo

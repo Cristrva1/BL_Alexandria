@@ -256,11 +256,13 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Usa una skill para procedimientos repetidos y un conector o MCP para datos vivos; añade solo lo que necesites.
 - Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.
 - Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.
+- Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.
 
 ### Límites
 
 - Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.
 - La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.
+- Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.
 
 ### Comando: Consultar opciones del cliente
 
@@ -282,6 +284,7 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [Autenticación y sesiones](https://learn.chatgpt.com/docs/auth) · 2026-11-15
 - [De una referencia visual a un SVG o una escena 3D](https://learn.chatgpt.com/guides/svg-3d-design) · 2026-12-03
 - [Disponibilidad de plugins por aplicación](https://learn.chatgpt.com/docs/plugins) · 2026-12-03
+- [Entornos de Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) · 2026-12-05
 
 <a id="claude-code"></a>
 
@@ -4638,3 +4641,121 @@ Guarda estas reglas como permanentes y confírmame cómo las vas a aplicar.
 **Resultado esperado:** Un agente que trabaja solo en lo rutinario y se detiene a preguntar antes de cada acción con consecuencias.
 
 Idea de partida: [Permisos de Claude Code: reglas allow, ask y deny](https://code.claude.com/docs/en/permissions). Texto reescrito por Alexandría.
+
+### Auditar qué consume un agente que trabaja solo
+
+Cuando un bot o agente programado gasta su cupo antes de tiempo y no sabes qué rutina lo provoca.
+
+```text
+Quiero saber qué está gastando el cupo de [agente o bots]. No cambies nada todavía.
+1. Haz una tabla con cada rutina: dueño, nombre, horario o disparador, ejecuciones por semana y última ejecución.
+2. Estima cuánto contexto carga cada una: largo del hilo y memoria o perfil que lee en cada paso.
+3. Señala tareas de navegador que una app conectada haría con menos pasos y chats donde responde más de un bot.
+4. Ordena las cinco que más consumen según activaciones, contexto, pasos y ramificaciones, con una línea de explicación para cada una.
+5. Propón para cada rutina el horario más lento que siga cumpliendo su trabajo. Nada más frecuente que cada hora sin mi permiso; une las que leen la misma fuente y marca «pasar a disparador» las que solo esperan un evento.
+Si ya usé más del [porcentaje] % del cupo, añade un modo de bajo uso hasta [fecha de reinicio] con la lista de lo que pausarías.
+Muestra una tabla de antes y después y espera mi aprobación.
+```
+
+**Resultado esperado:** Una tabla de rutinas con su consumo estimado, las cinco más costosas explicadas y una propuesta que no se aplica hasta que la apruebas.
+
+Idea de partida: [Publicación en X sobre reducir el consumo de un bot](https://x.com/vartekxx/status/2119888915557671408). Texto reescrito por Alexandría.
+
+### Pedir un glosario del oficio antes de encargar un proyecto
+
+Cuando sabes qué quieres hacer pero no cómo lo llamaría alguien del oficio, y tus pedidos al agente quedan vagos.
+
+```text
+Voy a construir [descripción]. Revisa [archivos o notas] y, antes de escribir nada, ayúdame a hablar como alguien del oficio.
+- En una frase, dime cómo se llama este tipo de proyecto y qué disciplina lo estudia.
+- Arma un glosario corto con los términos que necesito para pedirte cambios precisos. Para cada uno: qué significa con mis palabras, dónde aparece en mi proyecto y una documentación oficial o libro de referencia para leer más.
+- Señala dos o tres decisiones que tendré que tomar y que hoy no sabría nombrar.
+- Reescribe mi descripción con esos términos y marca en negrita lo que cambiaste.
+Si dudas de un término o de una fuente, dilo en lugar de inventarlo.
+```
+
+**Resultado esperado:** Un glosario conectado con tu proyecto, las decisiones que te faltaba nombrar y tu descripción reescrita con los cambios marcados.
+
+Idea de partida: [Skill reframe de pstack en el repositorio de plugins de Cursor](https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/pstack/skills/reframe/SKILL.md). Texto reescrito por Alexandría.
+
+### Subir el nivel de un encargo sin ampliar su alcance
+
+Antes de enviar un encargo a un agente, cuando sospechas que la respuesta se quedará en lo básico.
+
+```text
+Antes de ejecutar este encargo, revísalo conmigo: [encargo].
+1. Describe en dos columnas qué entregaría una versión mínima y qué entregaría una versión hecha con oficio, con el mismo alcance.
+2. Para la versión con oficio, indica de qué fuentes primarias partirías y qué comprobación final convencería a alguien que no confía en ti: una prueba, una medición o un dato oficial.
+3. Separa las dudas que puedes despejar probando algo pequeño de las que dependen de mi criterio.
+Después reescribe el encargo en su versión con oficio, sin añadir tareas. Las dudas que se pueden probar, resuélvelas tú; las de criterio, déjamelas marcadas.
+```
+
+**Resultado esperado:** Una comparación entre la versión mínima y la versión con oficio, y un encargo reescrito que te deja solo las decisiones de criterio.
+
+Idea de partida: [Skill sharpen de pstack en el repositorio de plugins de Cursor](https://github.com/cursor/plugins/blob/a19705b938adff9da71d626b13e8c7901370f8ef/pstack/skills/sharpen/SKILL.md). Texto reescrito por Alexandría.
+
+### Entender qué te exige una norma, con el artículo citado
+
+Cuando necesitas saber si una ley o un reglamento se aplica a tu actividad antes de consultar a un especialista.
+
+```text
+Necesito entender cómo se aplica [norma o tema] a [actividad concreta] en [país o estado] a fecha de [fecha].
+Usa solo el texto oficial vigente y publicaciones de la autoridad que la aplica. Cita el artículo exacto que respalda cada obligación, con enlace.
+Presenta una tabla con quién debe cumplir, qué debe hacer, en qué plazo y qué consecuencia prevé la norma. Marca como «interpretación» lo que el texto no diga de forma literal.
+Señala las excepciones y los datos de mi caso que podrían cambiar la respuesta, y dime qué preguntas debería llevar a un abogado o contador.
+Si no encuentras el texto oficial, dilo en lugar de suponer su contenido.
+```
+
+**Resultado esperado:** Una tabla de obligaciones con su artículo enlazado, las interpretaciones marcadas y una lista de dudas para un profesional.
+
+Idea de partida: [Carrusel con diez prompts de investigación profunda](https://www.instagram.com/p/DgQpB_0GFkP/). Texto reescrito por Alexandría.
+
+### Comparar estudios antes de creer una conclusión
+
+Cuando lees que «un estudio demuestra» algo y quieres saber qué dicen de verdad las investigaciones.
+
+```text
+Mi pregunta es: [pregunta]. Parte de estos estudios: [enlaces o DOI] y añade otros solo si están publicados y puedes enlazarlos.
+Compara en una tabla el método, el tamaño de la muestra, el hallazgo principal y la limitación de cada estudio.
+Explica en lenguaje sencillo dónde coinciden, dónde discrepan y qué podría explicar la diferencia.
+Separa lo que el estudio mide de lo que interpretan sus autores o la prensa.
+Termina con lo que se puede concluir hoy, con qué nivel de confianza, y qué sigue sin respuesta.
+No cites un estudio que no hayas podido abrir.
+```
+
+**Resultado esperado:** Una tabla comparativa, una explicación sencilla de acuerdos y desacuerdos y una conclusión con su nivel de confianza.
+
+Idea de partida: [Carrusel con diez prompts de investigación profunda](https://www.instagram.com/p/DgQpB_0GFkP/). Texto reescrito por Alexandría.
+
+### Pedir ideas para redes sin datos inventados
+
+Cuando usas un asistente para planear publicaciones de Instagram u otra red y quieres que pregunte antes de suponer.
+
+```text
+Actúa como [rol, por ejemplo estratega de contenido]. Necesito [resultado: ideas, calendario o guion] para [marca o tema].
+Contexto: [qué vendes, dónde y qué ya publicaste]. Audiencia: [a quién le hablas]. Objetivo: [qué debe pasar después de ver la publicación]. Entrégalo como [tabla, lista o guion].
+No inventes cifras, testimonios ni tendencias. Si falta algo importante, hazme hasta tres preguntas antes de empezar.
+Separa los datos que te di de las hipótesis que propones.
+Antes de entregar, revisa cada pieza: ¿el gancho promete lo que la publicación cumple?, ¿alguna cifra queda sin fuente?, ¿habla a una persona real sin estereotipos?, ¿la llamada a la acción pide un solo paso?, ¿suena a mi marca y no a una plantilla?
+```
+
+**Resultado esperado:** Propuestas que separan tus datos de las hipótesis y pasan una revisión de gancho, cifras, audiencia, llamada a la acción y tono.
+
+Idea de partida: [Carrusel con prompts de Claude para Instagram](https://www.instagram.com/p/DgL-PErs2Px/). Texto reescrito por Alexandría.
+
+### Responder las preguntas largas que ya llegan desde Google
+
+Cuando tu sitio recibe impresiones en Search Console y quieres mejorar páginas para preguntas concretas sin escribir para el algoritmo.
+
+```text
+Tengo una exportación de Search Console con las consultas de cuatro palabras o más de los últimos tres meses: [archivo]. La obtuve en el informe de rendimiento con un filtro de consultas Custom (regex) y la expresión ^\S+(\s+\S+){3,}$. Mi sitio es [URL o carpeta].
+1. Agrupa las consultas por la pregunta que hay detrás y suma impresiones y clics de cada grupo.
+2. Para cada grupo, dime qué página responde hoy, si lo hace bien y qué le falta: un dato, un paso, una comparación o una respuesta directa al inicio.
+3. Propón un orden de trabajo y detente para que yo elija los grupos.
+4. Para los grupos elegidos, escribe las secciones nuevas en un archivo aparte y marca con [TODO] lo que necesite un dato mío.
+No inventes cifras, precios ni experiencias. No modifiques el sitio ni publiques nada.
+```
+
+**Resultado esperado:** Grupos de preguntas con su página actual, una lista priorizada que esperas aprobar y secciones en borrador con los huecos marcados.
+
+Idea de partida: [Reel sobre SEO con preguntas largas y Claude](https://www.instagram.com/reel/DgewYKvCTvY/). Texto reescrito por Alexandría.
