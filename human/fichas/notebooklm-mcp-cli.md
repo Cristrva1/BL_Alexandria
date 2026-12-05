@@ -44,7 +44,7 @@ Se instala con `uv tool install notebooklm-mcp-cli` y se autentica con `nlm logi
 
 Estado en GitHub: activo · último push 2026-11-14 · última versión publicada v0.16.5 (2026-11-14) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-05); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md) · [2](https://developers.google.com/notebook/docs) · [3](https://developers.google.com/notebook/docs/mcp) · [4](https://developers.google.com/notebook/docs/rate-limits)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md) · [2](https://developers.google.com/notebook/docs) · [3](https://developers.google.com/notebook/docs/mcp) · [4](https://developers.google.com/notebook/docs/rate-limits)</sub>
 
 ## Acceso, coste y equipo
 
@@ -124,7 +124,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-12-05. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 

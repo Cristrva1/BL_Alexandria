@@ -41204,7 +41204,8 @@
    "routes": [
     "no_api",
     "claude",
-    "codex"
+    "codex",
+    "local_model"
    ],
    "puntuacion": 60,
    "complejidad": 1

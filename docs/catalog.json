@@ -88369,7 +88369,7 @@
         "local_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
         "cost_note": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
         "hardware_note": "Python; cuenta Google; cliente MCP; sesión del navegador",
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-11-15",
         "review": "documented",
         "sources": [
           "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md",
@@ -88447,7 +88447,7 @@
       ],
       "descripcion_revision": {
         "batch": "04-llm-local-parte-2",
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-11-15",
         "status": "source_reviewed",
         "installation_tested": false
       },
@@ -88609,7 +88609,7 @@
         "local_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
         "cost_note": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
         "hardware_note": "Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba",
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-11-15",
         "review": "documented",
         "sources": [
           "https://github.com/teng-lin/notebooklm-py/blob/main/README.md",
@@ -88688,7 +88688,7 @@
       ],
       "descripcion_revision": {
         "batch": "04-llm-local-parte-2",
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-11-15",
         "status": "source_reviewed",
         "installation_tested": false
       },
