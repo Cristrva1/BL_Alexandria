@@ -2252,7 +2252,7 @@
      "posicion": 1,
      "puntuacion": 78.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: app todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.",
+     "cuando": "Si buscas esto: app para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -2666,7 +2666,7 @@
      "posicion": 2,
      "puntuacion": 65.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.",
+     "cuando": "Si buscas esto: sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -2675,7 +2675,7 @@
      "posicion": 3,
      "puntuacion": 52.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
+     "cuando": "Si buscas esto: entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     }
@@ -3501,7 +3501,7 @@
      "posicion": 1,
      "puntuacion": 71.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.",
+     "cuando": "Si buscas esto: pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -3510,7 +3510,7 @@
      "posicion": 2,
      "puntuacion": 60.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.",
+     "cuando": "Si buscas esto: edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -4021,7 +4021,7 @@
      "posicion": 1,
      "puntuacion": 73.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.",
+     "cuando": "Si buscas esto: escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -4200,7 +4200,7 @@
      "posicion": 2,
      "puntuacion": 59.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.",
+     "cuando": "Si buscas esto: agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     }
@@ -4506,7 +4506,7 @@
      "posicion": 2,
      "puntuacion": 57.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.",
+     "cuando": "Si buscas esto: lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     }
@@ -4633,7 +4633,7 @@
      "posicion": 1,
      "puntuacion": 62.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.",
+     "cuando": "Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -5313,7 +5313,7 @@
      "posicion": 1,
      "puntuacion": 65.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
+     "cuando": "Si buscas esto: framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -5390,7 +5390,7 @@
      "posicion": 2,
      "puntuacion": 55.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.",
+     "cuando": "Si buscas esto: aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     }
