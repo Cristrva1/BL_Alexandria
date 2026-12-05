@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### marimo (`marimo`)
 
 - **Repo:** https://github.com/marimo-team/marimo · Apache-2.0 · nivel 1 · 76/100 · recomendado en «Notebooks»
-- **Qué es:** marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0. Es maduro y activo (~24k estrellas, 0.25.2).
+- **Qué es:** marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar datos en un notebook; Convertir un análisis en una app.
 - **Requisitos:** nivel 1: preparación sencilla; Python; entorno de notebook; CSV pequeño; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Python; entorno de notebook; CSV pequeño; modelo solo para funciones AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install marimo && marimo tutorial intro` — fuente: https://github.com/marimo-team/marimo/blob/main/README.md
@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### streamlit (`streamlit`)
 
 - **Repo:** https://github.com/streamlit/streamlit · Apache-2.0 · nivel 2 · 76/100 · recomendado en «Apps web de datos en Python»
-- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. Es muy maduro (~46k estrellas, 1.67.0) y ahora se presenta como «agent-native».
+- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».
 - **Cuándo elegirlo:** Casos: Preparar un dashboard de ventas ficticias; Explorar un simulador de demanda.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script pequeño; datos ficticios; hardware prerequisites; API de IA: opcional; Python; script pequeño; datos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install streamlit` — fuente: https://github.com/streamlit/streamlit/blob/develop/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gradio (`gradio`)
 
 - **Repo:** https://github.com/gradio-app/gradio · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Apps web de datos en Python»
-- **Qué es:** Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0. Es muy maduro (~44k estrellas, gradio@6.32.0).
+- **Qué es:** Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Crear una demo de un modelo; Preparar una herramienta interna de texto.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10+; función o modelo de prueba; hardware prerequisites; API de IA: opcional; Python 3.10+; función o modelo de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --upgrade gradio` — fuente: https://github.com/gradio-app/gradio/blob/main/README.md
@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dash (`dash`)
 
 - **Repo:** https://github.com/plotly/dash · MIT · nivel 2 · 67/100
-- **Qué es:** Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Es maduro (~24k estrellas, v4.5.0) y tiene versión comercial (Dash Enterprise).
+- **Qué es:** Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Tiene una versión comercial, Dash Enterprise.
 - **Cuándo elegirlo:** Casos: Crear un tablero interactivo; Comparar escenarios con controles.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno de desarrollo; datos de muestra; hardware prerequisites; API de IA: no; Python; entorno de desarrollo; datos de muestra.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://dash.plotly.com/getting-started

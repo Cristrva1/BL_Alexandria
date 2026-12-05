@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Es maduro (~75k estrellas, v4.5.0) y se financia con patrocinios.
+Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Se financia con patrocinios.
 
 ## ¿Qué hace?
 

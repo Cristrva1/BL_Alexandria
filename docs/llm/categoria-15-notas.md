@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### karakeep (`karakeep`)
 
 - **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 69/100
-- **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo y popular (~31k estrellas, v0.35.0).
+- **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Organizar una biblioteca de enlaces; Clasificar artículos con un modelo local.
 - **Requisitos:** nivel 2: Docker Compose documentado; Docker; volumen persistente; modelo solo para etiquetado AI; hardware prerequisites; API de IA: opcional; Docker; volumen persistente; modelo solo para etiquetado AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://docs.karakeep.com/Installation/docker
@@ -95,7 +95,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AppFlowy (`appflowy`)
 
 - **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 64/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
-- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y popular (~79k estrellas, 0.15.1) y sigue versionado como 0.x.
+- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
@@ -107,7 +107,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-skills (`obsidian-skills`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 63/100
-- **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT. Es muy popular (~53k estrellas, 1.1.0).
+- **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Guiar un agente para trabajar con notas; Crear bases y lienzos en formatos Obsidian.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten; hardware prerequisites; API de IA: no; Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/obsidianmd/obsidian-skills/blob/main/README.md
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-second-brain (`obsidian-second-brain`)
 
 - **Repo:** https://github.com/eugeniughelbur/obsidian-second-brain · MIT · nivel 2 · 62/100 · recomendado en «Obsidian como segundo cerebro para agentes»
-- **Qué es:** Skill y plugin que da memoria persistente a agentes de programación usando un vault de Obsidian, creado por @eugeniughelbur. Licencia MIT. Es muy activo (~5k estrellas, v0.20.0) y el README promociona un boletín del autor.
+- **Qué es:** Skill y plugin que da memoria persistente a agentes de programación usando un vault de Obsidian, creado por @eugeniughelbur. Licencia MIT. Es activo y el README promociona un boletín del autor.
 - **Cuándo elegirlo:** Casos: Compartir un diario de decisiones entre agentes; Consultar apuntes con búsqueda y fuentes.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Obsidian opcional para algunas funciones; agente; Git y uv; bóveda de prueba; hardware prerequisites; API de IA: opcional; Obsidian opcional para algunas funciones; agente; Git y uv; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/README.md
@@ -140,7 +140,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-obsidian (`claude-obsidian`)
 
 - **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 60/100 · alternativa en «Obsidian como segundo cerebro para agentes»
-- **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT.
+- **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 - **Cuándo elegirlo:** Casos: Organizar apuntes por conceptos; Consultar decisiones desde una bóveda.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba; hardware prerequisites; API de IA: no; Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AgriciDaniel/claude-obsidian/blob/main/README.md
@@ -157,7 +157,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Obsidian: distribución y extensiones (`obsidian-releases`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
-- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source.
+- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
 - **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
@@ -192,7 +192,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-importer (`obsidian-importer`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
-- **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo (~2k estrellas, 3.2.0).
+- **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo.
 - **Cuándo elegirlo:** Casos: Migrar una muestra desde otra app; Verificar un formato de exportación antes de migrar.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Obsidian; plugin Importer; exportación de prueba del formato admitido; hardware prerequisites; API de IA: no; Obsidian; plugin Importer; exportación de prueba del formato admitido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-importer/blob/master/README.md
@@ -203,7 +203,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-clipper (`obsidian-clipper`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 57/100
-- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa (~6k estrellas, 1.7.1).
+- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
 - **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### kepano-obsidian (`kepano-obsidian`)
 
 - **Repo:** https://github.com/kepano/kepano-obsidian · MIT · nivel 2 · 52/100
-- **Qué es:** Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable (~6k estrellas, 2.2.0) y poco activa (último cambio en enero de 2026).
+- **Qué es:** Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable y poco activa (último cambio en enero de 2026).
 - **Cuándo elegirlo:** Casos: Estudiar una organización de notas; Adaptar una plantilla personal de conocimiento.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Obsidian; bóveda nueva de prueba; hardware prerequisites; API de IA: no; Obsidian; bóveda nueva de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/kepano-obsidian/blob/main/Readme.md
@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### jsoncanvas (`jsoncanvas`)
 
 - **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 50/100
-- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (~4k estrellas, especificación 1.0) y se actualiza poco.
+- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
 - **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
@@ -236,7 +236,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-sample-plugin (`obsidian-sample-plugin`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 50/100
-- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable (~5k estrellas, 1.0.0).
+- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
 - **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
@@ -259,7 +259,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-minimal (`obsidian-minimal`)
 
 - **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 48/100
-- **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es uno de los temas más usados y maduros (~6k estrellas, 9.1.4, activo).
+- **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es un tema maduro y activo.
 - **Cuándo elegirlo:** Casos: Ajustar tipografía de una bóveda; Crear una interfaz de notas con menos distracciones.
 - **Requisitos:** nivel 1: preparación sencilla; Obsidian; tema Minimal; complementos solo si deseas sus opciones; hardware prerequisites; API de IA: no; Obsidian; tema Minimal; complementos solo si deseas sus opciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://minimal.guide/
@@ -270,7 +270,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-help (`obsidian-help`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 43/100
-- **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo (~2k estrellas).
+- **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo.
 - **Cuándo elegirlo:** Casos: Aprender funciones básicas de Obsidian; Consultar cómo configurar una bóveda.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Obsidian solo para practicar; hardware prerequisites; API de IA: no; Navegador; Obsidian solo para practicar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-help/blob/master/README.md

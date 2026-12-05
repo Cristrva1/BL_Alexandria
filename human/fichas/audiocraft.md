@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). Tiene ~24k estrellas y no cambia desde marzo de 2026.
+AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). No recibe commits en la rama principal desde marzo de 2025.
 
 ## ¿Qué hace?
 

@@ -2,7 +2,7 @@
 
 # 🦙 Ollama
 
-> La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.
+> Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Es muy madura y popular (~187k estrellas, v0.40.x). Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
+Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
 
 ## ¿Qué hace?
 

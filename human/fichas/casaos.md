@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Tiene ~38k estrellas, pero su última release es v0.4.15 (diciembre de 2024), aunque el repo sigue recibiendo cambios.
+CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Su última versión estable es v0.4.15 (diciembre de 2024) y entre diciembre de 2025 y diciembre de 2026 la rama principal recibió un solo commit.
 
 ## ¿Qué hace?
 

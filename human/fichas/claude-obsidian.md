@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y popular (~17k estrellas, v3.0.1) y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
+Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 
 ## ¿Qué hace?
 

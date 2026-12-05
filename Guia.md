@@ -406,7 +406,7 @@ gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --
 
 #### 🏅 Awesome Agent Skills
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 📂 catálogo/recurso · Setup 🟢 fácil · ⭐ 37.2k<br>
-**Qué es:** Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.<br>
+**Qué es:** Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -530,7 +530,7 @@ npx skills add addyosmani/agent-skills --list                 # ver las 26 antes
 
 #### 🧭 Ponytail
 **Etiquetas:** Ejecución 🏠 local · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 191k<br>
-**Qué es:** Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.<br>
+**Qué es:** Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Comando documentado:** `/plugin marketplace add DietrichGebert/ponytail
 
@@ -1319,7 +1319,7 @@ playwright install` (comprobar los pasos completos en la ficha).<br>
 
 #### ⚙️ Miniflux
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 9.9k<br>
-**Qué es:** Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.<br>
+**Qué es:** Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/miniflux/v2/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: leer feeds sin rastreadores en una instancia propia ligera; enviar artículos automáticamente a un servicio de lectura o notas — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
@@ -1736,7 +1736,7 @@ pip install mempalace` (comprobar los pasos completos en la ficha).<br>
 
 #### 🧠 supermemory
 **Etiquetas:** Ejecución 🔀 híbrido · MCP 🔌 · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 31.6k<br>
-**Qué es:** Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.<br>
+**Qué es:** Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.<br>
 **Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `npx supermemory local` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Conservar contexto entre agentes; Buscar documentos y recuerdos de un proyecto — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -1847,7 +1847,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 
 #### 📚 txtai
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 13.4k<br>
-**Qué es:** Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.<br>
+**Qué es:** Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `pip install txtai` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: indexar documentos y hacer búsqueda semántica con SQL en local; montar un RAG o un grafo de conocimiento sin desplegar varios servicios — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
@@ -1902,7 +1902,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 
 #### 🧮 Chroma
 **Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟢 fácil · ⭐ 29.7k<br>
-**Qué es:** Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.<br>
+**Qué es:** Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install chromadb # python client` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Prototipar búsqueda semántica local; Filtrar fragmentos por metadatos — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2066,7 +2066,7 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 
 #### 🖥️ Ruff
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 51.3k<br>
-**Qué es:** Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.<br>
+**Qué es:** Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install ruff` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: sustituir Flake8, isort y Black por una sola herramienta en un proyecto; revisar y corregir el código que genera un agente antes de cada commit — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
@@ -2258,7 +2258,7 @@ Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza
 
 #### 🦙 Ollama ⭐
 **Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟢 fácil · ⭐ 187k<br>
-**Qué es:** La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.<br>
+**Qué es:** Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `pip install ollama` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Probar un LLM local; Conectar un modelo local a Codex CLI — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2441,7 +2441,7 @@ docker compose up -d` (comprobar los pasos completos en la ficha).<br>
 
 #### 💬 LibreChat
 **Etiquetas:** Ejecución 🔀 híbrido · MCP 🔌 · Rol 🖥️ app · Setup 🟡 medio · ⭐ 47.1k<br>
-**Qué es:** Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.<br>
+**Qué es:** Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://www.librechat.ai/docs); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2470,7 +2470,7 @@ docker compose up -d` (comprobar los pasos completos en la ficha).<br>
 
 #### 🏠 AnythingLLM ⭐
 **Etiquetas:** Ejecución 🏠 local · MCP 🔌 · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 68.3k<br>
-**Qué es:** App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.<br>
+**Qué es:** App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Consultar documentación propia; Separar bases de conocimiento por proyecto — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -2841,11 +2841,11 @@ docker compose up -d
 
 #### ✏️ Onlook
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 27.2k<br>
-**Qué es:** Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.<br>
-**Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
-**Comando documentado:** `docker-compose up -d` (comprobar los pasos completos en la ficha).<br>
+**Qué es:** Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
+**Arranque:** [Instrucciones originales](https://github.com/onlook-dev/onlook/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [tailwindcss](human/fichas/tailwindcss.md) · [supabase](human/fichas/supabase.md) · [ui](human/fichas/ui.md)<br>
+**Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [tailwindcss](human/fichas/tailwindcss.md) · [ui](human/fichas/ui.md)<br>
 **Más:** [ficha completa](human/fichas/onlook.md) · [GitHub](https://github.com/onlook-dev/onlook)
 
 #### 🧱 plasmic
@@ -4727,7 +4727,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 11.7k<br>
 **Qué es:** Aplicación para revisar y ajustar opciones de rendimiento, privacidad y configuración de un equipo con Windows.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
-**Arranque:** [Instrucciones originales](https://optimizerduck.vercel.app/docs/guides/getting-started); no se deduce un paquete por el nombre.<br>
+**Arranque:** [Instrucciones originales](https://optimizerduck.app/docs/guides/getting-started); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar opciones de privacidad de Windows; Revisar un ajuste concreto de rendimiento — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [AdGuardHome](human/fichas/adguardhome.md) · [universal-android-debloater-next-generation](human/fichas/universal-android-debloater-next-generation.md) · [cleanyourtv](human/fichas/cleanyourtv.md)<br>
 **Más:** [ficha completa](human/fichas/optimizerduck.md) · [GitHub](https://github.com/itsfatduck/optimizerDuck)
@@ -5083,7 +5083,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 
 #### 🖥️ hashcat
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟡 medio · ⭐ 27.4k<br>
-**Qué es:** Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.<br>
+**Qué es:** Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/hashcat/hashcat/blob/master/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: auditar la fortaleza de las contraseñas de tu organización a partir de hashes autorizados; recuperar la contraseña de un archivo propio olvidado — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
@@ -5110,7 +5110,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 
 #### 🖥️ ZAP (Zed Attack Proxy)
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟡 medio · ⭐ 16.2k<br>
-**Qué es:** Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.<br>
+**Qué es:** Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/zaproxy/zaproxy/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: buscar vulnerabilidades comunes en tu aplicación web durante el desarrollo; integrar un escaneo DAST en el pipeline de CI — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
@@ -5294,7 +5294,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 
 #### 🖥️ RustScan
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 20.7k<br>
-**Qué es:** Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios.<br>
+**Qué es:** Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `brew install rustscan` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: barrido rápido de un segmento de lab; pasar abiertos a Nmap -sV — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
@@ -6499,7 +6499,7 @@ Gestiona clientes, soporte, campañas, correo y publicaciones. Un CRM guarda la 
 
 #### 👥 ERPNext
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🔴 pesado · ⭐ 41.3k<br>
-**Qué es:** ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.<br>
+**Qué es:** ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/frappe/frappe_docker
 cd frappe_docker
@@ -7154,7 +7154,7 @@ aider-install` (comprobar los pasos completos en la ficha).<br>
 
 #### 🖥️ Kilo Code
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 28k<br>
-**Qué es:** Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.<br>
+**Qué es:** Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Comando documentado:** `npm install -g @kilocode/cli` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos — **Evita si:** necesitas una herramienta estable y auditada para datos sensibles<br>
@@ -7474,7 +7474,7 @@ Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de infr
 
 #### 🛠️ Composio ⭐
 **Etiquetas:** Ejecución ☁️ cloud/API · MCP 🔌 · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 31.1k<br>
-**Qué es:** Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.<br>
+**Qué es:** Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo de APIs o servicios<br>
 **Comando documentado:** `npm install @composio/core @composio/openai-agents @openai/agents` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Conectar un agente a un CRM; Explorar herramientas de consulta de un servicio — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -7483,7 +7483,7 @@ Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de infr
 
 #### 🛠️ E2B ⭐
 **Etiquetas:** Ejecución ☁️ cloud/API · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 14.9k<br>
-**Qué es:** Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.<br>
+**Qué es:** Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo de APIs o servicios<br>
 **Comando documentado:** `npm i e2b` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Ejecutar código aislado de una app; Preparar un entorno temporal para un agente — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -7537,7 +7537,7 @@ agent-desktop permissions --guide   # macOS: walks you through the Accessibility
 
 #### 📦 sandbox
 **Etiquetas:** Ejecución 🔀 híbrido · MCP 🔌 · Rol ⚙️ plataforma · Setup 🟡 medio · ⭐ 6.3k<br>
-**Qué es:** Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.<br>
+**Qué es:** Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `# Recommended: Enable API Key authentication (protects all services: API, JupyterLab, VNC)
 # - Supports three methods: X-AIO-API-Key header, Authorization: Bearer header, ?api_key= query parameter
@@ -7649,7 +7649,7 @@ pip install -r requirements.txt` (comprobar los pasos completos en la ficha).<br
 
 #### ⚙️ WireGuard Easy
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 27.5k<br>
-**Qué es:** La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.<br>
+**Qué es:** Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `sudo docker compose up / down` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: montar una VPN para acceder a tu red de casa desde el móvil; gestionar clientes de WireGuard sin editar archivos a mano — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
@@ -7694,7 +7694,7 @@ pip install -r requirements.txt` (comprobar los pasos completos en la ficha).<br
 
 #### ⚙️ Uptime Kuma
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟢 fácil · ⭐ 94.5k<br>
-**Qué es:** Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.<br>
+**Qué es:** Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
@@ -8097,7 +8097,7 @@ claude-monitor  # or cmonitor, ccmonitor for short` (comprobar los pasos complet
 
 #### ⚙️ Helicone
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟡 medio · ⭐ 6.3k<br>
-**Qué es:** Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.<br>
+**Qué es:** Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/Helicone/helicone.git` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: ver coste y latencia de todas las llamadas a modelos de tu aplicación; versionar prompts y enrutar entre proveedores con reintentos — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
@@ -8155,7 +8155,7 @@ Modelos, bibliotecas de entrenamiento y ajuste fino. Revisa la licencia de los p
 
 #### 🏋️ Transformers
 **Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 169k<br>
-**Qué es:** Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.<br>
+**Qué es:** Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `# pip
 pip install "transformers[torch]"` (comprobar los pasos completos en la ficha).<br>
@@ -9626,7 +9626,7 @@ Transcripción, síntesis, clonación de voz, agentes de audio y música. Compar
 
 #### 🎙️ NeMo Speech
 **Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🔴 pesado · ⭐ 18.8k<br>
-**Qué es:** Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.<br>
+**Qué es:** Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/NVIDIA-NeMo/Speech.git
 cd Speech
@@ -9657,7 +9657,7 @@ uv sync --extra all --extra cu13     # CUDA 13.x (recommended) — use --extra c
 
 #### 🎚️ VoiceStudio
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟡 medio · ⭐ 111k<br>
-**Qué es:** App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.<br>
+**Qué es:** App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `brew install --cask debpalash/tap/voicestudio` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una narración local; Probar transcripción o doblaje de material propio — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -9688,7 +9688,7 @@ pip install -r requirements.txt` (comprobar los pasos completos en la ficha).<br
 
 #### 🗣️ VoxCPM
 **Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🔴 pesado · ⭐ 42.5k<br>
-**Qué es:** VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.<br>
+**Qué es:** VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install voxcpm` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar narración local; Explorar diseño de voz consentido — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -10038,7 +10038,7 @@ manimgl` (comprobar los pasos completos en la ficha).<br>
 
 #### 🎞️ OpenMontage
 **Etiquetas:** Ejecución 🏠 local · Rol 🎨 skill/prompt · Setup 🟡 medio · ⭐ 80.5k<br>
-**Qué es:** Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.<br>
+**Qué es:** Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/calesthio/OpenMontage.git
 cd OpenMontage
@@ -10049,7 +10049,7 @@ make setup` (comprobar los pasos completos en la ficha).<br>
 
 #### 🎞️ video-use
 **Etiquetas:** Ejecución 🏠 local · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 31.1k<br>
-**Qué es:** Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.<br>
+**Qué es:** Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Comando documentado:** `git clone https://github.com/browser-use/video-use ~/Developer/video-use` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Editar una entrevista propia; Seleccionar tomas de un tutorial — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
@@ -10076,7 +10076,7 @@ make setup` (comprobar los pasos completos en la ficha).<br>
 
 #### 🎨 lemo-opuscar
 **Etiquetas:** Ejecución 🏠 local · Rol 🎨 skill/prompt · Setup 🟡 medio · ⭐ 16.3k<br>
-**Qué es:** Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios.<br>
+**Qué es:** Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `claude plugin marketplace add lemomo-ai/lemo-opuscar
 claude plugin install lemo-opuscar@lemolab` (comprobar los pasos completos en la ficha).<br>

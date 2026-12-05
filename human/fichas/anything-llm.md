@@ -2,7 +2,7 @@
 
 # 🏠 AnythingLLM
 
-> App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.
+> App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación de IA «todo en uno» de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android. Madura y activa (v1.19.0).
+Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.
 
 ## ¿Qué hace?
 
@@ -55,7 +55,7 @@ Grupo **Workspaces privados con documentos y chat**: AnythingLLM ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AnythingLLM** (esta ficha) ⭐ recomendado | 79 | Si buscas esto: app todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. |
+| 1 | **AnythingLLM** (esta ficha) ⭐ recomendado | 79 | Si buscas esto: app para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. |
 | 2 | [PrivateGPT](private-gpt.md) | 68 | Si buscas esto: capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP. |
 | 3 | [Khoj](khoj.md) | 49 | Si buscas esto: segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. |
 

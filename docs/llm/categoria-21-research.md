@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### deer-flow (`deer-flow`)
 
 - **Repo:** https://github.com/bytedance/deer-flow · MIT · nivel 2 · 67/100
-- **Qué es:** DeerFlow 2.0, «super agent harness» open source de ByteDance, construido sobre LangGraph y LangChain. Licencia MIT. Es una reescritura completa sin código compartido con la v1 (el framework Deep Research sigue en la rama 1.x), tiene ~85k…
+- **Qué es:** DeerFlow 2.0, «super agent harness» open source de ByteDance, construido sobre LangGraph y LangChain. Licencia MIT. Es una reescritura completa sin código compartido con la v1 (el framework Deep Research sigue en la rama 1.x) y su última…
 - **Cuándo elegirlo:** Casos: Investigar un tema con fuentes; Coordinar una generación de informe.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno de desarrollo; modelo configurado; carpeta de prueba; hardware prerequisites; API de IA: depends; Docker o entorno de desarrollo; modelo configurado; carpeta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bytedance/deer-flow/blob/main/README.md
@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### gpt-researcher (`gpt-researcher`)
 
 - **Repo:** https://github.com/assafelovic/gpt-researcher · Apache-2.0 · nivel 2 · 61/100 · recomendado en «Agentes de investigación autónoma»
-- **Qué es:** GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Es maduro (desde 2023, ~31k estrellas, v3.8.0).
+- **Qué es:** GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Existe desde 2023; última versión: v3.8.0 (9 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Preparar un informe de mercado con fuentes; Investigar documentación técnica.
 - **Requisitos:** nivel 2: preparación media; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta; hardware prerequisites; API de IA: opcional; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install gpt-researcher` — fuente: https://github.com/assafelovic/gpt-researcher/blob/main/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### STORM (`storm`)
 
 - **Repo:** https://github.com/stanford-oval/storm · MIT · nivel 2 · 60/100 · alternativa en «Agentes de investigación autónoma»
-- **Qué es:** STORM y Co-STORM, sistemas de investigación de Stanford OVAL (artículos en NAACL y EMNLP 2024) que escriben informes tipo Wikipedia con citas. Licencia MIT. Tiene ~32k estrellas, pero sin cambios desde septiembre de 2025.
+- **Qué es:** STORM y Co-STORM, sistemas de investigación de Stanford OVAL (artículos en NAACL y EMNLP 2024) que escriben informes tipo Wikipedia con citas. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una revisión de un tema; Comparar perspectivas antes de escribir.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Conda y Python 3.11; modelo; credenciales del buscador configurado; hardware prerequisites; API de IA: sí; Conda y Python 3.11; modelo; credenciales del buscador configurado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/stanford-oval/storm/blob/main/README.md
@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### local-deep-research (`local-deep-research`)
 
 - **Repo:** https://github.com/LearningCircuit/local-deep-research · MIT · nivel 2 · 55/100 · alternativa en «Agentes de investigación autónoma»
-- **Qué es:** Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Tiene ~9.6k estrellas (v2.0.1); según su propio README, alcanza ~95% en SimpleQA con Qwen3.6-27B en una…
+- **Qué es:** Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una…
 - **Cuándo elegirlo:** Casos: Consultar documentos privados; Preparar una revisión bibliográfica.
 - **Requisitos:** nivel 2: preparación media; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo; hardware prerequisites; API de IA: opcional; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install local-deep-research` — fuente: https://github.com/LearningCircuit/local-deep-research/blob/main/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Lee program.md y ejecuta primero un experimento manual pequeño antes de permitir iteraciones Éxito: Puedes comparar métrica y cambio concreto del experimento
 - **Combina con:** `nanochat` [19/aprender], `claude-code` [20/terminal], `codex` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web. Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes.
+- **Riesgos y avisos:** Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web. Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

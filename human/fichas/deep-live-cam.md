@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/hacksider/Dee
 
 ## ¿Qué es?
 
-Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Tiene ~98k estrellas y versión 2.8, y vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
+Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
 
 ## ¿Qué hace?
 

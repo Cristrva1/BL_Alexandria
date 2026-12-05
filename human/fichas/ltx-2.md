@@ -101,7 +101,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: generar clips cortos con audio a partir de texto o una imagen en una GPU propia; entrenar un LoRA de estilo o personaje para el modelo | no tienes el hardware o no aceptas la licencia de los pesos |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El código es Apache-2.0, pero los pesos usan las licencias LTX-2 Community (no OSI) y el codificador Gemma 3 la licencia de Google.
+**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El código es Apache-2.0, pero los pesos usan las licencias LTX-2 Community (no OSI) y el codificador Gemma 3 la licencia de Google. Según el README consultado el 5 de diciembre de 2026, LTX-2.5 usa la licencia LTX-2.x Community e incluye un codificador Gemma 4 12B adaptado; Gemma 3 solo se descarga aparte con LTX-2.3.
 
 ## Stack y modelos
 

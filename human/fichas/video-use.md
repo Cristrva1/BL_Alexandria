@@ -2,7 +2,7 @@
 
 # 🎞️ video-use
 
-> Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.
+> Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Creado en abril de 2026, tiene ~31k estrellas y no cambia desde octubre de 2026.
+video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Se creó en abril de 2026 y no cambia desde octubre de 2026.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Skills y flujos de producción de video**: video-use ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. |
-| 2 | **video-use** (esta ficha) | 60 | Si buscas esto: edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. |
+| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
+| 2 | **video-use** (esta ficha) | 60 | Si buscas esto: edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. |
 | 3 | [Remotion Superpowers](remotion-superpowers.md) | 47 | Si buscas esto: orquestación de video con Remotion y servicios audiovisuales externos; requiere claves y revisar costes por etapa. |
 
 ## Acceso, coste y equipo

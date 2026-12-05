@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### motion (`motion`)
 
 - **Repo:** https://github.com/motiondivision/motion · MIT · nivel 2 · 77/100 · recomendado en «Animación web en JavaScript»
-- **Qué es:** Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Es madura (~35k estrellas) y tiene oferta de pago (Motion+).
+- **Qué es:** Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Tiene una oferta de pago, Motion+.
 - **Cuándo elegirlo:** Casos: Animar apertura de contenido; Crear una transición de lista.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto React, JavaScript o Vue; componente de prueba; agente opcional; hardware prerequisites; API de IA: opcional; Proyecto React, JavaScript o Vue; componente de prueba; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/motiondivision/motion/blob/main/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### react-three-fiber (`react-three-fiber`)
 
 - **Repo:** https://github.com/pmndrs/react-three-fiber · MIT · nivel 2 · 76/100
-- **Qué es:** react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT. Es madura (~34k estrellas, v9.8.2).
+- **Qué es:** react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Crear un configurador 3D; Construir una escena React interactiva.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React; Three.js; versiones compatibles; navegador; hardware prerequisites; API de IA: no; React; Three.js; versiones compatibles; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install three @types/three @react-three/fiber` — fuente: https://github.com/pmndrs/react-three-fiber/blob/master/readme.md
@@ -79,7 +79,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### three.js (`three.js`)
 
 - **Repo:** https://github.com/mrdoob/three.js · MIT · nivel 3 · 70/100 · recomendado en «Motores 3D para la web»
-- **Qué es:** three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT. Es muy madura (~119k estrellas, r187).
+- **Qué es:** three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Crear un visor 3D web; Prototipar una escena interactiva.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; Proyecto JavaScript; servidor de desarrollo; navegador con GPU compatible; hardware prerequisites; API de IA: no; Proyecto JavaScript; servidor de desarrollo; navegador con GPU compatible.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --depth=1 https://github.com/mrdoob/three.js.git` — fuente: https://github.com/mrdoob/three.js/blob/dev/README.md
@@ -115,7 +115,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pixelfx (`pixelfx`)
 
 - **Repo:** https://github.com/patch-gg/pixelfx · MIT · nivel 2 · 64/100
-- **Qué es:** pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Es muy reciente (octubre de 2026) y ya tiene ~7.6k estrellas.
+- **Qué es:** pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Creado en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Añadir un efecto a un juego; Preparar una hoja de sprites.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript o motor que admita sprites; Claude Code opcional; hardware prerequisites; API de IA: opcional; Proyecto JavaScript o motor que admita sprites; Claude Code opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add patch-gg/pixelfx` — fuente: https://github.com/patch-gg/pixelfx/blob/main/README.md
@@ -126,7 +126,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Anime.js (`animejs`)
 
 - **Repo:** https://github.com/juliangarnier/anime · MIT · nivel 2 · 61/100 · alternativa en «Animación web en JavaScript»
-- **Qué es:** Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Es maduro (~75k estrellas, v4.5.0) y se financia con patrocinios.
+- **Qué es:** Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Se financia con patrocinios.
 - **Cuándo elegirlo:** Casos: Mostrar una transición de estado; Animar un SVG sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto JavaScript; DOM o SVG de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; DOM o SVG de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/juliangarnier/anime/blob/master/README.md
@@ -138,7 +138,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### regl (`regl`)
 
 - **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 58/100
-- **Qué es:** regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT. Es madura y estable (~5.6k estrellas).
+- **Qué es:** regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar visualización acelerada; Aprender render funcional.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto WebGL; nociones de shaders; hardware prerequisites; API de IA: no; Node; proyecto WebGL; nociones de shaders.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -S regl` — fuente: https://github.com/regl-project/regl/blob/main/README.md
@@ -149,19 +149,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### GSAP (`gsap`)
 
 - **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 55/100 · alternativa en «Animación web en JavaScript»
-- **Qué es:** GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge», gratuita pero no OSI (GitHub no detecta licencia).
+- **Qué es:** GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso…
 - **Cuándo elegirlo:** Casos: Sincronizar una transición compleja; Animar un diagrama explicativo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; elementos de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; elementos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install gsap` — fuente: https://github.com/greensock/GSAP/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una timeline con dos movimientos y cambia el orden y duración Éxito: Puedes ver cómo se coordinan los pasos
 - **Combina con:** `three.js`, `motion`, `remotion` [30/motores]
 - **Alternativas:** `motion`, `animejs`
-- **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow. Es una biblioteca web sin LLM; los efectos requieren diseño, implementación y pruebas en la página que los usa.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow. Es una biblioteca web sin LLM; los efectos requieren diseño, implementación y pruebas en la página que los usa.
 
 ### scenejs (`scenejs`)
 
 - **Repo:** https://github.com/daybrush/scenejs · MIT · nivel 2 · 50/100
-- **Qué es:** Scene.js, biblioteca JavaScript y CSS de animación basada en líneas de tiempo, de @daybrush. Licencia MIT. Tiene ~2.8k estrellas y no se actualiza desde junio de 2023 (1.10.3).
+- **Qué es:** Scene.js, biblioteca JavaScript y CSS de animación basada en líneas de tiempo, de @daybrush. Licencia MIT. Su último commit es de junio de 2023 (1.10.3).
 - **Cuándo elegirlo:** Casos: Crear una animación de interfaz; Explorar una línea de tiempo web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; elemento de prueba; hardware prerequisites; API de IA: no; Node; proyecto web; elemento de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install scenejs` — fuente: https://github.com/daybrush/scenejs/blob/master/README.md
@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pencil (`pencil`)
 
 - **Repo:** https://github.com/pencil2d/pencil · GPL-2.0 · nivel 1 · 48/100
-- **Qué es:** Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Tiene ~1.9k estrellas y su última release es v0.7.2 (marzo de 2026).
+- **Qué es:** Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Su última release es v0.7.2 (marzo de 2026).
 - **Cuándo elegirlo:** Casos: Aprender animación dibujada a mano; Crear una prueba de movimiento 2D.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador de tu sistema; tableta opcional; carpeta de proyecto; hardware prerequisites; API de IA: no; Instalador de tu sistema; tableta opcional; carpeta de proyecto.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.pencil2d.org/download/
@@ -183,7 +183,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### zdog (`zdog`)
 
 - **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 47/100
-- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia. Tiene ~11k estrellas y no se actualiza desde julio de 2023 (v1.1.1).
+- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
 - **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
@@ -194,7 +194,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### webgl-noise (`webgl-noise`)
 
 - **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 46/100
-- **Qué es:** webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Es un repo histórico y estable (~3k estrellas, sin cambios desde noviembre de 2024).
+- **Qué es:** webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Su README pide usar la copia del coautor, stegu/webgl-noise, que recibió correcciones hasta abril de 2025; este…
 - **Cuándo elegirlo:** Casos: Crear textura de nube procedural; Explorar variaciones de una superficie.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto WebGL; conocimientos de GLSL; shader de prueba; hardware prerequisites; API de IA: no; Proyecto WebGL; conocimientos de GLSL; shader de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ashima/webgl-noise/blob/master/README

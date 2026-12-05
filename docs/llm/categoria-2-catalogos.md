@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `claude-code-templates` | Reúne componentes para Claude Code con buscador, entre ellos skills, agentes… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `google-skills` | Colección de skills para trabajar con productos y tecnologías de Google desde… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gemini-skills` | Skills oficiales de Google para ayudar a agentes a trabajar con la API, los SDK… | 1 Básico | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `awesome-agent-skills` | Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel… | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
+| `awesome-agent-skills` | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 | `anthropic-skills` | Colección oficial de skills de Anthropic para Claude: ejemplos, skills de… | 1 Básico | 52 | — (sin licencia detectada) | sin grupo |
 | `awesome-claude-code-subagents` | Reúne perfiles especializados para Claude Code que puedes leer y comparar antes… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `wshobson-agents` | Colección de plugins, agentes y skills con adaptadores documentados para Claude… | 1 Básico | 50 | MIT (OSI permisiva) | alternativa |
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agentic Awesome Skills (AAS) (`antigravity-awesome-skills`)
 
 - **Repo:** https://github.com/sickn33/agentic-awesome-skills · MIT · nivel 1 · 68/100 · recomendado en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de más de 2.960 skills instalables y el componente AAS Core. Muy activa (v20.9.0); proyecto comunitario no afiliado a Google.
+- **Qué es:** Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core.
 - **Cuándo elegirlo:** Casos: Añadir una skill de brainstorming a un proyecto; Seleccionar un pequeño conjunto de instrucciones de diseño y seguridad.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub CLI con gh skill, o la ruta ZIP indicada por la guía;  agente destino; hardware prerequisites; API de IA: no; GitHub CLI con gh skill, o la ruta ZIP indicada por la guía; agente destino.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md

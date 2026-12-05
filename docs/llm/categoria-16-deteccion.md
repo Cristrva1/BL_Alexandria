@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CrowdSec (`crowdsec`)
 
 - **Repo:** https://github.com/crowdsecurity/crowdsec · MIT · nivel 2 · 76/100 · recomendado en «Bloqueo de IP por comportamiento»
-- **Qué es:** Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago. Muy activa.
+- **Qué es:** Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.
 - **Cuándo elegirlo:** Casos: bloquear ataques de fuerza bruta a SSH o paneles web de tu servidor; proteger un proxy inverso con WAF y lista comunitaria de IP maliciosas.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/crowdsecurity/crowdsec/blob/master/README.md
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Wazuh (`wazuh`)
 
 - **Repo:** https://github.com/wazuh/wazuh · GPL-2.0 + AGPL-3.0 (partes) · nivel 3 · 75/100
-- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). Muy madura; la empresa vende cloud y soporte.
+- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.
 - **Cuándo elegirlo:** Casos: vigilar los servidores de tu laboratorio o pyme con alertas centralizadas; auditar cumplimiento (PCI DSS, CIS) y detectar cambios en archivos críticos.
 - **Requisitos:** nivel 3: preparación pesada; C++; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wazuh/wazuh/blob/main/README.md
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Cuándo elegirlo:** Casos: consultar procesos escuchando puertos en flotas de lab; montar hunts SQL sobre cambios de persistencia.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, Makefile; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/osquery/osquery/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala el paquete desde https://osquery.io/downloads y abre `osqueryi` con una query de prueba. Éxito: Ves filas SQL del host.
+- **Primera prueba propuesta (no ejecutada):** Instala el paquete desde https://github.com/osquery/osquery/releases/latest y abre `osqueryi` con una query de prueba. Éxito: Ves filas SQL del host.
 - **Combina con:** `wazuh`, `velociraptor` [16/ir-forense], `sigma`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 

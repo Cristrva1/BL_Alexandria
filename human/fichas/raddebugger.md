@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Está en alfa (v0.9.29-alpha), aunque ya tiene ~9k estrellas.
+RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.
 
 ## ¿Qué hace?
 

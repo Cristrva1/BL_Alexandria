@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ComfyUI (`comfyui`)
 
 - **Repo:** https://github.com/Comfy-Org/ComfyUI · GPL-3.0 · nivel 3 · 81/100
-- **Qué es:** ComfyUI, motor modular de creación con IA basado en grafos de nodos, mantenido por Comfy Org. Licencia GPL-3.0. Es uno de los proyectos de IA generativa más populares (~147k estrellas, v0.45.0).
+- **Qué es:** ComfyUI, motor modular de creación con IA basado en grafos de nodos, mantenido por Comfy Org. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un pipeline reproducible de imagen; Comparar dos ajustes del mismo modelo.
 - **Requisitos:** nivel 3: preparación pesada; Python o distribución elegida; modelo; RAM y GPU según workflow; hardware prerequisites; API de IA: opcional; Python o distribución elegida; modelo; RAM y GPU según workflow.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Comfy-Org/ComfyUI/blob/master/README.md
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### InvokeAI (`invokeai`)
 
 - **Repo:** https://github.com/invoke-ai/InvokeAI · Apache-2.0 · nivel 3 · 73/100 · recomendado en «Interfaces de creación de imágenes»
-- **Qué es:** Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0. Es madura (~29k estrellas, v6.14.4).
+- **Qué es:** Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Retocar una ilustración por regiones; Organizar variantes de una producción visual.
 - **Requisitos:** nivel 3: preparación pesada; Launcher o instalación oficial; modelo admitido; hardware según checkpoint; hardware prerequisites; API de IA: no; Launcher o instalación oficial; modelo admitido; hardware según checkpoint.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/invoke-ai/InvokeAI/blob/main/README.md
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Krita AI Diffusion (`krita-ai-diffusion`)
 
 - **Repo:** https://github.com/Acly/krita-ai-diffusion · GPL-3.0 · nivel 2 · 55/100 · alternativa en «Interfaces de creación de imágenes»
-- **Qué es:** Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0. Es maduro (~11k estrellas, v1.53.0).
+- **Qué es:** Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Completar un fondo en una ilustración; Usar un boceto para guiar una imagen.
 - **Requisitos:** nivel 2: preparación media; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local; hardware prerequisites; API de IA: opcional; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.interstice.cloud/installation

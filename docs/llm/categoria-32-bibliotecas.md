@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### playwright (`playwright`)
 
 - **Repo:** https://github.com/microsoft/playwright · Apache-2.0 · nivel 2 · 79/100 · recomendado en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0. Es maduro y estándar en la industria (~100k estrellas, v1.65.1).
+- **Qué es:** Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Probar un formulario; Crear regresiones de una web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; navegadores descargados; aplicación de prueba; hardware prerequisites; API de IA: no; Node; navegadores descargados; aplicación de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/microsoft/playwright/blob/main/README.md
@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Puppeteer (`puppeteer`)
 
 - **Repo:** https://github.com/puppeteer/puppeteer · Apache-2.0 · nivel 2 · 72/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0. Es madura (~96k estrellas).
+- **Qué es:** Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Automatizar una captura; Extraer datos de una página propia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba; hardware prerequisites; API de IA: no; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i puppeteer # Downloads compatible Chrome during installation.` — fuente: https://github.com/puppeteer/puppeteer/blob/main/README.md
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Selenium (`selenium`)
 
 - **Repo:** https://github.com/SeleniumHQ/selenium · Apache-2.0 · nivel 2 · 60/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Es el veterano del sector (repo desde 2013, ~35k estrellas, 4.52).
+- **Qué es:** Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Su repositorio en GitHub existe desde 2013.
 - **Cuándo elegirlo:** Casos: Automatizar pruebas funcionales; Comparar comportamiento entre navegadores.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Lenguaje y bindings elegidos; navegador compatible; app de prueba; hardware prerequisites; API de IA: no; Lenguaje y bindings elegidos; navegador compatible; app de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://selenium.dev/documentation/

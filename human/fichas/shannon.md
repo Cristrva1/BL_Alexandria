@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0. Es muy activo (~52k estrellas, v3.5.1).
+Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.
 
 ## ¿Qué hace?
 

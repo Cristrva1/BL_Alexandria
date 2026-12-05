@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. Muy activa (0.27.x); la empresa ofrece modelos de mayor calidad en su API de pago Transform v2, y según su propia tabla la versión abierta queda claramente por debajo en tablas [DATO NO VERIFICADO: benchmark de la empresa].
+Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. La empresa ofrece modelos de mayor calidad en su API de pago y, según su propia tabla, la versión abierta queda por debajo en tablas.
 
 ## ¿Qué hace?
 
@@ -24,7 +24,7 @@ Particiona PDF, HTML, Word y muchos otros formatos en elementos tipados (título
 
 ## ¿Cómo lo hace?
 
-Biblioteca Python instalable desde PyPI (con extras por formato) o en contenedor Docker multiplataforma (imagen basada en wolfi-base). Para imágenes necesita Tesseract y para PDF Tesseract y Poppler; otros formatos requieren dependencias del sistema como LibreOffice [DATO NO VERIFICADO: lista completa].
+Biblioteca Python instalable desde PyPI (con extras por formato) o en contenedor Docker multiplataforma (imagen basada en wolfi-base). Para imágenes necesita Tesseract y para PDF Tesseract y Poppler; otros formatos requieren dependencias del sistema como LibreOffice.
 
 ## ¿Con qué otros repos se combina?
 

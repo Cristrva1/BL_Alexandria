@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0. Es madura (~29k estrellas, v6.14.4).
+Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

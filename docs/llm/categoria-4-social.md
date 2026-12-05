@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### instaloader (`instaloader`)
 
 - **Repo:** https://github.com/instaloader/instaloader · MIT · nivel 2 · 58/100
-- **Qué es:** Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Es madura (~14k estrellas, v4.16) y muestra un patrocinador de APIs sociales.
+- **Qué es:** Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Su README muestra un patrocinador de APIs sociales.
 - **Cuándo elegirlo:** Casos: Respaldar publicaciones propias; Actualizar una colección autorizada sin repetir todo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; espacio en disco; sesión propia para contenido que la requiera; hardware prerequisites; API de IA: no; Python; espacio en disco; sesión propia para contenido que la requiera.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip3 install instaloader` — fuente: https://github.com/instaloader/instaloader/blob/master/README.rst
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### gallery-dl (`gallery-dl`)
 
 - **Repo:** https://github.com/mikf/gallery-dl · GPL-2.0 · nivel 1 · 53/100
-- **Qué es:** Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. El README anuncia que el desarrollo activo se ha trasladado a Codeberg; GitHub sigue recibiendo cambios.
+- **Qué es:** Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. Desde el 5 de abril de 2026 el desarrollo activo está en Codeberg; según el anuncio del autor, GitHub se conserva para CI…
 - **Cuándo elegirlo:** Casos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gallery-dl` — fuente: https://github.com/mikf/gallery-dl/blob/master/README.rst

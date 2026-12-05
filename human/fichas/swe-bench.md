@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT. Es estable (~6k estrellas, sin releases) y su último cambio es de septiembre de 2026.
+SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT. No publica releases y su último cambio es de septiembre de 2026.
 
 ## ¿Qué hace?
 

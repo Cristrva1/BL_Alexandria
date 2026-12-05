@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Tiene ~7.3k estrellas y existe una versión legacy en Python.
+MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Existe además una versión legacy en Python.
 
 ## ¿Qué hace?
 

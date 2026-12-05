@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es muy maduro (~38k estrellas, v0.107.80) y sigue en la serie 0.107 desde hace años.
+Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es maduro; tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
 
 ## ¿Qué hace?
 

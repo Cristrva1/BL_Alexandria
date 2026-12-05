@@ -26,7 +26,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/lorien/awesom
 
 ## ¿Qué es?
 
-Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (~8k estrellas) que se sigue actualizando.
+Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (creada en 2015) que se sigue actualizando.
 
 ## ¿Qué hace?
 

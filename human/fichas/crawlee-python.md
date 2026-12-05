@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Es activa (~10k estrellas, v1.11.2).
+Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Última versión: v1.11.5 (1 de diciembre de 2026).
 
 ## ¿Qué hace?
 

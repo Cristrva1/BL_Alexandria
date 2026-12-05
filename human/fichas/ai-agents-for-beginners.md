@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y está traducido a más de 50 idiomas. Es activo y muy popular (~80k estrellas).
+Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y, según su README, está traducido a más de 50 idiomas. Se mantiene activo.
 
 ## ¿Qué hace?
 

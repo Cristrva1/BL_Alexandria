@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Es popular (~12k estrellas, versión 2.0).
+GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Última versión: 2.0 (10 de octubre de 2026).
 
 ## ¿Qué hace?
 

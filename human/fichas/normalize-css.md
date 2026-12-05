@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/necolas/norma
 
 ## ¿Qué es?
 
-Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último push es de junio de 2024: está prácticamente sin mantenimiento, y su lista de compatibilidad aún incluye Internet Explorer 10+.
+Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último commit en la rama principal es de noviembre de 2018 (versión 8.0.1), no recibe mantenimiento y su lista de compatibilidad aún incluye Internet Explorer 10+.
 
 ## ¿Qué hace?
 

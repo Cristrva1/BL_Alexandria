@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0. Es muy maduro y popular (~52k estrellas, v1.5.6).
+Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Recharts, librería de gráficos para React construida con D3. Licencia MIT. Es madura (~28k estrellas, v3.10.1).
+Recharts, librería de gráficos para React construida con D3. Licencia MIT.
 
 ## ¿Qué hace?
 

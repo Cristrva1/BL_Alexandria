@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa (~12k estrellas, v2.29.0).
+Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.
 
 ## ¿Qué hace?
 
@@ -40,7 +40,7 @@ Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Mod
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v2.29.0 (2026-10-07) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/itsfatduck/optimizerDuck/blob/master/README.md) · [2](https://optimizerduck.vercel.app/docs/guides/how-it-works)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/itsfatduck/optimizerDuck/blob/master/README.md) · [2](https://optimizerduck.app/docs/guides/how-it-works)</sub>
 
 ## Acceso, coste y equipo
 
@@ -73,11 +73,11 @@ Aplicación con interfaz. [Entender los términos](../vocabulario.md).
 
 Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.
 
-[Instrucciones originales de instalación](https://optimizerduck.vercel.app/docs/guides/getting-started)
+[Instrucciones originales de instalación](https://optimizerduck.app/docs/guides/getting-started)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar optimizerDuck para mi objetivo y necesito pasos guiados. Lee https://optimizerduck.vercel.app/docs/guides/getting-started. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar optimizerDuck para mi objetivo y necesito pasos guiados. Lee https://optimizerduck.app/docs/guides/getting-started. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -109,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 ## Enlaces
 
 - 🐙 GitHub: [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)
-- 🌐 Web: <https://optimizerduck.vercel.app/>
+- 🌐 Web: <https://optimizerduck.app/>
 
 ## Fuentes y alcance de revisión
 

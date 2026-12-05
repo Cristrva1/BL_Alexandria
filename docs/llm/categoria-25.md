@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ClickHouse (`clickhouse`)
 
 - **Repo:** https://github.com/ClickHouse/ClickHouse · Apache-2.0 · nivel 2 · 79/100
-- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Muy activo, con versiones mensuales; en enero de 2026 la empresa adquirió Langfuse, que usa…
+- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Publica versiones mensuales.
 - **Cuándo elegirlo:** Casos: guardar y consultar logs, métricas o eventos de producto con latencias de segundos; servir de motor para dashboards analíticos sobre grandes volúmenes.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl https://clickhouse.com/ | sh` — fuente: https://github.com/ClickHouse/ClickHouse/blob/master/README.md
@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DuckDB (`duckdb`)
 
 - **Repo:** https://github.com/duckdb/duckdb · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).
+- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar ventas de muestra; Consultar Parquet sin desplegar un servidor.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; CLI o biblioteca para tu sistema; CSV pequeño; hardware prerequisites; API de IA: no; CLI o biblioteca para tu sistema; CSV pequeño.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://duckdb.org/docs/installation/
@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Polars (`polars`)
 
 - **Repo:** https://github.com/pola-rs/polars · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT. Es muy madura (~40k estrellas, py-2.1.0).
+- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transformar tablas; Preparar datos antes de un dashboard.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; CSV pequeño; memoria para los datos; hardware prerequisites; API de IA: no; Python; CSV pequeño; memoria para los datos.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install polars` — fuente: https://github.com/pola-rs/polars/blob/main/README.md
@@ -194,7 +194,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hudi (`hudi`)
 
 - **Repo:** https://github.com/apache/hudi · Apache-2.0 · nivel 3 · 50/100 · alternativa en «Formatos de tabla para data lakes»
-- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0. Es madura (~6.4k estrellas, release-1.2.1).
+- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar un lakehouse; Preparar ingestión incremental.
 - **Requisitos:** nivel 3: preparación pesada; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños; hardware prerequisites; API de IA: no; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/apache/hudi.git && cd hudi` — fuente: https://github.com/apache/hudi/blob/master/README.md
@@ -206,7 +206,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### marimo (`marimo`)
 
 - **Repo:** https://github.com/marimo-team/marimo · Apache-2.0 · nivel 1 · 76/100 · recomendado en «Notebooks»
-- **Qué es:** marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0. Es maduro y activo (~24k estrellas, 0.25.2).
+- **Qué es:** marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar datos en un notebook; Convertir un análisis en una app.
 - **Requisitos:** nivel 1: preparación sencilla; Python; entorno de notebook; CSV pequeño; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Python; entorno de notebook; CSV pequeño; modelo solo para funciones AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install marimo && marimo tutorial intro` — fuente: https://github.com/marimo-team/marimo/blob/main/README.md
@@ -218,7 +218,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### streamlit (`streamlit`)
 
 - **Repo:** https://github.com/streamlit/streamlit · Apache-2.0 · nivel 2 · 76/100 · recomendado en «Apps web de datos en Python»
-- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. Es muy maduro (~46k estrellas, 1.67.0) y ahora se presenta como «agent-native».
+- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».
 - **Cuándo elegirlo:** Casos: Preparar un dashboard de ventas ficticias; Explorar un simulador de demanda.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script pequeño; datos ficticios; hardware prerequisites; API de IA: opcional; Python; script pequeño; datos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install streamlit` — fuente: https://github.com/streamlit/streamlit/blob/develop/README.md
@@ -230,7 +230,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gradio (`gradio`)
 
 - **Repo:** https://github.com/gradio-app/gradio · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Apps web de datos en Python»
-- **Qué es:** Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0. Es muy maduro (~44k estrellas, gradio@6.32.0).
+- **Qué es:** Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Crear una demo de un modelo; Preparar una herramienta interna de texto.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10+; función o modelo de prueba; hardware prerequisites; API de IA: opcional; Python 3.10+; función o modelo de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --upgrade gradio` — fuente: https://github.com/gradio-app/gradio/blob/main/README.md
@@ -266,7 +266,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dash (`dash`)
 
 - **Repo:** https://github.com/plotly/dash · MIT · nivel 2 · 67/100
-- **Qué es:** Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Es maduro (~24k estrellas, v4.5.0) y tiene versión comercial (Dash Enterprise).
+- **Qué es:** Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Tiene una versión comercial, Dash Enterprise.
 - **Cuándo elegirlo:** Casos: Crear un tablero interactivo; Comparar escenarios con controles.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno de desarrollo; datos de muestra; hardware prerequisites; API de IA: no; Python; entorno de desarrollo; datos de muestra.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://dash.plotly.com/getting-started

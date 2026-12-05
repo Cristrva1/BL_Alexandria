@@ -616,7 +616,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `transformers`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=training,inference,python
 
-**Qué es:** Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.
+**Qué es:** Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.
 **Stack:** Python; PyTorch; pesos de un modelo; memoria suficiente
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. No necesita API para inferencia descargada; modelos restringidos pueden pedir acceso y cada peso tiene licencia

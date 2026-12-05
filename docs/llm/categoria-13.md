@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Docling (`docling`)
 
 - **Repo:** https://github.com/docling-project/docling · MIT · nivel 2 · 78/100 · recomendado en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT. Es muy activa (~71k estrellas, v2.150.x).
+- **Qué es:** Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar documentos para RAG; Extraer tablas antes de un análisis.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10; modelos y dependencias del formato; documento de prueba; hardware prerequisites; API de IA: opcional; Python >=3.10; modelos y dependencias del formato; documento de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install docling` — fuente: https://github.com/docling-project/docling/blob/main/README.md
@@ -120,7 +120,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Unstructured (`unstructured`)
 
 - **Repo:** https://github.com/Unstructured-IO/unstructured · Apache-2.0 · nivel 2 · 58/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. Muy activa (0.27.x); la empresa ofrece modelos de mayor calidad en su API de pago Transform v2, y según su propia tabla la…
+- **Qué es:** Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. La empresa ofrece modelos de mayor calidad en su API de pago y, según su propia tabla, la versión abierta queda por debajo en…
 - **Cuándo elegirlo:** Casos: Preparar documentos para una base de conocimiento; Crear un pipeline ETL de archivos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extras por formato; herramientas del sistema para PDF o imágenes; hardware prerequisites; API de IA: opcional; Python; extras por formato; herramientas del sistema para PDF o imágenes.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "unstructured[all-docs]"` — fuente: https://github.com/Unstructured-IO/unstructured/blob/main/README.md
@@ -200,7 +200,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Unlimited-OCR (`unlimited-ocr`)
 
 - **Repo:** https://github.com/baidu/Unlimited-OCR · MIT · nivel 3 · 62/100 · alternativa en «OCR de documentos»
-- **Qué es:** Proyecto de investigación de Baidu (MIT) sobre análisis de documentos ultralargos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay…
+- **Qué es:** Proyecto de investigación de Baidu (MIT) sobre análisis de documentos muy largos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay…
 - **Cuándo elegirlo:** Casos: Estudiar parsing de documentos largos; Comparar un VLM OCR con otro motor.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python 3.10 y versiones fijadas; GPU grande; pesos y runtime del ejemplo; hardware prerequisites; API de IA: no; Python 3.10 y versiones fijadas; GPU grande; pesos y runtime del ejemplo.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/baidu/Unlimited-OCR/blob/main/README.md
@@ -316,7 +316,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PdfDing (`pdfding`)
 
 - **Repo:** https://github.com/mrmn2/PdfDing · AGPL-3.0 · nivel 1 · 45/100
-- **Qué es:** Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo con la v1.15.0 del 1 de noviembre de…
+- **Qué es:** Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo (v1.15.1, publicada el 1 de diciembre…
 - **Cuándo elegirlo:** Casos: Organizar una colección de PDFs; Consultar documentos desde varios dispositivos.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o entorno de la guía; volumen para documentos; cuenta de prueba; hardware prerequisites; API de IA: no; Docker o entorno de la guía; volumen para documentos; cuenta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://docs.pdfding.com/getting_started/docker/

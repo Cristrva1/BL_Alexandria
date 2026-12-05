@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Es muy usado (~25k estrellas, v2.3.0).
+SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Última versión: v2.3.0 (2 de octubre de 2026).
 
 ## ¿Qué hace?
 

@@ -240,7 +240,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MetaGPT (`metagpt`)
 
 - **Repo:** https://github.com/FoundationAgents/MetaGPT · MIT · nivel 2 · 61/100
-- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de…
+- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última…
 - **Cuándo elegirlo:** Casos: Bocetar requisitos de una app; Simular roles de un equipo de software.
 - **Requisitos:** nivel 2: preparación media; Python según guía estable; proveedor o Ollama; directorio de salida de prueba; hardware prerequisites; API de IA: depends; Python según guía estable; proveedor o Ollama; directorio de salida de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/FoundationAgents/MetaGPT/blob/main/README.md
@@ -437,7 +437,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### langflow (`langflow`)
 
 - **Repo:** https://github.com/langflow-ai/langflow · MIT · nivel 2 · 70/100 · recomendado en «Builders visuales de agentes»
-- **Qué es:** Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Es muy madura y activa (v1.13.2, ~157k estrellas).
+- **Qué es:** Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Última versión: v1.13.5 (1 de diciembre de 2026).
 - **Cuándo elegirlo:** Casos: Prototipar un agente visual; Exponer un flujo como herramienta MCP.
 - **Requisitos:** nivel 2: preparación media; Python 3.10–3.14; uv; entorno virtual; contraseña de administrador; hardware prerequisites; API de IA: depends; Python 3.10–3.14; uv; entorno virtual; contraseña de administrador.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/langflow-ai/langflow/blob/main/README.md
@@ -467,7 +467,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiroFish (`mirofish`)
 
 - **Repo:** https://github.com/666ghj/MiroFish · AGPL-3.0 · nivel 3 · 64/100
-- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI.
+- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar reacciones hipotéticas a un anuncio; Comparar escenarios narrativos antes de investigar datos reales.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose, requiere clave de API; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud; hardware prerequisites; API de IA: sí; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/666ghj/MiroFish/blob/main/README.md

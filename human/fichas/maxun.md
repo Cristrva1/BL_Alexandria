@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Es activa (~18k estrellas) pero joven (v0.1.0) y muestra patrocinadores de proxies.
+Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones iniciales (v0.1.1, del 26 de noviembre de 2026) y muestra patrocinadores de proxies.
 
 ## ¿Qué hace?
 

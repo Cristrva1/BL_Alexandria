@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Deep-Live-Cam (`deep-live-cam`)
 
 - **Repo:** https://github.com/hacksider/Deep-Live-Cam · AGPL-3.0 · nivel 3 · 75/100 · recomendado en «Intercambio de rostros»
-- **Qué es:** Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0.
+- **Qué es:** Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
 - **Cuándo elegirlo:** Casos: Estudiar un efecto facial consentido; Probar un pipeline local de video.
 - **Requisitos:** nivel 3: preparación pesada; Python compatible; FFmpeg; modelos ONNX; CPU o GPU según backend; imágenes autorizadas; hardware prerequisites; API de IA: no; Python compatible; FFmpeg; modelos ONNX; CPU o GPU según backend; imágenes autorizadas.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git` — fuente: https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FaceFusion (`facefusion`)
 
 - **Repo:** https://github.com/facefusion/facefusion · OpenRAIL-AS · nivel 2 · 56/100 · alternativa en «Intercambio de rostros»
-- **Qué es:** FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION). Tiene ~31k estrellas y está activa (3.9.2).
+- **Qué es:** FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Preparar un efecto facial consentido; Evaluar un flujo local de imagen.
 - **Requisitos:** nivel 2: preparación media; Sistema compatible; modelos; CPU o GPU; material autorizado; hardware prerequisites; API de IA: no; Sistema compatible; modelos; CPU o GPU; material autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/facefusion/facefusion` — fuente: https://docs.facefusion.io/installation

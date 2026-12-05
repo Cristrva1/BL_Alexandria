@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago. Es muy popular (~121k estrellas, v1.0.6).
+Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago.
 
 ## ¿Qué hace?
 

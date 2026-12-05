@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. Es muy activa (~76k estrellas, v1.7.1); el README distingue la versión open source de otras opciones en strix.ai.
+Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.
 
 ## ¿Qué hace?
 

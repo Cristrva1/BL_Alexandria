@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiroFish (`mirofish`)
 
 - **Repo:** https://github.com/666ghj/MiroFish · AGPL-3.0 · nivel 3 · 64/100
-- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI.
+- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar reacciones hipotéticas a un anuncio; Comparar escenarios narrativos antes de investigar datos reales.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose, requiere clave de API; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud; hardware prerequisites; API de IA: sí; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/666ghj/MiroFish/blob/main/README.md

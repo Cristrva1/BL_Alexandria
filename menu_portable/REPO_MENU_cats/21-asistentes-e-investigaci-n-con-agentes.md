@@ -43,7 +43,7 @@ role=platform · exec=hybrid · setup=medium · mcp=False · prov=— · tags=re
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Integración no documentada
-- Modelos locales: Modelos locales documentados. Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
+- Modelos locales: Modelos locales documentados. Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
 - Coste: Consumo del agente que ya utilizas. Usa el plan del agente y cómputo para entrenar el modelo local; el código actual necesita GPU NVIDIA
 - Equipo: Preparación según la ruta elegida. GPU NVIDIA; Python 3.10+; uv; agente y presupuesto de cómputo
 **Repo:** https://github.com/karpathy/autoresearch
@@ -415,7 +415,7 @@ role=platform · exec=hybrid · setup=heavy · mcp=False · prov=— · tags=asi
 - Claude Code: Integración documentada por el proyecto
 - Codex: Integración documentada por el proyecto
 - Antigravity: Integración no documentada
-- Modelos locales: Modelo local no documentado. El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas
+- Modelos locales: Modelo local no documentado. El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)
 - Coste: El coste depende del proveedor o la ruta. Usa modelos y agentes propios; servidor, proveedores y servicios conectados tienen costes independientes
 - Equipo: Preparación según la ruta elegida. Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba
 **Repo:** https://github.com/paperclipai/paperclip

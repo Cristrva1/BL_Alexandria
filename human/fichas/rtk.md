@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Es muy popular (~87k estrellas, v1.2.0) y tiene una versión comercial (RTK Pro).
+RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Tiene una versión comercial (RTK Pro).
 
 ## ¿Qué hace?
 

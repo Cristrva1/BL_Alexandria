@@ -283,7 +283,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `helicone`
 role=platform · exec=local · setup=medium · mcp=False · prov=— · tags=observability,typescript,llm,self-hosted
 
-**Qué es:** Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.
+**Qué es:** Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.
 **Stack:** TypeScript, Dockerfile, package.json
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.

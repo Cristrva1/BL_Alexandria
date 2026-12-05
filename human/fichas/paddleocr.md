@@ -24,7 +24,7 @@ Convierte PDF e imágenes en JSON o Markdown listos para LLM: el VLM PaddleOCR-V
 
 ## ¿Cómo lo hace?
 
-Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM [DATO NO VERIFICADO: requisitos de hardware por modelo].
+Biblioteca Python sobre el framework PaddlePaddle, con modelos publicados en Hugging Face y ModelScope. La canalización HPD-Parsing admite servicio compatible con OpenAI e inferencia local con un runtime personalizado de vLLM.
 
 ## ¿Con qué otros repos se combina?
 

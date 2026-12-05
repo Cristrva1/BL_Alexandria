@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Tiene un recuento de estrellas excepcionalmente alto (~149k), publica muy a menudo (v0.9.111) y ofrece un servicio de pago, Graphify Cloud.
+Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Publica versiones con mucha frecuencia y ofrece un servicio de pago, Graphify Cloud.
 
 ## ¿Qué hace?
 

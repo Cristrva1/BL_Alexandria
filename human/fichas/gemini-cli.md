@@ -2,7 +2,7 @@
 
 # 👨‍💻 Gemini CLI
 
-> CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.
+> CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.
 
 ## Cuándo elegir esta ficha
 
@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/google-gemini
 
 ## ¿Qué es?
 
-Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Tiene ~109k estrellas (v0.68.0), pero su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for GitHub.
+Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for GitHub.
 
 ## ¿Qué hace?
 

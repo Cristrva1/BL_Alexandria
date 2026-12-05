@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Es madura (~29k estrellas) y sigue publicando versiones (v26.9.0).
+Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Su última versión publicada es de septiembre de 2026.
 
 ## ¿Qué hace?
 

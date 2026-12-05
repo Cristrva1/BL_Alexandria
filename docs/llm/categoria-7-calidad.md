@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ruff` | Linter y formateador de Python extremadamente rápido escrito en Rust… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
+| `ruff` | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
 | `biome` | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `open-code-review` | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gitleaks` | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 63 | MIT (OSI permisiva) | recomendado |
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ast-grep (`ast-grep`)
 
 - **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 60/100
-- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT. Es activa (~17k estrellas, 0.51.2).
+- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
 - **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --global @ast-grep/cli` — fuente: https://github.com/ast-grep/ast-grep/blob/main/README.md

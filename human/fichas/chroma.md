@@ -2,7 +2,7 @@
 
 # 🧮 Chroma
 
-> Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.
+> Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|

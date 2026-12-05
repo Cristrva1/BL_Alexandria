@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CCXT, librería que unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT. Es muy madura (~45k estrellas, v4.5.92).
+CCXT, librería que, según el proyecto, unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT.
 
 ## ¿Qué hace?
 

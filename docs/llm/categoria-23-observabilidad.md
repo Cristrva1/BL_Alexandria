@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### promptfoo (`promptfoo`)
 
 - **Repo:** https://github.com/promptfoo/promptfoo · MIT · nivel 1 · 79/100 · recomendado en «Evaluación y pruebas de LLM»
-- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Ahora forma parte de OpenAI y sigue siendo open source con licencia MIT. Es muy activo (~27k estrellas, 0.125.1).
+- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
 - **Cuándo elegirlo:** Casos: Evaluar un prompt de soporte; Probar regresiones de un RAG.
 - **Requisitos:** nivel 1: preparación sencilla; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación; hardware prerequisites; API de IA: opcional; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/promptfoo/promptfoo/blob/main/README.md
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Opik (`opik`)
 
 - **Repo:** https://github.com/comet-ml/opik · Apache-2.0 · nivel 2 · 75/100 · alternativa en «Observabilidad y trazas de LLM»
-- **Qué es:** Opik, plataforma open source de Comet para observabilidad, evaluación y trazado de agentes de IA. Licencia Apache-2.0 en toda la plataforma (servidor incluido). Es muy activa (~23k estrellas, 2.2.143).
+- **Qué es:** Opik, plataforma open source de Comet para observabilidad, evaluación y trazado de agentes de IA. Licencia Apache-2.0 en toda la plataforma (servidor incluido).
 - **Cuándo elegirlo:** Casos: Depurar una cadena RAG; Revisar fallos con un agente de código.
 - **Requisitos:** nivel 2: preparación media; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP; hardware prerequisites; API de IA: opcional; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/comet-ml/opik/blob/main/README.md
@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MLflow (`mlflow`)
 
 - **Repo:** https://github.com/mlflow/mlflow · Apache-2.0 · nivel 1 · 70/100 · alternativa en «Observabilidad y trazas de LLM»
-- **Qué es:** MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Es muy madura (~29k estrellas, v3.18.0) y el README cita más de 60 millones de descargas mensuales.
+- **Qué es:** MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Su README cita más de 60 millones de descargas mensuales.
 - **Cuándo elegirlo:** Casos: Registrar experimentos de ML; Añadir trazas a una app de IA.
 - **Requisitos:** nivel 1: preparación sencilla; uv o Python; app y datos ficticios; agente opcional para instrumentar; hardware prerequisites; API de IA: opcional; uv o Python; app y datos ficticios; agente opcional para instrumentar.
 - **Instalación (documentada en la fuente; no ejecutada):** `uvx mlflow server` — fuente: https://github.com/mlflow/mlflow/blob/master/README.md
@@ -118,7 +118,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepEval (`deepeval`)
 
 - **Repo:** https://github.com/confident-ai/deepeval · Apache-2.0 · nivel 2 · 64/100 · alternativa en «Evaluación y pruebas de LLM»
-- **Qué es:** DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0. Es muy activo (~19k estrellas, python-v4.2.4).
+- **Qué es:** DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Detectar regresiones de un chatbot; Probar relevancia de respuestas RAG.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan; hardware prerequisites; API de IA: opcional; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U deepeval` — fuente: https://github.com/confident-ai/deepeval/blob/main/README.md
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### loguru (`loguru`)
 
 - **Repo:** https://github.com/Delgan/loguru · MIT · nivel 2 · 62/100
-- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT. Es madura y muy usada (~24k estrellas, 0.8.0).
+- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Depurar una automatización; Añadir logs legibles a una app.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script de prueba; hardware prerequisites; API de IA: no; Python; script de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install loguru` — fuente: https://github.com/Delgan/loguru/blob/master/README.md
@@ -180,7 +180,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NeMo Guardrails (`guardrails`)
 
 - **Repo:** https://github.com/NVIDIA-NeMo/Guardrails · Apache-2.0 · nivel 2 · 52/100
-- **Qué es:** NeMo Guardrails, toolkit open source de NVIDIA para añadir barreras programables a aplicaciones conversacionales con LLM. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION). Es activo (~7.5k estrellas, v0.24.1).
+- **Qué es:** NeMo Guardrails, toolkit open source de NVIDIA para añadir barreras programables a aplicaciones conversacionales con LLM. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Guiar un asistente de soporte; Evaluar controles de una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; app conversacional; configuración Colang; modelo según rails; hardware prerequisites; API de IA: depends; Python; app conversacional; configuración Colang; modelo según rails.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install nemoguardrails` — fuente: https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/README.md
@@ -191,7 +191,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ragas (`ragas`)
 
 - **Repo:** https://github.com/vibrantlabsai/ragas · Apache-2.0 · nivel 2 · 52/100 · alternativa en «Evaluación y pruebas de LLM»
-- **Qué es:** Ragas, librería para evaluar y optimizar aplicaciones de LLM y RAG, ahora bajo la organización vibrantlabsai. Licencia Apache-2.0. Es activa (~16k estrellas, v0.4.4).
+- **Qué es:** Ragas, librería para evaluar y optimizar aplicaciones de LLM y RAG, ahora bajo la organización vibrantlabsai. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Medir un RAG con datos controlados; Comparar versiones de una cadena.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dataset de evaluación; modelo y embeddings configurados; hardware prerequisites; API de IA: depends; Python; dataset de evaluación; modelo y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install ragas` — fuente: https://github.com/vibrantlabsai/ragas/blob/main/README.md
@@ -203,7 +203,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Claude-Code-Usage-Monitor (`claude-code-usage-monitor`)
 
 - **Repo:** https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor · MIT · nivel 2 · 51/100
-- **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Es popular (~9k estrellas, v4.0.0) y su último cambio es de julio de 2026.
+- **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Su último cambio es de junio de 2026.
 - **Cuándo elegirlo:** Casos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota.
 - **Requisitos:** nivel 2: preparación media; uv o Python compatible; datos de uso de Claude Code; hardware prerequisites; API de IA: no; uv o Python compatible; datos de uso de Claude Code.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor/blob/main/README.md

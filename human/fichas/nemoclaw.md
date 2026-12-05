@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0. Tiene ~23k estrellas y está activo.
+NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Sandboxes para agentes**: NemoClaw ocupa la posición 1 de 3 (recomendad
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **NemoClaw** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de forma más segura en sandboxes. |
-| 2 | [E2B](e2b.md) | 65 | Si buscas esto: sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas. |
-| 3 | [sandbox](sandbox.md) | 52 | Si buscas esto: entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
+| 2 | [E2B](e2b.md) | 65 | Si buscas esto: sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. |
+| 3 | [sandbox](sandbox.md) | 52 | Si buscas esto: entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
 
 ## Acceso, coste y equipo
 
@@ -127,7 +127,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [sandbox](sandbox.md) | 6.3k | Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
+| [sandbox](sandbox.md) | 6.3k | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
 
 ## Enlaces
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT. Es muy madura (~68k estrellas, v4.6.1).
+Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT.
 
 ## ¿Qué hace?
 

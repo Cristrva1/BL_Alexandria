@@ -65,7 +65,7 @@ _Pesado: solo si llega a finalista._
 | [Odoo](fichas/odoo.md) | 🤖 CRM, ventas y marketing | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. |
 | [cal.diy](fichas/cal-diy.md) | 🤖 CRM, ventas y marketing | Edición comunitaria de Cal.com para experimentar con agendas y reservas en una instalación propia. |
 | [postiz-app](fichas/postiz-app.md) | 🤖 CRM, ventas y marketing | Plataforma para preparar, programar y gestionar publicaciones en redes sociales, con integraciones y funciones de IA. |
-| [ERPNext](fichas/erpnext.md) | 🤖 CRM, ventas y marketing | ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. |
+| [ERPNext](fichas/erpnext.md) | 🤖 CRM, ventas y marketing | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. |
 | [open-seo](fichas/open-seo.md) | 🤖 CRM, ventas y marketing | Aplicación de análisis SEO que consulta datos de buscadores mediante DataForSEO y permite alojamiento propio. |
 | [cloud-mail](fichas/cloud-mail.md) | 🤖 CRM, ventas y marketing | Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y funciones de mensajería de un dominio. |
 | [crm](fichas/compai-crm.md) | 🤖 CRM, ventas y marketing | CRM de Comp AI diseñado alrededor de agentes que investigan contactos, organizan tareas y registran evidencia. |
@@ -111,8 +111,8 @@ _Pesado: solo si llega a finalista._
 | [4D-Humans](fichas/4d-humans.md) | 🖼️ Visión artificial, rostros y percepción | Implementación de investigación para reconstruir y seguir personas en 3D a partir de imágenes o secuencias de video. |
 | [WHAM](fichas/wham.md) | 🖼️ Visión artificial, rostros y percepción | Implementación de investigación para reconstruir movimiento humano tridimensional a partir de secuencias de video. |
 | [VibeVoice](fichas/vibevoice.md) | 🎬 Audio, transcripción, voz y música | Familia de modelos de voz de Microsoft con herramientas para generación y procesamiento de audio. |
-| [VoxCPM](fichas/voxcpm.md) | 🎬 Audio, transcripción, voz y música | VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz. |
-| [NeMo Speech](fichas/nemo.md) | 🎬 Audio, transcripción, voz y música | Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
+| [VoxCPM](fichas/voxcpm.md) | 🎬 Audio, transcripción, voz y música | VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz. |
+| [NeMo Speech](fichas/nemo.md) | 🎬 Audio, transcripción, voz y música | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
 | [ACE-Step-1.5](fichas/ace-step-1-5.md) | 🎬 Audio, transcripción, voz y música | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
 | [Kitesurf](fichas/kitesurf.md) | 🕷️ Navegadores y automatización web | Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles. |
 

@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ai-job-search (`ai-job-search`)
 
 - **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
-- **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. Ha crecido muy rápido (~72k estrellas, v1.7.5). No está afiliado a Anthropic.
+- **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md
@@ -92,10 +92,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### optimizerDuck (`optimizerduck`)
 
 - **Repo:** https://github.com/itsfatduck/optimizerDuck · GPL-3.0 · nivel 1 · 58/100
-- **Qué es:** Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa (~12k estrellas, v2.29.0).
+- **Qué es:** Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.
 - **Cuándo elegirlo:** Casos: Estudiar opciones de privacidad de Windows; Revisar un ajuste concreto de rendimiento.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Windows compatible; administrador para cambios; respaldo y conocimiento del ajuste elegido; hardware prerequisites; API de IA: no; Windows compatible; administrador para cambios; respaldo y conocimiento del ajuste elegido.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://optimizerduck.vercel.app/docs/guides/getting-started
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://optimizerduck.app/docs/guides/getting-started
 - **Primera prueba propuesta (no ejecutada):** Revisa la descripción de un solo ajuste y cómo revertirlo antes de aplicarlo Éxito: Puedes explicar qué configuración cambiaría y cómo comprobar su estado
 - **Combina con:** `adguardhome` [15/privacidad], `universal-android-debloater-next-generation`, `cleanyourtv`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (GPL-3.0). Modifica registro y configuración del sistema; no es una herramienta de diagnóstico que se limite a observar.
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### universal-android-debloater-next-generation (`universal-android-debloater-next-generation`)
 
 - **Repo:** https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation · GPL-3.0 · nivel 2 · 49/100
-- **Qué es:** Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo (~10k estrellas, v1.3.1).
+- **Qué es:** Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Estudiar software preinstalado de un dispositivo; Preparar una selección revisada por modelo.
 - **Requisitos:** nivel 2: preparación media; Dispositivo Android propio; ADB; depuración autorizada; respaldo y lista de paquetes; hardware prerequisites; API de IA: no; Dispositivo Android propio; ADB; depuración autorizada; respaldo y lista de paquetes.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/Getting-started
@@ -124,7 +124,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### 40-questions (`40-questions`)
 
 - **Repo:** https://github.com/kepano/40-questions · — · nivel 1 · 28/100
-- **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. Es pequeño (~2k estrellas) y no es software.
+- **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. No es software.
 - **Cuándo elegirlo:** Casos: Preparar una revisión anual; Explorar prioridades y hábitos personales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor de notas; tiempo de reflexión; hardware prerequisites; API de IA: no; Navegador o editor de notas; tiempo de reflexión.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/40-questions/blob/master/README.md

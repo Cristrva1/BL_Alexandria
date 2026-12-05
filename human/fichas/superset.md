@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0. Es muy madura (~76k estrellas, 6.1.0).
+Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

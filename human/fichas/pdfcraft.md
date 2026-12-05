@@ -26,7 +26,7 @@ Suite de herramientas PDF en el navegador de PDFCraftTool, AGPL-3.0, activa con 
 
 ## ¿Qué hace?
 
-Ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.
+Según el proyecto, ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.
 
 ## ¿Cómo lo hace?
 

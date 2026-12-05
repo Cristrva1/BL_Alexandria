@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge», gratuita pero no OSI (GitHub no detecta licencia). Es muy madura (~31k estrellas) y está en más de 12 millones de sitios, según el proyecto.
+GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso comercial, pero no OSI (GitHub no detecta licencia), y prohíbe usar GSAP en herramientas de animación visual sin código que compitan con Webflow. Según el proyecto, está en más de 12 millones de sitios.
 
 ## ¿Qué hace?
 

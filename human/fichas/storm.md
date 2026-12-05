@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-STORM y Co-STORM, sistemas de investigación de Stanford OVAL (artículos en NAACL y EMNLP 2024) que escriben informes tipo Wikipedia con citas. Licencia MIT. Tiene ~32k estrellas, pero sin cambios desde septiembre de 2025.
+STORM y Co-STORM, sistemas de investigación de Stanford OVAL (artículos en NAACL y EMNLP 2024) que escriben informes tipo Wikipedia con citas. Licencia MIT. No recibe commits desde el 30 de septiembre de 2025, y a 5 de diciembre de 2026 los issues y PR abiertos en noviembre siguen sin respuesta del equipo.
 
 ## ¿Qué hace?
 

@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### HyperFrames (`hyperframes`)
 
 - **Repo:** https://github.com/heygen-com/hyperframes · Apache-2.0 · nivel 1 · 73/100 · recomendado en «Video y escenas por código»
-- **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales.
+- **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video explicativo por código; Crear una pieza de presentación con HTML.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22+; FFmpeg; composición pequeña; agente opcional; hardware prerequisites; API de IA: opcional; Node 22+; FFmpeg; composición pequeña; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx hyperframes init my-video` — fuente: https://github.com/heygen-com/hyperframes/blob/main/README.md
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### manim (`manim-community`)
 
 - **Repo:** https://github.com/ManimCommunity/manim · MIT · nivel 2 · 71/100 · recomendado en «Animaciones matemáticas (Manim)»
-- **Qué es:** Manim Community Edition (ManimCE), fork comunitario de 3b1b/manim para animaciones matemáticas explicativas. Doble licencia MIT (3blue1brown LLC y Manim Community Developers). Es madura y activa (~43k estrellas, v0.22.1).
+- **Qué es:** Manim Community Edition (ManimCE), fork comunitario de 3b1b/manim para animaciones matemáticas explicativas. Doble licencia MIT (3blue1brown LLC y Manim Community Developers).
 - **Cuándo elegirlo:** Casos: Preparar una explicación matemática; Crear una animación de geometría.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de la versión; LaTeX según escena; equipo; hardware prerequisites; API de IA: no; Python; dependencias de la versión; LaTeX según escena; equipo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install manim` — fuente: https://github.com/ManimCommunity/manim/blob/main/docs/source/installation.rst
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### remotion (`remotion`)
 
 - **Repo:** https://github.com/remotion-dev/remotion · Remotion License (no OSI) · nivel 2 · 68/100 · alternativa en «Video y escenas por código»
-- **Qué es:** Remotion, framework de React para crear vídeos por código, de remotion-dev. Licencia «Remotion License» especial (GitHub muestra NOASSERTION): exige licencia de empresa en algunos casos. Es maduro (~73k estrellas, v4.0.543).
+- **Qué es:** Remotion, framework de React para crear vídeos por código, de remotion-dev. Licencia «Remotion License» especial (GitHub muestra NOASSERTION): exige licencia de empresa en algunos casos.
 - **Cuándo elegirlo:** Casos: Crear una plantilla de video con datos; Preparar títulos animados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto React; recursos propios; licencia según uso; agente opcional; hardware prerequisites; API de IA: opcional; Node; proyecto React; recursos propios; licencia según uso; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx create-video@latest` — fuente: https://github.com/remotion-dev/remotion/blob/main/README.md
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mediabunny (`mediabunny`)
 
 - **Repo:** https://github.com/Vanilagy/mediabunny · MPL-2.0 · nivel 2 · 65/100
-- **Qué es:** Mediabunny, librería JavaScript para leer, escribir y convertir medios (MP4, WebM, MP3, HLS) directamente en el navegador, de @Vanilagy. Licencia MPL-2.0. Es activa (~7.5k estrellas, v1.66.0) y la patrocina, entre otros, Remotion.
+- **Qué es:** Mediabunny, librería JavaScript para leer, escribir y convertir medios (MP4, WebM, MP3, HLS) directamente en el navegador, de @Vanilagy. Licencia MPL-2.0. La patrocina, entre otros, Remotion.
 - **Cuándo elegirlo:** Casos: Procesar video dentro de una aplicación web; Construir una herramienta de conversión en navegador.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba; hardware prerequisites; API de IA: no; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install mediabunny` — fuente: https://github.com/Vanilagy/mediabunny/blob/main/README.md
@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Manim (ManimGL) (`manim`)
 
 - **Repo:** https://github.com/3b1b/manim · MIT · nivel 2 · 54/100 · alternativa en «Animaciones matemáticas (Manim)»
-- **Qué es:** ManimGL, motor de animación programática para vídeos matemáticos explicativos, creado por el autor de 3Blue1Brown (@3b1b). Licencia MIT. Tiene ~97k estrellas (v1.7.2); es la versión personal del autor, distinta de la edición comunitaria.
+- **Qué es:** ManimGL, motor de animación programática para vídeos matemáticos explicativos, creado por el autor de 3Blue1Brown (@3b1b). Licencia MIT. Es la versión personal del autor, distinta de la edición comunitaria.
 - **Cuándo elegirlo:** Casos: Explicar una transformación matemática; Preparar una animación geométrica.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña; hardware prerequisites; API de IA: no; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/3b1b/manim/blob/master/README.md
@@ -113,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MoviePy (`moviepy`)
 
 - **Repo:** https://github.com/Zulko/moviepy · MIT · nivel 2 · 54/100 · alternativa en «Video y escenas por código»
-- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. Es madura (~15k estrellas, v2.2.1); la v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
+- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. La v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
 - **Cuándo elegirlo:** Casos: Automatizar variantes de un video; Componer clips y rótulos desde Python.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba; hardware prerequisites; API de IA: no; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install moviepy` — fuente: https://github.com/Zulko/moviepy/blob/master/README.md

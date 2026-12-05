@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ant Design (`ant-design`)
 
 - **Repo:** https://github.com/ant-design/ant-design · MIT · nivel 2 · 77/100 · recomendado en «Bibliotecas de componentes React»
-- **Qué es:** Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Es muy madura (versión 6.7.0, ~100k estrellas), está escrita en TypeScript y se financia con patrocinios en Open Collective.
+- **Qué es:** Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Está escrita en TypeScript y se financia con patrocinios en Open Collective.
 - **Cuándo elegirlo:** Casos: Crear un panel administrativo; Montar formularios de gestión.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; gestor de paquetes; hardware prerequisites; API de IA: no; React; Node; gestor de paquetes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install antd` — fuente: https://github.com/ant-design/ant-design/blob/master/README.md
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TanStack Query (`tanstack-query`)
 
 - **Repo:** https://github.com/TanStack/query · MIT · nivel 2 · 74/100 · recomendado en «Obtención de datos en React»
-- **Qué es:** Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Proyecto maduro (desde 2019), ~50k estrellas, con publicaciones frecuentes (última: noviembre de 2026).
+- **Qué es:** Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Existe desde 2019 y publica versiones con frecuencia.
 - **Cuándo elegirlo:** Casos: Cachear y revalidar datos de una API en una app React; Mostrar estados de carga y error sin estado global manual.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/TanStack/query/blob/main/README.md
@@ -145,7 +145,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### React Bits (`react-bits`)
 
 - **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 59/100 · recomendado en «Componentes animados para React»
-- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal.
+- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
 - **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
@@ -203,7 +203,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### magicui (`magicui`)
 
 - **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 53/100 · alternativa en «Componentes animados para React»
-- **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI. Es popular (~23k estrellas) y activa.
+- **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://magicui.design/docs

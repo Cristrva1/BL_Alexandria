@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---:|---|---|
 | `whisper-cpp` | Port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
 | `faster-whisper` | Runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
-| `nemo` | Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | recomendado |
+| `nemo` | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sherpa-onnx` | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `buzz` | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
 | `whisper` | Modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisper.cpp (`whisper-cpp`)
 
 - **Repo:** https://github.com/ggml-org/whisper.cpp · MIT · nivel 1 · 70/100 · recomendado en «Transcripción con Whisper»
-- **Qué es:** whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT. Es muy madura (~55k estrellas, v1.9.5).
+- **Qué es:** whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transcribir una nota offline; Preparar texto base para subtítulos.
 - **Requisitos:** nivel 1: preparación sencilla; Compilador y CMake según sistema; modelo Whisper; audio corto compatible; hardware prerequisites; API de IA: no; Compilador y CMake según sistema; modelo Whisper; audio corto compatible.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ggml-org/whisper.cpp.git` — fuente: https://github.com/ggml-org/whisper.cpp/blob/master/README.md
@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### faster-whisper (`faster-whisper`)
 
 - **Repo:** https://github.com/SYSTRAN/faster-whisper · MIT · nivel 2 · 66/100 · alternativa en «Transcripción con Whisper»
-- **Qué es:** faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT. Es madura (~27k estrellas, v1.2.1).
+- **Qué es:** faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transcribir lotes pequeños; Comparar CPU con GPU.
 - **Requisitos:** nivel 2: pip install; funciona en CPU, la GPU acelera; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio; hardware prerequisites; API de IA: no; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install faster-whisper` — fuente: https://github.com/SYSTRAN/faster-whisper/blob/master/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NeMo Speech (`nemo`)
 
 - **Repo:** https://github.com/NVIDIA-NeMo/Speech · Apache-2.0 · nivel 3 · 66/100 · recomendado en «Transcripción con modelos NVIDIA y alineación»
-- **Qué es:** NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0. Es maduro (~19k estrellas, v3.0.0).
+- **Qué es:** NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar modelos de voz de NVIDIA; Preparar un experimento ASR.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba; hardware prerequisites; API de IA: no; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA-NeMo/Speech/blob/main/README.md
@@ -97,7 +97,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisper (`whisper`)
 
 - **Repo:** https://github.com/openai/whisper · MIT · nivel 2 · 64/100 · alternativa en «Transcripción con Whisper»
-- **Qué es:** Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Tiene ~113k estrellas y su release es v20250625; el repo recibe pocos cambios.
+- **Qué es:** Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Su última release es v20250625 y el repo recibe pocos cambios.
 - **Cuándo elegirlo:** Casos: Preparar una transcripción local; Traducir habla al inglés como borrador.
 - **Requisitos:** nivel 2: preparación media; Python; PyTorch; FFmpeg; modelo con memoria suficiente; audio autorizado; hardware prerequisites; API de IA: no; Python; PyTorch; FFmpeg; modelo con memoria suficiente; audio autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U openai-whisper` — fuente: https://github.com/openai/whisper/blob/main/README.md
@@ -109,7 +109,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisperX (`whisperx`)
 
 - **Repo:** https://github.com/m-bain/whisperX · BSD-2-Clause · nivel 2 · 64/100 · alternativa en «Transcripción con modelos NVIDIA y alineación»
-- **Qué es:** WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. Es madura (~25k estrellas, v3.8.6); el README incluye un patrocinio (Recall.ai).
+- **Qué es:** WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. El README incluye un patrocinio (Recall.ai).
 - **Cuándo elegirlo:** Casos: Preparar subtítulos por palabra; Separar intervenciones de una entrevista.
 - **Requisitos:** nivel 2: preparación media; Python; modelo de transcripción y alineación; HF token y acuerdo para diarización; audio propio; hardware prerequisites; API de IA: no; Python; modelo de transcripción y alineación; HF token y acuerdo para diarización; audio propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install whisperx` — fuente: https://github.com/m-bain/whisperX/blob/main/README.md

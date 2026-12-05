@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0. Es muy madura (~202k estrellas, v2.21.0).
+TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

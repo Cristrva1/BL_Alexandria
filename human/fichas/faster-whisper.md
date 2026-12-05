@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT. Es madura (~27k estrellas, v1.2.1).
+faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT.
 
 ## ¿Qué hace?
 

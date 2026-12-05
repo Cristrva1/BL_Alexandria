@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT. Tiene ~15k estrellas y recibe contribuciones activas.
+Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT.
 
 ## ¿Qué hace?
 

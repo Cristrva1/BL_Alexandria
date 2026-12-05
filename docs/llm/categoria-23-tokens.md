@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rtk (`rtk`)
 
 - **Repo:** https://github.com/rtk-ai/rtk · Apache-2.0 · nivel 1 · 69/100 · recomendado en «Compactar contexto y tokens»
-- **Qué es:** RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0.
+- **Qué es:** RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Tiene una versión comercial (RTK Pro).
 - **Cuándo elegirlo:** Casos: Reducir salida repetitiva de comandos; Estudiar consumo de contexto por tarea.
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; agente y proyecto de prueba; configuración por agente; hardware prerequisites; API de IA: opcional; Binario para tu sistema; agente y proyecto de prueba; configuración por agente.
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install rtk-ai.rtk` — fuente: https://github.com/rtk-ai/rtk/blob/develop/README.md
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### headroom (`headroom`)
 
 - **Repo:** https://github.com/headroomlabs-ai/headroom · Apache-2.0 · nivel 2 · 61/100 · alternativa en «Compactar contexto y tokens»
-- **Qué es:** Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0. Es muy activo (~80k estrellas, v0.44.0).
+- **Qué es:** Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Reducir salidas extensas de herramientas; Comparar una sesión con y sin compresión.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python compatible; contenido de prueba; agente o cliente MCP si lo conectas; hardware prerequisites; API de IA: opcional; Python compatible; contenido de prueba; agente o cliente MCP si lo conectas.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install headroom-ai` — fuente: https://github.com/headroomlabs-ai/headroom/blob/main/README.md

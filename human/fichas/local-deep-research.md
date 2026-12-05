@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Tiene ~9.6k estrellas (v2.0.1); según su propio README, alcanza ~95% en SimpleQA con Qwen3.6-27B en una RTX 3090 (benchmark del autor).
+Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una medición del autor, que advierte de muestras pequeñas y posible contaminación del benchmark.
 
 ## ¿Qué hace?
 

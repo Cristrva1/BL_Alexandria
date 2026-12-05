@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Es activo (~26k estrellas, v2.13.4) y forma parte de la canalización NVIDIA Verified Skills.
+Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Según su README, forma parte de la canalización NVIDIA Verified Skills, que analiza, evalúa y firma skills antes de publicarlas.
 
 ## ¿Qué hace?
 

@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LiveKit Agents (`livekit-agents`)
 
 - **Repo:** https://github.com/livekit/agents · Apache-2.0 · nivel 2 · 73/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License». Es activo (~15k estrellas, 1.8.12).
+- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License».
 - **Cuándo elegirlo:** Casos: Construir un asistente de voz; Evaluar conversación en tiempo real.
 - **Requisitos:** nivel 2: preparación media; Python; LiveKit; proveedores o modelos locales; micrófono de prueba; hardware prerequisites; API de IA: opcional; Python; LiveKit; proveedores o modelos locales; micrófono de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "livekit-agents[openai,deepgram,cartesia]"` — fuente: https://github.com/livekit/agents/blob/main/README.md
@@ -42,7 +42,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Pipecat (`pipecat`)
 
 - **Repo:** https://github.com/pipecat-ai/pipecat · BSD-2-Clause · nivel 2 · 73/100 · recomendado en «Agentes de voz en tiempo real»
-- **Qué es:** Pipecat, framework open source en Python para agentes de voz y multimodales en tiempo real, creado por Daily. Licencia BSD-2-Clause. Es maduro y muy activo (~17k estrellas, v1.16.0).
+- **Qué es:** Pipecat, framework open source en Python para agentes de voz y multimodales en tiempo real, creado por Daily. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Prototipar un agente de voz; Comparar combinaciones STT/LLM/TTS.
 - **Requisitos:** nivel 2: preparación media; uv; proveedores STT, LLM y TTS; micrófono; transporte local o remoto; hardware prerequisites; API de IA: opcional; uv; proveedores STT, LLM y TTS; micrófono; transporte local o remoto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/pipecat-ai/pipecat/blob/main/README.md
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dograh (`dograh`)
 
 - **Repo:** https://github.com/dograh-hq/dograh · BSD-2-Clause · nivel 2 · 62/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** Dograh AI, plataforma open source y autoalojable para construir agentes de voz, alternativa a Vapi y Retell. Licencia BSD-2-Clause. Tiene ~6k estrellas y es activa (dograh-v1.51.0).
+- **Qué es:** Dograh AI, plataforma open source y autoalojable para construir agentes de voz, alternativa a Vapi y Retell. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Diseñar un agente de voz; Editar un workflow mediante MCP.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba; hardware prerequisites; API de IA: depends; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add dograh-hq/dograh-plugins` — fuente: https://github.com/dograh-hq/dograh/blob/main/docs/deployment/docker.mdx

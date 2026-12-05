@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT. Es muy activo (~49k estrellas, v0.12.1).
+codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT.
 
 ## ¿Qué hace?
 

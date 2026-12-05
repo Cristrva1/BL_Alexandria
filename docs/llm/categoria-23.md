@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TensorRT-LLM (`tensorrt-llm`)
 
 - **Repo:** https://github.com/NVIDIA/TensorRT-LLM · Apache-2.0 · nivel 3 · 77/100
-- **Qué es:** TensorRT LLM, la librería de NVIDIA para optimizar inferencia de LLM y modelos de generación visual en GPU NVIDIA. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION). Es activa (~15k estrellas, v1.2.1).
+- **Qué es:** TensorRT LLM, la librería de NVIDIA para optimizar inferencia de LLM y modelos de generación visual en GPU NVIDIA. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Optimizar inferencia en GPU propia; Estudiar kernels y runtimes de NVIDIA.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado; hardware prerequisites; API de IA: no; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/deployment-guide/deployment-guide-for-glm-5-on-trtllm.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OmniRoute (`omniroute`)
 
 - **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 74/100 · alternativa en «Pasarelas y routers de proveedores LLM»
-- **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Tiene un recuento de estrellas inusualmente alto (~88k) y publica versiones casi a diario (v3.8.53).
+- **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Centralizar proveedores de un agente; Comparar rutas y límites de consumo.
 - **Requisitos:** nivel 3: preparación pesada; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional; hardware prerequisites; API de IA: opcional; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g omniroute` — fuente: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### SGLang (`sglang`)
 
 - **Repo:** https://github.com/sgl-project/sglang · Apache-2.0 · nivel 3 · 68/100 · alternativa en «Servidores de inferencia de alto rendimiento»
-- **Qué es:** SGLang, framework de inferencia para modelos de lenguaje, visión-lenguaje y difusión, de la comunidad sgl-project (LMSYS). Licencia Apache-2.0. Es muy activo (~39k estrellas, v0.5.23).
+- **Qué es:** SGLang, framework de inferencia para modelos de lenguaje, visión-lenguaje y difusión, de la comunidad sgl-project (LMSYS). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Servir un modelo para una aplicación; Estudiar inferencia multimodal.
 - **Requisitos:** nivel 3: preparación pesada; uv; hardware y drivers compatibles; modelo con memoria suficiente; hardware prerequisites; API de IA: no; uv; hardware y drivers compatibles; modelo con memoria suficiente.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install --prerelease=allow sglang` — fuente: https://github.com/sgl-project/sglang/blob/main/README.md
@@ -168,7 +168,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-code-router (`claude-code-router`)
 
 - **Repo:** https://github.com/musistudio/claude-code-router · MIT · nivel 3 · 55/100 · alternativa en «Pasarelas y routers de proveedores LLM»
-- **Qué es:** Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT. Es muy popular (~38k estrellas, v3.1.4).
+- **Qué es:** Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar proveedores desde Claude Code; Organizar perfiles para Codex.
 - **Requisitos:** nivel 3: preparación pesada; Node 22+ o app; proveedor y credenciales; agente de prueba; hardware prerequisites; API de IA: depends; Node 22+ o app; proveedor y credenciales; agente de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/musistudio/claude-code-router/blob/main/README.md
@@ -204,7 +204,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rtk (`rtk`)
 
 - **Repo:** https://github.com/rtk-ai/rtk · Apache-2.0 · nivel 1 · 69/100 · recomendado en «Compactar contexto y tokens»
-- **Qué es:** RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0.
+- **Qué es:** RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Tiene una versión comercial (RTK Pro).
 - **Cuándo elegirlo:** Casos: Reducir salida repetitiva de comandos; Estudiar consumo de contexto por tarea.
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; agente y proyecto de prueba; configuración por agente; hardware prerequisites; API de IA: opcional; Binario para tu sistema; agente y proyecto de prueba; configuración por agente.
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install rtk-ai.rtk` — fuente: https://github.com/rtk-ai/rtk/blob/develop/README.md
@@ -216,7 +216,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### headroom (`headroom`)
 
 - **Repo:** https://github.com/headroomlabs-ai/headroom · Apache-2.0 · nivel 2 · 61/100 · alternativa en «Compactar contexto y tokens»
-- **Qué es:** Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0. Es muy activo (~80k estrellas, v0.44.0).
+- **Qué es:** Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Reducir salidas extensas de herramientas; Comparar una sesión con y sin compresión.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python compatible; contenido de prueba; agente o cliente MCP si lo conectas; hardware prerequisites; API de IA: opcional; Python compatible; contenido de prueba; agente o cliente MCP si lo conectas.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install headroom-ai` — fuente: https://github.com/headroomlabs-ai/headroom/blob/main/README.md
@@ -269,7 +269,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### promptfoo (`promptfoo`)
 
 - **Repo:** https://github.com/promptfoo/promptfoo · MIT · nivel 1 · 79/100 · recomendado en «Evaluación y pruebas de LLM»
-- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Ahora forma parte de OpenAI y sigue siendo open source con licencia MIT. Es muy activo (~27k estrellas, 0.125.1).
+- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
 - **Cuándo elegirlo:** Casos: Evaluar un prompt de soporte; Probar regresiones de un RAG.
 - **Requisitos:** nivel 1: preparación sencilla; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación; hardware prerequisites; API de IA: opcional; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/promptfoo/promptfoo/blob/main/README.md
@@ -286,7 +286,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Opik (`opik`)
 
 - **Repo:** https://github.com/comet-ml/opik · Apache-2.0 · nivel 2 · 75/100 · alternativa en «Observabilidad y trazas de LLM»
-- **Qué es:** Opik, plataforma open source de Comet para observabilidad, evaluación y trazado de agentes de IA. Licencia Apache-2.0 en toda la plataforma (servidor incluido). Es muy activa (~23k estrellas, 2.2.143).
+- **Qué es:** Opik, plataforma open source de Comet para observabilidad, evaluación y trazado de agentes de IA. Licencia Apache-2.0 en toda la plataforma (servidor incluido).
 - **Cuándo elegirlo:** Casos: Depurar una cadena RAG; Revisar fallos con un agente de código.
 - **Requisitos:** nivel 2: preparación media; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP; hardware prerequisites; API de IA: opcional; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/comet-ml/opik/blob/main/README.md
@@ -314,7 +314,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MLflow (`mlflow`)
 
 - **Repo:** https://github.com/mlflow/mlflow · Apache-2.0 · nivel 1 · 70/100 · alternativa en «Observabilidad y trazas de LLM»
-- **Qué es:** MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Es muy madura (~29k estrellas, v3.18.0) y el README cita más de 60 millones de descargas mensuales.
+- **Qué es:** MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Su README cita más de 60 millones de descargas mensuales.
 - **Cuándo elegirlo:** Casos: Registrar experimentos de ML; Añadir trazas a una app de IA.
 - **Requisitos:** nivel 1: preparación sencilla; uv o Python; app y datos ficticios; agente opcional para instrumentar; hardware prerequisites; API de IA: opcional; uv o Python; app y datos ficticios; agente opcional para instrumentar.
 - **Instalación (documentada en la fuente; no ejecutada):** `uvx mlflow server` — fuente: https://github.com/mlflow/mlflow/blob/master/README.md
@@ -326,7 +326,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepEval (`deepeval`)
 
 - **Repo:** https://github.com/confident-ai/deepeval · Apache-2.0 · nivel 2 · 64/100 · alternativa en «Evaluación y pruebas de LLM»
-- **Qué es:** DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0. Es muy activo (~19k estrellas, python-v4.2.4).
+- **Qué es:** DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Detectar regresiones de un chatbot; Probar relevancia de respuestas RAG.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan; hardware prerequisites; API de IA: opcional; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U deepeval` — fuente: https://github.com/confident-ai/deepeval/blob/main/README.md
@@ -338,7 +338,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### loguru (`loguru`)
 
 - **Repo:** https://github.com/Delgan/loguru · MIT · nivel 2 · 62/100
-- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT. Es madura y muy usada (~24k estrellas, 0.8.0).
+- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Depurar una automatización; Añadir logs legibles a una app.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script de prueba; hardware prerequisites; API de IA: no; Python; script de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install loguru` — fuente: https://github.com/Delgan/loguru/blob/master/README.md
@@ -388,7 +388,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NeMo Guardrails (`guardrails`)
 
 - **Repo:** https://github.com/NVIDIA-NeMo/Guardrails · Apache-2.0 · nivel 2 · 52/100
-- **Qué es:** NeMo Guardrails, toolkit open source de NVIDIA para añadir barreras programables a aplicaciones conversacionales con LLM. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION). Es activo (~7.5k estrellas, v0.24.1).
+- **Qué es:** NeMo Guardrails, toolkit open source de NVIDIA para añadir barreras programables a aplicaciones conversacionales con LLM. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Guiar un asistente de soporte; Evaluar controles de una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; app conversacional; configuración Colang; modelo según rails; hardware prerequisites; API de IA: depends; Python; app conversacional; configuración Colang; modelo según rails.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install nemoguardrails` — fuente: https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/README.md
@@ -399,7 +399,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ragas (`ragas`)
 
 - **Repo:** https://github.com/vibrantlabsai/ragas · Apache-2.0 · nivel 2 · 52/100 · alternativa en «Evaluación y pruebas de LLM»
-- **Qué es:** Ragas, librería para evaluar y optimizar aplicaciones de LLM y RAG, ahora bajo la organización vibrantlabsai. Licencia Apache-2.0. Es activa (~16k estrellas, v0.4.4).
+- **Qué es:** Ragas, librería para evaluar y optimizar aplicaciones de LLM y RAG, ahora bajo la organización vibrantlabsai. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Medir un RAG con datos controlados; Comparar versiones de una cadena.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dataset de evaluación; modelo y embeddings configurados; hardware prerequisites; API de IA: depends; Python; dataset de evaluación; modelo y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install ragas` — fuente: https://github.com/vibrantlabsai/ragas/blob/main/README.md
@@ -411,7 +411,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Claude-Code-Usage-Monitor (`claude-code-usage-monitor`)
 
 - **Repo:** https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor · MIT · nivel 2 · 51/100
-- **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Es popular (~9k estrellas, v4.0.0) y su último cambio es de julio de 2026.
+- **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Su último cambio es de junio de 2026.
 - **Cuándo elegirlo:** Casos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota.
 - **Requisitos:** nivel 2: preparación media; uv o Python compatible; datos de uso de Claude Code; hardware prerequisites; API de IA: no; uv o Python compatible; datos de uso de Claude Code.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor/blob/main/README.md

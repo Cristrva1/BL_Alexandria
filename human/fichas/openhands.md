@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Es muy activo (~94k estrellas, v1.40.0).
+OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Última versión: v1.49.0 (5 de diciembre de 2026).
 
 ## ¿Qué hace?
 

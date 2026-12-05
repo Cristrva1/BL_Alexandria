@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Tiene un recuento de estrellas inusualmente alto (~88k) y publica versiones casi a diario (v3.8.53).
+OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
 
 ## ¿Qué hace?
 

@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `ollama` | motores | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
+| `ollama` | motores | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
 | `llama-cpp` | motores | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 78 | MIT (OSI permisiva) | alternativa |
 | `localai` | motores | Servidor de IA local compatible con la API de OpenAI para texto, imagen, voz y… | 2 Intermedio | 72 | MIT (OSI permisiva) | alternativa |
 | `exo` | motores | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -35,13 +35,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 | `open-webui` | chats | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI… | 1 Básico | 74 | Open WebUI License (BSD-3-Clause + cláusula de marca) (source-available) | recomendado |
 | `cherry-studio` | chats | App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de… | 1 Básico | 72 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `lobehub` | chats | Espacio de trabajo con super-agentes y una interfaz de chat moderna… | 2 Intermedio | 70 | LobeHub Community License (Apache-2.0 + condiciones) (source-available) | alternativa |
-| `librechat` | chats | Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola… | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
+| `librechat` | chats | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
 | `jan` | chats | Aplicación de escritorio para conversar con modelos locales y configurar… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
 | `nextchat` | chats | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
 | `chatbox` | chats | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos… | 1 Básico | 52 | GPL-3.0 (OSI copyleft) | alternativa |
 | `sillytavern` | chats | Interfaz local avanzada para chatear con LLM: une muchas APIs, personajes, rol… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `textgen` | chats | App open source para LLM locales con texto, visión, herramientas y API… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `anything-llm` | workspaces | App todo en uno para chatear con tus documentos y usar agentes con modelos… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
+| `anything-llm` | workspaces | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
 | `odysseus` | workspaces | Workspace auto-hospedado que unifica chats, research, documentos, correo… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `private-gpt` | workspaces | Capa de API completa para apps de IA privadas sobre modelos locales: RAG… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `hermes-desktop` | workspaces | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ollama (`ollama`)
 
 - **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 85/100 · recomendado en «Motores para correr LLM en local»
-- **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Es muy madura y popular (~187k estrellas, v0.40.x).
+- **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
 - **Cuándo elegirlo:** Casos: Probar un LLM local; Conectar un modelo local a Codex CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial para tu sistema; RAM y disco adecuados al modelo; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; RAM y disco adecuados al modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install ollama` — fuente: https://github.com/ollama/ollama/blob/main/README.md
@@ -334,7 +334,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AnythingLLM (`anything-llm`)
 
 - **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 79/100 · recomendado en «Workspaces privados con documentos y chat»
-- **Qué es:** Aplicación de IA «todo en uno» de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android. Madura y activa (v1.19.0).
+- **Qué es:** Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.
 - **Cuándo elegirlo:** Casos: Consultar documentación propia; Separar bases de conocimiento por proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; App de escritorio o Docker; LLM y embeddings; documento de prueba; hardware prerequisites; API de IA: opcional; App de escritorio o Docker; LLM y embeddings; documento de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md

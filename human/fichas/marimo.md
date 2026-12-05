@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0. Es maduro y activo (~24k estrellas, 0.25.2).
+marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

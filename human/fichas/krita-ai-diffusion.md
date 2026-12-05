@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0. Es maduro (~11k estrellas, v1.53.0).
+Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Ahora forma parte de OpenAI y sigue siendo open source con licencia MIT. Es muy activo (~27k estrellas, 0.125.1).
+Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
 
 ## ¿Qué hace?
 

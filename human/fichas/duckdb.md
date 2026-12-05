@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).
+DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 
 ## ¿Qué hace?
 

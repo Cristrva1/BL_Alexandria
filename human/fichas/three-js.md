@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT. Es muy madura (~119k estrellas, r187).
+three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT.
 
 ## ¿Qué hace?
 

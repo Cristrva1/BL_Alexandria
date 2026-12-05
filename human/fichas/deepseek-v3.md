@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DeepSeek-V3, modelo de lenguaje MoE de DeepSeek con 671B parámetros totales y 37B activos por token. El código es MIT y los pesos usan un Model Agreement propio. El repo tiene ~105k estrellas, pero no se actualiza desde agosto de 2025 y DeepSeek ha publicado versiones posteriores.
+DeepSeek-V3, modelo de lenguaje MoE de DeepSeek con 671B parámetros totales y 37B activos por token. El código es MIT y los pesos usan un Model Agreement propio. El repo no se actualiza desde agosto de 2025; DeepSeek publica sus versiones posteriores en Hugging Face (por ejemplo, DeepSeek-V4.1-Flash, septiembre de 2026).
 
 ## ¿Qué hace?
 

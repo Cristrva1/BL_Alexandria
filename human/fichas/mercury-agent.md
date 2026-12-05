@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Mercury, agente personal open source «con alma» (personalidad escrita por el usuario), de cosmicstack-labs. Licencia MIT. Tiene ~4k estrellas.
+Mercury, agente personal open source «con alma» (personalidad escrita por el usuario), de cosmicstack-labs. Licencia MIT.
 
 ## ¿Qué hace?
 

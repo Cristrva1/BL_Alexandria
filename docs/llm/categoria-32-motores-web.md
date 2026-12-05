@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Lightpanda (`lightpanda`)
 
 - **Repo:** https://github.com/lightpanda-io/browser · AGPL-3.0 · nivel 1 · 73/100
-- **Qué es:** Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0. Tiene ~42k estrellas (v1.0.4).
+- **Qué es:** Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Preparar navegación headless; Explorar un agente con modelo local.
 - **Requisitos:** nivel 1: preparación sencilla; Binario compatible o Docker; agente o proveedor opcional; sitio de prueba; hardware prerequisites; API de IA: opcional; Binario compatible o Docker; agente o proveedor opcional; sitio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install lightpanda-io/browser/lightpanda` — fuente: https://github.com/lightpanda-io/browser/blob/main/README.md

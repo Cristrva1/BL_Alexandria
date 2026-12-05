@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT. Es muy popular (~53k estrellas, 1.1.0).
+Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT.
 
 ## ¿Qué hace?
 

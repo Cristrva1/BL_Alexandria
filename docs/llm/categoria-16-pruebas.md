@@ -22,7 +22,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `mitmproxy` | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
 | `locust` | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
 | `juice-shop` | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 75 | MIT (OSI permisiva) | recomendado |
-| `zaproxy` | Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
+| `zaproxy` | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sqlmap` | Herramienta de pruebas de penetración que detecta y explota automáticamente… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `wireshark` | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 72 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `k6` | Herramienta de pruebas de carga para medir cómo responden aplicaciones y… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -30,7 +30,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `ffuf` | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
 | `aflplusplus` | Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software… | 4 Experto | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `bettercap` | Framework MITM/red/Wi-Fi: sniffing, proxying y ataques de red en ejercicios con… | 2 Intermedio | 64 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `hashcat` | Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más… | 2 Intermedio | 62 | MIT (sin licencia detectada) | recomendado |
+| `hashcat` | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara… | 2 Intermedio | 62 | MIT (sin licencia detectada) | recomendado |
 | `wrongsecrets` | Aplicación vulnerable de OWASP con retos sobre cómo no gestionar secretos en… | 1 Básico | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `nettacker` | Marco OWASP de pruebas de penetración automatizadas: escaneo de puertos… | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `dirsearch` | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en… | 1 Básico | 58 | — (OSI copyleft) | alternativa |
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Nuclei (`nuclei`)
 
 - **Repo:** https://github.com/projectdiscovery/nuclei · MIT · nivel 1 · 85/100
-- **Qué es:** Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Muy activo; las plantillas las aporta una comunidad grande.
+- **Qué es:** Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Las plantillas las aporta su comunidad.
 - **Cuándo elegirlo:** Casos: revisar tus propios servicios expuestos frente a CVE recientes; añadir pruebas de regresión de seguridad a un pipeline de CI.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest` — fuente: https://github.com/projectdiscovery/nuclei/blob/dev/README.md
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mitmproxy (`mitmproxy`)
 
 - **Repo:** https://github.com/mitmproxy/mitmproxy · MIT · nivel 2 · 79/100
-- **Qué es:** Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT. Es muy maduro y activo (~47k estrellas, v12.3.1).
+- **Qué es:** Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Depurar llamadas HTTP de una app propia; Comprender un error de integración de desarrollo.
 - **Requisitos:** nivel 2: preparación media; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo; hardware prerequisites; API de IA: no; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run --rm -it -v ~/.mitmproxy:/home/mitmproxy/.mitmproxy -p 8080:8080 mitmproxy/mitmproxy` — fuente: https://github.com/mitmproxy/mitmproxy/blob/main/release/docker/DockerHub-README.md
@@ -75,7 +75,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Locust (`locust`)
 
 - **Repo:** https://github.com/locustio/locust · MIT · nivel 1 · 78/100 · recomendado en «Pruebas de carga»
-- **Qué es:** Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio. Muy madura.
+- **Qué es:** Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio.
 - **Cuándo elegirlo:** Casos: medir cuántos usuarios concurrentes aguanta tu API; reproducir un flujo de usuario realista con login y varias peticiones.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, package.json, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --prefer-binary locust` — fuente: https://github.com/locustio/locust/blob/master/docs/installation.rst
@@ -99,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ZAP (Zed Attack Proxy) (`zaproxy`)
 
 - **Repo:** https://github.com/zaproxy/zaproxy · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Proxies de pruebas de aplicaciones web»
-- **Qué es:** Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx. Muy maduro y comunitario.
+- **Qué es:** Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx.
 - **Cuándo elegirlo:** Casos: buscar vulnerabilidades comunes en tu aplicación web durante el desarrollo; integrar un escaneo DAST en el pipeline de CI.
 - **Requisitos:** nivel 2: preparación media; Java; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/zaproxy/zaproxy/blob/main/README.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### sqlmap (`sqlmap`)
 
 - **Repo:** https://github.com/sqlmapproject/sqlmap · GPL-2.0 · nivel 1 · 73/100
-- **Qué es:** Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar. Muy madura y activa desde 2006.
+- **Qué es:** Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar.
 - **Cuándo elegirlo:** Casos: comprobar si un formulario de tu aplicación es vulnerable a inyección SQL; reproducir un hallazgo de inyección en una auditoría autorizada.
 - **Requisitos:** nivel 1: preparación sencilla; Python; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sqlmapproject/sqlmap/blob/master/README.md
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### k6 (`k6`)
 
 - **Repo:** https://github.com/grafana/k6 · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Pruebas de carga»
-- **Qué es:** Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0. Es muy madura y activa (~32k estrellas, v2.4.0).
+- **Qué es:** Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Medir un endpoint en desarrollo; Definir un umbral reproducible de rendimiento.
 - **Requisitos:** nivel 2: preparación media; Binario k6; servicio propio de prueba; script JavaScript; hardware prerequisites; API de IA: no; Binario k6; servicio propio de prueba; script JavaScript.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://grafana.com/docs/k6/latest/set-up/install-k6/
@@ -190,7 +190,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hashcat (`hashcat`)
 
 - **Repo:** https://github.com/hashcat/hashcat · MIT · nivel 2 · 62/100 · recomendado en «Cracking de contraseñas»
-- **Qué es:** Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube. Muy madura y activa.
+- **Qué es:** Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube.
 - **Cuándo elegirlo:** Casos: auditar la fortaleza de las contraseñas de tu organización a partir de hashes autorizados; recuperar la contraseña de un archivo propio olvidado.
 - **Requisitos:** nivel 2: preparación media; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/hashcat/hashcat/blob/master/README.md

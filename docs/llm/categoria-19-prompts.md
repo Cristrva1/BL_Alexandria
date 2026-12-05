@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### prompts.chat (`prompts-chat`)
 
 - **Repo:** https://github.com/f/prompts.chat · MIT (código) + CC0-1.0 (prompts) · nivel 1 · 69/100 · recomendado en «Colecciones de prompts»
-- **Qué es:** La biblioteca de prompts open source más grande, mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022).
+- **Qué es:** Biblioteca de prompts open source mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv…
 - **Cuándo elegirlo:** Casos: Encontrar una plantilla para estudiar; Compartir una biblioteca interna de prompts.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador para explorar; Node y cliente MCP si conectas la biblioteca; hardware prerequisites; API de IA: no; Navegador para explorar; Node y cliente MCP si conectas la biblioteca.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add f/prompts.chat` — fuente: https://github.com/f/prompts.chat/blob/main/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### system-prompts-and-models-of-ai-tools (`system-prompts-and-models-of-ai-tools`)
 
 - **Repo:** https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools · GPL-3.0 · nivel 1 · 58/100
-- **Qué es:** Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf. Es muy popular (~145k estrellas).
+- **Qué es:** Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf.
 - **Cuándo elegirlo:** Casos: Estudiar instrucciones de herramientas de código; Preparar una plantilla propia de sistema.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; interés en diseño de instrucciones; hardware prerequisites; API de IA: no; Navegador; interés en diseño de instrucciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Prompt Engineering Guide (`prompt-engineering-guide`)
 
 - **Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide · MIT · nivel 1 · 55/100
-- **Qué es:** Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar.
+- **Qué es:** Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. El repositorio se actualiza poco: el último commit es del 11 de marzo de 2026.
 - **Cuándo elegirlo:** Casos: Aprender a pedir un resumen estructurado; Comparar técnicas de prompting antes de elegir una.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; pregunta de ejemplo; hardware prerequisites; API de IA: no; Navegador; pregunta de ejemplo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/README.md

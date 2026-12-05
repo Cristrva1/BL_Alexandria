@@ -33,10 +33,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mermaid (`mermaid`)
 
 - **Repo:** https://github.com/mermaid-js/mermaid · MIT · nivel 2 · 78/100 · recomendado en «Diagramas como código»
-- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Es madura y muy extendida (~91k estrellas), y tiene soporte nativo en GitHub, Slidev y muchas otras herramientas.
+- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Según su README, GitHub y otras aplicaciones muestran sus diagramas directamente en archivos Markdown.
 - **Cuándo elegirlo:** Casos: Documentar un proceso; Preparar un diagrama de secuencia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Editor o entorno que renderice Mermaid; texto del proceso; hardware prerequisites; API de IA: no; Editor o entorno que renderice Mermaid; texto del proceso.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md
 - **Primera prueba propuesta (no ejecutada):** Escribe un flujo con una decisión y comprueba que sus flechas representan el proceso real Éxito: Puedes relacionar cada nodo con un paso
 - **Combina con:** `slidev` [31/slides], `claude-code` [20/terminal], `archify`, `marp` [31/slides], `reveal.js` [31/slides], `drawio`
 - **Alternativas:** `d2`, `plantuml`, `excalidraw`
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### diagram-design (`diagram-design`)
 
 - **Repo:** https://github.com/cathrynlavery/diagram-design · MIT · nivel 2 · 56/100 · alternativa en «Skills de diagramas de arquitectura»
-- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, tiene ~67k estrellas y sin releases.
+- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.
 - **Cuándo elegirlo:** Casos: Documentar un proceso comercial; Explicar una arquitectura con SVG.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proceso descrito; marca opcional; navegador; hardware prerequisites; API de IA: no; Agente compatible; proceso descrito; marca opcional; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add cathrynlavery/diagram-design` — fuente: https://github.com/cathrynlavery/diagram-design/blob/main/README.md

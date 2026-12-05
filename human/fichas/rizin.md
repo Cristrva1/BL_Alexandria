@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0. Es activo (~4k estrellas, v0.9.1).
+Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
 
 ## ¿Qué hace?
 
@@ -112,7 +112,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables
+**Limitaciones:** Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables. Avisos de seguridad publicados el 28 de noviembre de 2026 (entre ellos GHSA-hpq2-24jp-rw63, inyección de comandos en `mv`) afectan a la v0.9.1 y anteriores; a 5 de diciembre de 2026 no hay versión corregida publicada, así que analiza archivos de origen desconocido en una máquina aislada.
 
 ## Stack y modelos
 

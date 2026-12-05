@@ -37,7 +37,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `mitmproxy` | pruebas | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
 | `locust` | pruebas | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
 | `juice-shop` | pruebas | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 75 | MIT (OSI permisiva) | recomendado |
-| `zaproxy` | pruebas | Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
+| `zaproxy` | pruebas | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sqlmap` | pruebas | Herramienta de pruebas de penetración que detecta y explota automáticamente… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `wireshark` | pruebas | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 72 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `k6` | pruebas | Herramienta de pruebas de carga para medir cómo responden aplicaciones y… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -45,7 +45,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `ffuf` | pruebas | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
 | `aflplusplus` | pruebas | Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software… | 4 Experto | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `bettercap` | pruebas | Framework MITM/red/Wi-Fi: sniffing, proxying y ataques de red en ejercicios con… | 2 Intermedio | 64 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `hashcat` | pruebas | Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más… | 2 Intermedio | 62 | MIT (sin licencia detectada) | recomendado |
+| `hashcat` | pruebas | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara… | 2 Intermedio | 62 | MIT (sin licencia detectada) | recomendado |
 | `wrongsecrets` | pruebas | Aplicación vulnerable de OWASP con retos sobre cómo no gestionar secretos en… | 1 Básico | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `nettacker` | pruebas | Marco OWASP de pruebas de penetración automatizadas: escaneo de puertos… | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `dirsearch` | pruebas | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en… | 1 Básico | 58 | — (OSI copyleft) | alternativa |
@@ -67,7 +67,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `interactsh` | reconocimiento | Servidor de callbacks OOB para detectar SSRF, XXE y vulnerabilidades ciegas con… | 2 Intermedio | 60 | MIT (OSI permisiva) | sin grupo |
 | `nmap` | reconocimiento | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas… | 1 Básico | 60 | NPSL (no OSI) (OSI copyleft) | sin grupo |
 | `dnsx` | reconocimiento | Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `rustscan` | reconocimiento | Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `rustscan` | reconocimiento | Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `masscan` | reconocimiento | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `metasploit` | explotacion-c2 | Framework de referencia para pruebas de penetración: módulos de exploits… | 3 Avanzado | 73 | BSD-3-Clause (OSI copyleft) | sin grupo |
 | `peass-ng` | explotacion-c2 | LinPEAS/WinPEAS: scripts y binarios que enumeran rutas de escalada de… | 3 Avanzado | 73 | GPL-2.0-or-later (con aclaraciones) (OSI copyleft) | sin grupo |

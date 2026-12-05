@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. Es madura (~46k estrellas, v3.70.2) y la mantiene una sola persona.
+LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. La mantiene una sola persona.
 
 ## ¿Qué hace?
 

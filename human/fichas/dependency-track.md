@@ -93,7 +93,7 @@ Comando copiado literalmente de la documentación oficial enlazada desde el READ
 
 ## Tu primera prueba
 
-Despliega el stack de prueba con el docker-compose.yml de la documentación oficial y sube un SBOM CycloneDX de un proyecto propio..
+Sigue el tutorial Quickstart de la documentación de la versión 5 para levantar una instancia local con Docker Compose y sube un SBOM CycloneDX de un proyecto propio..
 
 **Qué comprobar:** Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web..
 
@@ -110,7 +110,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: subir el SBOM de cada build en CI y recibir avisos cuando aparece un CVE nuevo en una dependencia; auditar licencias de componentes de toda la cartera de aplicaciones | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Requiere al menos 4 GB de RAM para el servidor API según la documentación; la primera sincronización de fuentes de vulnerabilidades tarda.
+**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. La versión 4 deja de tener soporte en diciembre de 2026 y la actual es la 5; consulta sus requisitos de memoria en la documentación de la versión 5. La primera sincronización de fuentes de vulnerabilidades tarda.
 
 ## Stack y modelos
 

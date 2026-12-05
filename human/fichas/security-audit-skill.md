@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Es muy popular (~73k estrellas, sin releases) y fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
+Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
 
 ## ¿Qué hace?
 

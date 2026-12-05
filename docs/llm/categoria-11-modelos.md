@@ -28,7 +28,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### diffusers (`diffusers`)
 
 - **Repo:** https://github.com/huggingface/diffusers · Apache-2.0 · nivel 3 · 78/100
-- **Qué es:** Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0. Es muy madura (~35k estrellas, v0.43.0).
+- **Qué es:** Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Integrar generación de imágenes en Python; Experimentar con modelos de video o audio compatibles.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes; hardware prerequisites; API de IA: no; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --upgrade diffusers[torch]` — fuente: https://github.com/huggingface/diffusers/blob/main/README.md

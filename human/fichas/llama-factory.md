@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Es maduro (~76k estrellas, v0.9.5) y está citado por empresas como Amazon y NVIDIA.
+LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Según su README, lo usan Amazon, NVIDIA y Aliyun, entre otros.
 
 ## ¿Qué hace?
 

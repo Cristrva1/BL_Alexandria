@@ -40,7 +40,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `open-design` | diseno | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 78 | Apache-2.0 (OSI permisiva) | recomendado |
 | `excalidraw` | diseno | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
 | `penpot` | diseno | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 68 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `onlook` | diseno | Editor visual con IA para construir, estilar y editar apps React y Tailwind… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | alternativa |
+| `onlook` | diseno | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | alternativa |
 | `plasmic` | diseno | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
 | `tldraw` | diseno | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
 | `copilotkit` | ia-ui | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 69 | MIT (OSI permisiva) | recomendado |
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ant Design (`ant-design`)
 
 - **Repo:** https://github.com/ant-design/ant-design · MIT · nivel 2 · 77/100 · recomendado en «Bibliotecas de componentes React»
-- **Qué es:** Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Es muy madura (versión 6.7.0, ~100k estrellas), está escrita en TypeScript y se financia con patrocinios en Open Collective.
+- **Qué es:** Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Está escrita en TypeScript y se financia con patrocinios en Open Collective.
 - **Cuándo elegirlo:** Casos: Crear un panel administrativo; Montar formularios de gestión.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; gestor de paquetes; hardware prerequisites; API de IA: no; React; Node; gestor de paquetes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install antd` — fuente: https://github.com/ant-design/ant-design/blob/master/README.md
@@ -82,7 +82,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TanStack Query (`tanstack-query`)
 
 - **Repo:** https://github.com/TanStack/query · MIT · nivel 2 · 74/100 · recomendado en «Obtención de datos en React»
-- **Qué es:** Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Proyecto maduro (desde 2019), ~50k estrellas, con publicaciones frecuentes (última: noviembre de 2026).
+- **Qué es:** Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Existe desde 2019 y publica versiones con frecuencia.
 - **Cuándo elegirlo:** Casos: Cachear y revalidar datos de una API en una app React; Mostrar estados de carga y error sin estado global manual.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/TanStack/query/blob/main/README.md
@@ -163,7 +163,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### React Bits (`react-bits`)
 
 - **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 59/100 · recomendado en «Componentes animados para React»
-- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal.
+- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
 - **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
@@ -221,7 +221,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### magicui (`magicui`)
 
 - **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 53/100 · alternativa en «Componentes animados para React»
-- **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI. Es popular (~23k estrellas) y activa.
+- **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://magicui.design/docs
@@ -244,7 +244,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### daisyUI (`daisyui`)
 
 - **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 65/100
-- **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi, la más popular de su tipo según el README. Es madura y activa (daisyUI 5, v5.8.1).
+- **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.
 - **Cuándo elegirlo:** Casos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto con Tailwind compatible; Node y gestor de paquetes; hardware prerequisites; API de IA: no; Proyecto con Tailwind compatible; Node y gestor de paquetes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -D daisyui@latest` — fuente: https://daisyui.com/docs/install/
@@ -256,7 +256,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### normalize.css (`normalize.css`)
 
 - **Repo:** https://github.com/necolas/normalize.css · MIT · nivel 2 · 49/100
-- **Qué es:** Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último push es de junio de 2024: está prácticamente sin mantenimiento, y su lista de compatibilidad…
+- **Qué es:** Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último commit en la rama principal es de noviembre de 2018 (versión 8.0.1), no recibe mantenimiento…
 - **Cuándo elegirlo:** Casos: Unificar una base de estilos; Reducir diferencias iniciales de formularios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto HTML/CSS; gestor npm o archivo de estilos; hardware prerequisites; API de IA: no; Proyecto HTML/CSS; gestor npm o archivo de estilos.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --save normalize.css` — fuente: https://github.com/necolas/normalize.css/blob/master/README.md
@@ -278,7 +278,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### open-design (`open-design`)
 
 - **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 78/100 · recomendado en «Editores visuales de diseño con IA»
-- **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Es muy activo (open-design-v0.27.1) y ha crecido muy deprisa (~108k estrellas).
+- **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Creado en abril de 2026. Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
 - **Cuándo elegirlo:** Casos: Prototipar un dashboard; Iterar una interfaz con feedback de equipo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows; hardware prerequisites; API de IA: opcional; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nexu-io/open-design/blob/main/README.md
@@ -299,7 +299,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Excalidraw (`excalidraw`)
 
 - **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 70/100 · recomendado en «Pizarras y diagramas a mano alzada»
-- **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Es muy madura y popular (~136k estrellas, v0.18.1). Tiene una versión comercial, Excalidraw+, con funciones para equipos.
+- **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Tiene una versión comercial, Excalidraw+, con funciones para equipos.
 - **Cuándo elegirlo:** Casos: Explicar un flujo a un equipo; Bocetar una interfaz antes de construirla.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador para la app; React solo si integras el componente; hardware prerequisites; API de IA: no; Navegador para la app; React solo si integras el componente.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/excalidraw/excalidraw/blob/master/README.md
@@ -322,14 +322,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Onlook (`onlook`)
 
 - **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 2 · 56/100 · alternativa en «Editores visuales de diseño con IA»
-- **Qué es:** Editor visual open source (Apache-2.0) para diseñar sobre apps Next.js + Tailwind con IA. Es el proyecto que dio origen a Onlook; la empresa construye ahora un producto alojado distinto, en acceso anticipado con lista de espera.
+- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
 - **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI; hardware prerequisites; API de IA: depends; Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/onlook-dev/onlook/blob/main/docs/content/docs/self-hosting/docker-compose.mdx
-- **Primera prueba propuesta (no ejecutada):** Abre una app de prueba, cambia un espaciado visualmente y revisa el diff de código Éxito: El cambio visible corresponde a un cambio identificable en los archivos
-- **Combina con:** `tailwindcss` [9/estilos], `supabase` [22/infraestructura], `ui` [9/componentes]
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
 - **Alternativas:** `open-design`
-- **Riesgos y avisos:** Alternativas (elige una): open-design. Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado.
+- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
 
 ### plasmic (`plasmic`)
 
@@ -369,7 +369,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ai-website-cloner-template (`ai-website-cloner-template`)
 
 - **Repo:** https://github.com/JCodesMore/ai-website-cloner-template · MIT · nivel 2 · 64/100
-- **Qué es:** Plantilla (MIT) de @JCodesMore para que un agente de programación estudie una web de referencia y la recree como app Next.js. Es activa (v0.6.1) y popular (~39k estrellas).
+- **Qué es:** Plantilla (MIT) de @JCodesMore para que un agente de programación estudie una web de referencia y la recree como app Next.js. El README incluye un patrocinio de un servicio de proxies residenciales.
 - **Cuándo elegirlo:** Casos: Estudiar cómo traducir un diseño a componentes; Prototipar una variante de una página propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él, varios servicios con Docker Compose; Node; agente con acceso de navegador; web propia o referencia autorizada; hardware prerequisites; API de IA: no; Node; agente con acceso de navegador; web propia o referencia autorizada.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up app --build` — fuente: https://github.com/JCodesMore/ai-website-cloner-template/blob/master/README.md
@@ -380,14 +380,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### screenshot-to-code (`screenshot-to-code`)
 
 - **Repo:** https://github.com/abi/screenshot-to-code · MIT · nivel 2 · 63/100 · recomendado en «De diseño o captura a código»
-- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Es muy popular (~81k estrellas) y activa, y tiene versión alojada de pago (screenshottocode.com).
+- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
 - **Cuándo elegirlo:** Casos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview; hardware prerequisites; API de IA: depends; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d --build` — fuente: https://github.com/abi/screenshot-to-code/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Carga una captura de una interfaz propia mínima y compara el HTML generado con ella Éxito: Puedes revisar código y vista previa y señalar diferencias
 - **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `playwright` [32/bibliotecas]
 - **Alternativas:** `stitch-sdk`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
+- **Riesgos y avisos:** Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
 
 ### assistant-ui (`assistant-ui`)
 

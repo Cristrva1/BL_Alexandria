@@ -20,7 +20,7 @@ Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, 
 
 ## ¿Qué hace?
 
-Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva [DATO NO VERIFICADO: rendimiento]. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.
+Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva, según el propio proyecto. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.
 
 ## ¿Cómo lo hace?
 

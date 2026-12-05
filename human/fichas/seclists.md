@@ -42,7 +42,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada 2026.2 (2026-10-27) · licencia declarada MIT (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/danielmiessler/SecLists#readme) · [2](https://owasp.org/www-project-seclists/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/danielmiessler/SecLists#readme)</sub>
 
 ## Ver similares
 

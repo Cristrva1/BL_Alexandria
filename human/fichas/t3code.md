@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/pingdotgg/t3c
 
 ## ¿Qué es?
 
-T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Es muy popular (~62k estrellas, v0.1.9).
+T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x (la última, v0.1.14, del 5 de diciembre de 2026).
 
 ## ¿Qué hace?
 

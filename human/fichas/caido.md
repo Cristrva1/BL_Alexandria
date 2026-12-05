@@ -59,7 +59,7 @@ Grupo **Proxies de pruebas de aplicaciones web**: Caido ocupa la posición 2 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ZAP (Zed Attack Proxy)](zaproxy.md) ⭐ recomendado | 74 | Si buscas esto: escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo. |
+| 1 | [ZAP (Zed Attack Proxy)](zaproxy.md) ⭐ recomendado | 74 | Si buscas esto: escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo. |
 | 2 | **Caido** (esta ficha) | 39 | Si buscas esto: proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic); Individual/Team/Enterprise de pago. No es open source. |
 
 ## Acceso, coste y equipo
@@ -130,7 +130,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [ZAP (Zed Attack Proxy)](zaproxy.md) | 16.2k | Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo. |
+| [ZAP (Zed Attack Proxy)](zaproxy.md) | 16.2k | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo. |
 
 ## Enlaces
 

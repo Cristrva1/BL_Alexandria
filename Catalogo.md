@@ -89,7 +89,7 @@ _Catálogos de skills, plugins y métodos generales de desarrollo. Elige según 
 | [wshobson/agents](human/fichas/wshobson-agents.md) | Colección de plugins, agentes y skills con adaptadores documentados para Claude Code, Codex, Antigravity y otros clientes. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [Skills CLI (Vercel Labs)](human/fichas/vercel-skills.md) | Instala, lista, actualiza y quita skills de agentes de código desde un repositorio o una carpeta propia, en Claude Code, Codex y otros agentes. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Awesome GitHub Copilot](human/fichas/awesome-copilot.md) | Colección comunitaria de GitHub con agentes, instrucciones, skills, hooks y plugins para personalizar GitHub Copilot. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
-| [Awesome Agent Skills](human/fichas/awesome-agent-skills.md) | Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🟢 fácil |
+| [Awesome Agent Skills](human/fichas/awesome-agent-skills.md) | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🟢 fácil |
 | [Claude Code Templates](human/fichas/claude-code-templates.md) | Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🟡 medio |
 | [Awesome Claude Code Subagents](human/fichas/awesome-claude-code-subagents.md) | Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🟡 medio |
 | [skills](human/fichas/google-skills.md) | Colección de skills para trabajar con productos y tecnologías de Google desde agentes de programación compatibles. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
@@ -107,7 +107,7 @@ _Catálogos de skills, plugins y métodos generales de desarrollo. Elige según 
 | [superpowers](human/fichas/superpowers.md) | Metodología completa de desarrollo para agentes construida sobre skills composables más instrucciones que aseguran que el agente realmente las invoque. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [ECC](human/fichas/ecc.md) | Sistema de skills, hooks y configuración para agentes de código, con rutas nativas y adaptadores cuya capacidad varía según el cliente. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🔴 pesado |
 | [andrej-karpathy-skills](human/fichas/andrej-karpathy-skills.md) | Instrucciones para declarar supuestos, simplificar cambios y comprobar objetivos al programar, inspiradas en observaciones de Karpathy. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
-| [Ponytail](human/fichas/ponytail.md) | Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
+| [Ponytail](human/fichas/ponytail.md) | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [Spec Kit](human/fichas/spec-kit.md) | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [gstack](human/fichas/gstack.md) | Conjunto de skills y herramientas para organizar planificación, implementación, revisión y pruebas con Claude Code. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
 | [BMAD Method](human/fichas/bmad-method.md) | Metodología ágil con agentes especializados (analista, PM, arquitecto, dev) para desarrollar con IA. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
@@ -222,7 +222,7 @@ _Buscadores, crawlers, extracción y seguimiento de páginas o redes. Para hacer
 | [ArchiveBox](human/fichas/archivebox.md) | Archivador web auto-hospedado que guarda páginas en HTML, PDF, capturas y medios. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [FreshRSS](human/fichas/freshrss.md) | Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps móviles, WebSub, extracción por XPath y extensiones. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 | [wallabag](human/fichas/wallabag.md) | Aplicación autoalojada para guardar páginas web y leerlas más tarde sin distracciones, con apps móviles y extensión de navegador. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
-| [Miniflux](human/fichas/miniflux.md) | Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| [Miniflux](human/fichas/miniflux.md) | Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 
 ### Redes sociales y descarga de medios
 
@@ -293,7 +293,7 @@ _Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene cont
 | [OpenViking](human/fichas/openviking.md) | Base de contexto para agentes que organiza memoria, documentos y skills y permite consultar esa información. | Depende de la ruta elegida | ⚙️ plataforma | 🔴 pesado |
 | [cognee](human/fichas/cognee.md) | Plataforma de memoria para agentes que combina grafos de conocimiento y vectores, usable con modelos pequeños. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
 | [Graphiti](human/fichas/graphiti.md) | Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes. | Depende de la ruta elegida | 📚 librería/SDK | 🟡 medio |
-| [supermemory](human/fichas/supermemory.md) | Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local. | Depende de la ruta elegida | ⚙️ plataforma | 🟢 fácil |
+| [supermemory](human/fichas/supermemory.md) | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local. | Depende de la ruta elegida | ⚙️ plataforma | 🟢 fácil |
 | [agentmemory](human/fichas/agentmemory.md) | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex…), construida sobre el motor iii y expuesta como capa común entre clientes. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
 | [Engram](human/fichas/engram.md) | Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟢 fácil |
 | [Letta](human/fichas/letta.md) | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente reescribe con el tiempo. | Depende de la ruta elegida | ⚙️ plataforma | 🟡 medio |
@@ -310,7 +310,7 @@ _Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene cont
 | [graphrag](human/fichas/graphrag.md) | Sistema de RAG de Microsoft que recupera información sobre un grafo de conocimiento extraído del corpus, en lugar de buscar solo fragmentos sueltos por similitud. | Depende de la ruta elegida | 📚 librería/SDK | 🟡 medio |
 | [onyx](human/fichas/onyx.md) | Plataforma de chat y búsqueda con IA sobre fuentes de una organización, con conectores y control de acceso. | Depende de la ruta elegida | 🖥️ app | 🟡 medio |
 | [kotaemon](human/fichas/kotaemon.md) | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos locales o por API y soporte de GraphRAG y LightRAG. | API de IA opcional | 🖥️ app | 🟡 medio |
-| [txtai](human/fichas/txtai.md) | Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
+| [txtai](human/fichas/txtai.md) | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
 | [Chonkie](human/fichas/chonkie.md) | Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [agentic-rag-for-dummies](human/fichas/agentic-rag-for-dummies.md) | Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta local basada en Ollama. | Depende de la ruta elegida | 📚 librería/SDK | 🟡 medio |
 
@@ -321,7 +321,7 @@ _Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene cont
 | ⭐ [Qdrant](human/fichas/qdrant.md) | Base de datos vectorial de alto rendimiento escrita en Rust, con filtros y búsqueda híbrida. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟢 fácil |
 | [Milvus](human/fichas/milvus.md) | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de millones de vectores. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🔴 pesado |
 | [Faiss](human/fichas/faiss.md) | Librería de Meta para búsqueda de similitud y clustering de vectores densos, en CPU y GPU. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
-| [Chroma](human/fichas/chroma.md) | Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟢 fácil |
+| [Chroma](human/fichas/chroma.md) | Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟢 fácil |
 | [pgvector](human/fichas/pgvector.md) | Extensión de PostgreSQL para búsqueda de similitud vectorial junto a tus datos relacionales. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [turbovec](human/fichas/turbovec.md) | Librería de búsqueda vectorial rápida basada en la cuantización TurboQuant, pensada como capa de recuperación embebida. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [Weaviate](human/fichas/weaviate.md) | Base de datos vectorial nativa de la nube que guarda objetos y vectores, con búsqueda híbrida, filtros, RAG y vectorización integrada. | API de IA opcional | ⚙️ plataforma | 🟡 medio |
@@ -350,7 +350,7 @@ _Índices de código, análisis, calidad, benchmarks y herramientas de desarroll
 |---|---|---|---|---|
 | ⭐ [ast-grep](human/fichas/ast-grep.md) | CLI en Rust para búsqueda estructural, lint y reescritura de código usando patrones que parecen código. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Open Code Review](human/fichas/open-code-review.md) | Revisa cambios de código con reglas y un informe guiado, usando su propio proveedor de IA o el asistente de programación que ya tienes. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
-| [Ruff](human/fichas/ruff.md) | Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
+| [Ruff](human/fichas/ruff.md) | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Gitleaks](human/fichas/gitleaks.md) | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [TruffleHog](human/fichas/trufflehog.md) | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Biome](human/fichas/biome.md) | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por CLI y LSP. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
@@ -382,7 +382,7 @@ _Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiz
 
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
-| ⭐ [Ollama](human/fichas/ollama.md) | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
+| ⭐ [Ollama](human/fichas/ollama.md) | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
 | [llama.cpp](human/fichas/llama-cpp.md) | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi cualquier equipo. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
 | [LocalAI](human/fichas/localai.md) | Servidor de IA local compatible con la API de OpenAI para texto, imagen, voz y video, sin GPU obligatoria. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
 | [exo](human/fichas/exo.md) | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u oficina. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
@@ -407,7 +407,7 @@ _Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiz
 | [LobeHub](human/fichas/lobehub.md) | Espacio de trabajo con super-agentes y una interfaz de chat moderna, multi-proveedor y extensible. | Depende de la ruta elegida | 🖥️ app | 🟢 fácil |
 | [Cherry Studio](human/fichas/cherry-studio.md) | App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de productividad. | API de IA opcional | 🖥️ app | 🟢 fácil |
 | [Text Generation WebUI](human/fichas/textgen.md) | App open source para LLM locales con texto, visión, herramientas y API compatible con OpenAI y Anthropic. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
-| [LibreChat](human/fichas/librechat.md) | Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada. | API de IA opcional | 🖥️ app | 🟡 medio |
+| [LibreChat](human/fichas/librechat.md) | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [chatbox](human/fichas/chatbox.md) | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos locales desde una interfaz común. | API de IA opcional | 🖥️ app | 🟢 fácil |
 | [SillyTavern](human/fichas/sillytavern.md) | Interfaz local avanzada para chatear con LLM: une muchas APIs, personajes, rol, generación de imágenes, voz y extensiones. | API de IA opcional | 🖥️ app | 🟡 medio |
 
@@ -415,7 +415,7 @@ _Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiz
 
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
-| ⭐ [AnythingLLM](human/fichas/anything-llm.md) | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. | API de IA opcional | 🖥️ app | 🟢 fácil |
+| ⭐ [AnythingLLM](human/fichas/anything-llm.md) | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. | API de IA opcional | 🖥️ app | 🟢 fácil |
 | [odysseus](human/fichas/odysseus.md) | Workspace auto-hospedado que unifica chats, research, documentos, correo, calendario y tareas operados por agentes locales, a modo de centro administrativo personal privado. | Depende de la ruta elegida | ⚙️ plataforma | 🔴 pesado |
 | [PrivateGPT](human/fichas/private-gpt.md) | Capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP. | Depende de la ruta elegida | ⚙️ plataforma | 🟡 medio |
 | [Khoj](human/fichas/khoj.md) | Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. | Depende de la ruta elegida | 🖥️ app | 🟡 medio |
@@ -472,7 +472,7 @@ _Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la b
 | [open-design](human/fichas/open-design.md) | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [penpot](human/fichas/penpot.md) | Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que quieren soberanía sobre sus archivos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🔴 pesado |
 | [tldraw](human/fichas/tldraw.md) | SDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
-| [Onlook](human/fichas/onlook.md) | Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma. | Depende de la ruta elegida | 🖥️ app | 🟢 fácil |
+| [Onlook](human/fichas/onlook.md) | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [plasmic](human/fichas/plasmic.md) | Builder visual para apps y sitios conectado a tu propia base de código, que permite diseñar y publicar sin perder el control del código real. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 
 ### UI generada con IA y frontends para agentes
@@ -847,10 +847,10 @@ _Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, det
 | [Nuclei](human/fichas/nuclei.md) | Escáner de vulnerabilidades rápido basado en plantillas YAML de la comunidad para aplicaciones, APIs, redes, DNS y configuraciones cloud. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [k6](human/fichas/k6.md) | Herramienta de pruebas de carga para medir cómo responden aplicaciones y servicios bajo distintos niveles de tráfico. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [Locust](human/fichas/locust.md) | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario se escriben en Python normal, con interfaz web en tiempo real. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
-| [hashcat](human/fichas/hashcat.md) | Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
+| [hashcat](human/fichas/hashcat.md) | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [bettercap](human/fichas/bettercap.md) | Framework MITM/red/Wi-Fi: sniffing, proxying y ataques de red en ejercicios con autorización escrita. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [ffuf](human/fichas/ffuf.md) | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros, con filtros, modo interactivo y proxy. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
-| [ZAP (Zed Attack Proxy)](human/fichas/zaproxy.md) | Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
+| [ZAP (Zed Attack Proxy)](human/fichas/zaproxy.md) | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [dirsearch](human/fichas/dirsearch.md) | Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [OWASP Juice Shop](human/fichas/juice-shop.md) | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de retos y puntuación. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Gobuster](human/fichas/gobuster.md) | Fuzzing y descubrimiento de directorios, DNS y buckets en Go; clásico de pentest web autorizado. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
@@ -875,7 +875,7 @@ _Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, det
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
 | [masscan](human/fichas/masscan.md) | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso si se apunta fuera de alcance. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
-| [RustScan](human/fichas/rustscan.md) | Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
+| [RustScan](human/fichas/rustscan.md) | Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Amass](human/fichas/amass.md) | Mapea la superficie de ataque externa: subdominios, ASNs, certificados y hosts descubiertos a partir de OSINT y sondeos activos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [subfinder](human/fichas/subfinder.md) | Herramienta rápida de enumeración pasiva de subdominios a partir de fuentes públicas en línea, diseñada para encadenarse con otras. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Nmap](human/fichas/nmap.md) | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas operativos, con scripts NSE para detección avanzada. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
@@ -1075,7 +1075,7 @@ _Gestiona clientes, soporte, campañas, correo y publicaciones. Un CRM guarda la
 |---|---|---|---|---|
 | ⭐ [Odoo](human/fichas/odoo.md) | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. | API de IA opcional | ⚙️ plataforma | 🔴 pesado |
 | [twenty-main](human/fichas/twenty-main.md) | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna a Salesforce/HubSpot que modelas con tus propios objetos, campos y relaciones. | API de IA opcional | ⚙️ plataforma | 🔴 pesado |
-| [ERPNext](human/fichas/erpnext.md) | ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
+| [ERPNext](human/fichas/erpnext.md) | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
 | [chatwoot](human/fichas/chatwoot.md) | Plataforma open-source de soporte al cliente que unifica conversaciones de múltiples canales (WhatsApp, web, email, redes) en una sola bandeja de entrada. | API de IA opcional | ⚙️ plataforma | 🔴 pesado |
 | [crm](human/fichas/compai-crm.md) | CRM de Comp AI diseñado alrededor de agentes que investigan contactos, organizan tareas y registran evidencia. | API de IA opcional | ⚙️ plataforma | 🔴 pesado |
 | [Zammad](human/fichas/zammad.md) | Sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y redes sociales en una sola interfaz web. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
@@ -1170,7 +1170,7 @@ _Agentes de terminal, extensiones de editor y entornos para programar con IA. Re
 | ⭐ [Claude Code](human/fichas/claude-code.md) | Agente de código de Anthropic que trabaja en tu terminal, IDE o la web y entiende todo tu repositorio. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
 | [DeepSeek Harness (DSH)](human/fichas/deepseek-harness.md) | Harness de agentes de DeepSeek en vista previa, con arquitectura de plugins, Web UI local y proveedores de modelos configurables. | Depende de la ruta elegida | 🖥️ app | 🟡 medio |
 | [Codex CLI](human/fichas/codex.md) | Agente de código ligero de OpenAI para la terminal, escrito en Rust y open source. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
-| [Gemini CLI](human/fichas/gemini-cli.md) | CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
+| [Gemini CLI](human/fichas/gemini-cli.md) | CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
 | [Open Interpreter](human/fichas/open-interpreter.md) | Agente de código para modelos abiertos como Kimi y GLM, pensado para correr con modelos locales o baratos. | Depende de la ruta elegida | 🧩 motor/runtime | 🟢 fácil |
 | [goose](human/fichas/goose.md) | Agente de IA open source, extensible por MCP, que instala, ejecuta, edita y prueba con cualquier LLM. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
 | [Aider](human/fichas/aider.md) | Programación en pareja con IA en la terminal que edita tu repo y hace commits de Git automáticos. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
@@ -1184,7 +1184,7 @@ _Agentes de terminal, extensiones de editor y entornos para programar con IA. Re
 |---|---|---|---|---|
 | [Zed](human/fichas/zed.md) | Editor de código de alto rendimiento y multijugador, de los creadores de Atom y Tree-sitter, con IA integrada y agentes externos por ACP. | API de IA opcional | 🖥️ app | 🟢 fácil |
 | [Cline](human/fichas/cline.md) | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo. | API de IA opcional | 🧩 motor/runtime | 🟢 fácil |
-| [Kilo Code](human/fichas/kilocode.md) | Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP. | API de IA necesaria | 🖥️ app | 🟢 fácil |
+| [Kilo Code](human/fichas/kilocode.md) | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP. | API de IA necesaria | 🖥️ app | 🟢 fácil |
 | [openidea](human/fichas/openidea.md) | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar con código en distintos lenguajes. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [OpenCursor](human/fichas/opencursor.md) | Extensión abierta de VS Code con chat de agente, búsqueda semántica, herramientas y conexión a varios modelos. | API de IA opcional | 🖥️ app | 🟡 medio |
 
@@ -1242,14 +1242,14 @@ _Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de inf
 
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
-| ⭐ [Composio](human/fichas/composio.md) | Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
-| ⭐ [E2B](human/fichas/e2b.md) | Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| ⭐ [Composio](human/fichas/composio.md) | Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| ⭐ [E2B](human/fichas/e2b.md) | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 | [claude-task-master](human/fichas/claude-task-master.md) | Sistema de gestión de tareas con IA que prepara y organiza trabajo de desarrollo mediante CLI y servidor MCP. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [agent-desktop](human/fichas/agent-desktop.md) | CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y operar aplicaciones de escritorio. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [NemoClaw](human/fichas/nemoclaw.md) | Stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de forma más segura en sandboxes. | Depende de la ruta elegida | ⚙️ plataforma | 🔴 pesado |
 | [Kiri](human/fichas/kiri.md) | Ejecuta contenedores de desarrollo y permite verlos desde una aplicación de escritorio que crea su propio contexto de Docker. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [Agent Substrate](human/fichas/agent-substrate.md) | Aloja tareas con estado en Kubernetes y permite probar cómo se suspenden y reanudan dentro de entornos separados. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
-| [sandbox](human/fichas/sandbox.md) | Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
+| [sandbox](human/fichas/sandbox.md) | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
 | [Gemini Computer Use (preview)](human/fichas/computer-use-preview.md) | Implementación de referencia de Google para que Gemini vea la pantalla y opere interfaces web. | API de IA necesaria | 🧩 motor/runtime | 🟡 medio |
 | [shepherd](human/fichas/shepherd.md) | Capa de ejecución que registra acciones y estado de un agente para permitir reproducir, bifurcar y revisar sus recorridos. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [nodeterm](human/fichas/nodeterm.md) | Gestor visual de terminales y sesiones de agentes sobre un lienzo de nodos con organización por proyecto. | API de IA opcional | 🖥️ app | 🟡 medio |
@@ -1270,7 +1270,7 @@ _Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de inf
 | [frp](human/fichas/frp.md) | Proxy inverso rápido para exponer servidores locales detrás de NAT o cortafuegos a internet, con TCP, UDP, HTTP, HTTPS y modo P2P. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [Headscale](human/fichas/headscale.md) | Implementación abierta y autoalojada del servidor de control de Tailscale para crear tu propia red privada WireGuard con los clientes oficiales. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
 | [NetBird](human/fichas/netbird.md) | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso granular, autoalojable o en la nube. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
-| [WireGuard Easy](human/fichas/wg-easy.md) | La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| [WireGuard Easy](human/fichas/wg-easy.md) | Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 | [Pangolin Community Edition](human/fichas/pangolin.md) | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y reglas de acceso administradas por tu equipo. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
 | [Tailcat](human/fichas/tailcat.md) | Conecta dos equipos propios para el intercambio temporal de datos mediante un enlace cifrado entre los extremos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [MasterDnsVPN](human/fichas/masterdnsvpn.md) | Implementación en Go de un túnel que transporta tráfico TCP mediante consultas y respuestas DNS. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
@@ -1280,7 +1280,7 @@ _Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de inf
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
 | [supabase](human/fichas/supabase.md) | Plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras funciones de backend para aplicaciones. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
-| [Uptime Kuma](human/fichas/uptime-kuma.md) | Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| [Uptime Kuma](human/fichas/uptime-kuma.md) | Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 | [Caddy](human/fichas/caddy.md) | Servidor web y proxy inverso extensible con HTTPS automático por defecto, configurable con Caddyfile o JSON y API. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
 | [coolify](human/fichas/coolify.md) | Plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores propios. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
 | [Traefik Proxy](human/fichas/traefik.md) | Proxy inverso y balanceador de carga dinámico para contenedores y microservicios que se configura automáticamente desde Docker, Kubernetes y otros. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
@@ -1337,7 +1337,7 @@ _Servidores de inferencia, gateways, evaluación, trazas y control de contexto. 
 | [Claude-Code-Usage-Monitor](human/fichas/claude-code-usage-monitor.md) | Monitor de uso de Claude Code que presenta consumo, previsiones y avisos a partir de la información disponible. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [OpenLLMetry](human/fichas/openllmetry.md) | Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza llamadas a modelos, bases vectoriales y frameworks hacia tu backend de observabilidad. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [NeMo Guardrails](human/fichas/guardrails.md) | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales con LLM. | Depende de la ruta elegida | 📚 librería/SDK | 🟡 medio |
-| [Helicone](human/fichas/helicone.md) | Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
+| [Helicone](human/fichas/helicone.md) | Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
 
 ## 🧑‍💻 24. Modelos abiertos y entrenamiento
 
@@ -1349,7 +1349,7 @@ _Modelos, bibliotecas de entrenamiento y ajuste fino. Revisa la licencia de los 
 |---|---|---|---|---|
 | ⭐ [Unsloth](human/fichas/unsloth.md) | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcionales. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [tensorflow](human/fichas/tensorflow.md) | Framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
-| [Transformers](human/fichas/transformers.md) | Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
+| [Transformers](human/fichas/transformers.md) | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [PyTorch](human/fichas/pytorch.md) | Framework de deep learning con tensores y redes neuronales dinámicas acelerados en GPU. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [LLaMA-Factory](human/fichas/llama-factory.md) | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [scikit-learn](human/fichas/scikit-learn.md) | La biblioteca de machine learning clásico en Python: clasificación, regresión, clustering, reducción de dimensión, selección de modelos y preprocesado. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
@@ -1568,7 +1568,7 @@ _Transcripción, síntesis, clonación de voz, agentes de audio y música. Compa
 | [faster-whisper](human/fichas/faster-whisper.md) | Runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU, GPU y cuantización. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
 | [whisperX](human/fichas/whisperx.md) | Pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
 | [Buzz](human/fichas/buzz.md) | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que puede usar Whisper en tu propio equipo. | API de IA opcional | 🖥️ app | 🟢 fácil |
-| [NeMo Speech](human/fichas/nemo.md) | Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
+| [NeMo Speech](human/fichas/nemo.md) | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
 | [sherpa-onnx](human/fichas/sherpa-onnx.md) | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD, diarización e identificación de hablante en móvil, embebido, escritorio y servidor. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟡 medio |
 
 ### Síntesis y clonación de voz
@@ -1576,10 +1576,10 @@ _Transcripción, síntesis, clonación de voz, agentes de audio y música. Compa
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
 | ⭐ [Kokoro](human/fichas/kokoro.md) | Modelo y biblioteca de texto a voz para generar narración localmente con distintas voces e idiomas compatibles. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
-| [VoiceStudio](human/fichas/omnivoice-studio.md) | App local de voz con modelos descargables,edición AGPL y una oferta comercial separada. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
+| [VoiceStudio](human/fichas/omnivoice-studio.md) | App local de voz con modelos descargables, edición AGPL y una oferta comercial separada. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [GPT-SoVITS](human/fichas/gpt-sovits.md) | Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [VibeVoice](human/fichas/vibevoice.md) | Familia de modelos de voz de Microsoft con herramientas para generación y procesamiento de audio. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
-| [VoxCPM](human/fichas/voxcpm.md) | VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🔴 pesado |
+| [VoxCPM](human/fichas/voxcpm.md) | VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🔴 pesado |
 | [RVC WebUI](human/fichas/rvc.md) | Interfaz y herramientas para convertir una grabación a otra voz mediante modelos locales. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [Fish Speech](human/fichas/fish-speech.md) | Herramientas y modelos de voz Fish Audio con licencias Community o Research según variante. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [IndexTTS](human/fichas/index-tts.md) | Sistema de TTS zero-shot de nivel industrial, controlable en duración y emoción. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
@@ -1640,11 +1640,11 @@ _Herramientas y skills para escenas, motion graphics y montaje programático. Di
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
 | ⭐ [Remotion Agent Skills](human/fichas/skills-remotion.md) | Skills oficiales de Remotion para que tu agente de código cree videos con React. | API de IA opcional | 🎨 skill/prompt | 🟢 fácil |
-| [OpenMontage](human/fichas/openmontage.md) | Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
-| [video-use](human/fichas/video-use.md) | Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. | API de IA necesaria | 🎨 skill/prompt | 🟢 fácil |
+| [OpenMontage](human/fichas/openmontage.md) | Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
+| [video-use](human/fichas/video-use.md) | Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. | API de IA necesaria | 🎨 skill/prompt | 🟢 fácil |
 | [brag](human/fichas/brag.md) | Skills para que un agente convierta un proyecto o sitio en un video breve de lanzamiento con composición y música. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
 | [video-shotcraft](human/fichas/video-shotcraft.md) | Skill para crear videos de producto editables con Remotion, composición de planos, movimiento y trabajo de sonido. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
-| [lemo-opuscar](human/fichas/lemo-opuscar.md) | Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
+| [lemo-opuscar](human/fichas/lemo-opuscar.md) | Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
 | [FFmpeg Skill](human/fichas/ffmpeg-skill.md) | Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
 | [rea-video](human/fichas/rea-video.md) | Herramienta y skills para descomponer un video plano por plano y documentar cómo recrearlo en un archivo VIDEO.md. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |
 | [openfilm](human/fichas/openfilm.md) | Herramientas y skill para que un agente cree proyectos de video y permita editar después sus elementos. | API de IA opcional | 🎨 skill/prompt | 🟡 medio |

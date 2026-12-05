@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de abril de 2024 y el último push, de enero de 2026. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).
+Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última release es la v0.8.2 (9 de marzo de 2025). Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).
 
 ## ¿Qué hace?
 

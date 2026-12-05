@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Robin (repo open-swe), «fábrica de software» open source de LangChain construida sobre Deep Agents. El código propio es MIT y `vendor/` no está cubierto. Tiene ~11k estrellas (desktop-v0.3.18), está en desarrollo activo con cambios incompatibles y no acepta contribuciones externas.
+Robin (repo open-swe), «fábrica de software» open source de LangChain construida sobre Deep Agents. El código propio es MIT y `vendor/` no está cubierto. Está en desarrollo activo con cambios incompatibles y no acepta contribuciones externas.
 
 ## ¿Qué hace?
 
@@ -60,11 +60,11 @@ Grupo **Agentes que resuelven issues de software**: Open SWE ocupa la posición 
 | Claude Code | Integración no documentada |
 | Codex | Integración no documentada |
 | Antigravity | Integración no documentada |
-| Modelos locales | Modelo local no documentado. El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios |
+| Modelos locales | Modelo local no documentado. El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios |
 | Coste | Consumo de APIs o servicios. El despliegue tal como está requiere Managed Deep Agents y servicios asociados; adaptar a otro runtime requiere trabajo adicional |
 | Equipo | Preparación según la ruta elegida. Managed Deep Agents para despliegue actual; repositorio y permisos de prueba; servicios integrados |
 
-El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
+El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
 
 ## Cómo empezar
 
@@ -114,7 +114,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Diseñar una fábrica interna de cambios; Estudiar un agente asíncrono con revisión | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
+**Limitaciones:** El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
 
 ## Stack y modelos
 

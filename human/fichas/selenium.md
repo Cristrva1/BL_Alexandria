@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Es el veterano del sector (repo desde 2013, ~35k estrellas, 4.52).
+Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Su repositorio en GitHub existe desde 2013.
 
 ## ¿Qué hace?
 

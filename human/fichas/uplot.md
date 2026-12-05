@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT. Es madura (~11k estrellas, 1.6.32).
+μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT.
 
 ## ¿Qué hace?
 

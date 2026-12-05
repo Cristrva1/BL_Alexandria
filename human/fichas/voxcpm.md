@@ -2,7 +2,7 @@
 
 # 🗣️ VoxCPM
 
-> VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.
+> VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-VoxCPM2, TTS sin tokenizador para habla multilingüe, diseño de voces y clonación, de OpenBMB. Licencia Apache-2.0 para código y pesos, con uso comercial permitido. Tiene ~43k estrellas (2.0.3).
+VoxCPM2, TTS sin tokenizador para habla multilingüe, diseño de voces y clonación, de OpenBMB. Licencia Apache-2.0 para código y pesos, con uso comercial permitido.
 
 ## ¿Qué hace?
 

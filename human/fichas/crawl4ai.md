@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Es muy popular (~87k estrellas, v0.9.5). Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
+Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
 
 ## ¿Qué hace?
 

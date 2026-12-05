@@ -119,7 +119,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [AnythingLLM](anything-llm.md) | 68.3k | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. |
+| [AnythingLLM](anything-llm.md) | 68.3k | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. |
 
 ## Enlaces
 

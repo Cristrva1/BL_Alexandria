@@ -2,7 +2,7 @@
 
 # 🛠️ Composio
 
-> Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.
+> Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Composio, monorepo de SDKs que da a los agentes más de 1000 toolkits preautenticados, de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key. Tiene ~31k estrellas.
+Composio, monorepo de SDKs que da a los agentes toolkits preautenticados (más de 1000, según su README), de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key.
 
 ## ¿Qué hace?
 

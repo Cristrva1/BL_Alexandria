@@ -43,7 +43,7 @@ role=directory · exec=hybrid · setup=easy · mcp=False · prov=— · tags=gui
 - Claude Code: Depende del recurso o la configuración
 - Codex: Depende del recurso o la configuración
 - Antigravity: Depende del recurso o la configuración
-- Modelos locales: Modelos locales documentados. Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
+- Modelos locales: Modelos locales documentados. En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
 - Coste: El coste depende del proveedor o la ruta. La lista es libre; ejecutar cada implementación tiene costes y requisitos propios
 - Equipo: Preparación según la ruta elegida. Navegador; dependencias y proveedor de un agente elegido
 **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects

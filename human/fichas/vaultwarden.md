@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es muy madura y popular para autoalojar (~71k estrellas, 1.37.5). No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.
+Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es una opción madura para autoalojar. No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.
 
 ## ¿Qué hace?
 

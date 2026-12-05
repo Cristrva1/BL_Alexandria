@@ -2,7 +2,7 @@
 
 # 💬 LibreChat
 
-> Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.
+> Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|

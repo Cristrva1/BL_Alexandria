@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://tanstack.com/query/lates
 
 ## ¿Qué es?
 
-Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Proyecto maduro (desde 2019), ~50k estrellas, con publicaciones frecuentes (última: noviembre de 2026).
+Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Existe desde 2019 y publica versiones con frecuencia.
 
 ## ¿Qué hace?
 

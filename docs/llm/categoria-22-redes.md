@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---:|---|---|
 | `pangolin` | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y… | 3 Avanzado | 72 | NOASSERTION → open-core según el texto | sin grupo |
 | `headscale` | Implementación abierta y autoalojada del servidor de control de Tailscale para… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | recomendado |
-| `wg-easy` | La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `wg-easy` | Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `netbird` | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 63 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
 | `frp` | Proxy inverso rápido para exponer servidores locales detrás de NAT o… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `masterdnsvpn` | Implementación en Go de un túnel que transporta tráfico TCP mediante consultas… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MasterDnsVPN (`masterdnsvpn`)
 
 - **Repo:** https://github.com/masterking32/MasterDnsVPN · MIT · nivel 2 · 54/100
-- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Tiene ~7.3k estrellas y existe una versión legacy en Python.
+- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Existe además una versión legacy en Python.
 - **Cuándo elegirlo:** Casos: Estudiar transporte sobre DNS; Probar conectividad en un laboratorio.
 - **Requisitos:** nivel 2: preparación media; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio; hardware prerequisites; API de IA: no; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/masterking32/MasterDnsVPN/blob/main/README.MD

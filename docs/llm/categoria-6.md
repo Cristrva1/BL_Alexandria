@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `mempalace` | memoria | Memoria de IA local-first con almacenamiento verbatim y backend conectable… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
 | `engram` | memoria | Memoria persistente para agentes de código en un solo binario Go con SQLite… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `graphiti` | memoria | Librería de Zep para construir grafos de conocimiento temporales en tiempo real… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `supermemory` | memoria | Motor de memoria y contexto muy rápido, con API para apps de IA y app propia… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
+| `supermemory` | memoria | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `letta` | memoria | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | alternativa |
 | `agentmemory` | memoria | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | alternativa |
 | `dsh-noema` | memoria | Plugin de memoria persistente para DeepSeek Harness con herramientas de… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
@@ -35,13 +35,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `kotaemon` | rag | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pageindex` | rag | Índice de documentos para RAG sin vectores, basado en razonamiento sobre una… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `meilisearch` | rag | Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e… | 1 Básico | 58 | MIT (source-available) | sin grupo |
-| `txtai` | rag | Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `txtai` | rag | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `graphrag` | rag | Sistema de RAG de Microsoft que recupera información sobre un grafo de… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
 | `chonkie` | rag | Divide textos largos en fragmentos para indexarlos o recuperarlos, con… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `agentic-rag-for-dummies` | rag | Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `milvus` | vectores | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | recomendado |
 | `qdrant` | vectores | Base de datos vectorial de alto rendimiento escrita en Rust, con filtros y… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `chroma` | vectores | Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `chroma` | vectores | Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `lancedb` | vectores | Base de datos vectorial embebida sobre el formato columnar Lance: búsqueda… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `weaviate` | vectores | Base de datos vectorial nativa de la nube que guarda objetos y vectores, con… | 2 Intermedio | 59 | BSD-3-Clause (open-core) | alternativa |
 | `turbovec` | vectores | Librería de búsqueda vectorial rápida basada en la cuantización TurboQuant… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
@@ -325,7 +325,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qdrant (`qdrant`)
 
 - **Repo:** https://github.com/qdrant/qdrant · Apache-2.0 · nivel 1 · 66/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. Es madura (~36k estrellas, v1.20.x). También existe como servicio gestionado (Qdrant Cloud, con nivel gratuito).
+- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. También existe como servicio gestionado (Qdrant Cloud), con planes y condiciones propios que conviene revisar en…
 - **Cuándo elegirlo:** Casos: Guardar embeddings de documentos; Combinar similitud y filtros de metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; vectores y metadatos de prueba; hardware prerequisites; API de IA: no; Docker; vectores y metadatos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 6333:6333 qdrant/qdrant` — fuente: https://github.com/qdrant/qdrant/blob/master/README.md

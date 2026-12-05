@@ -24,7 +24,7 @@ Ejecuta un pipeline completo o por pasos: encuentra empresas que encajan con tu 
 
 ## ¿Cómo lo hace?
 
-Es una aplicación Python 3.11+ que corre en tu máquina; piensa a través de la CLI de Claude Code (plan Pro o Max) o de Codex (plan de ChatGPT), sin API key ni cobro por token, y se limita a sí misma para dejar margen en el plan. Se instala con `pip install -e .` en un entorno virtual o con Docker en Linux; `sellbird dashboard` abre un panel privado en el puerto 5555. El `CLAUDE.md` del repositorio convierte a Claude Code en guía de instalación.
+Es una aplicación Python 3.11+ que corre en tu máquina; piensa a través de la CLI de Claude Code o de Codex con la suscripción del usuario. Según su README no necesita API key ni cobra por token, y se limita a sí misma para dejar margen en el plan; qué planes incluyen cada CLI se consulta en sus páginas oficiales. Se instala con `pip install -e.` en un entorno virtual o con Docker en Linux; `sellbird dashboard` abre un panel privado en el puerto 5555. El `CLAUDE.md` del repositorio convierte a Claude Code en guía de instalación.
 
 ## ¿Con qué otros repos se combina?
 

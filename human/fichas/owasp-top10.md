@@ -26,7 +26,7 @@ Clasifica y explica diez categorías de riesgo a partir de datos de la industria
 
 ## ¿Cómo lo hace?
 
-Contenido Markdown en GitHub publicado en owasp.org con traducciones; se actualiza por ediciones (2017, 2021 y siguientes).
+Contenido Markdown en GitHub publicado en owasp.org con traducciones; se actualiza por ediciones (2017, 2021 y 2025), y la de 2025 sustituye a la de 2021.
 
 ## ¿Con qué otros repos se combina?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Es reciente (~5k estrellas, floorplan--v0.10.0).
+Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Se publicó en octubre de 2026.
 
 ## ¿Qué hace?
 

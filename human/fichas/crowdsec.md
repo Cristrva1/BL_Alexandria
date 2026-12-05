@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago. Muy activa.
+Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.
 
 ## ¿Qué hace?
 

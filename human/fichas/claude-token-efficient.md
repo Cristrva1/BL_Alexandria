@@ -20,7 +20,7 @@ Un archivo `CLAUDE.md` de drona23 (MIT) para que Claude responda de forma concis
 
 ## ¿Qué hace?
 
-Elimina aperturas y cierres de cortesía, guiones largos y caracteres Unicode que rompen parsers, la repetición de la pregunta, las sugerencias no pedidas, la sobreingeniería y el dar la razón ante afirmaciones incorrectas. Su prueba con 5 prompts mide un 63 % menos de palabras [DATO NO VERIFICADO: indicador direccional, no estadístico según el propio README].
+Elimina aperturas y cierres de cortesía, guiones largos y caracteres Unicode que rompen parsers, la repetición de la pregunta, las sugerencias no pedidas, la sobreingeniería y el dar la razón ante afirmaciones incorrectas. Según su README, una prueba con 5 prompts midió un 63 % menos de palabras; el autor la presenta como un indicador orientativo, no estadístico.
 
 ## ¿Cómo lo hace?
 

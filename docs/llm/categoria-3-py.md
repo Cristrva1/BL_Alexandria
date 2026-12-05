@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MetaGPT (`metagpt`)
 
 - **Repo:** https://github.com/FoundationAgents/MetaGPT · MIT · nivel 2 · 61/100
-- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de…
+- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última…
 - **Cuándo elegirlo:** Casos: Bocetar requisitos de una app; Simular roles de un equipo de software.
 - **Requisitos:** nivel 2: preparación media; Python según guía estable; proveedor o Ollama; directorio de salida de prueba; hardware prerequisites; API de IA: depends; Python según guía estable; proveedor o Ollama; directorio de salida de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/FoundationAgents/MetaGPT/blob/main/README.md

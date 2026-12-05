@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### laya (`laya`)
 
 - **Repo:** https://github.com/NandhaKishorM/laya · Apache-2.0 · nivel 3 · 69/100
-- **Qué es:** laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Es muy reciente (septiembre de 2026, v0.4.34) y ya tiene ~36k estrellas, una cifra inusual…
+- **Qué es:** laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Se publicó en septiembre de 2026 y promociona Studio, el servicio de pago de Embedding Space.
 - **Cuándo elegirlo:** Casos: Clasificar consultas por intención; Elegir una opción estructurada.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo; hardware prerequisites; API de IA: no; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install laya` — fuente: https://github.com/NandhaKishorM/laya/blob/main/README.md

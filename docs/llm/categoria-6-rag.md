@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `kotaemon` | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pageindex` | Índice de documentos para RAG sin vectores, basado en razonamiento sobre una… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `meilisearch` | Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e… | 1 Básico | 58 | MIT (source-available) | sin grupo |
-| `txtai` | Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `txtai` | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `graphrag` | Sistema de RAG de Microsoft que recupera información sobre un grafo de… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
 | `chonkie` | Divide textos largos en fragmentos para indexarlos o recuperarlos, con… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `agentic-rag-for-dummies` | Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |

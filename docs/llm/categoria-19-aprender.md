@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### nanochat (`nanochat`)
 
 - **Repo:** https://github.com/karpathy/nanochat · MIT · nivel 2 · 62/100
-- **Qué es:** Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental pero muy seguido (~61k estrellas); último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
+- **Qué es:** Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental; último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
 - **Cuándo elegirlo:** Casos: Estudiar una cadena de entrenamiento a chat; Reproducir un experimento con presupuesto delimitado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; uv; Python; CPU o GPU según ruta; presupuesto de cómputo; hardware prerequisites; API de IA: no; uv; Python; CPU o GPU según ruta; presupuesto de cómputo.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv sync --extra cpu    # (or) Use for CPU-only / MPS` — fuente: https://github.com/karpathy/nanochat/blob/master/README.md
@@ -108,7 +108,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LLM Course (`llm-course`)
 
 - **Repo:** https://github.com/mlabonne/llm-course · Apache-2.0 · nivel 1 · 53/100 · alternativa en «Aprender LLM desde cero»
-- **Qué es:** Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. Es muy popular (~85k estrellas). El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso.
+- **Qué es:** Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.
 - **Cuándo elegirlo:** Casos: Crear un plan de aprendizaje de LLM; Estudiar cuantización GGUF.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python y cómputo al practicar; hardware prerequisites; API de IA: opcional; Navegador; Python y cómputo al practicar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mlabonne/llm-course/blob/main/README.md

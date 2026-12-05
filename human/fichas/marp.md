@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/marp-team/mar
 
 ## ¿Qué es?
 
-Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Es maduro (~13k estrellas); este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
+Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
 
 ## ¿Qué hace?
 

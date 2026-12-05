@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0. Es maduro (~6.6k estrellas, v3.6.2).
+ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0.
 
 ## ¿Qué hace?
 

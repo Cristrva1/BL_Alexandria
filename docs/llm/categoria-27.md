@@ -99,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Diseña una página de prueba con referencias acreditadas y ejecuta su comprobación visual Éxito: Puedes revisar composición, texto y créditos de recursos
 - **Combina con:** `claude-code` [20/terminal], `ffmpeg` [12/edicion], `stitch-skills`
 - **Alternativas:** `ui-ux-pro-max-skill`, `impeccable`, `hallmark`
-- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, impeccable, hallmark. Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual.
+- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, impeccable, hallmark. En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se….
 
 ### design.md (`design.md`)
 

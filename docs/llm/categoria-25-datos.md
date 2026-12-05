@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ClickHouse (`clickhouse`)
 
 - **Repo:** https://github.com/ClickHouse/ClickHouse · Apache-2.0 · nivel 2 · 79/100
-- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Muy activo, con versiones mensuales; en enero de 2026 la empresa adquirió Langfuse, que usa…
+- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Publica versiones mensuales.
 - **Cuándo elegirlo:** Casos: guardar y consultar logs, métricas o eventos de producto con latencias de segundos; servir de motor para dashboards analíticos sobre grandes volúmenes.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl https://clickhouse.com/ | sh` — fuente: https://github.com/ClickHouse/ClickHouse/blob/master/README.md
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DuckDB (`duckdb`)
 
 - **Repo:** https://github.com/duckdb/duckdb · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).
+- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar ventas de muestra; Consultar Parquet sin desplegar un servidor.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; CLI o biblioteca para tu sistema; CSV pequeño; hardware prerequisites; API de IA: no; CLI o biblioteca para tu sistema; CSV pequeño.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://duckdb.org/docs/installation/
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Polars (`polars`)
 
 - **Repo:** https://github.com/pola-rs/polars · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT. Es muy madura (~40k estrellas, py-2.1.0).
+- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transformar tablas; Preparar datos antes de un dashboard.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; CSV pequeño; memoria para los datos; hardware prerequisites; API de IA: no; Python; CSV pequeño; memoria para los datos.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install polars` — fuente: https://github.com/pola-rs/polars/blob/main/README.md
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hudi (`hudi`)
 
 - **Repo:** https://github.com/apache/hudi · Apache-2.0 · nivel 3 · 50/100 · alternativa en «Formatos de tabla para data lakes»
-- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0. Es madura (~6.4k estrellas, release-1.2.1).
+- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar un lakehouse; Preparar ingestión incremental.
 - **Requisitos:** nivel 3: preparación pesada; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños; hardware prerequisites; API de IA: no; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/apache/hudi.git && cd hudi` — fuente: https://github.com/apache/hudi/blob/master/README.md

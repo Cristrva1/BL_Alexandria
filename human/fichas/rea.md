@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Su número de estrellas es anómalo (~462k en siete meses, desde abril de 2026), sin explicación pública [DATO NO VERIFICADO sobre su origen].
+REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
 
 ## ¿Qué hace?
 

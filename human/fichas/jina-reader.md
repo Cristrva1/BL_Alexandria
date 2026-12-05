@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. Es popular (~12k estrellas, sin releases) y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
+Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. No publica releases y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
 
 ## ¿Qué hace?
 

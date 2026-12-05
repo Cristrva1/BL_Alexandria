@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es el estándar veterano del sector (~65k estrellas, 2.20.0).
+Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).
 
 ## ¿Qué hace?
 

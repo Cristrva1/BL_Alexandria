@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### changedetection.io (`changedetection`)
 
 - **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 70/100
-- **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Es maduro y activo (~36k estrellas, 0.70.3) y tiene versión alojada de pago.
+- **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago; última versión: 0.71.1 (30 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Detectar cambios de precio permitidos; Monitorear avisos de una página.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; URL a vigilar; canal de aviso opcional; hardware prerequisites; API de IA: opcional; Docker; URL a vigilar; canal de aviso opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/dgtlmoon/changedetection.io/blob/master/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### last30days (`last30days-skill`)
 
 - **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 70/100
-- **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Es muy popular y activa (~68k estrellas, v4.0.5).
+- **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Última versión: v4.9.0 (2 de diciembre de 2026).
 - **Cuándo elegirlo:** Casos: Preparar una reunión sobre una empresa; Revisar novedades de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; dependencias de los canales; credenciales solo donde se indiquen; hardware prerequisites; API de IA: opcional; Agente compatible; dependencias de los canales; credenciales solo donde se indiquen.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mvanhorn/last30days-skill/blob/main/README.md
@@ -79,7 +79,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### SearXNG (`searxng`)
 
 - **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 69/100
-- **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario maduro y activo (~40k estrellas; publica desde la rama principal, sin releases en…
+- **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.
 - **Cuándo elegirlo:** Casos: Añadir búsqueda a una herramienta de investigación; Disponer de un metabuscador propio.
 - **Requisitos:** nivel 1: preparación sencilla; Servidor o Docker; configuración de motores de búsqueda; hardware prerequisites; API de IA: no; Servidor o Docker; configuración de motores de búsqueda.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.searxng.org/admin/installation.html
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ArchiveBox (`archivebox`)
 
 - **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 66/100
-- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Es madura y activa (~29k estrellas, v0.9.77).
+- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
@@ -147,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Vane (`vane`)
 
 - **Repo:** https://github.com/ItzCrazyKns/Vane · MIT · nivel 1 · 54/100
-- **Qué es:** Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Es popular (~38k estrellas, v1.12.2) y su último cambio es de septiembre de 2026.
+- **Qué es:** Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Su última versión es la v1.12.2 (10 de abril de 2026) y su último commit, del 1 de diciembre de 2026.
 - **Cuándo elegirlo:** Casos: Investigar un tema con citas; Consultar la web usando Ollama.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; modelo local accesible o clave de proveedor; hardware prerequisites; API de IA: depends; Docker; modelo local accesible o clave de proveedor.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest` — fuente: https://github.com/ItzCrazyKns/Vane/blob/master/README.md

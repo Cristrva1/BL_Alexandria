@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### vaultwarden (`vaultwarden`)
 
 - **Repo:** https://github.com/dani-garcia/vaultwarden · AGPL-3.0 · nivel 2 · 68/100 · recomendado en «Gestores de contraseñas»
-- **Qué es:** Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es muy madura y popular para autoalojar (~71k estrellas, 1.37.5).
+- **Qué es:** Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es una opción madura para autoalojar.
 - **Cuándo elegirlo:** Casos: Estudiar alojamiento propio de una bóveda; Evaluar compatibilidad con clientes Bitwarden.
 - **Requisitos:** nivel 2: un contenedor; requiere HTTPS y copias de seguridad; Docker o binario; dominio y HTTPS; volumen persistente; copias; bóveda ficticia; hardware prerequisites; API de IA: no; Docker o binario; dominio y HTTPS; volumen persistente; copias; bóveda ficticia.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull vaultwarden/server:latest` — fuente: https://github.com/dani-garcia/vaultwarden/blob/main/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Bitwarden Clients (`bitwarden-clients`)
 
 - **Repo:** https://github.com/bitwarden/clients · GPL-3.0 + Bitwarden License (bitwarden_license/) · nivel 1 · 61/100
-- **Qué es:** Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. Es muy maduro (~14k estrellas, desktop-v2026.10.4).
+- **Qué es:** Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. GitHub muestra licencia NOASSERTION porque el repo combina GPL-3.0 (por defecto) con la Bitwarden License…
 - **Cuándo elegirlo:** Casos: Gestionar credenciales desde extensión y escritorio; Estudiar un flujo Send con contenido ficticio.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Cliente oficial de tu sistema; cuenta y servidor elegido; bóveda de prueba; hardware prerequisites; API de IA: no; Cliente oficial de tu sistema; cuenta y servidor elegido; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/bitwarden/clients.git` — fuente: https://contributing.bitwarden.com/getting-started/clients/
@@ -115,7 +115,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AdGuardHome (`adguardhome`)
 
 - **Repo:** https://github.com/AdguardTeam/AdGuardHome · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Bloqueo de anuncios por DNS»
-- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es muy maduro (~38k estrellas, v0.107.80) y sigue en la serie 0.107 desde hace años.
+- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es maduro; tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
 - **Cuándo elegirlo:** Casos: Filtrar dominios en una red propia; Estudiar consultas y reglas DNS.
 - **Requisitos:** nivel 1: un binario o contenedor con asistente web de configuración; Equipo servidor; acceso de configuración DNS; cliente de prueba; hardware prerequisites; API de IA: no; Equipo servidor; acceso de configuración DNS; cliente de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v` — fuente: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md

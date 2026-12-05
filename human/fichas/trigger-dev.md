@@ -20,7 +20,7 @@ Plataforma de código abierto (Apache 2.0) para crear flujos de IA y tareas en s
 
 ## ¿Qué hace?
 
-Ejecuta tareas largas sin límites de tiempo (a diferencia de AWS Lambda o Vercel), con reintentos, colas, idempotencia, cron duraderos de hasta un año y escalado elástico. Permite pausar tareas hasta que una persona apruebe o rechace, transmitir respuestas de LLM en tiempo real a tu app y ver trazas y logs de cada ejecución con alertas de error. Casos típicos: agentes de IA, procesamiento de video o PDF, scraping con navegador y trabajos programados.
+Según su README, ejecuta tareas largas sin el tiempo máximo que imponen AWS Lambda o Vercel, con reintentos, colas, idempotencia, cron duraderos de hasta un año y escalado elástico. Permite pausar tareas hasta que una persona apruebe o rechace, transmitir respuestas de LLM en tiempo real a tu app y ver trazas y logs de cada ejecución con alertas de error. Casos típicos: agentes de IA, procesamiento de video o PDF, scraping con navegador y trabajos programados.
 
 ## ¿Cómo lo hace?
 

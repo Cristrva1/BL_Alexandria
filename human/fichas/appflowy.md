@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y popular (~79k estrellas, 0.15.1) y sigue versionado como 0.x.
+Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
 
 ## ¿Qué hace?
 

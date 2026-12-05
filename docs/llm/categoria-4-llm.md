@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Maxun (`maxun`)
 
 - **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Es activa (~18k estrellas) pero joven (v0.1.0) y muestra patrocinadores de proxies.
+- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones iniciales (v0.1.1, del 26 de noviembre de 2026) y muestra patrocinadores de…
 - **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Scrapegraph-ai (`scrapegraph-ai`)
 
 - **Repo:** https://github.com/ScrapeGraphAI/Scrapegraph-ai · MIT · nivel 2 · 70/100 · recomendado en «Scraping guiado por LLM»
-- **Qué es:** Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. Es popular (~33k estrellas, v2.3.1) y el README promociona en primer plano su API comercial.
+- **Qué es:** Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. El README promociona en primer plano su API comercial.
 - **Cuándo elegirlo:** Casos: Extraer fichas de productos; Transformar artículos en registros estructurados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Playwright; modelo Ollama o proveedor remoto; hardware prerequisites; API de IA: depends; Python; Playwright; modelo Ollama o proveedor remoto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ScrapeGraphAI/Scrapegraph-ai/blob/main/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### llm-scraper (`llm-scraper`)
 
 - **Repo:** https://github.com/mishushakov/llm-scraper · MIT · nivel 2 · 44/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. Es estable (~7k estrellas, sin releases) y su versión 2.0 usa el Vercel AI SDK 6.
+- **Qué es:** Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. No publica releases en GitHub y su versión 2.0 usa el Vercel AI SDK 6.
 - **Cuándo elegirlo:** Casos: Extraer campos sin escribir selectores específicos; Normalizar información de páginas similares.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js; Playwright; esquema Zod; modelo elegido; hardware prerequisites; API de IA: depends; Node.js; Playwright; esquema Zod; modelo elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i zod playwright llm-scraper` — fuente: https://github.com/mishushakov/llm-scraper/blob/main/README.md

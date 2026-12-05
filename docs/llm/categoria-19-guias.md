@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome LLM Apps (`awesome-llm-apps`)
 
 - **Repo:** https://github.com/Shubhamsaboo/awesome-llm-apps · Apache-2.0 · nivel 1 · 75/100 · recomendado en «Cookbooks y ejemplos de apps con LLM»
-- **Qué es:** Colección (Apache-2.0) de @Shubhamsaboo con más de 100 plantillas open source de agentes, skills de agente y apps RAG. Es muy popular (~145k estrellas) y se actualiza a diario.
+- **Qué es:** Colección (Apache-2.0) de @Shubhamsaboo con plantillas open source de agentes, skills de agente y apps RAG (más de 100, según su README). Se actualiza con frecuencia.
 - **Cuándo elegirlo:** Casos: Aprender con un asistente de viajes; Estudiar un RAG con Llama local.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; entorno y proveedor específicos del ejemplo elegido; hardware prerequisites; API de IA: opcional; Navegador; entorno y proveedor específicos del ejemplo elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard` — fuente: https://github.com/Shubhamsaboo/awesome-llm-apps/blob/main/README.md
@@ -69,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AI Agents for Beginners (`ai-agents-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/ai-agents-for-beginners · MIT · nivel 1 · 65/100 · recomendado en «Cursos de Microsoft para principiantes»
-- **Qué es:** Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y está traducido a más de 50 idiomas. Es activo y muy popular (~80k estrellas).
+- **Qué es:** Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y, según su README, está traducido a más de 50 idiomas. Se mantiene activo.
 - **Cuándo elegirlo:** Casos: Aprender patrones de agentes; Estudiar herramientas y memoria con ejemplos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python y cuenta Azure para los ejercicios principales; hardware prerequisites; API de IA: opcional; Navegador; Python y cuenta Azure para los ejercicios principales.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/microsoft/ai-agents-for-beginners/blob/main/README.md
@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Generative AI for Beginners (`generative-ai-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/generative-ai-for-beginners · MIT · nivel 1 · 65/100 · alternativa en «Cursos de Microsoft para principiantes»
-- **Qué es:** Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Es muy popular (~124k estrellas), se mantiene activo y está traducido a más de 50 idiomas mediante Co-op Translator.
+- **Qué es:** Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Se mantiene activo y, según su README, está traducido a más de 50 idiomas mediante Co-op Translator.
 - **Cuándo elegirlo:** Casos: Empezar a construir una app generativa; Comparar nube con Foundry Local.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python para los laboratorios; proveedor o Foundry Local según lección; hardware prerequisites; API de IA: opcional; Navegador; Python para los laboratorios; proveedor o Foundry Local según lección.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md
@@ -93,13 +93,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### 500-AI-Agents-Projects (`500-ai-agents-projects`)
 
 - **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 60/100
-- **Qué es:** Colección (MIT) de @ashishpatel26 con más de 500 casos de uso y proyectos de agentes de IA, organizados por industria y framework. Es activa (último push en noviembre de 2026) y popular (~40k estrellas).
+- **Qué es:** Colección (MIT) de @ashishpatel26 con casos de uso y proyectos de agentes de IA organizados por industria y framework. Su título promete más de 500, pero el 5 de diciembre de 2026 las tablas del README enlazaban unos 110 y la carpeta…
 - **Cuándo elegirlo:** Casos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; dependencias y proveedor de un agente elegido; hardware prerequisites; API de IA: opcional; Navegador; dependencias y proveedor de un agente elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git` — fuente: https://github.com/ashishpatel26/500-AI-Agents-Projects/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Selecciona el agente de investigación web y revisa su .env.example sin añadir credenciales todavía Éxito: Puedes enumerar fuentes de datos, modelo y permisos necesarios
 - **Combina con:** `crewai` [3/py], `langgraph` [3/py], `agno` [3/py]
-- **Riesgos y avisos:** Sin alternativas declaradas. crewai, langgraph y agno son alternativas entre sí: elige uno por proyecto. Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio.
+- **Riesgos y avisos:** Sin alternativas declaradas. crewai, langgraph y agno son alternativas entre sí: elige uno por proyecto. En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace….
 
 ### OpenAI Math (`openai-math`)
 

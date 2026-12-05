@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `spec-kit` | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | 1 Básico | 76 | MIT (OSI permisiva) | recomendado |
-| `ponytail` | Skill que hace que tu agente de código piense como un senior minimalista: el… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
+| `ponytail` | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `ecc` | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
 | `elephant-goldfish-model` | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `book-to-skill` | Herramientas para convertir un libro técnico en PDF en una skill que un agente… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |

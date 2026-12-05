@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Modelo de generación de video de Tencent Hunyuan, publicado en noviembre de 2025 con código de inferencia y entrenamiento en Python. Usa la Tencent Hunyuan Community License (GitHub muestra NOASSERTION), que no se aplica en la UE, el Reino Unido ni Corea del Sur. ~4,6k estrellas; último push en abril de 2026.
+Modelo de generación de video de Tencent Hunyuan, publicado en noviembre de 2025 con código de inferencia y entrenamiento en Python. Usa la Tencent Hunyuan Community License (GitHub muestra NOASSERTION), que no se aplica en la UE, el Reino Unido ni Corea del Sur. Su último commit es de abril de 2026.
 
 ## ¿Qué hace?
 

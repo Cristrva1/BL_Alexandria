@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-LuxTTS, modelo TTS ligero basado en ZipVoice para clonar voces, de @ysharma3501. Licencia Apache-2.0 para modelo y código. Es reciente (enero de 2026, ~5.6k estrellas) y no cambia desde junio de 2026.
+LuxTTS, modelo TTS ligero basado en ZipVoice para clonar voces, de @ysharma3501. Licencia Apache-2.0 para modelo y código. Se creó en enero de 2026 y no cambia desde junio de 2026.
 
 ## ¿Qué hace?
 

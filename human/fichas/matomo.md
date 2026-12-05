@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Es muy madura (~22k estrellas, 5.14.2) y el README cita más de 1,4 millones de sitios.
+Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
 
 ## ¿Qué hace?
 

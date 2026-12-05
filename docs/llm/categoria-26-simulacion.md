@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### warp (`warp`)
 
 - **Repo:** https://github.com/NVIDIA/warp · Apache-2.0 · nivel 3 · 70/100
-- **Qué es:** NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0. Es maduro (~7.3k estrellas, v1.19.0).
+- **Qué es:** NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar simulación física; Prototipar cómputo para robótica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python 3.11+; CPU o GPU soportada; ejemplo pequeño; hardware prerequisites; API de IA: no; Python 3.11+; CPU o GPU soportada; ejemplo pequeño.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install warp-lang` — fuente: https://github.com/NVIDIA/warp/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### planck.js (`planck-js`)
 
 - **Repo:** https://github.com/piqnt/planck.js · MIT · nivel 2 · 58/100
-- **Qué es:** Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT. Es madura (~5.3k estrellas) y está activa.
+- **Qué es:** Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar física de un juego 2D; Explicar gravedad con una simulación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; escena 2D de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; escena 2D de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install planck` — fuente: https://github.com/piqnt/planck.js/blob/master/docs/pages/install.md
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### react-three-rapier (`react-three-rapier`)
 
 - **Repo:** https://github.com/pmndrs/react-three-rapier · MIT · nivel 2 · 49/100
-- **Qué es:** @react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Tiene ~1.7k estrellas (v2.2.0).
+- **Qué es:** @react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Su última versión, 2.2.0, es de noviembre de 2025.
 - **Cuándo elegirlo:** Casos: Crear una escena física React; Prototipar interacción con objetos 3D.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React y Fiber compatibles; escena 3D; Rapier; hardware prerequisites; API de IA: no; React y Fiber compatibles; escena 3D; Rapier.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/pmndrs/react-three-rapier/blob/main/readme.md

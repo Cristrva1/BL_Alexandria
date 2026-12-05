@@ -20,7 +20,7 @@ Conversor de documentos de Datalab que produce Markdown, JSON, fragmentos y HTML
 
 ## ¿Qué hace?
 
-Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según su propio benchmark supera a MinerU y docling en precisión y velocidad [DATO NO VERIFICADO: benchmark del propio proyecto].
+Convierte PDF, imágenes, PPTX, DOCX, XLSX, HTML y EPUB en cualquier idioma, da formato a tablas, formularios, ecuaciones, fórmulas en línea, enlaces y código, extrae imágenes y elimina encabezados y pies. Opcionalmente usa un LLM (`--use_llm`) para fusionar tablas entre páginas y mejorar matemáticas y formularios. Según el benchmark publicado por el propio proyecto, supera a MinerU y docling en precisión y velocidad.
 
 ## ¿Cómo lo hace?
 

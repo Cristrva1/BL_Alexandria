@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ollama` | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
+| `ollama` | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
 | `llama-cpp` | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 78 | MIT (OSI permisiva) | alternativa |
 | `localai` | Servidor de IA local compatible con la API de OpenAI para texto, imagen, voz y… | 2 Intermedio | 72 | MIT (OSI permisiva) | alternativa |
 | `exo` | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ollama (`ollama`)
 
 - **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 85/100 · recomendado en «Motores para correr LLM en local»
-- **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Es muy madura y popular (~187k estrellas, v0.40.x).
+- **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
 - **Cuándo elegirlo:** Casos: Probar un LLM local; Conectar un modelo local a Codex CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial para tu sistema; RAM y disco adecuados al modelo; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; RAM y disco adecuados al modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install ollama` — fuente: https://github.com/ollama/ollama/blob/main/README.md

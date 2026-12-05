@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).
+GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, creada por @RVC-Boss y alojada desde noviembre de 2026 en la organización bilibili (bilibili/GPT-SoVITS). Licencia MIT.
 
 ## ¿Qué hace?
 

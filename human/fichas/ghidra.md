@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. Es muy maduro y popular (~100k estrellas, Ghidra 12.2). El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.
+Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.
 
 ## ¿Qué hace?
 

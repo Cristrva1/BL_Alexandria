@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### nautilus_trader (`nautilus-trader`)
 
 - **Repo:** https://github.com/nautechsystems/nautilus_trader · LGPL-3.0 · nivel 2 · 71/100
-- **Qué es:** NautilusTrader, motor de trading y backtesting de alto rendimiento nativo en Rust con API de Python, de Nautech Systems. Licencia LGPL-3.0. Es muy activo (~32k estrellas, v1.231.0).
+- **Qué es:** NautilusTrader, motor de trading y backtesting de alto rendimiento nativo en Rust con API de Python, de Nautech Systems. Licencia LGPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar un motor orientado a eventos; Comparar simulaciones con datos registrados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba; hardware prerequisites; API de IA: no; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U nautilus_trader --pre` — fuente: https://github.com/nautechsystems/nautilus_trader/blob/develop/README.md
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### qlib (`qlib`)
 
 - **Repo:** https://github.com/microsoft/qlib · MIT · nivel 3 · 65/100
-- **Qué es:** Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT. Es madura (~50k estrellas, v0.9.8).
+- **Qué es:** Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar modelos sobre datos temporales; Investigar un pipeline cuantitativo reproducible.
 - **Requisitos:** nivel 3: preparación pesada; Python compatible con baseline; datos históricos; dependencias del modelo; hardware prerequisites; API de IA: opcional; Python compatible con baseline; datos históricos; dependencias del modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pyqlib` — fuente: https://github.com/microsoft/qlib/blob/main/README.md
@@ -79,7 +79,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### lumibot (`lumibot`)
 
 - **Repo:** https://github.com/Lumiwealth/lumibot · GPL-3.0 · nivel 2 · 56/100
-- **Qué es:** LumiBot, framework de Python para crear bots y agentes de trading, de Lumiwealth. Licencia GPL-3.0. Tiene ~2k estrellas (v4.6.73) y promociona su nube BotSpot y su MCP.
+- **Qué es:** LumiBot, framework de Python para crear bots y agentes de trading, de Lumiwealth. Licencia GPL-3.0. Promociona su nube BotSpot y su MCP.
 - **Cuándo elegirlo:** Casos: Comparar una estrategia de reglas; Estudiar decisiones de una estrategia AI en backtest.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python >=3.10; datos históricos; proveedor solo para estrategia AI; broker solo si lo eliges; hardware prerequisites; API de IA: opcional; Python >=3.10; datos históricos; proveedor solo para estrategia AI; broker solo si lo eliges.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install lumibot` — fuente: https://github.com/Lumiwealth/lumibot/blob/dev/README.md
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### vectorbt (`vectorbt`)
 
 - **Repo:** https://github.com/polakowo/vectorbt · Apache-2.0 + Commons Clause · nivel 2 · 56/100 · recomendado en «Backtesting en Python»
-- **Qué es:** VectorBT, toolkit de Python para investigación de trading a escala, de @polakowo. Licencia Apache-2.0 con Commons Clause, «fair-code» que no permite vender el software (GitHub muestra NOASSERTION).
+- **Qué es:** VectorBT, toolkit de Python para investigación de trading a escala, de @polakowo. Licencia Apache-2.0 con Commons Clause, «fair-code» que no permite vender el software (GitHub muestra NOASSERTION). Tiene una versión comercial, VectorBT PRO.
 - **Cuándo elegirlo:** Casos: Comparar indicadores en una serie; Explorar sensibilidad de una regla histórica.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias compatibles; serie histórica; comisiones y frecuencia definidas; hardware prerequisites; API de IA: no; Python; dependencias compatibles; serie histórica; comisiones y frecuencia definidas.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U vectorbt` — fuente: https://github.com/polakowo/vectorbt/blob/master/README.md
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FinRL (`finrl`)
 
 - **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 54/100
-- **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC.
+- **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
 - **Cuándo elegirlo:** Casos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python y dependencias de la guía; datos; entorno de entrenamiento; hardware prerequisites; API de IA: no; Python y dependencias de la guía; datos; entorno de entrenamiento.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AI4Finance-Foundation/FinRL/blob/master/README.md

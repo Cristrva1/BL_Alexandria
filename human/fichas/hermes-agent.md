@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Hermes Agent, agente de Nous Research que se mejora a sí mismo. Licencia MIT. Es muy activo (~264k estrellas) y tiene versión de escritorio.
+Hermes Agent, agente de Nous Research que se mejora a sí mismo. Licencia MIT. Tiene versión de escritorio.
 
 ## ¿Qué hace?
 

@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FFmpeg (`ffmpeg`)
 
 - **Repo:** https://github.com/FFmpeg/FFmpeg · LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) · nivel 2 · 70/100
-- **Qué es:** FFmpeg, conjunto de librerías y herramientas para procesar contenido multimedia. Licencia mayoritariamente LGPL con componentes opcionales GPL (GitHub muestra NOASSERTION).
+- **Qué es:** FFmpeg, conjunto de librerías y herramientas para procesar contenido multimedia. Licencia mayoritariamente LGPL con componentes opcionales GPL (GitHub muestra NOASSERTION). El repositorio de GitHub es un espejo de git.ffmpeg.org.
 - **Cuándo elegirlo:** Casos: Convertir un video para una plataforma; Extraer audio de una grabación propia.
 - **Requisitos:** nivel 2: instalación simple, pero se usa con opciones de línea de comandos; Binario apropiado al sistema; archivo de video propio; espacio de salida; hardware prerequisites; API de IA: no; Binario apropiado al sistema; archivo de video propio; espacio de salida.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://ffmpeg.org/download.html
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OBS Studio (`obs-studio`)
 
 - **Repo:** https://github.com/obsproject/obs-studio · GPL-2.0 · nivel 1 · 69/100
-- **Qué es:** OBS Studio, software libre para grabar y transmitir vídeo en directo. Licencia GPL-2.0 o posterior. Es muy maduro (~80k estrellas, 33.0.1).
+- **Qué es:** OBS Studio, software libre para grabar y transmitir vídeo en directo. Licencia GPL-2.0 o posterior.
 - **Cuándo elegirlo:** Casos: Grabar una explicación de pantalla; Preparar escenas para una transmisión.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador oficial; permisos de captura; micrófono opcional; disco; hardware prerequisites; API de IA: no; Instalador oficial; permisos de captura; micrófono opcional; disco.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://obsproject.com/download
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### VideoLingo (`videolingo`)
 
 - **Repo:** https://github.com/Huanshere/VideoLingo · Apache-2.0 · nivel 2 · 65/100
-- **Qué es:** VideoLingo, app para subtitular, traducir y doblar vídeos, de @Huanshere. Licencia Apache-2.0. Es activa (~19k estrellas, v3.2.0).
+- **Qué es:** VideoLingo, app para subtitular, traducir y doblar vídeos, de @Huanshere. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Subtitular un tutorial propio; Preparar una traducción de una demostración.
 - **Requisitos:** nivel 2: preparación media; Python y uv; FFmpeg y modelos según ruta; LLM con salida JSON; video propio; hardware prerequisites; API de IA: depends; Python y uv; FFmpeg y modelos según ruta; LLM con salida JSON; video propio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Huanshere/VideoLingo/blob/main/README.md
@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LosslessCut (`lossless-cut`)
 
 - **Repo:** https://github.com/mifi/lossless-cut · GPL-2.0 · nivel 1 · 63/100
-- **Qué es:** LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. Es madura (~46k estrellas, v3.70.2) y la mantiene una sola persona.
+- **Qué es:** LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. La mantiene una sola persona.
 - **Cuándo elegirlo:** Casos: Quitar una parte de una grabación; Separar o unir medios compatibles.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Distribución para tu sistema; archivo compatible; espacio de salida; hardware prerequisites; API de IA: no; Distribución para tu sistema; archivo compatible; espacio de salida.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://losslesscut.app/docs/getting-started
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCut (`opencut`)
 
 - **Repo:** https://github.com/OpenCut-app/OpenCut · MIT · nivel 2 · 63/100 · recomendado en «Editores de video»
-- **Qué es:** OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Es muy popular (~99k estrellas, v0.3.0) y se está reescribiendo desde cero.
+- **Qué es:** OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Se está reescribiendo desde cero.
 - **Cuándo elegirlo:** Casos: Evaluar una alternativa de edición abierta; Estudiar la arquitectura de un editor con plugins.
 - **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba; hardware prerequisites; API de IA: no; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OpenCut-app/OpenCut/blob/main/README.md
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Concat (`concat`)
 
 - **Repo:** https://github.com/jub0t/Concat · AGPL-3.0 · nivel 2 · 62/100
-- **Qué es:** Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Es reciente (~18k estrellas, v0.2.11).
+- **Qué es:** Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Se creó en agosto de 2026.
 - **Cuándo elegirlo:** Casos: Editar un video sin subir el material; Automatizar una variante de montaje mediante MCP.
 - **Requisitos:** nivel 2: preparación media; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP; hardware prerequisites; API de IA: no; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jub0t/Concat/blob/main/README.md
@@ -160,7 +160,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DaVinci Resolve MCP (`davinci-resolve-mcp`)
 
 - **Repo:** https://github.com/samuelgursky/davinci-resolve-mcp · MIT · nivel 2 · 59/100
-- **Qué es:** DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT. Es activo (~4k estrellas, v5.2.11).
+- **Qué es:** DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Organizar material desde un agente; Preparar ajustes de render con revisión.
 - **Requisitos:** nivel 2: preparación media; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita; hardware prerequisites; API de IA: no; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx davinci-resolve-mcp setup` — fuente: https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/README.md

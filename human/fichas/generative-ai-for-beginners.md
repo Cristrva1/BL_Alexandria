@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Es muy popular (~124k estrellas), se mantiene activo y está traducido a más de 50 idiomas mediante Co-op Translator.
+Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Se mantiene activo y, según su README, está traducido a más de 50 idiomas mediante Co-op Translator.
 
 ## ¿Qué hace?
 

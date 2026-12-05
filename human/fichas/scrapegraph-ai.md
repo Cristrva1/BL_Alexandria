@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. Es popular (~33k estrellas, v2.3.1) y el README promociona en primer plano su API comercial.
+Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. El README promociona en primer plano su API comercial.
 
 ## ¿Qué hace?
 

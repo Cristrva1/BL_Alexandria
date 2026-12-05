@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `composio` | Plataforma con más de 1000 integraciones con autenticación gestionada para que… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
+| `composio` | Plataforma de integraciones con autenticación gestionada para que tus agentes… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
 | `agent-substrate` | Aloja tareas con estado en Kubernetes y permite probar cómo se suspenden y… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `nemoclaw` | Stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | recomendado |
-| `e2b` | Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `e2b` | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
 | `kiri` | Ejecuta contenedores de desarrollo y permite verlos desde una aplicación de… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `agent-desktop` | CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `sandbox` | Entorno sandbox all-in-one para agentes que reúne navegador, terminal… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
+| `sandbox` | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `screen-relay` | Muestra en el navegador un escritorio de prueba para ver una aplicación gráfica… | 3 Avanzado | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `nodeterm` | Gestor visual de terminales y sesiones de agentes sobre un lienzo de nodos con… | 2 Intermedio | 48 | BUSL-1.1 (source-available) | sin grupo |
 | `agent-protocol` | Especificación de LangChain para exponer cualquier agente con una API estándar… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
@@ -39,7 +39,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Composio (`composio`)
 
 - **Repo:** https://github.com/ComposioHQ/composio · MIT · nivel 1 · 74/100
-- **Qué es:** Composio, monorepo de SDKs que da a los agentes más de 1000 toolkits preautenticados, de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key. Tiene ~31k estrellas.
+- **Qué es:** Composio, monorepo de SDKs que da a los agentes toolkits preautenticados (más de 1000, según su README), de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key.
 - **Cuándo elegirlo:** Casos: Conectar un agente a un CRM; Explorar herramientas de consulta de un servicio.
 - **Requisitos:** nivel 1: preparación sencilla; Cuenta Composio; CLI o SDK; cuenta externa de prueba; hardware prerequisites; API de IA: no; Cuenta Composio; CLI o SDK; cuenta externa de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install @composio/core @composio/openai-agents @openai/agents` — fuente: https://github.com/ComposioHQ/composio/blob/next/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NemoClaw (`nemoclaw`)
 
 - **Repo:** https://github.com/NVIDIA/NemoClaw · Apache-2.0 · nivel 3 · 69/100 · recomendado en «Sandboxes para agentes»
-- **Qué es:** NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0. Tiene ~23k estrellas y está activo.
+- **Qué es:** NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar aislamiento para OpenClaw; Comparar políticas de ejecución de agentes.
 - **Requisitos:** nivel 3: preparación pesada; Plataforma compatible según prerequisites; OpenShell; agente y proveedor; hardware prerequisites; API de IA: depends; Plataforma compatible según prerequisites; OpenShell; agente y proveedor.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://www.nvidia.com/nemoclaw.sh | bash` — fuente: https://github.com/NVIDIA/NemoClaw/blob/main/docs/get-started/quickstart.mdx
@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### E2B (`e2b`)
 
 - **Repo:** https://github.com/e2b-dev/E2B · Apache-2.0 · nivel 1 · 65/100 · alternativa en «Sandboxes para agentes»
-- **Qué es:** E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0. Es maduro y activo (~15k estrellas).
+- **Qué es:** E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Ejecutar código aislado de una app; Preparar un entorno temporal para un agente.
 - **Requisitos:** nivel 1: preparación sencilla; Node o Python; cuenta E2B y clave; presupuesto de sandbox; hardware prerequisites; API de IA: no; Node o Python; cuenta E2B y clave; presupuesto de sandbox.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i e2b` — fuente: https://github.com/e2b-dev/E2B/blob/main/README.md
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agent-desktop (`agent-desktop`)
 
 - **Repo:** https://github.com/vercel-labs/agent-desktop · Apache-2.0 · nivel 2 · 63/100
-- **Qué es:** agent-desktop, CLI y biblioteca de Vercel Labs para que un agente use apps de escritorio en macOS, Windows y Linux a través del árbol de accesibilidad del sistema. Licencia Apache-2.0. Tiene ~24k estrellas y está activo.
+- **Qué es:** agent-desktop, CLI y biblioteca de Vercel Labs para que un agente use apps de escritorio en macOS, Windows y Linux a través del árbol de accesibilidad del sistema. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Inspeccionar una app de escritorio propia; Preparar una prueba de interfaz.
 - **Requisitos:** nivel 2: preparación media; Node; permisos de accesibilidad del sistema; cliente de agente opcional; hardware prerequisites; API de IA: no; Node; permisos de accesibilidad del sistema; cliente de agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/vercel-labs/agent-desktop/blob/main/README.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### sandbox (`sandbox`)
 
 - **Repo:** https://github.com/agent-infra/sandbox · Apache-2.0 · nivel 2 · 52/100 · alternativa en «Sandboxes para agentes»
-- **Qué es:** AIO Sandbox, entorno sandbox todo en uno para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene ~6.3k estrellas (v1.11.0) y artículo asociado.
+- **Qué es:** AIO Sandbox, entorno sandbox para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene un artículo asociado.
 - **Cuándo elegirlo:** Casos: Probar herramientas de un agente en un contenedor; Consultar una interfaz de navegador aislada.
 - **Requisitos:** nivel 2: preparación media; Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional; hardware prerequisites; API de IA: no; Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/agent-infra/sandbox/blob/main/README.md
@@ -142,7 +142,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### nodeterm (`nodeterm`)
 
 - **Repo:** https://github.com/eneskirca/nodeterm · BUSL-1.1 · nivel 2 · 48/100
-- **Qué es:** nodeterm, gestor de terminales y sesiones de agentes sobre un lienzo infinito, de @eneskirca. Licencia Business Source License 1.1 (no es open source; GitHub muestra NOASSERTION). Tiene ~2.5k estrellas y busca patrocinadores fundadores.
+- **Qué es:** nodeterm, gestor de terminales y sesiones de agentes sobre un lienzo infinito, de @eneskirca. Licencia Business Source License 1.1 (no es open source; GitHub muestra NOASSERTION). Busca patrocinadores fundadores.
 - **Cuándo elegirlo:** Casos: Organizar varias sesiones de código; Asociar sesiones con worktrees.
 - **Requisitos:** nivel 2: preparación media; macOS o Linux; tmux según ruta; CLI de agente autenticado; hardware prerequisites; API de IA: opcional; macOS o Linux; tmux según ruta; CLI de agente autenticado.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask nodeterm` — fuente: https://github.com/eneskirca/nodeterm/blob/main/README.md
@@ -164,7 +164,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### shepherd (`shepherd`)
 
 - **Repo:** https://github.com/shepherd-agents/shepherd · MIT · nivel 2 · 47/100
-- **Qué es:** Shepherd, sustrato de ejecución para meta-agentes programables con trazas de ejecución reversibles, de shepherd-agents. Licencia MIT. Está en alfa temprana con APIs cambiantes, tiene ~2.6k estrellas y artículo citado.
+- **Qué es:** Shepherd, sustrato de ejecución para meta-agentes programables con trazas de ejecución reversibles, de shepherd-agents. Licencia MIT. Está en alfa temprana con APIs cambiantes y cita un artículo asociado.
 - **Cuándo elegirlo:** Casos: Estudiar reproducción de ejecuciones; Comparar una traza con un resultado final.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno compatible; Claude CLI solo para ejemplo con modelo; hardware prerequisites; API de IA: opcional; Python 3.11+; entorno compatible; Claude CLI solo para ejemplo con modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install shepherd-ai` — fuente: https://github.com/shepherd-agents/shepherd/blob/main/README.md
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gemini Computer Use (preview) (`computer-use-preview`)
 
 - **Repo:** https://github.com/google-gemini/computer-use-preview · Apache-2.0 · nivel 2 · 42/100
-- **Qué es:** Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. Tiene ~3.3k estrellas y no cambia desde julio de 2026.
+- **Qué es:** Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. No recibe cambios desde julio de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar automatización visual de navegador; Evaluar tareas de formularios ficticios.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python; navegador y dependencias; Gemini Developer API o Vertex AI; entorno de prueba; hardware prerequisites; API de IA: sí; Python; navegador y dependencias; Gemini Developer API o Vertex AI; entorno de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/google-gemini/computer-use-preview/blob/main/README.md

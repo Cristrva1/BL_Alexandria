@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### prompts.chat (`prompts-chat`)
 
 - **Repo:** https://github.com/f/prompts.chat · MIT (código) + CC0-1.0 (prompts) · nivel 1 · 69/100 · recomendado en «Colecciones de prompts»
-- **Qué es:** La biblioteca de prompts open source más grande, mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022).
+- **Qué es:** Biblioteca de prompts open source mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv…
 - **Cuándo elegirlo:** Casos: Encontrar una plantilla para estudiar; Compartir una biblioteca interna de prompts.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador para explorar; Node y cliente MCP si conectas la biblioteca; hardware prerequisites; API de IA: no; Navegador para explorar; Node y cliente MCP si conectas la biblioteca.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add f/prompts.chat` — fuente: https://github.com/f/prompts.chat/blob/main/README.md
@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### system-prompts-and-models-of-ai-tools (`system-prompts-and-models-of-ai-tools`)
 
 - **Repo:** https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools · GPL-3.0 · nivel 1 · 58/100
-- **Qué es:** Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf. Es muy popular (~145k estrellas).
+- **Qué es:** Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf.
 - **Cuándo elegirlo:** Casos: Estudiar instrucciones de herramientas de código; Preparar una plantilla propia de sistema.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; interés en diseño de instrucciones; hardware prerequisites; API de IA: no; Navegador; interés en diseño de instrucciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Prompt Engineering Guide (`prompt-engineering-guide`)
 
 - **Repo:** https://github.com/dair-ai/Prompt-Engineering-Guide · MIT · nivel 1 · 55/100
-- **Qué es:** Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar.
+- **Qué es:** Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. El repositorio se actualiza poco: el último commit es del 11 de marzo de 2026.
 - **Cuándo elegirlo:** Casos: Aprender a pedir un resumen estructurado; Comparar técnicas de prompting antes de elegir una.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; pregunta de ejemplo; hardware prerequisites; API de IA: no; Navegador; pregunta de ejemplo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/README.md
@@ -141,7 +141,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome LLM Apps (`awesome-llm-apps`)
 
 - **Repo:** https://github.com/Shubhamsaboo/awesome-llm-apps · Apache-2.0 · nivel 1 · 75/100 · recomendado en «Cookbooks y ejemplos de apps con LLM»
-- **Qué es:** Colección (Apache-2.0) de @Shubhamsaboo con más de 100 plantillas open source de agentes, skills de agente y apps RAG. Es muy popular (~145k estrellas) y se actualiza a diario.
+- **Qué es:** Colección (Apache-2.0) de @Shubhamsaboo con plantillas open source de agentes, skills de agente y apps RAG (más de 100, según su README). Se actualiza con frecuencia.
 - **Cuándo elegirlo:** Casos: Aprender con un asistente de viajes; Estudiar un RAG con Llama local.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; entorno y proveedor específicos del ejemplo elegido; hardware prerequisites; API de IA: opcional; Navegador; entorno y proveedor específicos del ejemplo elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard` — fuente: https://github.com/Shubhamsaboo/awesome-llm-apps/blob/main/README.md
@@ -169,7 +169,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AI Agents for Beginners (`ai-agents-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/ai-agents-for-beginners · MIT · nivel 1 · 65/100 · recomendado en «Cursos de Microsoft para principiantes»
-- **Qué es:** Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y está traducido a más de 50 idiomas. Es activo y muy popular (~80k estrellas).
+- **Qué es:** Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y, según su README, está traducido a más de 50 idiomas. Se mantiene activo.
 - **Cuándo elegirlo:** Casos: Aprender patrones de agentes; Estudiar herramientas y memoria con ejemplos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python y cuenta Azure para los ejercicios principales; hardware prerequisites; API de IA: opcional; Navegador; Python y cuenta Azure para los ejercicios principales.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/microsoft/ai-agents-for-beginners/blob/main/README.md
@@ -181,7 +181,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Generative AI for Beginners (`generative-ai-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/generative-ai-for-beginners · MIT · nivel 1 · 65/100 · alternativa en «Cursos de Microsoft para principiantes»
-- **Qué es:** Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Es muy popular (~124k estrellas), se mantiene activo y está traducido a más de 50 idiomas mediante Co-op Translator.
+- **Qué es:** Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Se mantiene activo y, según su README, está traducido a más de 50 idiomas mediante Co-op Translator.
 - **Cuándo elegirlo:** Casos: Empezar a construir una app generativa; Comparar nube con Foundry Local.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python para los laboratorios; proveedor o Foundry Local según lección; hardware prerequisites; API de IA: opcional; Navegador; Python para los laboratorios; proveedor o Foundry Local según lección.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md
@@ -193,13 +193,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### 500-AI-Agents-Projects (`500-ai-agents-projects`)
 
 - **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 60/100
-- **Qué es:** Colección (MIT) de @ashishpatel26 con más de 500 casos de uso y proyectos de agentes de IA, organizados por industria y framework. Es activa (último push en noviembre de 2026) y popular (~40k estrellas).
+- **Qué es:** Colección (MIT) de @ashishpatel26 con casos de uso y proyectos de agentes de IA organizados por industria y framework. Su título promete más de 500, pero el 5 de diciembre de 2026 las tablas del README enlazaban unos 110 y la carpeta…
 - **Cuándo elegirlo:** Casos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; dependencias y proveedor de un agente elegido; hardware prerequisites; API de IA: opcional; Navegador; dependencias y proveedor de un agente elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git` — fuente: https://github.com/ashishpatel26/500-AI-Agents-Projects/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Selecciona el agente de investigación web y revisa su .env.example sin añadir credenciales todavía Éxito: Puedes enumerar fuentes de datos, modelo y permisos necesarios
 - **Combina con:** `crewai` [3/py], `langgraph` [3/py], `agno` [3/py]
-- **Riesgos y avisos:** Sin alternativas declaradas. crewai, langgraph y agno son alternativas entre sí: elige uno por proyecto. Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio.
+- **Riesgos y avisos:** Sin alternativas declaradas. crewai, langgraph y agno son alternativas entre sí: elige uno por proyecto. En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace….
 
 ### OpenAI Math (`openai-math`)
 
@@ -343,7 +343,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### nanochat (`nanochat`)
 
 - **Repo:** https://github.com/karpathy/nanochat · MIT · nivel 2 · 62/100
-- **Qué es:** Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental pero muy seguido (~61k estrellas); último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
+- **Qué es:** Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental; último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
 - **Cuándo elegirlo:** Casos: Estudiar una cadena de entrenamiento a chat; Reproducir un experimento con presupuesto delimitado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; uv; Python; CPU o GPU según ruta; presupuesto de cómputo; hardware prerequisites; API de IA: no; uv; Python; CPU o GPU según ruta; presupuesto de cómputo.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv sync --extra cpu    # (or) Use for CPU-only / MPS` — fuente: https://github.com/karpathy/nanochat/blob/master/README.md
@@ -393,7 +393,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LLM Course (`llm-course`)
 
 - **Repo:** https://github.com/mlabonne/llm-course · Apache-2.0 · nivel 1 · 53/100 · alternativa en «Aprender LLM desde cero»
-- **Qué es:** Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. Es muy popular (~85k estrellas). El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso.
+- **Qué es:** Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.
 - **Cuándo elegirlo:** Casos: Crear un plan de aprendizaje de LLM; Estudiar cuantización GGUF.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python y cómputo al practicar; hardware prerequisites; API de IA: opcional; Navegador; Python y cómputo al practicar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mlabonne/llm-course/blob/main/README.md

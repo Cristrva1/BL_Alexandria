@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://magicui.design/docs/comp
 
 ## ¿Qué es?
 
-Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI. Es popular (~23k estrellas) y activa.
+Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 
 ## ¿Qué hace?
 

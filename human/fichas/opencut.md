@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/OpenCut-app/O
 
 ## ¿Qué es?
 
-OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Es muy popular (~99k estrellas, v0.3.0) y se está reescribiendo desde cero.
+OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Se está reescribiendo desde cero.
 
 ## ¿Qué hace?
 

@@ -38,7 +38,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenClaw (`openclaw`)
 
 - **Repo:** https://github.com/openclaw/openclaw · MIT · nivel 2 · 83/100 · recomendado en «Asistentes personales autónomos»
-- **Qué es:** OpenClaw, asistente de IA personal open source que corre en tu equipo y atiende en tus canales de chat. Licencia MIT. Lo desarrolla la OpenClaw Foundation, una organización 501(c)(3) independiente, y es el repo con más estrellas del…
+- **Qué es:** OpenClaw, asistente de IA personal open source que corre en tu equipo y atiende en tus canales de chat. Licencia MIT. Lo desarrolla la OpenClaw Foundation, una organización 501(c)(3) independiente.
 - **Cuándo elegirlo:** Casos: Probar un asistente personal; Conectar un agente a un canal propio.
 - **Requisitos:** nivel 2: preparación media; Node compatible o instalador; proveedor o harness; canal de prueba opcional; hardware prerequisites; API de IA: opcional; Node compatible o instalador; proveedor o harness; canal de prueba opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g openclaw@latest --allow-scripts=openclaw` — fuente: https://github.com/openclaw/openclaw/blob/main/README.md
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hermes-agent (`hermes-agent`)
 
 - **Repo:** https://github.com/NousResearch/hermes-agent · MIT · nivel 2 · 74/100 · alternativa en «Asistentes personales autónomos»
-- **Qué es:** Hermes Agent, agente de Nous Research que se mejora a sí mismo. Licencia MIT. Es muy activo (~264k estrellas) y tiene versión de escritorio.
+- **Qué es:** Hermes Agent, agente de Nous Research que se mejora a sí mismo. Licencia MIT. Tiene versión de escritorio.
 - **Cuándo elegirlo:** Casos: Evaluar memoria de un asistente; Comparar un modelo local con Nous Portal.
 - **Requisitos:** nivel 2: preparación media; Equipo compatible; proveedor o endpoint local; perfil de prueba; hardware prerequisites; API de IA: opcional; Equipo compatible; proveedor o endpoint local; perfil de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash` — fuente: https://github.com/NousResearch/hermes-agent/blob/main/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepTutor (`deeptutor`)
 
 - **Repo:** https://github.com/HKUDS/DeepTutor · Apache-2.0 · nivel 2 · 72/100
-- **Qué es:** DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Es muy activo, con releases casi semanales (v1.7.3), tiene ~60k estrellas y busca mantenedores.
+- **Qué es:** DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Publica versiones con frecuencia (la última, v1.7.5, del 3 de diciembre de 2026) y busca mantenedores.
 - **Cuándo elegirlo:** Casos: Estudiar un tema desde apuntes propios; Preparar preguntas de repaso.
 - **Requisitos:** nivel 2: preparación media; Python y paquete completo o Docker; modelo y embeddings; documento corto propio; hardware prerequisites; API de IA: opcional; Python y paquete completo o Docker; modelo y embeddings; documento corto propio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/DeepTutor/blob/main/README.md
@@ -81,7 +81,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ruflo (`ruflo`)
 
 - **Repo:** https://github.com/ruvnet/ruflo · MIT · nivel 3 · 71/100
-- **Qué es:** Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Tiene ~82k estrellas y está activo; el README es muy promocional (swarms, federación, ruOS).
+- **Qué es:** Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Está activo y su README tiene un tono promocional (swarms, federación, ruOS).
 - **Cuándo elegirlo:** Casos: Coordinar tareas de código; Estudiar memoria compartida entre agentes.
 - **Requisitos:** nivel 3: preparación pesada; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes; hardware prerequisites; API de IA: opcional; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx ruflo@latest init` — fuente: https://github.com/ruvnet/ruflo/blob/main/README.md
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### paperclip (`paperclip`)
 
 - **Repo:** https://github.com/paperclipai/paperclip · MIT · nivel 3 · 67/100 · recomendado en «Paneles para coordinar equipos de agentes»
-- **Qué es:** Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026, ya tiene ~114k estrellas; hay lista de espera para un servicio cloud.
+- **Qué es:** Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026; hay lista de espera para un servicio cloud.
 - **Cuándo elegirlo:** Casos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla.
 - **Requisitos:** nivel 3: preparación pesada; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/paperclipai/paperclip.git` — fuente: https://github.com/paperclipai/paperclip/blob/master/README.md
@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agentes-chat (`agentes-chat`)
 
 - **Repo:** https://github.com/agentes-chat/agentes-chat · AGPL-3.0 · nivel 2 · 49/100
-- **Qué es:** agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA.
+- **Qué es:** agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (creado en noviembre de 2026) y tiene app de escritorio.
 - **Cuándo elegirlo:** Casos: Evaluar un espacio de colaboración con agentes; Organizar consultas en canales.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker Compose y PostgreSQL; proveedor o computadora conectada; equipo de prueba; hardware prerequisites; API de IA: opcional; Docker Compose y PostgreSQL; proveedor o computadora conectada; equipo de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://agentes.chat/install | sh` — fuente: https://github.com/agentes-chat/agentes-chat/blob/main/README.md
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hello-halo (`hello-halo`)
 
 - **Repo:** https://github.com/openkursar/hello-halo · MIT con términos adicionales · nivel 1 · 49/100
-- **Qué es:** Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Tiene ~1.9k estrellas (v3.0.5).
+- **Qué es:** Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Última versión: v3.0.5 (1 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar un asistente de escritorio; Revisar tareas de código visualmente.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación para tu sistema; cuenta o proveedor compatible; carpeta de prueba; hardware prerequisites; API de IA: opcional; Aplicación para tu sistema; cuenta o proveedor compatible; carpeta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/openkursar/hello-halo.git` — fuente: https://github.com/openkursar/hello-halo/blob/main/README.md
@@ -159,7 +159,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mercury Agent (`mercury-agent`)
 
 - **Repo:** https://github.com/cosmicstack-labs/mercury-agent · MIT · nivel 1 · 49/100 · alternativa en «Asistentes personales autónomos»
-- **Qué es:** Mercury, agente personal open source «con alma» (personalidad escrita por el usuario), de cosmicstack-labs. Licencia MIT. Tiene ~4k estrellas.
+- **Qué es:** Mercury, agente personal open source «con alma» (personalidad escrita por el usuario), de cosmicstack-labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente persistente; Estudiar presupuestos de tokens.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22 o posterior; proveedor u Ollama/LM Studio; perfil de prueba; hardware prerequisites; API de IA: opcional; Node 22 o posterior; proveedor u Ollama/LM Studio; perfil de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @cosmicstack/mercury-agent` — fuente: https://github.com/cosmicstack-labs/mercury-agent/blob/main/README.md
@@ -171,7 +171,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### social-media-agent (`social-media-agent`)
 
 - **Repo:** https://github.com/langchain-ai/social-media-agent · MIT · nivel 2 · 41/100
-- **Qué es:** Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Tiene ~3k estrellas; es más una plantilla que un producto.
+- **Qué es:** Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Es más una plantilla que un producto.
 - **Cuándo elegirlo:** Casos: Preparar una propuesta para LinkedIn; Convertir un artículo en un borrador corto.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Node y Yarn; claves de modelo y servicios; cuentas sociales solo al conectar publicación; hardware prerequisites; API de IA: sí; Node y Yarn; claves de modelo y servicios; cuentas sociales solo al conectar publicación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/langchain-ai/social-media-agent/blob/main/README.md

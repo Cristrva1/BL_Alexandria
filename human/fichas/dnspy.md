@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/dnSpyEx/dnSpy
 
 ## ¿Qué es?
 
-dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados .NET. Licencia GPL-3.0. Es activo (~11k estrellas, v6.6.0).
+dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.
 
 ## ¿Qué hace?
 

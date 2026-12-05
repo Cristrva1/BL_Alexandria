@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Es muy popular (~29k estrellas, v4.2.0); su versión 1.0 se incorporó al SDK oficial de Python en 2024.
+Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Su versión 1.0 se incorporó al SDK oficial de Python en 2024.
 
 ## ¿Qué hace?
 

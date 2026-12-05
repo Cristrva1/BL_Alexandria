@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT. Es maduro y activo (~26k estrellas, v3.x).
+Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/qybaihe/bla) 
 
 ## ¿Qué es?
 
-BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Es muy reciente (creado en octubre de 2026, ~6k estrellas, bla-agents-3.4.1).
+BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Creado en octubre de 2026.
 
 ## ¿Qué hace?
 

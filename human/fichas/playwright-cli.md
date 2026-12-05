@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0. Tiene ~15k estrellas (v0.1.x).
+Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

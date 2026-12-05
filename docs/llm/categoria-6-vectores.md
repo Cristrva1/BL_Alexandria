@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 |---|---|---|---:|---|---|
 | `milvus` | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | recomendado |
 | `qdrant` | Base de datos vectorial de alto rendimiento escrita en Rust, con filtros y… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `chroma` | Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `chroma` | Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `lancedb` | Base de datos vectorial embebida sobre el formato columnar Lance: búsqueda… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `weaviate` | Base de datos vectorial nativa de la nube que guarda objetos y vectores, con… | 2 Intermedio | 59 | BSD-3-Clause (open-core) | alternativa |
 | `turbovec` | Librería de búsqueda vectorial rápida basada en la cuantización TurboQuant… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qdrant (`qdrant`)
 
 - **Repo:** https://github.com/qdrant/qdrant · Apache-2.0 · nivel 1 · 66/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. Es madura (~36k estrellas, v1.20.x). También existe como servicio gestionado (Qdrant Cloud, con nivel gratuito).
+- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. También existe como servicio gestionado (Qdrant Cloud), con planes y condiciones propios que conviene revisar en…
 - **Cuándo elegirlo:** Casos: Guardar embeddings de documentos; Combinar similitud y filtros de metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; vectores y metadatos de prueba; hardware prerequisites; API de IA: no; Docker; vectores y metadatos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 6333:6333 qdrant/qdrant` — fuente: https://github.com/qdrant/qdrant/blob/master/README.md

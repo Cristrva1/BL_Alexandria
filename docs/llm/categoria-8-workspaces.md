@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `anything-llm` | App todo en uno para chatear con tus documentos y usar agentes con modelos… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
+| `anything-llm` | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
 | `odysseus` | Workspace auto-hospedado que unifica chats, research, documentos, correo… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `private-gpt` | Capa de API completa para apps de IA privadas sobre modelos locales: RAG… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `hermes-desktop` | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AnythingLLM (`anything-llm`)
 
 - **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 79/100 · recomendado en «Workspaces privados con documentos y chat»
-- **Qué es:** Aplicación de IA «todo en uno» de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android. Madura y activa (v1.19.0).
+- **Qué es:** Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.
 - **Cuándo elegirlo:** Casos: Consultar documentación propia; Separar bases de conocimiento por proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; App de escritorio o Docker; LLM y embeddings; documento de prueba; hardware prerequisites; API de IA: opcional; App de escritorio o Docker; LLM y embeddings; documento de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales (~1k estrellas, mcp-neo4j-cypher-v0.6.0) y el README remite al servidor MCP oficial de producto (neo4j/mcp).
+Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales y el README remite al servidor MCP oficial de producto (neo4j/mcp).
 
 ## ¿Qué hace?
 

@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Umami (`umami`)
 
 - **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 74/100 · recomendado en «Analítica web auto-hospedada»
-- **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT. Es madura (~40k estrellas, v3.5.0).
+- **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Medir visitas de una web; Comparar campañas mediante eventos propios.
 - **Requisitos:** nivel 1: preparación sencilla; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env; hardware prerequisites; API de IA: no; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/umami-software/umami/blob/master/README.md
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### posthog (`posthog`)
 
 - **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 71/100
-- **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION). Es muy activa (~41k estrellas).
+- **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Entender abandono en un flujo de registro; Revisar errores y sesiones de una app.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta y región de datos; SDK o snippet; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Cuenta y región de datos; SDK o snippet; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx -y @posthog/wizard@latest` — fuente: https://github.com/PostHog/posthog/blob/master/README.md
@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Plausible Analytics (`plausible`)
 
 - **Repo:** https://github.com/plausible/analytics · AGPL-3.0 · nivel 2 · 60/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT. Es madura (~30k estrellas, v3.2.1).
+- **Qué es:** Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT.
 - **Cuándo elegirlo:** Casos: Medir una web de contenido; Comparar conversiones de una landing.
 - **Requisitos:** nivel 2: preparación media; Cuenta Cloud o servidor CE; web propia para el script; hardware prerequisites; API de IA: no; Cuenta Cloud o servidor CE; web propia para el script.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/plausible/community-edition/
@@ -101,7 +101,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Matomo (`matomo`)
 
 - **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 58/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Es muy madura (~22k estrellas, 5.14.2) y el README cita más de 1,4 millones de sitios.
+- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
 - **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
 - **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/
@@ -113,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apache Superset (`superset`)
 
 - **Repo:** https://github.com/apache/superset · Apache-2.0 · nivel 2 · 82/100 · recomendado en «BI y dashboards»
-- **Qué es:** Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0. Es muy madura (~76k estrellas, 6.1.0).
+- **Qué es:** Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar métricas de una base SQL; Compartir un dashboard interno.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios; hardware prerequisites; API de IA: no; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose -f docker-compose-image-tag.yml up` — fuente: https://github.com/apache/superset/blob/master/docs/docs/quickstart.mdx
@@ -125,7 +125,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Grafana (`grafana`)
 
 - **Repo:** https://github.com/grafana/grafana · AGPL-3.0 · nivel 2 · 80/100
-- **Qué es:** Grafana, plataforma open source de visualización y observabilidad de Grafana Labs. Licencia AGPL-3.0-only con excepciones Apache-2.0. Es muy madura (~78k estrellas, v13.3.1).
+- **Qué es:** Grafana, plataforma open source de visualización y observabilidad de Grafana Labs. Licencia AGPL-3.0-only con excepciones Apache-2.0.
 - **Cuándo elegirlo:** Casos: Observar consumo de un servicio; Compartir métricas de una operación.
 - **Requisitos:** nivel 2: servidor de paneles: hay que conectar fuentes de datos; Servidor o cuenta Cloud; fuente de métricas; permisos de consulta; hardware prerequisites; API de IA: no; Servidor o cuenta Cloud; fuente de métricas; permisos de consulta.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://grafana.com/docs/grafana/latest/setup-grafana/installation/
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### metabase (`metabase`)
 
 - **Repo:** https://github.com/metabase/metabase · AGPL-3.0 + licencia comercial (enterprise/) · nivel 2 · 67/100 · alternativa en «BI y dashboards»
-- **Qué es:** Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION). Es muy madura (~50k estrellas, v0.65.4).
+- **Qué es:** Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar ventas sin escribir cada consulta SQL; Compartir un informe operativo.
 - **Requisitos:** nivel 2: preparación media; Ruta Docker o Java según guía; base de prueba; usuario de lectura; hardware prerequisites; API de IA: no; Ruta Docker o Java según guía; base de prueba; usuario de lectura.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @metabase/cli` — fuente: https://github.com/metabase/metabase/blob/master/docs/data-apps/getting-started.md
@@ -160,7 +160,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Redash (`redash`)
 
 - **Repo:** https://github.com/getredash/redash · BSD-2-Clause · nivel 2 · 58/100 · alternativa en «BI y dashboards»
-- **Qué es:** Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Es madura (~29k estrellas) y sigue publicando versiones (v26.9.0).
+- **Qué es:** Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Su última versión publicada es de septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Compartir consultas de negocio; Crear dashboards a partir de fuentes SQL.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Servidor según guía; fuente de datos; SQL básico; hardware prerequisites; API de IA: no; Servidor según guía; fuente de datos; SQL básico.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getredash/redash/blob/master/docs/open-source/setup.md
@@ -201,7 +201,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### echarts (`echarts`)
 
 - **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Librerías de gráficos»
-- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0. Es muy madura (~68k estrellas, 6.1.0).
+- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; contenedor con tamaño; datos; hardware prerequisites; API de IA: no; JavaScript; contenedor con tamaño; datos.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install echarts --save` — fuente: https://github.com/apache/echarts/blob/master/README.md
@@ -213,7 +213,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### D3.js (`d3`)
 
 - **Repo:** https://github.com/d3/d3 · ISC · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
-- **Qué es:** D3 (Data-Driven Documents), librería JavaScript de bajo nivel para visualización de datos. Licencia ISC. Es infraestructura muy madura (~114k estrellas, v7.9.2).
+- **Qué es:** D3 (Data-Driven Documents), librería JavaScript de bajo nivel para visualización de datos. Licencia ISC.
 - **Cuándo elegirlo:** Casos: Diseñar una visualización a medida; Explorar relaciones entre datos con interacción.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; HTML/SVG o Canvas; datos de prueba; hardware prerequisites; API de IA: no; JavaScript; HTML/SVG o Canvas; datos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `yarn add d3` — fuente: https://github.com/d3/d3/blob/main/docs/getting-started.md
@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Recharts (`recharts`)
 
 - **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 69/100 · alternativa en «Librerías de gráficos»
-- **Qué es:** Recharts, librería de gráficos para React construida con D3. Licencia MIT. Es madura (~28k estrellas, v3.10.1).
+- **Qué es:** Recharts, librería de gráficos para React construida con D3. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Visualizar una serie de ventas; Comparar categorías en un dashboard React.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; react-is compatible; datos de prueba; hardware prerequisites; API de IA: no; React; Node; react-is compatible; datos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/recharts/recharts/blob/main/README.md
@@ -242,7 +242,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chart.js (`chart-js`)
 
 - **Repo:** https://github.com/chartjs/Chart.js · MIT · nivel 2 · 65/100 · alternativa en «Librerías de gráficos»
-- **Qué es:** Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT. Es muy madura (~68k estrellas, v4.6.1).
+- **Qué es:** Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Añadir gráficos a una página sencilla; Comparar resultados por periodo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; canvas; gestor npm o script distribuido; hardware prerequisites; API de IA: no; JavaScript; canvas; gestor npm o script distribuido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install chart.js` — fuente: https://github.com/chartjs/Chart.js/blob/master/docs/getting-started/installation.md
@@ -254,7 +254,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### uPlot (`uplot`)
 
 - **Repo:** https://github.com/leeoniya/uPlot · MIT · nivel 2 · 56/100
-- **Qué es:** μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT. Es madura (~11k estrellas, 1.6.32).
+- **Qué es:** μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Mostrar métricas temporales de un sensor; Comparar rendimiento de gráficas con tus propios datos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; datos temporales ordenados; estilos y build distribuidos; hardware prerequisites; API de IA: no; JavaScript; datos temporales ordenados; estilos y build distribuidos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/leeoniya/uPlot/blob/master/README.md
@@ -265,7 +265,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-dataviz (`awesome-dataviz`)
 
 - **Repo:** https://github.com/hal9ai/awesome-dataviz · CC-BY-4.0 · nivel 1 · 57/100
-- **Qué es:** Awesome Dataviz, lista curada de frameworks, librerías y software de visualización open source, creada por @fasouto y mantenida con patrocinio de Hal9. Licencia CC BY 4.0 (GitHub muestra NOASSERTION). Tiene ~4.5k estrellas.
+- **Qué es:** Awesome Dataviz, lista curada de frameworks, librerías y software de visualización open source, creada por @fasouto y mantenida con patrocinio de Hal9. Licencia CC BY 4.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Encontrar una biblioteca de mapas; Comparar gráficos para React y JavaScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de gráfico y framework objetivo; hardware prerequisites; API de IA: no; Navegador; tipo de gráfico y framework objetivo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/hal9ai/awesome-dataviz/blob/main/README.md
@@ -276,7 +276,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-bigdata (`awesome-bigdata`)
 
 - **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 55/100
-- **Qué es:** Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT. Tiene ~15k estrellas y recibe contribuciones activas.
+- **Qué es:** Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar el ecosistema de datos; Comparar motores antes de montar infraestructura.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; problema de datos definido; hardware prerequisites; API de IA: no; Navegador; problema de datos definido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/oxnr/awesome-bigdata/blob/master/README.md
@@ -287,7 +287,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### data-analyst-roadmap (`data-analyst-roadmap`)
 
 - **Repo:** https://github.com/mtahiraslan/data-analyst-roadmap · MIT · nivel 1 · 37/100
-- **Qué es:** Hoja de ruta para aprender análisis de datos, de @mtahiraslan. Licencia MIT. Es pequeña (~1k estrellas) y su último cambio es de octubre de 2025.
+- **Qué es:** Hoja de ruta para aprender análisis de datos, de @mtahiraslan. Licencia MIT. Su último commit es de octubre de 2025.
 - **Cuándo elegirlo:** Casos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tiempo de estudio; una tabla pequeña de práctica; hardware prerequisites; API de IA: no; Navegador; tiempo de estudio; una tabla pequeña de práctica.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mtahiraslan/data-analyst-roadmap/blob/main/README.md
@@ -298,7 +298,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### gods-eye-view (`gods-eye-view`)
 
 - **Repo:** https://github.com/bilawalsidhu/gods-eye-view · MIT (solo código) · nivel 2 · 69/100 · recomendado en «Paneles OSINT sobre globo 3D»
-- **Qué es:** God's Eye View, visualizador geoespacial en un globo 3D que reúne datos abiertos en tiempo real, de @bilawalsidhu. Licencia MIT (GitHub muestra NOASSERTION).
+- **Qué es:** God's Eye View, visualizador geoespacial en un globo 3D que reúne datos abiertos en tiempo real, de @bilawalsidhu. Licencia MIT (GitHub muestra NOASSERTION). Creado en junio de 2026.
 - **Cuándo elegirlo:** Casos: Explorar información geoespacial pública; Consultar el globo desde un agente MCP.
 - **Requisitos:** nivel 2: preparación media; Node y npm; WebGL; claves opcionales para datos o voz; app local para MCP; hardware prerequisites; API de IA: opcional; Node y npm; WebGL; claves opcionales para datos o voz; app local para MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md
@@ -353,7 +353,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### osiris (`osiris`)
 
 - **Repo:** https://github.com/simplifaisoul/osiris · MIT · nivel 2 · 53/100 · alternativa en «Paneles OSINT sobre globo 3D»
-- **Qué es:** OSIRIS (Open Source Intelligence & Reconnaissance Integrated System), panel OSINT en tiempo real de @simplifaisoul. Licencia MIT. Es reciente (creado en mayo de 2026, ~12k estrellas, v5.0.0).
+- **Qué es:** OSIRIS (Open Source Intelligence & Reconnaissance Integrated System), panel OSINT en tiempo real de @simplifaisoul. Licencia MIT. Creado en mayo de 2026.
 - **Cuándo elegirlo:** Casos: Explorar noticias por ubicación; Comparar eventos públicos en un globo.
 - **Requisitos:** nivel 2: preparación media; Node y npm; conexión a fuentes públicas; claves opcionales para capas extra; hardware prerequisites; API de IA: opcional; Node y npm; conexión a fuentes públicas; claves opcionales para capas extra.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/simplifaisoul/osiris/blob/master/README.md
@@ -457,7 +457,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### WebODM (`webodm`)
 
 - **Repo:** https://github.com/WebODM/WebODM · AGPL-3.0 · nivel 3 · 60/100 · recomendado en «Fotogrametría con drones»
-- **Qué es:** WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Es maduro (~4.3k estrellas, v4.0.1) y desde abril de 2026 es independiente de OpenDroneMap.
+- **Qué es:** WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Desde abril de 2026 es independiente de OpenDroneMap.
 - **Cuándo elegirlo:** Casos: Procesar imágenes de dron desde una interfaz; Comparar resultados de dos vuelos de práctica.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial o Docker; RAM y disco según fotografías; dataset de prueba; hardware prerequisites; API de IA: no; Instalador oficial o Docker; RAM y disco según fotografías; dataset de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/WebODM/WebODM --config core.autocrlf=input --depth 1` — fuente: https://docs.webodm.org/installation/#hardware-requirements
@@ -469,7 +469,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ODM (`odm`)
 
 - **Repo:** https://github.com/OpenDroneMap/ODM · AGPL-3.0 · nivel 2 · 58/100 · alternativa en «Fotogrametría con drones»
-- **Qué es:** ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0. Es maduro (~6.6k estrellas, v3.6.2).
+- **Qué es:** ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un mapa a partir de fotos de dron; Producir una nube de puntos para inspección.
 - **Requisitos:** nivel 2: preparación media; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote; hardware prerequisites; API de IA: no; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenDroneMap/ODM/blob/master/README.md

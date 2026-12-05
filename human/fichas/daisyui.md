@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi, la más popular de su tipo según el README. Es madura y activa (daisyUI 5, v5.8.1).
+Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.
 
 ## ¿Qué hace?
 

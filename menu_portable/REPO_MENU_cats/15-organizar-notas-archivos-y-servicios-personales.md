@@ -1240,7 +1240,7 @@ role=app · exec=local · setup=easy · mcp=False · prov=— · tags=personal,a
 **Instalación** [?]:
 
 ```
-Seguir la instalación original: https://optimizerduck.vercel.app/docs/guides/getting-started
+Seguir la instalación original: https://optimizerduck.app/docs/guides/getting-started
 ```
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._

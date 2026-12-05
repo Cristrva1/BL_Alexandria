@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### gods-eye-view (`gods-eye-view`)
 
 - **Repo:** https://github.com/bilawalsidhu/gods-eye-view · MIT (solo código) · nivel 2 · 69/100 · recomendado en «Paneles OSINT sobre globo 3D»
-- **Qué es:** God's Eye View, visualizador geoespacial en un globo 3D que reúne datos abiertos en tiempo real, de @bilawalsidhu. Licencia MIT (GitHub muestra NOASSERTION).
+- **Qué es:** God's Eye View, visualizador geoespacial en un globo 3D que reúne datos abiertos en tiempo real, de @bilawalsidhu. Licencia MIT (GitHub muestra NOASSERTION). Creado en junio de 2026.
 - **Cuándo elegirlo:** Casos: Explorar información geoespacial pública; Consultar el globo desde un agente MCP.
 - **Requisitos:** nivel 2: preparación media; Node y npm; WebGL; claves opcionales para datos o voz; app local para MCP; hardware prerequisites; API de IA: opcional; Node y npm; WebGL; claves opcionales para datos o voz; app local para MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### osiris (`osiris`)
 
 - **Repo:** https://github.com/simplifaisoul/osiris · MIT · nivel 2 · 53/100 · alternativa en «Paneles OSINT sobre globo 3D»
-- **Qué es:** OSIRIS (Open Source Intelligence & Reconnaissance Integrated System), panel OSINT en tiempo real de @simplifaisoul. Licencia MIT. Es reciente (creado en mayo de 2026, ~12k estrellas, v5.0.0).
+- **Qué es:** OSIRIS (Open Source Intelligence & Reconnaissance Integrated System), panel OSINT en tiempo real de @simplifaisoul. Licencia MIT. Creado en mayo de 2026.
 - **Cuándo elegirlo:** Casos: Explorar noticias por ubicación; Comparar eventos públicos en un globo.
 - **Requisitos:** nivel 2: preparación media; Node y npm; conexión a fuentes públicas; claves opcionales para capas extra; hardware prerequisites; API de IA: opcional; Node y npm; conexión a fuentes públicas; claves opcionales para capas extra.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/simplifaisoul/osiris/blob/master/README.md

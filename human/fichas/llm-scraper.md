@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. Es estable (~7k estrellas, sin releases) y su versión 2.0 usa el Vercel AI SDK 6.
+Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. No publica releases en GitHub y su versión 2.0 usa el Vercel AI SDK 6.
 
 ## ¿Qué hace?
 

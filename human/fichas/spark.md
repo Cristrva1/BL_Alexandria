@@ -47,7 +47,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-16 · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/apache/spark/blob/master/README.md) · [2](https://spark.apache.org/docs/latest/api/python/user_guide/sql/arrow_pandas.html) · [3](https://docs.delta.io/latest/quick-start.html) · [4](https://iceberg.apache.org/docs/latest/spark-getting-started/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/apache/spark/blob/master/README.md) · [2](https://spark.apache.org/docs/latest/api/python/tutorial/sql/arrow_pandas.html) · [3](https://docs.delta.io/latest/quick-start.html) · [4](https://iceberg.apache.org/docs/latest/spark-getting-started/)</sub>
 
 ## Acceso, coste y equipo
 

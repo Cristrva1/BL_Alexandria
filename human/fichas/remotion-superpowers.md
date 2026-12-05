@@ -47,8 +47,8 @@ Grupo **Skills y flujos de producción de video**: Remotion Superpowers ocupa la
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. |
-| 2 | [video-use](video-use.md) | 60 | Si buscas esto: edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. |
+| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
+| 2 | [video-use](video-use.md) | 60 | Si buscas esto: edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. |
 | 3 | **Remotion Superpowers** (esta ficha) | 47 | Si buscas esto: orquestación de video con Remotion y servicios audiovisuales externos; requiere claves y revisar costes por etapa. |
 
 ## Acceso, coste y equipo
@@ -130,8 +130,8 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [OpenMontage](openmontage.md) | 80.5k | Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. |
-| [video-use](video-use.md) | 31.1k | Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. |
+| [OpenMontage](openmontage.md) | 80.5k | Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
+| [video-use](video-use.md) | 31.1k | Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. |
 
 ## Enlaces
 

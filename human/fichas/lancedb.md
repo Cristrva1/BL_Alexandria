@@ -128,7 +128,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [Chroma](chroma.md) | 29.7k | Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local. |
+| [Chroma](chroma.md) | 29.7k | Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. |
 
 ## Enlaces
 

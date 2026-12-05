@@ -35,7 +35,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### daily_stock_analysis (`daily-stock-analysis`)
 
 - **Repo:** https://github.com/ZhuLinsen/daily_stock_analysis · MIT · nivel 2 · 79/100
-- **Qué es:** Sistema de análisis inteligente de acciones con LLM (股票智能分析系统), de @ZhuLinsen. Licencia MIT. Es muy popular (~73k estrellas, v3.34.0) y su README, principalmente en chino, incluye patrocinios de proveedores de modelos.
+- **Qué es:** Sistema de análisis inteligente de acciones con LLM (股票智能分析系统), de @ZhuLinsen. Licencia MIT. Su README, principalmente en chino, incluye patrocinios de proveedores de modelos.
 - **Cuándo elegirlo:** Casos: Preparar un resumen de investigación; Comparar noticias y datos de una lista de seguimiento.
 - **Requisitos:** nivel 2: preparación media; Python; proveedor LLM u Ollama; fuentes de datos; notificaciones solo si las configuras; hardware prerequisites; API de IA: depends; Python; proveedor LLM u Ollama; fuentes de datos; notificaciones solo si las configuras.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ZhuLinsen/daily_stock_analysis/blob/main/README.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TradingAgents (`tradingagents`)
 
 - **Repo:** https://github.com/TauricResearch/TradingAgents · Apache-2.0 · nivel 2 · 74/100
-- **Qué es:** TradingAgents, framework multiagente con LLM para trading financiero, de Tauric Research. Licencia Apache-2.0. Es muy popular (~123k estrellas, v0.7.1) y su README promociona Trading-R1, en acceso anticipado.
+- **Qué es:** TradingAgents, framework multiagente con LLM para trading financiero, de Tauric Research. Licencia Apache-2.0. Su README promociona Trading-R1.
 - **Cuándo elegirlo:** Casos: Estudiar debate entre agentes financieros; Comparar proveedores sobre la misma muestra histórica.
 - **Requisitos:** nivel 2: preparación media; Python; proveedor u Ollama; datos; configuración del grafo; hardware prerequisites; API de IA: depends; Python; proveedor u Ollama; datos; configuración del grafo.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/TauricResearch/TradingAgents/blob/main/README.md
@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Vibe-Trading (`vibe-trading`)
 
 - **Repo:** https://github.com/HKUDS/Vibe-Trading · MIT · nivel 2 · 72/100
-- **Qué es:** Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT. Es muy activo (~38k estrellas, v0.1.19).
+- **Qué es:** Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar sensibilidad de una estrategia; Organizar artefactos de investigación reproducibles.
 - **Requisitos:** nivel 2: preparación media; Python; proveedor o modelo local; fuente de datos; entorno de investigación; hardware prerequisites; API de IA: depends; Python; proveedor o modelo local; fuente de datos; entorno de investigación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/Vibe-Trading/blob/main/README.md
@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FinceptTerminal (`finceptterminal`)
 
 - **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 64/100
-- **Qué es:** Fincept Terminal, terminal nativo de escritorio para investigación financiera, de Fincept Corporation. Licencia AGPL-3.0 o posterior, con una edición Enterprise propietaria de pago. Es popular (~34k estrellas, v4.5.2).
+- **Qué es:** Fincept Terminal, terminal nativo de escritorio para investigación financiera, de Fincept Corporation. Licencia AGPL-3.0 o posterior, con una edición Enterprise propietaria de pago.
 - **Cuándo elegirlo:** Casos: Explorar indicadores de varios mercados; Comparar información económica de fuentes distintas.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Fincept-Corporation/FinceptTerminal/blob/main/README.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dexter (`dexter`)
 
 - **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 49/100
-- **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia. Es popular (~28k estrellas, v1.1.0).
+- **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Preparar investigación de una empresa; Comparar explicaciones con documentos fuente.
 - **Requisitos:** nivel 2: preparación media; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros; hardware prerequisites; API de IA: depends; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/virattt/dexter.git` — fuente: https://github.com/virattt/dexter/blob/main/README.md
@@ -122,7 +122,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AutoHedge (`autohedge`)
 
 - **Repo:** https://github.com/The-Swarm-Corporation/AutoHedge · MIT · nivel 3 · 46/100
-- **Qué es:** AutoHedge, «fondo de cobertura autónomo» de agentes de The Swarm Corporation. Licencia MIT. Tiene ~7k estrellas (sin releases) y su último cambio es de mayo de 2026.
+- **Qué es:** AutoHedge, «fondo de cobertura autónomo» de agentes de The Swarm Corporation. Licencia MIT. No publica releases y su último commit en la rama principal es de marzo de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar coordinación de analistas y riesgo; Revisar el diseño de un pipeline de trading.
 - **Requisitos:** nivel 3: preparación pesada, requiere clave de API; Python; credenciales de modelo y herramientas; entorno de investigación sin fondos; hardware prerequisites; API de IA: sí; Python; credenciales de modelo y herramientas; entorno de investigación sin fondos.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U autohedge` — fuente: https://github.com/The-Swarm-Corporation/AutoHedge/blob/main/README.md

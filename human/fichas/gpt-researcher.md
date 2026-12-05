@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Es maduro (desde 2023, ~31k estrellas, v3.8.0).
+GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Existe desde 2023; última versión: v3.8.0 (9 de noviembre de 2026).
 
 ## ¿Qué hace?
 

@@ -18,14 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `openmontage` | Pipelines y herramientas para producir video con un agente,recursos… | 2 Intermedio | 72 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `openmontage` | Pipelines y herramientas para producir video con un agente, recursos propios… | 2 Intermedio | 72 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `brag` | Skills para que un agente convierta un proyecto o sitio en un video breve de… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
 | `ffmpeg-skill` | Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
 | `video-shotcraft` | Skill para crear videos de producto editables con Remotion, composición de… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `openfilm` | Herramientas y skill para que un agente cree proyectos de video y permita… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
-| `lemo-opuscar` | Biblioteca de estilos para video por código orientada a Claude,con licencias… | 2 Intermedio | 65 | MIT (código) + CC-BY-NC-4.0 (docs) + CC-BY-4.0 (demos) (source-available) | sin grupo |
+| `lemo-opuscar` | Biblioteca de estilos para video por código orientada a Claude, con licencias… | 2 Intermedio | 65 | MIT (código) + CC-BY-NC-4.0 (docs) + CC-BY-4.0 (demos) (source-available) | sin grupo |
 | `rea-video` | Herramienta y skills para descomponer un video plano por plano y documentar… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `video-use` | Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
+| `video-use` | Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `papermorph` | Skill que convierte libros en experiencias web animadas y narradas, con… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `srt-whiteboard-animation` | Skill para crear animaciones de pizarra con trazos y contenido organizados a… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `claude-animated-shorts` | Skill de Claude para crear cortos animados por código combinando personajes y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenMontage (`openmontage`)
 
 - **Repo:** https://github.com/OpenMontageInc/OpenMontage · AGPL-3.0 · nivel 2 · 72/100 · recomendado en «Skills y flujos de producción de video»
-- **Qué es:** OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Creado en marzo de 2026, tiene ~81k estrellas, una cifra inusual; el README anuncia un nuevo producto en…
+- **Qué es:** OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Se creó en marzo de 2026 y el README anuncia un nuevo producto en preparación.
 - **Cuándo elegirlo:** Casos: Preparar un video con recursos locales; Comparar un pipeline con servicios opcionales.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; Node; FFmpeg; dependencias de la ruta; material autorizado; hardware prerequisites; API de IA: opcional; Python; Node; FFmpeg; dependencias de la ruta; material autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### brag (`brag`)
 
 - **Repo:** https://github.com/latent-spaces/brag · MIT · nivel 2 · 71/100
-- **Qué es:** /brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Creado en junio de 2026, tiene ~22k estrellas (v0.6.0).
+- **Qué es:** /brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Se creó en junio de 2026.
 - **Cuándo elegirlo:** Casos: Presentar una demo de producto; Preparar una pieza de lanzamiento.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente; runtime y FFmpeg según variante; sitio propio de prueba; hardware prerequisites; API de IA: opcional; Agente; runtime y FFmpeg según variante; sitio propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/latent-spaces/brag --skill brag-slim` — fuente: https://github.com/latent-spaces/brag/blob/main/README.md
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openfilm (`openfilm`)
 
 - **Repo:** https://github.com/openfilm/openfilm · MIT · nivel 2 · 66/100
-- **Qué es:** OpenFilm, «agente de vídeo con IA open source»: formato, CLI, Studio y app de escritorio, de openfilm. Licencia MIT (el nombre y el logo son marcas). Creado en octubre de 2026, tiene ~7.6k estrellas (v0.3.2).
+- **Qué es:** OpenFilm, «agente de vídeo con IA open source»: formato, CLI, Studio y app de escritorio, de openfilm. Licencia MIT (el nombre y el logo son marcas). Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video editable; Revisar el resultado de un agente en un editor.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node 22.2+; FFmpeg; Git para versiones; agente; recursos propios; hardware prerequisites; API de IA: opcional; Node 22.2+; FFmpeg; Git para versiones; agente; recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add openfilm/openfilm` — fuente: https://github.com/openfilm/openfilm/blob/main/README.md
@@ -119,7 +119,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rea-video (`rea-video`)
 
 - **Repo:** https://github.com/JuneYaooo/rea-video · Apache-2.0 · nivel 2 · 62/100
-- **Qué es:** rea-video, herramienta y skill para hacer ingeniería inversa de vídeos plano a plano, de @JuneYaooo. Licencia Apache-2.0. Es muy reciente (octubre de 2026, ~9.3k estrellas, v0.1.0).
+- **Qué es:** rea-video, herramienta y skill para hacer ingeniería inversa de vídeos plano a plano, de @JuneYaooo. Licencia Apache-2.0. Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar ritmo de una pieza; Preparar un plan de recreación con material propio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.10; FFmpeg; video autorizado; modelo con visión solo si eliges revisión AI; hardware prerequisites; API de IA: opcional; Python >=3.10; FFmpeg; video autorizado; modelo con visión solo si eliges revisión AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"` — fuente: https://github.com/JuneYaooo/rea-video/blob/main/skills/rea-video/references/setup.md
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### video-use (`video-use`)
 
 - **Repo:** https://github.com/browser-use/video-use · MIT · nivel 2 · 60/100 · alternativa en «Skills y flujos de producción de video»
-- **Qué es:** video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Creado en abril de 2026, tiene ~31k estrellas y no cambia desde octubre de 2026.
+- **Qué es:** video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Se creó en abril de 2026 y no cambia desde octubre de 2026.
 - **Cuándo elegirlo:** Casos: Editar una entrevista propia; Seleccionar tomas de un tutorial.
 - **Requisitos:** nivel 2: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP), requiere clave de API; Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs; hardware prerequisites; API de IA: sí; Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/browser-use/video-use ~/Developer/video-use` — fuente: https://github.com/browser-use/video-use/blob/main/README.md
@@ -153,7 +153,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### srt-whiteboard-animation (`srt-whiteboard-animation`)
 
 - **Repo:** https://github.com/geeklee/srt-whiteboard-animation · MIT · nivel 2 · 48/100
-- **Qué es:** SRT 白板动画, skill que convierte subtítulos SRT en vídeos de pizarra dibujados a mano siguiendo la narración, de @geeklee. Licencia MIT. Tiene ~5.6k estrellas (v1.0.0) y el README está en chino.
+- **Qué es:** SRT 白板动画, skill que convierte subtítulos SRT en vídeos de pizarra dibujados a mano siguiendo la narración, de @geeklee. Licencia MIT. El README está en chino.
 - **Cuándo elegirlo:** Casos: Crear una explicación de pizarra; Prototipar una secuencia narrada.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con skill; Python y renderizadores del proyecto; SRT y recursos autorizados; hardware prerequisites; API de IA: no; Agente con skill; Python y renderizadores del proyecto; SRT y recursos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/geeklee/srt-whiteboard-animation/blob/main/README.md
@@ -203,7 +203,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Remotion Agent Skills (`skills-remotion`)
 
 - **Repo:** https://github.com/remotion-dev/skills · — · nivel 1 · 42/100
-- **Qué es:** Remotion Agent Skills, skills oficiales de Remotion con buenas prácticas para que agentes de código (Claude Code, Codex, Kimi Code, Cursor) trabajen en proyectos Remotion. GitHub no detecta licencia. Tiene ~7.3k estrellas.
+- **Qué es:** Remotion Agent Skills, skills oficiales de Remotion con buenas prácticas para que agentes de código (Claude Code, Codex, Kimi Code, Cursor) trabajen en proyectos Remotion. GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Aprender Remotion con un agente; Preparar una plantilla de video.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proyecto Remotion; Node; recursos propios; hardware prerequisites; API de IA: opcional; Agente compatible; proyecto Remotion; Node; recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add remotion-dev/skills` — fuente: https://github.com/remotion-dev/skills/blob/main/README.md

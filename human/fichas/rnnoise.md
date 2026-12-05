@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es madura y estable (~6k estrellas, v0.2) y no cambia desde febrero de 2025.
+RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es una biblioteca estable (v0.2, abril de 2024) que no cambia desde febrero de 2025.
 
 ## ¿Qué hace?
 

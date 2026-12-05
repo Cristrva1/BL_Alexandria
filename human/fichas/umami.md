@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT. Es madura (~40k estrellas, v3.5.0).
+Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.
 
 ## ¿Qué hace?
 

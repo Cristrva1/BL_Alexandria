@@ -20,14 +20,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---|---:|---|---|
 | `whisper-cpp` | stt | Port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
 | `faster-whisper` | stt | Runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
-| `nemo` | stt | Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | recomendado |
+| `nemo` | stt | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sherpa-onnx` | stt | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `buzz` | stt | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
 | `whisper` | stt | Modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
 | `whisperx` | stt | Pipeline de transcripción que añade alineación temporal de palabras y funciones… | 2 Intermedio | 64 | BSD-2-Clause (OSI permisiva) | alternativa |
-| `omnivoice-studio` | tts | App local de voz con modelos descargables,edición AGPL y una oferta comercial… | 2 Intermedio | 76 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `omnivoice-studio` | tts | App local de voz con modelos descargables, edición AGPL y una oferta comercial… | 2 Intermedio | 76 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `gpt-sovits` | tts | Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y… | 2 Intermedio | 69 | MIT (OSI permisiva) | recomendado |
-| `voxcpm` | tts | VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `voxcpm` | tts | VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `elevenlabs-python` | tts | SDK oficial de Python para la API de pago de ElevenLabs: voz sintética… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
 | `f5-tts` | tts | Síntesis de voz con clonación a partir de pocos segundos de audio de… | 3 Avanzado | 64 | MIT (OSI permisiva) | alternativa |
 | `cosyvoice` | tts | Modelo de voz multilingüe del equipo Qwen con inferencia, entrenamiento y… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisper.cpp (`whisper-cpp`)
 
 - **Repo:** https://github.com/ggml-org/whisper.cpp · MIT · nivel 1 · 70/100 · recomendado en «Transcripción con Whisper»
-- **Qué es:** whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT. Es muy madura (~55k estrellas, v1.9.5).
+- **Qué es:** whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transcribir una nota offline; Preparar texto base para subtítulos.
 - **Requisitos:** nivel 1: preparación sencilla; Compilador y CMake según sistema; modelo Whisper; audio corto compatible; hardware prerequisites; API de IA: no; Compilador y CMake según sistema; modelo Whisper; audio corto compatible.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ggml-org/whisper.cpp.git` — fuente: https://github.com/ggml-org/whisper.cpp/blob/master/README.md
@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### faster-whisper (`faster-whisper`)
 
 - **Repo:** https://github.com/SYSTRAN/faster-whisper · MIT · nivel 2 · 66/100 · alternativa en «Transcripción con Whisper»
-- **Qué es:** faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT. Es madura (~27k estrellas, v1.2.1).
+- **Qué es:** faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transcribir lotes pequeños; Comparar CPU con GPU.
 - **Requisitos:** nivel 2: pip install; funciona en CPU, la GPU acelera; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio; hardware prerequisites; API de IA: no; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install faster-whisper` — fuente: https://github.com/SYSTRAN/faster-whisper/blob/master/README.md
@@ -84,7 +84,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NeMo Speech (`nemo`)
 
 - **Repo:** https://github.com/NVIDIA-NeMo/Speech · Apache-2.0 · nivel 3 · 66/100 · recomendado en «Transcripción con modelos NVIDIA y alineación»
-- **Qué es:** NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0. Es maduro (~19k estrellas, v3.0.0).
+- **Qué es:** NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar modelos de voz de NVIDIA; Preparar un experimento ASR.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba; hardware prerequisites; API de IA: no; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA-NeMo/Speech/blob/main/README.md
@@ -124,7 +124,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisper (`whisper`)
 
 - **Repo:** https://github.com/openai/whisper · MIT · nivel 2 · 64/100 · alternativa en «Transcripción con Whisper»
-- **Qué es:** Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Tiene ~113k estrellas y su release es v20250625; el repo recibe pocos cambios.
+- **Qué es:** Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Su última release es v20250625 y el repo recibe pocos cambios.
 - **Cuándo elegirlo:** Casos: Preparar una transcripción local; Traducir habla al inglés como borrador.
 - **Requisitos:** nivel 2: preparación media; Python; PyTorch; FFmpeg; modelo con memoria suficiente; audio autorizado; hardware prerequisites; API de IA: no; Python; PyTorch; FFmpeg; modelo con memoria suficiente; audio autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U openai-whisper` — fuente: https://github.com/openai/whisper/blob/main/README.md
@@ -136,7 +136,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### whisperX (`whisperx`)
 
 - **Repo:** https://github.com/m-bain/whisperX · BSD-2-Clause · nivel 2 · 64/100 · alternativa en «Transcripción con modelos NVIDIA y alineación»
-- **Qué es:** WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. Es madura (~25k estrellas, v3.8.6); el README incluye un patrocinio (Recall.ai).
+- **Qué es:** WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. El README incluye un patrocinio (Recall.ai).
 - **Cuándo elegirlo:** Casos: Preparar subtítulos por palabra; Separar intervenciones de una entrevista.
 - **Requisitos:** nivel 2: preparación media; Python; modelo de transcripción y alineación; HF token y acuerdo para diarización; audio propio; hardware prerequisites; API de IA: no; Python; modelo de transcripción y alineación; HF token y acuerdo para diarización; audio propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install whisperx` — fuente: https://github.com/m-bain/whisperX/blob/main/README.md
@@ -160,7 +160,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### GPT-SoVITS (`gpt-sovits`)
 
 - **Repo:** https://github.com/bilibili/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
-- **Qué es:** GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).
+- **Qué es:** GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, creada por @RVC-Boss y alojada desde noviembre de 2026 en la organización bilibili (bilibili/GPT-SoVITS). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar una voz para contenido propio; Estudiar adaptación con pocos ejemplos.
 - **Requisitos:** nivel 2: preparación media; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea; hardware prerequisites; API de IA: no; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/bilibili/GPT-SoVITS/blob/main/README.md
@@ -180,7 +180,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### VoxCPM (`voxcpm`)
 
 - **Repo:** https://github.com/OpenBMB/VoxCPM · Apache-2.0 · nivel 3 · 68/100
-- **Qué es:** VoxCPM2, TTS sin tokenizador para habla multilingüe, diseño de voces y clonación, de OpenBMB. Licencia Apache-2.0 para código y pesos, con uso comercial permitido. Tiene ~43k estrellas (2.0.3).
+- **Qué es:** VoxCPM2, TTS sin tokenizador para habla multilingüe, diseño de voces y clonación, de OpenBMB. Licencia Apache-2.0 para código y pesos, con uso comercial permitido.
 - **Cuándo elegirlo:** Casos: Preparar narración local; Explorar diseño de voz consentido.
 - **Requisitos:** nivel 3: preparación pesada; Python >=3.10 y <3.13; PyTorch >=2.5; CUDA según ruta; pesos; audio autorizado; hardware prerequisites; API de IA: no; Python >=3.10 y <3.13; PyTorch >=2.5; CUDA según ruta; pesos; audio autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install voxcpm` — fuente: https://github.com/OpenBMB/VoxCPM/blob/main/README.md
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CosyVoice (`cosyvoice`)
 
 - **Repo:** https://github.com/QwenAudio/CosyVoice · Apache-2.0 · nivel 2 · 61/100 · alternativa en «Clonación de voz y TTS multilingüe»
-- **Qué es:** CosyVoice, modelo de voz multilingüe del equipo Qwen/FunAudioLLM de Alibaba, con inferencia, entrenamiento y despliegue. Licencia Apache-2.0. Tiene ~24k estrellas, la versión actual es Fun-CosyVoice 3.0 y el repo no cambia desde mayo de…
+- **Qué es:** CosyVoice, modelo de voz multilingüe del equipo Qwen/FunAudioLLM de Alibaba, con inferencia, entrenamiento y despliegue. Licencia Apache-2.0. El repo no cambia desde mayo de 2026.
 - **Cuándo elegirlo:** Casos: Explorar síntesis multilingüe; Estudiar streaming de voz.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Conda y Python 3.10 según guía; submódulos; pesos; FFmpeg o sox según ruta; hardware prerequisites; API de IA: no; Conda y Python 3.10 según guía; submódulos; pesos; FFmpeg o sox según ruta.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/QwenAudio/CosyVoice/blob/main/README.md
@@ -233,7 +233,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Fish Speech (`fish-speech`)
 
 - **Repo:** https://github.com/fishaudio/fish-speech · Fish Audio Community License 1.0 (no OSI) · nivel 3 · 61/100 · alternativa en «Clonación de voz y TTS multilingüe»
-- **Qué es:** Fish Speech, herramientas y modelos de voz de Fish Audio. El código y los pesos usan la «Fish Audio Community License»; los pesos S2-Pro usan la Fish Audio Research License (GitHub muestra NOASSERTION). Tiene ~34k estrellas.
+- **Qué es:** Fish Speech, herramientas y modelos de voz de Fish Audio. El código y los pesos usan la «Fish Audio Community License»; los pesos S2-Pro usan la Fish Audio Research License (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Estudiar generación expresiva; Preparar una prueba de voz multilingüe.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados; hardware prerequisites; API de IA: no; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/fishaudio/fish-speech/blob/main/docs/en/install.md
@@ -249,7 +249,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### VibeVoice (`vibevoice`)
 
 - **Repo:** https://github.com/microsoft/VibeVoice · MIT · nivel 3 · 61/100
-- **Qué es:** VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. Tiene ~57k estrellas; en septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
+- **Qué es:** VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. En septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
 - **Cuándo elegirlo:** Casos: Estudiar transcripción por hablantes; Probar generación de voz.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Modelo y guía específicos; Python y GPU según variante; audio autorizado; hardware prerequisites; API de IA: no; Modelo y guía específicos; Python y GPU según variante; audio autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/VibeVoice.git` — fuente: https://github.com/microsoft/VibeVoice/blob/main/docs/setup_gradio_demo.md
@@ -260,7 +260,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### edge-tts (`edge-tts`)
 
 - **Repo:** https://github.com/rany2/edge-tts · LGPL-3.0 (un archivo MIT) · nivel 2 · 60/100 · recomendado en «TTS ligero y rápido»
-- **Qué es:** edge-tts, módulo Python y CLI no oficial para usar el servicio TTS en línea de Microsoft Edge, de @rany2. Licencia LGPL-3.0, salvo un archivo bajo MIT (GitHub muestra NOASSERTION). Es maduro (~13k estrellas, 7.3.1).
+- **Qué es:** edge-tts, módulo Python y CLI no oficial para usar el servicio TTS en línea de Microsoft Edge, de @rany2. Licencia LGPL-3.0, salvo un archivo bajo MIT (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Preparar una voz de prueba online; Explorar voces disponibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y pipx; internet; texto no sensible; hardware prerequisites; API de IA: no; Python y pipx; internet; texto no sensible.
 - **Instalación (documentada en la fuente; no ejecutada):** `pipx install edge-tts` — fuente: https://github.com/rany2/edge-tts/blob/master/README.md
@@ -272,7 +272,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RVC WebUI (`rvc`)
 
 - **Repo:** https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI · MIT · nivel 2 · 58/100
-- **Qué es:** RVC (Retrieval-based Voice Conversion WebUI), framework para convertir el timbre de voz, de RVC-Project. Licencia MIT. Es muy popular (~39k estrellas, 2.3.260718); el README principal está en chino.
+- **Qué es:** RVC (Retrieval-based Voice Conversion WebUI), framework para convertir el timbre de voz, de RVC-Project. Licencia MIT. El README principal está en chino.
 - **Cuándo elegirlo:** Casos: Probar un efecto de voz consentido; Estudiar conversión frente a TTS.
 - **Requisitos:** nivel 2: preparación media; Python 3.12 según guía; FFmpeg; modelo de conversión; voz autorizada; equipo; hardware prerequisites; API de IA: no; Python 3.12 según guía; FFmpeg; modelo de conversión; voz autorizada; equipo.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/README.md
@@ -307,7 +307,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LuxTTS (`luxtts`)
 
 - **Repo:** https://github.com/ysharma3501/LuxTTS · Apache-2.0 · nivel 2 · 52/100 · alternativa en «TTS ligero y rápido»
-- **Qué es:** LuxTTS, modelo TTS ligero basado en ZipVoice para clonar voces, de @ysharma3501. Licencia Apache-2.0 para modelo y código. Es reciente (enero de 2026, ~5.6k estrellas) y no cambia desde junio de 2026.
+- **Qué es:** LuxTTS, modelo TTS ligero basado en ZipVoice para clonar voces, de @ysharma3501. Licencia Apache-2.0 para modelo y código. Se creó en enero de 2026 y no cambia desde junio de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una narración local; Explorar adaptación de voz consentida.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dependencias; modelo; equipo; voz con permiso; hardware prerequisites; API de IA: no; Python; dependencias; modelo; equipo; voz con permiso.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ysharma3501/LuxTTS/blob/master/README.md
@@ -325,7 +325,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kokoro (`kokoro`)
 
 - **Repo:** https://github.com/hexgrad/kokoro · Apache-2.0 · nivel 2 · 48/100 · alternativa en «TTS ligero y rápido»
-- **Qué es:** kokoro, librería de inferencia para Kokoro-82M, modelo TTS de pesos abiertos de 82 millones de parámetros, de @hexgrad. Licencia Apache-2.0. Tiene ~10k estrellas, pero no cambia desde agosto de 2025.
+- **Qué es:** kokoro, librería de inferencia para Kokoro-82M, modelo TTS de pesos abiertos de 82 millones de parámetros, de @hexgrad. Licencia Apache-2.0. No recibe commits desde agosto de 2025.
 - **Cuándo elegirlo:** Casos: Narrar una nota propia; Probar una voz para una demo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; Kokoro y soundfile; espeak-ng según idioma; pesos; hardware prerequisites; API de IA: no; Python; Kokoro y soundfile; espeak-ng según idioma; pesos.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install kokoro` — fuente: https://github.com/hexgrad/kokoro/blob/main/README.md
@@ -337,7 +337,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LiveKit Agents (`livekit-agents`)
 
 - **Repo:** https://github.com/livekit/agents · Apache-2.0 · nivel 2 · 73/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License». Es activo (~15k estrellas, 1.8.12).
+- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License».
 - **Cuándo elegirlo:** Casos: Construir un asistente de voz; Evaluar conversación en tiempo real.
 - **Requisitos:** nivel 2: preparación media; Python; LiveKit; proveedores o modelos locales; micrófono de prueba; hardware prerequisites; API de IA: opcional; Python; LiveKit; proveedores o modelos locales; micrófono de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "livekit-agents[openai,deepgram,cartesia]"` — fuente: https://github.com/livekit/agents/blob/main/README.md
@@ -349,7 +349,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Pipecat (`pipecat`)
 
 - **Repo:** https://github.com/pipecat-ai/pipecat · BSD-2-Clause · nivel 2 · 73/100 · recomendado en «Agentes de voz en tiempo real»
-- **Qué es:** Pipecat, framework open source en Python para agentes de voz y multimodales en tiempo real, creado por Daily. Licencia BSD-2-Clause. Es maduro y muy activo (~17k estrellas, v1.16.0).
+- **Qué es:** Pipecat, framework open source en Python para agentes de voz y multimodales en tiempo real, creado por Daily. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Prototipar un agente de voz; Comparar combinaciones STT/LLM/TTS.
 - **Requisitos:** nivel 2: preparación media; uv; proveedores STT, LLM y TTS; micrófono; transporte local o remoto; hardware prerequisites; API de IA: opcional; uv; proveedores STT, LLM y TTS; micrófono; transporte local o remoto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/pipecat-ai/pipecat/blob/main/README.md
@@ -366,7 +366,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dograh (`dograh`)
 
 - **Repo:** https://github.com/dograh-hq/dograh · BSD-2-Clause · nivel 2 · 62/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** Dograh AI, plataforma open source y autoalojable para construir agentes de voz, alternativa a Vapi y Retell. Licencia BSD-2-Clause. Tiene ~6k estrellas y es activa (dograh-v1.51.0).
+- **Qué es:** Dograh AI, plataforma open source y autoalojable para construir agentes de voz, alternativa a Vapi y Retell. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Diseñar un agente de voz; Editar un workflow mediante MCP.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba; hardware prerequisites; API de IA: depends; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add dograh-hq/dograh-plugins` — fuente: https://github.com/dograh-hq/dograh/blob/main/docs/deployment/docker.mdx
@@ -390,7 +390,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ACE-Step-1.5 (`ace-step-1.5`)
 
 - **Repo:** https://github.com/ACE-Music/ACE-Step-1.5 · MIT · nivel 3 · 70/100 · recomendado en «Generación de música»
-- **Qué es:** ACE-Step 1.5, modelo y herramientas open source para generar música en local, de ace-step (ACE Studio y StepFun). Licencia MIT. Tiene ~15k estrellas (v0.1.8); la serie XL (DiT de 4B) salió en abril de 2026.
+- **Qué es:** ACE-Step 1.5, modelo y herramientas open source para generar música en local, de la organización ACE-Music (antes en ace-step), de ACE Studio y StepFun. Licencia MIT. La serie XL (DiT de 4B) salió en abril de 2026.
 - **Cuándo elegirlo:** Casos: Explorar una base musical de prueba; Comparar variantes de generación local.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga; hardware prerequisites; API de IA: no; Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md
@@ -424,7 +424,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AudioCraft (`audiocraft`)
 
 - **Repo:** https://github.com/facebookresearch/audiocraft · MIT · nivel 2 · 52/100 · alternativa en «Generación de música»
-- **Qué es:** AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). Tiene ~24k estrellas y no cambia desde marzo de 2026.
+- **Qué es:** AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). No recibe commits en la rama principal desde marzo de 2025.
 - **Cuándo elegirlo:** Casos: Explorar generación de música; Estudiar sonidos a partir de texto.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.9 y PyTorch 2.1 según guía; modelo; GPU según tamaño; texto propio; hardware prerequisites; API de IA: no; Python 3.9 y PyTorch 2.1 según guía; modelo; GPU según tamaño; texto propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install -U audiocraft` — fuente: https://github.com/facebookresearch/audiocraft/blob/main/README.md
@@ -477,7 +477,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### earshot (`earshot`)
 
 - **Repo:** https://github.com/Leonxlnx/earshot · MIT · nivel 2 · 55/100
-- **Qué es:** earshot, «oídos para agentes de código»: herramientas locales de análisis de audio, de @Leonxlnx. Licencia MIT. Es muy reciente (octubre de 2026, ~4.9k estrellas, v0.4.1).
+- **Qué es:** earshot, «oídos para agentes de código»: herramientas locales de análisis de audio, de @Leonxlnx. Licencia MIT. Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Revisar una mezcla con un agente; Analizar un efecto sonoro.
 - **Requisitos:** nivel 2: preparación media; Python; uv; espacio para modelos CPU; audio propio; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Python; uv; espacio para modelos CPU; audio propio; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Leonxlnx/earshot/blob/main/README.md
@@ -504,7 +504,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rnnoise (`rnnoise`)
 
 - **Repo:** https://github.com/xiph/rnnoise · BSD-3-Clause · nivel 2 · 41/100
-- **Qué es:** RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es madura y estable (~6k estrellas, v0.2) y no cambia desde febrero de 2025.
+- **Qué es:** RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es una biblioteca estable (v0.2, abril de 2024) que no cambia desde febrero de 2025.
 - **Cuándo elegirlo:** Casos: Reducir ruido de una grabación; Estudiar una red de supresión de ruido.
 - **Requisitos:** nivel 2: preparación media; Compilador y autotools; modelo descargado; audio RAW mono 16-bit 48 kHz; hardware prerequisites; API de IA: no; Compilador y autotools; modelo descargado; audio RAW mono 16-bit 48 kHz.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/xiph/rnnoise/blob/main/README

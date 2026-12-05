@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor open source (BSD-3-Clause) mantenido en el org VirusTotal para matching de malware.
+Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
 
 ## ¿Qué hace?
 

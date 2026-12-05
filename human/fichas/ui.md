@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto. Es muy maduro y popular (~128k estrellas), con una CLI muy activa (shadcn@4.23.0).
+shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
 
 ## ¿Qué hace?
 

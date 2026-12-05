@@ -2,7 +2,7 @@
 
 # 🖥️ Ruff
 
-> Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.
+> Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Linter y formateador de código abierto (MIT) desarrollado por Astral, la empres
 
 ## ¿Qué hace?
 
-Analiza código Python con más de 800 reglas (equivalentes a Flake8 y muchos de sus plugins, isort, pyupgrade y otros), corrige automáticamente y formatea con paridad práctica con Black, entre 10 y 100 veces más rápido según el proyecto. Soporta cuadernos Jupyter y monorepos.
+Analiza código Python con más de 900 reglas, según su README (equivalentes a Flake8 y muchos de sus plugins, isort, pyupgrade y otros), corrige automáticamente y formatea con paridad práctica con Black, entre 10 y 100 veces más rápido según el proyecto. Soporta cuadernos Jupyter y monorepos.
 
 ## ¿Cómo lo hace?
 

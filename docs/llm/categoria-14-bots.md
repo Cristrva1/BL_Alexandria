@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ccxt (`ccxt`)
 
 - **Repo:** https://github.com/ccxt/ccxt · MIT · nivel 2 · 81/100
-- **Qué es:** CCXT, librería que unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT. Es muy madura (~45k estrellas, v4.5.92).
+- **Qué es:** CCXT, librería que, según el proyecto, unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Unificar consultas de varios mercados; Construir una integración de datos de exchange.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas; hardware prerequisites; API de IA: no; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install ccxt` — fuente: https://github.com/ccxt/ccxt/blob/master/README.md
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### freqtrade (`freqtrade`)
 
 - **Repo:** https://github.com/freqtrade/freqtrade · GPL-3.0 · nivel 2 · 79/100
-- **Qué es:** Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0. Es muy maduro (~57k estrellas, 2026.10).
+- **Qué es:** Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Comparar una regla en datos históricos; Evaluar una estrategia en simulación.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run; hardware prerequisites; API de IA: opcional; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install freqtrade` — fuente: https://github.com/freqtrade/freqtrade/blob/develop/docs/installation.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hummingbot (`hummingbot`)
 
 - **Repo:** https://github.com/hummingbot/hummingbot · Apache-2.0 · nivel 2 · 69/100
-- **Qué es:** Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Es maduro (~21k estrellas, v2.17.0) y recibe patrocinio de exchanges mediante acuerdos de broker.
+- **Qué es:** Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Recibe patrocinio de exchanges mediante acuerdos de broker.
 - **Cuándo elegirlo:** Casos: Estudiar un conector de exchange; Evaluar un bot en un entorno de práctica.
 - **Requisitos:** nivel 2: preparación media; Conda o Docker; dependencias de compilación; conector y estrategia de prueba; hardware prerequisites; API de IA: no; Conda o Docker; dependencias de compilación; conector y estrategia de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/hummingbot/hummingbot/blob/master/README.md

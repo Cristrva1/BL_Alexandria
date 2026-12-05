@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Es activo (~11k estrellas, mcp-use@2.12.4).
+Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Última versión: mcp-use@2.13.1 (3 de diciembre de 2026).
 
 ## ¿Qué hace?
 

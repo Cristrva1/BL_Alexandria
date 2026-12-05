@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0. Es maduro y estándar en la industria (~100k estrellas, v1.65.1).
+Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

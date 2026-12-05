@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-ACE-Step 1.5, modelo y herramientas open source para generar música en local, de ace-step (ACE Studio y StepFun). Licencia MIT. Tiene ~15k estrellas (v0.1.8); la serie XL (DiT de 4B) salió en abril de 2026.
+ACE-Step 1.5, modelo y herramientas open source para generar música en local, de la organización ACE-Music (antes en ace-step), de ACE Studio y StepFun. Licencia MIT. La serie XL (DiT de 4B) salió en abril de 2026.
 
 ## ¿Qué hace?
 

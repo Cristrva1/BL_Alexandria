@@ -4,7 +4,7 @@
 
 | | [AnythingLLM](../fichas/anything-llm.md) | [Open WebUI](../fichas/open-webui.md) |
 |---|---|---|
-| Qué hace | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. |
+| Qué hace | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. |
 | ⭐ Estrellas | 68.3k | 159k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Consultar documentación propia; Separar bases de conocimiento por proyecto | Tu objetivo encaja con estos ejemplos: Unificar chats de modelos locales; Crear una interfaz compartida para un equipo |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

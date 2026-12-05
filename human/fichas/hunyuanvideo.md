@@ -26,7 +26,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/Tencent-Hunyu
 
 ## ¿Qué es?
 
-HunyuanVideo, modelo abierto de generación de vídeo de 13B parámetros de Tencent Hunyuan. Usa la Tencent Hunyuan Community License, que excluye expresamente la UE, Reino Unido y Corea del Sur (GitHub muestra NOASSERTION). Tiene ~13k estrellas y su sucesor es HunyuanVideo-1.5 (repositorio aparte, noviembre de 2025).
+HunyuanVideo, modelo abierto de generación de vídeo de 13B parámetros de Tencent Hunyuan. Usa la Tencent Hunyuan Community License, que excluye expresamente la UE, Reino Unido y Corea del Sur (GitHub muestra NOASSERTION). Su sucesor es HunyuanVideo-1.5 (repositorio aparte, noviembre de 2025).
 
 ## ¿Qué hace?
 

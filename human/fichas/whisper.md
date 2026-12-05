@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Tiene ~113k estrellas y su release es v20250625; el repo recibe pocos cambios.
+Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Su última release es v20250625 y el repo recibe pocos cambios.
 
 ## ¿Qué hace?
 

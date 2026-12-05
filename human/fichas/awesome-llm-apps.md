@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección (Apache-2.0) de @Shubhamsaboo con más de 100 plantillas open source de agentes, skills de agente y apps RAG. Es muy popular (~145k estrellas) y se actualiza a diario. El README afirma que cada plantilla está probada de principio a fin [DATO NO VERIFICADO].
+Colección (Apache-2.0) de @Shubhamsaboo con plantillas open source de agentes, skills de agente y apps RAG (más de 100, según su README). Se actualiza con frecuencia. El README afirma que cada plantilla está probada de principio a fin; Alexandría no lo ha comprobado.
 
 ## ¿Qué hace?
 

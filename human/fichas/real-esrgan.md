@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Real-ESRGAN, modelo y herramientas de superresolución de imágenes y vídeo, de @xinntao (Tencent ARC). Licencia BSD-3-Clause. Es muy popular (~38k estrellas, v0.3.0), pero su último cambio es de agosto de 2024.
+Real-ESRGAN, modelo y herramientas de superresolución de imágenes y vídeo, de @xinntao (Tencent ARC). Licencia BSD-3-Clause. Su última release es v0.3.0 (septiembre de 2022) y el último commit en la rama principal es del 2 de abril de 2024.
 
 ## ¿Qué hace?
 

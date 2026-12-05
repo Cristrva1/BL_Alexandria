@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Es muy madura (~29k estrellas, v3.18.0) y el README cita más de 60 millones de descargas mensuales.
+MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Su README cita más de 60 millones de descargas mensuales.
 
 ## ¿Qué hace?
 

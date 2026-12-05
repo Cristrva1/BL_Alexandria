@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0. Es muy activo (~19k estrellas, python-v4.2.4).
+DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

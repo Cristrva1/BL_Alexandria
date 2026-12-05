@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### daisyUI (`daisyui`)
 
 - **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 65/100
-- **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi, la más popular de su tipo según el README. Es madura y activa (daisyUI 5, v5.8.1).
+- **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.
 - **Cuándo elegirlo:** Casos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto con Tailwind compatible; Node y gestor de paquetes; hardware prerequisites; API de IA: no; Proyecto con Tailwind compatible; Node y gestor de paquetes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -D daisyui@latest` — fuente: https://daisyui.com/docs/install/
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### normalize.css (`normalize.css`)
 
 - **Repo:** https://github.com/necolas/normalize.css · MIT · nivel 2 · 49/100
-- **Qué es:** Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último push es de junio de 2024: está prácticamente sin mantenimiento, y su lista de compatibilidad…
+- **Qué es:** Hoja de estilos (MIT) de @necolas que normaliza los estilos por defecto entre navegadores, como alternativa moderna a los 'CSS resets'. Su último commit en la rama principal es de noviembre de 2018 (versión 8.0.1), no recibe mantenimiento…
 - **Cuándo elegirlo:** Casos: Unificar una base de estilos; Reducir diferencias iniciales de formularios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto HTML/CSS; gestor npm o archivo de estilos; hardware prerequisites; API de IA: no; Proyecto HTML/CSS; gestor npm o archivo de estilos.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --save normalize.css` — fuente: https://github.com/necolas/normalize.css/blob/master/README.md

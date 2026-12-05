@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio. Muy madura.
+Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio.
 
 ## ¿Qué hace?
 

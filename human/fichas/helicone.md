@@ -2,7 +2,7 @@
 
 # ⚙️ Helicone
 
-> Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.
+> Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Plataforma de código abierto (Apache-2.0) de Helicone (Y Combinator W23), con n
 
 ## ¿Qué hace?
 
-Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela con más de 100 modelos, enrutamiento y fallbacks.
+Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela que, según su README, da acceso a más de 100 modelos, con enrutamiento y fallbacks.
 
 ## ¿Cómo lo hace?
 

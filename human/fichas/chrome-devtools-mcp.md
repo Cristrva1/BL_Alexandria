@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Es muy popular (~57k estrellas, v1.13.0).
+Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Última versión: v1.15.0 (2 de diciembre de 2026).
 
 ## ¿Qué hace?
 

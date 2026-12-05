@@ -46,7 +46,7 @@ Grupo **Workspaces privados con documentos y chat**: Khoj ocupa la posición 3 d
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AnythingLLM](anything-llm.md) ⭐ recomendado | 79 | Si buscas esto: app todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. |
+| 1 | [AnythingLLM](anything-llm.md) ⭐ recomendado | 79 | Si buscas esto: app para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. |
 | 2 | [PrivateGPT](private-gpt.md) | 68 | Si buscas esto: capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP. |
 | 3 | **Khoj** (esta ficha) | 49 | Si buscas esto: segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. |
 
@@ -126,7 +126,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [AnythingLLM](anything-llm.md) | 68.3k | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. |
+| [AnythingLLM](anything-llm.md) | 68.3k | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. |
 | [SurfSense](surfsense.md) | 16.9k | Alternativa abierta y privada a NotebookLM que investiga, transforma y edita tus documentos. |
 
 ## Enlaces

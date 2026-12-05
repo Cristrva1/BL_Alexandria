@@ -20,7 +20,7 @@ PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el
 
 ## ¿Qué hace?
 
-Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, más de 600 plantillas, monitorización de recursos, notificaciones y API/CLI.
+Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, plantillas (más de 700, según su README), monitorización de recursos, notificaciones y API/CLI.
 
 ## ¿Cómo lo hace?
 

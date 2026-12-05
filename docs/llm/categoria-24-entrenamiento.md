@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `transformers` | Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio… | 3 Avanzado | 86 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `transformers` | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y… | 3 Avanzado | 86 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `unsloth` | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a… | 3 Avanzado | 82 | Apache-2.0 (OSI permisiva) | recomendado |
 | `tensorflow` | Framework de aprendizaje automático para construir, entrenar y desplegar… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `pytorch` | Framework de deep learning con tensores y redes neuronales dinámicas acelerados… | 3 Avanzado | 78 | BSD-3-Clause (OSI permisiva) | alternativa |
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Transformers (`transformers`)
 
 - **Repo:** https://github.com/huggingface/transformers · Apache-2.0 · nivel 3 · 86/100
-- **Qué es:** Transformers, la librería de definición de modelos de Hugging Face para texto, visión, audio, vídeo y multimodal. Licencia Apache-2.0. Es muy madura (~169k estrellas, v5.23.0).
+- **Qué es:** Transformers, la librería de definición de modelos de Hugging Face para texto, visión, audio, vídeo y multimodal. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Clasificar un texto localmente; Probar un modelo de visión.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python; PyTorch; pesos de un modelo; memoria suficiente; hardware prerequisites; API de IA: no; Python; PyTorch; pesos de un modelo; memoria suficiente.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/huggingface/transformers/blob/main/README.md
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### tensorflow (`tensorflow`)
 
 - **Repo:** https://github.com/tensorflow/tensorflow · Apache-2.0 · nivel 3 · 79/100 · recomendado en «Frameworks de deep learning»
-- **Qué es:** TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0. Es muy madura (~202k estrellas, v2.21.0).
+- **Qué es:** TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Aprender redes neuronales; Construir un clasificador educativo.
 - **Requisitos:** nivel 3: pip install; usarlo exige conocimientos de ML; Python; paquete y sistema compatibles; datos de ejemplo; hardware prerequisites; API de IA: no; Python; paquete y sistema compatibles; datos de ejemplo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install tensorflow` — fuente: https://github.com/tensorflow/tensorflow/blob/master/README.md
@@ -83,7 +83,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PyTorch (`pytorch`)
 
 - **Repo:** https://github.com/pytorch/pytorch · BSD-3-Clause · nivel 3 · 78/100 · alternativa en «Frameworks de deep learning»
-- **Qué es:** PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION). Es muy madura (~106k estrellas, v2.15.0).
+- **Qué es:** PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender tensores; Entrenar una red educativa.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU, dominio especializado; Python compatible; paquete para CPU o tu GPU; entorno aislado; hardware prerequisites; API de IA: no; Python compatible; paquete para CPU o tu GPU; entorno aislado.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run --gpus all --rm -ti --ipc=host pytorch/pytorch:latest` — fuente: https://github.com/pytorch/pytorch/blob/main/README.md
@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### scikit-learn (`scikit-learn`)
 
 - **Repo:** https://github.com/scikit-learn/scikit-learn · BSD-3-Clause · nivel 3 · 74/100
-- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) desarrollada por una comunidad internacional desde 2007, con apoyo de Inria y patrocinadores. Imprescindible y muy madura.
+- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) desarrollada por una comunidad internacional desde 2007, con apoyo de Inria y patrocinadores.
 - **Cuándo elegirlo:** Casos: entrenar y validar un clasificador sobre datos tabulares; construir un pipeline de preprocesado y modelo reproducible.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U scikit-learn` — fuente: https://github.com/scikit-learn/scikit-learn/blob/main/README.rst
@@ -117,7 +117,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### TRL (`trl`)
 
 - **Repo:** https://github.com/huggingface/trl · Apache-2.0 · nivel 3 · 72/100
-- **Qué es:** TRL, librería de Hugging Face para post-entrenar modelos fundacionales (SFT, GRPO, DPO, reward modeling…). Licencia Apache-2.0. Es madura y muy activa (~20k estrellas, v1.18.0).
+- **Qué es:** TRL, librería de Hugging Face para post-entrenar modelos fundacionales (SFT, GRPO, DPO, reward modeling…). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Aprender ajuste supervisado; Estudiar DPO o GRPO.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python; Transformers; modelo y datos; GPU según método; hardware prerequisites; API de IA: no; Python; Transformers; modelo y datos; GPU según método.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install trl` — fuente: https://github.com/huggingface/trl/blob/main/README.md
@@ -139,7 +139,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PEFT (`peft`)
 
 - **Repo:** https://github.com/huggingface/peft · Apache-2.0 · nivel 3 · 68/100
-- **Qué es:** PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0. Es madura (~22k estrellas, v0.21.3).
+- **Qué es:** PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Ajustar un modelo con menos parámetros; Reutilizar un adaptador entrenado.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python; modelo Transformers; dataset; hardware suficiente; hardware prerequisites; API de IA: no; Python; modelo Transformers; dataset; hardware suficiente.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install peft` — fuente: https://github.com/huggingface/peft/blob/main/README.md
@@ -197,7 +197,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LLaMA-Factory (`llama-factory`)
 
 - **Repo:** https://github.com/hiyouga/LlamaFactory · Apache-2.0 · nivel 3 · 60/100 · alternativa en «Fine-tuning de LLM»
-- **Qué es:** LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0.
+- **Qué es:** LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Según su README, lo usan Amazon, NVIDIA y Aliyun, entre otros.
 - **Cuándo elegirlo:** Casos: Ajustar un modelo con ejemplos propios; Comparar un adaptador antes de exportarlo.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python; modelo y dataset autorizados; GPU y memoria según configuración; hardware prerequisites; API de IA: no; Python; modelo y dataset autorizados; GPU y memoria según configuración.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/hiyouga/LlamaFactory/blob/main/README.md

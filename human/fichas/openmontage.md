@@ -2,7 +2,7 @@
 
 # 🎞️ OpenMontage
 
-> Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.
+> Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Creado en marzo de 2026, tiene ~81k estrellas, una cifra inusual; el README anuncia un nuevo producto en preparación.
+OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Se creó en marzo de 2026 y el README anuncia un nuevo producto en preparación.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Skills y flujos de producción de video**: OpenMontage ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OpenMontage** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. |
-| 2 | [video-use](video-use.md) | 60 | Si buscas esto: edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. |
+| 1 | **OpenMontage** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
+| 2 | [video-use](video-use.md) | 60 | Si buscas esto: edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. |
 | 3 | [Remotion Superpowers](remotion-superpowers.md) | 47 | Si buscas esto: orquestación de video con Remotion y servicios audiovisuales externos; requiere claves y revisar costes por etapa. |
 
 ## Acceso, coste y equipo

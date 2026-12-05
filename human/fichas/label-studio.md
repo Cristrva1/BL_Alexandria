@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Label Studio, herramienta open source de etiquetado de datos, de HumanSignal. Licencia Apache-2.0. Es madura (~29k estrellas, 1.23.2) y tiene edición Enterprise de pago.
+Label Studio, herramienta open source de etiquetado de datos, de HumanSignal. Licencia Apache-2.0. Tiene una edición Enterprise de pago.
 
 ## ¿Qué hace?
 

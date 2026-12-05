@@ -1050,7 +1050,7 @@ role=skill · exec=cloud · setup=easy · mcp=False · prov=— · tags=skills,d
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Dentro del agente: skills o instrucciones
-- Modelos locales: La función básica no necesita un modelo. Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual
+- Modelos locales: La función básica no necesita un modelo. En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual
 - Coste: Consumo del agente que ya utilizas. Los scripts no piden API; el agente usa su plan y los recursos conservan sus licencias
 - Equipo: Preparación según la ruta elegida. Node 22+; Chrome, Edge o Chromium; agente; brief de sitio
 **Repo:** https://github.com/Leonxlnx/taste-skill

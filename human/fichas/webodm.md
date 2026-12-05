@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Es maduro (~4.3k estrellas, v4.0.1) y desde abril de 2026 es independiente de OpenDroneMap.
+WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Desde abril de 2026 es independiente de OpenDroneMap.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Interfaz de nueva generación de Project Jupyter (organización jupyterlab), en TypeScript y Python con licencia BSD-3-Clause. Es el repositorio canónico de la experiencia de notebook de Jupyter; la rama 3 dejó de mantenerse en 2024. Versión v4.6.6 (noviembre de 2026), ~15k estrellas.
+Interfaz de nueva generación de Project Jupyter (organización jupyterlab), en TypeScript y Python con licencia BSD-3-Clause. Es el repositorio canónico de la experiencia de notebook de Jupyter; la rama 3 dejó de mantenerse en 2024.
 
 ## ¿Qué hace?
 

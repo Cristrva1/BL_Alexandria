@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Kornia, biblioteca de visión por computador diferenciable sobre PyTorch. Licencia Apache-2.0. Es madura (~12k estrellas, v0.9.1).
+Kornia, biblioteca de visión por computador diferenciable sobre PyTorch. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

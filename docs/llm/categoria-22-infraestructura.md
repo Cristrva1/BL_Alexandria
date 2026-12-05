@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `supabase` | Plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras… | 3 Avanzado | 76 | Apache-2.0 (OSI permisiva) | recomendado |
-| `uptime-kuma` | Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
+| `uptime-kuma` | Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `coolify` | Plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `appwrite` | Plataforma de backend abierta orientada a agentes y desarrolladores… | 2 Intermedio | 72 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `portainer` | Interfaz web ligera para gestionar contenedores en Docker, Swarm, Podman… | 1 Básico | 71 | Zlib (OSI permisiva) | sin grupo |
@@ -36,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### supabase (`supabase`)
 
 - **Repo:** https://github.com/supabase/supabase · Apache-2.0 · nivel 3 · 76/100 · recomendado en «Backends como servicio auto-hospedados»
-- **Qué es:** Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Es muy madura (~115k estrellas) y tiene servicio alojado y opción de autoalojamiento.
+- **Qué es:** Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Tiene servicio alojado y opción de autoalojamiento.
 - **Cuándo elegirlo:** Casos: Preparar un backend para una web; Conectar un agente a un esquema de prueba.
 - **Requisitos:** nivel 3: preparación pesada; Proyecto de prueba o entorno local; cuenta para Cloud; cliente MCP opcional; hardware prerequisites; API de IA: no; Proyecto de prueba o entorno local; cuenta para Cloud; cliente MCP opcional.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://supabase.com/docs/guides/getting-started
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### coolify (`coolify`)
 
 - **Repo:** https://github.com/coollabsio/coolify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Es muy popular (~66k estrellas), activa y financiada por patrocinios.
+- **Qué es:** Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Se financia con patrocinios.
 - **Cuándo elegirlo:** Casos: Alojar una demo web; Administrar despliegues en servidor propio.
 - **Requisitos:** nivel 2: instalador de una línea; después hay que configurar dominios y despliegues; Servidor compatible; Docker; dominio opcional; aplicación de prueba; hardware prerequisites; API de IA: no; Servidor compatible; Docker; dominio opcional; aplicación de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash` — fuente: https://github.com/coollabsio/coolify/blob/main/README.md
@@ -144,7 +144,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CasaOS (`casaos`)
 
 - **Repo:** https://github.com/IceWhaleTech/CasaOS · Apache-2.0 · nivel 1 · 52/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Tiene ~38k estrellas, pero su última release es v0.4.15 (diciembre de 2024), aunque el repo sigue recibiendo cambios.
+- **Qué es:** CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Su última versión estable es v0.4.15 (diciembre de 2024) y entre diciembre de 2025 y diciembre de 2026 la rama principal recibió un solo…
 - **Cuándo elegirlo:** Casos: Organizar servicios domésticos; Explorar un servidor personal.
 - **Requisitos:** nivel 1: instalador de una línea con panel web; Servidor Linux compatible; disco y red; respaldo del equipo antes de instalar; hardware prerequisites; API de IA: no; Servidor Linux compatible; disco y red; respaldo del equipo antes de instalar.
 - **Instalación (documentada en la fuente; no ejecutada):** `wget -qO- https://get.casaos.io | sudo bash` — fuente: https://github.com/IceWhaleTech/CasaOS/blob/main/README.md

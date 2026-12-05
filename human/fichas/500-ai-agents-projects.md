@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-Colección (MIT) de @ashishpatel26 con más de 500 casos de uso y proyectos de agentes de IA, organizados por industria y framework. Es activa (último push en noviembre de 2026) y popular (~40k estrellas).
+Colección (MIT) de @ashishpatel26 con casos de uso y proyectos de agentes de IA organizados por industria y framework. Su título promete más de 500, pero el 5 de diciembre de 2026 las tablas del README enlazaban unos 110 y la carpeta `agents/` tenía una veintena de agentes. Es activa (último commit el 6 de noviembre de 2026).
 
 ## ¿Qué hace?
 
@@ -56,11 +56,11 @@ Estado en GitHub: activo · último push 2026-11-06 · licencia declarada MIT (c
 | Claude Code | Depende del recurso o la configuración |
 | Codex | Depende del recurso o la configuración |
 | Antigravity | Depende del recurso o la configuración |
-| Modelos locales | Modelos locales documentados. Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio |
+| Modelos locales | Modelos locales documentados. En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio |
 | Coste | El coste depende del proveedor o la ruta. La lista es libre; ejecutar cada implementación tiene costes y requisitos propios |
 | Equipo | Preparación según la ruta elegida. Navegador; dependencias y proveedor de un agente elegido |
 
-Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
+En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
 
 ## Cómo empezar
 
@@ -109,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
+**Limitaciones:** En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
 
 ## Stack y modelos
 

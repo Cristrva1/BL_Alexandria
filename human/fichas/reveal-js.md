@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Es veterano y estable (creado en 2011, ~73k estrellas, v6.0.2).
+reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Existe desde 2011.
 
 ## ¿Qué hace?
 

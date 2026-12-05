@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Es muy popular (~98k estrellas) y su README empieza con un anuncio.
+Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Su README empieza con un anuncio.
 
 ## ¿Qué hace?
 

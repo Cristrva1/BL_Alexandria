@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. Es muy popular (~35k estrellas) y no está hecha por la Blender Foundation; el paquete PyPI pasó a llamarse `mcp-for-blender`.
+MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. No está hecha por la Blender Foundation; el paquete PyPI pasó a llamarse `mcp-for-blender`.
 
 ## ¿Qué hace?
 

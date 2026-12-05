@@ -2,7 +2,7 @@
 
 # 🏋️ Transformers
 
-> Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.
+> Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Transformers, la librería de definición de modelos de Hugging Face para texto, visión, audio, vídeo y multimodal. Licencia Apache-2.0. Es muy madura (~169k estrellas, v5.23.0).
+Transformers, la librería de definición de modelos de Hugging Face para texto, visión, audio, vídeo y multimodal. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

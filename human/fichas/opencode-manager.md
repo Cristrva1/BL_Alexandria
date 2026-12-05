@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Tiene ~1k estrellas y está activo.
+OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Está activo (último commit: 3 de diciembre de 2026).
 
 ## ¿Qué hace?
 

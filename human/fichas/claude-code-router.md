@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT. Es muy popular (~38k estrellas, v3.1.4).
+Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT.
 
 ## ¿Qué hace?
 

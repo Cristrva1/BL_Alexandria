@@ -27,7 +27,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenMAIC (`openmaic`)
 
 - **Repo:** https://github.com/THU-MAIC/OpenMAIC · MIT · nivel 2 · 72/100
-- **Qué es:** OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (afiliación universitaria no declarada en el README [DATO NO VERIFICADO]), con un artículo en JCST'26. Licencia MIT desde v0.3.0.
+- **Qué es:** OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.
 - **Cuándo elegirlo:** Casos: Preparar una actividad de estudio; Crear un borrador de clase con materiales propios.
 - **Requisitos:** nivel 2: preparación media; Node y pnpm; modelo; servicios de audio o imágenes según clase; material propio; hardware prerequisites; API de IA: depends; Node y pnpm; modelo; servicios de audio o imágenes según clase; material propio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md

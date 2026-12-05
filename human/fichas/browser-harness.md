@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026 (~19k estrellas, v0.1.13); ahora es el motor de Browser Use y se recomienda usar la CLI `browser-use`.
+Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026. En diciembre de 2026 su README indica que es el motor de Browser Use y recomienda usar la CLI `browser-use`; el comando `browser-harness` sigue funcionando.
 
 ## ¿Qué hace?
 

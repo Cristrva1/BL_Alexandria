@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT. Es madura (~34k estrellas, v9.8.2).
+react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Es muy popular y activo (~40k estrellas, v0.0.85, aún 0.x).
+Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x (la última, v0.0.86, del 18 de noviembre de 2026).
 
 ## ¿Qué hace?
 

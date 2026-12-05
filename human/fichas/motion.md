@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Es madura (~35k estrellas) y tiene oferta de pago (Motion+).
+Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Tiene una oferta de pago, Motion+.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Es muy madura (versión 6.7.0, ~100k estrellas), está escrita en TypeScript y se financia con patrocinios en Open Collective.
+Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Está escrita en TypeScript y se financia con patrocinios en Open Collective.
 
 ## ¿Qué hace?
 

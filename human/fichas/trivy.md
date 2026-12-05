@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Muy popular y maduro; Aqua ofrece una plataforma comercial aparte.
+Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Aqua ofrece una plataforma comercial aparte.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT. Es madura (~49k estrellas, v53.1.0).
+Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -42,7 +42,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### syncthing (`syncthing`)
 
 - **Repo:** https://github.com/syncthing/syncthing · MPL-2.0 · nivel 1 · 72/100
-- **Qué es:** Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario muy maduro (~90k estrellas, v2.1.7) que prioriza la seguridad de los datos.
+- **Qué es:** Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario maduro que prioriza la seguridad de los datos.
 - **Cuándo elegirlo:** Casos: Compartir una carpeta personal entre equipos; Mantener una colección de notas sincronizada.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Dos dispositivos compatibles; carpetas de prueba; conexión entre pares; hardware prerequisites; API de IA: no; Dos dispositivos compatibles; carpetas de prueba; conexión entre pares.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/syncthing/syncthing/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### server (`nextcloud-server`)
 
 - **Repo:** https://github.com/nextcloud/server · AGPL-3.0 · nivel 3 · 59/100
-- **Qué es:** Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es muy madura y activa (~37k estrellas, v33.0.11).
+- **Qué es:** Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es madura y activa.
 - **Cuándo elegirlo:** Casos: Alojar documentos de un equipo; Sincronizar archivos y calendarios propios.
 - **Requisitos:** nivel 3: preparación pesada; Servidor compatible según guía; dominio o entorno local; almacenamiento; hardware prerequisites; API de IA: no; Servidor compatible según guía; dominio o entorno local; almacenamiento.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://nextcloud.com/install/#instructions-server

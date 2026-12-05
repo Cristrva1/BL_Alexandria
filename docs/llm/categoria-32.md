@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### playwright (`playwright`)
 
 - **Repo:** https://github.com/microsoft/playwright · Apache-2.0 · nivel 2 · 79/100 · recomendado en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0. Es maduro y estándar en la industria (~100k estrellas, v1.65.1).
+- **Qué es:** Playwright, framework de automatización y pruebas web de Microsoft. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Probar un formulario; Crear regresiones de una web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; navegadores descargados; aplicación de prueba; hardware prerequisites; API de IA: no; Node; navegadores descargados; aplicación de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/microsoft/playwright/blob/main/README.md
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Puppeteer (`puppeteer`)
 
 - **Repo:** https://github.com/puppeteer/puppeteer · Apache-2.0 · nivel 2 · 72/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0. Es madura (~96k estrellas).
+- **Qué es:** Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Automatizar una captura; Extraer datos de una página propia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba; hardware prerequisites; API de IA: no; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i puppeteer # Downloads compatible Chrome during installation.` — fuente: https://github.com/puppeteer/puppeteer/blob/main/README.md
@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Selenium (`selenium`)
 
 - **Repo:** https://github.com/SeleniumHQ/selenium · Apache-2.0 · nivel 2 · 60/100 · alternativa en «Automatización de navegador y pruebas E2E»
-- **Qué es:** Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Es el veterano del sector (repo desde 2013, ~35k estrellas, 4.52).
+- **Qué es:** Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Su repositorio en GitHub existe desde 2013.
 - **Cuándo elegirlo:** Casos: Automatizar pruebas funcionales; Comparar comportamiento entre navegadores.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Lenguaje y bindings elegidos; navegador compatible; app de prueba; hardware prerequisites; API de IA: no; Lenguaje y bindings elegidos; navegador compatible; app de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://selenium.dev/documentation/
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### browser-use (`browser-use`)
 
 - **Repo:** https://github.com/browser-use/browser-use · MIT · nivel 2 · 73/100 · recomendado en «Agentes que navegan la web»
-- **Qué es:** Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago. Es muy popular (~121k estrellas, v1.0.6).
+- **Qué es:** Browser Use, agente de navegador open source de browser-use. La librería Python es MIT; la inferencia y los navegadores alojados son de pago.
 - **Cuándo elegirlo:** Casos: Extraer información de una web propia; Probar navegación con un agente.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv; Chrome o browser Cloud; agente o proveedor; perfil de prueba; hardware prerequisites; API de IA: opcional; Python y uv; Chrome o browser Cloud; agente o proveedor; perfil de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add 'browser-use==1.0.6'` — fuente: https://github.com/browser-use/browser-use/blob/main/README.md
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agent-browser (`agent-browser`)
 
 - **Repo:** https://github.com/vercel-labs/agent-browser · Apache-2.0 · nivel 1 · 63/100 · recomendado en «CLIs de navegador para agentes»
-- **Qué es:** agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026, tiene ~52k estrellas (v0.43.0).
+- **Qué es:** agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026.
 - **Cuándo elegirlo:** Casos: Verificar una interfaz; Preparar capturas y consultas de una página.
 - **Requisitos:** nivel 1: preparación sencilla; Node; Chrome for Testing o navegador configurado; agente opcional; hardware prerequisites; API de IA: no; Node; Chrome for Testing o navegador configurado; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/vercel-labs/agent-browser/blob/main/README.md
@@ -150,7 +150,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Stagehand (`stagehand`)
 
 - **Repo:** https://github.com/browserbase/stagehand · MIT · nivel 2 · 61/100 · alternativa en «Agentes que navegan la web»
-- **Qué es:** Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT. Es maduro y activo (~26k estrellas, v3.x).
+- **Qué es:** Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar extracción estructurada; Automatizar un formulario de prueba.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él, requiere clave de API; Node o Python; modelo y navegador según ruta; clave Browserbase para MCP hospedado; sitio de prueba; hardware prerequisites; API de IA: sí; Node o Python; modelo y navegador según ruta; clave Browserbase para MCP hospedado; sitio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pnpm add @browserbasehq/stagehand 'zod@~4.4.3'` — fuente: https://github.com/browserbase/stagehand/blob/main/README.md
@@ -162,7 +162,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Browser Harness (`browser-harness`)
 
 - **Repo:** https://github.com/browser-use/browser-harness · MIT · nivel 1 · 60/100 · alternativa en «Agentes que navegan la web»
-- **Qué es:** Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026 (~19k estrellas, v0.1.13); ahora es el motor de Browser Use y se recomienda…
+- **Qué es:** Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026.
 - **Cuándo elegirlo:** Casos: Probar un agente con un browser propio; Inspeccionar una página autenticada de laboratorio.
 - **Requisitos:** nivel 1: preparación sencilla; Browser Use CLI actual; Chrome y perfil de prueba; cliente agente; hardware prerequisites; API de IA: no; Browser Use CLI actual; Chrome y perfil de prueba; cliente agente.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/browser-use/browser-harness/blob/main/README.md
@@ -174,7 +174,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Skyvern (`skyvern`)
 
 - **Repo:** https://github.com/Skyvern-AI/skyvern · AGPL-3.0 · nivel 2 · 60/100 · alternativa en «Agentes que navegan la web»
-- **Qué es:** Skyvern, automatización de flujos web con LLMs y visión por computador, de Skyvern-AI. Licencia AGPL-3.0, con versión cloud gestionada. Tiene ~23k estrellas (v1.0.58).
+- **Qué es:** Skyvern, automatización de flujos web con LLMs y visión por computador, de Skyvern-AI. Licencia AGPL-3.0, con versión cloud gestionada.
 - **Cuándo elegirlo:** Casos: Automatizar un flujo propio; Evaluar extracción basada en visión.
 - **Requisitos:** nivel 2: preparación media; Python; browser; proveedor o modelo local Ollama; flujo de prueba; hardware prerequisites; API de IA: opcional; Python; browser; proveedor o modelo local Ollama; flujo de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "skyvern[server]"` — fuente: https://github.com/Skyvern-AI/skyvern/blob/main/README.md
@@ -197,7 +197,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### playwright-cli (`playwright-cli`)
 
 - **Repo:** https://github.com/microsoft/playwright-cli · Apache-2.0 · nivel 1 · 57/100 · alternativa en «CLIs de navegador para agentes»
-- **Qué es:** Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0. Tiene ~15k estrellas (v0.1.x).
+- **Qué es:** Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Probar un flujo con un agente; Registrar una secuencia de navegación.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; navegador; agente con shell; aplicación de prueba; hardware prerequisites; API de IA: no; Node; navegador; agente con shell; aplicación de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/microsoft/playwright-cli/blob/main/README.md
@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Lightpanda (`lightpanda`)
 
 - **Repo:** https://github.com/lightpanda-io/browser · AGPL-3.0 · nivel 1 · 73/100
-- **Qué es:** Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0. Tiene ~42k estrellas (v1.0.4).
+- **Qué es:** Lightpanda, navegador headless escrito desde cero en Zig para agentes de IA y automatización; no es un fork de Chromium ni de WebKit. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Preparar navegación headless; Explorar un agente con modelo local.
 - **Requisitos:** nivel 1: preparación sencilla; Binario compatible o Docker; agente o proveedor opcional; sitio de prueba; hardware prerequisites; API de IA: opcional; Binario compatible o Docker; agente o proveedor opcional; sitio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install lightpanda-io/browser/lightpanda` — fuente: https://github.com/lightpanda-io/browser/blob/main/README.md
@@ -280,7 +280,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-chrome-devtools (`awesome-chrome-devtools`)
 
 - **Repo:** https://github.com/ChromeDevTools/awesome-chrome-devtools · CC0-1.0 · nivel 1 · 43/100
-- **Qué es:** Awesome Chrome DevTools, lista curada de herramientas y recursos del ecosistema Chrome DevTools y del protocolo CDP, mantenida en la organización ChromeDevTools. Licencia CC0-1.0. Existe desde 2016 (~7k estrellas).
+- **Qué es:** Awesome Chrome DevTools, lista curada de herramientas y recursos del ecosistema Chrome DevTools y del protocolo CDP, mantenida en la organización ChromeDevTools. Licencia CC0-1.0. Existe desde 2016.
 - **Cuándo elegirlo:** Casos: Encontrar una herramienta de depuración; Explorar clientes de DevTools Protocol.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; necesidad de depuración o automatización; hardware prerequisites; API de IA: no; Navegador; necesidad de depuración o automatización.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ChromeDevTools/awesome-chrome-devtools/blob/master/readme.md

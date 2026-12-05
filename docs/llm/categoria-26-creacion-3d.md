@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### blender (`blender`)
 
 - **Repo:** https://github.com/blender/blender · GPL-2.0-or-later · nivel 1 · 77/100
-- **Qué es:** Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION).
+- **Qué es:** Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION). El repo de GitHub es un espejo del desarrollo oficial.
 - **Cuándo elegirlo:** Casos: Modelar un objeto sencillo; Preparar una escena de presentación.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación Blender para tu sistema; equipo adecuado a la escena; hardware prerequisites; API de IA: no; Aplicación Blender para tu sistema; equipo adecuado a la escena.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/blender/blender/blob/main/.github/README.md
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### filament (`filament`)
 
 - **Repo:** https://github.com/google/filament · Apache-2.0 · nivel 2 · 70/100
-- **Qué es:** Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0. Es maduro (~21k estrellas, v1.80.1).
+- **Qué es:** Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Integrar un visor 3D móvil; Estudiar render físicamente basado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Plataforma de destino; runtime y herramientas de la misma release; modelo glTF de prueba; hardware prerequisites; API de IA: no; Plataforma de destino; runtime y herramientas de la misma release; modelo glTF de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/google/filament/blob/main/README.md
@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### meshoptimizer (`meshoptimizer`)
 
 - **Repo:** https://github.com/zeux/meshoptimizer · MIT · nivel 2 · 64/100
-- **Qué es:** meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT. Es madura y muy usada en la industria (~8.9k estrellas, v1.3).
+- **Qué es:** meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Reducir peso de un asset 3D; Preparar mallas para render en tiempo real.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Entorno de desarrollo compatible; malla pequeña; copia del original; hardware prerequisites; API de IA: no; Entorno de desarrollo compatible; malla pequeña; copia del original.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone -b v1.3 https://github.com/zeux/meshoptimizer.git` — fuente: https://github.com/zeux/meshoptimizer/blob/master/README.md
@@ -124,7 +124,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ozz-animation (`ozz-animation`)
 
 - **Repo:** https://github.com/guillaumeblanc/ozz-animation · MIT · nivel 2 · 44/100
-- **Qué es:** ozz-animation, biblioteca C++ open source de animación esquelética 3D con herramientas, de @guillaumeblanc. El README indica licencia MIT (GitHub muestra NOASSERTION). Es madura (~3.1k estrellas, 0.17.0).
+- **Qué es:** ozz-animation, biblioteca C++ open source de animación esquelética 3D con herramientas, de @guillaumeblanc. El README indica licencia MIT (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Reproducir animaciones de personajes; Combinar clips en un motor propio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Entorno C++; modelo con esqueleto; herramientas de conversión compatibles; hardware prerequisites; API de IA: no; Entorno C++; modelo con esqueleto; herramientas de conversión compatibles.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/guillaumeblanc/ozz-animation/blob/master/README.md

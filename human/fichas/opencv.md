@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenCV, la biblioteca open source de visión por computador de referencia, gestionada por OpenCV.org. Licencia Apache-2.0. Es muy madura (~92k estrellas, 5.1.0).
+OpenCV, la biblioteca open source de visión por computador de referencia, gestionada por OpenCV.org. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

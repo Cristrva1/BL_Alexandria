@@ -196,7 +196,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `awesome-agent-skills`
 role=directory · exec=hybrid · setup=easy · mcp=False · prov=— · tags=skills,coding-agent,agents
 
-**Qué es:** Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.
+**Qué es:** Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.
 **Stack:** Navegador;  identificar el cliente donde usarás el recurso elegido
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. Leer la lista no necesita API; cada skill y sus servicios pueden consumir agente, infraestructura o APIs
@@ -841,7 +841,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `ponytail`
 role=skill · exec=local · setup=easy · mcp=False · prov=— · tags=skills,coding-agent
 
-**Qué es:** Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.
+**Qué es:** Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.
 **Stack:** Agente compatible;  proyecto donde comparar un cambio pequeño
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. Se consume el acceso del agente; las cifras de ahorro del autor no predicen el coste de tu sesión
