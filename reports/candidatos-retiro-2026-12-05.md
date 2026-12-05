@@ -8,7 +8,7 @@ Un repo aparece aquí solo si cumple las tres condiciones:
 2. sin commits en 365 días (propios en derivados) o archivado
 3. sin caso de uso único: en un grupo, no recomendado y sin marca caso_unico
 
-Umbral de puntuación: 45. Repos evaluados: 974. Sin datos suficientes (no evaluables): 0.
+Umbral de puntuación: 45. Repos evaluados: 972. Sin datos suficientes (no evaluables): 0.
 
 «Commits 365 d» cuenta commits en la rama principal (propios en repos derivados). «Último push» incluye cualquier rama, por eso puede ser reciente aunque no haya commits en la principal.
 

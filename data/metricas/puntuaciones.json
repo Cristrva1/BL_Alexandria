@@ -2956,39 +2956,6 @@
    "fecha_metricas": "2026-11-16",
    "fecha_puntuacion": "2026-12-05"
   },
-  "awesome-ai-reverse-engineering": {
-   "puntuacion": 43.7,
-   "ejes": {
-    "adopcion": 5.7,
-    "mantenimiento": 8.9,
-    "madurez": 4.6,
-    "licencia": 15.0,
-    "respaldo": 5.0,
-    "seguridad": 2.5,
-    "encaje": 2.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.313,
-    "estrellas": 0.02,
-    "commits_90d": 0.448,
-    "releases_365d": 0.209
-   },
-   "licencia": {
-    "clase": "osi_permisiva",
-    "detalle": "NOASSERTION: MIT/Apache/BSD/ISC/CC0 o equivalente según el texto"
-   },
-   "respaldo": "individual",
-   "encaje": [
-    "se ejecuta en local"
-   ],
-   "notas": [
-    "Adopción: sin dato de descargas_mes (se reparte el peso)",
-    "Mantenimiento: sin dato de primera_respuesta_dias, ratio_cerradas, bus_factor (se reparte el peso)",
-    "Sin OpenSSF Scorecard publicado: seguridad neutral"
-   ],
-   "fecha_metricas": "2026-11-16",
-   "fecha_puntuacion": "2026-12-05"
-  },
   "awesome-bigdata": {
    "puntuacion": 55.3,
    "ejes": {
@@ -3887,40 +3854,6 @@
    "respaldo": "organizacion",
    "encaje": [
     "se ejecuta en local"
-   ],
-   "notas": [
-    "Adopción: sin dato de descargas_mes (se reparte el peso)"
-   ],
-   "fecha_metricas": "2026-11-16",
-   "fecha_puntuacion": "2026-12-05"
-  },
-  "binance-trader": {
-   "puntuacion": 32.9,
-   "ejes": {
-    "adopcion": 6.9,
-    "mantenimiento": 6.5,
-    "madurez": 5.5,
-    "licencia": 5.0,
-    "respaldo": 5.0,
-    "seguridad": 1.0,
-    "encaje": 3.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.258,
-    "estrellas": 0.318,
-    "commits_90d": 0.143,
-    "releases_365d": 0.133,
-    "primera_respuesta_dias": 0.052,
-    "ratio_cerradas": 0.938,
-    "bus_factor": 0.232
-   },
-   "licencia": {
-    "clase": "desconocida",
-    "detalle": "sin SPDX: sin archivo de licencia"
-   },
-   "respaldo": "individual",
-   "encaje": [
-    "lenguaje Python"
    ],
    "notas": [
     "Adopción: sin dato de descargas_mes (se reparte el peso)"

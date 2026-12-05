@@ -1185,7 +1185,7 @@
       "cat": 16,
       "retired_at": "2026-12-05",
       "reason": "archivado",
-      "evidence": "GitHub marca el repo como archivado desde el 2026-12-01 (archivedAt 2026-12-01T06:27:15Z), tras publicar la v9.9 el 2026-11-27 con correcciones de seguridad. El README y las notas de la v9.9 no anuncian sucesor; los repos del autor y los forks más seguidos (2 estrellas como máximo) no lo continúan. Ningún repo del catálogo cubre la misma función. Confirmado con gh api el 2026-12-05: archived=true. https://github.com/vanhauser-thc/thc-hydra https://github.com/vanhauser-thc/thc-hydra/releases/tag/v9.9 https://github.com/vanhauser-thc/thc-hydra/forks",
+      "evidence": "GitHub marca el repo como archivado desde el 2026-12-01, tras publicar la v9.9 el 2026-11-27. Ni el README ni las notas de la v9.9 anuncian un sucesor, y ningún repo del catálogo cubre la misma función (pruebas de acceso por red). Comprobado con gh api el 2026-12-05 (archived=true). https://github.com/vanhauser-thc/thc-hydra https://github.com/vanhauser-thc/thc-hydra/releases/tag/v9.9",
       "last_commit": "2026-11-27",
       "archived": true,
       "replaced_by": [],
@@ -1199,7 +1199,7 @@
       "cat": 24,
       "retired_at": "2026-12-05",
       "reason": "abandonado",
-      "evidence": "El README declara «Torchtune is no longer actively maintained» (aviso añadido el 2026-04-23, commit bd2a0fc, PR #2961) y remite al issue #2883 del 2025-07-15, donde el equipo anunció el fin del desarrollo activo «effective immediately», con parches críticos solo durante 2025. No está archivado; último commit 2026-11-19 y última release v0.6.1 (2025-04-07). El issue anuncia un producto nuevo en otro repo, pero no lo nombra. Ojo: la revisión del 2026-11-27 lo conservó como alternativa del grupo de fine-tuning cuando el aviso ya estaba publicado, así que decide el propietario. Confirmado en el README el 2026-12-05: «Torchtune is no longer actively maintained». La revisión del 2026-11-27 lo conservaba como alternativa sin mencionar el aviso. https://github.com/meta-pytorch/torchtune https://github.com/meta-pytorch/torchtune/issues/2883 https://github.com/meta-pytorch/torchtune/commit/bd2a0fc7c3",
+      "evidence": "El README declara «Torchtune is no longer actively maintained» (aviso añadido el 2026-04-23, PR #2961) y remite al issue #2883 (2025-07-15), donde el equipo anunció el fin del desarrollo activo. No está archivado; última release v0.6.1 (2025-04-07). La revisión de grupos del 2026-11-27 lo conservó como alternativa sin mencionar el aviso. Comprobado el 2026-12-05. https://github.com/meta-pytorch/torchtune https://github.com/meta-pytorch/torchtune/issues/2883",
       "last_commit": "2026-11-19",
       "archived": false,
       "replaced_by": [
@@ -1207,6 +1207,38 @@
         "unsloth"
       ],
       "historical_url": "https://github.com/meta-pytorch/torchtune"
+    },
+    {
+      "id": "awesome-ai-reverse-engineering",
+      "gh": "zhuyansen/awesome-ai-reverse-engineering",
+      "github_id": 1416831262,
+      "name": "awesome-ai-reverse-engineering",
+      "cat": 16,
+      "retired_at": "2026-12-05",
+      "reason": "editorial",
+      "evidence": "Colección generada automáticamente: el README dice que sus 116 repos los «read and security-graded» Agent Skills Hub y que los criterios los responde «a decision model reading each README, not by hand»; los commits recientes son actualizaciones diarias de un bot y la lista replica un sitio externo. awesome-reverse-engineering cubre el análisis asistido por IA con curaduría por pull request. Comprobado el 2026-12-05. https://github.com/zhuyansen/awesome-ai-reverse-engineering#readme https://github.com/morluto/awesome-reverse-engineering",
+      "last_commit": "2026-12-05",
+      "archived": false,
+      "replaced_by": [
+        "awesome-reverse-engineering"
+      ],
+      "historical_url": "https://github.com/zhuyansen/awesome-ai-reverse-engineering"
+    },
+    {
+      "id": "binance-trader",
+      "gh": "yasinkuyu/binance-trader",
+      "github_id": 106051375,
+      "name": "binance-trader",
+      "cat": 14,
+      "retired_at": "2026-12-05",
+      "reason": "editorial",
+      "evidence": "Hace lo mismo que freqtrade (bot de criptomonedas para Binance) con una sola estrategia: su README solo documenta dos modos de operación real, sin backtesting ni modo simulado, se presenta como «experimental bot» y GitHub no detecta archivo de licencia. freqtrade cubre la función y permite probar en simulación. Último commit 2026-01-03; comprobado el 2026-12-05. https://github.com/yasinkuyu/binance-trader#disclaimer https://github.com/freqtrade/freqtrade",
+      "last_commit": "2026-01-03",
+      "archived": false,
+      "replaced_by": [
+        "freqtrade"
+      ],
+      "historical_url": "https://github.com/yasinkuyu/binance-trader"
     }
   ]
 }

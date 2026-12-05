@@ -6,7 +6,7 @@ from repo_intelligence.analysis.combina_policy import HUB_THRESHOLD, MAX_COMBOS,
 
 ROOT = Path(__file__).resolve().parents[1]
 DROPPED = [
-    ("agent-toolkit", "codex-plugin-cc"), ("bmad-method", "skills"), ("binance-trader", "freqtrade"),
+    ("agent-toolkit", "codex-plugin-cc"), ("bmad-method", "skills"),
     ("chart-js", "awesome-dataviz"), ("claude-token-efficient", "ponytail"), ("how-to-train-your-gpt", "llms-from-scratch"),
     ("jsoncanvas", "excalidraw"), ("mcp", "servers"), ("mcp-neo4j", "awesome-mcp-servers"), ("mermaid", "diagram-design"),
     ("motionmaxxing", "hyperframes"), ("open-sol-bot", "autohedge"), ("quantharness", "tradingagents"), ("ui-sdk", "radix-primitives"),

@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 972 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -644,7 +644,7 @@
      "title": "Ejemplos y aprendizaje"
     }
    ],
-   "count": 25,
+   "count": 24,
    "question": "¿Quieres investigar mercados, probar una estrategia o conectar un exchange?"
   },
   {
@@ -750,7 +750,7 @@
      "title": "Inteligencia de amenazas"
     }
    ],
-   "count": 145,
+   "count": 144,
    "question": "¿Necesitas inspeccionar software o comprobar su seguridad?"
   },
   {
@@ -19574,47 +19574,6 @@
    "complejidad": 3
   },
   {
-   "id": "binance-trader",
-   "name": "binance-trader",
-   "emoji": "📊",
-   "cat": 14,
-   "sub": "bots",
-   "role": "app",
-   "exec": "cloud",
-   "setup": "medium",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "finanzas",
-    "arbitrage",
-    "binance",
-    "bitcoin",
-    "btc",
-    "cryptocurrency",
-    "trade",
-    "python"
-   ],
-   "stars": 2761,
-   "gh": "yasinkuyu/binance-trader",
-   "github_id": 106051375,
-   "lib": false,
-   "pick": false,
-   "one": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-   "alt": [],
-   "doc": "human/fichas/binance-trader.md",
-   "starred_by": "Cristrva1",
-   "added_at": "2026-11-14",
-   "goals": [
-    "finanzas"
-   ],
-   "routes": [
-    "no_api"
-   ],
-   "source_archived": false,
-   "puntuacion": 33,
-   "complejidad": 2
-  },
-  {
    "id": "data-analyst-roadmap",
    "name": "data-analyst-roadmap",
    "emoji": "📊",
@@ -26412,43 +26371,6 @@
    "source_archived": false,
    "puntuacion": 64,
    "complejidad": 2
-  },
-  {
-   "id": "awesome-ai-reverse-engineering",
-   "name": "awesome-ai-reverse-engineering",
-   "cat": 16,
-   "sub": "referencias",
-   "role": "directory",
-   "exec": "local",
-   "setup": "easy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "referencias",
-    "reference"
-   ],
-   "lib": false,
-   "pick": false,
-   "one": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-   "alt": [],
-   "stars": 108,
-   "github_id": 1416831262,
-   "gh": "zhuyansen/awesome-ai-reverse-engineering",
-   "lang": null,
-   "license": "CC0-1.0",
-   "added_at": "2026-11-14",
-   "github_checked": "2026-11-14",
-   "routes": [
-    "no_api",
-    "reference"
-   ],
-   "goals": [
-    "aprender",
-    "seguridad"
-   ],
-   "source_archived": false,
-   "puntuacion": 44,
-   "complejidad": 1
   },
   {
    "id": "easymocap",
