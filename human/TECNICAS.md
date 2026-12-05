@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-04.
+Revisión: 2026-12-05.
 
 ## Diez reglas para empezar
 
@@ -1225,8 +1225,9 @@ Antes de producir video con un agente, decide si basta con animación hecha en c
 
 1. Enumera qué lleva la pieza: textos animados, pixel art, escenas 3D, personajes o tomas realistas.
 2. Si todo es gráfico o tipográfico, describe el video como una página web y renderízalo con HyperFrames o Remotion.
-3. Reserva una GPU propia o alquilada para Blender, físicas o modelos abiertos como Wan 2.2 y LTX-2.
+3. Para una escena 3D o generativa, revisa los requisitos de cada motor y mide una muestra en tu equipo antes de renderizar el video completo.
 4. Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render.
+5. Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender.
 
 **Por qué ayuda:** Evita comprar o alquilar hardware que el proyecto no necesita y hace que los renders sean repetibles.
 
@@ -1248,7 +1249,7 @@ npx skills add remotion-dev/skills
 
 Descarga desde GitHub las skills oficiales de Remotion y las añade a la configuración del agente.
 
-Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727)
+Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727) · [Galería oficial de estilos de Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Integrar escenas 3D con ThreeCanvas en Remotion](https://www.remotion.dev/docs/three-canvas) · [Iluminación en el manual de Blender](https://docs.blender.org/manual/en/latest/render/workbench/lighting.html)
 
 ### Planear un corto animado toma por toma con un agente
 
@@ -1555,12 +1556,13 @@ Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, i
 2. En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.
 3. Incluye en cada título de página el servicio y el nombre del negocio.
 4. Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.
+5. Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.
 
 **Por qué ayuda:** Muchos sitios invisibles fallan en uno de estos pasos sencillos.
 
-**Antes de usarla:** La prueba en directo ayuda a comprobar si Google puede acceder a la página. Solicitar indexación no garantiza que se publique en los resultados ni que mejore su posición.
+**Antes de usarla:** La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.
 
-Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/)
+Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
 
 ### Mejorar primero las páginas que casi llegan a la primera página
 
@@ -1956,12 +1958,13 @@ Antes de automatizar una empresa, diagnostica qué falla, dibuja el proceso actu
 2. Dibuja paso a paso el proceso actual y el futuro.
 3. Escribe un documento de requisitos con lo que se construye y los resultados esperados, y un plan de implementación por etapas.
 4. Planea la capacitación y un ciclo de revisión periódica para que la automatización no se abandone.
+5. Si usas n8n, prueba un borrador con una solicitud de visita ficticia y otra con un dato obligatorio vacío. Introduce los ejemplos con Edit Fields y fija la salida del nodo para repetir la prueba manual. Comprueba que una solicitud continúa y la otra queda para revisión. Sustituye el CRM y la mensajería por salidas de prueba.
 
 **Por qué ayuda:** Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.
 
-**Antes de usarla:** Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto.
+**Antes de usarla:** Los datos fijados sirven para ejecuciones manuales en desarrollo. n8n los ignora al ejecutar el flujo en producción. Antes de activar el flujo, comprueba las conexiones y la autorización para escribir o enviar.
 
-Fuentes: [Reel sobre seis documentos previos a automatizar](https://www.instagram.com/reel/DcUgnzEPm0l/) · [Reel sobre automatizaciones por industria](https://www.instagram.com/reel/Dbb34dLEvl0/)
+Fuentes: [Reel sobre seis documentos previos a automatizar](https://www.instagram.com/reel/DcUgnzEPm0l/) · [Reel sobre automatizaciones por industria](https://www.instagram.com/reel/Dbb34dLEvl0/) · [Datos de prueba y fijación de salidas en n8n](https://docs.n8n.io/build/work-with-data/pin-and-mock-data)
 
 ### Convertir una tarea repetitiva en una automatización reutilizable
 
@@ -2104,6 +2107,7 @@ Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [E
 - [Vibe coding para ciencia de datos](https://www.leonpalafox.com/teaching/vibe-coding/): Material docente con reglas prácticas y un generador de prompts para programar con IA.
 - [Seguridad de agentes persistentes](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai): Artículo de OpenAI sobre cómo proteger agentes que funcionan de forma continua.
 - [Teachable Machine](https://teachablemachine.withgoogle.com/): Herramienta web de Google para entrenar sin programar un reconocedor sencillo de imágenes, sonidos o posturas con tus propios ejemplos.
+- [ByteByteGo Big Archive · Diseño de sistemas](https://blog.bytebytego.com/p/free-system-design-pdf-158-pages): Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.
 
 ### 🧪 Modelos y proveedores
 
