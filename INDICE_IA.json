@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 976 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -522,7 +522,7 @@
    "title": "Dashboards, analítica y mapas",
    "desc": "Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes.",
    "file": "human/categorias/10-anal-tica-visualizaci-n.md",
-   "count": 33,
+   "count": 34,
    "subs": [
     {
      "key": "producto",
@@ -580,7 +580,7 @@
    "title": "Editar, grabar y generar video",
    "desc": "Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos.",
    "file": "human/categorias/12-audio-voz-video.md",
-   "count": 22,
+   "count": 23,
    "subs": [
     {
      "key": "edicion",
@@ -13749,7 +13749,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 3
   },
   {
@@ -13894,7 +13894,9 @@
    "lib": false,
    "pick": true,
    "one": "BI generativo: convierte preguntas en SQL fiable a través de una capa semántica gobernada.",
-   "alt": [],
+   "alt": [
+    "auto-ontology"
+   ],
    "doc": "human/fichas/wrenai.md",
    "github_id": 771350543,
    "added_at": "2026-11-10",
@@ -13908,7 +13910,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -14061,7 +14063,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 2,
    "grupo": "g-librerias-de-graficos"
   },
@@ -14212,7 +14214,7 @@
    ],
    "desc": "Permite visualizar series temporales, líneas, áreas y otros formatos en una página. Su rendimiento depende del volumen, configuración, navegador y equipo; conviene medirlo con una muestra representativa.",
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -29150,7 +29152,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 1
   },
   {
@@ -29226,7 +29228,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -29266,7 +29268,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-mapas-web-interactivos"
   },
@@ -41120,6 +41122,92 @@
    ],
    "puntuacion": 60,
    "complejidad": 1
+  },
+  {
+   "id": "auto-ontology",
+   "name": "NVIDIA Auto Ontology",
+   "cat": 10,
+   "sub": "bi",
+   "role": "platform",
+   "exec": "hybrid",
+   "setup": "heavy",
+   "mcp": true,
+   "prov": [],
+   "tags": [
+    "ontología",
+    "text-to-sql",
+    "capa semántica",
+    "mcp",
+    "postgres"
+   ],
+   "stars": 19342,
+   "gh": "NVIDIA/auto-ontology",
+   "lib": false,
+   "pick": false,
+   "one": "Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.",
+   "alt": [
+    "wrenai"
+   ],
+   "doc": "human/fichas/auto-ontology.md",
+   "github_id": 1222953295,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-05",
+   "github_checked": "2026-12-05",
+   "goals": [
+    "datos",
+    "mcp"
+   ],
+   "source_archived": false,
+   "routes": [
+    "claude",
+    "codex",
+    "local_model",
+    "api"
+   ],
+   "puntuacion": 69,
+   "complejidad": 3
+  },
+  {
+   "id": "auto-editor",
+   "name": "Auto-Editor",
+   "cat": 12,
+   "sub": "edicion",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "video",
+    "silencios",
+    "edición automática",
+    "cli",
+    "nim"
+   ],
+   "stars": 6319,
+   "gh": "WyattBlue/auto-editor",
+   "lib": false,
+   "pick": false,
+   "one": "Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.",
+   "alt": [],
+   "doc": "human/fichas/auto-editor.md",
+   "github_id": 260117248,
+   "lang": "Nim",
+   "license": "Unlicense",
+   "added_at": "2026-12-05",
+   "github_checked": "2026-12-05",
+   "goals": [
+    "video"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex"
+   ],
+   "puntuacion": 60,
+   "complejidad": 1
   }
  ],
  "discovery": {
@@ -41689,6 +41777,7 @@
      7,
      8,
      9,
+     10,
      12,
      13,
      16,
@@ -45154,9 +45243,9 @@
      },
      {
       "repo_id": "agent-skills",
-      "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-      "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+      "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+      "checked_at": "2026-12-05",
       "usage": "documented_integration"
      },
      {
@@ -46519,9 +46608,9 @@
      },
      {
       "repo_id": "skills",
-      "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
       "readme_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-      "checked_at": "2026-11-15",
+      "checked_at": "2026-12-05",
       "usage": "documented_integration"
      },
      {
@@ -47180,9 +47269,9 @@
      },
      {
       "repo_id": "agent-skills",
-      "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-      "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+      "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+      "checked_at": "2026-12-05",
       "usage": "documented_integration"
      },
      {
@@ -48342,9 +48431,9 @@
      },
      {
       "repo_id": "skills",
-      "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
       "readme_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-      "checked_at": "2026-11-15",
+      "checked_at": "2026-12-05",
       "usage": "documented_integration"
      },
      {
@@ -48872,9 +48961,9 @@
      },
      {
       "repo_id": "agent-skills",
-      "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-      "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+      "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+      "checked_at": "2026-12-05",
       "usage": "documented_integration"
      },
      {

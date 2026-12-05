@@ -720,6 +720,12 @@
      "id": "obs-studio",
      "motivo": "Las grabaciones de OBS Studio se editan en Shotcut antes de publicarlas (combinación por arquitectura).",
      "orden_instalacion": "Graba con OBS; después importa los archivos en Shotcut."
+    },
+    {
+     "id": "auto-editor",
+     "motivo": "Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export shotcut`».",
+     "orden_instalacion": "Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Shotcut.",
+     "reciproca_de": "auto-editor"
     }
    ],
    "notas": "Alternativas (elige una): kdenlive, opencut.",
@@ -757,6 +763,12 @@
      "id": "obs-studio",
      "motivo": "Las grabaciones de OBS Studio se montan en Kdenlive (combinación por arquitectura).",
      "orden_instalacion": "Graba con OBS; después importa los clips en Kdenlive."
+    },
+    {
+     "id": "auto-editor",
+     "motivo": "Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export kdenlive` para revisar los cortes».",
+     "orden_instalacion": "Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Kdenlive.",
+     "reciproca_de": "auto-editor"
     }
    ],
    "notas": "Alternativas (elige una): shotcut, opencut. Reporta incidencias y contribuye en invent.kde.org, no en el espejo de GitHub.",

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-05",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -1789,7 +1789,7 @@
     {
      "id": "d3",
      "posicion": 2,
-     "puntuacion": 70.2,
+     "puntuacion": 70.0,
      "papel": "alternativa",
      "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG.",
      "cuando_origen": "curado",
@@ -1798,7 +1798,7 @@
     {
      "id": "recharts",
      "posicion": 3,
-     "puntuacion": 69.5,
+     "puntuacion": 69.4,
      "papel": "alternativa",
      "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas.",
      "cuando_origen": "curado",
@@ -1807,7 +1807,7 @@
     {
      "id": "chart-js",
      "posicion": 4,
-     "puntuacion": 64.7,
+     "puntuacion": 64.6,
      "papel": "alternativa",
      "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración.",
      "cuando_origen": "curado",
@@ -2497,7 +2497,7 @@
      "posicion": 2,
      "puntuacion": 70.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma y API para buscar, scrapear, mapear e interactuar con la web a escala, devolviendo contenido limpio y apto para agentes desde sitios complejos con JavaScript.",
+     "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
      "cuando_origen": "plantilla",
      "caso_unico": false
     },
@@ -3060,7 +3060,7 @@
     {
      "id": "wan2-2",
      "posicion": 1,
-     "puntuacion": 67.2,
+     "puntuacion": 67.3,
      "papel": "recomendado",
      "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0.",
      "cuando_origen": "plantilla",
@@ -3069,7 +3069,7 @@
     {
      "id": "hunyuanvideo",
      "posicion": 2,
-     "puntuacion": 56.7,
+     "puntuacion": 56.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia.",
      "cuando_origen": "plantilla",
@@ -3078,7 +3078,7 @@
     {
      "id": "hunyuanvideo-1-5",
      "posicion": 3,
-     "puntuacion": 41.5,
+     "puntuacion": 41.6,
      "papel": "alternativa",
      "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más.",
      "cuando_origen": "plantilla",
@@ -3150,7 +3150,7 @@
     {
      "id": "opencut",
      "posicion": 1,
-     "puntuacion": 62.7,
+     "puntuacion": 62.6,
      "papel": "recomendado",
      "cuando": "Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe.",
      "cuando_origen": "plantilla",
@@ -3159,7 +3159,7 @@
     {
      "id": "shotcut",
      "posicion": 2,
-     "puntuacion": 59.9,
+     "puntuacion": 60.0,
      "papel": "alternativa",
      "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz.",
      "cuando_origen": "plantilla",
@@ -3168,7 +3168,7 @@
     {
      "id": "kdenlive",
      "posicion": 3,
-     "puntuacion": 59.4,
+     "puntuacion": 59.3,
      "papel": "alternativa",
      "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz.",
      "cuando_origen": "plantilla",
@@ -3330,7 +3330,7 @@
     {
      "id": "umami",
      "posicion": 1,
-     "puntuacion": 74.4,
+     "puntuacion": 74.2,
      "papel": "recomendado",
      "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics.",
      "cuando_origen": "plantilla",
@@ -3339,7 +3339,7 @@
     {
      "id": "plausible",
      "posicion": 2,
-     "puntuacion": 59.9,
+     "puntuacion": 59.8,
      "papel": "alternativa",
      "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada.",
      "cuando_origen": "plantilla",
@@ -3348,7 +3348,7 @@
     {
      "id": "matomo",
      "posicion": 3,
-     "puntuacion": 57.9,
+     "puntuacion": 57.8,
      "papel": "alternativa",
      "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos.",
      "cuando_origen": "plantilla",
@@ -3420,7 +3420,7 @@
     {
      "id": "superset",
      "posicion": 1,
-     "puntuacion": 82.5,
+     "puntuacion": 82.4,
      "papel": "recomendado",
      "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau.",
      "cuando_origen": "plantilla",
@@ -3438,7 +3438,7 @@
     {
      "id": "redash",
      "posicion": 3,
-     "puntuacion": 58.0,
+     "puntuacion": 57.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards.",
      "cuando_origen": "plantilla",
@@ -4574,7 +4574,7 @@
     {
      "id": "gods-eye-view",
      "posicion": 1,
-     "puntuacion": 68.6,
+     "puntuacion": 68.7,
      "papel": "recomendado",
      "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador.",
      "cuando_origen": "plantilla",
@@ -4583,7 +4583,7 @@
     {
      "id": "osiris",
      "posicion": 2,
-     "puntuacion": 53.2,
+     "puntuacion": 52.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales.",
      "cuando_origen": "plantilla",
@@ -5016,7 +5016,7 @@
     {
      "id": "leaflet",
      "posicion": 1,
-     "puntuacion": 70.8,
+     "puntuacion": 70.6,
      "papel": "recomendado",
      "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins.",
      "cuando_origen": "plantilla",
@@ -5025,7 +5025,7 @@
     {
      "id": "maplibre",
      "posicion": 2,
-     "puntuacion": 67.5,
+     "puntuacion": 67.4,
      "papel": "alternativa",
      "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia.",
      "cuando_origen": "plantilla",
@@ -5118,7 +5118,7 @@
     {
      "id": "sherlock",
      "posicion": 1,
-     "puntuacion": 67.1,
+     "puntuacion": 66.9,
      "papel": "recomendado",
      "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas.",
      "cuando_origen": "plantilla",
@@ -5127,7 +5127,7 @@
     {
      "id": "maigret",
      "posicion": 2,
-     "puntuacion": 63.3,
+     "puntuacion": 63.2,
      "papel": "alternativa",
      "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles.",
      "cuando_origen": "plantilla",
@@ -5254,7 +5254,7 @@
     {
      "id": "moneyprinterturbo",
      "posicion": 1,
-     "puntuacion": 73.9,
+     "puntuacion": 73.8,
      "papel": "recomendado",
      "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso.",
      "cuando_origen": "plantilla",
@@ -5356,7 +5356,7 @@
     {
      "id": "webodm",
      "posicion": 1,
-     "puntuacion": 60.3,
+     "puntuacion": 60.2,
      "papel": "recomendado",
      "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap.",
      "cuando_origen": "plantilla",
