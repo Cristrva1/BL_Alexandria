@@ -1,6 +1,6 @@
 # Alexandría para agentes · Procesar datos y trabajar con notebooks
 
-Categoría 25 completa (21 repos, 2 subcategorías). Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 25 completa (21 repos, 2 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=25 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente

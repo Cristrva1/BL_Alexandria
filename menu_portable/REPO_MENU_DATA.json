@@ -67,7 +67,7 @@
     {
       "num": 11,
       "title": "Generar y editar imágenes con IA",
-      "count": 11
+      "count": 12
     },
     {
       "num": 12,
@@ -2834,11 +2834,12 @@
             "invokeai",
             "krita-ai-diffusion",
             "logo-design-skill",
+            "pillow",
             "real-esrgan",
             "rembg",
             "upscayl"
           ],
-          "count": 13
+          "count": 14
         },
         {
           "id": "av-personajes",
@@ -3101,6 +3102,7 @@
         "ozz-animation",
         "papermorph",
         "pencil",
+        "pillow",
         "pipecat",
         "planck-js",
         "pyannote-audio",
@@ -3139,7 +3141,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 123
+      "count": 124
     },
     {
       "id": "trading",
@@ -51092,7 +51094,9 @@
       "choose_if": "Quieres convertir o preparar imágenes propias en tu equipo con acciones repetibles.",
       "avoid_if": "Prefieres un editor visual o necesitas generar una imagen con IA.",
       "combines_with": [],
-      "alt": []
+      "alt": [
+        "pillow"
+      ]
     },
     {
       "id": "invokeai",
@@ -51339,6 +51343,131 @@
       ],
       "alt": [
         "invokeai"
+      ]
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "cat": 11,
+      "role": "library",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 2,
+      "puntuacion": null,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "python",
+        "miniaturas",
+        "conversión de imágenes",
+        "procesamiento por lotes"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Procesamiento local de imágenes con el paquete oficial de Python.",
+        "api_note": "La ruta básica funciona sin cuenta ni clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudarte a escribir el script. Python ejecuta Pillow sin suscripción.",
+        "local_note": "Los cambios de la imagen se calculan en tu equipo sin un modelo de IA.",
+        "cost_note": "Pillow se distribuye con licencia MIT-CMU. La instalación y la prueba básica no requieren un servicio de pago.",
+        "hardware_note": "La versión 13.0.0 requiere Python 3.11 o posterior. Una miniatura de prueba se puede generar sin GPU.",
+        "checked_at": "2026-12-06",
+        "review": "documented",
+        "sources": [
+          "https://github.com/python-pillow/Pillow/blob/main/README.md",
+          "https://github.com/python-pillow/Pillow/blob/8aa2310139c4749f16a9533d58da1109e6a617b1/README.md",
+          "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+          "https://pillow.readthedocs.io/en/stable/handbook/tutorial.html",
+          "https://pypi.org/project/pillow/13.0.0/",
+          "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+          "https://github.com/python-pillow/Pillow/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "e44d54713438904728bb76bd7c64b59ef19de9f5"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Python 3.11 o posterior y pip en un entorno virtual."
+        ],
+        "steps": [
+          "Comprueba que tienes Python 3.11 o posterior y abre una terminal en la carpeta de un proyecto de prueba. Prepara un entorno virtual para sus dependencias.",
+          "Dentro del entorno, instala Pillow con el comando de la guía oficial. Comprueba que usas la versión 13.0.0 o posterior.",
+          "Abre el apartado de miniaturas del tutorial enlazado. Prueba con una imagen propia de 320 × 200 píxeles y fija un máximo de 120 × 120.",
+          "Guarda el resultado en otro archivo y revisa sus propiedades. Debe medir 120 × 75 píxeles, con la proporción de la imagen original."
+        ],
+        "command": "python3 -m pip install --upgrade Pillow",
+        "command_status": "documented",
+        "entry_url": "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+        "source": "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+        "checked_at": "2026-12-06",
+        "note": "Comando cotejado con la guía oficial de Pillow. Se probó el procesamiento con la versión 13.0.0 ya disponible en el entorno de pruebas."
+      },
+      "first_try": {
+        "action": "Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial.",
+        "success": "El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Crear miniaturas de ancho uniforme para una galería web.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-06",
+        "source": "https://github.com/python-pillow/Pillow/blob/main/README.md",
+        "source_blob_sha": "e44d54713438904728bb76bd7c64b59ef19de9f5",
+        "previous_category": [
+          11,
+          "edicion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Origen de distribución cotejado con PyPI. La versión 13.0.0 generó y reabrió la miniatura PNG de la prueba sintética; los pasos de instalación se contrastaron con la guía oficial.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "desc": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "stack": "Python, Makefile, pyproject.toml, setup.py",
+      "repo": "https://github.com/python-pillow/Pillow",
+      "install": "python3 -m pip install --upgrade Pillow",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta.",
+      "avoid_if": "Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.",
+      "combines_with": [
+        "opencv",
+        "ffmpeg",
+        "remotion"
+      ],
+      "alt": [
+        "imagemagick"
       ]
     },
     {

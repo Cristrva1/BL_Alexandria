@@ -1,0 +1,40 @@
+{
+  "lote": "drive-2026-12-06",
+  "checked_at": "2026-12-06",
+  "added": [
+    {
+      "id": "pillow",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "python-pillow/Pillow",
+      "github_id": 5171600,
+      "stars": 14043,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-06",
+      "archived": false,
+      "topics": [
+        "c",
+        "cross-platform",
+        "image",
+        "image-processing",
+        "pil",
+        "pillow",
+        "python",
+        "python-3"
+      ],
+      "homepage": "https://python-pillow.org",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Python Imaging Library (fork)"
+    }
+  ],
+  "skipped": [],
+  "warnings": [
+    "pillow: el comando de entrada «python3 -m pip install --upgrade Pillow» no aparece en el README"
+  ],
+  "reciprocal": {},
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-06 | [Pillow](fichas/pillow.md) | Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-05 | [NVIDIA Auto Ontology](fichas/auto-ontology.md) | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL. | Depende de la ruta elegida |
 | 2026-12-05 | [Auto-Editor](fichas/auto-editor.md) | Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-01 | [OpenAI Math](fichas/openai-math.md) | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material. | Sin clave propia de API de IA en la ruta básica |

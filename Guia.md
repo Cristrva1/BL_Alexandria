@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **972 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **973 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -22,7 +22,7 @@ Las **972 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 8 | [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) | 33 | Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza que el modelo sea local: comprueba su backend y los requisitos de cada ficha. |
 | 9 | [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) | 33 | Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas. |
 | 10 | [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) | 34 | Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes. |
-| 11 | [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) | 11 | Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen. |
+| 11 | [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) | 12 | Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen. |
 | 12 | [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) | 23 | Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos. |
 | 13 | [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) | 23 | Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el formato de entrada y comprueba con una muestra si conserva el contenido que necesitas. |
 | 14 | [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) | 24 | Agentes de investigación, análisis cuantitativo, backtesting y bots de ejemplo. Distingue una explicación o simulación de una operación con fondos reales. |
@@ -3337,6 +3337,13 @@ Interfaces y modelos de generación, recorte, restauración y ampliación. Disti
 | [InvokeAI](human/fichas/invokeai.md) | Tu objetivo encaja con estos ejemplos: Retocar una ilustración por regiones; Organizar variantes de una producción visual | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [Krita AI Diffusion](human/fichas/krita-ai-diffusion.md) | Tu objetivo encaja con estos ejemplos: Completar un fondo en una ilustración; Usar un boceto para guiar una imagen | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
+**⚖️ ¿Cuál elegir? — ImageMagick, Pillow**
+
+| Repo | Elígelo si… | Evítalo si… |
+|---|---|---|
+| [ImageMagick](human/fichas/imagemagick.md) | Quieres convertir o preparar imágenes propias en tu equipo con acciones repetibles | Prefieres un editor visual o necesitas generar una imagen con IA |
+| [Pillow](human/fichas/pillow.md) | Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta | Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick |
+
 ### Interfaces para generar imágenes
 
 #### 🧠 ComfyUI ⭐
@@ -3444,6 +3451,15 @@ pip install -e . --extra-index-url https://download.pytorch.org/whl/cu129 --no-c
 **Arranque:** [Instrucciones originales](https://imagemagick.org/download/); no se deduce un paquete por el nombre.<br>
 **Elige si:** Quieres convertir o preparar imágenes propias en tu equipo con acciones repetibles — **Evita si:** Prefieres un editor visual o necesitas generar una imagen con IA<br>
 **Más:** [ficha completa](human/fichas/imagemagick.md) · [GitHub](https://github.com/ImageMagick/ImageMagick)
+
+#### 📚 Pillow
+**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 14k<br>
+**Qué es:** Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `python3 -m pip install --upgrade Pillow` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta — **Evita si:** Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick<br>
+**Combina con:** [OpenCV](human/fichas/opencv.md) · [FFmpeg](human/fichas/ffmpeg.md) · [remotion](human/fichas/remotion.md)<br>
+**Más:** [ficha completa](human/fichas/pillow.md) · [GitHub](https://github.com/python-pillow/Pillow)
 
 #### 🖥️ chaiNNer
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟡 medio · ⭐ 6.2k<br>

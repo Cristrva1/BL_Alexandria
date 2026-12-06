@@ -185,6 +185,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** En una carpeta temporal con una imagen cuadrada propia llamada muestra.png, ejecuta magick muestra.png -resize 320x320 miniatura.png. En el paquete portable, usa la ruta del ejecutable en lugar de magick
 **Qué comprobar:** Se crea miniatura.png. Con una entrada cuadrada de 800 × 800 píxeles, la salida mide 320 × 320. El archivo de origen se conserva
 Revisión documental individual; instalación no ejecutada por Alexandría.
+**Alternativas (elige una):** `pillow`
 
 ## `invokeai`
 role=app · exec=local · setup=heavy · mcp=False · prov=— · tags=image,typescript
@@ -247,6 +248,37 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `comfyui`, `flux2`, `real-esrgan`
 **Alternativas (elige una):** `invokeai`
+
+## `pillow`
+role=library · exec=local · setup=easy · mcp=False · prov=— · tags=python,miniaturas,conversión de imágenes,procesamiento por lotes
+
+**Qué es:** Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.
+**Stack:** Python, Makefile, pyproject.toml, setup.py
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La ruta básica funciona sin cuenta ni clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Los cambios de la imagen se calculan en tu equipo sin un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Pillow se distribuye con licencia MIT-CMU. La instalación y la prueba básica no requieren un servicio de pago.
+- Equipo: Equipo normal; revisar dependencias. La versión 13.0.0 requiere Python 3.11 o posterior. Una miniatura de prueba se puede generar sin GPU.
+**Repo:** https://github.com/python-pillow/Pillow
+
+**Instalación** [+]:
+
+```
+python3 -m pip install --upgrade Pillow
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta.
+**Evita si:** Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.
+**Primera prueba propuesta:** Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial.
+**Qué comprobar:** El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `opencv`, `ffmpeg`, `remotion`
+**Alternativas (elige una):** `imagemagick`
 
 ## `real-esrgan`
 role=runtime · exec=local · setup=medium · mcp=False · prov=— · tags=image,python

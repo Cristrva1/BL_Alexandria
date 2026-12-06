@@ -70,6 +70,8 @@ Una revisión independiente del cambio encontró estos problemas, ya corregidos:
 | Fichas de repos con cambios de texto | — | 605 (742 campos) |
 | Repos con decisión pendiente («a decidir») | — | 42 |
 
+Las cifras corresponden al cierre de la revisión. La rama de Drive añadió `pillow` el 2026-12-06; tras fusionarla, el catálogo tiene 973 repos.
+
 ## Pasada 1: inseguros, desactualizados, abandonados u obsoletos
 
 Se marcaron 173 repos para revisión manual por alguno de estos motivos: archivado, renombrado, inactividad, aviso en el README, GHSA posiblemente abierto, licencia o posible inflado de estrellas. Los revisores añadieron 4 más, así que se revisaron 177. Ninguno resultó ser malware ni suplantación.
