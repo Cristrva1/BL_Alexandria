@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "areas": [
     {
       "id": "agentes",
@@ -518,7 +518,8 @@
         "Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.",
         "Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.",
         "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
-        "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar."
+        "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.",
+        "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados."
       ],
       "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
       "caution": "Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.",
@@ -527,7 +528,8 @@
         "Opus",
         "Sonnet",
         "Haiku",
-        "git worktree"
+        "git worktree",
+        "T3 Code"
       ],
       "github": [],
       "sources": [
@@ -542,6 +544,10 @@
         {
           "title": "Diseñar sistemas de agentes con Anthropic",
           "url": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "title": "Hilos independientes y New worktree en T3 Code",
+          "url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md"
         }
       ],
       "commands": []
@@ -1212,6 +1218,7 @@
       "summary": "En vez de chatear con notas sueltas, el agente lee tus fuentes, las resume en páginas enlazadas, marca contradicciones y mantiene la wiki. Obsidian sirve como visor y Git como respaldo.",
       "steps": [
         "Separa las fuentes originales, de solo lectura, de las páginas que mantiene el agente, y escribe las reglas en CLAUDE.md.",
+        "Para guardar tu primera fuente, abre una página pública con Obsidian Web Clipper. Elige una bóveda de prueba, conserva el título y la URL, pulsa Add to Obsidian y comprueba que el enlace de la nota abre el original.",
         "Prueba un proyecto listo como claude-second-brain o instala las skills de Obsidian en Claude Code.",
         "Haz un commit después de cada ingesta y revisa enlaces rotos, páginas huérfanas y contradicciones.",
         "Exige que cada afirmación lleve una cita textual de la fuente que se pueda comprobar."
@@ -1223,12 +1230,14 @@
         "Obsidian",
         "obsidian-skills",
         "QMD",
-        "Git"
+        "Git",
+        "Obsidian Web Clipper"
       ],
       "github": [
         "jessepinkman9900/claude-second-brain",
         "obsidianmd/obsidian-skills",
-        "AgriciDaniel/claude-obsidian"
+        "AgriciDaniel/claude-obsidian",
+        "obsidianmd/obsidian-clipper"
       ],
       "sources": [
         {
@@ -1242,6 +1251,10 @@
         {
           "title": "Repositorio de claude-obsidian",
           "url": "https://github.com/AgriciDaniel/claude-obsidian"
+        },
+        {
+          "title": "Guardar una fuente en Obsidian Web Clipper",
+          "url": "https://obsidian.md/help/web-clipper/capture"
         }
       ],
       "commands": [

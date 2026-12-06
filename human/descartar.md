@@ -155,8 +155,10 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [Umami](fichas/umami.md) | [Plausible Analytics](fichas/plausible.md), [Matomo](fichas/matomo.md) |
 | [WrenAI](fichas/wrenai.md) | [NVIDIA Auto Ontology](fichas/auto-ontology.md) |
 | [ComfyUI](fichas/comfyui.md) | [WanGP](fichas/wan2gp.md) |
+| [ImageMagick](fichas/imagemagick.md) | [Pillow](fichas/pillow.md) |
 | [InvokeAI](fichas/invokeai.md) | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) |
 | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) | [InvokeAI](fichas/invokeai.md) |
+| [Pillow](fichas/pillow.md) | [ImageMagick](fichas/imagemagick.md) |
 | [Cap](fichas/cap.md) | [OBS Studio](fichas/obs-studio.md) |
 | [HunyuanVideo](fichas/hunyuanvideo.md) | [Wan2.2](fichas/wan2-2.md), [HunyuanVideo 1.5](fichas/hunyuanvideo-1-5.md) |
 | [HunyuanVideo 1.5](fichas/hunyuanvideo-1-5.md) | [HunyuanVideo](fichas/hunyuanvideo.md), [Wan2.2](fichas/wan2-2.md) |

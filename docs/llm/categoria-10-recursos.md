@@ -1,6 +1,6 @@
 # Alexandría para agentes · Recursos y casos de uso
 
-Categoría 10 «Dashboards, analítica y mapas» › subcategoría `recursos`. 3 repos. Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 «Dashboards, analítica y mapas» › subcategoría `recursos`. 3 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10&sub=recursos · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente

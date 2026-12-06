@@ -97,6 +97,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 - **Etiquetas:** `imágenes` `conversión` `miniaturas` `webp` `terminal`
 - **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
 
+## Alternativas (elige una)
+
+| Repo | ⭐ | Qué hace |
+|---|---:|---|
+| [Pillow](pillow.md) | 14k | Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo. |
+
 ## Enlaces
 
 - 🐙 GitHub: [ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick)

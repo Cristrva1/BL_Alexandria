@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-06",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -430,19 +430,19 @@
    "cat": 11,
    "sub": "edicion",
    "titulo": "Restauración, upscaling y edición",
-   "repos": 6,
+   "repos": 7,
    "archivo": "categoria-11-edicion.md",
-   "caracteres": 11822,
-   "tokens_estimados": 3378
+   "caracteres": 13255,
+   "tokens_estimados": 3788
   },
   {
    "cat": 11,
    "sub": null,
    "titulo": "Generar y editar imágenes con IA",
-   "repos": 11,
+   "repos": 12,
    "archivo": "categoria-11.md",
-   "caracteres": 19882,
-   "tokens_estimados": 5681
+   "caracteres": 21325,
+   "tokens_estimados": 6093
   },
   {
    "cat": 12,

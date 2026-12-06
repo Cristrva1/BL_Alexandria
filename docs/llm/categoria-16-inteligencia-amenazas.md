@@ -1,6 +1,6 @@
 # Alexandría para agentes · Inteligencia de amenazas
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `inteligencia-amenazas`. 2 repos. Generado el 2026-12-05 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `inteligencia-amenazas`. 2 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=inteligencia-amenazas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
