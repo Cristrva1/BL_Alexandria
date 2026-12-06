@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-05.
+Revisión: 2026-12-06.
 
 ## Diez reglas para empezar
 
@@ -176,12 +176,13 @@ Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden to
 3. Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.
 4. No aceptes un commit sin un comprobante con los resultados reales de las pruebas.
 5. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
+6. Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
 **Antes de usarla:** Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.
 
-Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents)
+Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -603,9 +604,10 @@ Fuentes: [Publicación en X sobre registrar decisiones con procedencia](https://
 En vez de chatear con notas sueltas, el agente lee tus fuentes, las resume en páginas enlazadas, marca contradicciones y mantiene la wiki. Obsidian sirve como visor y Git como respaldo.
 
 1. Separa las fuentes originales, de solo lectura, de las páginas que mantiene el agente, y escribe las reglas en CLAUDE.md.
-2. Prueba un proyecto listo como claude-second-brain o instala las skills de Obsidian en Claude Code.
-3. Haz un commit después de cada ingesta y revisa enlaces rotos, páginas huérfanas y contradicciones.
-4. Exige que cada afirmación lleve una cita textual de la fuente que se pueda comprobar.
+2. Para guardar tu primera fuente, abre una página pública con Obsidian Web Clipper. Elige una bóveda de prueba, conserva el título y la URL, pulsa Add to Obsidian y comprueba que el enlace de la nota abre el original.
+3. Prueba un proyecto listo como claude-second-brain o instala las skills de Obsidian en Claude Code.
+4. Haz un commit después de cada ingesta y revisa enlaces rotos, páginas huérfanas y contradicciones.
+5. Exige que cada afirmación lleve una cita textual de la fuente que se pueda comprobar.
 
 **Por qué ayuda:** El conocimiento nuevo se conecta con el anterior y puedes revertir cualquier ingesta errónea.
 
@@ -651,7 +653,7 @@ Registra el catálogo de plugins de Obsidian en Claude Code (descarga su lista d
 
 Instala las skills para leer, escribir y enlazar notas de Obsidian.
 
-Fuentes: [Repositorio de claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain) · [Skills oficiales de Obsidian para agentes](https://github.com/obsidianmd/obsidian-skills) · [Repositorio de claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
+Fuentes: [Repositorio de claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain) · [Skills oficiales de Obsidian para agentes](https://github.com/obsidianmd/obsidian-skills) · [Repositorio de claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) · [Guardar una fuente en Obsidian Web Clipper](https://obsidian.md/help/web-clipper/capture)
 
 ### Usar modelos de decisión para clasificar en vez de generar texto
 

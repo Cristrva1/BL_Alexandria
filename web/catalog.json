@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01",
-  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-06",
+  "title": "Índice IA — 975 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 974,
+    "repos": 975,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -11,7 +11,7 @@
     "technical_subs": 118,
     "recipes": 14,
     "mcp": 137,
-    "labs": 393
+    "labs": 394
   },
   "labels": {
     "role": {
@@ -10046,7 +10046,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "areas": [
       {
         "id": "agentes",
@@ -10466,7 +10466,8 @@
           "Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.",
           "Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.",
           "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
-          "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar."
+          "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.",
+          "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados."
         ],
         "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
         "caution": "Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.",
@@ -10475,7 +10476,8 @@
           "Opus",
           "Sonnet",
           "Haiku",
-          "git worktree"
+          "git worktree",
+          "T3 Code"
         ],
         "github": [],
         "sources": [
@@ -10490,6 +10492,10 @@
           {
             "title": "Diseñar sistemas de agentes con Anthropic",
             "url": "https://www.anthropic.com/research/building-effective-agents"
+          },
+          {
+            "title": "Hilos independientes y New worktree en T3 Code",
+            "url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md"
           }
         ],
         "commands": [],
@@ -11185,6 +11191,7 @@
         "summary": "En vez de chatear con notas sueltas, el agente lee tus fuentes, las resume en páginas enlazadas, marca contradicciones y mantiene la wiki. Obsidian sirve como visor y Git como respaldo.",
         "steps": [
           "Separa las fuentes originales, de solo lectura, de las páginas que mantiene el agente, y escribe las reglas en CLAUDE.md.",
+          "Para guardar tu primera fuente, abre una página pública con Obsidian Web Clipper. Elige una bóveda de prueba, conserva el título y la URL, pulsa Add to Obsidian y comprueba que el enlace de la nota abre el original.",
           "Prueba un proyecto listo como claude-second-brain o instala las skills de Obsidian en Claude Code.",
           "Haz un commit después de cada ingesta y revisa enlaces rotos, páginas huérfanas y contradicciones.",
           "Exige que cada afirmación lleve una cita textual de la fuente que se pueda comprobar."
@@ -11196,12 +11203,14 @@
           "Obsidian",
           "obsidian-skills",
           "QMD",
-          "Git"
+          "Git",
+          "Obsidian Web Clipper"
         ],
         "github": [
           "jessepinkman9900/claude-second-brain",
           "obsidianmd/obsidian-skills",
-          "AgriciDaniel/claude-obsidian"
+          "AgriciDaniel/claude-obsidian",
+          "obsidianmd/obsidian-clipper"
         ],
         "sources": [
           {
@@ -11215,6 +11224,10 @@
           {
             "title": "Repositorio de claude-obsidian",
             "url": "https://github.com/AgriciDaniel/claude-obsidian"
+          },
+          {
+            "title": "Guardar una fuente en Obsidian Web Clipper",
+            "url": "https://obsidian.md/help/web-clipper/capture"
           }
         ],
         "commands": [
@@ -11257,6 +11270,7 @@
         "repo_ids": [
           "claude-obsidian",
           "claude-second-brain",
+          "obsidian-clipper",
           "obsidian-skills"
         ]
       },
@@ -14596,6 +14610,7 @@
         ],
         "categories": [
           8,
+          11,
           15,
           21,
           22,
@@ -16649,11 +16664,12 @@
               "invokeai",
               "krita-ai-diffusion",
               "logo-design-skill",
+              "pillow",
               "real-esrgan",
               "rembg",
               "upscayl"
             ],
-            "count": 13
+            "count": 14
           },
           {
             "id": "av-personajes",
@@ -16915,6 +16931,7 @@
           "ozz-animation",
           "papermorph",
           "pencil",
+          "pillow",
           "pipecat",
           "planck-js",
           "pyannote-audio",
@@ -16953,7 +16970,7 @@
           "whisperx",
           "yue"
         ],
-        "count": 122
+        "count": 123
       },
       {
         "id": "trading",
@@ -27959,11 +27976,11 @@
           "title": "Restauración, upscaling y edición"
         }
       ],
-      "count": 11,
+      "count": 12,
       "starters": [
         "imagemagick",
         "upscayl",
-        "rembg"
+        "pillow"
       ]
     },
     {
@@ -30491,6 +30508,10 @@
     {
       "a": "hyperframes",
       "b": "remotion"
+    },
+    {
+      "a": "imagemagick",
+      "b": "pillow"
     },
     {
       "a": "immich",
@@ -108851,7 +108872,9 @@
       "choose_if": "Quieres convertir o preparar imágenes propias en tu equipo con acciones repetibles.",
       "avoid_if": "Prefieres un editor visual o necesitas generar una imagen con IA.",
       "combines_with": [],
-      "alt": [],
+      "alt": [
+        "pillow"
+      ],
       "stack": "C",
       "repo_url": "https://github.com/ImageMagick/ImageMagick",
       "doc": "human/fichas/imagemagick.md",
@@ -109013,7 +109036,12 @@
         "confidence": "clone",
         "note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo."
       },
-      "alt_refs": [],
+      "alt_refs": [
+        {
+          "id": "pillow",
+          "label": "pillow"
+        }
+      ],
       "combine_refs": [],
       "areas": [
         "audiovisual"
@@ -109519,6 +109547,231 @@
         {
           "id": "real-esrgan",
           "label": "real-esrgan"
+        }
+      ],
+      "areas": [
+        "audiovisual"
+      ],
+      "topics": [
+        "av-imagen"
+      ],
+      "discovery_text": " Producción audiovisual produccion audiovisual multimedia contenido audiovisual Imagen: generación y edición"
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "cat": 11,
+      "role": "library",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "python",
+        "miniaturas",
+        "conversión de imágenes",
+        "procesamiento por lotes"
+      ],
+      "one": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "desc": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta.",
+      "avoid_if": "Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.",
+      "combines_with": [
+        "opencv",
+        "ffmpeg",
+        "remotion"
+      ],
+      "alt": [
+        "imagemagick"
+      ],
+      "stack": "Python, Makefile, pyproject.toml, setup.py",
+      "repo_url": "https://github.com/python-pillow/Pillow",
+      "doc": "human/fichas/pillow.md",
+      "agent_tools": [],
+      "sub": "edicion",
+      "how": "Abre una imagen desde un script Python, aplica operaciones sobre sus píxeles y guarda el resultado en un archivo nuevo.",
+      "why": "Usos propuestos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta..",
+      "cases": [
+        "Crear miniaturas de ancho uniforme para una galería web.",
+        "Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta."
+      ],
+      "gh": "python-pillow/Pillow",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Usa la versión 13.0.0 o posterior para incluir las correcciones de los avisos revisados. Para primeras pruebas, usa imágenes propias.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Python 3.11 o posterior y pip en un entorno virtual."
+        ],
+        "steps": [
+          "Comprueba que tienes Python 3.11 o posterior y abre una terminal en la carpeta de un proyecto de prueba. Prepara un entorno virtual para sus dependencias.",
+          "Dentro del entorno, instala Pillow con el comando de la guía oficial. Comprueba que usas la versión 13.0.0 o posterior.",
+          "Abre el apartado de miniaturas del tutorial enlazado. Prueba con una imagen propia de 320 × 200 píxeles y fija un máximo de 120 × 120.",
+          "Guarda el resultado en otro archivo y revisa sus propiedades. Debe medir 120 × 75 píxeles, con la proporción de la imagen original."
+        ],
+        "command": "python3 -m pip install --upgrade Pillow",
+        "command_status": "documented",
+        "entry_url": "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+        "source": "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+        "checked_at": "2026-12-06",
+        "note": "Comando cotejado con la guía oficial de Pillow. Se probó el procesamiento con la versión 13.0.0 ya disponible en el entorno de pruebas."
+      },
+      "first_try": {
+        "action": "Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial.",
+        "success": "El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Crear miniaturas de ancho uniforme para una galería web.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-06",
+        "source": "https://github.com/python-pillow/Pillow/blob/main/README.md",
+        "source_blob_sha": "e44d54713438904728bb76bd7c64b59ef19de9f5",
+        "previous_category": [
+          11,
+          "edicion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Origen de distribución cotejado con PyPI. La versión 13.0.0 generó y reabrió la miniatura PNG de la prueba sintética; los pasos de instalación se contrastaron con la guía oficial.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Procesamiento local de imágenes con el paquete oficial de Python.",
+        "api_note": "La ruta básica funciona sin cuenta ni clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudarte a escribir el script. Python ejecuta Pillow sin suscripción.",
+        "local_note": "Los cambios de la imagen se calculan en tu equipo sin un modelo de IA.",
+        "cost_note": "Pillow se distribuye con licencia MIT-CMU. La instalación y la prueba básica no requieren un servicio de pago.",
+        "hardware_note": "La versión 13.0.0 requiere Python 3.11 o posterior. Una miniatura de prueba se puede generar sin GPU.",
+        "checked_at": "2026-12-06",
+        "review": "documented",
+        "sources": [
+          "https://github.com/python-pillow/Pillow/blob/main/README.md",
+          "https://github.com/python-pillow/Pillow/blob/8aa2310139c4749f16a9533d58da1109e6a617b1/README.md",
+          "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+          "https://pillow.readthedocs.io/en/stable/handbook/tutorial.html",
+          "https://pypi.org/project/pillow/13.0.0/",
+          "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+          "https://github.com/python-pillow/Pillow/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "e44d54713438904728bb76bd7c64b59ef19de9f5"
+      },
+      "routes": [
+        "no_api"
+      ],
+      "goals": [
+        "local"
+      ],
+      "added_at": "2026-12-06",
+      "status": "",
+      "pick": false,
+      "stars": 14043,
+      "license": "MIT-CMU",
+      "homepage": "https://python-pillow.org",
+      "combina_con": [
+        {
+          "id": "opencv",
+          "motivo": "Exporta una imagen anotada por OpenCV y prepara en Pillow la miniatura para mostrarla.",
+          "orden_instalacion": "Comprueba OpenCV y Pillow por separado antes de conectarlos mediante un archivo PNG."
+        },
+        {
+          "id": "ffmpeg",
+          "motivo": "Prepara imágenes del mismo tamaño con Pillow y úsalas como fotogramas para crear un video.",
+          "orden_instalacion": "Genera los fotogramas con Pillow y ábrelos después con FFmpeg."
+        },
+        {
+          "id": "remotion",
+          "motivo": "Genera portadas de un tamaño fijo con Pillow e incorpóralas como recursos de una escena.",
+          "orden_instalacion": "Exporta una portada con Pillow y agrégala a un proyecto Remotion que ya pueda previsualizarse."
+        }
+      ],
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación sencilla",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.",
+      "que_hace": "Crea miniaturas que conservan la proporción, recorta y combina imágenes y convierte archivos entre formatos como PNG y JPEG.",
+      "como_lo_hace": "Carga la imagen, aplica una operación como thumbnail y escribe los píxeles en el formato de salida.",
+      "descripcion_fuentes": [
+        "https://github.com/python-pillow/Pillow/blob/8aa2310139c4749f16a9533d58da1109e6a617b1/README.md",
+        "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+        "https://pillow.readthedocs.io/en/stable/handbook/tutorial.html",
+        "https://pypi.org/project/pillow/13.0.0/",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-06",
+        "checked_at": "2026-12-06",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "python-pillow/Pillow",
+        "archived": false,
+        "pushed_at": "2026-12-06",
+        "license": "NOASSERTION",
+        "primary_language": "Python",
+        "checked_at": "2026-12-06",
+        "latest_release": "13.0.0 (2026-10-16)"
+      },
+      "lead": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "body": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+      "install": {
+        "command": "python3 -m pip install --upgrade Pillow",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [
+        {
+          "id": "imagemagick",
+          "label": "imagemagick"
+        }
+      ],
+      "combine_refs": [
+        {
+          "id": "opencv",
+          "label": "opencv"
+        },
+        {
+          "id": "ffmpeg",
+          "label": "ffmpeg"
+        },
+        {
+          "id": "remotion",
+          "label": "remotion"
         }
       ],
       "areas": [
@@ -111390,6 +111643,7 @@
         "openmontage",
         "openrv",
         "pencil",
+        "pillow",
         "pyannote-audio",
         "rea-video",
         "revideo",
@@ -247049,7 +247303,8 @@
         "deepface",
         "detectron2",
         "dlib",
-        "frigate"
+        "frigate",
+        "pillow"
       ],
       "areas": [
         "vision"
@@ -261713,6 +261968,7 @@
         "json-render",
         "mediabunny",
         "openmontage",
+        "pillow",
         "rea-video",
         "scenejs",
         "video-shotcraft",
@@ -272163,12 +272419,12 @@
     },
     "11/edicion": {
       "file": "llm/categoria-11-edicion.md",
-      "tokens": 3378,
+      "tokens": 3788,
       "parts": []
     },
     "11": {
       "file": "llm/categoria-11.md",
-      "tokens": 5681,
+      "tokens": 6093,
       "parts": []
     },
     "12/edicion": {
