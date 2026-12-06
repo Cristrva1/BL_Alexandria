@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 974 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 975 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -557,7 +557,7 @@
    "title": "Generar y editar imágenes con IA",
    "desc": "Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen.",
    "file": "human/categorias/11-generaci-n-de-imagen-visi-n.md",
-   "count": 11,
+   "count": 12,
    "subs": [
     {
      "key": "interfaces",
@@ -40646,7 +40646,9 @@
    "lib": false,
    "pick": false,
    "one": "Convierte, redimensiona y prepara imágenes desde la terminal. Puedes generar miniaturas y variantes web en tu equipo sin un modelo de IA.",
-   "alt": [],
+   "alt": [
+    "pillow"
+   ],
    "doc": "human/fichas/imagemagick.md",
    "github_id": 35780977,
    "lang": "C",
@@ -41120,6 +41122,45 @@
    ],
    "puntuacion": 60,
    "complejidad": 1
+  },
+  {
+   "id": "pillow",
+   "name": "Pillow",
+   "cat": 11,
+   "sub": "edicion",
+   "role": "library",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "python",
+    "miniaturas",
+    "conversión de imágenes",
+    "procesamiento por lotes"
+   ],
+   "stars": 14043,
+   "gh": "python-pillow/Pillow",
+   "lib": false,
+   "pick": false,
+   "one": "Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo.",
+   "alt": [
+    "imagemagick"
+   ],
+   "doc": "human/fichas/pillow.md",
+   "github_id": 5171600,
+   "lang": "Python",
+   "license": "MIT-CMU",
+   "added_at": "2026-12-06",
+   "github_checked": "2026-12-06",
+   "goals": [
+    "local"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "complejidad": 2
   }
  ],
  "discovery": {
@@ -41344,6 +41385,7 @@
     ],
     "categories": [
      8,
+     11,
      15,
      21,
      22,

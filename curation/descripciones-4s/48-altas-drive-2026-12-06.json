@@ -1,0 +1,46 @@
+{
+ "batch": "altas-drive-2026-12-06",
+ "checked_at": "2026-12-06",
+ "method": "Revisión de documentación, licencia, distribución, CI y avisos públicos. Prueba local de miniatura PNG con Pillow 13.0.0 e imágenes sintéticas.",
+ "repos": {
+  "pillow": {
+   "que_es": "Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.",
+   "que_hace": "Crea miniaturas que conservan la proporción, recorta y combina imágenes y convierte archivos entre formatos como PNG y JPEG.",
+   "como_lo_hace": "Carga la imagen, aplica una operación como thumbnail y escribe los píxeles en el formato de salida.",
+   "combina_con": [
+    {
+     "id": "opencv",
+     "motivo": "Exporta una imagen anotada por OpenCV y prepara en Pillow la miniatura para mostrarla.",
+     "orden_instalacion": "Comprueba OpenCV y Pillow por separado antes de conectarlos mediante un archivo PNG."
+    },
+    {
+     "id": "ffmpeg",
+     "motivo": "Prepara imágenes del mismo tamaño con Pillow y úsalas como fotogramas para crear un video.",
+     "orden_instalacion": "Genera los fotogramas con Pillow y ábrelos después con FFmpeg."
+    },
+    {
+     "id": "remotion",
+     "motivo": "Genera portadas de un tamaño fijo con Pillow e incorpóralas como recursos de una escena.",
+     "orden_instalacion": "Exporta una portada con Pillow y agrégala a un proyecto Remotion que ya pueda previsualizarse."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/python-pillow/Pillow/blob/8aa2310139c4749f16a9533d58da1109e6a617b1/README.md",
+    "https://pillow.readthedocs.io/en/stable/installation/basic-installation.html",
+    "https://pillow.readthedocs.io/en/stable/handbook/tutorial.html",
+    "https://pypi.org/project/pillow/13.0.0/",
+    "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+    "https://github.com/python-pillow/Pillow/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "python-pillow/Pillow",
+    "archived": false,
+    "pushed_at": "2026-12-06",
+    "license": "NOASSERTION",
+    "primary_language": "Python",
+    "checked_at": "2026-12-06",
+    "latest_release": "13.0.0 (2026-10-16)"
+   }
+  }
+ }
+}
