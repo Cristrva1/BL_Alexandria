@@ -2,7 +2,7 @@
 
 # ⚙️ Uptime Kuma
 
-> Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.
+> Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.
+Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
 
 ## ¿Qué hace?
 
@@ -107,7 +107,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada.
+**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-qjxc-h5jf-c7rj (consultado el 5 de diciembre de 2026): en servidores de nube con servicio de metadatos, cualquier usuario con cuenta en Uptime Kuma puede leer esos metadatos con un monitor HTTP; afecta a todas las versiones y no hay corrección publicada, así que da cuentas solo a personas de confianza.
 
 ## Stack y modelos
 

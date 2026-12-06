@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web, muy popular. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.
+Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.
 
 ## ¿Qué hace?
 
@@ -46,7 +46,7 @@ Grupo **Interfaces de chat con LLM**: NextChat ocupa la posición 6 de 8 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres la interfaz más completa para Ollama o APIs, multiusuario y con RAG. |
+| 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG. |
 | 2 | [Cherry Studio](cherry-studio.md) | 72 | Si quieres un cliente de escritorio para muchos proveedores con asistentes predefinidos. |
 | 3 | [LobeHub](lobehub.md) | 70 | Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo. |
 | 4 | [LibreChat](librechat.md) | 69 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |

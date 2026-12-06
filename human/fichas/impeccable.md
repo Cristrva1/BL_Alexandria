@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).
+«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
 
 ## ¿Qué hace?
 

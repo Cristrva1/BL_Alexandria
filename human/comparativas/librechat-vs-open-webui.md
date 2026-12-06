@@ -4,7 +4,7 @@
 
 | | [LibreChat](../fichas/librechat.md) | [Open WebUI](../fichas/open-webui.md) |
 |---|---|---|
-| Qué hace | Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada. | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. |
+| Qué hace | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. |
 | ⭐ Estrellas | 47.1k | 159k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos | Tu objetivo encaja con estos ejemplos: Unificar chats de modelos locales; Crear una interfaz compartida para un equipo |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

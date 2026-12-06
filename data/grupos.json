@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-06",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -246,7 +246,7 @@
      "posicion": 1,
      "puntuacion": 74.0,
      "papel": "recomendado",
-     "cuando": "Si quieres la interfaz más completa para Ollama o APIs, multiusuario y con RAG.",
+     "cuando": "Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -718,7 +718,7 @@
      "posicion": 3,
      "puntuacion": 70.2,
      "papel": "alternativa",
-     "cuando": "Si quieres Material Design y la biblioteca de componentes React más usada.",
+     "cuando": "Si quieres componentes React que sigan Material Design de Google.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1168,7 +1168,7 @@
      "posicion": 1,
      "puntuacion": 78.6,
      "papel": "recomendado",
-     "cuando": "Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia.",
+     "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1369,7 +1369,7 @@
      "posicion": 1,
      "puntuacion": 79.2,
      "papel": "recomendado",
-     "cuando": "Si quieres trazas, prompts y evaluaciones de LLM auto-hospedables con la comunidad más grande.",
+     "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1503,7 +1503,7 @@
      "posicion": 1,
      "puntuacion": 84.7,
      "papel": "recomendado",
-     "cuando": "Si quieres la forma más sencilla de descargar y servir modelos locales con API compatible.",
+     "cuando": "Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1616,7 +1616,6 @@
    "miembros": [
     "axolotl",
     "llama-factory",
-    "torchtune",
     "unsloth"
    ],
    "ranking": [
@@ -1643,16 +1642,7 @@
      "posicion": 3,
      "puntuacion": 60.5,
      "papel": "alternativa",
-     "cuando": "Si quieres una interfaz web para afinar cientos de modelos sin programar.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
-     "id": "torchtune",
-     "posicion": 4,
-     "puntuacion": 52.4,
-     "papel": "alternativa",
-     "cuando": "Si prefieres recetas nativas de PyTorch fáciles de modificar.",
+     "cuando": "Si quieres una interfaz web para afinar modelos sin programar.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
@@ -1660,8 +1650,7 @@
    "recomendado": "unsloth",
    "alternativas": [
     "axolotl",
-    "llama-factory",
-    "torchtune"
+    "llama-factory"
    ]
   },
   {
@@ -1680,7 +1669,7 @@
      "posicion": 1,
      "puntuacion": 75.4,
      "papel": "recomendado",
-     "cuando": "Si necesitas una pasarela estándar para 100+ proveedores con presupuestos y claves.",
+     "cuando": "Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -1726,7 +1715,7 @@
      "posicion": 1,
      "puntuacion": 73.2,
      "papel": "recomendado",
-     "cuando": "Si quieres el framework Python más usado para que un LLM controle el navegador.",
+     "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -2173,8 +2162,8 @@
      "posicion": 1,
      "puntuacion": 69.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2182,8 +2171,8 @@
      "posicion": 2,
      "puntuacion": 67.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2191,8 +2180,8 @@
      "posicion": 3,
      "puntuacion": 51.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales).",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2218,8 +2207,8 @@
      "posicion": 1,
      "puntuacion": 77.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: librería de animación declarativa para React/JS (antes Framer Motion) que añade transiciones y microinteracciones con muy poco código.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2227,8 +2216,8 @@
      "posicion": 2,
      "puntuacion": 60.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor de animación JavaScript ligero para CSS, SVG, DOM y objetos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2236,8 +2225,8 @@
      "posicion": 3,
      "puntuacion": 54.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería de animación de alto rendimiento para la web, capaz de orquestar timelines complejos y efectos sincronizados sobre cualquier propiedad del DOM.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2263,8 +2252,8 @@
      "posicion": 1,
      "puntuacion": 78.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: app todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2272,8 +2261,8 @@
      "posicion": 2,
      "puntuacion": 67.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si vas a integrar en una aplicación propia una API privada de documentos y RAG sobre modelos locales, más que usar una app terminada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2281,8 +2270,8 @@
      "posicion": 3,
      "puntuacion": 49.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un segundo cerebro personal que responda desde tus notas y la web y ejecute tareas automáticas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2308,8 +2297,8 @@
      "posicion": 1,
      "puntuacion": 61.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: capa de almacenamiento con transacciones ACID sobre Parquet para montar un lakehouse con Spark, Flink, Trino y otros motores.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2317,8 +2306,8 @@
      "posicion": 2,
      "puntuacion": 60.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: formato abierto de tablas analíticas de la Apache Software Foundation; este repositorio es la implementación de referencia en Java.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si partes de cero y quieres un formato de tabla abierto que puedan leer y escribir varios motores a la vez.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2326,8 +2315,8 @@
      "posicion": 3,
      "puntuacion": 49.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma lakehouse de Apache para ingestión incremental y gestión de tablas sobre almacenamiento de datos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si recibes altas, cambios y borrados frecuentes de registros y necesitas ingestión incremental sobre el lago.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2353,8 +2342,8 @@
      "posicion": 1,
      "puntuacion": 74.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres recorrer ejemplos ejecutables de agentes, RAG y MCP con varios proveedores y adaptar uno.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2362,8 +2351,8 @@
      "posicion": 2,
      "puntuacion": 58.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: ejemplos y guías oficiales en notebooks para usar la API de OpenAI en casos reales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya usas la API de OpenAI y necesitas un ejemplo oficial en notebook para una tarea concreta.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2371,8 +2360,8 @@
      "posicion": 3,
      "puntuacion": 52.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya usas la API de Claude y necesitas una receta oficial en notebook: herramientas, RAG, caché o evaluaciones.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2398,8 +2387,8 @@
      "posicion": 1,
      "puntuacion": 69.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca JavaScript para escenas 3D interactivas con renderizadores WebGL y WebGPU.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2407,8 +2396,8 @@
      "posicion": 2,
      "puntuacion": 67.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor 3D completo para la web de Microsoft y la comunidad, con física, materiales PBR, WebXR, editor de nodos y playground en línea.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2416,8 +2405,8 @@
      "posicion": 3,
      "puntuacion": 65.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor gráfico web de código abierto sobre WebGPU y WebGL2 para apps, juegos y visualizaciones 2D y 3D, con soporte de Gaussian splats y glTF.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2443,8 +2432,8 @@
      "posicion": 1,
      "puntuacion": 73.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores propios.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2452,8 +2441,8 @@
      "posicion": 2,
      "puntuacion": 67.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku, para desplegar aplicaciones y bases de datos con Docker y Traefik.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2461,8 +2450,8 @@
      "posicion": 3,
      "puntuacion": 52.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos domésticos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2488,8 +2477,8 @@
      "posicion": 1,
      "puntuacion": 72.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: librería open-source de crawling y extracción web a gran escala con foco en fiabilidad, velocidad y costo, pensada explícitamente para generar datos listos para IA.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2497,8 +2486,8 @@
      "posicion": 2,
      "puntuacion": 70.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2506,8 +2495,8 @@
      "posicion": 3,
      "puntuacion": 52.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: servicio que convierte cualquier URL en Markdown listo para LLM con solo anteponer r.jina.ai.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si solo necesitas convertir una URL suelta en Markdown sin instalar nada, anteponiendo r.jina.ai a la dirección.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2533,8 +2522,8 @@
      "posicion": 1,
      "puntuacion": 77.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: genera diagramas de flujo, secuencia, Gantt y más a partir de texto similar a Markdown.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2542,8 +2531,8 @@
      "posicion": 2,
      "puntuacion": 58.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: lenguaje declarativo de diagramas que convierte texto en diagramas SVG, PNG, PDF o PPTX, con temas, modo boceto y tres motores de layout incluidos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2551,8 +2540,8 @@
      "posicion": 3,
      "puntuacion": 54.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2578,8 +2567,8 @@
      "posicion": 1,
      "puntuacion": 79.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: cLI para probar prompts, agentes y RAG, comparar modelos y hacer red teaming de seguridad.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2587,8 +2576,8 @@
      "posicion": 2,
      "puntuacion": 63.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework de evaluación de LLM al estilo pytest, con decenas de métricas listas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2596,8 +2585,8 @@
      "posicion": 3,
      "puntuacion": 52.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería para evaluar aplicaciones de LLM y RAG con métricas objetivas y datos de prueba sintéticos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2623,8 +2612,8 @@
      "posicion": 1,
      "puntuacion": 76.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca estándar de Python para analizar y transformar datos tabulares con DataFrame y Series: limpieza, agrupaciones, uniones, series temporales y E/S.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2632,8 +2621,8 @@
      "posicion": 2,
      "puntuacion": 67.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: base de datos analítica en proceso, muy rápida, que consulta CSV, Parquet y JSON con SQL.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos.",
+     "cuando_origen": "curado",
      "caso_unico": true
     },
     {
@@ -2641,8 +2630,8 @@
      "posicion": 3,
      "puntuacion": 66.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor de consultas y DataFrames en Rust con API Python para procesar datos tabulares.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2668,8 +2657,8 @@
      "posicion": 1,
      "puntuacion": 69.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de forma más segura en sandboxes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2677,8 +2666,8 @@
      "posicion": 2,
      "puntuacion": 65.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu aplicación necesita ejecutar en la nube, de forma aislada, el código que genera un agente.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2686,8 +2675,8 @@
      "posicion": 3,
      "puntuacion": 52.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2713,8 +2702,8 @@
      "posicion": 1,
      "puntuacion": 60.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca y CLI de Python para sintetizar voz con el servicio en línea usado por Microsoft Edge.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2722,8 +2711,8 @@
      "posicion": 2,
      "puntuacion": 52.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo de texto a voz con herramientas para sintetizar y adaptar voces en una instalación local.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor).",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2731,8 +2720,8 @@
      "posicion": 3,
      "puntuacion": 48.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo y biblioteca de texto a voz para generar narración localmente con distintas voces e idiomas compatibles.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2758,8 +2747,8 @@
      "posicion": 1,
      "puntuacion": 68.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y canales mTLS/WireGuard/HTTP/DNS.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas documentar o reproducir en un ejercicio autorizado de equipo rojo un framework C2 abierto y multiplataforma, con canales mTLS, WireGuard, HTTP o DNS.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2767,8 +2756,8 @@
      "posicion": 2,
      "puntuacion": 59.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu laboratorio autorizado o tu equipo de detección necesita conocer la familia centrada en PowerShell y Windows y sus módulos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2776,8 +2765,8 @@
      "posicion": 3,
      "puntuacion": 48.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si en un ejercicio autorizado varias personas comparten la operación desde una interfaz web y quieres instalar agentes y perfiles por separado con mythic-cli.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2803,8 +2792,8 @@
      "posicion": 1,
      "puntuacion": 69.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y móviles.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2812,8 +2801,8 @@
      "posicion": 2,
      "puntuacion": 66.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU, GPU y cuantización.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2821,8 +2810,8 @@
      "posicion": 3,
      "puntuacion": 63.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución en tu equipo.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2848,8 +2837,8 @@
      "posicion": 1,
      "puntuacion": 70.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: conjunto de herramientas para desensamblar, descompilar y analizar programas y su estructura binaria.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2857,8 +2846,8 @@
      "posicion": 2,
      "puntuacion": 69.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: conjunto de herramientas de consola para inspeccionar, desensamblar y depurar programas y archivos binarios.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2866,8 +2855,8 @@
      "posicion": 3,
      "puntuacion": 47.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones de consola.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2893,8 +2882,8 @@
      "posicion": 1,
      "puntuacion": 60.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: agente autónomo que investiga en línea y consolida reportes citados y estructurados.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2902,8 +2891,8 @@
      "posicion": 2,
      "puntuacion": 60.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sistema de Stanford que investiga un tema en la web y escribe un informe largo con citas, al estilo Wikipedia.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2911,8 +2900,8 @@
      "posicion": 3,
      "puntuacion": 55.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente de investigación que combina buscadores, documentos y modelos locales o remotos para elaborar informes con fuentes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2938,8 +2927,8 @@
      "posicion": 1,
      "puntuacion": 80.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework base para construir aplicaciones con LLMs (cadenas, agentes, RAG, herramientas).",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2947,8 +2936,8 @@
      "posicion": 2,
      "puntuacion": 65.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework de deepset para pipelines de RAG y agentes listos para producción.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2956,8 +2945,8 @@
      "posicion": 3,
      "puntuacion": 62.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework para conectar LLM con tus datos: ingesta, indexación, RAG y agentes sobre documentos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -2983,8 +2972,8 @@
      "posicion": 1,
      "puntuacion": 82.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: asistente personal de IA que corre en tus dispositivos y te atiende por WhatsApp, Telegram, Slack y más.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -2992,8 +2981,8 @@
      "posicion": 2,
      "puntuacion": 74.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: asistente de Nous Research con memoria, skills y herramientas; usa proveedores remotos o endpoints locales configurados.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3001,8 +2990,8 @@
      "posicion": 3,
      "puntuacion": 48.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente personal 24/7 con permisos estrictos, presupuesto de tokens y acceso por CLI, Telegram o web.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3027,8 +3016,8 @@
      "posicion": 1,
      "puntuacion": 70.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: skill para revisar estilo y claridad de texto conservando su sentido; no prueba autoría humana.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una primera skill general para revisar y reescribir textos conservando su sentido.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3036,8 +3025,8 @@
      "posicion": 2,
      "puntuacion": 40.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: skill con reglas para eliminar las señales de escritura IA: frases prohibidas, estructuras cliché y una rúbrica de calidad.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres una lista de frases y estructuras a evitar para editar tú mismo, más que una reescritura automática.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3062,8 +3051,8 @@
      "posicion": 1,
      "puntuacion": 67.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3071,8 +3060,8 @@
      "posicion": 2,
      "puntuacion": 56.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3080,8 +3069,8 @@
      "posicion": 3,
      "puntuacion": 41.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3107,8 +3096,8 @@
      "posicion": 1,
      "puntuacion": 79.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3116,8 +3105,8 @@
      "posicion": 2,
      "puntuacion": 77.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework de deep learning con tensores y redes neuronales dinámicas acelerados en GPU.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3125,8 +3114,8 @@
      "posicion": 3,
      "puntuacion": 64.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: biblioteca de Google para cómputo numérico de alto rendimiento: NumPy diferenciable, compilación JIT con XLA y vectorización en CPU, GPU y TPU.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3152,8 +3141,8 @@
      "posicion": 1,
      "puntuacion": 62.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: editor de video abierto cuya versión clásica puede probarse en la web mientras el proyecto principal se reescribe.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3161,8 +3150,8 @@
      "posicion": 2,
      "puntuacion": 60.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3170,8 +3159,8 @@
      "posicion": 3,
      "puntuacion": 59.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3197,8 +3186,8 @@
      "posicion": 1,
      "puntuacion": 67.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: toolkit TypeScript de Vercel para apps con IA: streaming, herramientas, agentes y UI de chat.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3206,8 +3195,8 @@
      "posicion": 2,
      "puntuacion": 64.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework TypeScript para agentes, workflows, RAG y evaluaciones, de los creadores de Gatsby.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3215,8 +3204,8 @@
      "posicion": 3,
      "puntuacion": 60.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: versión TypeScript de LangGraph para agentes con estado como grafos en Node o el navegador.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3242,8 +3231,8 @@
      "posicion": 1,
      "puntuacion": 70.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework de scraping en Python basado en grafos potenciado por LLM, donde describes en lenguaje natural qué extraer y el pipeline arma el flujo de scraping.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3251,8 +3240,8 @@
      "posicion": 2,
      "puntuacion": 69.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma sin código para convertir sitios web en APIs y hojas de datos entrenando robots de extracción.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3260,8 +3249,8 @@
      "posicion": 3,
      "puntuacion": 44.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería TypeScript que convierte cualquier página web en datos estructurados definiendo un esquema Zod que el LLM rellena a partir del contenido extraído.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3287,8 +3276,8 @@
      "posicion": 1,
      "puntuacion": 73.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: presentaciones para desarrolladores escritas en Markdown, con código en vivo y componentes Vue.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3296,8 +3285,8 @@
      "posicion": 2,
      "puntuacion": 59.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework veterano para crear presentaciones (slides) en HTML, con transiciones, temas, fragmentos y modo orador integrados.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres presentaciones HTML con control total del diseño y publicarlas como página web.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3305,8 +3294,8 @@
      "posicion": 3,
      "puntuacion": 47.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: entrada al ecosistema Marp de presentaciones Markdown; el CLI y extensión de editor se distribuyen por separado.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3332,8 +3321,8 @@
      "posicion": 1,
      "puntuacion": 74.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3341,8 +3330,8 @@
      "posicion": 2,
      "puntuacion": 59.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3350,8 +3339,8 @@
      "posicion": 3,
      "puntuacion": 57.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3377,8 +3366,8 @@
      "posicion": 1,
      "puntuacion": 74.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: plataforma de comunicación autoalojable para equipos y atención al cliente, con chat, llamadas, federación, omnicanal y marketplace de apps.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si además del chat interno quieres atender clientes por varios canales o federarte.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3386,8 +3375,8 @@
      "posicion": 2,
      "puntuacion": 71.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma de colaboración autoalojada y open core, alternativa a Slack: chat, automatización de flujos, llamadas, pantalla compartida e integración con IA.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3395,8 +3384,8 @@
      "posicion": 3,
      "puntuacion": 63.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3422,8 +3411,8 @@
      "posicion": 1,
      "puntuacion": 82.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3431,8 +3420,8 @@
      "posicion": 2,
      "puntuacion": 67.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3440,8 +3429,8 @@
      "posicion": 3,
      "puntuacion": 57.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3467,8 +3456,8 @@
      "posicion": 1,
      "puntuacion": 74.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: agent Canvas: centro de sesiones autoalojado para OpenHands, Claude Code, Codex y agentes ACP.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un espacio autoalojado para lanzar y revisar sesiones de varios agentes de código sobre tus repositorios.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3476,8 +3465,8 @@
      "posicion": 2,
      "puntuacion": 61.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: robin, fábrica de cambios sobre Deep Agents que despliega con Managed Deep Agents y entrega propuestas revisables.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres convertir tareas de ingeniería en propuestas de cambio revisables con el flujo de LangChain sobre Deep Agents.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3485,8 +3474,8 @@
      "posicion": 3,
      "puntuacion": 52.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente de ingeniería de software mínimo (unas 100 líneas) del equipo de SWE-bench y SWE-agent: solo usa bash y rinde alto en SWE-bench.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres estudiar o medir un agente mínimo que solo usa bash, como referencia de investigación y benchmarks.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3512,8 +3501,8 @@
      "posicion": 1,
      "puntuacion": 71.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que un agente produzca un video completo, del guion al montaje en Remotion.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3521,8 +3510,8 @@
      "posicion": 2,
      "puntuacion": 60.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya tienes material grabado y quieres que el agente lo corte y subtitule con FFmpeg.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3530,8 +3519,8 @@
      "posicion": 3,
      "puntuacion": 47.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: orquestación de video con Remotion y servicios audiovisuales externos; requiere claves y revisar costes por etapa.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya usas Remotion y quieres sumar servicios externos de voz, música o imagen con sus claves.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3556,8 +3545,8 @@
      "posicion": 1,
      "puntuacion": 52.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: skill para convertir ideas en escenas y visualizaciones 3D con Three.js o Blender desde un agente de código.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3565,8 +3554,8 @@
      "posicion": 2,
      "puntuacion": 52.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: colección de instrucciones para que agentes programen escenas y experiencias 3D en la web con Three.js.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3590,8 +3579,8 @@
      "posicion": 1,
      "puntuacion": 72.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: app de finanzas personales local-first basada en presupuesto por sobres, con sincronización entre dispositivos y servidor autoalojable.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un presupuesto doméstico por sobres, local y con sincronización opcional.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3599,8 +3588,8 @@
      "posicion": 2,
      "puntuacion": 62.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: gestor autoalojado de finanzas personales con contabilidad de doble entrada, presupuestos, reglas, informes y API, sin IA ni nube.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas contabilidad de doble entrada, reglas automáticas e informes en un servidor propio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3624,8 +3613,8 @@
      "posicion": 1,
      "puntuacion": 68.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: sumidero DNS para bloquear anuncios y rastreadores en toda la red sin instalar nada en los dispositivos, con panel web y DHCP opcional.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3633,8 +3622,8 @@
      "posicion": 2,
      "puntuacion": 59.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: servidor DNS para filtrar anuncios y rastreadores de los dispositivos de una red desde una configuración central.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si priorizas DNS cifrado o el control parental integrado.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3658,8 +3647,8 @@
      "posicion": 1,
      "puntuacion": 62.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: cLI de navegador de Vercel que entrega árboles de accesibilidad y referencias de elementos para agentes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3667,8 +3656,8 @@
      "posicion": 2,
      "puntuacion": 56.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: interfaz CLI de Playwright expuesta como SKILLs para agentes de código, que les deja automatizar el navegador con comandos en lugar de cargar esquemas masivos en el contexto.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3692,8 +3681,8 @@
      "posicion": 1,
      "puntuacion": 65.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar a construir agentes de IA, traducido al español.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya tienes los fundamentos y quieres un curso centrado en construir agentes.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3701,8 +3690,8 @@
      "posicion": 2,
      "puntuacion": 64.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: curso de Microsoft para aprender los conceptos y construir ejemplos de aplicaciones con inteligencia artificial generativa.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3726,8 +3715,8 @@
      "posicion": 1,
      "puntuacion": 63.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones de IA y opciones de alojamiento propio.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3735,8 +3724,8 @@
      "posicion": 2,
      "puntuacion": 48.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: cliente de escritorio de Anytype para organizar notas, objetos y relaciones en un espacio de conocimiento personal.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3760,8 +3749,8 @@
      "posicion": 1,
      "puntuacion": 75.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras funciones de backend para aplicaciones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3769,8 +3758,8 @@
      "posicion": 2,
      "puntuacion": 72.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma de backend abierta orientada a agentes y desarrolladores: autenticación, bases de datos, almacenamiento, funciones, mensajería, tiempo real y hosting, con MCP.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3794,8 +3783,8 @@
      "posicion": 1,
      "puntuacion": 69.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: skill para convertir ideas, planes y bases de código en diagramas y visualizaciones HTML interactivas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3803,8 +3792,8 @@
      "posicion": 2,
      "puntuacion": 55.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: skill para que un agente cree diagramas explicativos con HTML y SVG, con criterios de composición y legibilidad.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3828,8 +3817,8 @@
      "posicion": 1,
      "puntuacion": 69.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3837,8 +3826,8 @@
      "posicion": 2,
      "puntuacion": 61.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería React y TypeScript para interfaces de chat con IA de calidad producción.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3862,8 +3851,8 @@
      "posicion": 1,
      "puntuacion": 67.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: idP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3871,8 +3860,8 @@
      "posicion": 2,
      "puntuacion": 67.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: idP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres diseñar los flujos de acceso de forma visual desde su panel.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3896,8 +3885,8 @@
      "posicion": 1,
      "puntuacion": 56.1,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3905,8 +3894,8 @@
      "posicion": 2,
      "puntuacion": 51.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework ligero de Python para hacer backtesting de estrategias de trading sobre datos OHLC, con optimización y gráficos interactivos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3930,8 +3919,8 @@
      "posicion": 1,
      "puntuacion": 77.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en GDScript o C# y exportación a escritorio, móvil, web y consolas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3939,8 +3928,8 @@
      "posicion": 2,
      "puntuacion": 66.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o Apache-2.0), modular y con funciones 2D y 3D para juegos y simulaciones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3964,8 +3953,8 @@
      "posicion": 1,
      "puntuacion": 76.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: kit de GitHub para desarrollo guiado por especificaciones con agentes de código.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -3973,8 +3962,8 @@
      "posicion": 2,
      "puntuacion": 56.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: metodología ágil con agentes especializados (analista, PM, arquitecto, dev) para desarrollar con IA.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -3998,8 +3987,8 @@
      "posicion": 1,
      "puntuacion": 70.1,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor web y proxy inverso extensible con HTTPS automático por defecto, configurable con Caddyfile o JSON y API.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4007,8 +3996,8 @@
      "posicion": 2,
      "puntuacion": 69.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: proxy inverso y balanceador de carga dinámico para contenedores y microservicios que se configura automáticamente desde Docker, Kubernetes y otros.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4032,8 +4021,8 @@
      "posicion": 1,
      "puntuacion": 73.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4041,8 +4030,8 @@
      "posicion": 2,
      "puntuacion": 38.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic); Individual/Team/Enterprise de pago. No es open source.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4066,8 +4055,8 @@
      "posicion": 1,
      "puntuacion": 69.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: edición comunitaria de Cal.com para experimentar con agendas y reservas en una instalación propia.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4075,8 +4064,8 @@
      "posicion": 2,
      "puntuacion": 47.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: aplicación web autoalojada de reserva de citas: clientes reservan online según la disponibilidad de proveedores y servicios, con sincronización con Google Calendar.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4100,8 +4089,8 @@
      "posicion": 1,
      "puntuacion": 57.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor de lectura rápido y multiplataforma para manga, cómics y libros, con lector web, usuarios, OPDS y metadatos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4109,8 +4098,8 @@
      "posicion": 2,
      "puntuacion": 42.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: aplicación web para explorar, leer y descargar libros electrónicos de una base de datos de Calibre, con usuarios, OPDS y lector en el navegador.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4134,8 +4123,8 @@
      "posicion": 1,
      "puntuacion": 72.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor MCP oficial de Chrome que da a los agentes las DevTools: consola, red y rendimiento.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4143,8 +4132,8 @@
      "posicion": 2,
      "puntuacion": 62.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: servidor MCP oficial de Microsoft que permite a los agentes navegar y operar páginas con Playwright.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4168,8 +4157,8 @@
      "posicion": 1,
      "puntuacion": 62.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: sistema de memoria y notas en Markdown para compartir contexto de trabajo entre agentes y una bóveda de Obsidian.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4177,8 +4166,8 @@
      "posicion": 2,
      "puntuacion": 59.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro de una bóveda de notas de Obsidian.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4202,8 +4191,8 @@
      "posicion": 1,
      "puntuacion": 66.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4211,8 +4200,8 @@
      "posicion": 2,
      "puntuacion": 59.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4236,8 +4225,8 @@
      "posicion": 1,
      "puntuacion": 65.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y crawlers HTTP/navegador al ecosistema de datos de Python.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4245,8 +4234,8 @@
      "posicion": 2,
      "puntuacion": 65.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework moderno de crawling para Node.js con antibloqueo integrado, que unifica scraping de HTTP y de navegador bajo una misma API con colas y reintentos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4270,8 +4259,8 @@
      "posicion": 1,
      "puntuacion": 75.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: iDS/IPS, WAF y detección de bots abiertos con lista de bloqueo colaborativa de IP maliciosas, para Linux, Windows, Docker y Kubernetes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si proteges varios servicios o servidores y quieres compartir y recibir una lista comunitaria de IP maliciosas, con WAF opcional.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4279,8 +4268,8 @@
      "posicion": 2,
      "puntuacion": 62.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: bloquea IPs tras intentos fallidos de autenticación leyendo logs (ssh, web…); defensa clásica de hosts.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si proteges un solo servidor y basta con bloquear IP a partir de sus propios logs (SSH, web), sin cuentas ni servicios externos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4304,8 +4293,8 @@
      "posicion": 1,
      "puntuacion": 71.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: herramienta de etiquetado de datos multi-tipo: imágenes, texto, audio y video.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si etiquetas imagen, texto, audio o series temporales y quieres empezar con un solo contenedor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4313,8 +4302,8 @@
      "posicion": 2,
      "puntuacion": 67.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma autoalojable para anotar imágenes, vídeo, audio y 3D con equipos, preanotación con modelos y exportación a más de 20 formatos de datasets.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo anota mucho video, imagen o 3D con preanotación por modelos y exporta a COCO o YOLO.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4338,8 +4327,8 @@
      "posicion": 1,
      "puntuacion": 75.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: herramienta de face swap y deepfake en tiempo real a partir de una sola imagen, aplicable a webcam o video.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas el efecto en directo sobre webcam o video, con el consentimiento de quien aparece.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4347,8 +4336,8 @@
      "posicion": 2,
      "puntuacion": 55.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plataforma para intercambio y mejora de rostros en imágenes y video.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si haces posproducción de material grabado y quieres también mejorar caras o sincronizar labios.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4372,8 +4361,8 @@
      "posicion": 1,
      "puntuacion": 69.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4381,8 +4370,8 @@
      "posicion": 2,
      "puntuacion": 54.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4406,8 +4395,8 @@
      "posicion": 1,
      "puntuacion": 69.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4415,8 +4404,8 @@
      "posicion": 2,
      "puntuacion": 62.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: cLI con cientos de patrones de prompts para resumir, extraer y transformar texto desde la terminal.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres aplicar patrones de prompts a textos desde la terminal.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4440,8 +4429,8 @@
      "posicion": 1,
      "puntuacion": 74.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: la forma rápida y pythónica de crear servidores y clientes MCP, con auth, despliegue y pruebas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4449,8 +4438,8 @@
      "posicion": 2,
      "puntuacion": 61.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sDK oficial de Python para crear servidores y clientes del Model Context Protocol.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4474,8 +4463,8 @@
      "posicion": 1,
      "puntuacion": 59.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help Scout y Zendesk, en PHP y desplegable incluso en hosting compartido.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4483,8 +4472,8 @@
      "posicion": 2,
      "puntuacion": 57.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y redes sociales en una sola interfaz web.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4508,8 +4497,8 @@
      "posicion": 1,
      "puntuacion": 65.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps móviles, WebSub, extracción por XPath y extensiones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un lector RSS para varios usuarios, con extensiones y compatibilidad con apps móviles.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4517,8 +4506,8 @@
      "posicion": 2,
      "puntuacion": 57.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres un lector minimalista sobre PostgreSQL con pocas funciones que mantener.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4542,8 +4531,8 @@
      "posicion": 1,
      "puntuacion": 63.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4551,8 +4540,8 @@
      "posicion": 2,
      "puntuacion": 61.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4576,8 +4565,8 @@
      "posicion": 1,
      "puntuacion": 68.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres explorar capas de datos públicos geolocalizados sobre un globo 3D en el navegador.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4585,8 +4574,8 @@
      "posicion": 2,
      "puntuacion": 52.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres seguir noticias y eventos mundiales, como vuelos o sismos, en un panel con mapa integrado.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4610,8 +4599,8 @@
      "posicion": 1,
      "puntuacion": 79.0,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC, secretos y licencias en imágenes, repositorios, Kubernetes y nube.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una sola herramienta que revise imágenes, repositorios, IaC, secretos y licencias.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4619,8 +4608,8 @@
      "posicion": 2,
      "puntuacion": 67.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja paquetes con CVE y prioriza remediación.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya generas SBOM con Syft y quieres un escáner centrado solo en vulnerabilidades de paquetes.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4644,8 +4633,8 @@
      "posicion": 1,
      "puntuacion": 62.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tienes GPU y auditas la robustez de hashes propios o autorizados con muchos tipos de hash y modos de ataque.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4653,8 +4642,8 @@
      "posicion": 2,
      "puntuacion": 54.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si trabajas sin GPU o necesitas sus utilidades *2john para extraer hashes de archivos ZIP, PDF o capturas WPA en una auditoría autorizada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4678,8 +4667,8 @@
      "posicion": 1,
      "puntuacion": 69.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: proxy de terminal que compacta salidas de comandos para reducir el contexto que consumen los agentes de código.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4687,8 +4676,8 @@
      "posicion": 2,
      "puntuacion": 60.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: utilidad para compactar contexto y aprovechar mejor la ventana del modelo, condensando texto largo sin perder lo esencial.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4712,8 +4701,8 @@
      "posicion": 1,
      "puntuacion": 66.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: implementación abierta y autoalojada del servidor de control de Tailscale para crear tu propia red privada WireGuard con los clientes oficiales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya usas los clientes de Tailscale y quieres alojar tú el servidor de control.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4721,8 +4710,8 @@
      "posicion": 2,
      "puntuacion": 63.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso granular, autoalojable o en la nube.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4746,8 +4735,8 @@
      "posicion": 1,
      "puntuacion": 63.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: editor visual de flujos por eventos para IoT, APIs y automatizaciones ligeras en Node.js.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4755,8 +4744,8 @@
      "posicion": 2,
      "puntuacion": 60.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sistema de agentes self-hosted para automatizar tareas online y reaccionar a eventos, a menudo descrito como un \"IFTTT/Zapier que controlas tú\".",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4780,8 +4769,8 @@
      "posicion": 1,
      "puntuacion": 80.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: gestión autoalojada de fotos y vídeos de alto rendimiento, alternativa a Google Photos, con copia automática desde el móvil y búsqueda con IA local.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres sustituir Google Photos con copia automática de fotos y vídeos desde el móvil.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4789,8 +4778,8 @@
      "posicion": 2,
      "puntuacion": 66.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: app de fotos con IA y privacidad primero para explorar, organizar y compartir fotos y vídeos, autoalojada o en la nube.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya tienes un archivo de fotos y quieres organizarlo y etiquetarlo desde el navegador.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4814,8 +4803,8 @@
      "posicion": 1,
      "puntuacion": 55.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: skills de Claude para investigar ideas, preparar guiones y revisar contenido y publicaciones de una cuenta de Instagram.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4823,8 +4812,8 @@
      "posicion": 2,
      "puntuacion": 47.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: skills de Claude para preparar publicaciones, comentarios y planificación de contenidos de una cuenta de LinkedIn.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si preparas publicaciones y comentarios para LinkedIn y los publicas a mano.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4848,8 +4837,8 @@
      "posicion": 1,
      "puntuacion": 73.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: suite profesional y unificada para Stable Diffusion que combina una UI web pulida con canvas por capas, inpainting, gestión de modelos y workflows encadenables.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4857,8 +4846,8 @@
      "posicion": 2,
      "puntuacion": 54.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y outpainting.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4882,8 +4871,8 @@
      "posicion": 1,
      "puntuacion": 75.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: notebook reactivo de Python que se guarda como script, se versiona en Git y se publica como app.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres notebooks guardados como archivos .py, fáciles de versionar en Git, reactivos y publicables como app.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4891,8 +4880,8 @@
      "posicion": 2,
      "puntuacion": 65.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: entorno web de Project Jupyter con notebooks, terminal, editor de texto y explorador de archivos, ampliable mediante extensiones.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas el formato .ipynb estándar, sus extensiones o compatibilidad con cursos y servidores que usan Jupyter.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4916,8 +4905,8 @@
      "posicion": 1,
      "puntuacion": 77.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: herramienta de pruebas de carga y rendimiento donde los escenarios de usuario se escriben en Python normal, con interfaz web en tiempo real.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo programa en Python y quiere escribir los escenarios de usuario como código Python, con una interfaz web para seguir la prueba.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4925,8 +4914,8 @@
      "posicion": 2,
      "puntuacion": 70.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramienta de pruebas de carga para medir cómo responden aplicaciones y servicios bajo distintos niveles de tráfico.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres escribir los escenarios en JavaScript, fijar umbrales para CI o enviar resultados a Grafana.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4950,8 +4939,8 @@
      "posicion": 1,
      "puntuacion": 67.5,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructura propia.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4959,8 +4948,8 @@
      "posicion": 2,
      "puntuacion": 54.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con TOTP, SSH agent y navegador.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -4984,8 +4973,8 @@
      "posicion": 1,
      "puntuacion": 72.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Chromium, WebKit ni Gecko; aún en pre-alfa.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -4993,8 +4982,8 @@
      "posicion": 2,
      "puntuacion": 58.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; prototipo de la Linux Foundation Europe.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5018,8 +5007,8 @@
      "posicion": 1,
      "puntuacion": 70.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5027,8 +5016,8 @@
      "posicion": 2,
      "puntuacion": 67.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5052,8 +5041,8 @@
      "posicion": 1,
      "puntuacion": 70.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5061,8 +5050,8 @@
      "posicion": 2,
      "puntuacion": 52.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5086,8 +5075,8 @@
      "posicion": 1,
      "puntuacion": 58.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: efectos de texto, fondos gráficos y componentes interactivos para añadir animaciones puntuales a una interfaz React.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5095,8 +5084,8 @@
      "posicion": 2,
      "puntuacion": 53.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: componentes React para componer secciones de página con shadcn y Tailwind, como una cuadrícula Bento o un bloque de video.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5120,8 +5109,8 @@
      "posicion": 1,
      "puntuacion": 66.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5129,8 +5118,8 @@
      "posicion": 2,
      "puntuacion": 63.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5154,8 +5143,8 @@
      "posicion": 1,
      "puntuacion": 71.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: motor de animación de Python para producir videos explicativos de matemáticas mediante escenas programadas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5163,8 +5152,8 @@
      "posicion": 2,
      "puntuacion": 54.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: motor de animación en Python para videos matemáticos explicativos, creado por 3Blue1Brown, con render en OpenGL.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl).",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5188,8 +5177,8 @@
      "posicion": 1,
      "puntuacion": 59.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor MCP oficial de Neo4j para que un asistente lea el esquema de un grafo y ejecute consultas Cypher de lectura o escritura.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres el servidor oficial de Neo4j para leer el esquema del grafo y ejecutar consultas Cypher.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5197,8 +5186,8 @@
      "posicion": 2,
      "puntuacion": 51.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: servidores experimentales de Neo4j Labs para consultar grafos, memoria y recursos Aura desde clientes MCP.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5222,8 +5211,8 @@
      "posicion": 1,
      "puntuacion": 63.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework fullstack para construir MCP Apps y MCP Servers en TypeScript o Python, con utilidades para pasar de un prototipo local a una app desplegable.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5231,8 +5220,8 @@
      "posicion": 2,
      "puntuacion": 59.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sDK oficial de TypeScript para crear servidores y clientes del Model Context Protocol.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5256,8 +5245,8 @@
      "posicion": 1,
      "puntuacion": 73.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5265,8 +5254,8 @@
      "posicion": 2,
      "puntuacion": 46.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5290,8 +5279,8 @@
      "posicion": 1,
      "puntuacion": 67.3,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: servidor y panel para organizar equipos de agentes con objetivos, tareas, presupuestos e historial de trabajo.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5299,8 +5288,8 @@
      "posicion": 2,
      "puntuacion": 56.4,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: workspace para asignar y revisar trabajo de agentes de código mediante sus CLI y cuentas propias.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5324,8 +5313,8 @@
      "posicion": 1,
      "puntuacion": 65.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5333,8 +5322,8 @@
      "posicion": 2,
      "puntuacion": 64.5,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face).",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5358,8 +5347,8 @@
      "posicion": 1,
      "puntuacion": 60.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5367,8 +5356,8 @@
      "posicion": 2,
      "puntuacion": 58.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5392,8 +5381,8 @@
      "posicion": 1,
      "puntuacion": 77.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5401,8 +5390,8 @@
      "posicion": 2,
      "puntuacion": 55.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5426,8 +5415,8 @@
      "posicion": 1,
      "puntuacion": 67.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: clon open-source y privado de Google NotebookLM para procesar notas y fuentes locales (PDFs, webs, texto) y generar resúmenes, chats y audios sin salir de tu equipo.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres un cuaderno de fuentes privado al estilo NotebookLM para resumir, conversar y generar audio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5435,8 +5424,8 @@
      "posicion": 2,
      "puntuacion": 65.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: alternativa abierta y privada a NotebookLM que investiga, transforma y edita tus documentos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5460,8 +5449,8 @@
      "posicion": 1,
      "puntuacion": 72.4,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: interfaz para controlar desde web, móvil o escritorio los agentes de código que ya corren en tu máquina.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5469,8 +5458,8 @@
      "posicion": 2,
      "puntuacion": 44.2,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: interfaz autoalojada para gestionar sesiones de OpenCode, repositorios, terminal y tareas desde web o móvil.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5494,8 +5483,8 @@
      "posicion": 1,
      "puntuacion": 67.7,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: framework flexible y eficiente de post-entrenamiento por refuerzo para LLM (HybridFlow): PPO, GRPO y otros algoritmos con FSDP/Megatron y vLLM/SGLang.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5503,8 +5492,8 @@
      "posicion": 2,
      "puntuacion": 58.1,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entrenamiento asíncrono.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5528,8 +5517,8 @@
      "posicion": 1,
      "puntuacion": 66.2,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de referencia para pruebas autorizadas.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas diccionarios de rutas, usuarios o contraseñas para alimentar herramientas como ffuf o dirsearch en pruebas autorizadas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5537,8 +5526,8 @@
      "posicion": 2,
      "puntuacion": 62.8,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida por la comunidad de pentest.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres entender, por tipo de vulnerabilidad web (XSS, SQLi, SSRF), cómo se prueba y qué la mitiga; es documentación de consulta, no un diccionario.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5562,8 +5551,8 @@
      "posicion": 1,
      "puntuacion": 75.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5571,8 +5560,8 @@
      "posicion": 2,
      "puntuacion": 54.7,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5596,8 +5585,8 @@
      "posicion": 1,
      "puntuacion": 68.8,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: herramientas e instrucciones para que un agente cree presentaciones PowerPoint editables a partir de documentos.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5605,8 +5594,8 @@
      "posicion": 2,
      "puntuacion": 60.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: generador de presentaciones con IA, open source y con API, alternativa a Gamma o Beautiful.ai.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5630,8 +5619,8 @@
      "posicion": 1,
      "puntuacion": 63.1,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind, React o Vue.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5639,8 +5628,8 @@
      "posicion": 2,
      "puntuacion": 49.0,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: sDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y capturas por código.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5664,8 +5653,8 @@
      "posicion": 1,
      "puntuacion": 78.6,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de memoria en GPU.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si necesitas un servidor general de inferencia de LLM en GPU.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5673,8 +5662,8 @@
      "posicion": 2,
      "puntuacion": 67.6,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: framework de servicio de alto rendimiento para LLM y modelos multimodales.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5698,8 +5687,8 @@
      "posicion": 1,
      "puntuacion": 72.1,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos locales y acceso documentado de ChatGPT.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres evaluar un agente de pruebas de seguridad de código abierto (Apache-2.0), con modelos por API o locales, solo sobre aplicaciones propias o autorizadas.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5707,8 +5696,8 @@
      "posicion": 2,
      "puntuacion": 62.9,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: agente para analizar código y comprobar vulnerabilidades de aplicaciones web y APIs dentro de un alcance autorizado.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si quieres que el agente lea el código fuente y demuestre cada hallazgo con un exploit (AGPL-3.0), solo en entornos propios o autorizados y nunca en producción, como exige su README.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
@@ -5732,8 +5721,8 @@
      "posicion": 1,
      "puntuacion": 73.9,
      "papel": "recomendado",
-     "cuando": "Si buscas esto: biblioteca para obtener, cachear, sincronizar y actualizar datos del servidor en React, Vue, Solid, Svelte, Angular y otros frameworks.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si tu app lee y modifica datos del servidor con caché, reintentos, paginación y mutaciones, en React u otros frameworks.",
+     "cuando_origen": "curado",
      "caso_unico": false
     },
     {
@@ -5741,8 +5730,8 @@
      "posicion": 2,
      "puntuacion": 59.3,
      "papel": "alternativa",
-     "cuando": "Si buscas esto: librería de data fetching para React (stale-while-revalidate) que sirve datos cacheados al instante y los revalida en segundo plano.",
-     "cuando_origen": "plantilla",
+     "cuando": "Si solo necesitas lecturas en caché que se revalidan solas en una app React o Next.js, con una API mínima.",
+     "cuando_origen": "curado",
      "caso_unico": false
     }
    ],

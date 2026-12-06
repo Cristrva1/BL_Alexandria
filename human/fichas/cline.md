@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Es muy activo (~72k estrellas, v4.1.26).
+Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Agentes de código en el editor**: Cline ocupa la posición 1 de 2 (reco
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Cline** (esta ficha) ⭐ recomendado | 66 | Si buscas esto: agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo. |
-| 2 | [Kilo Code](kilocode.md) | 60 | Si buscas esto: agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP. |
+| 1 | **Cline** (esta ficha) ⭐ recomendado | 66 | Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI. |
+| 2 | [Kilo Code](kilocode.md) | 60 | Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor. |
 
 ## Acceso, coste y equipo
 
@@ -128,7 +128,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
 | [Aider](aider.md) | 50.1k | Programación en pareja con IA en la terminal que edita tu repo y hace commits de Git automáticos. |
-| [Kilo Code](kilocode.md) | 28k | Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP. |
+| [Kilo Code](kilocode.md) | 28k | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP. |
 
 ## Enlaces
 

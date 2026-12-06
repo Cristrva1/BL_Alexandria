@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Es un repo histórico y estable (~3k estrellas, sin cambios desde noviembre de 2024).
+webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Su README pide usar la copia del coautor, stegu/webgl-noise, que recibió correcciones hasta abril de 2025; este repo tiene su último commit en noviembre de 2024.
 
 ## ¿Qué hace?
 

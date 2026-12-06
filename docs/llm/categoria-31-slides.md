@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Slidev (`slidev`)
 
 - **Repo:** https://github.com/slidevjs/slidev · MIT · nivel 1 · 73/100 · recomendado en «Presentaciones desde Markdown»
-- **Qué es:** Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT. Es madura (~49k estrellas, v53.1.0).
+- **Qué es:** Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una charla técnica; Explicar un ejemplo de código.
 - **Requisitos:** nivel 1: preparación sencilla; Node; editor de texto; navegador; contenido propio; hardware prerequisites; API de IA: no; Node; editor de texto; navegador; contenido propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm init slidev` — fuente: https://github.com/slidevjs/slidev/blob/main/README.md
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ppt-master (`ppt-master`)
 
 - **Repo:** https://github.com/hugohe3/ppt-master · MIT · nivel 1 · 69/100 · recomendado en «Generación de presentaciones con IA»
-- **Qué es:** PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025, tiene ~77k estrellas (v6.9.0); el README incluye patrocinios de…
+- **Qué es:** PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025; el README incluye patrocinios de servicios de reventa de APIs.
 - **Cuándo elegirlo:** Casos: Preparar una presentación de un informe; Adaptar una plantilla corporativa.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Python 3.10–3.14; agente con archivos; dependencias; documento y plantilla autorizados; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; agente con archivos; dependencias; documento y plantilla autorizados.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/hugohe3/ppt-master.git` — fuente: https://github.com/hugohe3/ppt-master/blob/main/README.md
@@ -55,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Presenton (`presenton`)
 
 - **Repo:** https://github.com/presenton/presenton · Apache-2.0 · nivel 1 · 60/100 · alternativa en «Generación de presentaciones con IA»
-- **Qué es:** Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Tiene ~12k estrellas; app web autoalojada con Docker y app de escritorio en beta.
+- **Qué es:** Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Se usa como app web autoalojada con Docker o como app de escritorio para Windows, macOS y Linux; en octubre de 2026…
 - **Cuándo elegirlo:** Casos: Preparar una presentación desde un documento; Comparar una plantilla con generación libre.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios; hardware prerequisites; API de IA: opcional; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/presenton/presenton/blob/main/README.md
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### reveal.js (`reveal.js`)
 
 - **Repo:** https://github.com/hakimel/reveal.js · MIT · nivel 2 · 59/100 · alternativa en «Presentaciones desde Markdown»
-- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Es veterano y estable (creado en 2011, ~73k estrellas, v6.0.2).
+- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Existe desde 2011.
 - **Cuándo elegirlo:** Casos: Preparar una presentación web; Mostrar un ejemplo interactivo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node según ruta; HTML; contenido propio; navegador; hardware prerequisites; API de IA: no; Node según ruta; HTML; contenido propio; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install reveal.js` — fuente: https://revealjs.com/installation
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Marp (`marp`)
 
 - **Repo:** https://github.com/marp-team/marp · MIT · nivel 1 · 47/100 · alternativa en «Presentaciones desde Markdown»
-- **Qué es:** Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Es maduro (~13k estrellas); este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
+- **Qué es:** Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
 - **Cuándo elegirlo:** Casos: Preparar slides sencillas; Versionar una presentación en Git.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Marp CLI o extensión de VS Code; Markdown; contenido propio; hardware prerequisites; API de IA: no; Marp CLI o extensión de VS Code; Markdown; contenido propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev @marp-team/marp-cli` — fuente: https://github.com/marp-team/marp/blob/main/website/docs/introduction/install.md

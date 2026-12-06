@@ -46,8 +46,8 @@ Grupo **Cracking de contraseñas**: John the Ripper (jumbo) ocupa la posición 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [hashcat](hashcat.md) ⭐ recomendado | 62 | Si buscas esto: utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque. |
-| 2 | **John the Ripper (jumbo)** (esta ficha) | 54 | Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. |
+| 1 | [hashcat](hashcat.md) ⭐ recomendado | 62 | Si tienes GPU y auditas la robustez de hashes propios o autorizados con muchos tipos de hash y modos de ataque. |
+| 2 | **John the Ripper (jumbo)** (esta ficha) | 54 | Si trabajas sin GPU o necesitas sus utilidades *2john para extraer hashes de archivos ZIP, PDF o capturas WPA en una auditoría autorizada. |
 
 ## Acceso, coste y equipo
 
@@ -117,7 +117,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [hashcat](hashcat.md) | 27.4k | Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque. |
+| [hashcat](hashcat.md) | 27.4k | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. |
 
 ## Enlaces
 

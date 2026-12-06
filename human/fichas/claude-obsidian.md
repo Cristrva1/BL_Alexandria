@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y popular (~17k estrellas, v3.0.1) y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
+Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Obsidian como segundo cerebro para agentes**: claude-obsidian ocupa la p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [obsidian-second-brain](obsidian-second-brain.md) ⭐ recomendado | 62 | Si buscas esto: sistema de memoria y notas en Markdown para compartir contexto de trabajo entre agentes y una bóveda de Obsidian. |
-| 2 | **claude-obsidian** (esta ficha) | 60 | Si buscas esto: instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro de una bóveda de notas de Obsidian. |
+| 1 | [obsidian-second-brain](obsidian-second-brain.md) ⭐ recomendado | 62 | Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda. |
+| 2 | **claude-obsidian** (esta ficha) | 60 | Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada. |
 
 ## Acceso, coste y equipo
 

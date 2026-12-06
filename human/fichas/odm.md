@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0. Es maduro (~6.6k estrellas, v3.6.2).
+ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Fotogrametría con drones**: ODM ocupa la posición 2 de 2 (alternativa)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [WebODM](webodm.md) ⭐ recomendado | 60 | Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. |
-| 2 | **ODM** (esta ficha) | 58 | Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. |
+| 1 | [WebODM](webodm.md) ⭐ recomendado | 60 | Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal. |
+| 2 | **ODM** (esta ficha) | 58 | Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores. |
 
 ## Acceso, coste y equipo
 

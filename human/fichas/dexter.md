@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia. Es popular (~28k estrellas, v1.1.0).
+Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 
 ## ¿Qué hace?
 

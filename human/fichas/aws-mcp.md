@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Muy activo; desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.
+Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.
 
 ## ¿Qué hace?
 

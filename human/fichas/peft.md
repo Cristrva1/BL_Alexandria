@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0. Es madura (~22k estrellas, v0.21.3).
+PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

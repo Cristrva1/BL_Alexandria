@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 3 de 3)
 
-Categoría 16 completa (146 repos, 14 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -17,28 +17,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 Índice y tabla de decisión completa: `categoria-16.md`.
 
 ## Fichas
-
-### OWASP Threat Dragon (`threat-dragon`)
-
-- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Modelado de amenazas»
-- **Qué es:** Proyecto OWASP de código abierto para modelado de amenazas con diagramas.
-- **Cuándo elegirlo:** Casos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura.
-- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker pull threatdragon/owasp-threat-dragon:stable` — fuente: https://github.com/OWASP/threat-dragon/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga el instalador de escritorio desde las releases oficiales o la imagen Docker del README y crea un modelo de ejemplo. Éxito: Obtienes un diagrama con amenazas asociadas y un informe exportable.
-- **Combina con:** `asvs` [16/referencias], `cheatsheetseries` [16/referencias], `owasp-top10` [16/referencias]
-- **Alternativas:** `pytm`
-
-### bla (`bla`)
-
-- **Repo:** https://github.com/qybaihe/bla · MIT · nivel 2 · 69/100
-- **Qué es:** BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Estudiar protección de artefactos propios; Evaluar compatibilidad de un endurecimiento con tus pruebas.
-- **Requisitos:** nivel 2: preparación media; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx bla-agents setup` — fuente: https://github.com/qybaihe/bla/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Inspecciona una protección en una copia pequeña y compara comportamiento y diferencias antes de adoptarla Éxito: Puedes identificar qué transforma y qué pruebas conservarían la función original
-- **Combina con:** `rea` [16/agentes], `claude-code` [20/terminal], `frida` [16/reversing]
-- **Riesgos y avisos:** Sin alternativas declaradas. Mide si la ofuscación compensa su coste de mantenimiento. Sus tablas de eficacia son pruebas del autor y no demuestran que el software sea imposible de analizar ni que una transformación preserve todo caso.
 
 ### CodeQL (`codeql`)
 
@@ -64,7 +42,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
   curl -LO https://dependencytrack.org/docker-compose.yml
   docker compose up -d
   ```
-- **Primera prueba propuesta (no ejecutada):** Despliega el stack de prueba con el docker-compose.yml de la documentación oficial y sube un SBOM CycloneDX de un proyecto propio. Éxito: Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web.
+- **Primera prueba propuesta (no ejecutada):** Sigue el tutorial Quickstart de la documentación de la versión 5 para levantar una instancia local con Docker Compose y sube un SBOM CycloneDX de un proyecto propio. Éxito: Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web.
 - **Combina con:** `cdxgen`, `syft` [16/nube-contenedores], `defectdojo`, `dependency-check`
 
 ### cdxgen (`cdxgen`)
@@ -145,7 +123,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Lynis (`lynis`)
 
 - **Repo:** https://github.com/CISOfy/lynis · GPL-3.0 · nivel 1 · 56/100
-- **Qué es:** Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago. Muy madura; ritmo de cambios moderado (último push en septiembre de 2026).
+- **Qué es:** Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago.
 - **Cuándo elegirlo:** Casos: revisar el endurecimiento de un servidor Linux recién instalado; preparar una auditoría de cumplimiento (ISO 27001, PCI DSS, HIPAA).
 - **Requisitos:** nivel 1: preparación sencilla; Shell; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/CISOfy/lynis/blob/master/README.md
@@ -239,7 +217,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### awesome-reverse-engineering (`awesome-reverse-engineering`)
 
 - **Repo:** https://github.com/morluto/awesome-reverse-engineering · CC0-1.0 · nivel 1 · 57/100
-- **Qué es:** Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0.
+- **Qué es:** Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Creada en octubre de 2026, presenta REA al inicio de la lista.
 - **Cuándo elegirlo:** Casos: Buscar un analizador de ELF; Encontrar material introductorio de ensamblador.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; plataforma y formato de interés; hardware prerequisites; API de IA: no; Navegador; plataforma y formato de interés.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/morluto/awesome-reverse-engineering/blob/main/README.md
@@ -320,17 +298,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `crapi` [16/pruebas]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
-### awesome-ai-reverse-engineering (`awesome-ai-reverse-engineering`)
-
-- **Repo:** https://github.com/zhuyansen/awesome-ai-reverse-engineering · CC0-1.0 · nivel 1 · 44/100
-- **Qué es:** Lista de herramientas de ingeniería inversa con IA para Claude Code, Codex y otros agentes, de @zhuyansen. GitHub muestra licencia NOASSERTION. Es pequeña (~100 estrellas) y se genera a partir de agentskillshub.top, que la actualiza cada 8…
-- **Cuándo elegirlo:** Casos: Encontrar una integración MCP para análisis; Comparar herramientas con backends locales.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; formato y cliente objetivo; hardware prerequisites; API de IA: no; Navegador; formato y cliente objetivo.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio Éxito: Puedes distinguir la evaluación del recopilador de la evidencia del autor
-- **Combina con:** `ghidramcp` [5/servidores], `rea` [16/agentes], `jadx` [16/reversing]
-- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Calidad editorial baja: lista autogenerada que redirige tráfico a un sitio externo. Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría.
-
 ### OWASP AI Testing Guide (`owasp-ai-testing-guide`)
 
 - **Repo:** https://github.com/OWASP/www-project-ai-testing-guide · CC-BY-SA-4.0 · nivel 1 · 39/100
@@ -345,7 +312,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### SkillSpector (`skillspector`)
 
 - **Repo:** https://github.com/NVIDIA/SkillSpector · Apache-2.0 · nivel 1 · 74/100
-- **Qué es:** Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Es activo (~26k estrellas, v2.13.4) y forma parte de la canalización NVIDIA Verified Skills.
+- **Qué es:** Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Según su README, forma parte de la canalización NVIDIA Verified Skills, que analiza, evalúa y firma skills antes de publicarlas.
 - **Cuándo elegirlo:** Casos: Examinar una skill antes de incorporarla al agente; Añadir un escaneo de skills a una revisión de cambios.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Git, uv y Make;  entorno Bash compatible para la ruta seleccionada; hardware prerequisites; API de IA: opcional; Python, Git, uv y Make; entorno Bash compatible para la ruta seleccionada.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA/SkillSpector/blob/main/README.md
@@ -369,7 +336,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Cybersecurity Skills (comunidad) (`cybersecurity-skills`)
 
 - **Repo:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre. Tiene ~36k estrellas (v1.3.0) y su último cambio es de agosto de 2026.
+- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
 - **Cuándo elegirlo:** Casos: Organizar una revisión de configuración; Preparar un ejercicio de respuesta defensiva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramientas de la skill elegida; entorno propio de práctica; hardware prerequisites; API de IA: no; Agente compatible; herramientas de la skill elegida; entorno propio de práctica.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md
@@ -385,7 +352,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### security-audit-skill (`security-audit-skill`)
 
 - **Repo:** https://github.com/cloudflare/security-audit-skill · MIT · nivel 2 · 59/100
-- **Qué es:** Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Es muy popular (~73k estrellas, sin releases) y fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
+- **Qué es:** Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
 - **Cuándo elegirlo:** Casos: Organizar una revisión de código autorizada; Evaluar la calidad de hallazgos generados por un agente.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con herramientas y subagentes paralelos; proyecto propio de prueba; hardware prerequisites; API de IA: no; Agente con herramientas y subagentes paralelos; proyecto propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/cloudflare/security-audit-skill/blob/main/README.md

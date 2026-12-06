@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/microsoft/age
 
 ## ¿Qué es?
 
-Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Es muy activo: el SDK de Python va por la 1.26.0, y hay implementaciones en .NET y un SDK de Go en otro repositorio.
+Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Tiene SDK de Python, implementaciones en.NET y un SDK de Go en otro repositorio.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.
+Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.
 
 ## ¿Qué hace?
 

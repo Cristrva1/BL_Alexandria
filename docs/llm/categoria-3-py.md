@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crewAI (`crewai`)
 
 - **Repo:** https://github.com/crewAIInc/crewAI · MIT · nivel 2 · 72/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial. Muy activo (1.15.41).
+- **Qué es:** Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial.
 - **Cuándo elegirlo:** Casos: Preparar investigación de mercado; Separar investigación y redacción de producto.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio; hardware prerequisites; API de IA: depends; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install crewai` — fuente: https://github.com/crewAIInc/crewAI/blob/main/README.md
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LangGraph (`langgraph`)
 
 - **Repo:** https://github.com/langchain-ai/langgraph · MIT · nivel 2 · 72/100 · recomendado en «Frameworks de agentes en Python»
-- **Qué es:** Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Es maduro y muy activo (1.2.22), y lo usan en producción empresas como Klarna, Replit o Elastic…
+- **Qué es:** Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Según el README, lo usan en producción empresas como Klarna, Replit o Elastic.
 - **Cuándo elegirlo:** Casos: Pausar una devolución hasta su revisión; Retomar una investigación interrumpida.
 - **Requisitos:** nivel 2: preparación media; Python y entorno virtual; modelo solo para nodos LLM; hardware prerequisites; API de IA: opcional; Python y entorno virtual; modelo solo para nodos LLM.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U langgraph` — fuente: https://github.com/langchain-ai/langgraph/blob/main/README.md
@@ -83,7 +83,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AgentScope (`agentscope`)
 
 - **Repo:** https://github.com/agentscope-ai/agentscope · Apache-2.0 · nivel 2 · 71/100
-- **Qué es:** Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior y tiene desarrollo muy activo.
+- **Qué es:** Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior.
 - **Cuándo elegirlo:** Casos: construir un agente con herramientas MCP y memoria que puedas inspeccionar paso a paso; orquestar un equipo de agentes con un líder que delega tareas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install agentscope` — fuente: https://github.com/agentscope-ai/agentscope/blob/main/README.md
@@ -118,7 +118,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenAI Agents SDK (`openai-agents-python`)
 
 - **Repo:** https://github.com/openai/openai-agents-python · MIT · nivel 2 · 67/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Muy activo (v0.24.0), con versión JS/TS.
+- **Qué es:** SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Tiene versión JS/TS.
 - **Cuándo elegirlo:** Casos: Enrutar consultas por departamento; Validar una respuesta antes de aceptarla.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; modelo y credenciales; hardware prerequisites; API de IA: depends; Python y uv; modelo y credenciales.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/openai/openai-agents-python/blob/main/README.md
@@ -135,7 +135,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agent Development Kit (ADK) (`adk-python`)
 
 - **Repo:** https://github.com/google/adk-python · Apache-2.0 · nivel 2 · 66/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Muy activo (v2.14.1), con versiones en Java, Kotlin, Go y TypeScript.
+- **Qué es:** Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Tiene versiones en Java, Kotlin, Go y TypeScript.
 - **Cuándo elegirlo:** Casos: Consultar información de negocio; Evaluar la selección de herramientas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.11+; entorno virtual; modelo configurado; hardware prerequisites; API de IA: depends; Python 3.11+; entorno virtual; modelo configurado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install google-adk` — fuente: https://github.com/google/adk-python/blob/main/README.md
@@ -147,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Haystack (`haystack`)
 
 - **Repo:** https://github.com/deepset-ai/haystack · Apache-2.0 · nivel 2 · 66/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
-- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Maduro y activo (v3.5.0); deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
+- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
 - **Cuándo elegirlo:** Casos: Responder sobre manuales propios; Comparar recuperación de dos consultas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; documentos; componentes de recuperación y generación; hardware prerequisites; API de IA: depends; Python; documentos; componentes de recuperación y generación.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install haystack-ai` — fuente: https://github.com/deepset-ai/haystack/blob/main/README.md
@@ -159,7 +159,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Pydantic AI (`pydantic-ai`)
 
 - **Repo:** https://github.com/pydantic/pydantic-ai · MIT · nivel 2 · 66/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Muy activo (v2.68.0). Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).
+- **Qué es:** SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).
 - **Cuándo elegirlo:** Casos: Extraer campos de mensajes; Validar datos generados antes de guardarlos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; esquema de salida; modelo; hardware prerequisites; API de IA: depends; Python y uv; esquema de salida; modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add pydantic-ai` — fuente: https://github.com/pydantic/pydantic-ai/blob/main/README.md
@@ -193,7 +193,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LlamaIndex (`llama-index`)
 
 - **Repo:** https://github.com/run-llama/llama_index · MIT · nivel 2 · 63/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
-- **Qué es:** Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. Activo (v0.14.26), pero el README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma…
+- **Qué es:** Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a…
 - **Cuándo elegirlo:** Casos: Consultar políticas internas; Encontrar cláusulas en contratos ficticios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dos documentos; modelo generativo y embeddings; hardware prerequisites; API de IA: depends; Python; dos documentos; modelo generativo y embeddings.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/run-llama/llama_index/blob/main/README.md
@@ -213,7 +213,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agno (`agno`)
 
 - **Repo:** https://github.com/agno-agi/agno · Apache-2.0 · nivel 1 · 61/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Plataforma de agentes «autogestionada» (Apache 2.0) de Agno. Muy activa (v3.2.0).
+- **Qué es:** Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.
 - **Cuándo elegirlo:** Casos: Servir un agente mediante una API; Investigar fallos mediante trazas.
 - **Requisitos:** nivel 1: preparación sencilla; Python; plantilla; PostgreSQL; proveedor de modelos; hardware prerequisites; API de IA: depends; Python; plantilla; PostgreSQL; proveedor de modelos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.agno.com/agent-platform/overview
@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MetaGPT (`metagpt`)
 
 - **Repo:** https://github.com/FoundationAgents/MetaGPT · MIT · nivel 2 · 61/100
-- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de…
+- **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última…
 - **Cuándo elegirlo:** Casos: Bocetar requisitos de una app; Simular roles de un equipo de software.
 - **Requisitos:** nivel 2: preparación media; Python según guía estable; proveedor o Ollama; directorio de salida de prueba; hardware prerequisites; API de IA: depends; Python según guía estable; proveedor o Ollama; directorio de salida de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/FoundationAgents/MetaGPT/blob/main/README.md
@@ -238,7 +238,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pide el diseño de una lista de tareas mínima y revisa requisitos y estructura antes del código Éxito: Obtienes artefactos separados que puedes revisar y corregir
 - **Combina con:** `ollama` [8/motores], `e2b` [22/infra], `claude-code` [20/terminal]
 - **Alternativas:** `crewai`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): crewai. Mantenimiento bajo: sin releases desde 2024. Los artefactos generados no acreditan una aplicación lista ni sustituyen pruebas y revisión.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): crewai. Mantenimiento bajo: sin versiones desde marzo de 2025. Los artefactos generados no acreditan una aplicación lista ni sustituyen pruebas y revisión.
 
 ### OpenManus (`openmanus`)
 
@@ -265,7 +265,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-agent-sdk-python (`claude-agent-sdk-python`)
 
 - **Repo:** https://github.com/anthropics/claude-agent-sdk-python · MIT · nivel 2 · 57/100
-- **Qué es:** SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Es muy activo (v0.2.182), con publicaciones casi a diario, pero sigue en 0.x y su API puede cambiar.
+- **Qué es:** SDK oficial de Anthropic (MIT) para usar desde Python el bucle de agente de Claude Code. Publica versiones casi a diario, pero sigue en 0.x y su API puede cambiar.
 - **Cuándo elegirlo:** Casos: Integrar revisión de archivos en una aplicación; Conservar sesiones de un agente propio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; Python; credenciales API de Anthropic o proveedor admitido; directorio de prueba; hardware prerequisites; API de IA: sí; Python; credenciales API de Anthropic o proveedor admitido; directorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install claude-agent-sdk` — fuente: https://github.com/anthropics/claude-agent-sdk-python/blob/main/README.md
@@ -286,7 +286,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### smolagents (`smolagents`)
 
 - **Repo:** https://github.com/huggingface/smolagents · Apache-2.0 · nivel 2 · 55/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas. Activa (v1.26.0).
+- **Qué es:** Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.
 - **Cuándo elegirlo:** Casos: Calcular indicadores de un CSV; Transformar datos consultados en un resumen.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; modelo; ejecutor aislado; hardware prerequisites; API de IA: depends; Python; modelo; ejecutor aislado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "smolagents[toolkit]"` — fuente: https://github.com/huggingface/smolagents/blob/main/README.md

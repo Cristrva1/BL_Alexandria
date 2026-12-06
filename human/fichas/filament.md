@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0. Es maduro (~21k estrellas, v1.80.1).
+Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

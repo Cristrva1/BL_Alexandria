@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause. Es muy popular (~103k estrellas, v0.5.1) y muestra patrocinadores de proxies residenciales y resolución de CAPTCHA.
+Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause. Su README muestra patrocinadores de proxies residenciales y resolución de CAPTCHA.
 
 ## ¿Qué hace?
 

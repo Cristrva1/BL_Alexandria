@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT. Es madura (~50k estrellas, v0.9.8).
+Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros. Es uno de los proyectos más populares del ecosistema y está en desarrollo activo (langchain-core 1.8.1).
+Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros.
 
 ## ¿Qué hace?
 
@@ -53,9 +53,9 @@ Grupo **Frameworks de RAG y orquestación de LLM**: langchain ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **langchain** (esta ficha) ⭐ recomendado | 80 | Si buscas esto: framework base para construir aplicaciones con LLMs (cadenas, agentes, RAG, herramientas). |
-| 2 | [Haystack](haystack.md) | 66 | Si buscas esto: framework de deepset para pipelines de RAG y agentes listos para producción. |
-| 3 | [LlamaIndex](llama-index.md) | 63 | Si buscas esto: framework para conectar LLM con tus datos: ingesta, indexación, RAG y agentes sobre documentos. |
+| 1 | **langchain** (esta ficha) ⭐ recomendado | 80 | Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos. |
+| 2 | [Haystack](haystack.md) | 66 | Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso. |
+| 3 | [LlamaIndex](llama-index.md) | 63 | Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos. |
 
 ## Acceso, coste y equipo
 

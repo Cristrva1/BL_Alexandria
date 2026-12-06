@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT. Es madura y estable (~5.6k estrellas).
+regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.
 
 ## ¿Qué hace?
 

@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Reciente y muy activo (CLI 0.2.17), con app de escritorio y CLI.
+Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Tiene app de escritorio y CLI.
 
 ## ¿Qué hace?
 
-Ejecuta modelos abiertos en Apple Silicon, NVIDIA, AMD, Intel o solo CPU, y según su README es en promedio más de 2 veces más rápido que Ollama en Mac y NVIDIA [DATO NO VERIFICADO: benchmark del propio proyecto]. Incluye decodificación especulativa con un modelo borrador por modelo, caché KV cuantizada, cachés de prefijo compartidas entre sesiones concurrentes y conexión en un clic con agentes como Pi, OpenCode, Hermes y Codex.
+Ejecuta modelos abiertos en Apple Silicon, NVIDIA, AMD, Intel o solo CPU, y según su README es en promedio más de 2 veces más rápido que Ollama en Mac y NVIDIA (medición del propio proyecto). Incluye decodificación especulativa con un modelo borrador por modelo, caché KV cuantizada, cachés de prefijo compartidas entre sesiones concurrentes y conexión en un clic con agentes como Pi, OpenCode, Hermes y Codex.
 
 ## ¿Cómo lo hace?
 

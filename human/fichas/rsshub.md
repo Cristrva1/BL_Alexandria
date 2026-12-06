@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Muy usado (más de 5.000 instancias según el proyecto) y en desarrollo continuo.
+Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Según el proyecto, tiene más de 5.000 instancias.
 
 ## ¿Qué hace?
 

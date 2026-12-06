@@ -31,7 +31,6 @@ correcciones:
   zulip: {nivel: 3, motivo: "servidor de chat con instalador propio y varios servicios"}
   spark: {nivel: 3, motivo: "motor distribuido; en local basta pip, en clúster es avanzado"}
   tensorflow: {nivel: 3, motivo: "pip install; usarlo exige conocimientos de ML"}
-  torchtune: {nivel: 3, motivo: "recetas de fine-tuning; necesita GPU"}
   axolotl: {nivel: 3, motivo: "fine-tuning por YAML; necesita GPU"}
   ten-framework: {nivel: 3, motivo: "framework de voz con diseñador visual y varios proveedores"}
   genesis-world: {nivel: 3, motivo: "pip install; simulación física con GPU"}

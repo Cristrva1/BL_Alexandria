@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables. Activas (v1.3.2).
+Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT. Es madura (~5.3k estrellas) y está activa.
+Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT.
 
 ## ¿Qué hace?
 

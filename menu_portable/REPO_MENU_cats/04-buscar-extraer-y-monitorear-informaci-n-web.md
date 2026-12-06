@@ -556,7 +556,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `miniflux`
 role=platform · exec=local · setup=easy · mcp=False · prov=— · tags=research,rss,go,docker
 
-**Qué es:** Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.
+**Qué es:** Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.
 **Stack:** Go, go.mod
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.

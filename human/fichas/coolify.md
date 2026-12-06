@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Es muy popular (~66k estrellas), activa y financiada por patrocinios.
+Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Se financia con patrocinios.
 
 ## ¿Qué hace?
 
@@ -37,9 +37,9 @@ Se instala con `curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash` en
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (55). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (54). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Actual Budget](actual.md) · [AppFlowy](appflowy.md) · [Appwrite](appwrite.md) · [audiobookshelf](audiobookshelf.md) · [Baserow](baserow.md) · [binance-trader](binance-trader.md) · [Caddy](caddy.md) · [Calibre-Web](calibre-web.md) · [CrowdSec](crowdsec.md) · [Dagger](dagger.md) · [discord.js](discord-js.md) · [Easy!Appointments](easyappointments.md) · [EspoCRM](espocrm.md) · [Firefly III](firefly-iii.md) · [fluxer](fluxer.md) · [free-for-dev](free-for-dev.md) · [FreeScout](freescout.md) · [FreshRSS](freshrss.md) · [Ghostfolio](ghostfolio.md) · [Grist](grist-core.md) · [huginn](huginn.md) · [Immich](immich.md) · [Jellyfin](jellyfin.md) · [karakeep](karakeep.md) · [Kavita](kavita.md) · [Mattermost](mattermost.md) · [Memos](memos.md) · [Miniflux](miniflux.md) · [NetBird](netbird.md) · [NocoDB](nocodb.md) · [open-seo](open-seo.md) · [open-sol-bot](open-sol-bot.md) · [opencode-manager](opencode-manager.md) · [pdfcraft](pdfcraft.md) · [PdfDing](pdfding.md) · [PhotoPrism](photoprism.md) · [Pi-hole](pi-hole.md) · [postiz-app](postiz-app.md) · [python-telegram-bot](python-telegram-bot.md) · [Reflex](reflex.md) · [Rocket.Chat](rocket-chat.md) · [RSSHub](rsshub.md) · [server](nextcloud-server.md) · [SonarQube Community Build](sonarqube.md) · [Synapse](synapse.md) · [syncthing](syncthing.md) · [Teable](teable.md) · [Traefik Proxy](traefik.md) · [Trilium Notes](trilium.md) · [Trivy](trivy.md) · [Uptime Kuma](uptime-kuma.md) · [vaultwarden](vaultwarden.md) · [wallabag](wallabag.md) · [whatsapp-agentkit](whatsapp-agentkit.md) · [Zammad](zammad.md)
+[Actual Budget](actual.md) · [AppFlowy](appflowy.md) · [Appwrite](appwrite.md) · [audiobookshelf](audiobookshelf.md) · [Baserow](baserow.md) · [Caddy](caddy.md) · [Calibre-Web](calibre-web.md) · [CrowdSec](crowdsec.md) · [Dagger](dagger.md) · [discord.js](discord-js.md) · [Easy!Appointments](easyappointments.md) · [EspoCRM](espocrm.md) · [Firefly III](firefly-iii.md) · [fluxer](fluxer.md) · [free-for-dev](free-for-dev.md) · [FreeScout](freescout.md) · [FreshRSS](freshrss.md) · [Ghostfolio](ghostfolio.md) · [Grist](grist-core.md) · [huginn](huginn.md) · [Immich](immich.md) · [Jellyfin](jellyfin.md) · [karakeep](karakeep.md) · [Kavita](kavita.md) · [Mattermost](mattermost.md) · [Memos](memos.md) · [Miniflux](miniflux.md) · [NetBird](netbird.md) · [NocoDB](nocodb.md) · [open-seo](open-seo.md) · [open-sol-bot](open-sol-bot.md) · [opencode-manager](opencode-manager.md) · [pdfcraft](pdfcraft.md) · [PdfDing](pdfding.md) · [PhotoPrism](photoprism.md) · [Pi-hole](pi-hole.md) · [postiz-app](postiz-app.md) · [python-telegram-bot](python-telegram-bot.md) · [Reflex](reflex.md) · [Rocket.Chat](rocket-chat.md) · [RSSHub](rsshub.md) · [server](nextcloud-server.md) · [SonarQube Community Build](sonarqube.md) · [Synapse](synapse.md) · [syncthing](syncthing.md) · [Teable](teable.md) · [Traefik Proxy](traefik.md) · [Trilium Notes](trilium.md) · [Trivy](trivy.md) · [Uptime Kuma](uptime-kuma.md) · [vaultwarden](vaultwarden.md) · [wallabag](wallabag.md) · [whatsapp-agentkit](whatsapp-agentkit.md) · [Zammad](zammad.md)
 
 **Notas:** Alternativa (elige una): casaos.
 
@@ -53,9 +53,9 @@ Grupo **Paneles de auto-hospedaje y PaaS propios**: coolify ocupa la posición 1
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **coolify** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores propios. |
-| 2 | [Dokploy](dokploy.md) | 67 | Si buscas esto: plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku, para desplegar aplicaciones y bases de datos con Docker y Traefik. |
-| 3 | [CasaOS](casaos.md) | 52 | Si buscas esto: entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos domésticos. |
+| 1 | **coolify** (esta ficha) ⭐ recomendado | 74 | Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube. |
+| 2 | [Dokploy](dokploy.md) | 67 | Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos. |
+| 3 | [CasaOS](casaos.md) | 52 | Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código. |
 
 ## Acceso, coste y equipo
 

@@ -2,7 +2,7 @@
 
 # 🖥️ Kilo Code
 
-> Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.
+> Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
+Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Agentes de código en el editor**: Kilo Code ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Cline](cline.md) ⭐ recomendado | 66 | Si buscas esto: agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo. |
-| 2 | **Kilo Code** (esta ficha) | 60 | Si buscas esto: agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP. |
+| 1 | [Cline](cline.md) ⭐ recomendado | 66 | Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI. |
+| 2 | **Kilo Code** (esta ficha) | 60 | Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor. |
 
 ## Acceso, coste y equipo
 

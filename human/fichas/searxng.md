@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario maduro y activo (~40k estrellas; publica desde la rama principal, sin releases en GitHub).
+Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.
 
 ## ¿Qué hace?
 

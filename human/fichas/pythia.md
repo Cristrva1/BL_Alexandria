@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-PYTHIA, plataforma local de predicción geopolítica de @jangles-byte que fusiona MiroFish (motor de predicción por inteligencia de enjambre) y Osiris (panel de inteligencia global). Licencia MIT. Es muy reciente (creado en junio de 2026, ~1.2k estrellas, sin releases).
+PYTHIA, plataforma local de predicción geopolítica de @jangles-byte que fusiona MiroFish (motor de predicción por inteligencia de enjambre) y Osiris (panel de inteligencia global). Licencia MIT. Creado en junio de 2026, no publica releases y su último commit es de julio de 2026.
 
 ## ¿Qué hace?
 

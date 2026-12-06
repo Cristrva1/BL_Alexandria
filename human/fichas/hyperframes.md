@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Creado en marzo de 2026, ya tiene ~85k estrellas (v0.9.56).
+HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.
 
 ## ¿Qué hace?
 

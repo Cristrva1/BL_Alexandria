@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/google-gemini
 
 ## ¿Qué es?
 
-Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. Tiene ~3.3k estrellas y no cambia desde julio de 2026.
+Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. No recibe cambios desde julio de 2026.
 
 ## ¿Qué hace?
 

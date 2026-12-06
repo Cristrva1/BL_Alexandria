@@ -26,7 +26,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/Tencent-Hunyu
 
 ## ¿Qué es?
 
-HunyuanVideo, modelo abierto de generación de vídeo de 13B parámetros de Tencent Hunyuan. Usa la Tencent Hunyuan Community License, que excluye expresamente la UE, Reino Unido y Corea del Sur (GitHub muestra NOASSERTION). Tiene ~13k estrellas y su sucesor es HunyuanVideo-1.5 (repositorio aparte, noviembre de 2025).
+HunyuanVideo, modelo abierto de generación de vídeo de 13B parámetros de Tencent Hunyuan. Usa la Tencent Hunyuan Community License, que excluye expresamente la UE, Reino Unido y Corea del Sur (GitHub muestra NOASSERTION). Su sucesor es HunyuanVideo-1.5 (repositorio aparte, noviembre de 2025).
 
 ## ¿Qué hace?
 
@@ -56,9 +56,9 @@ Grupo **Modelos abiertos de video generativo**: HunyuanVideo ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Wan2.2](wan2-2.md) ⭐ recomendado | 67 | Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0. |
-| 2 | **HunyuanVideo** (esta ficha) | 57 | Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia. |
-| 3 | [HunyuanVideo 1.5](hunyuanvideo-1-5.md) | 42 | Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más. |
+| 1 | [Wan2.2](wan2-2.md) ⭐ recomendado | 67 | Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB. |
+| 2 | **HunyuanVideo** (esta ficha) | 57 | Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B. |
+| 3 | [HunyuanVideo 1.5](hunyuanvideo-1-5.md) | 42 | Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur. |
 
 ## Acceso, coste y equipo
 

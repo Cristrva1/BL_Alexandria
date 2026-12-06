@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y popular (~79k estrellas, 0.15.1) y sigue versionado como 0.x.
+Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Espacios de trabajo local-first tipo Notion**: AppFlowy ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AppFlowy** (esta ficha) ⭐ recomendado | 64 | Si buscas esto: espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones de IA y opciones de alojamiento propio. |
-| 2 | [Anytype Desktop](anytype-ts.md) | 48 | Si buscas esto: cliente de escritorio de Anytype para organizar notas, objetos y relaciones en un espacio de conocimiento personal. |
+| 1 | **AppFlowy** (esta ficha) ⭐ recomendado | 64 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
+| 2 | [Anytype Desktop](anytype-ts.md) | 48 | Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos. |
 
 ## Acceso, coste y equipo
 

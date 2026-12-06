@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. Es madura (~25k estrellas, v3.8.6); el README incluye un patrocinio (Recall.ai).
+WhisperX, pipeline de transcripción con marcas de tiempo precisas por palabra y diarización, de @m-bain. Licencia BSD-2-Clause. El README incluye un patrocinio (Recall.ai).
 
 ## ¿Qué hace?
 
@@ -53,8 +53,8 @@ Grupo **Transcripción con modelos NVIDIA y alineación**: whisperX ocupa la pos
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [NeMo Speech](nemo.md) ⭐ recomendado | 66 | Si buscas esto: framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
-| 2 | **whisperX** (esta ficha) | 64 | Si buscas esto: pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes. |
+| 1 | [NeMo Speech](nemo.md) ⭐ recomendado | 66 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
+| 2 | **whisperX** (esta ficha) | 64 | Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face). |
 
 ## Acceso, coste y equipo
 
@@ -133,7 +133,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [NeMo Speech](nemo.md) | 18.8k | Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
+| [NeMo Speech](nemo.md) | 18.8k | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
 
 ## Enlaces
 

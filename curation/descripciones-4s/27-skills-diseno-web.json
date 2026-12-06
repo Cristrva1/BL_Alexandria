@@ -49,7 +49,7 @@
    }
   },
   "ui-ux-pro-max-skill": {
-   "que_es": "Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. Muy popular y activa (v2.15.0); el README promociona otros productos del mismo equipo.",
+   "que_es": "Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.",
    "que_hace": "Su generador de sistemas de diseño analiza los requisitos del proyecto y propone un sistema completo: estilo, paleta (192 paletas por tipo de producto), tipografías (74 combinaciones con Google Fonts), patrones y antipatrones. Cubre 22 stacks, entre ellos React, Next.js, Astro, Vue, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose y Angular.",
    "como_lo_hace": "Datos estructurados y un script de búsqueda en Python 3 (solo biblioteca estándar, sin red) que consulta el agente. Se instala como plugin de Claude Code (`/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill`) o con su CLI (`npx ui-ux-pro-max-cli init --ai claude` y otros agentes).",
    "combina_con": [
@@ -84,7 +84,7 @@
    }
   },
   "taste-skill": {
-   "que_es": "Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.",
+   "que_es": "Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.",
    "que_hace": "Parte de un único sistema (plantilla HTML y CSS con una sección por pantalla y bordes de contenido iguales), incluye fragmentos de interfaz reales y fotografías de archivos abiertos con crédito, y ejecuta un verificador antes de entregar. Incluye variantes como minimalista, brutalista industrial o una para Stitch.",
    "como_lo_hace": "Se instala con `npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"` o como plugin de Claude Code. Sus scripts requieren Node 22+ y Chrome, Edge o Chromium instalado; ffmpeg es opcional para generar WebP.",
    "combina_con": [
@@ -119,7 +119,7 @@
    }
   },
   "impeccable": {
-   "que_es": "«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).",
+   "que_es": "«Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.",
    "que_hace": "Ofrece comandos para dirigir el diseño (`polish`, `bolder`), revisarlo (`critique` puntúa con heurísticas de usabilidad; `audit` revisa accesibilidad) y planificarlo (`shape`, `init` escribe PRODUCT.md, `document` escribe DESIGN.md). Incluye un detector determinista con 62 reglas, sin LLM, para los tics típicos de la IA: Inter en todo, degradados morado-azul, tarjetas anidadas.",
    "como_lo_hace": "Se instala con `npx impeccable install` en la raíz del proyecto y se inicia con `/impeccable init`. Funciona con Claude Code, Cursor, Codex CLI, Copilot, Gemini CLI, OpenCode, Kiro y muchos otros. `npx impeccable detect` analiza directorios o páginas renderizadas (usa Chrome o Edge) y emite JSON o anotaciones de GitHub Actions; guarda su estado en `.impeccable/`.",
    "combina_con": [
@@ -375,7 +375,7 @@
    }
   },
   "logo-design-skill": {
-   "que_es": "Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).",
+   "que_es": "Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).",
    "que_hace": "Convierte al agente en diseñador de identidad, desde el brief hasta SVG de producción y guía de marca: proceso, construcción geométrica, correcciones ópticas, color, tipografía y presentación. Incluye una biblioteca de referencia con más de 1.400 logotipos SVG reales clasificados, para estudiar convenciones y evitar parecidos, no para copiar.",
    "como_lo_hace": "Herramientas Python 3.8+ sin dependencias que auditan un SVG contra principios de logotipos, generan hojas de concepto y de prueba (16 px, una tinta, invertido, espejo, estantería de competidores), tableros de presentación con mockups y el set de favicon/app-icon/manifest. La exportación a PNG/ICO usa el renderizador disponible (cairosvg u otros). Se instala como plugin de Claude Code.",
    "combina_con": [
@@ -592,7 +592,7 @@
    }
   },
   "anatomy": {
-   "que_es": "Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code. Activa (v1.1.0).",
+   "que_es": "Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code.",
    "que_hace": "Para explicar un concepto técnico, inventa un objeto físico cuyo funcionamiento es el concepto (por ejemplo, una caché como una cerradura de pines) y lo construye con decenas de piezas isométricas sombreadas, en una tarjeta con título, pista y lectura en vivo, animada con el puntero y el teclado.",
    "como_lo_hace": "Se instala con `npx skills add wheresryan22/anatomy -g` (con `-a` para elegir agente). No necesita claves de API ni `npm install`: el kit usa solo módulos integrados de Node. Las figuras combinan SVG y, a veces, shaders WebGL.",
    "combina_con": [
@@ -660,7 +660,7 @@
    }
   },
   "creative-architect": {
-   "que_es": "Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA. Muy nuevo y con poca adopción (v1.0.1, 24 estrellas).",
+   "que_es": "Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.",
    "que_hace": "Produce fotos de producto, avatares de marca, UGC, animación y anuncios con estructura probada mediante un flujo en pasos que incluye revisar antipatrones y la fidelidad al producto real. Informa del coste estimado en créditos cuando el proveedor lo permite.",
    "como_lo_hace": "Se instala como plugin (`/plugin marketplace add Hainrixz/creative-architect`) y genera con el proveedor conectado: Higgsfield (conector MCP o CLI), Magnific (MCP HTTP), OpenAI u otros.",
    "combina_con": [

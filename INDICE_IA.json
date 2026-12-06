@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 977 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 973 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -128,7 +128,7 @@
     "cat": 11,
     "repos": [
      "comfyui",
-     "flux",
+     "flux2",
      "rembg"
     ]
    },
@@ -644,7 +644,7 @@
      "title": "Ejemplos y aprendizaje"
     }
    ],
-   "count": 25,
+   "count": 24,
    "question": "¿Quieres investigar mercados, probar una estrategia o conectar un exchange?"
   },
   {
@@ -750,7 +750,7 @@
      "title": "Inteligencia de amenazas"
     }
    ],
-   "count": 146,
+   "count": 144,
    "question": "¿Necesitas inspeccionar software o comprobar su seguridad?"
   },
   {
@@ -939,7 +939,7 @@
      "title": "Modelos abiertos y fundacionales"
     }
    ],
-   "count": 25
+   "count": 24
   },
   {
    "num": 25,
@@ -3070,7 +3070,7 @@
    "gh": "frappe/erpnext",
    "lib": false,
    "pick": false,
-   "one": "ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
+   "one": "ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
    "alt": [
     "odoo"
    ],
@@ -3710,7 +3710,7 @@
    "gh": "VoltAgent/awesome-agent-skills",
    "lib": false,
    "pick": false,
-   "one": "Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
+   "one": "Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
    "alt": [
     "antigravity-awesome-skills"
    ],
@@ -3951,7 +3951,7 @@
    "gh": "DietrichGebert/ponytail",
    "lib": false,
    "pick": false,
-   "one": "Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.",
+   "one": "Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.",
    "alt": [],
    "doc": "human/fichas/ponytail.md",
    "github_id": 1266797999,
@@ -5053,7 +5053,7 @@
    "gh": "google-gemini/gemini-cli",
    "lib": false,
    "pick": false,
-   "one": "CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.",
+   "one": "CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.",
    "alt": [
     "claude-code",
     "codex",
@@ -6753,7 +6753,7 @@
    "gh": "ComposioHQ/composio",
    "lib": false,
    "pick": true,
-   "one": "Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
+   "one": "Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
    "alt": [],
    "doc": "human/fichas/composio.md",
    "github_id": 762304524,
@@ -6789,7 +6789,7 @@
    "gh": "e2b-dev/E2B",
    "lib": false,
    "pick": true,
-   "one": "Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.",
+   "one": "Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.",
    "alt": [
     "sandbox"
    ],
@@ -6863,7 +6863,7 @@
    "gh": "agent-infra/sandbox",
    "lib": false,
    "pick": false,
-   "one": "Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
+   "one": "Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
    "alt": [
     "nemoclaw",
     "e2b"
@@ -8763,7 +8763,7 @@
    "gh": "public-apis/public-apis",
    "lib": false,
    "pick": false,
-   "one": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+   "one": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
    "alt": [],
    "doc": "human/fichas/public-apis.md",
    "github_id": 54346799,
@@ -9129,7 +9129,7 @@
    "gh": "supermemoryai/supermemory",
    "lib": false,
    "pick": false,
-   "one": "Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.",
+   "one": "Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.",
    "alt": [
     "mem0",
     "agentmemory"
@@ -9596,7 +9596,7 @@
    "gh": "chroma-core/chroma",
    "lib": false,
    "pick": false,
-   "one": "Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.",
+   "one": "Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.",
    "alt": [
     "qdrant",
     "pgvector",
@@ -10649,8 +10649,7 @@
    "one": "App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcionales.",
    "alt": [
     "llama-factory",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "doc": "human/fichas/unsloth.md",
    "github_id": 725205304,
@@ -10689,7 +10688,7 @@
    "gh": "huggingface/transformers",
    "lib": false,
    "pick": false,
-   "one": "Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.",
+   "one": "Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.",
    "alt": [],
    "doc": "human/fichas/transformers.md",
    "github_id": 155220641,
@@ -10764,8 +10763,7 @@
    "one": "Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código.",
    "alt": [
     "unsloth",
-    "axolotl",
-    "torchtune"
+    "axolotl"
    ],
    "doc": "human/fichas/llama-factory.md",
    "github_id": 646410686,
@@ -11420,7 +11418,7 @@
    "gh": "ollama/ollama",
    "lib": false,
    "pick": true,
-   "one": "La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.",
+   "one": "Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.",
    "alt": [
     "llama-cpp",
     "localai",
@@ -11911,7 +11909,7 @@
    "gh": "LibreChat-AI/LibreChat",
    "lib": false,
    "pick": false,
-   "one": "Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.",
+   "one": "Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.",
    "alt": [
     "open-webui",
     "lobehub"
@@ -11958,7 +11956,7 @@
    "gh": "Mintplex-Labs/anything-llm",
    "lib": false,
    "pick": true,
-   "one": "App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.",
+   "one": "App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.",
    "alt": [
     "open-webui",
     "khoj",
@@ -12693,7 +12691,7 @@
    "gh": "saadeghi/daisyui",
    "lib": false,
    "pick": true,
-   "one": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
+   "one": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
    "alt": [
     "ui"
    ],
@@ -13146,7 +13144,7 @@
    "role": "app",
    "exec": "local",
    "setup": "easy",
-   "mcp": false,
+   "mcp": true,
    "prov": [
     "anthropic"
    ],
@@ -13160,7 +13158,7 @@
    "gh": "onlook-dev/onlook",
    "lib": false,
    "pick": false,
-   "one": "Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.",
+   "one": "Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.",
    "alt": [
     "open-design"
    ],
@@ -13171,7 +13169,9 @@
     "web"
    ],
    "routes": [
-    "api"
+    "no_api",
+    "claude",
+    "codex"
    ],
    "source_archived": false,
    "puntuacion": 56,
@@ -15241,7 +15241,7 @@
    "gh": "NVIDIA-NeMo/Speech",
    "lib": false,
    "pick": false,
-   "one": "Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
+   "one": "Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
    "alt": [
     "whisperx"
    ],
@@ -15325,7 +15325,7 @@
    "gh": "debpalash/VoiceStudio",
    "lib": false,
    "pick": false,
-   "one": "App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.",
+   "one": "App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.",
    "alt": [
     "videolingo"
    ],
@@ -15362,8 +15362,8 @@
     "audio",
     "python"
    ],
-   "stars": 65074,
-   "gh": "RVC-Boss/GPT-SoVITS",
+   "stars": 64418,
+   "gh": "bilibili/GPT-SoVITS",
    "lib": false,
    "pick": false,
    "one": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
@@ -15444,7 +15444,7 @@
    "gh": "OpenBMB/VoxCPM",
    "lib": false,
    "pick": false,
-   "one": "VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.",
+   "one": "VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.",
    "alt": [],
    "doc": "human/fichas/voxcpm.md",
    "github_id": 1057664813,
@@ -16242,7 +16242,7 @@
    "gh": "browser-use/video-use",
    "lib": false,
    "pick": false,
-   "one": "Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.",
+   "one": "Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.",
    "alt": [
     "remotion-superpowers"
    ],
@@ -16366,7 +16366,7 @@
    "gh": "OpenMontageInc/OpenMontage",
    "lib": false,
    "pick": false,
-   "one": "Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.",
+   "one": "Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.",
    "alt": [
     "remotion-superpowers",
     "moneyprinterturbo"
@@ -19574,47 +19574,6 @@
    "complejidad": 3
   },
   {
-   "id": "binance-trader",
-   "name": "binance-trader",
-   "emoji": "📊",
-   "cat": 14,
-   "sub": "bots",
-   "role": "app",
-   "exec": "cloud",
-   "setup": "medium",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "finanzas",
-    "arbitrage",
-    "binance",
-    "bitcoin",
-    "btc",
-    "cryptocurrency",
-    "trade",
-    "python"
-   ],
-   "stars": 2761,
-   "gh": "yasinkuyu/binance-trader",
-   "github_id": 106051375,
-   "lib": false,
-   "pick": false,
-   "one": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-   "alt": [],
-   "doc": "human/fichas/binance-trader.md",
-   "starred_by": "Cristrva1",
-   "added_at": "2026-11-14",
-   "goals": [
-    "finanzas"
-   ],
-   "routes": [
-    "no_api"
-   ],
-   "source_archived": false,
-   "puntuacion": 33,
-   "complejidad": 2
-  },
-  {
    "id": "data-analyst-roadmap",
    "name": "data-analyst-roadmap",
    "emoji": "📊",
@@ -20038,8 +19997,8 @@
     "text2music",
     "python"
    ],
-   "stars": 14766,
-   "gh": "ace-step/ACE-Step-1.5",
+   "stars": 15532,
+   "gh": "ACE-Music/ACE-Step-1.5",
    "github_id": 1050131556,
    "lib": false,
    "pick": false,
@@ -23659,7 +23618,7 @@
    ],
    "lib": false,
    "pick": false,
-   "one": "Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios.",
+   "one": "Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios.",
    "alt": [],
    "stars": 16277,
    "github_id": 1389011744,
@@ -26414,43 +26373,6 @@
    "complejidad": 2
   },
   {
-   "id": "awesome-ai-reverse-engineering",
-   "name": "awesome-ai-reverse-engineering",
-   "cat": 16,
-   "sub": "referencias",
-   "role": "directory",
-   "exec": "local",
-   "setup": "easy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "referencias",
-    "reference"
-   ],
-   "lib": false,
-   "pick": false,
-   "one": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-   "alt": [],
-   "stars": 108,
-   "github_id": 1416831262,
-   "gh": "zhuyansen/awesome-ai-reverse-engineering",
-   "lang": null,
-   "license": "CC0-1.0",
-   "added_at": "2026-11-14",
-   "github_checked": "2026-11-14",
-   "routes": [
-    "no_api",
-    "reference"
-   ],
-   "goals": [
-    "aprender",
-    "seguridad"
-   ],
-   "source_archived": false,
-   "puntuacion": 44,
-   "complejidad": 1
-  },
-  {
    "id": "easymocap",
    "name": "EasyMocap",
    "cat": 28,
@@ -27751,7 +27673,7 @@
    "gh": "miniflux/v2",
    "lib": false,
    "pick": false,
-   "one": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.",
+   "one": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.",
    "alt": [
     "freshrss"
    ],
@@ -28107,7 +28029,7 @@
    "gh": "neuml/txtai",
    "lib": false,
    "pick": false,
-   "one": "Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
+   "one": "Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
    "alt": [],
    "doc": "human/fichas/txtai.md",
    "github_id": 286301447,
@@ -28188,7 +28110,7 @@
    "gh": "astral-sh/ruff",
    "lib": false,
    "pick": false,
-   "one": "Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.",
+   "one": "Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.",
    "alt": [],
    "doc": "human/fichas/ruff.md",
    "github_id": 523043277,
@@ -30929,7 +30851,7 @@
    "gh": "hashcat/hashcat",
    "lib": false,
    "pick": false,
-   "one": "Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.",
+   "one": "Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.",
    "alt": [
     "john"
    ],
@@ -31012,7 +30934,7 @@
    "gh": "zaproxy/zaproxy",
    "lib": false,
    "pick": false,
-   "one": "Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.",
+   "one": "Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo.",
    "alt": [
     "caido"
    ],
@@ -31286,7 +31208,7 @@
    "gh": "Kilo-Org/kilocode",
    "lib": false,
    "pick": false,
-   "one": "Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.",
+   "one": "Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.",
    "alt": [
     "cline"
    ],
@@ -31370,7 +31292,7 @@
    "gh": "louislam/uptime-kuma",
    "lib": false,
    "pick": false,
-   "one": "Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.",
+   "one": "Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.",
    "alt": [],
    "doc": "human/fichas/uptime-kuma.md",
    "github_id": 382496361,
@@ -32177,7 +32099,7 @@
    "gh": "wg-easy/wg-easy",
    "lib": false,
    "pick": false,
-   "one": "La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
+   "one": "Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
    "alt": [],
    "doc": "human/fichas/wg-easy.md",
    "github_id": 369764441,
@@ -32297,7 +32219,6 @@
    "pick": false,
    "one": "Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimodal y entrenamiento distribuido.",
    "alt": [
-    "torchtune",
     "llama-factory",
     "unsloth"
    ],
@@ -32378,7 +32299,7 @@
    "gh": "Helicone/helicone",
    "lib": false,
    "pick": false,
-   "one": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.",
+   "one": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.",
    "alt": [
     "langfuse"
    ],
@@ -32830,50 +32751,6 @@
    ],
    "puntuacion": 64,
    "complejidad": 3
-  },
-  {
-   "id": "torchtune",
-   "name": "torchtune",
-   "cat": 24,
-   "sub": "entrenamiento",
-   "role": "library",
-   "exec": "local",
-   "setup": "heavy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "training",
-    "python",
-    "pytorch",
-    "llm"
-   ],
-   "stars": 5817,
-   "gh": "meta-pytorch/torchtune",
-   "lib": false,
-   "pick": false,
-   "one": "Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.",
-   "alt": [
-    "axolotl",
-    "llama-factory",
-    "unsloth"
-   ],
-   "doc": "human/fichas/torchtune.md",
-   "github_id": 707869465,
-   "lang": "Python",
-   "license": "BSD-3-Clause",
-   "added_at": "2026-11-16",
-   "github_checked": "2026-11-16",
-   "goals": [
-    "programar"
-   ],
-   "source_archived": false,
-   "routes": [
-    "no_api",
-    "local_model"
-   ],
-   "puntuacion": 52,
-   "complejidad": 3,
-   "grupo": "g-fine-tuning-de-llm"
   },
   {
    "id": "gemma",
@@ -35870,7 +35747,7 @@
    "gh": "maurosoria/dirsearch",
    "lib": false,
    "pick": false,
-   "one": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+   "one": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
    "alt": [
     "gobuster",
     "feroxbuster"
@@ -35910,7 +35787,7 @@
    "gh": "bee-san/RustScan",
    "lib": false,
    "pick": false,
-   "one": "Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios.",
+   "one": "Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios.",
    "alt": [],
    "doc": "human/fichas/rustscan.md",
    "github_id": 278933035,
@@ -36915,42 +36792,6 @@
    ],
    "puntuacion": 64,
    "complejidad": 2
-  },
-  {
-   "id": "thc-hydra",
-   "name": "THC Hydra",
-   "cat": 16,
-   "sub": "pruebas",
-   "role": "app",
-   "exec": "local",
-   "setup": "easy",
-   "mcp": false,
-   "prov": [],
-   "tags": [
-    "security"
-   ],
-   "stars": 12516,
-   "gh": "vanhauser-thc/thc-hydra",
-   "lib": false,
-   "pick": false,
-   "one": "Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.",
-   "alt": [],
-   "doc": "human/fichas/thc-hydra.md",
-   "github_id": 19112091,
-   "lang": "C",
-   "license": "AGPL-3.0",
-   "added_at": "2026-11-16",
-   "github_checked": "2026-11-16",
-   "goals": [
-    "seguridad"
-   ],
-   "source_archived": false,
-   "nivel": "ligero",
-   "routes": [
-    "no_api"
-   ],
-   "puntuacion": 53,
-   "complejidad": 1
   },
   {
    "id": "fail2ban",

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit; uno de los repos más populares del catálogo. Sin releases; tiene app de escritorio aparte para instalarla.
+Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.
 
 ## ¿Qué hace?
 

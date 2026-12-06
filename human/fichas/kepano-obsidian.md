@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/kepano/kepano
 
 ## ¿Qué es?
 
-Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable (~6k estrellas, 2.2.0) y poco activa (último cambio en enero de 2026).
+Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable y poco activa (último cambio en enero de 2026).
 
 ## ¿Qué hace?
 

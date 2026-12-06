@@ -189,7 +189,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `daisyui`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=ui,design,javascript
 
-**Qué es:** La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.
+**Qué es:** Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.
 **Stack:** Proyecto con Tailwind compatible; Node y gestor de paquetes
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La biblioteca no requiere IA; plantillas o servicios comerciales relacionados son opcionales
@@ -524,34 +524,34 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `radix-primitives`, `flexoki`, `lucide`
 
 ## `onlook`
-role=app · exec=local · setup=easy · mcp=False · prov=anthropic · tags=design,ui,coding-agent,typescript
+role=app · exec=local · setup=easy · mcp=True · prov=anthropic · tags=design,ui,coding-agent,typescript
 
-**Qué es:** Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.
-**Stack:** Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI
+**Qué es:** Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.
+**Stack:** Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex
 **Acceso y costes:**
-- API de IA: Depende de la ruta elegida. El editor y las funciones AI tienen requisitos distintos; los proveedores y servicios alojados pueden cobrar
-- Claude Code: Integración no documentada
-- Codex: Integración no documentada
+- API de IA: Sin clave propia de API de IA en la ruta básica. No pide clave de API propia: el agente conectado usa tu cuenta de Claude Code o de ChatGPT/Codex
+- Claude Code: Integración documentada por el proyecto
+- Codex: Integración documentada por el proyecto
 - Antigravity: Integración no documentada
-- Modelos locales: Modelo local no documentado. Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado
-- Coste: El coste depende del proveedor o la ruta. El editor y las funciones AI tienen requisitos distintos; los proveedores y servicios alojados pueden cobrar
-- Equipo: Preparación según la ruta elegida. Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI
+- Modelos locales: Modelo local no documentado. La app y tu código se ejecutan en tu equipo; el modelo es el de tu agente conectado
+- Coste: Consumo del agente que ya utilizas. La app es gratuita y de código abierto; el coste depende del plan del agente que conectes
+- Equipo: Preparación según la ruta elegida. macOS (Apple silicon o Intel) o Windows x64; sin instalador para Linux
 **Repo:** https://github.com/onlook-dev/onlook
 
-**Instalación** [+]:
+**Instalación** [?]:
 
 ```
-docker-compose up -d
+Seguir la instalación original: https://github.com/onlook-dev/onlook/blob/main/README.md
 ```
 
-_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Abre una app de prueba, cambia un espaciado visualmente y revisa el diff de código
-**Qué comprobar:** El cambio visible corresponde a un cambio identificable en los archivos
+**Primera prueba propuesta:** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño
+**Qué comprobar:** El cambio aparece en el lienzo y puedes revisar el diff en Git
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `tailwindcss`, `supabase`, `ui`
+**Combina con:** `claude-code`, `codex`, `tailwindcss`, `ui`
 **Alternativas (elige una):** `open-design`
 
 ## `open-design`

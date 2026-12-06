@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT. Es madura y muy activa (~47k estrellas, v2.104.0).
+GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT.
 
 ## ¿Qué hace?
 

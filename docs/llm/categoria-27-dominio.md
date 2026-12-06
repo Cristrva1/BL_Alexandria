@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Marketing Skills (`marketingskills`)
 
 - **Repo:** https://github.com/coreyhaines31/marketingskills · MIT · nivel 1 · 72/100
-- **Qué es:** Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados. Muy activa (v2.14.12).
+- **Qué es:** Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.
 - **Cuándo elegirlo:** Casos: Revisar el texto de una landing; Preparar un plan de medición.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas; hardware prerequisites; API de IA: opcional; Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add coreyhaines31/marketingskills --skill cro copywriting` — fuente: https://github.com/coreyhaines31/marketingskills/blob/main/README.md
@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-seo (`claude-seo`)
 
 - **Repo:** https://github.com/AgriciDaniel/claude-seo · MIT · nivel 2 · 67/100
-- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.
+- **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.
 - **Cuándo elegirlo:** Casos: Preparar una auditoría SEO inicial; Revisar indexabilidad de una landing.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python 3.11–3.14; web propia; dependencias de navegador; hardware prerequisites; API de IA: opcional; Claude Code; Python 3.11–3.14; web propia; dependencias de navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AgriciDaniel/claude-seo/blob/main/README.md
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### The Agency (agency-agents) (`agency-agents`)
 
 - **Repo:** https://github.com/msitarzewski/agency-agents · MIT · nivel 1 · 66/100
-- **Qué es:** Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit; uno de los repos más populares del catálogo. Sin releases; tiene app de escritorio aparte para instalarla.
+- **Qué es:** Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.
 - **Cuándo elegirlo:** Casos: Seleccionar un perfil de frontend; Revisar un brief de marketing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible o app del catálogo; encargo concreto; hardware prerequisites; API de IA: no; Agente compatible o app del catálogo; encargo concreto.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask msitarzewski/agency-agents/agency-agents` — fuente: https://github.com/msitarzewski/agency-agents/blob/main/README.md

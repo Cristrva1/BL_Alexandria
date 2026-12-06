@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 
 ## ¿Qué hace?
 
@@ -130,7 +130,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [Gemini CLI](gemini-cli.md) | 109k | CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI. |
+| [Gemini CLI](gemini-cli.md) | 109k | CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI. |
 
 ## Enlaces
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, tiene ~67k estrellas y sin releases.
+diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Skills de diagramas de arquitectura**: diagram-design ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [archify](archify.md) ⭐ recomendado | 70 | Si buscas esto: skill para convertir ideas, planes y bases de código en diagramas y visualizaciones HTML interactivas. |
-| 2 | **diagram-design** (esta ficha) | 56 | Si buscas esto: skill para que un agente cree diagramas explicativos con HTML y SVG, con criterios de composición y legibilidad. |
+| 1 | [archify](archify.md) ⭐ recomendado | 70 | Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo. |
+| 2 | **diagram-design** (esta ficha) | 56 | Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición. |
 
 ## Acceso, coste y equipo
 

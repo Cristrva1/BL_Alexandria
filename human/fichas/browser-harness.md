@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026 (~19k estrellas, v0.1.13); ahora es el motor de Browser Use y se recomienda usar la CLI `browser-use`.
+Browser Harness, harness con el que Claude Code, Codex o Cursor usan tu Chrome real con tu sesión iniciada, de browser-use. Licencia MIT. Creado en abril de 2026. En diciembre de 2026 su README indica que es el motor de Browser Use y recomienda usar la CLI `browser-use`; el comando `browser-harness` sigue funcionando.
 
 ## ¿Qué hace?
 
@@ -46,7 +46,7 @@ Grupo **Agentes que navegan la web**: Browser Harness ocupa la posición 4 de 4 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [browser-use](browser-use.md) ⭐ recomendado | 73 | Si quieres el framework Python más usado para que un LLM controle el navegador. |
+| 1 | [browser-use](browser-use.md) ⭐ recomendado | 73 | Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita. |
 | 2 | [Stagehand](stagehand.md) | 61 | Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural. |
 | 3 | [Skyvern](skyvern.md) | 60 | Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles. |
 | 4 | **Browser Harness** (esta ficha) | 60 | Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión. |

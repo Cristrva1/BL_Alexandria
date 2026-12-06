@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0. Es muy madura (~68k estrellas, 6.1.0).
+Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

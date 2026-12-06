@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/HKUDS/Vibe-Tr
 
 ## ¿Qué es?
 
-Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT. Es muy activo (~38k estrellas, v0.1.19).
+Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT.
 
 ## ¿Qué hace?
 

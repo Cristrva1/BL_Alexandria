@@ -47,8 +47,8 @@ Grupo **Automatización por eventos auto-hospedada**: huginn ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Node-RED](node-red.md) ⭐ recomendado | 64 | Si buscas esto: editor visual de flujos por eventos para IoT, APIs y automatizaciones ligeras en Node.js. |
-| 2 | **huginn** (esta ficha) | 60 | Si buscas esto: sistema de agentes self-hosted para automatizar tareas online y reaccionar a eventos, a menudo descrito como un "IFTTT/Zapier que controlas tú". |
+| 1 | [Node-RED](node-red.md) ⭐ recomendado | 64 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
+| 2 | **huginn** (esta ficha) | 60 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
 
 ## Acceso, coste y equipo
 

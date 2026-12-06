@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Apache 2.0, reciente y activo (v0.2.2).
+Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.
 
 ## ¿Qué hace?
 
-Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva [DATO NO VERIFICADO: rendimiento]. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.
+Busca ejecutar modelos MoE abiertos de escala frontera (el README cita más de 290B parámetros, como DeepSeek-V4-Flash, Qwen3.6-35B-A3B o GLM-5.2) en PCs de juego y portátiles a velocidad interactiva, según el propio proyecto. Incluye app de escritorio para Windows y Linux con interfaz para ejecutar modelos, chatear y ajustar el motor, y una CLI.
 
 ## ¿Cómo lo hace?
 

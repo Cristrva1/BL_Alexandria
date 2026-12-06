@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. Tiene ~57k estrellas; en septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
+VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. En septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
 
 ## ¿Qué hace?
 

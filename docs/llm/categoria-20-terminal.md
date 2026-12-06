@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `opencode` | Agente de código open source para la terminal, compatible con más de 75… | 1 Básico | 82 | MIT (OSI permisiva) | recomendado |
 | `deepseek-harness` | Harness de agentes de DeepSeek en vista previa, con arquitectura de plugins… | 2 Intermedio | 74 | MIT (OSI permisiva) | sin grupo |
 | `codex` | Agente de código ligero de OpenAI para la terminal, escrito en Rust y open… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `gemini-cli` | CLI de Google orientado actualmente a Code Assist empresarial; el README remite… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `gemini-cli` | CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
 | `qwen-code` | Agente de código de terminal del equipo Qwen, multiprotocolo (OpenAI… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `goose` | Agente de IA open source, extensible por MCP, que instala, ejecuta, edita y… | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code` | Agente de código de Anthropic que trabaja en tu terminal, IDE o la web y… | 1 Básico | 58 | — (propietaria) | alternativa |
@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCode (`opencode`)
 
 - **Repo:** https://github.com/anomalyco/opencode · MIT · nivel 1 · 82/100 · recomendado en «Agentes de programación en terminal»
-- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Es uno de los repos más populares del catálogo (~227k estrellas, v1.19.5).
+- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comprender un repositorio nuevo; Planificar una corrección pequeña.
 - **Requisitos:** nivel 1: preparación sencilla; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama; hardware prerequisites; API de IA: opcional; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @opencode/cli@latest      # or bun/pnpm/yarn` — fuente: https://github.com/anomalyco/opencode/blob/dev/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Codex CLI (`codex`)
 
 - **Repo:** https://github.com/openai/codex · Apache-2.0 · nivel 1 · 68/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Codex CLI, agente de programación de OpenAI que se ejecuta en local, escrito en Rust. Licencia Apache-2.0. Es muy activo (~135k estrellas, rust-v0.169.0).
+- **Qué es:** Codex CLI, agente de programación de OpenAI que se ejecuta en local, escrito en Rust. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar un proyecto; Preparar un cambio y revisar su diff.
 - **Requisitos:** nivel 1: preparación sencilla; Node o binario adecuado; terminal; proyecto de prueba; cuenta o backend local; hardware prerequisites; API de IA: opcional; Node o binario adecuado; terminal; proyecto de prueba; cuenta o backend local.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/openai/codex/blob/main/README.md
@@ -77,7 +77,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gemini CLI (`gemini-cli`)
 
 - **Repo:** https://github.com/google-gemini/gemini-cli · Apache-2.0 · nivel 1 · 65/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Tiene ~109k estrellas (v0.68.0), pero su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for…
+- **Qué es:** Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for GitHub.
 - **Cuándo elegirlo:** Casos: Estudiar un agente empresarial de Google; Planificar una migración de CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Node; acceso empresarial Code Assist o credenciales admitidas; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node; acceso empresarial Code Assist o credenciales admitidas; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/google-gemini/gemini-cli/blob/main/README.md
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qwen Code (`qwen-code`)
 
 - **Repo:** https://github.com/QwenLM/qwen-code · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 - **Cuándo elegirlo:** Casos: pedir desde la terminal cambios y pruebas en un repositorio; usar un modelo local o de Qwen como agente de código sin depender de un único proveedor. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; hardware model_dependent; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @qwen-code/qwen-code@latest` — fuente: https://github.com/QwenLM/qwen-code/blob/main/README.md
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Open Interpreter (`open-interpreter`)
 
 - **Repo:** https://github.com/openinterpreter/openinterpreter · Apache-2.0 · nivel 1 · 57/100
-- **Qué es:** Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0.
+- **Qué es:** Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0. El proyecto Python original sigue como fork comunitario (endolith/open-interpreter).
 - **Cuándo elegirlo:** Casos: Probar un agente con distintos harnesses; Reutilizar un cliente del SDK de Codex.
 - **Requisitos:** nivel 1: preparación sencilla; Terminal; instalador del sistema; proveedor configurado; carpeta de prueba; hardware prerequisites; API de IA: depends; Terminal; instalador del sistema; proveedor configurado; carpeta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://www.openinterpreter.com/install | sh` — fuente: https://github.com/openinterpreter/openinterpreter/blob/main/README.md
@@ -142,7 +142,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiMo-Code (`mimo-code`)
 
 - **Repo:** https://github.com/XiaomiMiMo/MiMo-Code · MIT · nivel 2 · 50/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Tiene ~14k estrellas (v0.1.17).
+- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente de terminal; Estudiar memoria y herramientas del proyecto.
 - **Requisitos:** nivel 2: preparación media; Terminal; cuenta o proveedor admitido; carpeta de prueba; hardware prerequisites; API de IA: opcional; Terminal; cuenta o proveedor admitido; carpeta de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/XiaomiMiMo/MiMo-Code/blob/main/README.md
@@ -154,7 +154,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Aider (`aider`)
 
 - **Repo:** https://github.com/Aider-AI/aider · Apache-2.0 · nivel 1 · 49/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Es maduro (~50k estrellas, v0.86.0), pero su último cambio es de mayo de 2026.
+- **Qué es:** Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Su última versión es la v0.86.0 (9 de agosto de 2025) y su último commit, del 22 de mayo de 2026.
 - **Cuándo elegirlo:** Casos: Corregir una función pequeña; Programar en pareja desde terminal.
 - **Requisitos:** nivel 1: preparación sencilla; Python; Git; proveedor o modelo local; repositorio de prueba; hardware prerequisites; API de IA: opcional; Python; Git; proveedor o modelo local; repositorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Aider-AI/aider/blob/main/README.md

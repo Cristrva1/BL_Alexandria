@@ -47,9 +47,9 @@ Grupo **Cookbooks y ejemplos de apps con LLM**: OpenAI Cookbook ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Awesome LLM Apps](awesome-llm-apps.md) ⭐ recomendado | 75 | Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM. |
-| 2 | **OpenAI Cookbook** (esta ficha) | 58 | Si buscas esto: ejemplos y guías oficiales en notebooks para usar la API de OpenAI en casos reales. |
-| 3 | [Claude Cookbooks](claude-cookbooks.md) | 53 | Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización. |
+| 1 | [Awesome LLM Apps](awesome-llm-apps.md) ⭐ recomendado | 75 | Si quieres recorrer ejemplos ejecutables de agentes, RAG y MCP con varios proveedores y adaptar uno. |
+| 2 | **OpenAI Cookbook** (esta ficha) | 58 | Si ya usas la API de OpenAI y necesitas un ejemplo oficial en notebook para una tarea concreta. |
+| 3 | [Claude Cookbooks](claude-cookbooks.md) | 53 | Si ya usas la API de Claude y necesitas una receta oficial en notebook: herramientas, RAG, caché o evaluaciones. |
 
 ## Acceso, coste y equipo
 

@@ -49,9 +49,9 @@ Grupo **Frameworks de agentes en TypeScript**: LangGraph.js ocupa la posición 3
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 68 | Si buscas esto: toolkit TypeScript de Vercel para apps con IA: streaming, herramientas, agentes y UI de chat. |
-| 2 | [Mastra](mastra.md) | 65 | Si buscas esto: framework TypeScript para agentes, workflows, RAG y evaluaciones, de los creadores de Gatsby. |
-| 3 | **LangGraph.js** (esta ficha) | 60 | Si buscas esto: versión TypeScript de LangGraph para agentes con estado como grafos en Node o el navegador. |
+| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 68 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
+| 2 | [Mastra](mastra.md) | 65 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
+| 3 | **LangGraph.js** (esta ficha) | 60 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
 
 ## Acceso, coste y equipo
 

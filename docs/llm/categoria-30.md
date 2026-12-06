@@ -26,14 +26,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 | `manim` | motores | Motor de animación en Python para videos matemáticos explicativos, creado por… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `moviepy` | motores | Librería Python para editar video por código: cortes, concatenaciones, títulos… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `revideo` | motores | Motor TypeScript para crear vídeos con código y renderizarlos sin interfaz… | 2 Intermedio | 51 | MIT (OSI permisiva) | alternativa |
-| `openmontage` | skills-video | Pipelines y herramientas para producir video con un agente,recursos… | 2 Intermedio | 72 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `openmontage` | skills-video | Pipelines y herramientas para producir video con un agente, recursos propios… | 2 Intermedio | 72 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `brag` | skills-video | Skills para que un agente convierta un proyecto o sitio en un video breve de… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
 | `ffmpeg-skill` | skills-video | Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
 | `video-shotcraft` | skills-video | Skill para crear videos de producto editables con Remotion, composición de… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `openfilm` | skills-video | Herramientas y skill para que un agente cree proyectos de video y permita… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
-| `lemo-opuscar` | skills-video | Biblioteca de estilos para video por código orientada a Claude,con licencias… | 2 Intermedio | 65 | MIT (código) + CC-BY-NC-4.0 (docs) + CC-BY-4.0 (demos) (source-available) | sin grupo |
+| `lemo-opuscar` | skills-video | Biblioteca de estilos para video por código orientada a Claude, con licencias… | 2 Intermedio | 65 | MIT (código) + CC-BY-NC-4.0 (docs) + CC-BY-4.0 (demos) (source-available) | sin grupo |
 | `rea-video` | skills-video | Herramienta y skills para descomponer un video plano por plano y documentar… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `video-use` | skills-video | Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
+| `video-use` | skills-video | Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `papermorph` | skills-video | Skill que convierte libros en experiencias web animadas y narradas, con… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `srt-whiteboard-animation` | skills-video | Skill para crear animaciones de pizarra con trazos y contenido organizados a… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `claude-animated-shorts` | skills-video | Skill de Claude para crear cortos animados por código combinando personajes y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
@@ -51,7 +51,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### HyperFrames (`hyperframes`)
 
 - **Repo:** https://github.com/heygen-com/hyperframes · Apache-2.0 · nivel 1 · 73/100 · recomendado en «Video y escenas por código»
-- **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales.
+- **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video explicativo por código; Crear una pieza de presentación con HTML.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22+; FFmpeg; composición pequeña; agente opcional; hardware prerequisites; API de IA: opcional; Node 22+; FFmpeg; composición pequeña; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx hyperframes init my-video` — fuente: https://github.com/heygen-com/hyperframes/blob/main/README.md
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### manim (`manim-community`)
 
 - **Repo:** https://github.com/ManimCommunity/manim · MIT · nivel 2 · 71/100 · recomendado en «Animaciones matemáticas (Manim)»
-- **Qué es:** Manim Community Edition (ManimCE), fork comunitario de 3b1b/manim para animaciones matemáticas explicativas. Doble licencia MIT (3blue1brown LLC y Manim Community Developers). Es madura y activa (~43k estrellas, v0.22.1).
+- **Qué es:** Manim Community Edition (ManimCE), fork comunitario de 3b1b/manim para animaciones matemáticas explicativas. Doble licencia MIT (3blue1brown LLC y Manim Community Developers).
 - **Cuándo elegirlo:** Casos: Preparar una explicación matemática; Crear una animación de geometría.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de la versión; LaTeX según escena; equipo; hardware prerequisites; API de IA: no; Python; dependencias de la versión; LaTeX según escena; equipo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install manim` — fuente: https://github.com/ManimCommunity/manim/blob/main/docs/source/installation.rst
@@ -75,7 +75,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### remotion (`remotion`)
 
 - **Repo:** https://github.com/remotion-dev/remotion · Remotion License (no OSI) · nivel 2 · 68/100 · alternativa en «Video y escenas por código»
-- **Qué es:** Remotion, framework de React para crear vídeos por código, de remotion-dev. Licencia «Remotion License» especial (GitHub muestra NOASSERTION): exige licencia de empresa en algunos casos. Es maduro (~73k estrellas, v4.0.543).
+- **Qué es:** Remotion, framework de React para crear vídeos por código, de remotion-dev. Licencia «Remotion License» especial (GitHub muestra NOASSERTION): exige licencia de empresa en algunos casos.
 - **Cuándo elegirlo:** Casos: Crear una plantilla de video con datos; Preparar títulos animados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto React; recursos propios; licencia según uso; agente opcional; hardware prerequisites; API de IA: opcional; Node; proyecto React; recursos propios; licencia según uso; agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx create-video@latest` — fuente: https://github.com/remotion-dev/remotion/blob/main/README.md
@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mediabunny (`mediabunny`)
 
 - **Repo:** https://github.com/Vanilagy/mediabunny · MPL-2.0 · nivel 2 · 65/100
-- **Qué es:** Mediabunny, librería JavaScript para leer, escribir y convertir medios (MP4, WebM, MP3, HLS) directamente en el navegador, de @Vanilagy. Licencia MPL-2.0. Es activa (~7.5k estrellas, v1.66.0) y la patrocina, entre otros, Remotion.
+- **Qué es:** Mediabunny, librería JavaScript para leer, escribir y convertir medios (MP4, WebM, MP3, HLS) directamente en el navegador, de @Vanilagy. Licencia MPL-2.0. La patrocina, entre otros, Remotion.
 - **Cuándo elegirlo:** Casos: Procesar video dentro de una aplicación web; Construir una herramienta de conversión en navegador.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba; hardware prerequisites; API de IA: no; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install mediabunny` — fuente: https://github.com/Vanilagy/mediabunny/blob/main/README.md
@@ -110,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Manim (ManimGL) (`manim`)
 
 - **Repo:** https://github.com/3b1b/manim · MIT · nivel 2 · 54/100 · alternativa en «Animaciones matemáticas (Manim)»
-- **Qué es:** ManimGL, motor de animación programática para vídeos matemáticos explicativos, creado por el autor de 3Blue1Brown (@3b1b). Licencia MIT. Tiene ~97k estrellas (v1.7.2); es la versión personal del autor, distinta de la edición comunitaria.
+- **Qué es:** ManimGL, motor de animación programática para vídeos matemáticos explicativos, creado por el autor de 3Blue1Brown (@3b1b). Licencia MIT. Es la versión personal del autor, distinta de la edición comunitaria.
 - **Cuándo elegirlo:** Casos: Explicar una transformación matemática; Preparar una animación geométrica.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña; hardware prerequisites; API de IA: no; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/3b1b/manim/blob/master/README.md
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MoviePy (`moviepy`)
 
 - **Repo:** https://github.com/Zulko/moviepy · MIT · nivel 2 · 54/100 · alternativa en «Video y escenas por código»
-- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. Es madura (~15k estrellas, v2.2.1); la v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
+- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. La v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
 - **Cuándo elegirlo:** Casos: Automatizar variantes de un video; Componer clips y rótulos desde Python.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba; hardware prerequisites; API de IA: no; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install moviepy` — fuente: https://github.com/Zulko/moviepy/blob/master/README.md
@@ -154,7 +154,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenMontage (`openmontage`)
 
 - **Repo:** https://github.com/OpenMontageInc/OpenMontage · AGPL-3.0 · nivel 2 · 72/100 · recomendado en «Skills y flujos de producción de video»
-- **Qué es:** OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Creado en marzo de 2026, tiene ~81k estrellas, una cifra inusual; el README anuncia un nuevo producto en…
+- **Qué es:** OpenMontage, «sistema de producción de vídeo agéntico» open source, de OpenMontageInc (antes calesthio). Licencia AGPL-3.0. Se creó en marzo de 2026 y el README anuncia un nuevo producto en preparación.
 - **Cuándo elegirlo:** Casos: Preparar un video con recursos locales; Comparar un pipeline con servicios opcionales.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; Node; FFmpeg; dependencias de la ruta; material autorizado; hardware prerequisites; API de IA: opcional; Python; Node; FFmpeg; dependencias de la ruta; material autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md
@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### brag (`brag`)
 
 - **Repo:** https://github.com/latent-spaces/brag · MIT · nivel 2 · 71/100
-- **Qué es:** /brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Creado en junio de 2026, tiene ~22k estrellas (v0.6.0).
+- **Qué es:** /brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Se creó en junio de 2026.
 - **Cuándo elegirlo:** Casos: Presentar una demo de producto; Preparar una pieza de lanzamiento.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente; runtime y FFmpeg según variante; sitio propio de prueba; hardware prerequisites; API de IA: opcional; Agente; runtime y FFmpeg según variante; sitio propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/latent-spaces/brag --skill brag-slim` — fuente: https://github.com/latent-spaces/brag/blob/main/README.md
@@ -205,7 +205,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openfilm (`openfilm`)
 
 - **Repo:** https://github.com/openfilm/openfilm · MIT · nivel 2 · 66/100
-- **Qué es:** OpenFilm, «agente de vídeo con IA open source»: formato, CLI, Studio y app de escritorio, de openfilm. Licencia MIT (el nombre y el logo son marcas). Creado en octubre de 2026, tiene ~7.6k estrellas (v0.3.2).
+- **Qué es:** OpenFilm, «agente de vídeo con IA open source»: formato, CLI, Studio y app de escritorio, de openfilm. Licencia MIT (el nombre y el logo son marcas). Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video editable; Revisar el resultado de un agente en un editor.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node 22.2+; FFmpeg; Git para versiones; agente; recursos propios; hardware prerequisites; API de IA: opcional; Node 22.2+; FFmpeg; Git para versiones; agente; recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add openfilm/openfilm` — fuente: https://github.com/openfilm/openfilm/blob/main/README.md
@@ -232,7 +232,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rea-video (`rea-video`)
 
 - **Repo:** https://github.com/JuneYaooo/rea-video · Apache-2.0 · nivel 2 · 62/100
-- **Qué es:** rea-video, herramienta y skill para hacer ingeniería inversa de vídeos plano a plano, de @JuneYaooo. Licencia Apache-2.0. Es muy reciente (octubre de 2026, ~9.3k estrellas, v0.1.0).
+- **Qué es:** rea-video, herramienta y skill para hacer ingeniería inversa de vídeos plano a plano, de @JuneYaooo. Licencia Apache-2.0. Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar ritmo de una pieza; Preparar un plan de recreación con material propio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.10; FFmpeg; video autorizado; modelo con visión solo si eliges revisión AI; hardware prerequisites; API de IA: opcional; Python >=3.10; FFmpeg; video autorizado; modelo con visión solo si eliges revisión AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"` — fuente: https://github.com/JuneYaooo/rea-video/blob/main/skills/rea-video/references/setup.md
@@ -243,7 +243,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### video-use (`video-use`)
 
 - **Repo:** https://github.com/browser-use/video-use · MIT · nivel 2 · 60/100 · alternativa en «Skills y flujos de producción de video»
-- **Qué es:** video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Creado en abril de 2026, tiene ~31k estrellas y no cambia desde octubre de 2026.
+- **Qué es:** video-use, edición de vídeo con Claude Code y FFmpeg, de browser-use. Licencia MIT. Se creó en abril de 2026 y no cambia desde octubre de 2026.
 - **Cuándo elegirlo:** Casos: Editar una entrevista propia; Seleccionar tomas de un tutorial.
 - **Requisitos:** nivel 2: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP), requiere clave de API; Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs; hardware prerequisites; API de IA: sí; Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/browser-use/video-use ~/Developer/video-use` — fuente: https://github.com/browser-use/video-use/blob/main/README.md
@@ -266,7 +266,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### srt-whiteboard-animation (`srt-whiteboard-animation`)
 
 - **Repo:** https://github.com/geeklee/srt-whiteboard-animation · MIT · nivel 2 · 48/100
-- **Qué es:** SRT 白板动画, skill que convierte subtítulos SRT en vídeos de pizarra dibujados a mano siguiendo la narración, de @geeklee. Licencia MIT. Tiene ~5.6k estrellas (v1.0.0) y el README está en chino.
+- **Qué es:** SRT 白板动画, skill que convierte subtítulos SRT en vídeos de pizarra dibujados a mano siguiendo la narración, de @geeklee. Licencia MIT. El README está en chino.
 - **Cuándo elegirlo:** Casos: Crear una explicación de pizarra; Prototipar una secuencia narrada.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con skill; Python y renderizadores del proyecto; SRT y recursos autorizados; hardware prerequisites; API de IA: no; Agente con skill; Python y renderizadores del proyecto; SRT y recursos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/geeklee/srt-whiteboard-animation/blob/main/README.md
@@ -316,7 +316,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Remotion Agent Skills (`skills-remotion`)
 
 - **Repo:** https://github.com/remotion-dev/skills · — · nivel 1 · 42/100
-- **Qué es:** Remotion Agent Skills, skills oficiales de Remotion con buenas prácticas para que agentes de código (Claude Code, Codex, Kimi Code, Cursor) trabajen en proyectos Remotion. GitHub no detecta licencia. Tiene ~7.3k estrellas.
+- **Qué es:** Remotion Agent Skills, skills oficiales de Remotion con buenas prácticas para que agentes de código (Claude Code, Codex, Kimi Code, Cursor) trabajen en proyectos Remotion. GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Aprender Remotion con un agente; Preparar una plantilla de video.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proyecto Remotion; Node; recursos propios; hardware prerequisites; API de IA: opcional; Agente compatible; proyecto Remotion; Node; recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add remotion-dev/skills` — fuente: https://github.com/remotion-dev/skills/blob/main/README.md
@@ -354,7 +354,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### videofy_minimal (`videofy-minimal`)
 
 - **Repo:** https://github.com/schibsted/videofy_minimal · Apache-2.0 · nivel 2 · 42/100
-- **Qué es:** Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0.
+- **Qué es:** Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0. No cambia desde marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una noticia para señalización; Probar una pieza informativa breve.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado; hardware prerequisites; API de IA: sí; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/schibsted/videofy_minimal/blob/main/README.md

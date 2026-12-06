@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Tiene ~82k estrellas y está activo; el README es muy promocional (swarms, federación, ruOS).
+Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Está activo y su README tiene un tono promocional (swarms, federación, ruOS).
 
 ## ¿Qué hace?
 

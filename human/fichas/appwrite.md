@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.
+Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Backends como servicio auto-hospedados**: Appwrite ocupa la posición 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [supabase](supabase.md) ⭐ recomendado | 76 | Si buscas esto: plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras funciones de backend para aplicaciones. |
-| 2 | **Appwrite** (esta ficha) | 72 | Si buscas esto: plataforma de backend abierta orientada a agentes y desarrolladores: autenticación, bases de datos, almacenamiento, funciones, mensajería, tiempo real y hosting, con MCP. |
+| 1 | [supabase](supabase.md) ⭐ recomendado | 76 | Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor. |
+| 2 | **Appwrite** (esta ficha) | 72 | Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados. |
 
 ## Acceso, coste y equipo
 

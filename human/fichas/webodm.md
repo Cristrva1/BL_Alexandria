@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Es maduro (~4.3k estrellas, v4.0.1) y desde abril de 2026 es independiente de OpenDroneMap.
+WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Desde abril de 2026 es independiente de OpenDroneMap.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Fotogrametría con drones**: WebODM ocupa la posición 1 de 2 (recomenda
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **WebODM** (esta ficha) ⭐ recomendado | 60 | Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. |
-| 2 | [ODM](odm.md) | 58 | Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. |
+| 1 | **WebODM** (esta ficha) ⭐ recomendado | 60 | Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal. |
+| 2 | [ODM](odm.md) | 58 | Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores. |
 
 ## Acceso, coste y equipo
 

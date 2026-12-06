@@ -48,7 +48,7 @@ Grupo **Bibliotecas de componentes React**: Material UI ocupa la posición 3 de 
 |---:|---|---:|---|
 | 1 | [Ant Design](ant-design.md) ⭐ recomendado | 77 | Si construyes paneles empresariales densos en datos. |
 | 2 | [ui](ui.md) | 73 | Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui). |
-| 3 | **Material UI** (esta ficha) | 70 | Si quieres Material Design y la biblioteca de componentes React más usada. |
+| 3 | **Material UI** (esta ficha) | 70 | Si quieres componentes React que sigan Material Design de Google. |
 | 4 | [Chakra UI](chakra-ui.md) | 64 | Si priorizas accesibilidad y estilos por props. |
 | 5 | [heroui](heroui.md) | 62 | Si quieres componentes bonitos sobre Tailwind (antes NextUI). |
 | 6 | [Mantine](mantine.md) | 58 | Si quieres componentes y hooks completos con buena documentación y poca configuración. |

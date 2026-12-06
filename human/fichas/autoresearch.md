@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/karpathy/auto
 
 ## ¿Qué es?
 
-autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia). Tiene ~100k estrellas y está inactivo desde marzo de 2026.
+autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia). Su último commit es del 26 de marzo de 2026.
 
 ## ¿Qué hace?
 
@@ -56,11 +56,11 @@ Estado en GitHub: activo · último push 2026-03-26 (consultado el 2026-11-15).
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
 | Antigravity | Integración no documentada |
-| Modelos locales | Modelos locales documentados. Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes |
+| Modelos locales | Modelos locales documentados. Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes |
 | Coste | Consumo del agente que ya utilizas. Usa el plan del agente y cómputo para entrenar el modelo local; el código actual necesita GPU NVIDIA |
 | Equipo | Preparación según la ruta elegida. GPU NVIDIA; Python 3.10+; uv; agente y presupuesto de cómputo |
 
-Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
+Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
 
 ## Cómo empezar
 
@@ -112,7 +112,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Estudiar optimización de entrenamiento; Aprender a registrar experimentos reproducibles | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
+**Limitaciones:** Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes
 
 ## Stack y modelos
 

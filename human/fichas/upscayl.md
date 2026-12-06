@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl. Muy popular y con versiones frecuentes (v2.15 según el README).
+Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl.
 
 ## ¿Qué hace?
 

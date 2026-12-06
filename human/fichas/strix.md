@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. Es muy activa (~76k estrellas, v1.7.1); el README distingue la versión open source de otras opciones en strix.ai.
+Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Pentesting autónomo con agentes**: strix ocupa la posición 1 de 2 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **strix** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos locales y acceso documentado de ChatGPT. |
-| 2 | [shannon](shannon.md) | 63 | Si buscas esto: agente para analizar código y comprobar vulnerabilidades de aplicaciones web y APIs dentro de un alcance autorizado. |
+| 1 | **strix** (esta ficha) ⭐ recomendado | 72 | Si quieres evaluar un agente de pruebas de seguridad de código abierto (Apache-2.0), con modelos por API o locales, solo sobre aplicaciones propias o autorizadas. |
+| 2 | [shannon](shannon.md) | 63 | Si quieres que el agente lea el código fuente y demuestre cada hallazgo con un exploit (AGPL-3.0), solo en entornos propios o autorizados y nunca en producción, como exige su README. |
 
 ## Acceso, coste y equipo
 

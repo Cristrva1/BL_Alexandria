@@ -27,7 +27,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### machine-learning-for-trading (`machine-learning-for-trading`)
 
 - **Repo:** https://github.com/stefan-jansen/machine-learning-for-trading · MIT · nivel 1 · 63/100
-- **Qué es:** Código de *Machine Learning for Trading* (3.ª edición) de Stefan Jansen: 27 capítulos y nueve casos de estudio. El código es MIT; el contenido del libro está protegido. Es muy popular (~22k estrellas, v3.1.0-artifacts).
+- **Qué es:** Código de *Machine Learning for Trading* (3.ª edición) de Stefan Jansen: 27 capítulos y nueve casos de estudio. El código es MIT; el contenido del libro está protegido.
 - **Cuándo elegirlo:** Casos: Aprender investigación cuantitativa; Estudiar costes y sesgos de un backtest.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Docker o entorno del capítulo; datasets; cuaderno elegido; hardware prerequisites; API de IA: opcional; Docker o entorno del capítulo; datasets; cuaderno elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up ml4t` — fuente: https://github.com/stefan-jansen/machine-learning-for-trading/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0. Tiene ~69k estrellas (rust-v0.0.61); el proyecto Python original sigue como fork comunitario (endolith/open-interpreter).
+Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0. El proyecto Python original sigue como fork comunitario (endolith/open-interpreter).
 
 ## ¿Qué hace?
 

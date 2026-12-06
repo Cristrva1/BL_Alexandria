@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 2 de 3)
 
-Categoría 16 completa (146 repos, 14 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -17,28 +17,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 Índice y tabla de decisión completa: `categoria-16.md`.
 
 ## Fichas
-
-### masscan (`masscan`)
-
-- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 51/100
-- **Qué es:** Port scanner asíncrono de Robert David Graham.
-- **Cuándo elegirlo:** Casos: barrer un rango RFC1918 de lab; validar exposición de un /24 propio.
-- **Requisitos:** nivel 2: preparación media; C, Makefile; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/robertdavidgraham/masscan/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Compila con `make` tras clonar o usa el paquete, y escanea solo un rango de laboratorio. Éxito: Obtienes puertos abiertos a alta velocidad.
-- **Combina con:** `nmap`, `rustscan`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
-
-### Metasploit Framework (`metasploit`)
-
-- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 73/100
-- **Qué es:** Framework de explotación de código abierto (licencia de estilo BSD; ver COPYING) de Rapid7 y la comunidad. Estándar del sector desde hace más de 15 años; Rapid7 vende Metasploit Pro aparte.
-- **Cuándo elegirlo:** Casos: validar en un laboratorio si una vulnerabilidad conocida es explotable; practicar post-explotación y escalada en máquinas vulnerables de entrenamiento.
-- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Ruby, Dockerfile, Gemfile, docker-compose.yml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/rapid7/metasploit-framework/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Metasploit con los instaladores oficiales en una VM de laboratorio y arranca `msfconsole` para buscar un módulo auxiliar de escaneo. Éxito: La consola muestra los módulos disponibles y sus opciones.
-- **Combina con:** `nmap` [16/reconocimiento], `hashcat` [16/pruebas], `john` [16/pruebas], `bloodhound` [16/ad-interno]
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Mantén Metasploit en una VM o laboratorio aislado; los antivirus suelen detectar sus cargas útiles.
 
 ### PEASS-ng (`peass-ng`)
 
@@ -156,7 +134,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### BloodHound Community Edition (`bloodhound`)
 
 - **Repo:** https://github.com/SpecterOps/BloodHound · Apache-2.0 · nivel 3 · 71/100
-- **Qué es:** Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. Muy usada por equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.
+- **Qué es:** Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. La usan equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.
 - **Cuándo elegirlo:** Casos: identificar rutas de escalada hacia administrador de dominio en tu propio AD; priorizar qué permisos excesivos corregir primero.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Go, go.mod, package.json, pyproject.toml; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/SpecterOps/BloodHound/blob/main/README.md
@@ -233,7 +211,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### CrowdSec (`crowdsec`)
 
 - **Repo:** https://github.com/crowdsecurity/crowdsec · MIT · nivel 2 · 76/100 · recomendado en «Bloqueo de IP por comportamiento»
-- **Qué es:** Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago. Muy activa.
+- **Qué es:** Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.
 - **Cuándo elegirlo:** Casos: bloquear ataques de fuerza bruta a SSH o paneles web de tu servidor; proteger un proxy inverso con WAF y lista comunitaria de IP maliciosas.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/crowdsecurity/crowdsec/blob/master/README.md
@@ -245,7 +223,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Wazuh (`wazuh`)
 
 - **Repo:** https://github.com/wazuh/wazuh · GPL-2.0 + AGPL-3.0 (partes) · nivel 3 · 75/100
-- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). Muy madura; la empresa vende cloud y soporte.
+- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.
 - **Cuándo elegirlo:** Casos: vigilar los servidores de tu laboratorio o pyme con alertas centralizadas; auditar cumplimiento (PCI DSS, CIS) y detectar cambios en archivos críticos.
 - **Requisitos:** nivel 3: preparación pesada; C++; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wazuh/wazuh/blob/main/README.md
@@ -260,7 +238,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Cuándo elegirlo:** Casos: consultar procesos escuchando puertos en flotas de lab; montar hunts SQL sobre cambios de persistencia.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, Makefile; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/osquery/osquery/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala el paquete desde https://osquery.io/downloads y abre `osqueryi` con una query de prueba. Éxito: Ves filas SQL del host.
+- **Primera prueba propuesta (no ejecutada):** Instala el paquete desde https://github.com/osquery/osquery/releases/latest y abre `osqueryi` con una query de prueba. Éxito: Ves filas SQL del host.
 - **Combina con:** `wazuh`, `velociraptor` [16/ir-forense], `sigma`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
@@ -321,7 +299,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Suricata (`suricata`)
 
 - **Repo:** https://github.com/OISF/suricata · GPL-2.0 · nivel 4 · 62/100
-- **Qué es:** Motor IDS/IPS open source de la OISF, estándar de facto junto a Zeek en SOC.
+- **Qué es:** Motor IDS/IPS open source de la OISF, que puede usarse junto a Zeek en un SOC.
 - **Cuándo elegirlo:** Casos: desplegar un sensor IDS en el perímetro de un lab; validar firmas contra tráfico de un ejercicio Red Team.
 - **Requisitos:** nivel 4: preparación difícil; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OISF/suricata/blob/main/README.md
@@ -407,7 +385,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Trivy (`trivy`)
 
 - **Repo:** https://github.com/aquasecurity/trivy · Apache-2.0 · nivel 1 · 79/100 · recomendado en «Escáneres de vulnerabilidades de contenedores»
-- **Qué es:** Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Muy popular y maduro; Aqua ofrece una plataforma comercial aparte.
+- **Qué es:** Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Aqua ofrece una plataforma comercial aparte.
 - **Cuándo elegirlo:** Casos: escanear una imagen Docker antes de desplegarla; generar un SBOM y revisar dependencias vulnerables de un proyecto en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install trivy` — fuente: https://github.com/aquasecurity/trivy/blob/main/README.md
@@ -512,18 +490,18 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### rea (`rea`)
 
 - **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 75/100
-- **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT.
+- **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
 - **Cuándo elegirlo:** Casos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node y npm; agente; herramientas nativas solo según formato; programa propio; hardware prerequisites; API de IA: no; Node y npm; agente; herramientas nativas solo según formato; programa propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx rea-agents setup` — fuente: https://github.com/morluto/rea/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Analiza estáticamente un pequeño proyecto JavaScript propio y revisa el informe y sus rutas de archivos Éxito: Puedes contrastar cada elemento con el código del proyecto
-- **Combina con:** `claude-code` [20/terminal], `ghidra` [16/reversing], `jadx` [16/reversing], `codex` [20/terminal], `awesome-ai-reverse-engineering` [16/referencias], `awesome-reverse-engineering` [16/referencias]
+- **Combina con:** `claude-code` [20/terminal], `ghidra` [16/reversing], `jadx` [16/reversing], `codex` [20/terminal], `awesome-reverse-engineering` [16/referencias], `bla` [16/defensa]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Revisa qué escribe el setup en la configuración de tu agente. Úsalo solo con software propio o con autorización escrita. Los backends tienen requisitos distintos; el setup propone cambios de cliente y conserva copias; no todos los formatos funcionan solo con Node.
 
 ### strix (`strix`)
 
 - **Repo:** https://github.com/usestrix/strix · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Pentesting autónomo con agentes»
-- **Qué es:** Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. Es muy activa (~76k estrellas, v1.7.1); el README distingue la versión open source de otras opciones en strix.ai.
+- **Qué es:** Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.
 - **Cuándo elegirlo:** Casos: Estudiar una revisión de seguridad en laboratorio; Integrar un escaneo autorizado en CI de prueba.
 - **Requisitos:** nivel 2: preparación media; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado; hardware prerequisites; API de IA: depends; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -sSL https://strix.ai/install | bash` — fuente: https://github.com/usestrix/strix/blob/main/README.md
@@ -535,7 +513,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### shannon (`shannon`)
 
 - **Repo:** https://github.com/KeygraphHQ/shannon · AGPL-3.0 · nivel 2 · 63/100 · alternativa en «Pentesting autónomo con agentes»
-- **Qué es:** Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0. Es muy activo (~52k estrellas, v3.5.1).
+- **Qué es:** Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Evaluar una app propia en un laboratorio; Comparar evidencias y veredictos de una prueba autorizada.
 - **Requisitos:** nivel 2: preparación media; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local; hardware prerequisites; API de IA: depends; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx @keygraph/shannon@latest` — fuente: https://github.com/KeygraphHQ/shannon/blob/main/README.md
@@ -614,6 +592,28 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/DefectDojo/django-DefectDojo && cd django-DefectDojo && docker compose up` — fuente: https://github.com/DefectDojo/django-DefectDojo/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Clona el repo y levanta la versión de prueba con Docker Compose como indica el README; importa un informe de un escáner propio. Éxito: Ves los hallazgos deduplicados asociados a un producto y a una prueba.
 - **Combina con:** `semgrep`, `zaproxy` [16/pruebas], `trivy` [16/nube-contenedores], `nuclei` [16/pruebas], `dependency-track`, `dependency-check`
+
+### OWASP Threat Dragon (`threat-dragon`)
+
+- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Modelado de amenazas»
+- **Qué es:** Proyecto OWASP de código abierto para modelado de amenazas con diagramas.
+- **Cuándo elegirlo:** Casos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura.
+- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker pull threatdragon/owasp-threat-dragon:stable` — fuente: https://github.com/OWASP/threat-dragon/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga el instalador de escritorio desde las releases oficiales o la imagen Docker del README y crea un modelo de ejemplo. Éxito: Obtienes un diagrama con amenazas asociadas y un informe exportable.
+- **Combina con:** `asvs` [16/referencias], `cheatsheetseries` [16/referencias], `owasp-top10` [16/referencias]
+- **Alternativas:** `pytm`
+
+### bla (`bla`)
+
+- **Repo:** https://github.com/qybaihe/bla · MIT · nivel 2 · 69/100
+- **Qué es:** BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Creado en octubre de 2026.
+- **Cuándo elegirlo:** Casos: Estudiar protección de artefactos propios; Evaluar compatibilidad de un endurecimiento con tus pruebas.
+- **Requisitos:** nivel 2: preparación media; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx bla-agents setup` — fuente: https://github.com/qybaihe/bla/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Inspecciona una protección en una copia pequeña y compara comportamiento y diferencias antes de adoptarla Éxito: Puedes identificar qué transforma y qué pruebas conservarían la función original
+- **Combina con:** `rea` [16/agentes], `claude-code` [20/terminal], `frida` [16/reversing]
+- **Riesgos y avisos:** Sin alternativas declaradas. Mide si la ofuscación compensa su coste de mantenimiento. Sus tablas de eficacia son pruebas del autor y no demuestran que el software sea imposible de analizar ni que una transformación preserve todo caso.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.
+Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.
 
 ## ¿Qué hace?
 

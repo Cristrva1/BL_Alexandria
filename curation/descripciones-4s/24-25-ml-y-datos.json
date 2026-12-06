@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "unsloth": {
-   "que_es": "Unsloth, app de escritorio y librería para ejecutar y entrenar modelos en local, de unslothai. Tiene licencia dual: el núcleo es Apache-2.0 y componentes opcionales como la UI de Unsloth Studio son AGPL-3.0. Es muy popular (~80k estrellas) y sus releases siguen en beta (v0.1.917-beta).",
+   "que_es": "Unsloth, app de escritorio y librería para ejecutar y entrenar modelos en local, de unslothai. Tiene licencia dual: el núcleo es Apache-2.0 y componentes opcionales como la UI de Unsloth Studio son AGPL-3.0. Sus releases se publican con la etiqueta beta.",
    "que_hace": "Ejecuta y entrena LLM, modelos de difusión, TTS, embeddings y de decisión en formatos GGUF, MLX y otros. Según el proyecto, el fine-tuning es unas 2 veces más rápido y usa ~70% menos VRAM sin perder precisión (afirmación propia). Exporta a GGUF, NVFP4 o FP8 y puede lanzar agentes sobre modelos locales (`unsloth start claude --model …`).",
    "como_lo_hace": "Hay apps nativas para Windows, macOS y Linux; la librería se instala con `uv pip install unsloth --torch-backend=auto`. Se apoya en PyTorch, Transformers y TRL, y conviene una GPU NVIDIA para entrenar. Ofrece notebooks gratuitos en Colab.",
    "combina_con": [
@@ -56,7 +56,7 @@
    }
   },
   "pytorch": {
-   "que_es": "PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION). Es muy madura (~106k estrellas, v2.15.0).",
+   "que_es": "PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION).",
    "que_hace": "Ofrece cálculo de tensores tipo NumPy en GPU, redes neuronales con autograd basado en cinta, ejecución imperativa y compilación (`torch.compile`). Es la base de la mayoría de librerías modernas de modelos.",
    "como_lo_hace": "Se instala con binarios por plataforma (pip o conda, con selector CUDA, ROCm o CPU en pytorch.org) o desde el código fuente. Soporta GPU NVIDIA (CUDA), AMD (ROCm), Intel y Jetson.",
    "combina_con": [
@@ -92,7 +92,7 @@
    }
   },
   "llama-factory": {
-   "que_es": "LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Es maduro (~76k estrellas, v0.9.5) y está citado por empresas como Amazon y NVIDIA.",
+   "que_es": "LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Según su README, lo usan Amazon, NVIDIA y Aliyun, entre otros.",
    "que_hace": "Admite SFT, preentrenamiento, reward modeling, PPO, DPO, KTO y otros métodos, con LoRA, QLoRA y entrenamiento completo. LlamaBoard (Gradio) permite configurar el entrenamiento sin código, e incluye inferencia con API estilo OpenAI.",
    "como_lo_hace": "Se instala desde el repo con pip (extras para métricas, DeepSpeed, etc.) o se usa en Colab o PAI-DSW. La inferencia rápida usa workers de vLLM o SGLang (`infer_backend: vllm`). El README promociona otro proyecto del autor (PenguinHarness) y a sus patrocinadores.",
    "combina_con": [
@@ -138,7 +138,7 @@
    }
   },
   "timesfm": {
-   "que_es": "TimesFM, modelo fundacional preentrenado de Google Research para pronóstico de series temporales (artículo en ICML 2024). El código es Apache-2.0 y la licencia de los pesos cambia por versión. Tiene ~36k estrellas y su versión actual es TimesFM 3.0; el README aclara que esta versión abierta no es un producto oficial de Google.",
+   "que_es": "TimesFM, modelo fundacional preentrenado de Google Research para pronóstico de series temporales (artículo en ICML 2024). El código es Apache-2.0 y la licencia de los pesos cambia por versión. Según su README (consultado el 5 de diciembre de 2026), la versión más reciente es TimesFM 3.0; también aclara que esta versión abierta no es un producto oficial de Google.",
    "que_hace": "Hace pronósticos zero-shot de series temporales; TimesFM 3 añade pronóstico multivariante. Google también lo ofrece en BigQuery ML, Google Sheets (Connected Sheets) y Vertex Model Garden.",
    "como_lo_hace": "Se instala con pip y carga checkpoints desde Hugging Face (`google/timesfm-3.0-pytorch`; las versiones hasta 2.5 están en la colección). Funciona con PyTorch.",
    "combina_con": [
@@ -173,7 +173,7 @@
    }
   },
   "deepseek-v3": {
-   "que_es": "DeepSeek-V3, modelo de lenguaje MoE de DeepSeek con 671B parámetros totales y 37B activos por token. El código es MIT y los pesos usan un Model Agreement propio. El repo tiene ~105k estrellas, pero no se actualiza desde agosto de 2025 y DeepSeek ha publicado versiones posteriores.",
+   "que_es": "DeepSeek-V3, modelo de lenguaje MoE de DeepSeek con 671B parámetros totales y 37B activos por token. El código es MIT y los pesos usan un Model Agreement propio. El repo no se actualiza desde agosto de 2025; DeepSeek publica sus versiones posteriores en Hugging Face (por ejemplo, DeepSeek-V4.1-Flash, septiembre de 2026).",
    "que_hace": "Sirve para chat, código y razonamiento. Usa Multi-head Latent Attention, DeepSeekMoE, balanceo sin pérdida auxiliar y predicción multi-token, y destila razonamiento de DeepSeek-R1. Según DeepSeek, se entrenó con 14.8T tokens en 2.788M horas de GPU H800.",
    "como_lo_hace": "Se usa por la API de DeepSeek (compatible con OpenAI) o en local con varios GPU mediante SGLang, vLLM, LMDeploy, TensorRT-LLM o LightLLM, en BF16 o FP8. No es viable en hardware doméstico sin cuantizar.",
    "combina_con": [
@@ -213,7 +213,7 @@
    }
   },
   "cosmos": {
-   "que_es": "NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION). Tiene ~12k estrellas; la familia actual es Cosmos 3 (mayo de 2026) y Cosmos3-Edge (4B) está pensado para dispositivos.",
+   "que_es": "NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION). Según su README (consultado el 5 de diciembre de 2026), la familia más reciente es Cosmos 3 (mayo de 2026) y Cosmos3-Edge (4B, julio de 2026) está pensado para dispositivos.",
    "que_hace": "Cosmos 3 usa una arquitectura Mixture-of-Transformers con dos torres: Reasoner (comprensión del mundo, planificación) y un generador de vídeo y mundos. Sirve para generación con física, transferencia de escenarios, políticas de acción, simulación y datos sintéticos.",
    "como_lo_hace": "Se prueba sin instalar en build.nvidia.com o se instala con `uv pip install --torch-backend=auto …` y se usa desde Diffusers (`Cosmos3OmniPipeline`). Requiere GPU NVIDIA; el COOKBOOK trae recetas de entrenamiento y simulación.",
    "combina_con": [
@@ -254,7 +254,7 @@
    }
   },
   "nemotron": {
-   "que_es": "Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias). Tiene ~2.3k estrellas y está activo.",
+   "que_es": "Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias).",
    "que_hace": "Documenta los modelos Nemotron 3.5 Super (120B-A12B, híbrido Mamba-Transformer con contexto de hasta 1M), Nemotron 3.5 Lightning (30B-A3B), Nemotron 3 Ultra y Nano Omni, con datos y técnicas de entrenamiento abiertas. Incluye un plugin de Claude Code (`nemotron-customize`) para construir pipelines de personalización.",
    "como_lo_hace": "Los modelos se descargan de Hugging Face y se despliegan en edge, una GPU o centro de datos, con NIM, TensorRT-LLM, vLLM o SGLang. Las recetas usan la pila NeMo.",
    "combina_con": [
@@ -300,7 +300,7 @@
    }
   },
   "bionemo-recipes": {
-   "que_es": "BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación). Es de nicho (~880 estrellas, v3.0.0).",
+   "que_es": "BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación).",
    "que_hace": "Ofrece modelos acelerados con TransformerEngine (ESM-2, AMPLIFY, Llama 3, Mixtral, etc.) y recetas autocontenidas para escalar de una GPU a multinodo con FSDP y FP8. Está pensado para desarrolladores de modelos y científicos que ajustan modelos con datos propios.",
    "como_lo_hace": "Cada receta es un contenedor Docker (`docker build` y `docker run --gpus all … train.py`). Es compatible con HF Accelerate, PyTorch Lightning o PyTorch puro, y requiere GPU NVIDIA.",
    "combina_con": [
@@ -334,7 +334,7 @@
    }
   },
   "tensorflow": {
-   "que_es": "TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0. Es muy madura (~202k estrellas, v2.21.0).",
+   "que_es": "TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0.",
    "que_hace": "Permite construir, entrenar y desplegar modelos con APIs estables en Python y C++, además de un ecosistema de herramientas (Keras, TF Lite/LiteRT, TF Serving, TensorBoard). Hoy pierde peso frente a PyTorch en investigación.",
    "como_lo_hace": "Se instala con `pip install tensorflow` (o `tensorflow-cpu`) y tiene imágenes Docker. Soporta GPU NVIDIA con CUDA en Linux.",
    "combina_con": [
@@ -388,7 +388,7 @@
    }
   },
   "laya": {
-   "que_es": "laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Es muy reciente (septiembre de 2026, v0.4.34) y ya tiene ~36k estrellas, una cifra inusual; promociona Studio, el servicio de pago de Embedding Space.",
+   "que_es": "laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Se publicó en septiembre de 2026 y promociona Studio, el servicio de pago de Embedding Space.",
    "que_hace": "Toma decisiones tipadas (clasificar o elegir opciones) en más de 100 idiomas en una sola pasada (~33 ms según el autor). Devuelve probabilidades calibradas, conjuntos de predicción conformal, aviso de abstención y detección de fuera de distribución, y tiene un router.",
    "como_lo_hace": "Requiere Python 3.10+ y se instala con `pip install laya` o `uv add laya`, con extras para servidor HTTP, MCP, LangChain/LangGraph, LlamaIndex, CrewAI y ONNX. Hay versión TypeScript (`laya-ts`).",
    "combina_con": [
@@ -450,7 +450,7 @@
    ]
   },
   "duckdb": {
-   "que_es": "DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).",
+   "que_es": "DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.",
    "que_hace": "Ejecuta SQL analítico muy rápido dentro de tu aplicación y lee y escribe CSV, Parquet, JSON y formatos lakehouse (Iceberg, Delta, DuckLake). Puede adjuntar y consultar en sitio otras bases de datos como Postgres, MySQL o SQLite.",
    "como_lo_hace": "Hay CLI independiente y clientes para Python, R, Java, Node, Rust, Go, WebAssembly y más. Las extensiones del núcleo vienen incluidas y las comunitarias se cargan bajo demanda. La instalación por plataforma está en duckdb.org.",
    "combina_con": [
@@ -496,7 +496,7 @@
    }
   },
   "polars": {
-   "que_es": "Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT. Es muy madura (~40k estrellas, py-2.1.0).",
+   "que_es": "Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT.",
    "que_hace": "Procesa datos tabulares con ejecución lazy y optimizador de consultas, multihilo, vectorizado y en streaming para datos mayores que la memoria. Opcionalmente acelera consultas en GPU NVIDIA y lee los formatos más comunes.",
    "como_lo_hace": "Se instala con `pip install polars` (hay feature flags para extras) o se compila con Rust y maturin.",
    "combina_con": [
@@ -542,7 +542,7 @@
    }
   },
   "marimo": {
-   "que_es": "marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0. Es maduro y activo (~24k estrellas, 0.25.2).",
+   "que_es": "marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0.",
    "que_hace": "Al ejecutar una celda se actualizan automáticamente las dependientes, sin estado oculto. Los notebooks se versionan en Git, se ejecutan como scripts y se publican como apps web o diapositivas; incluye celdas SQL, elementos de UI interactivos y asistencia con IA.",
    "como_lo_hace": "Se instala con `pip install marimo` o conda (`marimo tutorial intro` para empezar). Puede instalar paquetes al importarlos, guardar dependencias inline en el archivo y usarse desde una extensión de VS Code o en WebAssembly.",
    "combina_con": [

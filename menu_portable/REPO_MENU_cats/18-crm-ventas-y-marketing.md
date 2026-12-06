@@ -166,7 +166,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `erpnext`
 role=platform · exec=local · setup=heavy · mcp=False · prov=— · tags=crm,python
 
-**Qué es:** ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.
+**Qué es:** ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.
 **Stack:** Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. El ERP abierto no necesita LLM; hosting, soporte, implementación y servicios externos se presupuestan aparte

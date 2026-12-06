@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de CopilotKit (creadores de AG-UI) para «compañeros de trabajo» de IA autoalojables, en TypeScript. La plantilla es MIT, pero necesita CopilotKit Intelligence, con licencia aparte: gratuita en local para uso personal, de prueba para evaluar en Kubernetes y de pago en producción. Versión v1.0.3 (noviembre de 2026), ~12k estrellas.
+Plataforma de CopilotKit (creadores de AG-UI) para «compañeros de trabajo» de IA autoalojables, en TypeScript. La plantilla es MIT, pero necesita CopilotKit Intelligence, con licencia aparte: gratuita en local para uso personal, de prueba para evaluar en Kubernetes y de pago en producción.
 
 ## ¿Qué hace?
 

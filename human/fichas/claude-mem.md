@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
+Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
 
 ## ¿Qué hace?
 

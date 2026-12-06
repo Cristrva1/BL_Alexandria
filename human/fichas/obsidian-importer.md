@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo (~2k estrellas, 3.2.0).
+Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo.
 
 ## ¿Qué hace?
 

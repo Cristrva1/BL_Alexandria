@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Es reciente y activa (~2k estrellas) y destaca REA en primer plano.
+Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Creada en octubre de 2026, presenta REA al inicio de la lista.
 
 ## ¿Qué hace?
 

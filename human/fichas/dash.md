@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Es maduro (~24k estrellas, v4.5.0) y tiene versión comercial (Dash Enterprise).
+Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Tiene una versión comercial, Dash Enterprise.
 
 ## ¿Qué hace?
 

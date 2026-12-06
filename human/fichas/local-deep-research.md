@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Tiene ~9.6k estrellas (v2.0.1); según su propio README, alcanza ~95% en SimpleQA con Qwen3.6-27B en una RTX 3090 (benchmark del autor).
+Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una medición del autor, que advierte de muestras pequeñas y posible contaminación del benchmark.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **Agentes de investigación autónoma**: local-deep-research ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [gpt-researcher](gpt-researcher.md) ⭐ recomendado | 61 | Si buscas esto: agente autónomo que investiga en línea y consolida reportes citados y estructurados. |
-| 2 | [STORM](storm.md) | 60 | Si buscas esto: sistema de Stanford que investiga un tema en la web y escribe un informe largo con citas, al estilo Wikipedia. |
-| 3 | **local-deep-research** (esta ficha) | 55 | Si buscas esto: agente de investigación que combina buscadores, documentos y modelos locales o remotos para elaborar informes con fuentes. |
+| 1 | [gpt-researcher](gpt-researcher.md) ⭐ recomendado | 61 | Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada. |
+| 2 | [STORM](storm.md) | 60 | Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025. |
+| 3 | **local-deep-research** (esta ficha) | 55 | Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo. |
 
 ## Acceso, coste y equipo
 

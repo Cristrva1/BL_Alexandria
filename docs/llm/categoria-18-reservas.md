@@ -28,7 +28,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cal.diy (`cal.diy`)
 
 - **Repo:** https://github.com/calcom/cal.diy · MIT · nivel 3 · 70/100 · recomendado en «Reservas y citas»
-- **Qué es:** Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, 100 % bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos…
+- **Qué es:** Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, todo bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos…
 - **Cuándo elegirlo:** Casos: Experimentar con una agenda personal autoalojada; Probar la duración y disponibilidad de distintos tipos de cita.
 - **Requisitos:** nivel 3: preparación pesada; Node.js y Yarn según el proyecto;  PostgreSQL;  Docker para el entorno de desarrollo; hardware prerequisites; API de IA: no; Node.js y Yarn según el proyecto; PostgreSQL; Docker para el entorno de desarrollo.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/calcom/cal.diy.git` — fuente: https://github.com/calcom/cal.diy/blob/main/README.md

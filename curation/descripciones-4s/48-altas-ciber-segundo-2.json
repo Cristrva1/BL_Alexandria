@@ -271,35 +271,6 @@
     "latest_release": "v2.41.7 (2026-05-11)"
    }
   },
-  "thc-hydra": {
-   "que_es": "Login cracker multi-protocolo (AGPL).",
-   "que_hace": "Prueba credenciales en masa sobre protocolos soportados.",
-   "como_lo_hace": "Docker / make.",
-   "combina_con": [
-    {
-     "id": "seclists",
-     "motivo": "Diccionarios SecLists.",
-     "orden_instalacion": "SecLists → Hydra."
-    },
-    {
-     "id": "nmap",
-     "motivo": "Nmap encuentra el servicio.",
-     "orden_instalacion": "Nmap → Hydra."
-    }
-   ],
-   "fuentes": [
-    "https://github.com/vanhauser-thc/thc-hydra#readme"
-   ],
-   "github": {
-    "name_with_owner": "vanhauser-thc/thc-hydra",
-    "archived": false,
-    "pushed_at": "2026-11-15",
-    "license": "AGPL-3.0",
-    "primary_language": "C",
-    "checked_at": "2026-11-16",
-    "latest_release": "v9.7 (2026-05-03)"
-   }
-  },
   "fail2ban": {
    "que_es": "Ban automático por logs (GPL según COPYING; API NOASSERTION).",
    "que_hace": "Parsea logs y actualiza firewall.",

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Es muy madura (~115k estrellas) y tiene servicio alojado y opción de autoalojamiento.
+Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Tiene servicio alojado y opción de autoalojamiento.
 
 ## ¿Qué hace?
 
@@ -36,9 +36,9 @@ Se usa en supabase.com o se autoaloja con Docker, y tiene CLI para desarrollo lo
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (17). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (16). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Appsmith](appsmith.md) · [Budibase](budibase.md) · [Chart.js](chart-js.md) · [Dokploy](dokploy.md) · [Evidence](evidence.md) · [free-for-dev](free-for-dev.md) · [Grafana](grafana.md) · [Onlook](onlook.md) · [plasmic](plasmic.md) · [Plausible Analytics](plausible.md) · [Redash](redash.md) · [social-media-agent](social-media-agent.md) · [swr](swr.md) · [TanStack Query](tanstack-query.md) · [Teable](teable.md) · [tldraw](tldraw.md) · [transformers.js](transformers-js.md)
+[Appsmith](appsmith.md) · [Budibase](budibase.md) · [Chart.js](chart-js.md) · [Dokploy](dokploy.md) · [Evidence](evidence.md) · [free-for-dev](free-for-dev.md) · [Grafana](grafana.md) · [plasmic](plasmic.md) · [Plausible Analytics](plausible.md) · [Redash](redash.md) · [social-media-agent](social-media-agent.md) · [swr](swr.md) · [TanStack Query](tanstack-query.md) · [Teable](teable.md) · [tldraw](tldraw.md) · [transformers.js](transformers-js.md)
 
 **Notas:** Sin alternativas declaradas.
 
@@ -52,8 +52,8 @@ Grupo **Backends como servicio auto-hospedados**: supabase ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **supabase** (esta ficha) ⭐ recomendado | 76 | Si buscas esto: plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras funciones de backend para aplicaciones. |
-| 2 | [Appwrite](appwrite.md) | 72 | Si buscas esto: plataforma de backend abierta orientada a agentes y desarrolladores: autenticación, bases de datos, almacenamiento, funciones, mensajería, tiempo real y hosting, con MCP. |
+| 1 | **supabase** (esta ficha) ⭐ recomendado | 76 | Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor. |
+| 2 | [Appwrite](appwrite.md) | 72 | Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados. |
 
 ## Acceso, coste y equipo
 

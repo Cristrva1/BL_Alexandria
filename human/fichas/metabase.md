@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION). Es muy madura (~50k estrellas, v0.65.4).
+Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 
@@ -54,9 +54,9 @@ Grupo **BI y dashboards**: metabase ocupa la posición 2 de 3 (alternativa). Ord
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Apache Superset](superset.md) ⭐ recomendado | 82 | Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau. |
-| 2 | **metabase** (esta ficha) | 67 | Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL. |
-| 3 | [Redash](redash.md) | 58 | Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards. |
+| 1 | [Apache Superset](superset.md) ⭐ recomendado | 82 | Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo. |
+| 2 | **metabase** (esta ficha) | 67 | Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles. |
+| 3 | [Redash](redash.md) | 58 | Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles. |
 
 ## Acceso, coste y equipo
 

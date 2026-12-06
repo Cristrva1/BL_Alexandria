@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. Es estable (~7k estrellas, sin releases) y su versión 2.0 usa el Vercel AI SDK 6.
+Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. No publica releases en GitHub y su versión 2.0 usa el Vercel AI SDK 6.
 
 ## ¿Qué hace?
 
@@ -47,9 +47,9 @@ Grupo **Scraping guiado por LLM**: llm-scraper ocupa la posición 3 de 3 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Scrapegraph-ai](scrapegraph-ai.md) ⭐ recomendado | 70 | Si buscas esto: framework de scraping en Python basado en grafos potenciado por LLM, donde describes en lenguaje natural qué extraer y el pipeline arma el flujo de scraping. |
-| 2 | [Maxun](maxun.md) | 70 | Si buscas esto: plataforma sin código para convertir sitios web en APIs y hojas de datos entrenando robots de extracción. |
-| 3 | **llm-scraper** (esta ficha) | 44 | Si buscas esto: librería TypeScript que convierte cualquier página web en datos estructurados definiendo un esquema Zod que el LLM rellena a partir del contenido extraído. |
+| 1 | [Scrapegraph-ai](scrapegraph-ai.md) ⭐ recomendado | 70 | Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página. |
+| 2 | [Maxun](maxun.md) | 70 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
+| 3 | **llm-scraper** (esta ficha) | 44 | Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti. |
 
 ## Acceso, coste y equipo
 

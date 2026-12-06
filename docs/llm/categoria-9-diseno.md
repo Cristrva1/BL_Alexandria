@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `open-design` | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 78 | Apache-2.0 (OSI permisiva) | recomendado |
 | `excalidraw` | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
 | `penpot` | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 68 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `onlook` | Editor visual con IA para construir, estilar y editar apps React y Tailwind… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | alternativa |
+| `onlook` | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | alternativa |
 | `plasmic` | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
 | `tldraw` | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
 
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### open-design (`open-design`)
 
 - **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 78/100 · recomendado en «Editores visuales de diseño con IA»
-- **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Es muy activo (open-design-v0.27.1) y ha crecido muy deprisa (~108k estrellas).
+- **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Creado en abril de 2026. Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
 - **Cuándo elegirlo:** Casos: Prototipar un dashboard; Iterar una interfaz con feedback de equipo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows; hardware prerequisites; API de IA: opcional; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nexu-io/open-design/blob/main/README.md
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Excalidraw (`excalidraw`)
 
 - **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 70/100 · recomendado en «Pizarras y diagramas a mano alzada»
-- **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Es muy madura y popular (~136k estrellas, v0.18.1). Tiene una versión comercial, Excalidraw+, con funciones para equipos.
+- **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Tiene una versión comercial, Excalidraw+, con funciones para equipos.
 - **Cuándo elegirlo:** Casos: Explicar un flujo a un equipo; Bocetar una interfaz antes de construirla.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador para la app; React solo si integras el componente; hardware prerequisites; API de IA: no; Navegador para la app; React solo si integras el componente.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/excalidraw/excalidraw/blob/master/README.md
@@ -76,14 +76,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Onlook (`onlook`)
 
 - **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 2 · 56/100 · alternativa en «Editores visuales de diseño con IA»
-- **Qué es:** Editor visual open source (Apache-2.0) para diseñar sobre apps Next.js + Tailwind con IA. Es el proyecto que dio origen a Onlook; la empresa construye ahora un producto alojado distinto, en acceso anticipado con lista de espera.
+- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
 - **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI; hardware prerequisites; API de IA: depends; Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/onlook-dev/onlook/blob/main/docs/content/docs/self-hosting/docker-compose.mdx
-- **Primera prueba propuesta (no ejecutada):** Abre una app de prueba, cambia un espaciado visualmente y revisa el diff de código Éxito: El cambio visible corresponde a un cambio identificable en los archivos
-- **Combina con:** `tailwindcss` [9/estilos], `supabase` [22/infraestructura], `ui` [9/componentes]
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
 - **Alternativas:** `open-design`
-- **Riesgos y avisos:** Alternativas (elige una): open-design. Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado.
+- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
 
 ### plasmic (`plasmic`)
 

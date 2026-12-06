@@ -4,7 +4,7 @@
 
 | | [daisyUI](../fichas/daisyui.md) | [ui](../fichas/ui.md) |
 |---|---|---|
-| Qué hace | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives dentro de tu repo en lugar de instalar como dependencia cerrada. |
+| Qué hace | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives dentro de tu repo en lugar de instalar como dependencia cerrada. |
 | ⭐ Estrellas | 42.8k | 128k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo | Tu objetivo encaja con estos ejemplos: Construir un formulario con componentes propios; Crear un sistema de interfaz con código modificable |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Muy popular y maduro; Aqua ofrece una plataforma comercial aparte.
+Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Aqua ofrece una plataforma comercial aparte.
 
 ## ¿Qué hace?
 
@@ -55,8 +55,8 @@ Grupo **Escáneres de vulnerabilidades de contenedores**: Trivy ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Trivy** (esta ficha) ⭐ recomendado | 79 | Si buscas esto: escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC, secretos y licencias en imágenes, repositorios, Kubernetes y nube. |
-| 2 | [Grype](grype.md) | 68 | Si buscas esto: escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja paquetes con CVE y prioriza remediación. |
+| 1 | **Trivy** (esta ficha) ⭐ recomendado | 79 | Si quieres una sola herramienta que revise imágenes, repositorios, IaC, secretos y licencias. |
+| 2 | [Grype](grype.md) | 68 | Si ya generas SBOM con Syft y quieres un escáner centrado solo en vulnerabilidades de paquetes. |
 
 ## Acceso, coste y equipo
 

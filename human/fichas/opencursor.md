@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/PawanOsman/Op
 
 ## ¿Qué es?
 
-OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Tiene ~6k estrellas (0.2.1).
+OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Última versión: 0.2.1 (26 de octubre de 2026).
 
 ## ¿Qué hace?
 

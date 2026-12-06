@@ -24,7 +24,7 @@ Es una canalización de datos que extrae información estructurada (entidades, r
 
 ## ¿Cómo lo hace?
 
-Paquete Python con CLI (`graphrag init`, indexado y consulta) que llama a los modelos a través de LiteLLM, lo que da acceso a más de 100 proveedores siempre que soporten salida estructurada; se ha probado sobre todo con la serie GPT-4 de OpenAI. El indexado puede ser caro: la documentación pide empezar con poco. Entre versiones menores hay que volver a ejecutar `graphrag init --force` y los cuadernos de migración.
+Paquete Python con CLI (`graphrag init`, indexado y consulta) que llama a los modelos a través de LiteLLM, lo que permite usar distintos proveedores siempre que soporten salida estructurada. El indexado puede ser caro: la documentación pide empezar con poco. Entre versiones menores hay que volver a ejecutar `graphrag init --force` y los cuadernos de migración.
 
 ## ¿Con qué otros repos se combina?
 

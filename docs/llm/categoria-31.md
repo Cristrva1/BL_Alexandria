@@ -38,7 +38,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Slidev (`slidev`)
 
 - **Repo:** https://github.com/slidevjs/slidev · MIT · nivel 1 · 73/100 · recomendado en «Presentaciones desde Markdown»
-- **Qué es:** Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT. Es madura (~49k estrellas, v53.1.0).
+- **Qué es:** Slidev, presentaciones para desarrolladores escritas en Markdown, de Anthony Fu y slidevjs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una charla técnica; Explicar un ejemplo de código.
 - **Requisitos:** nivel 1: preparación sencilla; Node; editor de texto; navegador; contenido propio; hardware prerequisites; API de IA: no; Node; editor de texto; navegador; contenido propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm init slidev` — fuente: https://github.com/slidevjs/slidev/blob/main/README.md
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ppt-master (`ppt-master`)
 
 - **Repo:** https://github.com/hugohe3/ppt-master · MIT · nivel 1 · 69/100 · recomendado en «Generación de presentaciones con IA»
-- **Qué es:** PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025, tiene ~77k estrellas (v6.9.0); el README incluye patrocinios de…
+- **Qué es:** PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025; el README incluye patrocinios de servicios de reventa de APIs.
 - **Cuándo elegirlo:** Casos: Preparar una presentación de un informe; Adaptar una plantilla corporativa.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Python 3.10–3.14; agente con archivos; dependencias; documento y plantilla autorizados; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; agente con archivos; dependencias; documento y plantilla autorizados.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/hugohe3/ppt-master.git` — fuente: https://github.com/hugohe3/ppt-master/blob/main/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Presenton (`presenton`)
 
 - **Repo:** https://github.com/presenton/presenton · Apache-2.0 · nivel 1 · 60/100 · alternativa en «Generación de presentaciones con IA»
-- **Qué es:** Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Tiene ~12k estrellas; app web autoalojada con Docker y app de escritorio en beta.
+- **Qué es:** Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Se usa como app web autoalojada con Docker o como app de escritorio para Windows, macOS y Linux; en octubre de 2026…
 - **Cuándo elegirlo:** Casos: Preparar una presentación desde un documento; Comparar una plantilla con generación libre.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios; hardware prerequisites; API de IA: opcional; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/presenton/presenton/blob/main/README.md
@@ -83,7 +83,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### reveal.js (`reveal.js`)
 
 - **Repo:** https://github.com/hakimel/reveal.js · MIT · nivel 2 · 59/100 · alternativa en «Presentaciones desde Markdown»
-- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Es veterano y estable (creado en 2011, ~73k estrellas, v6.0.2).
+- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Existe desde 2011.
 - **Cuándo elegirlo:** Casos: Preparar una presentación web; Mostrar un ejemplo interactivo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node según ruta; HTML; contenido propio; navegador; hardware prerequisites; API de IA: no; Node según ruta; HTML; contenido propio; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install reveal.js` — fuente: https://revealjs.com/installation
@@ -95,7 +95,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Marp (`marp`)
 
 - **Repo:** https://github.com/marp-team/marp · MIT · nivel 1 · 47/100 · alternativa en «Presentaciones desde Markdown»
-- **Qué es:** Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Es maduro (~13k estrellas); este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
+- **Qué es:** Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
 - **Cuándo elegirlo:** Casos: Preparar slides sencillas; Versionar una presentación en Git.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Marp CLI o extensión de VS Code; Markdown; contenido propio; hardware prerequisites; API de IA: no; Marp CLI o extensión de VS Code; Markdown; contenido propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev @marp-team/marp-cli` — fuente: https://github.com/marp-team/marp/blob/main/website/docs/introduction/install.md
@@ -107,10 +107,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mermaid (`mermaid`)
 
 - **Repo:** https://github.com/mermaid-js/mermaid · MIT · nivel 2 · 78/100 · recomendado en «Diagramas como código»
-- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Es madura y muy extendida (~91k estrellas), y tiene soporte nativo en GitHub, Slidev y muchas otras herramientas.
+- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Según su README, GitHub y otras aplicaciones muestran sus diagramas directamente en archivos Markdown.
 - **Cuándo elegirlo:** Casos: Documentar un proceso; Preparar un diagrama de secuencia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Editor o entorno que renderice Mermaid; texto del proceso; hardware prerequisites; API de IA: no; Editor o entorno que renderice Mermaid; texto del proceso.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md
 - **Primera prueba propuesta (no ejecutada):** Escribe un flujo con una decisión y comprueba que sus flechas representan el proceso real Éxito: Puedes relacionar cada nodo con un paso
 - **Combina con:** `slidev` [31/slides], `claude-code` [20/terminal], `archify`, `marp` [31/slides], `reveal.js` [31/slides], `drawio`
 - **Alternativas:** `d2`, `plantuml`, `excalidraw`
@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### draw.io (`drawio`)
 
 - **Repo:** https://github.com/jgraph/drawio · Apache-2.0 · nivel 1 · 69/100
-- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph, muy usado y activo. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
+- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
 - **Cuándo elegirlo:** Casos: dibujar diagramas de arquitectura o redes con iconos de AWS, Azure o GCP; convertir un diagrama Mermaid en uno editable a mano.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jgraph/drawio/blob/dev/README.md
@@ -152,7 +152,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### D2 (`d2`)
 
 - **Repo:** https://github.com/d2lang/d2 · MPL-2.0 · nivel 1 · 58/100 · alternativa en «Diagramas como código»
-- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Muy popular y activo. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
+- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
 - **Cuándo elegirlo:** Casos: mantener diagramas de arquitectura como texto versionado junto al código; generar diagramas desde scripts o documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://d2lang.com/install.sh | sh -s --` — fuente: https://github.com/d2lang/d2/blob/master/README.md
@@ -164,7 +164,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### diagram-design (`diagram-design`)
 
 - **Repo:** https://github.com/cathrynlavery/diagram-design · MIT · nivel 2 · 56/100 · alternativa en «Skills de diagramas de arquitectura»
-- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, tiene ~67k estrellas y sin releases.
+- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.
 - **Cuándo elegirlo:** Casos: Documentar un proceso comercial; Explicar una arquitectura con SVG.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proceso descrito; marca opcional; navegador; hardware prerequisites; API de IA: no; Agente compatible; proceso descrito; marca opcional; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add cathrynlavery/diagram-design` — fuente: https://github.com/cathrynlavery/diagram-design/blob/main/README.md
@@ -176,7 +176,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PlantUML (`plantuml`)
 
 - **Repo:** https://github.com/plantuml/plantuml · Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) · nivel 1 · 55/100 · alternativa en «Diagramas como código»
-- **Qué es:** Proyecto de código abierto veterano y muy activo, publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Muy integrado en wikis, IDEs y herramientas de documentación.
+- **Qué es:** Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.
 - **Cuándo elegirlo:** Casos: documentar diagramas de secuencia y clases como texto en el repositorio; generar diagramas automáticamente en la documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Java, Dockerfile; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/plantuml/plantuml.git` — fuente: https://github.com/plantuml/plantuml/blob/master/README.md

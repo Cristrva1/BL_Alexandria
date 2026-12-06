@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `public-apis` | Directorio masivo y muy popular que lista por categorías miles de APIs públicas… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
+| `public-apis` | Directorio que lista por categorías miles de APIs públicas gratuitas para usar… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-servers` | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `mcp-for-beginners` | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-clients` | Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y… | 1 Básico | 42 | MIT (OSI permisiva) | sin grupo |
@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### public-apis (`public-apis`)
 
 - **Repo:** https://github.com/public-apis/public-apis · MIT · nivel 1 · 73/100
-- **Qué es:** Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Es uno de los repos más populares de GitHub (~499k estrellas) y está patrocinado por APILayer, cuyo anuncio encabeza el README.
+- **Qué es:** Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Está patrocinado por APILayer, cuyo anuncio encabeza el README.
 - **Cuándo elegirlo:** Casos: Encontrar datos de clima para una demo; Comparar APIs públicas de geocodificación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; necesidad concreta de datos; hardware prerequisites; API de IA: no; Navegador; necesidad concreta de datos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/public-apis/public-apis/blob/master/README.md
@@ -42,7 +42,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-mcp-servers (`awesome-mcp-servers`)
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-servers · MIT · nivel 1 · 67/100
-- **Qué es:** Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Es muy popular (~98k estrellas) y su README empieza con un anuncio.
+- **Qué es:** Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Su README empieza con un anuncio.
 - **Cuándo elegirlo:** Casos: Buscar una conexión a archivos propios; Encontrar un servidor para una base de datos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; cliente y tarea elegidos; hardware prerequisites; API de IA: no; Navegador; cliente y tarea elegidos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-servers/blob/main/README.md
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP for Beginners (`mcp-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/mcp-for-beginners · MIT · nivel 1 · 59/100
-- **Qué es:** Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. Es popular (~18k estrellas, sin releases) y tiene más de 50 traducciones automáticas.
+- **Qué es:** Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. No publica releases y tiene más de 50 traducciones automáticas.
 - **Cuándo elegirlo:** Casos: Aprender conceptos MCP desde cero; Comparar un servidor Python con otro TypeScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje elegido para los ejercicios; hardware prerequisites; API de IA: no; Navegador; lenguaje elegido para los ejercicios.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/mcp-for-beginners.git` — fuente: https://github.com/microsoft/mcp-for-beginners/blob/main/README.md
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome MCP Clients (`awesome-mcp-clients`)
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 42/100
-- **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Es pequeña (~7k estrellas) y poco activa (último cambio en junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
+- **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
 - **Cuándo elegirlo:** Casos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; preferencias de sistema y modelo; hardware prerequisites; API de IA: no; Navegador; preferencias de sistema y modelo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md
@@ -75,7 +75,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Google MCP (`mcp`)
 
 - **Repo:** https://github.com/google/mcp · Apache-2.0 · nivel 1 · 39/100
-- **Qué es:** Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Es pequeño (~5k estrellas) y su último cambio es de agosto de 2026.
+- **Qué es:** Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Su último cambio es del 17 de agosto de 2026.
 - **Cuándo elegirlo:** Casos: Conectar un servicio Google a un agente; Aprender a alojar un servidor MCP en Cloud Run.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; servicio Google objetivo; hardware prerequisites; API de IA: no; Navegador; servicio Google objetivo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/google/mcp/blob/main/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-huashu-motion, skill para generar vídeos de lanzamiento de producto «de calidad comercial» con un agente, de @alchaincyf (花叔). Licencia MIT; incluye GSAP (licencia Standard de GSAP) y fuentes SIL OFL. Es reciente (octubre de 2026, ~2.8k estrellas, v0.5.0) y el README está en chino.
+huashu-motion, skill para generar vídeos de lanzamiento de producto «de calidad comercial» con un agente, de @alchaincyf (花叔). Licencia MIT; incluye GSAP (licencia Standard de GSAP) y fuentes SIL OFL. Se creó en octubre de 2026 y el README está en chino.
 
 ## ¿Qué hace?
 

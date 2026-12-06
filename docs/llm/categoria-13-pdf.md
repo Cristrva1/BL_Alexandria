@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Stirling-PDF (`stirling-pdf`)
 
 - **Repo:** https://github.com/Stirling-Tools/Stirling-PDF · MIT + licencia propietaria (app/proprietary/, app/saas/) · nivel 1 · 76/100 · recomendado en «Suites de herramientas PDF»
-- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.
+- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.
 - **Cuándo elegirlo:** Casos: Preparar un expediente de prueba; Separar y convertir documentos desde una interfaz.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor; hardware prerequisites; API de IA: no; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` — fuente: https://github.com/Stirling-Tools/Stirling-PDF/blob/main/README.md
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PDFMathTranslate (`pdfmathtranslate`)
 
 - **Repo:** https://github.com/PDFMathTranslate/PDFMathTranslate · AGPL-3.0 · nivel 1 · 68/100
-- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Muy activa (v1.9.11) y con servicio público gratuito en línea.
+- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Tiene servicio público gratuito en línea.
 - **Cuándo elegirlo:** Casos: Leer un artículo en otro idioma; Crear una versión bilingüe de documentación propia.
 - **Requisitos:** nivel 1: preparación sencilla; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba; hardware prerequisites; API de IA: depends; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md

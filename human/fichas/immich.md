@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.
+Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Gestión de fotos auto-hospedada**: Immich ocupa la posición 1 de 2 (re
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Immich** (esta ficha) ⭐ recomendado | 81 | Si buscas esto: gestión autoalojada de fotos y vídeos de alto rendimiento, alternativa a Google Photos, con copia automática desde el móvil y búsqueda con IA local. |
-| 2 | [PhotoPrism](photoprism.md) | 66 | Si buscas esto: app de fotos con IA y privacidad primero para explorar, organizar y compartir fotos y vídeos, autoalojada o en la nube. |
+| 1 | **Immich** (esta ficha) ⭐ recomendado | 81 | Si quieres sustituir Google Photos con copia automática de fotos y vídeos desde el móvil. |
+| 2 | [PhotoPrism](photoprism.md) | 66 | Si ya tienes un archivo de fotos y quieres organizarlo y etiquetarlo desde el navegador. |
 
 ## Acceso, coste y equipo
 

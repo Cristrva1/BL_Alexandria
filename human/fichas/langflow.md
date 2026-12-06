@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual. Es muy madura y activa (v1.13.2, ~157k estrellas).
+Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual.
 
 ## ¿Qué hace?
 

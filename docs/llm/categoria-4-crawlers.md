@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### scrapy (`scrapy`)
 
 - **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 77/100
-- **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es el estándar veterano del sector (~65k estrellas, 2.20.0).
+- **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Recopilar listados públicos permitidos; Programar extracción repetible con pipelines.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno virtual; conocimientos básicos de selectores; hardware prerequisites; API de IA: no; Python 3.11+; entorno virtual; conocimientos básicos de selectores.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install scrapy` — fuente: https://github.com/scrapy/scrapy/blob/master/README.rst
@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawl4ai (`crawl4ai`)
 
 - **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Es muy popular (~87k estrellas, v0.9.5). Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como…
+- **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
 - **Cuándo elegirlo:** Casos: Preparar artículos para RAG; Extraer datos estructurados con un modelo local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de navegador; clave Cloud solo para servicio alojado; hardware prerequisites; API de IA: opcional; Python; dependencias de navegador; clave Cloud solo para servicio alojado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/unclecode/crawl4ai/blob/main/README.md
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee-python (`crawlee-python`)
 
 - **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 66/100 · recomendado en «Crawlee (Node.js y Python)»
-- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Es activa (~10k estrellas, v1.11.2).
+- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee (`crawlee`)
 
 - **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
-- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Es madura y activa (~26k estrellas, v3.18.2).
+- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js >=22.13; npm; navegador si eliges Playwright; hardware prerequisites; API de IA: no; Node.js >=22.13; npm; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx crawlee create my-crawler` — fuente: https://github.com/apify/crawlee/blob/master/README.md
@@ -118,7 +118,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Katana (`katana`)
 
 - **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 63/100
-- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.
+- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 - **Cuándo elegirlo:** Casos: descubrir los endpoints de una aplicación propia antes de una auditoría autorizada; mapear rutas generadas por JavaScript en un sitio de pruebas.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/projectdiscovery/katana/cmd/katana@latest` — fuente: https://github.com/projectdiscovery/katana/blob/dev/README.md
@@ -129,7 +129,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### defuddle (`defuddle`)
 
 - **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 57/100
-- **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. Es activa (~10k estrellas, 0.19.6) y el propio README avisa de que sigue en desarrollo.
+- **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.
 - **Cuándo elegirlo:** Casos: Preparar artículos para lectura; Limpiar HTML antes de indexarlo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; archivo HTML de prueba o página pública; hardware prerequisites; API de IA: no; Node.js; archivo HTML de prueba o página pública.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install defuddle` — fuente: https://github.com/kepano/defuddle/blob/main/README.md
@@ -151,7 +151,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Jina Reader (`jina-reader`)
 
 - **Repo:** https://github.com/jina-ai/reader · Apache-2.0 · nivel 1 · 52/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. Es popular (~12k estrellas, sin releases) y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de…
+- **Qué es:** Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. No publica releases y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
 - **Cuándo elegirlo:** Casos: Convertir un artículo a texto para consulta; Preparar una página para un índice documental.
 - **Requisitos:** nivel 1: preparación sencilla; Navegador para servicio público; Docker solo para self-hosting; hardware prerequisites; API de IA: no; Navegador para servicio público; Docker solo para self-hosting.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/jina-ai/reader/blob/main/README.md
@@ -168,7 +168,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-web-scraping (`awesome-web-scraping`)
 
 - **Repo:** https://github.com/lorien/awesome-web-scraping · CC-BY-4.0 · nivel 1 · 45/100
-- **Qué es:** Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (~8k estrellas) que se sigue actualizando.
+- **Qué es:** Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (creada en 2015) que se sigue actualizando.
 - **Cuándo elegirlo:** Casos: Buscar un parser para Python; Encontrar herramientas de extracción para JavaScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje o formato objetivo; hardware prerequisites; API de IA: no; Navegador; lenguaje o formato objetivo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/lorien/awesome-web-scraping/blob/master/README.md

@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MoneyPrinterTurbo (`moneyprinterturbo`)
 
 - **Repo:** https://github.com/harry0703/MoneyPrinterTurbo · MIT · nivel 2 · 74/100 · recomendado en «Generación automática de videos cortos»
-- **Qué es:** MoneyPrinterTurbo, app para generar vídeos cortos a partir de un tema o palabra clave, de @harry0703. Licencia MIT. Es muy popular (~144k estrellas, v1.3.10) y su README está lleno de patrocinios y enlaces de afiliado a proveedores de…
+- **Qué es:** MoneyPrinterTurbo, app para generar vídeos cortos a partir de un tema o palabra clave, de @harry0703. Licencia MIT. Su README incluye patrocinios y enlaces de afiliado a proveedores de modelos.
 - **Cuándo elegirlo:** Casos: Preparar un borrador de video de producto; Generar variantes de un tutorial propio.
 - **Requisitos:** nivel 2: preparación media; Python; FFmpeg; proveedores de guion, voz e imágenes; material propio o autorizado; hardware prerequisites; API de IA: depends; Python; FFmpeg; proveedores de guion, voz e imágenes; material propio o autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Wan2.2 (`wan2-2`)
 
 - **Repo:** https://github.com/Wan-Video/Wan2.2 · Apache-2.0 · nivel 3 · 67/100 · recomendado en «Modelos abiertos de video generativo»
-- **Qué es:** Wan2.2, familia de modelos abiertos de generación de vídeo de Alibaba (Wan-AI). Licencia Apache-2.0 para los modelos; no reclaman derechos sobre el contenido generado.
+- **Qué es:** Wan2.2, familia de modelos abiertos de generación de vídeo de Alibaba (Wan-AI). Licencia Apache-2.0 para los modelos; no reclaman derechos sobre el contenido generado. No publica releases y su último cambio es de septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Prototipar una escena desde texto; Animar una imagen propia con un modelo local.
 - **Requisitos:** nivel 3: preparación pesada; Python y PyTorch >=2.4; GPU; pesos y disco según variante; hardware prerequisites; API de IA: opcional; Python y PyTorch >=2.4; GPU; pesos y disco según variante.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Wan-Video/Wan2.2/blob/main/README.md
@@ -107,7 +107,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AI-Youtube-Shorts-Generator (`ai-youtube-shorts-generator`)
 
 - **Repo:** https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator · MIT · nivel 2 · 48/100
-- **Qué es:** AI YouTube Shorts Generator, pipeline en Python para extraer clips verticales de vídeos largos de YouTube, de @Anil-matcha. Licencia MIT. Tiene ~6k estrellas (sin releases) y lo «impulsa» MuAPI, cuyas APIs de pago se promocionan en el…
+- **Qué es:** AI YouTube Shorts Generator, pipeline en Python para extraer clips verticales de vídeos largos de YouTube, de @Anil-matcha. Licencia MIT. No publica releases y lo «impulsa» MuAPI, cuyas APIs de pago se promocionan en el README.
 - **Cuándo elegirlo:** Casos: Obtener clips de un tutorial propio; Comparar criterios de selección de momentos.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python; FFmpeg y dependencias locales si eliges ese modo; clave LLM; video autorizado; hardware prerequisites; API de IA: sí; Python; FFmpeg y dependencias locales si eliges ese modo; clave LLM; video autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator/blob/main/README.md
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### short-video-factory (`short-video-factory`)
 
 - **Repo:** https://github.com/YILS-LIN/short-video-factory · AGPL-3.0 · nivel 2 · 47/100 · alternativa en «Generación automática de videos cortos»
-- **Qué es:** Short Video Factory (短视频工厂), app de escritorio para crear vídeos cortos de producto y contenido general, de @YILS-LIN. Licencia AGPL-3.0. Tiene ~6k estrellas (v1.4.0) y su README está principalmente en chino.
+- **Qué es:** Short Video Factory (短视频工厂), app de escritorio para crear vídeos cortos de producto y contenido general, de @YILS-LIN. Licencia AGPL-3.0. Su README está principalmente en chino.
 - **Cuándo elegirlo:** Casos: Crear un borrador de producto; Preparar variantes de un anuncio propio.
 - **Requisitos:** nivel 2: preparación media; App de escritorio; proveedores de guion y voz; clips e imágenes propios; hardware prerequisites; API de IA: depends; App de escritorio; proveedores de guion y voz; clips e imágenes propios.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/YILS-LIN/short-video-factory/blob/main/README.md

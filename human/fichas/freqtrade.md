@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0. Es muy maduro (~57k estrellas, 2026.10).
+Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0.
 
 ## ¿Qué hace?
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 ## Enlaces
 
 - 🐙 GitHub: [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
-- 🌐 Web: <https://www.freqtrade.io>
+- 🌐 Web: <https://www.freqtrade.io/en/stable/>
 
 ## Fuentes y alcance de revisión
 

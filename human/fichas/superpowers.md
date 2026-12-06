@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Muy activa (v7.0.2); Prime Radiant ofrece soporte comercial.
+Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Prime Radiant ofrece soporte comercial.
 
 ## ¿Qué hace?
 

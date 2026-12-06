@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ghidra (`ghidra`)
 
 - **Repo:** https://github.com/NationalSecurityAgency/ghidra · Apache-2.0 · nivel 3 · 71/100 · recomendado en «Ingeniería inversa y desensambladores»
-- **Qué es:** Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. Es muy maduro y popular (~100k estrellas, Ghidra 12.2).
+- **Qué es:** Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.
 - **Cuándo elegirlo:** Casos: Estudiar código nativo compilado; Documentar una biblioteca propia sin símbolos.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; JDK 25 de 64 bits para release revisada; ZIP de release; binario de laboratorio; hardware prerequisites; API de IA: no; JDK 25 de 64 bits para release revisada; ZIP de release; binario de laboratorio.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/NationalSecurityAgency/ghidra.git` — fuente: https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md
@@ -60,7 +60,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ILSpy (`ilspy`)
 
 - **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 69/100
-- **Qué es:** Navegador y decompilador de ensamblados .NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Es muy maduro (~27k estrellas, v11.2) y su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
+- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
 - **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
 - **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
@@ -83,7 +83,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apktool (`apktool`)
 
 - **Repo:** https://github.com/iBotPeaches/Apktool · Apache-2.0 · nivel 3 · 65/100
-- **Qué es:** Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0. Es muy madura (~27k estrellas, v3.0.3).
+- **Qué es:** Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar recursos de una app Android; Revisar una configuración de manifiesto propia.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Java y distribución de Apktool; APK propio de prueba; hardware prerequisites; API de IA: no; Java y distribución de Apktool; APK propio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://apktool.org/wiki/the-basics/intro
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ImHex (`imhex`)
 
 - **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 64/100
-- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins). Es muy popular y activo (~56k estrellas, v1.38.1).
+- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
 - **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
 - **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
@@ -105,12 +105,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### jadx (`jadx`)
 
 - **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 64/100
-- **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0. Es muy maduro y popular (~52k estrellas, v1.5.6).
+- **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar una app Android propia; Documentar recursos y referencias de un APK.
 - **Requisitos:** nivel 2: app con interfaz gráfica; hay que saber leer código Java; Java y release apropiada; APK o DEX propio; hardware prerequisites; API de IA: no; Java y release apropiada; APK o DEX propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install jadx` — fuente: https://github.com/skylot/jadx/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre una app Android de prueba y navega por una clase y sus recursos Éxito: Puedes identificar métodos y líneas que no se reconstruyen correctamente
-- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `awesome-ai-reverse-engineering` [16/referencias], `mastg` [16/referencias]
+- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. El Java reconstruido no es necesariamente el código original ni compila de nuevo sin cambios.
 
 ### capa (`capa`)
@@ -126,7 +126,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### frida (`frida`)
 
 - **Repo:** https://github.com/frida/frida · wxWindows Library Licence 3.1 · nivel 3 · 59/100
-- **Qué es:** Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION). Es muy maduro y activo (~23k estrellas, 17.26.3).
+- **Qué es:** Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Estudiar comportamiento dinámico de una app propia; Depurar una llamada que no aparece en logs.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Paquetes de plataforma; programa propio de laboratorio; permisos del entorno; hardware prerequisites; API de IA: no; Paquetes de plataforma; programa propio de laboratorio; permisos del entorno.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://frida.re/docs/home/
@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### YARA (`yara`)
 
 - **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 54/100
-- **Qué es:** Motor open source (BSD-3-Clause) mantenido en el org VirusTotal para matching de malware.
+- **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
 - **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install yara` — fuente: https://github.com/VirusTotal/yara/blob/master/docs/gettingstarted.rst
@@ -147,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rizin (`rizin`)
 
 - **Repo:** https://github.com/rizinorg/rizin · LGPL-3.0 · nivel 3 · 48/100 · alternativa en «Ingeniería inversa y desensambladores»
-- **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0. Es activo (~4k estrellas, v0.9.1).
+- **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
 - **Cuándo elegirlo:** Casos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Distribución del sistema; binario propio de prueba; hardware prerequisites; API de IA: no; Distribución del sistema; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/rizinorg/rizin` — fuente: https://github.com/rizinorg/rizin/blob/dev/README.md

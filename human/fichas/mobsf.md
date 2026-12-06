@@ -107,7 +107,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 ## Enlaces
 
 - 🐙 GitHub: [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF)
-- 🌐 Web: <https://opensecurity.in>
+- 🌐 Web: <https://mobsf.github.io/docs/>
 
 ## Fuentes y alcance de revisión
 

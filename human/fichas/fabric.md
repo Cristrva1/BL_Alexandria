@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Es muy activo (v1.4.576, publicaciones casi diarias) y maduro.
+Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Colecciones de prompts**: Fabric ocupa la posición 2 de 2 (alternativa)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [prompts.chat](prompts-chat.md) ⭐ recomendado | 69 | Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable. |
-| 2 | **Fabric** (esta ficha) | 63 | Si buscas esto: cLI con cientos de patrones de prompts para resumir, extraer y transformar texto desde la terminal. |
+| 1 | [prompts.chat](prompts-chat.md) ⭐ recomendado | 69 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
+| 2 | **Fabric** (esta ficha) | 63 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
 
 ## Acceso, coste y equipo
 

@@ -51,7 +51,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### raddebugger (`raddebugger`)
 
 - **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 61/100
-- **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Está en alfa (v0.9.29-alpha), aunque ya tiene ~9k estrellas.
+- **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.
 - **Cuándo elegirlo:** Casos: Aprender depuración nativa; Inspeccionar un fallo de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba; hardware prerequisites; API de IA: no; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/EpicGames/raddebugger/blob/master/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### dnSpyEx (`dnspy`)
 
 - **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 51/100
-- **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados .NET. Licencia GPL-3.0. Es activo (~11k estrellas, v6.6.0).
+- **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar estructura de una app .NET; Depurar un programa propio sin proyecto fuente completo.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba; hardware prerequisites; API de IA: no; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --recursive https://github.com/dnSpyEx/dnSpy.git` — fuente: https://github.com/dnSpyEx/dnSpy/blob/master/README.md

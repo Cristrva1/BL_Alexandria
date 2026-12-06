@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección de modelos preentrenados portados a TensorFlow.js, de Google. Licencia Apache-2.0. Tiene ~15k estrellas y está poco activa (último cambio en junio de 2026).
+Colección de modelos preentrenados portados a TensorFlow.js, de Google. Licencia Apache-2.0. Está poco activa: su último commit en la rama principal es de marzo de 2026.
 
 ## ¿Qué hace?
 

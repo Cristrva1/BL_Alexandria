@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).
+DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -54,9 +54,9 @@ Grupo **Procesamiento de datos tabulares**: DuckDB ocupa la posición 2 de 3 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [pandas](pandas.md) ⭐ recomendado | 77 | Si buscas esto: biblioteca estándar de Python para analizar y transformar datos tabulares con DataFrame y Series: limpieza, agrupaciones, uniones, series temporales y E/S. |
-| 2 | **DuckDB** (esta ficha) | 67 | Si buscas esto: base de datos analítica en proceso, muy rápida, que consulta CSV, Parquet y JSON con SQL. |
-| 3 | [Polars](polars.md) | 67 | Si buscas esto: motor de consultas y DataFrames en Rust con API Python para procesar datos tabulares. |
+| 1 | [pandas](pandas.md) ⭐ recomendado | 77 | Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema. |
+| 2 | **DuckDB** (esta ficha) | 67 | Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos. |
+| 3 | [Polars](polars.md) | 67 | Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python. |
 
 ## Acceso, coste y equipo
 

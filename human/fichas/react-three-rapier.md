@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-@react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Tiene ~1.7k estrellas (v2.2.0).
+@react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Su última versión, 2.2.0, es de noviembre de 2025.
 
 ## ¿Qué hace?
 

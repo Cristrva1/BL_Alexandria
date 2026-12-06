@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/The-Swarm-Cor
 
 ## ¿Qué es?
 
-AutoHedge, «fondo de cobertura autónomo» de agentes de The Swarm Corporation. Licencia MIT. Tiene ~7k estrellas (sin releases) y su último cambio es de mayo de 2026.
+AutoHedge, «fondo de cobertura autónomo» de agentes de The Swarm Corporation. Licencia MIT. No publica releases y su último commit en la rama principal es de marzo de 2026.
 
 ## ¿Qué hace?
 

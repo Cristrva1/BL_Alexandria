@@ -2,7 +2,7 @@
 
 # 🧠 supermemory
 
-> Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.
+> Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-LumiBot, framework de Python para crear bots y agentes de trading, de Lumiwealth. Licencia GPL-3.0. Tiene ~2k estrellas (v4.6.73) y promociona su nube BotSpot y su MCP.
+LumiBot, framework de Python para crear bots y agentes de trading, de Lumiwealth. Licencia GPL-3.0. Promociona su nube BotSpot y su MCP.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Es muy usado (~25k estrellas, v2.3.0).
+SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Última versión: v2.3.0 (2 de octubre de 2026).
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **SDKs de MCP en Python**: MCP Python SDK ocupa la posición 2 de 2 (alter
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [FastMCP](fastmcp.md) ⭐ recomendado | 74 | Si buscas esto: la forma rápida y pythónica de crear servidores y clientes MCP, con auth, despliegue y pruebas. |
-| 2 | **MCP Python SDK** (esta ficha) | 62 | Si buscas esto: sDK oficial de Python para crear servidores y clientes del Model Context Protocol. |
+| 1 | [FastMCP](fastmcp.md) ⭐ recomendado | 74 | Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas. |
+| 2 | **MCP Python SDK** (esta ficha) | 62 | Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo
 

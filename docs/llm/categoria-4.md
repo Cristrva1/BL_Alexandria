@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### scrapy (`scrapy`)
 
 - **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 77/100
-- **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es el estándar veterano del sector (~65k estrellas, 2.20.0).
+- **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Recopilar listados públicos permitidos; Programar extracción repetible con pipelines.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno virtual; conocimientos básicos de selectores; hardware prerequisites; API de IA: no; Python 3.11+; entorno virtual; conocimientos básicos de selectores.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install scrapy` — fuente: https://github.com/scrapy/scrapy/blob/master/README.rst
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawl4ai (`crawl4ai`)
 
 - **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Es muy popular (~87k estrellas, v0.9.5). Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como…
+- **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
 - **Cuándo elegirlo:** Casos: Preparar artículos para RAG; Extraer datos estructurados con un modelo local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de navegador; clave Cloud solo para servicio alojado; hardware prerequisites; API de IA: opcional; Python; dependencias de navegador; clave Cloud solo para servicio alojado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/unclecode/crawl4ai/blob/main/README.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee-python (`crawlee-python`)
 
 - **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 66/100 · recomendado en «Crawlee (Node.js y Python)»
-- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0. Es activa (~10k estrellas, v1.11.2).
+- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crawlee (`crawlee`)
 
 - **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
-- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0. Es madura y activa (~26k estrellas, v3.18.2).
+- **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js >=22.13; npm; navegador si eliges Playwright; hardware prerequisites; API de IA: no; Node.js >=22.13; npm; navegador si eliges Playwright.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx crawlee create my-crawler` — fuente: https://github.com/apify/crawlee/blob/master/README.md
@@ -135,7 +135,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Katana (`katana`)
 
 - **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 63/100
-- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.
+- **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 - **Cuándo elegirlo:** Casos: descubrir los endpoints de una aplicación propia antes de una auditoría autorizada; mapear rutas generadas por JavaScript en un sitio de pruebas.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/projectdiscovery/katana/cmd/katana@latest` — fuente: https://github.com/projectdiscovery/katana/blob/dev/README.md
@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### defuddle (`defuddle`)
 
 - **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 57/100
-- **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. Es activa (~10k estrellas, 0.19.6) y el propio README avisa de que sigue en desarrollo.
+- **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.
 - **Cuándo elegirlo:** Casos: Preparar artículos para lectura; Limpiar HTML antes de indexarlo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; archivo HTML de prueba o página pública; hardware prerequisites; API de IA: no; Node.js; archivo HTML de prueba o página pública.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install defuddle` — fuente: https://github.com/kepano/defuddle/blob/main/README.md
@@ -168,7 +168,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Jina Reader (`jina-reader`)
 
 - **Repo:** https://github.com/jina-ai/reader · Apache-2.0 · nivel 1 · 52/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. Es popular (~12k estrellas, sin releases) y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de…
+- **Qué es:** Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. No publica releases y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
 - **Cuándo elegirlo:** Casos: Convertir un artículo a texto para consulta; Preparar una página para un índice documental.
 - **Requisitos:** nivel 1: preparación sencilla; Navegador para servicio público; Docker solo para self-hosting; hardware prerequisites; API de IA: no; Navegador para servicio público; Docker solo para self-hosting.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/jina-ai/reader/blob/main/README.md
@@ -185,7 +185,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-web-scraping (`awesome-web-scraping`)
 
 - **Repo:** https://github.com/lorien/awesome-web-scraping · CC-BY-4.0 · nivel 1 · 45/100
-- **Qué es:** Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (~8k estrellas) que se sigue actualizando.
+- **Qué es:** Lista de paquetes, servicios y manuales de web scraping, de @lorien. GitHub muestra licencia NOASSERTION. Es una lista veterana (creada en 2015) que se sigue actualizando.
 - **Cuándo elegirlo:** Casos: Buscar un parser para Python; Encontrar herramientas de extracción para JavaScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje o formato objetivo; hardware prerequisites; API de IA: no; Navegador; lenguaje o formato objetivo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/lorien/awesome-web-scraping/blob/master/README.md
@@ -196,7 +196,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Maxun (`maxun`)
 
 - **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Es activa (~18k estrellas) pero joven (v0.1.0) y muestra patrocinadores de proxies.
+- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
 - **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
@@ -208,7 +208,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Scrapegraph-ai (`scrapegraph-ai`)
 
 - **Repo:** https://github.com/ScrapeGraphAI/Scrapegraph-ai · MIT · nivel 2 · 70/100 · recomendado en «Scraping guiado por LLM»
-- **Qué es:** Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. Es popular (~33k estrellas, v2.3.1) y el README promociona en primer plano su API comercial.
+- **Qué es:** Librería Python de scraping con LLM y grafos, de ScrapeGraphAI. Licencia MIT. El README promociona en primer plano su API comercial.
 - **Cuándo elegirlo:** Casos: Extraer fichas de productos; Transformar artículos en registros estructurados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Playwright; modelo Ollama o proveedor remoto; hardware prerequisites; API de IA: depends; Python; Playwright; modelo Ollama o proveedor remoto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ScrapeGraphAI/Scrapegraph-ai/blob/main/README.md
@@ -227,7 +227,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### llm-scraper (`llm-scraper`)
 
 - **Repo:** https://github.com/mishushakov/llm-scraper · MIT · nivel 2 · 44/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. Es estable (~7k estrellas, sin releases) y su versión 2.0 usa el Vercel AI SDK 6.
+- **Qué es:** Librería TypeScript para extraer datos estructurados de cualquier página web con LLM, de @mishushakov. Licencia MIT. No publica releases en GitHub y su versión 2.0 usa el Vercel AI SDK 6.
 - **Cuándo elegirlo:** Casos: Extraer campos sin escribir selectores específicos; Normalizar información de páginas similares.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js; Playwright; esquema Zod; modelo elegido; hardware prerequisites; API de IA: depends; Node.js; Playwright; esquema Zod; modelo elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i zod playwright llm-scraper` — fuente: https://github.com/mishushakov/llm-scraper/blob/main/README.md
@@ -239,7 +239,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RSSHub (`rsshub`)
 
 - **Repo:** https://github.com/DIYgod/RSSHub · AGPL-3.0 · nivel 1 · 73/100
-- **Qué es:** Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Muy usado (más de 5.000 instancias según el proyecto) y en desarrollo continuo.
+- **Qué es:** Red y servidor de feeds RSS de código abierto (AGPL-3.0) creado por DIYgod y mantenido por una comunidad amplia. Según el proyecto, tiene más de 5.000 instancias.
 - **Cuándo elegirlo:** Casos: seguir canales, perfiles o webs sin RSS desde tu lector de feeds; alimentar un flujo de monitorización de fuentes con feeds uniformes.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name rsshub -p 1200:1200 diygod/rsshub` — fuente: https://docs.rsshub.app/deploy/
@@ -250,7 +250,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### changedetection.io (`changedetection`)
 
 - **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 70/100
-- **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Es maduro y activo (~36k estrellas, 0.70.3) y tiene versión alojada de pago.
+- **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.
 - **Cuándo elegirlo:** Casos: Detectar cambios de precio permitidos; Monitorear avisos de una página.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; URL a vigilar; canal de aviso opcional; hardware prerequisites; API de IA: opcional; Docker; URL a vigilar; canal de aviso opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/dgtlmoon/changedetection.io/blob/master/README.md
@@ -265,7 +265,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### last30days (`last30days-skill`)
 
 - **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 70/100
-- **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Es muy popular y activa (~68k estrellas, v4.0.5).
+- **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una reunión sobre una empresa; Revisar novedades de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; dependencias de los canales; credenciales solo donde se indiquen; hardware prerequisites; API de IA: opcional; Agente compatible; dependencias de los canales; credenciales solo donde se indiquen.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mvanhorn/last30days-skill/blob/main/README.md
@@ -282,7 +282,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### SearXNG (`searxng`)
 
 - **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 69/100
-- **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario maduro y activo (~40k estrellas; publica desde la rama principal, sin releases en…
+- **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.
 - **Cuándo elegirlo:** Casos: Añadir búsqueda a una herramienta de investigación; Disponer de un metabuscador propio.
 - **Requisitos:** nivel 1: preparación sencilla; Servidor o Docker; configuración de motores de búsqueda; hardware prerequisites; API de IA: no; Servidor o Docker; configuración de motores de búsqueda.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.searxng.org/admin/installation.html
@@ -293,7 +293,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ArchiveBox (`archivebox`)
 
 - **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 66/100
-- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Es madura y activa (~29k estrellas, v0.9.77).
+- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
@@ -350,7 +350,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Vane (`vane`)
 
 - **Repo:** https://github.com/ItzCrazyKns/Vane · MIT · nivel 1 · 54/100
-- **Qué es:** Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Es popular (~38k estrellas, v1.12.2) y su último cambio es de septiembre de 2026.
+- **Qué es:** Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Su última versión es la v1.12.2 (10 de abril de 2026) y su último commit, del 1 de diciembre de 2026.
 - **Cuándo elegirlo:** Casos: Investigar un tema con citas; Consultar la web usando Ollama.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; modelo local accesible o clave de proveedor; hardware prerequisites; API de IA: depends; Docker; modelo local accesible o clave de proveedor.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest` — fuente: https://github.com/ItzCrazyKns/Vane/blob/master/README.md
@@ -384,7 +384,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### instaloader (`instaloader`)
 
 - **Repo:** https://github.com/instaloader/instaloader · MIT · nivel 2 · 58/100
-- **Qué es:** Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Es madura (~14k estrellas, v4.16) y muestra un patrocinador de APIs sociales.
+- **Qué es:** Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Su README muestra un patrocinador de APIs sociales.
 - **Cuándo elegirlo:** Casos: Respaldar publicaciones propias; Actualizar una colección autorizada sin repetir todo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; espacio en disco; sesión propia para contenido que la requiera; hardware prerequisites; API de IA: no; Python; espacio en disco; sesión propia para contenido que la requiera.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip3 install instaloader` — fuente: https://github.com/instaloader/instaloader/blob/master/README.rst
@@ -395,7 +395,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### gallery-dl (`gallery-dl`)
 
 - **Repo:** https://github.com/mikf/gallery-dl · GPL-2.0 · nivel 1 · 53/100
-- **Qué es:** Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. El README anuncia que el desarrollo activo se ha trasladado a Codeberg; GitHub sigue recibiendo cambios.
+- **Qué es:** Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. Desde el 5 de abril de 2026 el desarrollo activo está en Codeberg; según el anuncio del autor, GitHub se conserva para CI…
 - **Cuándo elegirlo:** Casos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gallery-dl` — fuente: https://github.com/mikf/gallery-dl/blob/master/README.rst

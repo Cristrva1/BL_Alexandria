@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Es madura (~14k estrellas, v4.16) y muestra un patrocinador de APIs sociales.
+Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Su README muestra un patrocinador de APIs sociales.
 
 ## ¿Qué hace?
 

@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---:|---|---|
 | `pangolin` | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y… | 3 Avanzado | 72 | NOASSERTION → open-core según el texto | sin grupo |
 | `headscale` | Implementación abierta y autoalojada del servidor de control de Tailscale para… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | recomendado |
-| `wg-easy` | La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `wg-easy` | Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `netbird` | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 63 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
 | `frp` | Proxy inverso rápido para exponer servidores locales detrás de NAT o… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `masterdnsvpn` | Implementación en Go de un túnel que transporta tráfico TCP mediante consultas… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
@@ -66,7 +66,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NetBird (`netbird`)
 
 - **Repo:** https://github.com/netbirdio/netbird · BSD-3-Clause + AGPL-3.0 (management, signal, relay) · nivel 2 · 63/100 · alternativa en «Redes privadas tipo mesh (WireGuard)»
-- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Muy activa, con nube de pago.
+- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.
 - **Cuándo elegirlo:** Casos: conectar servidores y equipos remotos sin abrir puertos; dar acceso a la red interna con SSO y políticas por grupo.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://pkgs.netbird.io/install.sh | sh` — fuente: https://docs.netbird.io/get-started/install/linux
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### frp (`frp`)
 
 - **Repo:** https://github.com/fatedier/frp · Apache-2.0 · nivel 2 · 59/100
-- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.
+- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.
 - **Cuándo elegirlo:** Casos: acceder por SSH a un equipo de casa detrás de NAT; publicar temporalmente un servicio web local usando tu propio VPS.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/fatedier/frp/blob/dev/README.md
@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MasterDnsVPN (`masterdnsvpn`)
 
 - **Repo:** https://github.com/masterking32/MasterDnsVPN · MIT · nivel 2 · 54/100
-- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Tiene ~7.3k estrellas y existe una versión legacy en Python.
+- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Existe además una versión legacy en Python.
 - **Cuándo elegirlo:** Casos: Estudiar transporte sobre DNS; Probar conectividad en un laboratorio.
 - **Requisitos:** nivel 2: preparación media; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio; hardware prerequisites; API de IA: no; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/masterking32/MasterDnsVPN/blob/main/README.MD

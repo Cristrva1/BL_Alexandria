@@ -22,7 +22,7 @@ Plataforma de automatización de marketing de código abierto, presentada como e
 
 ## ¿Qué hace?
 
-Crea campañas de marketing integradas y multicanal con segmentación y automatización sin límites, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.
+Crea campañas de marketing integradas y multicanal con segmentación y automatización configurable, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.
 
 ## ¿Cómo lo hace?
 

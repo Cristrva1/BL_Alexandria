@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. Es muy popular (~85k estrellas). El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.
+Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Aprender LLM desde cero**: LLM Course ocupa la posición 2 de 2 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [LLMs from Scratch](llms-from-scratch.md) ⭐ recomendado | 71 | Si buscas esto: código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en PyTorch paso a paso. |
-| 2 | **LLM Course** (esta ficha) | 53 | Si buscas esto: curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender LLM de cero a producción. |
+| 1 | [LLMs from Scratch](llms-from-scratch.md) ⭐ recomendado | 71 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
+| 2 | **LLM Course** (esta ficha) | 53 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
 
 ## Acceso, coste y equipo
 

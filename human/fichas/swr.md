@@ -55,8 +55,8 @@ Grupo **Obtención de datos en React**: swr ocupa la posición 2 de 2 (alternati
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [TanStack Query](tanstack-query.md) ⭐ recomendado | 74 | Si buscas esto: biblioteca para obtener, cachear, sincronizar y actualizar datos del servidor en React, Vue, Solid, Svelte, Angular y otros frameworks. |
-| 2 | **swr** (esta ficha) | 59 | Si buscas esto: librería de data fetching para React (stale-while-revalidate) que sirve datos cacheados al instante y los revalida en segundo plano. |
+| 1 | [TanStack Query](tanstack-query.md) ⭐ recomendado | 74 | Si tu app lee y modifica datos del servidor con caché, reintentos, paginación y mutaciones, en React u otros frameworks. |
+| 2 | **swr** (esta ficha) | 59 | Si solo necesitas lecturas en caché que se revalidan solas en una app React o Next.js, con una API mínima. |
 
 ## Acceso, coste y equipo
 

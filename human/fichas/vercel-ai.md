@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo maduro y muy activo, con publicaciones casi a diario de paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.
+Toolkit TypeScript de Vercel (AI SDK) para construir aplicaciones y agentes con IA. El LICENSE es Apache-2.0 aunque GitHub no reconozca la licencia (NOASSERTION). Es un monorepo que publica casi a diario paquetes como `ai`, `@ai-sdk/react` o `@ai-sdk/vue`.
 
 ## ¿Qué hace?
 
@@ -56,9 +56,9 @@ Grupo **Frameworks de agentes en TypeScript**: AI SDK (Vercel) ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AI SDK (Vercel)** (esta ficha) ⭐ recomendado | 68 | Si buscas esto: toolkit TypeScript de Vercel para apps con IA: streaming, herramientas, agentes y UI de chat. |
-| 2 | [Mastra](mastra.md) | 65 | Si buscas esto: framework TypeScript para agentes, workflows, RAG y evaluaciones, de los creadores de Gatsby. |
-| 3 | [LangGraph.js](langgraphjs.md) | 60 | Si buscas esto: versión TypeScript de LangGraph para agentes con estado como grafos en Node o el navegador. |
+| 1 | **AI SDK (Vercel)** (esta ficha) ⭐ recomendado | 68 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
+| 2 | [Mastra](mastra.md) | 65 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
+| 3 | [LangGraph.js](langgraphjs.md) | 60 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
 
 ## Acceso, coste y equipo
 

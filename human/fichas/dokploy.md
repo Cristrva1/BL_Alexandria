@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Muy activo; ofrece Dokploy Cloud de pago.
+PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.
 
 ## ¿Qué hace?
 
-Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, más de 600 plantillas, monitorización de recursos, notificaciones y API/CLI.
+Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, plantillas (más de 700, según su README), monitorización de recursos, notificaciones y API/CLI.
 
 ## ¿Cómo lo hace?
 
@@ -46,9 +46,9 @@ Grupo **Paneles de auto-hospedaje y PaaS propios**: Dokploy ocupa la posición 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [coolify](coolify.md) ⭐ recomendado | 74 | Si buscas esto: plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores propios. |
-| 2 | **Dokploy** (esta ficha) | 67 | Si buscas esto: plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku, para desplegar aplicaciones y bases de datos con Docker y Traefik. |
-| 3 | [CasaOS](casaos.md) | 52 | Si buscas esto: entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos domésticos. |
+| 1 | [coolify](coolify.md) ⭐ recomendado | 74 | Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube. |
+| 2 | **Dokploy** (esta ficha) | 67 | Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos. |
+| 3 | [CasaOS](casaos.md) | 52 | Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código. |
 
 ## Acceso, coste y equipo
 

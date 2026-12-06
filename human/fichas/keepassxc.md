@@ -44,8 +44,8 @@ Grupo **Gestores de contraseñas**: KeePassXC ocupa la posición 2 de 2 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [vaultwarden](vaultwarden.md) ⭐ recomendado | 68 | Si buscas esto: servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructura propia. |
-| 2 | **KeePassXC** (esta ficha) | 55 | Si buscas esto: gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con TOTP, SSH agent y navegador. |
+| 1 | [vaultwarden](vaultwarden.md) ⭐ recomendado | 68 | Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio. |
+| 2 | **KeePassXC** (esta ficha) | 55 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
 
 ## Acceso, coste y equipo
 

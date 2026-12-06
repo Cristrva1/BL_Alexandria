@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "servers": {
-   "que_es": "Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Es muy popular (~92k estrellas, v2.4.0).",
+   "que_es": "Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Contiene implementaciones de referencia que muestran funciones de MCP y el uso de los SDK: Everything (servidor de pruebas), Fetch, Filesystem, Git, Memory (grafo de conocimiento), Sequential Thinking y Time. Los servidores antiguos se movieron a servers-archived y la lista de servidores de terceros ahora vive en el MCP Registry. El README advierte que son ejemplos educativos, no soluciones listas para producción.",
    "como_lo_hace": "Cada servidor se ejecuta con `npx` (TypeScript) o `uvx` (Python) desde la configuración del cliente MCP, o con Docker. Están escritos con los SDK oficiales. Revisa los permisos (por ejemplo, las rutas permitidas de Filesystem) antes de usarlos.",
    "combina_con": [
@@ -40,7 +40,7 @@
    }
   },
   "blender-mcp": {
-   "que_es": "MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. Es muy popular (~35k estrellas) y no está hecha por la Blender Foundation; el paquete PyPI pasó a llamarse `mcp-for-blender`.",
+   "que_es": "MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. No está hecha por la Blender Foundation; el paquete PyPI pasó a llamarse `mcp-for-blender`.",
    "que_hace": "Permite que un asistente cree y modifique escenas, objetos, materiales e iluminación, inspeccione la escena y ejecute código Python de Blender directamente. Integra recursos de Poly Haven, Sketchfab y Poly Pizza, y modelos 3D generados con Meshy, Tripo, Hyper3D Rodin o Hunyuan3D. Incluye controles de telemetría (`disable_telemetry`).",
    "como_lo_hace": "Un comando instala el complemento de Blender y configura las apps de IA; también hay instalación manual con `uv` (`uvx mcp-for-blender`; `uvx blender-mcp` sigue funcionando). Requiere Blender y Python con uv. La ejecución de código arbitrario en Blender exige guardar el trabajo antes de usarlo.",
    "combina_con": [
@@ -93,7 +93,7 @@
    }
   },
   "serena": {
-   "que_es": "Serena, un kit de herramientas de código semántico para agentes («el IDE de tu agente»), de Oraios AI. La aplicación es GPL-3.0-or-later y el componente SolidLSP es MIT (GitHub muestra NOASSERTION). Es muy activa (~31k estrellas, v2.1.0).",
+   "que_es": "Serena, un kit de herramientas de código semántico para agentes («el IDE de tu agente»), de Oraios AI. La aplicación es GPL-3.0-or-later y el componente SolidLSP es MIT (GitHub muestra NOASSERTION). Última versión: v2.1.0 (19 de octubre de 2026).",
    "que_hace": "Da al agente recuperación, edición, refactorización y depuración a nivel de símbolo, apoyándose en la estructura del código en lugar de leer archivos enteros. Usa servidores de lenguaje (LSP) de forma gratuita o, como alternativa, un plugin de JetBrains de pago. Se integra con cualquier cliente mediante MCP.",
    "como_lo_hace": "Se instala con uv y se conecta al cliente con un comando de arranque o en modo HTTP. El README pide no instalarlo desde marketplaces de MCP o plugins, porque traen comandos desactualizados. Algunos lenguajes requieren instalar su servidor de lenguaje.",
    "combina_con": [
@@ -129,7 +129,7 @@
    }
   },
   "figma-context-mcp": {
-   "que_es": "Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Es popular (~16k estrellas, v0.13.2).",
+   "que_es": "Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Última versión: v0.13.2 (18 de junio de 2026).",
    "que_hace": "Lee archivos, frames y componentes de Figma mediante su API y simplifica la respuesta para quedarse con la información de diseño y estilo relevante. Así el agente puede implementar diseños en cualquier framework con menos contexto. Está pensado sobre todo para Cursor, aunque funciona con otros clientes MCP.",
    "como_lo_hace": "Se añade al cliente con `npx -y figma-developer-mcp --figma-api-key=TU_CLAVE --stdio`. Requiere un token personal de Figma con acceso a los archivos.",
    "combina_con": [
@@ -170,7 +170,7 @@
    }
   },
   "mcp-neo4j": {
-   "que_es": "Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales (~1k estrellas, mcp-neo4j-cypher-v0.6.0) y el README remite al servidor MCP oficial de producto (neo4j/mcp).",
+   "que_es": "Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales y el README remite al servidor MCP oficial de producto (neo4j/mcp).",
    "que_hace": "Incluye cuatro servidores: `mcp-neo4j-cypher` (lenguaje natural a consultas Cypher sobre un esquema), `mcp-neo4j-memory` (memoria como grafo de conocimiento), `mcp-neo4j-cloud-aura-api` (gestión de instancias Aura) y `mcp-neo4j-data-modeling` (modelado de datos interactivo). Funcionan con Claude Desktop, VS Code, Cursor, Windsurf, Gemini CLI y otros clientes.",
    "como_lo_hace": "Cada servidor se instala por separado (normalmente con `uvx`) y se configura con la URL y las credenciales de Neo4j. Como proyecto de Labs, se actualiza a menudo y sin garantías de soporte.",
    "combina_con": [
@@ -207,7 +207,7 @@
    }
   },
   "mcp-for-beginners": {
-   "que_es": "Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. Es popular (~18k estrellas, sin releases) y tiene más de 50 traducciones automáticas.",
+   "que_es": "Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. No publica releases y tiene más de 50 traducciones automáticas.",
    "que_hace": "Recorre desde los conceptos básicos de MCP hasta la construcción de servidores y clientes, seguridad, despliegue y casos reales, con lecciones y código por lenguaje. Mantiene las traducciones con Co-op Translator.",
    "como_lo_hace": "Se clona el repo (el README recomienda un clon parcial sin traducciones porque pesan mucho) y se siguen las lecciones. Cada ejemplo usa el SDK oficial del lenguaje correspondiente.",
    "combina_con": [
@@ -253,7 +253,7 @@
    }
   },
   "public-apis": {
-   "que_es": "Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Es uno de los repos más populares de GitHub (~499k estrellas) y está patrocinado por APILayer, cuyo anuncio encabeza el README.",
+   "que_es": "Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Está patrocinado por APILayer, cuyo anuncio encabeza el README.",
    "que_hace": "Organiza miles de APIs públicas por categoría con indicación de autenticación, HTTPS y CORS. Ahora incluye también una sección de servidores MCP con sus transportes y enlaces a directorios. Sirve para encontrar fuentes de datos para prototipos y automatizaciones.",
    "como_lo_hace": "Es un README; no requiere instalación. Comprueba la vigencia de cada API, porque muchas cambian de condiciones o desaparecen.",
    "combina_con": [
@@ -287,7 +287,7 @@
    }
   },
   "awesome-mcp-servers": {
-   "que_es": "Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Es muy popular (~98k estrellas) y su README empieza con un anuncio.",
+   "que_es": "Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Su README empieza con un anuncio.",
    "que_hace": "Clasifica servidores MCP que instalas y ejecutas tú, por categoría (navegadores, bases de datos, desarrollo, finanzas, etc.), con indicadores de lenguaje y ámbito. Remite a listas aparte para servidores remotos y para clientes.",
    "como_lo_hace": "Es un README; no requiere instalación. La calidad y seguridad de cada servidor varían mucho: revisa el código y los permisos antes de instalarlo.",
    "combina_con": [
@@ -321,7 +321,7 @@
    }
   },
   "awesome-mcp-clients": {
-   "que_es": "Lista curada de clientes MCP de @punkpeye. Licencia MIT. Es pequeña (~7k estrellas) y poco activa (último cambio en junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.",
+   "que_es": "Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.",
    "que_hace": "Recoge aplicaciones de escritorio, editores, agentes y herramientas de línea de comandos que actúan como clientes MCP, con sus plataformas y funciones. Incluye enlaces a la comunidad de MCP.",
    "como_lo_hace": "Es un README; no requiere instalación.",
    "combina_con": [
@@ -355,7 +355,7 @@
    }
   },
   "mcp": {
-   "que_es": "Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Es pequeño (~5k estrellas) y su último cambio es de agosto de 2026.",
+   "que_es": "Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Su último cambio es del 17 de agosto de 2026.",
    "que_hace": "Enumera servidores remotos gestionados por Google (AlloyDB, BigQuery, Bigtable, Cloud Resource Manager y otros) y servidores de código abierto para sus productos. Explica cómo desplegar servidores propios en Cloud Run y cómo empezar con ejemplos.",
    "como_lo_hace": "Es documentación con enlaces; los servidores remotos se habilitan por endpoint en Google Cloud y requieren un proyecto con facturación y permisos IAM.",
    "combina_con": [
@@ -389,7 +389,7 @@
    }
   },
   "annas-mcp": {
-   "que_es": "Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Es pequeño (~1k estrellas, v0.1) y su último cambio es de junio de 2026.",
+   "que_es": "Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.",
    "que_hace": "Busca documentos sin configuración y los descarga si aportas una clave de donante de Anna's Archive (`ANNAS_SECRET_KEY`). Permite elegir el espejo cuando el dominio principal no funciona. Se usa desde un cliente MCP o la terminal.",
    "como_lo_hace": "Se descarga el binario de Releases y se configura en el cliente MCP (p. ej. Claude Desktop) o se ejecuta como CLI. El README afirma que se orienta a documentos con licencias permisivas, pero Anna's Archive es una biblioteca en la sombra con contenido protegido por derechos de autor.",
    "combina_con": [
@@ -423,7 +423,7 @@
    }
   },
   "unity-mcp": {
-   "que_es": "MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Es activo (~16k estrellas, v10.3.0).",
+   "que_es": "MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Última versión: v10.3.0 (4 de octubre de 2026).",
    "que_hace": "Permite que Claude, Codex, VS Code, modelos locales y otros clientes creen y modifiquen escenas, GameObjects, scripts, assets y configuraciones del editor de Unity. Expone herramientas de gestión de escena, scripts y consola para iterar con el agente.",
    "como_lo_hace": "Se instala en Unity desde el Package Manager con la URL de git y requiere Python 3.10+ con uv. Funciona con Unity 2021.3 LTS hasta 6.x y con cualquier cliente MCP; el paquete configura los clientes habituales.",
    "combina_con": [
@@ -465,7 +465,7 @@
    }
   },
   "ghidramcp": {
-   "que_es": "GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Es popular (~12k estrellas, versión 2.0).",
+   "que_es": "GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Última versión: 2.0 (10 de octubre de 2026).",
    "que_hace": "Expone funciones del núcleo de Ghidra a clientes MCP: decompilar, listar funciones, clases e importaciones, renombrar métodos y datos, y navegar el binario. Así el asistente puede analizar un programa y anotar el proyecto.",
    "como_lo_hace": "Se descarga la release (plugin de Ghidra + cliente MCP en Python), se instala el ZIP en Ghidra desde `File → Install Extensions` y se activa el plugin; el puente se ejecuta con uv o `pip install`. Hay que usar la release que corresponde a tu versión de Ghidra.",
    "combina_con": [
@@ -483,12 +483,6 @@
      "id": "angr",
      "motivo": "Automatizar con ejecución simbólica las rutas que el agente identifique. (combinación por arquitectura)",
      "orden_instalacion": "Usa angr en scripts aparte sobre el mismo binario."
-    },
-    {
-     "id": "awesome-ai-reverse-engineering",
-     "motivo": "Combinación recíproca: awesome-ai-reverse-engineering lo enlaza como «Servidor MCP de Ghidra que encabeza la sección de MCP».",
-     "orden_instalacion": "Orden indicado desde awesome-ai-reverse-engineering: Revisa su README e instálalo en Ghidra.",
-     "reciproca_de": "awesome-ai-reverse-engineering"
     }
    ],
    "notas": "Sin alternativas declaradas. Analiza solo software que tengas derecho a analizar.",

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Kit de diarización de hablantes en Python sobre PyTorch (organización pyannote; pyannoteAI ofrece el servicio premium). Licencia MIT para el código; los modelos se publican en Hugging Face con condiciones propias. Versión 4.0.7 (junio de 2026), ~11k estrellas.
+Kit de diarización de hablantes en Python sobre PyTorch (organización pyannote; pyannoteAI ofrece el servicio premium). Licencia MIT para el código; los modelos se publican en Hugging Face con condiciones propias. Versión 4.0.7 (junio de 2026).
 
 ## ¿Qué hace?
 

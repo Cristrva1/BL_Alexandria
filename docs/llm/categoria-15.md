@@ -77,7 +77,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Memos (`memos`)
 
 - **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 82/100
-- **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Muy popular y activa; versiones con formato YY.MM.N.
+- **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.
 - **Cuándo elegirlo:** Casos: registrar ideas y notas breves del día en tu propio servidor; conectar tus notas con scripts o agentes mediante su API o MCP.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name memos -p 5230:5230 -v ~/.memos:/var/opt/memos neosmemo/memos:stable` — fuente: https://github.com/usememos/memos/blob/main/README.md
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### SiYuan (`siyuan`)
 
 - **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 79/100 · recomendado en «Notas y bases de conocimiento personales»
-- **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Muy activo; algunas funciones de sincronización en la nube requieren suscripción.
+- **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal con referencias entre bloques; autoalojar un espacio de notas accesible desde el navegador.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/siyuan-note/siyuan/blob/master/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### karakeep (`karakeep`)
 
 - **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 69/100
-- **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo y popular (~31k estrellas, v0.35.0).
+- **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Organizar una biblioteca de enlaces; Clasificar artículos con un modelo local.
 - **Requisitos:** nivel 2: Docker Compose documentado; Docker; volumen persistente; modelo solo para etiquetado AI; hardware prerequisites; API de IA: opcional; Docker; volumen persistente; modelo solo para etiquetado AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://docs.karakeep.com/Installation/docker
@@ -115,7 +115,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Trilium Notes (`trilium`)
 
 - **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 65/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Muy activa, con versiones estables y nightly.
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AppFlowy (`appflowy`)
 
 - **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 64/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
-- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y popular (~79k estrellas, 0.15.1) y sigue versionado como 0.x.
+- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
@@ -139,7 +139,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-skills (`obsidian-skills`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 63/100
-- **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT. Es muy popular (~53k estrellas, 1.1.0).
+- **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Guiar un agente para trabajar con notas; Crear bases y lienzos en formatos Obsidian.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten; hardware prerequisites; API de IA: no; Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/obsidianmd/obsidian-skills/blob/main/README.md
@@ -155,7 +155,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-second-brain (`obsidian-second-brain`)
 
 - **Repo:** https://github.com/eugeniughelbur/obsidian-second-brain · MIT · nivel 2 · 62/100 · recomendado en «Obsidian como segundo cerebro para agentes»
-- **Qué es:** Skill y plugin que da memoria persistente a agentes de programación usando un vault de Obsidian, creado por @eugeniughelbur. Licencia MIT. Es muy activo (~5k estrellas, v0.20.0) y el README promociona un boletín del autor.
+- **Qué es:** Skill y plugin que da memoria persistente a agentes de programación usando un vault de Obsidian, creado por @eugeniughelbur. Licencia MIT. Es activo y el README promociona un boletín del autor.
 - **Cuándo elegirlo:** Casos: Compartir un diario de decisiones entre agentes; Consultar apuntes con búsqueda y fuentes.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Obsidian opcional para algunas funciones; agente; Git y uv; bóveda de prueba; hardware prerequisites; API de IA: opcional; Obsidian opcional para algunas funciones; agente; Git y uv; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/README.md
@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-obsidian (`claude-obsidian`)
 
 - **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 60/100 · alternativa en «Obsidian como segundo cerebro para agentes»
-- **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT.
+- **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 - **Cuándo elegirlo:** Casos: Organizar apuntes por conceptos; Consultar decisiones desde una bóveda.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba; hardware prerequisites; API de IA: no; Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AgriciDaniel/claude-obsidian/blob/main/README.md
@@ -189,7 +189,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Obsidian: distribución y extensiones (`obsidian-releases`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
-- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source.
+- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
 - **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
@@ -200,7 +200,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Logseq (`logseq`)
 
 - **Repo:** https://github.com/logseq/logseq · AGPL-3.0 · nivel 1 · 59/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. Muy popular; el equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
+- **Qué es:** Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. El equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
 - **Cuándo elegirlo:** Casos: llevar un diario y notas enlazadas en archivos de texto propios; organizar investigación con bloques, referencias y consultas.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Clojure, Dockerfile, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash` — fuente: https://github.com/logseq/logseq/blob/master/README.md
@@ -224,7 +224,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-importer (`obsidian-importer`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
-- **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo (~2k estrellas, 3.2.0).
+- **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo.
 - **Cuándo elegirlo:** Casos: Migrar una muestra desde otra app; Verificar un formato de exportación antes de migrar.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Obsidian; plugin Importer; exportación de prueba del formato admitido; hardware prerequisites; API de IA: no; Obsidian; plugin Importer; exportación de prueba del formato admitido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-importer/blob/master/README.md
@@ -235,7 +235,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-clipper (`obsidian-clipper`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 57/100
-- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa (~6k estrellas, 1.7.1).
+- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
 - **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
@@ -246,7 +246,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### kepano-obsidian (`kepano-obsidian`)
 
 - **Repo:** https://github.com/kepano/kepano-obsidian · MIT · nivel 2 · 52/100
-- **Qué es:** Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable (~6k estrellas, 2.2.0) y poco activa (último cambio en enero de 2026).
+- **Qué es:** Plantilla personal de vault de Obsidian de @kepano, con su enfoque «de abajo arriba» para tomar notas. Licencia MIT. Es estable y poco activa (último cambio en enero de 2026).
 - **Cuándo elegirlo:** Casos: Estudiar una organización de notas; Adaptar una plantilla personal de conocimiento.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Obsidian; bóveda nueva de prueba; hardware prerequisites; API de IA: no; Obsidian; bóveda nueva de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/kepano-obsidian/blob/main/Readme.md
@@ -257,7 +257,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### jsoncanvas (`jsoncanvas`)
 
 - **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 50/100
-- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (~4k estrellas, especificación 1.0) y se actualiza poco.
+- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
 - **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
@@ -268,7 +268,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-sample-plugin (`obsidian-sample-plugin`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 50/100
-- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable (~5k estrellas, 1.0.0).
+- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
 - **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
@@ -291,7 +291,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-minimal (`obsidian-minimal`)
 
 - **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 48/100
-- **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es uno de los temas más usados y maduros (~6k estrellas, 9.1.4, activo).
+- **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es un tema maduro y activo.
 - **Cuándo elegirlo:** Casos: Ajustar tipografía de una bóveda; Crear una interfaz de notas con menos distracciones.
 - **Requisitos:** nivel 1: preparación sencilla; Obsidian; tema Minimal; complementos solo si deseas sus opciones; hardware prerequisites; API de IA: no; Obsidian; tema Minimal; complementos solo si deseas sus opciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://minimal.guide/
@@ -302,7 +302,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### obsidian-help (`obsidian-help`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 43/100
-- **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo (~2k estrellas).
+- **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo.
 - **Cuándo elegirlo:** Casos: Aprender funciones básicas de Obsidian; Consultar cómo configurar una bóveda.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Obsidian solo para practicar; hardware prerequisites; API de IA: no; Navegador; Obsidian solo para practicar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-help/blob/master/README.md
@@ -313,7 +313,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Immich (`immich`)
 
 - **Repo:** https://github.com/immich-app/immich · AGPL-3.0 · nivel 2 · 81/100 · recomendado en «Gestión de fotos auto-hospedada»
-- **Qué es:** Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO. Uno de los proyectos autoalojados más populares; desarrollo muy activo.
+- **Qué es:** Solución de gestión de fotos de código abierto (AGPL-3.0) del equipo Immich, financiado por FUTO.
 - **Cuándo elegirlo:** Casos: hacer copia automática de las fotos del móvil a tu propio servidor; buscar fotos por personas, lugares o descripciones sin enviar datos a la nube.
 - **Requisitos:** nivel 2: Docker Compose documentado paso a paso; app móvil lista; TypeScript, package.json; hardware model_dependent; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/immich-app/immich/blob/main/README.md
@@ -325,7 +325,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### syncthing (`syncthing`)
 
 - **Repo:** https://github.com/syncthing/syncthing · MPL-2.0 · nivel 1 · 72/100
-- **Qué es:** Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario muy maduro (~90k estrellas, v2.1.7) que prioriza la seguridad de los datos.
+- **Qué es:** Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario maduro que prioriza la seguridad de los datos.
 - **Cuándo elegirlo:** Casos: Compartir una carpeta personal entre equipos; Mantener una colección de notas sincronizada.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Dos dispositivos compatibles; carpetas de prueba; conexión entre pares; hardware prerequisites; API de IA: no; Dos dispositivos compatibles; carpetas de prueba; conexión entre pares.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/syncthing/syncthing/blob/main/README.md
@@ -348,7 +348,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### server (`nextcloud-server`)
 
 - **Repo:** https://github.com/nextcloud/server · AGPL-3.0 · nivel 3 · 59/100
-- **Qué es:** Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es muy madura y activa (~37k estrellas, v33.0.11).
+- **Qué es:** Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es madura y activa.
 - **Cuándo elegirlo:** Casos: Alojar documentos de un equipo; Sincronizar archivos y calendarios propios.
 - **Requisitos:** nivel 3: preparación pesada; Servidor compatible según guía; dominio o entorno local; almacenamiento; hardware prerequisites; API de IA: no; Servidor compatible según guía; dominio o entorno local; almacenamiento.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://nextcloud.com/install/#instructions-server
@@ -394,7 +394,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### vaultwarden (`vaultwarden`)
 
 - **Repo:** https://github.com/dani-garcia/vaultwarden · AGPL-3.0 · nivel 2 · 68/100 · recomendado en «Gestores de contraseñas»
-- **Qué es:** Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es muy madura y popular para autoalojar (~71k estrellas, 1.37.5).
+- **Qué es:** Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es una opción madura para autoalojar.
 - **Cuándo elegirlo:** Casos: Estudiar alojamiento propio de una bóveda; Evaluar compatibilidad con clientes Bitwarden.
 - **Requisitos:** nivel 2: un contenedor; requiere HTTPS y copias de seguridad; Docker o binario; dominio y HTTPS; volumen persistente; copias; bóveda ficticia; hardware prerequisites; API de IA: no; Docker o binario; dominio y HTTPS; volumen persistente; copias; bóveda ficticia.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull vaultwarden/server:latest` — fuente: https://github.com/dani-garcia/vaultwarden/blob/main/README.md
@@ -427,7 +427,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Bitwarden Clients (`bitwarden-clients`)
 
 - **Repo:** https://github.com/bitwarden/clients · GPL-3.0 + Bitwarden License (bitwarden_license/) · nivel 1 · 61/100
-- **Qué es:** Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. Es muy maduro (~14k estrellas, desktop-v2026.10.4).
+- **Qué es:** Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. GitHub muestra licencia NOASSERTION porque el repo combina GPL-3.0 (por defecto) con la Bitwarden License…
 - **Cuándo elegirlo:** Casos: Gestionar credenciales desde extensión y escritorio; Estudiar un flujo Send con contenido ficticio.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Cliente oficial de tu sistema; cuenta y servidor elegido; bóveda de prueba; hardware prerequisites; API de IA: no; Cliente oficial de tu sistema; cuenta y servidor elegido; bóveda de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/bitwarden/clients.git` — fuente: https://contributing.bitwarden.com/getting-started/clients/
@@ -438,7 +438,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### AdGuardHome (`adguardhome`)
 
 - **Repo:** https://github.com/AdguardTeam/AdGuardHome · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Bloqueo de anuncios por DNS»
-- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es muy maduro (~38k estrellas, v0.107.80) y sigue en la serie 0.107 desde hace años.
+- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
 - **Cuándo elegirlo:** Casos: Filtrar dominios en una red propia; Estudiar consultas y reglas DNS.
 - **Requisitos:** nivel 1: un binario o contenedor con asistente web de configuración; Equipo servidor; acceso de configuración DNS; cliente de prueba; hardware prerequisites; API de IA: no; Equipo servidor; acceso de configuración DNS; cliente de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v` — fuente: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md
@@ -495,7 +495,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### audiobookshelf (`audiobookshelf`)
 
 - **Repo:** https://github.com/advplyr/audiobookshelf · GPL-3.0 · nivel 3 · 53/100
-- **Qué es:** Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo (~15k estrellas, v2.37.2), pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
+- **Qué es:** Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo, pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
 - **Cuándo elegirlo:** Casos: Organizar audiolibros propios o autorizados; Gestionar una colección de podcasts.
 - **Requisitos:** nivel 3: preparación pesada; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy; hardware prerequisites; API de IA: no; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://audiobookshelf.org/docs/category/installation
@@ -518,7 +518,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Home Assistant (`home-assistant`)
 
 - **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 83/100
-- **Qué es:** Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation con una comunidad enorme (~92k estrellas, 2026.11.1, publica versión mensual).
+- **Qué es:** Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation junto a una comunidad amplia.
 - **Cuándo elegirlo:** Casos: Controlar una luz de práctica por horario; Visualizar sensores de una vivienda.
 - **Requisitos:** nivel 2: imagen Home Assistant OS o contenedor; la dificultad crece con las integraciones; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local; hardware prerequisites; API de IA: opcional; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.home-assistant.io/installation/
@@ -574,7 +574,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ai-job-search (`ai-job-search`)
 
 - **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
-- **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. Ha crecido muy rápido (~72k estrellas, v1.7.5). No está afiliado a Anthropic.
+- **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md
@@ -619,10 +619,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### optimizerDuck (`optimizerduck`)
 
 - **Repo:** https://github.com/itsfatduck/optimizerDuck · GPL-3.0 · nivel 1 · 58/100
-- **Qué es:** Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa (~12k estrellas, v2.29.0).
+- **Qué es:** Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.
 - **Cuándo elegirlo:** Casos: Estudiar opciones de privacidad de Windows; Revisar un ajuste concreto de rendimiento.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Windows compatible; administrador para cambios; respaldo y conocimiento del ajuste elegido; hardware prerequisites; API de IA: no; Windows compatible; administrador para cambios; respaldo y conocimiento del ajuste elegido.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://optimizerduck.vercel.app/docs/guides/getting-started
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://optimizerduck.app/docs/guides/getting-started
 - **Primera prueba propuesta (no ejecutada):** Revisa la descripción de un solo ajuste y cómo revertirlo antes de aplicarlo Éxito: Puedes explicar qué configuración cambiaría y cómo comprobar su estado
 - **Combina con:** `adguardhome` [15/privacidad], `universal-android-debloater-next-generation`, `cleanyourtv`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (GPL-3.0). Modifica registro y configuración del sistema; no es una herramienta de diagnóstico que se limite a observar.
@@ -630,7 +630,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### universal-android-debloater-next-generation (`universal-android-debloater-next-generation`)
 
 - **Repo:** https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation · GPL-3.0 · nivel 2 · 49/100
-- **Qué es:** Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo (~10k estrellas, v1.3.1).
+- **Qué es:** Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Estudiar software preinstalado de un dispositivo; Preparar una selección revisada por modelo.
 - **Requisitos:** nivel 2: preparación media; Dispositivo Android propio; ADB; depuración autorizada; respaldo y lista de paquetes; hardware prerequisites; API de IA: no; Dispositivo Android propio; ADB; depuración autorizada; respaldo y lista de paquetes.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/wiki/Getting-started
@@ -651,7 +651,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### 40-questions (`40-questions`)
 
 - **Repo:** https://github.com/kepano/40-questions · — · nivel 1 · 28/100
-- **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. Es pequeño (~2k estrellas) y no es software.
+- **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. No es software.
 - **Cuándo elegirlo:** Casos: Preparar una revisión anual; Explorar prioridades y hábitos personales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor de notas; tiempo de reflexión; hardware prerequisites; API de IA: no; Navegador o editor de notas; tiempo de reflexión.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/40-questions/blob/master/README.md
@@ -662,7 +662,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenMAIC (`openmaic`)
 
 - **Repo:** https://github.com/THU-MAIC/OpenMAIC · MIT · nivel 2 · 72/100
-- **Qué es:** OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (afiliación universitaria no declarada en el README [DATO NO VERIFICADO]), con un artículo en JCST'26. Licencia MIT desde v0.3.0.
+- **Qué es:** OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.
 - **Cuándo elegirlo:** Casos: Preparar una actividad de estudio; Crear un borrador de clase con materiales propios.
 - **Requisitos:** nivel 2: preparación media; Node y pnpm; modelo; servicios de audio o imágenes según clase; material propio; hardware prerequisites; API de IA: depends; Node y pnpm; modelo; servicios de audio o imágenes según clase; material propio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md

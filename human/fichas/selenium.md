@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Es el veterano del sector (repo desde 2013, ~35k estrellas, 4.52).
+Selenium, proyecto paraguas de automatización de navegadores e infraestructura de la especificación W3C WebDriver, de SeleniumHQ. Licencia Apache-2.0. Su repositorio en GitHub existe desde 2013.
 
 ## ¿Qué hace?
 
@@ -55,7 +55,7 @@ Grupo **Automatización de navegador y pruebas E2E**: Selenium ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [playwright](playwright.md) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia. |
+| 1 | [playwright](playwright.md) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API. |
 | 2 | [Puppeteer](puppeteer.md) | 72 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
 | 3 | [Cypress](cypress.md) | 65 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
 | 4 | [WebdriverIO](webdriverio.md) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |

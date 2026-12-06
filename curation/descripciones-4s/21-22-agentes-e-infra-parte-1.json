@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "gpt-researcher": {
-   "que_es": "GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Es maduro (desde 2023, ~31k estrellas, v3.8.0).",
+   "que_es": "GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Existe desde 2023; última versión: v3.8.0 (9 de noviembre de 2026).",
    "que_hace": "Planifica una investigación, consulta múltiples fuentes y genera informes detallados con citas. Admite investigación híbrida web más MCP (GitHub, bases de datos, APIs) y se puede usar como skill de Claude.",
    "como_lo_hace": "Requiere Python 3.12+. Se instala con `pip install gpt-researcher` o desde el repo (servidor FastAPI con uvicorn), y como skill con `npx skills add assafelovic/gpt-researcher`. El buscador se elige con `RETRIEVER` (por ejemplo `tavily,mcp`) y necesita claves de LLM y de búsqueda.",
    "combina_con": [
@@ -45,7 +45,7 @@
    }
   },
   "local-deep-research": {
-   "que_es": "Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Tiene ~9.6k estrellas (v2.0.1); según su propio README, alcanza ~95% en SimpleQA con Qwen3.6-27B en una RTX 3090 (benchmark del autor).",
+   "que_es": "Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una medición del autor, que advierte de muestras pequeñas y posible contaminación del benchmark.",
    "que_hace": "Hace investigación profunda con múltiples LLM y buscadores, con citas, y construye una base de conocimiento consultable. La base de datos está cifrada con SQLCipher.",
    "como_lo_hace": "Se despliega con Docker o Docker Compose junto a Ollama (por ejemplo, `gpt-oss:20b`) y SearXNG. En Docker Desktop (Mac/Windows/WSL2), `--network host` no funciona y hay que usar Compose.",
    "combina_con": [
@@ -80,7 +80,7 @@
    }
   },
   "paperclip": {
-   "que_es": "Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026, ya tiene ~114k estrellas; hay lista de espera para un servicio cloud.",
+   "que_es": "Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026; hay lista de espera para un servicio cloud.",
    "que_hace": "Defines objetivos de negocio, «contratas» agentes con roles (CEO, CTO…), apruebas la estrategia y fijas presupuestos. Incluye organigramas, gobernanza, seguimiento de tokens y costes por agente o proyecto, y conectores (GitHub, Notion, Railway, MCP).",
    "como_lo_hace": "Se inicia con `npx paperclipai@latest onboard --yes` o se prueba con `npx paperclipai test-drive` y una clave de proveedor. Funciona con OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes y otros.",
    "combina_con": [
@@ -121,7 +121,7 @@
    }
   },
   "social-media-agent": {
-   "que_es": "Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Tiene ~3k estrellas; es más una plantilla que un producto.",
+   "que_es": "Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Es más una plantilla que un producto.",
    "que_hace": "Extrae el contenido de la URL, redacta la publicación y usa un flujo human-in-the-loop (Agent Inbox) para revisarla y programarla. Admite crons, scripts predefinidos y estilos personalizables.",
    "como_lo_hace": "Se ejecuta en un servidor LangGraph JS (`npx @langchain/langgraph-cli dev`). Necesita claves de LLM, Firecrawl y Arcade (autenticación en redes sociales); la configuración completa añade Supabase, Slack y GitHub.",
    "combina_con": [
@@ -155,7 +155,7 @@
    }
   },
   "agentes-chat": {
-   "que_es": "agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (noviembre de 2026, ~1.5k estrellas) y tiene app de escritorio.",
+   "que_es": "agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (creado en noviembre de 2026) y tiene app de escritorio.",
    "que_hace": "Los agentes son miembros del workspace, con rol, responsable y presupuesto, y piden aprobación para acciones sensibles (merges, despliegues). Usan Claude, ChatGPT/Codex, Gemini, Grok u OpenRouter, herramientas MCP, y tienen su propio ordenador y navegador.",
    "como_lo_hace": "Se instala con un comando en un servidor Linux; la única dependencia es Postgres. También hay versión Cloud de pago con el mismo código.",
    "combina_con": [
@@ -190,7 +190,7 @@
    }
   },
   "hello-halo": {
-   "que_es": "Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Tiene ~1.9k estrellas (v3.0.5).",
+   "que_es": "Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Última versión: v3.0.5 (1 de noviembre de 2026).",
    "que_hace": "Funciona como un banco de trabajo de IA (chat, código, documentos, investigación) y añade «Digital Humans»: miembros IA que se reparten el trabajo, acumulan memoria y siguen activos de forma autónoma. Permite delegar trabajo desde cualquier lugar.",
    "como_lo_hace": "Es una app de escritorio basada en Node; desde el código se instala con `npm install`. Conecta servidores MCP y skills compatibles con el ecosistema de Claude Code. El README incluye partners y patrocinadores.",
    "combina_con": [
@@ -225,7 +225,7 @@
    }
   },
   "composio": {
-   "que_es": "Composio, monorepo de SDKs que da a los agentes más de 1000 toolkits preautenticados, de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key. Tiene ~31k estrellas.",
+   "que_es": "Composio, monorepo de SDKs que da a los agentes toolkits preautenticados (más de 1000, según su README), de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key.",
    "que_hace": "Gestiona sesiones por usuario, autenticación, triggers y un sandbox para que los agentes actúen en apps externas. Cada sesión expone además un endpoint MCP alojado.",
    "como_lo_hace": "Incluye SDK de TypeScript (`@composio/core`, o la variante reducida `@composio/slim`), SDK de Python (`pip install composio`), una CLI y adaptadores para OpenAI Agents, Claude Agent SDK, Vercel AI SDK, LangChain y más. Requiere `COMPOSIO_API_KEY`.",
    "combina_con": [
@@ -278,7 +278,7 @@
    }
   },
   "e2b": {
-   "que_es": "E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0. Es maduro y activo (~15k estrellas).",
+   "que_es": "E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0.",
    "que_hace": "Crea sandboxes desde el SDK, ejecuta comandos y código (Code Interpreter) y ofrece escritorios virtuales para agentes de uso de ordenador (`e2b-desktop`).",
    "como_lo_hace": "Se instala con `npm i e2b` o `pip install e2b` y requiere `E2B_API_KEY` del servicio alojado. La infraestructura se puede autoalojar.",
    "combina_con": [
@@ -314,7 +314,7 @@
    }
   },
   "nemoclaw": {
-   "que_es": "NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0. Tiene ~23k estrellas y está activo.",
+   "que_es": "NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0.",
    "que_hace": "Ofrece onboarding guiado, inferencia gestionada, políticas de red, integraciones gestionadas, persistencia de estado y operaciones de ciclo de vida mediante la CLI NemoClaw. Los agentes soportados son OpenClaw (por defecto), Hermes y LangChain Deep Agents Code.",
    "como_lo_hace": "Tiene instalador y un prompt de inicio para que un agente de programación (Cursor, Claude Code, Codex…) lo instale contigo con aprobación de cada comando. Depende de OpenShell.",
    "combina_con": [
@@ -354,7 +354,7 @@
    }
   },
   "sandbox": {
-   "que_es": "AIO Sandbox, entorno sandbox todo en uno para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene ~6.3k estrellas (v1.11.0) y artículo asociado.",
+   "que_es": "AIO Sandbox, entorno sandbox para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene un artículo asociado.",
    "que_hace": "Expone navegador (con VNC), shell, sistema de archivos, VSCode Server, JupyterLab y servicios MCP preconfigurados mediante una API común para agentes.",
    "como_lo_hace": "Se ejecuta con `docker run … ghcr.io/agent-infra/sandbox:<tag>` (hay espejo en China). Se recomienda definir `SANDBOX_API_KEY`, porque sin ella los servicios quedan abiertos, y publicar solo en 127.0.0.1. Usa `seccomp=unconfined`.",
    "combina_con": [
@@ -395,7 +395,7 @@
    }
   },
   "computer-use-preview": {
-   "que_es": "Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. Tiene ~3.3k estrellas y no cambia desde julio de 2026.",
+   "que_es": "Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. No recibe cambios desde julio de 2026.",
    "que_hace": "Un agente con el modelo de uso de ordenador de Gemini ve capturas de pantalla y ejecuta acciones en el navegador a partir de una consulta.",
    "como_lo_hace": "Se clona el repo, se crea un venv con `pip install -r requirements.txt` y se instala Playwright con Chrome. Requiere `GEMINI_API_KEY` o Vertex AI; el entorno se elige con `--env` (`playwright` local o Browserbase).",
    "combina_con": [
@@ -429,7 +429,7 @@
    }
   },
   "agent-protocol": {
-   "que_es": "Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT. Es una especificación de nicho (~700 estrellas).",
+   "que_es": "Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT.",
    "que_hace": "Define endpoints para runs, threads, store y streaming (Agent Streaming Protocol con esquema CDDL y bindings Python/TypeScript). LangGraph Platform implementa un superconjunto.",
    "como_lo_hace": "Incluye la especificación OpenAPI, stubs de servidor en Python (Pydantic V2 y FastAPI) y referencias a la implementación LangGraph.js API.",
    "combina_con": [

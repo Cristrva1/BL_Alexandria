@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiroFish (`mirofish`)
 
 - **Repo:** https://github.com/666ghj/MiroFish · AGPL-3.0 · nivel 3 · 64/100
-- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI.
+- **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar reacciones hipotéticas a un anuncio; Comparar escenarios narrativos antes de investigar datos reales.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose, requiere clave de API; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud; hardware prerequisites; API de IA: sí; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/666ghj/MiroFish/blob/main/README.md
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openevolve (`openevolve`)
 
 - **Repo:** https://github.com/algorithmicsuperintelligence/openevolve · Apache-2.0 · nivel 3 · 53/100
-- **Qué es:** Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. Es activa (v0.4.1) y el README lista artículos científicos que la han usado para obtener nuevos resultados.
+- **Qué es:** Implementación open source (Apache-2.0) de AlphaEvolve de Google DeepMind, mantenida por algorithmicsuperintelligence. El README lista artículos científicos que la han usado para obtener nuevos resultados.
 - **Cuándo elegirlo:** Casos: Optimizar una función medible; Buscar mejores reglas de ordenación.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.10+; evaluador de calidad; API o CLI compatible autenticado; hardware prerequisites; API de IA: depends; Python 3.10+; evaluador de calidad; API o CLI compatible autenticado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/algorithmicsuperintelligence/openevolve/blob/main/README.md
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### jev-fraud (`jev-fraud`)
 
 - **Repo:** https://github.com/Nutlope/jev-fraud · MIT · nivel 2 · 36/100
-- **Qué es:** Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: tiene ~17 estrellas y su último push es de septiembre de 2026.
+- **Qué es:** Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: su último push es de septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva; hardware prerequisites; API de IA: opcional; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Nutlope/jev-fraud/blob/main/README.md

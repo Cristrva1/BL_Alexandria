@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro). El motor libre más popular; muy activo.
+Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Motores de videojuegos**: Godot Engine ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Godot Engine** (esta ficha) ⭐ recomendado | 77 | Si buscas esto: motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en GDScript o C# y exportación a escritorio, móvil, web y consolas. |
-| 2 | [Bevy](bevy.md) | 66 | Si buscas esto: motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o Apache-2.0), modular y con funciones 2D y 3D para juegos y simulaciones. |
+| 1 | **Godot Engine** (esta ficha) ⭐ recomendado | 77 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
+| 2 | [Bevy](bevy.md) | 66 | Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS. |
 
 ## Acceso, coste y equipo
 

@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `opencode` | terminal | Agente de código open source para la terminal, compatible con más de 75… | 1 Básico | 82 | MIT (OSI permisiva) | recomendado |
 | `deepseek-harness` | terminal | Harness de agentes de DeepSeek en vista previa, con arquitectura de plugins… | 2 Intermedio | 74 | MIT (OSI permisiva) | sin grupo |
 | `codex` | terminal | Agente de código ligero de OpenAI para la terminal, escrito en Rust y open… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `gemini-cli` | terminal | CLI de Google orientado actualmente a Code Assist empresarial; el README remite… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `gemini-cli` | terminal | CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
 | `qwen-code` | terminal | Agente de código de terminal del equipo Qwen, multiprotocolo (OpenAI… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `goose` | terminal | Agente de IA open source, extensible por MCP, que instala, ejecuta, edita y… | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code` | terminal | Agente de código de Anthropic que trabaja en tu terminal, IDE o la web y… | 1 Básico | 58 | — (propietaria) | alternativa |
@@ -32,7 +32,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `cline` | editor | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | recomendado |
 | `zed` | editor | Editor de código de alto rendimiento y multijugador, de los creadores de Atom y… | 1 Básico | 64 | GPL-3.0 (Apache-2.0 en componentes marcados) (OSI permisiva) | sin grupo |
 | `openidea` | editor | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `kilocode` | editor | Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
+| `kilocode` | editor | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `opencursor` | editor | Extensión abierta de VS Code con chat de agente, búsqueda semántica… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `openhands` | ingenieria | Agent Canvas: centro de sesiones autoalojado para OpenHands, Claude Code, Codex… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
 | `open-swe` | ingenieria | Robin, fábrica de cambios sobre Deep Agents que despliega con Managed Deep… | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCode (`opencode`)
 
 - **Repo:** https://github.com/anomalyco/opencode · MIT · nivel 1 · 82/100 · recomendado en «Agentes de programación en terminal»
-- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT. Es uno de los repos más populares del catálogo (~227k estrellas, v1.19.5).
+- **Qué es:** OpenCode, agente de programación open source para la terminal, de Anomaly (organización anomalyco). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comprender un repositorio nuevo; Planificar una corrección pequeña.
 - **Requisitos:** nivel 1: preparación sencilla; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama; hardware prerequisites; API de IA: opcional; Node para npm; repositorio de prueba; cuenta de proveedor o Ollama.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @opencode/cli@latest      # or bun/pnpm/yarn` — fuente: https://github.com/anomalyco/opencode/blob/dev/README.md
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Codex CLI (`codex`)
 
 - **Repo:** https://github.com/openai/codex · Apache-2.0 · nivel 1 · 68/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Codex CLI, agente de programación de OpenAI que se ejecuta en local, escrito en Rust. Licencia Apache-2.0. Es muy activo (~135k estrellas, rust-v0.169.0).
+- **Qué es:** Codex CLI, agente de programación de OpenAI que se ejecuta en local, escrito en Rust. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar un proyecto; Preparar un cambio y revisar su diff.
 - **Requisitos:** nivel 1: preparación sencilla; Node o binario adecuado; terminal; proyecto de prueba; cuenta o backend local; hardware prerequisites; API de IA: opcional; Node o binario adecuado; terminal; proyecto de prueba; cuenta o backend local.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/openai/codex/blob/main/README.md
@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gemini CLI (`gemini-cli`)
 
 - **Repo:** https://github.com/google-gemini/gemini-cli · Apache-2.0 · nivel 1 · 65/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Tiene ~109k estrellas (v0.68.0), pero su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for…
+- **Qué es:** Gemini CLI, agente de terminal de Google. Licencia Apache-2.0. Su README indica que desde el 18 de junio de 2026 está orientado solo a licencias Gemini Code Assist Standard/Enterprise y Code Assist for GitHub.
 - **Cuándo elegirlo:** Casos: Estudiar un agente empresarial de Google; Planificar una migración de CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Node; acceso empresarial Code Assist o credenciales admitidas; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node; acceso empresarial Code Assist o credenciales admitidas; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/google-gemini/gemini-cli/blob/main/README.md
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qwen Code (`qwen-code`)
 
 - **Repo:** https://github.com/QwenLM/qwen-code · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.
+- **Qué es:** Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.
 - **Cuándo elegirlo:** Casos: pedir desde la terminal cambios y pruebas en un repositorio; usar un modelo local o de Qwen como agente de código sin depender de un único proveedor. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; hardware model_dependent; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @qwen-code/qwen-code@latest` — fuente: https://github.com/QwenLM/qwen-code/blob/main/README.md
@@ -140,7 +140,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Open Interpreter (`open-interpreter`)
 
 - **Repo:** https://github.com/openinterpreter/openinterpreter · Apache-2.0 · nivel 1 · 57/100
-- **Qué es:** Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0.
+- **Qué es:** Open Interpreter, ahora reescrito en Rust a partir de Codex como agente de programación optimizado para modelos de bajo coste. Licencia Apache-2.0. El proyecto Python original sigue como fork comunitario (endolith/open-interpreter).
 - **Cuándo elegirlo:** Casos: Probar un agente con distintos harnesses; Reutilizar un cliente del SDK de Codex.
 - **Requisitos:** nivel 1: preparación sencilla; Terminal; instalador del sistema; proveedor configurado; carpeta de prueba; hardware prerequisites; API de IA: depends; Terminal; instalador del sistema; proveedor configurado; carpeta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://www.openinterpreter.com/install | sh` — fuente: https://github.com/openinterpreter/openinterpreter/blob/main/README.md
@@ -152,7 +152,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MiMo-Code (`mimo-code`)
 
 - **Repo:** https://github.com/XiaomiMiMo/MiMo-Code · MIT · nivel 2 · 50/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Tiene ~14k estrellas (v0.1.17).
+- **Qué es:** MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente de terminal; Estudiar memoria y herramientas del proyecto.
 - **Requisitos:** nivel 2: preparación media; Terminal; cuenta o proveedor admitido; carpeta de prueba; hardware prerequisites; API de IA: opcional; Terminal; cuenta o proveedor admitido; carpeta de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/XiaomiMiMo/MiMo-Code/blob/main/README.md
@@ -164,7 +164,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Aider (`aider`)
 
 - **Repo:** https://github.com/Aider-AI/aider · Apache-2.0 · nivel 1 · 49/100 · alternativa en «Agentes de programación en terminal»
-- **Qué es:** Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Es maduro (~50k estrellas, v0.86.0), pero su último cambio es de mayo de 2026.
+- **Qué es:** Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Su última versión es la v0.86.0 (9 de agosto de 2025) y su último commit, del 22 de mayo de 2026.
 - **Cuándo elegirlo:** Casos: Corregir una función pequeña; Programar en pareja desde terminal.
 - **Requisitos:** nivel 1: preparación sencilla; Python; Git; proveedor o modelo local; repositorio de prueba; hardware prerequisites; API de IA: opcional; Python; Git; proveedor o modelo local; repositorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Aider-AI/aider/blob/main/README.md
@@ -193,7 +193,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cline (`cline`)
 
 - **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Agentes de código en el editor»
-- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Es muy activo (~72k estrellas, v4.1.26).
+- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explicar un error de código; Comparar una propuesta antes de editar.
 - **Requisitos:** nivel 1: preparación sencilla; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g cline` — fuente: https://github.com/cline/cline/blob/main/README.md
@@ -205,7 +205,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Zed (`zed`)
 
 - **Repo:** https://github.com/zed-industries/zed · GPL-3.0 (Apache-2.0 en componentes marcados) · nivel 1 · 64/100
-- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.
+- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.
 - **Cuándo elegirlo:** Casos: editar código con un editor rápido y colaborar en tiempo real; usar Claude Code, Gemini CLI o Codex dentro del editor por ACP.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask zed` — fuente: https://github.com/zed-industries/zed/blob/main/docs/src/installation.md
@@ -216,7 +216,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openidea (`openidea`)
 
 - **Repo:** https://github.com/l0ng-ai/openidea · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026) y ya tiene ~9k estrellas.
+- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar código con atajos tipo IntelliJ; Probar un editor nativo con plugins.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador para tu sistema; proyecto pequeño; hardware prerequisites; API de IA: no; Instalador para tu sistema; proyecto pequeño.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/l0ng-ai/openidea/blob/main/README.md
@@ -227,7 +227,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kilo Code (`kilocode`)
 
 - **Repo:** https://github.com/Kilo-Org/kilocode · MIT · nivel 2 · 60/100 · alternativa en «Agentes de código en el editor»
-- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
+- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
 - **Cuándo elegirlo:** Casos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, package.json; API de IA: sí.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @kilocode/cli` — fuente: https://github.com/Kilo-Org/kilocode/blob/main/README.md
@@ -239,7 +239,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCursor (`opencursor`)
 
 - **Repo:** https://github.com/PawanOsman/OpenCursor · MIT · nivel 2 · 48/100
-- **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Tiene ~6k estrellas (0.2.1).
+- **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Última versión: 0.2.1 (26 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota.
 - **Requisitos:** nivel 2: preparación media; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba; hardware prerequisites; API de IA: opcional; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/PawanOsman/OpenCursor.git` — fuente: https://github.com/PawanOsman/OpenCursor/blob/main/README.md
@@ -250,7 +250,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenHands (`openhands`)
 
 - **Repo:** https://github.com/OpenHands/OpenHands · MIT · nivel 2 · 74/100 · recomendado en «Agentes que resuelven issues de software»
-- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Es muy activo (~94k estrellas, v1.40.0).
+- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Centralizar sesiones de agentes; Preparar una automatización de ingeniería.
 - **Requisitos:** nivel 2: preparación media; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend; hardware prerequisites; API de IA: opcional; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenHands/OpenHands/blob/main/README.md
@@ -274,7 +274,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Lee el flujo de issue a PR y prueba un issue ficticio sin habilitar entregas automáticas Éxito: Puedes inspeccionar planificación, sandbox y validación por separado
 - **Combina con:** `deepagents` [3/py], `langgraph` [3/py], `e2b` [22/infra]
 - **Alternativas:** `openhands`, `mini-swe-agent`
-- **Riesgos y avisos:** Alternativas (elige una): openhands. Fuerte dependencia de servicios de LangSmith. El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios.
+- **Riesgos y avisos:** Alternativas (elige una): openhands. Fuerte dependencia de servicios de LangSmith. El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios.
 
 ### mini-swe-agent (`mini-swe-agent`)
 
@@ -291,7 +291,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### T3 Code (`t3code`)
 
 - **Repo:** https://github.com/pingdotgg/t3code · MIT · nivel 1 · 72/100 · recomendado en «Gestores de sesiones de agentes de código»
-- **Qué es:** T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Es muy popular (~62k estrellas, v0.1.9).
+- **Qué es:** T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Casos: Controlar una sesión desde otro dispositivo; Comparar trabajo de Claude Code y Codex.
 - **Requisitos:** nivel 1: preparación sencilla; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba; hardware prerequisites; API de IA: opcional; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask t3-code` — fuente: https://github.com/pingdotgg/t3code/blob/main/README.md
@@ -303,7 +303,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### opencode-manager (`opencode-manager`)
 
 - **Repo:** https://github.com/chriswritescode-dev/opencode-manager · MIT · nivel 2 · 44/100 · alternativa en «Gestores de sesiones de agentes de código»
-- **Qué es:** OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Tiene ~1k estrellas y está activo.
+- **Qué es:** OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Está activo (último commit: 3 de diciembre de 2026).
 - **Cuándo elegirlo:** Casos: Gestionar sesiones desde el navegador; Consultar un proyecto desde el móvil.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker Compose v2 o entorno de desarrollo; OpenCode; proveedor configurado; hardware prerequisites; API de IA: depends; Docker Compose v2 o entorno de desarrollo; OpenCode; proveedor configurado.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://opencodemanager.app/install | sh` — fuente: https://github.com/chriswritescode-dev/opencode-manager/blob/main/README.md

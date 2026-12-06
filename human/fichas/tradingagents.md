@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-TradingAgents, framework multiagente con LLM para trading financiero, de Tauric Research. Licencia Apache-2.0. Es muy popular (~123k estrellas, v0.7.1) y su README promociona Trading-R1, en acceso anticipado.
+TradingAgents, framework multiagente con LLM para trading financiero, de Tauric Research. Licencia Apache-2.0. Su README promociona Trading-R1.
 
 ## ¿Qué hace?
 

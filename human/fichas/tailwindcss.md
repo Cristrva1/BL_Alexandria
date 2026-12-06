@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework CSS utility-first (MIT) de Tailwind Labs. Es el estándar de facto en muchos stacks modernos de frontend, muy maduro y activo (v4.3.5).
+Framework CSS utility-first (MIT) de Tailwind Labs.
 
 ## ¿Qué hace?
 

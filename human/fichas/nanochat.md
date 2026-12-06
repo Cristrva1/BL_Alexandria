@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental pero muy seguido (~61k estrellas); último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
+Arnés experimental mínimo (MIT) de Andrej Karpathy para entrenar LLMs de principio a fin en un solo nodo de GPU. Es experimental; último push en septiembre de 2026. Sucede conceptualmente a nanoGPT.
 
 ## ¿Qué hace?
 
-Cubre todas las etapas: tokenización, preentrenamiento, fine-tuning, evaluación, inferencia y una interfaz de chat. Su métrica principal es el 'time to GPT-2': el tiempo de reloj para superar la puntuación CORE de GPT-2 (1,6B) en un nodo de 8×H100. Según el README, se consigue en unas 2 horas por unos 48 dólares, o unos 15 dólares en instancias spot. Un solo parámetro (`--depth`) escala una serie de modelos compute-óptimos.
+Cubre todas las etapas: tokenización, preentrenamiento, fine-tuning, evaluación, inferencia y una interfaz de chat. Su métrica principal es el 'time to GPT-2': el tiempo de reloj para superar la puntuación CORE de GPT-2 (1,6B) en un nodo de 8×H100. Según el README (consultado el 5 de diciembre de 2026), se consigue en unas 2 horas; el autor lo estima en unos 48 dólares con un alquiler de unos 3 dólares por GPU y hora, o cerca de 15 en instancias spot. Un solo parámetro (`--depth`) escala una serie de modelos compute-óptimos.
 
 ## ¿Cómo lo hace?
 

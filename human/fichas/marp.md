@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/marp-team/mar
 
 ## ¿Qué es?
 
-Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Es maduro (~13k estrellas); este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
+Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
 
 ## ¿Qué hace?
 
@@ -52,9 +52,9 @@ Grupo **Presentaciones desde Markdown**: Marp ocupa la posición 3 de 3 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si buscas esto: presentaciones para desarrolladores escritas en Markdown, con código en vivo y componentes Vue. |
-| 2 | [reveal.js](reveal-js.md) | 59 | Si buscas esto: framework veterano para crear presentaciones (slides) en HTML, con transiciones, temas, fragmentos y modo orador integrados. |
-| 3 | **Marp** (esta ficha) | 47 | Si buscas esto: entrada al ecosistema Marp de presentaciones Markdown; el CLI y extensión de editor se distribuyen por separado. |
+| 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado. |
+| 2 | [reveal.js](reveal-js.md) | 59 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
+| 3 | **Marp** (esta ficha) | 47 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
 
 ## Acceso, coste y equipo
 

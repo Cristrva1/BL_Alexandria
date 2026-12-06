@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0. Es muy activo (~80k estrellas, v0.44.0).
+Headroom, capa de compresión de contexto para agentes y LLM de Headroom Labs (paquete `headroom-ai` en PyPI y npm). Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -49,8 +49,8 @@ Grupo **Compactar contexto y tokens**: headroom ocupa la posición 2 de 2 (alter
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [rtk](rtk.md) ⭐ recomendado | 69 | Si buscas esto: proxy de terminal que compacta salidas de comandos para reducir el contexto que consumen los agentes de código. |
-| 2 | **headroom** (esta ficha) | 61 | Si buscas esto: utilidad para compactar contexto y aprovechar mejor la ventana del modelo, condensando texto largo sin perder lo esencial. |
+| 1 | [rtk](rtk.md) ⭐ recomendado | 69 | Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto. |
+| 2 | **headroom** (esta ficha) | 61 | Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP. |
 
 ## Acceso, coste y equipo
 

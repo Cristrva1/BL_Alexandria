@@ -4,7 +4,7 @@
 
 Elige un chat o motor local, explora modelos abiertos y revisa lo necesario para servirlos o entrenarlos.
 
-72 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ia-local).
+71 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ia-local).
 
 ## Opciones para empezar
 
@@ -22,14 +22,14 @@ Interfaces de conversación y espacios de trabajo con tus fuentes.
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
-| [AnythingLLM](../fichas/anything-llm.md) | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. | API de IA opcional |
+| [AnythingLLM](../fichas/anything-llm.md) | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. | API de IA opcional |
 | [chatbox](../fichas/chatbox.md) | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos locales desde una interfaz común. | API de IA opcional |
 | [Cherry Studio](../fichas/cherry-studio.md) | App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de productividad. | API de IA opcional |
 | [Claude Second Brain](../fichas/claude-second-brain.md) | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local. | Sin clave propia de API de IA en la ruta básica |
 | [Hermes Desktop](../fichas/hermes-desktop.md) | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | Depende de la ruta elegida |
 | [Jan](../fichas/jan.md) | Aplicación de escritorio para conversar con modelos locales y configurar proveedores remotos desde una misma interfaz. | API de IA opcional |
 | [Khoj](../fichas/khoj.md) | Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. | Depende de la ruta elegida |
-| [LibreChat](../fichas/librechat.md) | Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada. | API de IA opcional |
+| [LibreChat](../fichas/librechat.md) | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | API de IA opcional |
 | [LobeHub](../fichas/lobehub.md) | Espacio de trabajo con super-agentes y una interfaz de chat moderna, multi-proveedor y extensible. | Depende de la ruta elegida |
 | [NextChat](../fichas/nextchat.md) | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para Claude, GPT, Gemini, DeepSeek y modelos autoalojados, con soporte MCP. | API de IA necesaria |
 | [notebooklm-mcp-cli](../fichas/notebooklm-mcp-cli.md) | CLI interactivo y servidor MCP para NotebookLM de Google, pensado para operar notebooks en la nube desde terminal o desde clientes compatibles con MCP. | Sin clave propia de API de IA en la ruta básica |
@@ -62,7 +62,7 @@ Ejecutar modelos en tu equipo o en una máquina administrada por ti.
 | [magnitude](../fichas/magnitude.md) | Motor de inferencia local que adapta su ejecución al hardware y ofrece conexiones para agentes y aplicaciones. | Sin clave propia de API de IA en la ruta básica |
 | [MLC LLM](../fichas/mlc-llm.md) | Motor universal de despliegue de LLM con compilación de ML: ejecuta modelos en GPU de escritorio, móviles y navegador con API compatible con OpenAI. | Sin clave propia de API de IA en la ruta básica |
 | [MLX LM](../fichas/mlx-lm.md) | Paquete de Apple para generar texto y afinar LLM en Apple Silicon con MLX: miles de modelos del Hub, cuantización, LoRA y servidor HTTP. | Sin clave propia de API de IA en la ruta básica |
-| [Ollama](../fichas/ollama.md) | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. | API de IA opcional |
+| [Ollama](../fichas/ollama.md) | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. | API de IA opcional |
 | [transformers.js](../fichas/transformers-js.md) | Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y audio en JavaScript. | Sin clave propia de API de IA en la ruta básica |
 
 ### Modelos abiertos y pesos
@@ -84,7 +84,7 @@ Modelos publicados por sus autores para evaluar e integrar.
 
 Bibliotecas para entrenar o adaptar modelos a tus datos.
 
-[Explorar 18 repos](../../docs/index.html#/explorar?area=ia-local&topic=local-entrenamiento)
+[Explorar 17 repos](../../docs/index.html#/explorar?area=ia-local&topic=local-entrenamiento)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -101,8 +101,7 @@ Bibliotecas para entrenar o adaptar modelos a tus datos.
 | [PyTorch Lightning](../fichas/pytorch-lightning.md) | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a miles sin cambiar el código, con Lightning Fabric para control experto. | Sin clave propia de API de IA en la ruta básica |
 | [scikit-learn](../fichas/scikit-learn.md) | La biblioteca de machine learning clásico en Python: clasificación, regresión, clustering, reducción de dimensión, selección de modelos y preprocesado. | Sin clave propia de API de IA en la ruta básica |
 | [tensorflow](../fichas/tensorflow.md) | Framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos. | Sin clave propia de API de IA en la ruta básica |
-| [torchtune](../fichas/torchtune.md) | Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo. | Sin clave propia de API de IA en la ruta básica |
-| [Transformers](../fichas/transformers.md) | Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación. | Sin clave propia de API de IA en la ruta básica |
+| [Transformers](../fichas/transformers.md) | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales. | Sin clave propia de API de IA en la ruta básica |
 | [TRL](../fichas/trl.md) | Librería de Hugging Face para entrenar LLM con aprendizaje por refuerzo: SFT, DPO, GRPO y más. | Sin clave propia de API de IA en la ruta básica |
 | [Unsloth](../fichas/unsloth.md) | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcionales. | API de IA opcional |
 | [verl](../fichas/verl.md) | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM (HybridFlow): PPO, GRPO y otros algoritmos con FSDP/Megatron y vLLM/SGLang. | Sin clave propia de API de IA en la ruta básica |
@@ -137,7 +136,7 @@ Estimar memoria y comprobar qué modelo cabe antes de descargar.
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [llmfit](../fichas/llmfit.md) | Inspector de hardware que estima qué modelos de lenguaje y cuantizaciones caben en tu CPU, RAM y GPU. | Sin clave propia de API de IA en la ruta básica |
-| [Ollama](../fichas/ollama.md) | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. | API de IA opcional |
+| [Ollama](../fichas/ollama.md) | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. | API de IA opcional |
 
 ### Experimentos de entrenamiento
 

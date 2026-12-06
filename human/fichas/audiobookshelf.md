@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo (~15k estrellas, v2.37.2), pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
+Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo, pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
 
 ## ¿Qué hace?
 

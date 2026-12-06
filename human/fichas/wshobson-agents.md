@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. Muy activa, sin releases.
+Colección MIT de plugins, agentes, skills y comandos de wshobson para varias herramientas de código con IA. No tiene releases.
 
 ## ¿Qué hace?
 

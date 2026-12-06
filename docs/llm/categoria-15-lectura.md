@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### audiobookshelf (`audiobookshelf`)
 
 - **Repo:** https://github.com/advplyr/audiobookshelf · GPL-3.0 · nivel 3 · 53/100
-- **Qué es:** Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo (~15k estrellas, v2.37.2), pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
+- **Qué es:** Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo, pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
 - **Cuándo elegirlo:** Casos: Organizar audiolibros propios o autorizados; Gestionar una colección de podcasts.
 - **Requisitos:** nivel 3: preparación pesada; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy; hardware prerequisites; API de IA: no; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://audiobookshelf.org/docs/category/installation

@@ -50,7 +50,7 @@
    }
   },
   "aws-mcp": {
-   "que_es": "Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Muy activo; desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.",
+   "que_es": "Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando contribuciones.",
    "que_hace": "Ofrece servidores especializados: documentación de AWS, infraestructura como código (CloudFormation y CDK), Amazon EKS y ECS, aplicaciones serverless con SAM, ejecución de funciones Lambda como herramientas, construcción de contenedores con Finch, bases de datos, costes y más. También enlaza el AWS MCP Server gestionado (en preview).",
    "como_lo_hace": "Cada servidor vive en `src/` y se ejecuta normalmente con `uvx awslabs.<servidor>@latest` usando el transporte stdio (el soporte SSE se retiró). La autenticación usa perfiles y credenciales estándar de AWS; el README incluye botones de instalación para varios clientes y configuraciones JSON.",
    "combina_con": [
@@ -129,7 +129,7 @@
    }
   },
   "meilisearch": {
-   "que_es": "Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Proyecto muy popular y maduro con nube gestionada.",
+   "que_es": "Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Ofrece nube gestionada.",
    "que_hace": "Ofrece búsqueda de texto completo, semántica e híbrida con tolerancia a erratas, facetas, filtros, ordenación, geobúsqueda, sinónimos y multi-tenencia, con respuestas de pocos milisegundos. Según el README funciona con LangChain y MCP para casos de IA.",
    "como_lo_hace": "Escrito en Rust; se instala con Docker, `curl -L https://install.meilisearch.com | sh`, paquetes o la nube. Se usa por API REST con SDK oficiales; la búsqueda semántica se activa configurando embedders.",
    "combina_con": [
@@ -288,8 +288,8 @@
    }
   },
   "ruff": {
-   "que_es": "Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Estándar de facto en el ecosistema Python, usado por proyectos como FastAPI, pandas o Apache Airflow.",
-   "que_hace": "Analiza código Python con más de 800 reglas (equivalentes a Flake8 y muchos de sus plugins, isort, pyupgrade y otros), corrige automáticamente y formatea con paridad práctica con Black, entre 10 y 100 veces más rápido según el proyecto. Soporta cuadernos Jupyter y monorepos.",
+   "que_es": "Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Lo usan proyectos como FastAPI, pandas o Apache Airflow.",
+   "que_hace": "Analiza código Python con más de 900 reglas, según su README (equivalentes a Flake8 y muchos de sus plugins, isort, pyupgrade y otros), corrige automáticamente y formatea con paridad práctica con Black, entre 10 y 100 veces más rápido según el proyecto. Soporta cuadernos Jupyter y monorepos.",
    "como_lo_hace": "Escrito en Rust; se instala con `pip install ruff`, el instalador de Astral, `uvx ruff` o gestores de paquetes. Se configura en `pyproject.toml` o `ruff.toml` y se integra en editores (servidor de lenguaje), pre-commit y CI.",
    "combina_con": [
     {
@@ -326,7 +326,7 @@
    }
   },
   "gitleaks": {
-   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. Muy usada; el README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
+   "que_es": "Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.",
    "que_hace": "Detecta secretos como contraseñas, claves de API y tokens en repositorios git (historial completo o rangos de commits), directorios, archivos y entrada estándar. Genera informes en JSON, CSV, SARIF y otros, y admite listas de excepciones y una línea base.",
    "como_lo_hace": "Escrito en Go; se instala con Homebrew, Docker, Go o binarios. Se usa como CLI, como hook de pre-commit o como GitHub Action (Gitleaks-Action); las reglas se configuran en TOML.",
    "combina_con": [
@@ -362,7 +362,7 @@
    }
   },
   "trufflehog": {
-   "que_es": "Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua. Muy activa.",
+   "que_es": "Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.",
    "que_hace": "Descubre secretos en Git, GitHub, GitLab, Docker, S3, GCS, Slack, Jira, Confluence, sistemas de archivos y más; los clasifica entre cientos de tipos, verifica si siguen siendo válidos y analiza los permisos de algunas credenciales.",
    "como_lo_hace": "Escrito en Go; se instala con Homebrew, Docker, script de instalación o desde el código. Se usa como CLI, hook de pre-commit o GitHub Action, con salida JSON.",
    "combina_con": [
@@ -397,7 +397,7 @@
    }
   },
   "biome": {
-   "que_es": "Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome. Muy activa y adoptada en proyectos web.",
+   "que_es": "Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome.",
    "que_hace": "Formatea JavaScript, TypeScript, JSX, JSON, CSS, GraphQL, HTML, Markdown, YAML y SCSS con un 97 % de compatibilidad con Prettier según el proyecto, y analiza con más de 750 reglas que cubren casos de ESLint, typescript-eslint y otras fuentes, con diagnósticos detallados y correcciones automáticas.",
    "como_lo_hace": "Escrito en Rust; se instala con npm (`npm install --save-dev --save-exact @biomejs/biome`) u otros gestores, y se usa con `biome format`, `biome lint`, `biome check` y `biome ci`. Tiene extensiones oficiales para editores y servidor LSP.",
    "combina_con": [
@@ -560,7 +560,7 @@
    }
   },
   "lazygit": {
-   "que_es": "Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores. Muy popular y activa.",
+   "que_es": "Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores.",
    "que_hace": "Facilita las operaciones de git más laboriosas: preparar fragmentos o líneas sueltas, rebase interactivo, cherry-pick, bisect, worktrees, filtrar commits, deshacer con reflog y resolver conflictos, todo con atajos de teclado y vistas de diff.",
    "como_lo_hace": "Binario Go que llama a git; se instala con Homebrew, `go install github.com/jesseduffield/lazygit@latest`, paquetes de distribución o binarios. Se configura con un archivo YAML y comandos personalizados.",
    "combina_con": [
@@ -678,7 +678,7 @@
    }
   },
   "nextchat": {
-   "que_es": "Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web, muy popular. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.",
+   "que_es": "Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.",
    "que_hace": "Proporciona una interfaz rápida para conversar con varios proveedores, con plantillas de prompts (máscaras), compresión de historial, exportación, PWA y apps de escritorio. Admite modelos autoalojados compatibles (RWKV-Runner, LocalAI) y servidores MCP.",
    "como_lo_hace": "Escrito en TypeScript con Next.js; se despliega en Vercel con un clic, con Docker (`docker run -d -p 3000:3000 ...` y variables como `OPENAI_API_KEY` y `CODE`) o como app de escritorio. Los datos de chat se guardan localmente en el navegador.",
    "combina_con": [
@@ -748,7 +748,7 @@
    }
   },
   "koboldcpp": {
-   "que_es": "Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp. Fork establecido y muy activo, con versiones frecuentes.",
+   "que_es": "Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp.",
    "que_hace": "Ejecuta modelos GGUF para chat, aventura, instrucciones o escritura; añade generación y edición de imágenes, vídeo, transcripción con Whisper, voz (Kokoro, Qwen3TTS y otros) y música, herramientas MCP, búsqueda web, RAG y un agente integrado. Expone endpoints compatibles con KoboldAI, OpenAI, Ollama, A1111/Forge, ComfyUI y clientes de voz.",
    "como_lo_hace": "Un único ejecutable para Windows, Linux y macOS sin instalación ni dependencias externas; funciona en CPU o GPU con descarga parcial de capas. Incluye la interfaz KoboldAI Lite; hay cuaderno de Colab e imágenes para GPU en la nube.",
    "combina_con": [

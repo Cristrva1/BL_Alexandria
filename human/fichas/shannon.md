@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0. Es muy activo (~52k estrellas, v3.5.1).
+Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Pentesting autónomo con agentes**: shannon ocupa la posición 2 de 2 (a
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [strix](strix.md) ⭐ recomendado | 72 | Si buscas esto: agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos locales y acceso documentado de ChatGPT. |
-| 2 | **shannon** (esta ficha) | 63 | Si buscas esto: agente para analizar código y comprobar vulnerabilidades de aplicaciones web y APIs dentro de un alcance autorizado. |
+| 1 | [strix](strix.md) ⭐ recomendado | 72 | Si quieres evaluar un agente de pruebas de seguridad de código abierto (Apache-2.0), con modelos por API o locales, solo sobre aplicaciones propias o autorizadas. |
+| 2 | **shannon** (esta ficha) | 63 | Si quieres que el agente lea el código fuente y demuestre cada hallazgo con un exploit (AGPL-3.0), solo en entornos propios o autorizados y nunca en producción, como exige su README. |
 
 ## Acceso, coste y equipo
 

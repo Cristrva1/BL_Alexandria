@@ -98,7 +98,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo | necesitas una instalación sin cuentas ni dependencias adicionales |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada.
+**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-jgf3-f6rg-8x3h (gravedad alta, consultado el 5 de diciembre de 2026): si descifras un archivo de origen desconocido con un token de HashiCorp Vault u OpenBao disponible, SOPS puede enviar ese token al servidor que indique el archivo. Desde la 3.13.0 puedes limitarlo con SOPS_HC_VAULT_ALLOWLIST, que por defecto permite cualquier servidor.
 
 ## Stack y modelos
 

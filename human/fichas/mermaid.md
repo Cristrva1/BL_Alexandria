@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Es madura y muy extendida (~91k estrellas), y tiene soporte nativo en GitHub, Slidev y muchas otras herramientas.
+Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Según su README, GitHub y otras aplicaciones muestran sus diagramas directamente en archivos Markdown.
 
 ## ¿Qué hace?
 
@@ -55,9 +55,9 @@ Grupo **Diagramas como código**: Mermaid ocupa la posición 1 de 3 (recomendado
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Mermaid** (esta ficha) ⭐ recomendado | 78 | Si buscas esto: genera diagramas de flujo, secuencia, Gantt y más a partir de texto similar a Markdown. |
-| 2 | [D2](d2.md) | 58 | Si buscas esto: lenguaje declarativo de diagramas que convierte texto en diagramas SVG, PNG, PDF o PPTX, con temas, modo boceto y tres motores de layout incluidos. |
-| 3 | [PlantUML](plantuml.md) | 55 | Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto. |
+| 1 | **Mermaid** (esta ficha) ⭐ recomendado | 78 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
+| 2 | [D2](d2.md) | 58 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
+| 3 | [PlantUML](plantuml.md) | 55 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
 
 ## Acceso, coste y equipo
 
@@ -96,11 +96,11 @@ npm install mermaid
 
 Comando copiado literalmente de la documentación del repositorio (sección «5. Adding Mermaid as a dependency»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.
 
-[Instrucciones originales de instalación](https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md)
+[Instrucciones originales de instalación](https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar Mermaid para mi objetivo y necesito pasos guiados. Lee https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar Mermaid para mi objetivo y necesito pasos guiados. Lee https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 

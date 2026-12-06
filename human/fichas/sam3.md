@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SAM 3 (Segment Anything with Concepts), modelo de Meta Superintelligence Labs para detectar, segmentar y seguir objetos en imágenes y vídeo a partir de conceptos. Licencia «SAM License» propia (GitHub muestra NOASSERTION). Tiene ~12k estrellas y ya publicó checkpoints SAM 3.1.
+SAM 3 (Segment Anything with Concepts), modelo de Meta Superintelligence Labs para detectar, segmentar y seguir objetos en imágenes y vídeo a partir de conceptos. Licencia «SAM License» propia (GitHub muestra NOASSERTION). Publicó checkpoints SAM 3.1.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores). Muy popular; se añaden implementaciones con frecuencia.
+Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).
 
 ## ¿Qué hace?
 

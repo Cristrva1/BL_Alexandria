@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Muy activo, con versiones mensuales; en enero de 2026 la empresa adquirió Langfuse, que usa ClickHouse como almacén analítico.
+Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Publica versiones mensuales. Según el README de Langfuse, que usa ClickHouse como almacén analítico, Langfuse forma parte de ClickHouse desde enero de 2026.
 
 ## ¿Qué hace?
 

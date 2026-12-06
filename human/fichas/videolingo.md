@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-VideoLingo, app para subtitular, traducir y doblar vídeos, de @Huanshere. Licencia Apache-2.0. Es activa (~19k estrellas, v3.2.0).
+VideoLingo, app para subtitular, traducir y doblar vídeos, de @Huanshere. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -118,7 +118,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [VoiceStudio](omnivoice-studio.md) | 111k | App local de voz con modelos descargables,edición AGPL y una oferta comercial separada. |
+| [VoiceStudio](omnivoice-studio.md) | 111k | App local de voz con modelos descargables, edición AGPL y una oferta comercial separada. |
 
 ## Enlaces
 

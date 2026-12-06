@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Es maduro (~50k estrellas, v0.86.0), pero su último cambio es de mayo de 2026.
+Aider, programación en pareja con IA en la terminal, de Aider-AI. Licencia Apache-2.0. Su última versión es la v0.86.0 (9 de agosto de 2025) y su último commit, del 22 de mayo de 2026.
 
 ## ¿Qué hace?
 

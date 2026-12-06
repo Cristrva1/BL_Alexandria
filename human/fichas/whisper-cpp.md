@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT. Es muy madura (~55k estrellas, v1.9.5).
+whisper.cpp, implementación en C/C++ sin dependencias del modelo de reconocimiento de voz Whisper de OpenAI, de ggml-org. Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -55,9 +55,9 @@ Grupo **Transcripción con Whisper**: whisper.cpp ocupa la posición 1 de 3 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **whisper.cpp** (esta ficha) ⭐ recomendado | 70 | Si buscas esto: port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y móviles. |
-| 2 | [faster-whisper](faster-whisper.md) | 66 | Si buscas esto: runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU, GPU y cuantización. |
-| 3 | [whisper](whisper.md) | 64 | Si buscas esto: modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución en tu equipo. |
+| 1 | **whisper.cpp** (esta ficha) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
+| 2 | [faster-whisper](faster-whisper.md) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 3 | [whisper](whisper.md) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo
 

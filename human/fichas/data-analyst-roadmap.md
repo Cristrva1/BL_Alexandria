@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Hoja de ruta para aprender análisis de datos, de @mtahiraslan. Licencia MIT. Es pequeña (~1k estrellas) y su último cambio es de octubre de 2025.
+Hoja de ruta para aprender análisis de datos, de @mtahiraslan. Licencia MIT. Su último commit es de octubre de 2025.
 
 ## ¿Qué hace?
 

@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `composio` | infra | Plataforma con más de 1000 integraciones con autenticación gestionada para que… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
+| `composio` | infra | Plataforma de integraciones con autenticación gestionada para que tus agentes… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
 | `agent-substrate` | infra | Aloja tareas con estado en Kubernetes y permite probar cómo se suspenden y… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `nemoclaw` | infra | Stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | recomendado |
-| `e2b` | infra | Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `e2b` | infra | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
 | `kiri` | infra | Ejecuta contenedores de desarrollo y permite verlos desde una aplicación de… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `agent-desktop` | infra | CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `sandbox` | infra | Entorno sandbox all-in-one para agentes que reúne navegador, terminal… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
+| `sandbox` | infra | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `screen-relay` | infra | Muestra en el navegador un escritorio de prueba para ver una aplicación gráfica… | 3 Avanzado | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `nodeterm` | infra | Gestor visual de terminales y sesiones de agentes sobre un lienzo de nodos con… | 2 Intermedio | 48 | BUSL-1.1 (source-available) | sin grupo |
 | `agent-protocol` | infra | Especificación de LangChain para exponer cualquier agente con una API estándar… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
@@ -35,13 +35,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `free-for-dev` | recursos | Directorio de servicios de infraestructura y desarrollo que ofrecen planes o… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
 | `pangolin` | redes | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y… | 3 Avanzado | 72 | NOASSERTION → open-core según el texto | sin grupo |
 | `headscale` | redes | Implementación abierta y autoalojada del servidor de control de Tailscale para… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | recomendado |
-| `wg-easy` | redes | La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `wg-easy` | redes | Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `netbird` | redes | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 63 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
 | `frp` | redes | Proxy inverso rápido para exponer servidores locales detrás de NAT o… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `masterdnsvpn` | redes | Implementación en Go de un túnel que transporta tráfico TCP mediante consultas… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
 | `tailcat` | redes | Conecta dos equipos propios para el intercambio temporal de datos mediante un… | 2 Intermedio | 51 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `supabase` | infraestructura | Plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras… | 3 Avanzado | 76 | Apache-2.0 (OSI permisiva) | recomendado |
-| `uptime-kuma` | infraestructura | Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
+| `uptime-kuma` | infraestructura | Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `coolify` | infraestructura | Plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `appwrite` | infraestructura | Plataforma de backend abierta orientada a agentes y desarrolladores… | 2 Intermedio | 72 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `portainer` | infraestructura | Interfaz web ligera para gestionar contenedores en Docker, Swarm, Podman… | 1 Básico | 71 | Zlib (OSI permisiva) | sin grupo |
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Composio (`composio`)
 
 - **Repo:** https://github.com/ComposioHQ/composio · MIT · nivel 1 · 74/100
-- **Qué es:** Composio, monorepo de SDKs que da a los agentes más de 1000 toolkits preautenticados, de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key. Tiene ~31k estrellas.
+- **Qué es:** Composio, monorepo de SDKs que da a los agentes toolkits preautenticados (más de 1000, según su README), de ComposioHQ. Licencia MIT para los SDKs; la plataforma es un servicio con API key.
 - **Cuándo elegirlo:** Casos: Conectar un agente a un CRM; Explorar herramientas de consulta de un servicio.
 - **Requisitos:** nivel 1: preparación sencilla; Cuenta Composio; CLI o SDK; cuenta externa de prueba; hardware prerequisites; API de IA: no; Cuenta Composio; CLI o SDK; cuenta externa de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install @composio/core @composio/openai-agents @openai/agents` — fuente: https://github.com/ComposioHQ/composio/blob/next/README.md
@@ -79,7 +79,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NemoClaw (`nemoclaw`)
 
 - **Repo:** https://github.com/NVIDIA/NemoClaw · Apache-2.0 · nivel 3 · 69/100 · recomendado en «Sandboxes para agentes»
-- **Qué es:** NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0. Tiene ~23k estrellas y está activo.
+- **Qué es:** NVIDIA NemoClaw, stack de referencia open source para ejecutar agentes con más seguridad dentro de sandboxes NVIDIA OpenShell. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar aislamiento para OpenClaw; Comparar políticas de ejecución de agentes.
 - **Requisitos:** nivel 3: preparación pesada; Plataforma compatible según prerequisites; OpenShell; agente y proveedor; hardware prerequisites; API de IA: depends; Plataforma compatible según prerequisites; OpenShell; agente y proveedor.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://www.nvidia.com/nemoclaw.sh | bash` — fuente: https://github.com/NVIDIA/NemoClaw/blob/main/docs/get-started/quickstart.mdx
@@ -91,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### E2B (`e2b`)
 
 - **Repo:** https://github.com/e2b-dev/E2B · Apache-2.0 · nivel 1 · 65/100 · alternativa en «Sandboxes para agentes»
-- **Qué es:** E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0. Es maduro y activo (~15k estrellas).
+- **Qué es:** E2B, infraestructura open source para ejecutar código generado por IA en sandboxes aislados en la nube. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Ejecutar código aislado de una app; Preparar un entorno temporal para un agente.
 - **Requisitos:** nivel 1: preparación sencilla; Node o Python; cuenta E2B y clave; presupuesto de sandbox; hardware prerequisites; API de IA: no; Node o Python; cuenta E2B y clave; presupuesto de sandbox.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i e2b` — fuente: https://github.com/e2b-dev/E2B/blob/main/README.md
@@ -113,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agent-desktop (`agent-desktop`)
 
 - **Repo:** https://github.com/vercel-labs/agent-desktop · Apache-2.0 · nivel 2 · 63/100
-- **Qué es:** agent-desktop, CLI y biblioteca de Vercel Labs para que un agente use apps de escritorio en macOS, Windows y Linux a través del árbol de accesibilidad del sistema. Licencia Apache-2.0. Tiene ~24k estrellas y está activo.
+- **Qué es:** agent-desktop, CLI y biblioteca de Vercel Labs para que un agente use apps de escritorio en macOS, Windows y Linux a través del árbol de accesibilidad del sistema. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Inspeccionar una app de escritorio propia; Preparar una prueba de interfaz.
 - **Requisitos:** nivel 2: preparación media; Node; permisos de accesibilidad del sistema; cliente de agente opcional; hardware prerequisites; API de IA: no; Node; permisos de accesibilidad del sistema; cliente de agente opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/vercel-labs/agent-desktop/blob/main/README.md
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### sandbox (`sandbox`)
 
 - **Repo:** https://github.com/agent-infra/sandbox · Apache-2.0 · nivel 2 · 52/100 · alternativa en «Sandboxes para agentes»
-- **Qué es:** AIO Sandbox, entorno sandbox todo en uno para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene ~6.3k estrellas (v1.11.0) y artículo asociado.
+- **Qué es:** AIO Sandbox, entorno sandbox para agentes (navegador, terminal, archivos, VSCode, Jupyter y MCP en un contenedor), de agent-infra. Licencia Apache-2.0. Tiene un artículo asociado.
 - **Cuándo elegirlo:** Casos: Probar herramientas de un agente en un contenedor; Consultar una interfaz de navegador aislada.
 - **Requisitos:** nivel 2: preparación media; Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional; hardware prerequisites; API de IA: no; Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/agent-infra/sandbox/blob/main/README.md
@@ -161,7 +161,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### nodeterm (`nodeterm`)
 
 - **Repo:** https://github.com/eneskirca/nodeterm · BUSL-1.1 · nivel 2 · 48/100
-- **Qué es:** nodeterm, gestor de terminales y sesiones de agentes sobre un lienzo infinito, de @eneskirca. Licencia Business Source License 1.1 (no es open source; GitHub muestra NOASSERTION). Tiene ~2.5k estrellas y busca patrocinadores fundadores.
+- **Qué es:** nodeterm, gestor de terminales y sesiones de agentes sobre un lienzo infinito, de @eneskirca. Licencia Business Source License 1.1 (no es open source; GitHub muestra NOASSERTION). Busca patrocinadores fundadores.
 - **Cuándo elegirlo:** Casos: Organizar varias sesiones de código; Asociar sesiones con worktrees.
 - **Requisitos:** nivel 2: preparación media; macOS o Linux; tmux según ruta; CLI de agente autenticado; hardware prerequisites; API de IA: opcional; macOS o Linux; tmux según ruta; CLI de agente autenticado.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask nodeterm` — fuente: https://github.com/eneskirca/nodeterm/blob/main/README.md
@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Agent Protocol (`agent-protocol`)
 
 - **Repo:** https://github.com/langchain-ai/agent-protocol · MIT · nivel 1 · 47/100
-- **Qué es:** Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT. Es una especificación de nicho (~700 estrellas).
+- **Qué es:** Agent Protocol, especificación de LangChain de APIs independientes del framework para servir agentes LLM en producción. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Diseñar una API de agentes; Comparar protocolos antes de implementar.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; nociones de HTTP; hardware prerequisites; API de IA: no; Navegador; nociones de HTTP.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/langchain-ai/agent-protocol/blob/main/README.md
@@ -183,7 +183,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### shepherd (`shepherd`)
 
 - **Repo:** https://github.com/shepherd-agents/shepherd · MIT · nivel 2 · 47/100
-- **Qué es:** Shepherd, sustrato de ejecución para meta-agentes programables con trazas de ejecución reversibles, de shepherd-agents. Licencia MIT. Está en alfa temprana con APIs cambiantes, tiene ~2.6k estrellas y artículo citado.
+- **Qué es:** Shepherd, sustrato de ejecución para meta-agentes programables con trazas de ejecución reversibles, de shepherd-agents. Licencia MIT. Está en alfa temprana con APIs cambiantes y cita un artículo asociado.
 - **Cuándo elegirlo:** Casos: Estudiar reproducción de ejecuciones; Comparar una traza con un resultado final.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno compatible; Claude CLI solo para ejemplo con modelo; hardware prerequisites; API de IA: opcional; Python 3.11+; entorno compatible; Claude CLI solo para ejemplo con modelo.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install shepherd-ai` — fuente: https://github.com/shepherd-agents/shepherd/blob/main/README.md
@@ -206,7 +206,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Gemini Computer Use (preview) (`computer-use-preview`)
 
 - **Repo:** https://github.com/google-gemini/computer-use-preview · Apache-2.0 · nivel 2 · 42/100
-- **Qué es:** Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. Tiene ~3.3k estrellas y no cambia desde julio de 2026.
+- **Qué es:** Computer Use Preview, implementación de referencia de Google para que Gemini controle un navegador. Licencia Apache-2.0. No recibe cambios desde julio de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar automatización visual de navegador; Evaluar tareas de formularios ficticios.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python; navegador y dependencias; Gemini Developer API o Vertex AI; entorno de prueba; hardware prerequisites; API de IA: sí; Python; navegador y dependencias; Gemini Developer API o Vertex AI; entorno de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/google-gemini/computer-use-preview/blob/main/README.md
@@ -282,7 +282,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### NetBird (`netbird`)
 
 - **Repo:** https://github.com/netbirdio/netbird · BSD-3-Clause + AGPL-3.0 (management, signal, relay) · nivel 2 · 63/100 · alternativa en «Redes privadas tipo mesh (WireGuard)»
-- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Muy activa, con nube de pago.
+- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.
 - **Cuándo elegirlo:** Casos: conectar servidores y equipos remotos sin abrir puertos; dar acceso a la red interna con SSO y políticas por grupo.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://pkgs.netbird.io/install.sh | sh` — fuente: https://docs.netbird.io/get-started/install/linux
@@ -294,7 +294,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### frp (`frp`)
 
 - **Repo:** https://github.com/fatedier/frp · Apache-2.0 · nivel 2 · 59/100
-- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.
+- **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.
 - **Cuándo elegirlo:** Casos: acceder por SSH a un equipo de casa detrás de NAT; publicar temporalmente un servicio web local usando tu propio VPS.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/fatedier/frp/blob/dev/README.md
@@ -305,7 +305,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MasterDnsVPN (`masterdnsvpn`)
 
 - **Repo:** https://github.com/masterking32/MasterDnsVPN · MIT · nivel 2 · 54/100
-- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Tiene ~7.3k estrellas y existe una versión legacy en Python.
+- **Qué es:** MasterDnsVPN, proyecto de investigación en Go para transportar tráfico TCP mediante consultas y respuestas DNS, de @masterking32. Licencia MIT. Existe además una versión legacy en Python.
 - **Cuándo elegirlo:** Casos: Estudiar transporte sobre DNS; Probar conectividad en un laboratorio.
 - **Requisitos:** nivel 2: preparación media; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio; hardware prerequisites; API de IA: no; Servidor y dominio propios; control DNS; cliente compatible; red de laboratorio.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/masterking32/MasterDnsVPN/blob/main/README.MD
@@ -330,7 +330,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### supabase (`supabase`)
 
 - **Repo:** https://github.com/supabase/supabase · Apache-2.0 · nivel 3 · 76/100 · recomendado en «Backends como servicio auto-hospedados»
-- **Qué es:** Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Es muy madura (~115k estrellas) y tiene servicio alojado y opción de autoalojamiento.
+- **Qué es:** Supabase, plataforma de desarrollo sobre PostgreSQL que ofrece funciones similares a Firebase con herramientas open source. Licencia Apache-2.0. Tiene servicio alojado y opción de autoalojamiento.
 - **Cuándo elegirlo:** Casos: Preparar un backend para una web; Conectar un agente a un esquema de prueba.
 - **Requisitos:** nivel 3: preparación pesada; Proyecto de prueba o entorno local; cuenta para Cloud; cliente MCP opcional; hardware prerequisites; API de IA: no; Proyecto de prueba o entorno local; cuenta para Cloud; cliente MCP opcional.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://supabase.com/docs/guides/getting-started
@@ -342,7 +342,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Uptime Kuma (`uptime-kuma`)
 
 - **Repo:** https://github.com/louislam/uptime-kuma · MIT · nivel 1 · 76/100
-- **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.
+- **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
 - **Cuándo elegirlo:** Casos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios.
 - **Requisitos:** nivel 1: preparación sencilla; JavaScript, compose.yaml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` — fuente: https://github.com/louislam/uptime-kuma/blob/master/README.md
@@ -353,7 +353,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### coolify (`coolify`)
 
 - **Repo:** https://github.com/coollabsio/coolify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Es muy popular (~66k estrellas), activa y financiada por patrocinios.
+- **Qué es:** Coolify, plataforma autoalojada para desplegar aplicaciones, bases de datos y servicios en tus propios servidores, de coollabsio. Licencia Apache-2.0. Se financia con patrocinios.
 - **Cuándo elegirlo:** Casos: Alojar una demo web; Administrar despliegues en servidor propio.
 - **Requisitos:** nivel 2: instalador de una línea; después hay que configurar dominios y despliegues; Servidor compatible; Docker; dominio opcional; aplicación de prueba; hardware prerequisites; API de IA: no; Servidor compatible; Docker; dominio opcional; aplicación de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash` — fuente: https://github.com/coollabsio/coolify/blob/main/README.md
@@ -365,7 +365,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Appwrite (`appwrite`)
 
 - **Repo:** https://github.com/appwrite/appwrite · BSD-3-Clause · nivel 2 · 72/100 · alternativa en «Backends como servicio auto-hospedados»
-- **Qué es:** Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.
+- **Qué es:** Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.
 - **Cuándo elegirlo:** Casos: dar backend completo a una app web o móvil sin escribir servidor; dejar que un agente de código opere un proyecto de backend vía MCP.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Cargo.toml, Dockerfile, composer.json, docker-compose.yml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/appwrite/appwrite/blob/main/README.md
@@ -416,7 +416,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Dokploy (`dokploy`)
 
 - **Repo:** https://github.com/Dokploy/dokploy · Apache-2.0 + licencia propietaria (/proprietary) · nivel 2 · 67/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Muy activo; ofrece Dokploy Cloud de pago.
+- **Qué es:** PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.
 - **Cuándo elegirlo:** Casos: desplegar tus aplicaciones y bases de datos en un VPS propio con interfaz web; levantar con un clic plantillas como Plausible o Cal.com.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Dockerfile, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -sSL https://dokploy.com/install.sh | bash` — fuente: https://github.com/Dokploy/dokploy/blob/canary/README.md
@@ -438,7 +438,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CasaOS (`casaos`)
 
 - **Repo:** https://github.com/IceWhaleTech/CasaOS · Apache-2.0 · nivel 1 · 52/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
-- **Qué es:** CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Tiene ~38k estrellas, pero su última release es v0.4.15 (diciembre de 2024), aunque el repo sigue recibiendo cambios.
+- **Qué es:** CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Su última versión estable es v0.4.15 (diciembre de 2024) y entre diciembre de 2025 y diciembre de 2026 la rama principal recibió un solo…
 - **Cuándo elegirlo:** Casos: Organizar servicios domésticos; Explorar un servidor personal.
 - **Requisitos:** nivel 1: instalador de una línea con panel web; Servidor Linux compatible; disco y red; respaldo del equipo antes de instalar; hardware prerequisites; API de IA: no; Servidor Linux compatible; disco y red; respaldo del equipo antes de instalar.
 - **Instalación (documentada en la fuente; no ejecutada):** `wget -qO- https://get.casaos.io | sudo bash` — fuente: https://github.com/IceWhaleTech/CasaOS/blob/main/README.md

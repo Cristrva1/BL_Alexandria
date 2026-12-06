@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Claude Animated Shorts, skill gratuita de Claude que acompaña a un vídeo tutorial, de @mromidev. Licencia MIT (los fotogramas de referencia solo sirven para estudiar el estilo). Creada en noviembre de 2026, tiene ~3.6k estrellas y sin releases.
+Claude Animated Shorts, skill gratuita de Claude que acompaña a un vídeo tutorial, de @mromidev. Licencia MIT (los fotogramas de referencia solo sirven para estudiar el estilo). Se creó en noviembre de 2026, solo tiene dos commits de ese mes y no publica releases.
 
 ## ¿Qué hace?
 

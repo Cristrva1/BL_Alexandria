@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. Muy activa; GitHub marca su licencia como NOASSERTION.
+Lista curada de recursos para Claude Code (skills, hooks, comandos, flujos, herramientas, documentación) mantenida por hesreallyhim. GitHub marca su licencia como NOASSERTION.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. Es una de las referencias más citadas del tema (~80k estrellas), pero el repositorio se actualiza poco: el último push es de marzo de 2026.
+Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. El repositorio se actualiza poco: el último commit es del 11 de marzo de 2026.
 
 ## ¿Qué hace?
 

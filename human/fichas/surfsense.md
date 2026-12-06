@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Activa (v2.3.1); algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.
+Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir. Algunos complementos requieren licencia de SurfSense con prueba gratuita de 14 días.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Alternativas a NotebookLM**: SurfSense ocupa la posición 2 de 2 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [open-notebook](open-notebook.md) ⭐ recomendado | 68 | Si buscas esto: clon open-source y privado de Google NotebookLM para procesar notas y fuentes locales (PDFs, webs, texto) y generar resúmenes, chats y audios sin salir de tu equipo. |
-| 2 | **SurfSense** (esta ficha) | 65 | Si buscas esto: alternativa abierta y privada a NotebookLM que investiga, transforma y edita tus documentos. |
+| 1 | [open-notebook](open-notebook.md) ⭐ recomendado | 68 | Si quieres un cuaderno de fuentes privado al estilo NotebookLM para resumir, conversar y generar audio. |
+| 2 | **SurfSense** (esta ficha) | 65 | Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio. |
 
 ## Acceso, coste y equipo
 

@@ -157,7 +157,7 @@
         "Añade una revisión en solo lectura del diff de las pruebas que liste las aserciones eliminadas, relajadas u omitidas y los mocks nuevos que ocultan llamadas reales. Una prueba en verde que perdió sus aserciones no demuestra nada."
       ],
       "why": "Convierte una instrucción que el modelo podría pasar por alto en un control que se ejecuta siempre.",
-      "caution": "Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.",
+      "caution": "Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. Claude Code marca stop_hook_active cuando ya sigue trabajando por un hook Stop y, tras ocho bloqueos seguidos sin usar herramientas, termina el turno. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.",
       "tools": [
         "Claude Code",
         "Antigravity"
@@ -169,17 +169,21 @@
           "url": "https://code.claude.com/docs/en/hooks"
         },
         {
+          "title": "Buenas prácticas de Claude Code: imponer la comprobación con un hook Stop",
+          "url": "https://code.claude.com/docs/en/best-practices#enforce-the-check-with-a-stop-hook"
+        },
+        {
           "title": "Documentación de hooks de Google Antigravity",
           "url": "https://antigravity.google/docs/hooks/"
         }
       ],
       "commands": [
         {
-          "title": "Patrón de verificación con código de salida 2",
-          "text": "[tu comando] >&2 || { echo failed; exit 2; }",
-          "where": "Dentro del comando de un hook Stop en la configuración de Claude Code (settings.json)",
-          "effect": "Ejecuta tu verificación, manda su salida a stderr y, si falla, termina con código 2 para que Claude vea el error y reintente. Sustituye [tu comando] por tu verificación real; no instala nada.",
-          "source": "https://code.claude.com/docs/en/hooks"
+          "title": "Ejemplo oficial: comprobación de tipos en un hook Stop",
+          "text": "pnpm tsc --noEmit 1>&2 || exit 2",
+          "where": "Campo command de un hook Stop en .claude/settings.json del proyecto",
+          "effect": "Ejecuta la comprobación de tipos de TypeScript y manda su salida a stderr; si falla, termina con código 2 y Claude recibe los errores para corregirlos. Sustituye pnpm tsc --noEmit por la verificación de tu proyecto; no instala nada.",
+          "source": "https://code.claude.com/docs/en/best-practices#enforce-the-check-with-a-stop-hook"
         }
       ],
       "featured": true
@@ -196,10 +200,10 @@
         "Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.",
         "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
         "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
-        "Si usas Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones. En un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión."
+        "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md."
       ],
       "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
-      "caution": "Las cifras del estudio citado sobre agentes que siguen instrucciones obsoletas (90,1 % y 91,4 %) no están verificadas; separa siempre las propuestas que tocan permisos o seguridad.",
+      "caution": "Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.",
       "tools": [
         "Claude Code",
         "Codex",
@@ -207,6 +211,10 @@
       ],
       "github": [],
       "sources": [
+        {
+          "title": "Claude Code: auditar los archivos de instrucciones con /doctor prompt-audit",
+          "url": "https://code.claude.com/docs/en/memory#audit-your-instruction-files"
+        },
         {
           "title": "Guía oficial de prompting para Fable 5.2",
           "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2"
@@ -216,16 +224,16 @@
           "url": "https://x.com/lydiahallie/status/2121011733699633613"
         },
         {
-          "title": "Publicación en X sobre cambiar de modelo y auditar reglas",
-          "url": "https://x.com/Voxyz_ai/status/2121317171078869472"
+          "title": "Gemini CLI: archivos de contexto GEMINI.md",
+          "url": "https://geminicli.com/docs/cli/gemini-md/"
         },
         {
-          "title": "Publicación en X sobre instrucciones obsoletas y auditoría",
-          "url": "https://x.com/LimestoneHQ/status/2119808229236699466"
+          "title": "Gemini CLI: estado del producto y cuentas admitidas",
+          "url": "https://github.com/google-gemini/gemini-cli"
         },
         {
-          "title": "Archivos de contexto GEMINI.md",
-          "url": "https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html"
+          "title": "Antigravity CLI: migrar desde Gemini CLI",
+          "url": "https://antigravity.google/docs/cli/gcli-migration/"
         }
       ],
       "commands": [
@@ -234,28 +242,28 @@
           "text": "/model",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Abre el selector para cambiar el modelo de la sesión; no modifica archivos.",
-          "source": "https://x.com/Voxyz_ai/status/2121317171078869472"
+          "source": "https://code.claude.com/docs/en/commands"
         },
         {
           "title": "Auditar instrucciones obsoletas",
           "text": "/doctor prompt-audit",
           "where": "Dentro de una sesión de Claude Code, en cada repositorio",
-          "effect": "Revisa CLAUDE.md y los archivos de instrucciones en busca de reglas antiguas o contradictorias tras un cambio de modelo.",
-          "source": "https://x.com/lydiahallie/status/2121011733699633613"
+          "effect": "Revisa CLAUDE.md, AGENTS.md y las reglas, skills y subagentes de .claude/ en busca de instrucciones antiguas o contradictorias y propone cambios sin aplicarlos. Requiere Claude Code v2.1.283 o posterior.",
+          "source": "https://code.claude.com/docs/en/memory#audit-your-instruction-files"
         },
         {
           "title": "Abrir Claude Code en modo plan",
           "text": "claude --permission-mode plan",
           "where": "Terminal, en la carpeta del proyecto",
           "effect": "Inicia Claude Code en modo plan, en el que propone cambios sin editar archivos hasta que los apruebes.",
-          "source": "https://x.com/LimestoneHQ/status/2119808229236699466"
+          "source": "https://code.claude.com/docs/en/cli-reference"
         },
         {
           "title": "Ver qué contexto cargó Gemini CLI",
           "text": "/memory show",
           "where": "Dentro de una sesión de Gemini CLI abierta en el proyecto de prueba",
           "effect": "Muestra las instrucciones que cargó de sus archivos de contexto. La comprobación sirve para detectar reglas ausentes o repetidas.",
-          "source": "https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html"
+          "source": "https://geminicli.com/docs/cli/gemini-md/"
         }
       ]
     },
@@ -284,6 +292,10 @@
         "disler/claude-code-hooks-mastery"
       ],
       "sources": [
+        {
+          "title": "Buenas prácticas de Claude Code: instrucciones deterministas y no deterministas",
+          "url": "https://code.claude.com/docs/en/best-practices#deterministic-and-non-deterministic-instructions"
+        },
         {
           "title": "Documentación de hooks de Claude Code",
           "url": "https://code.claude.com/docs/en/hooks"
@@ -378,6 +390,14 @@
       "github": [],
       "sources": [
         {
+          "title": "Skills de Matt Pocock: sesiones de preguntas y lenguaje común del dominio",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "title": "Buenas prácticas de Claude Code: pedir que el agente te entreviste",
+          "url": "https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first"
+        },
+        {
           "title": "Publicación en X: describir el problema y no la solución",
           "url": "https://x.com/mattpocockuk/status/2119888414736859356"
         },
@@ -416,10 +436,6 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X con doce términos y ejemplos de prompts",
-          "url": "https://x.com/vineerpasam/status/2128536866387636702"
-        },
-        {
           "title": "Stripe: peticiones idempotentes",
           "url": "https://docs.stripe.com/api/idempotent_requests"
         },
@@ -434,6 +450,10 @@
         {
           "title": "Hypothesis: pruebas basadas en propiedades para Python",
           "url": "https://hypothesis.readthedocs.io/en/latest/"
+        },
+        {
+          "title": "Publicación en X con doce términos y ejemplos de prompts",
+          "url": "https://x.com/vineerpasam/status/2128536866387636702"
         }
       ],
       "commands": []
@@ -484,7 +504,7 @@
         "Pide aprobación humana solo en los pasos que no se pueden deshacer."
       ],
       "why": "Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.",
-      "caution": "Los porcentajes y costes del estudio citado (por ejemplo, 51,4 % frente a 27,3 %) vienen de una publicación y no se verificaron. La configuración que mejor funciona varía de un modelo a otro.",
+      "caution": "El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.",
       "tools": [
         "mini-swe-agent",
         "Pi",
@@ -496,8 +516,12 @@
       ],
       "sources": [
         {
-          "title": "Publicación en X sobre el estudio de harness",
-          "url": "https://x.com/AnnatarXBT/status/2120499784708395178"
+          "title": "arXiv: Stop Comparing LLM Agents Without Disclosing the Harness",
+          "url": "https://arxiv.org/abs/2605.23950"
+        },
+        {
+          "title": "Anthropic: escribir herramientas eficaces para agentes",
+          "url": "https://www.anthropic.com/research/writing-tools-for-agents"
         },
         {
           "title": "Lista de patrones de harness engineering",
@@ -522,7 +546,7 @@
         "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados."
       ],
       "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
-      "caution": "Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.",
+      "caution": "Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.",
       "tools": [
         "Claude Code",
         "Opus",
@@ -534,12 +558,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X sobre harness engineering",
-          "url": "https://x.com/marfinxx/status/2118689949088166189"
+          "title": "Anthropic: entornos eficaces para agentes de larga duración",
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
         },
         {
-          "title": "Publicación en X sobre equipos de agentes con contrato compartido",
-          "url": "https://x.com/0xMovez/status/2118756438550196404"
+          "title": "Claude Code: sesiones en paralelo con git worktrees",
+          "url": "https://code.claude.com/docs/en/worktrees"
         },
         {
           "title": "Diseñar sistemas de agentes con Anthropic",
@@ -562,7 +586,7 @@
       "steps": [
         "Crea un repositorio propio para skills, plantillas de AGENTS.md o CLAUDE.md y scripts comunes.",
         "Mueve allí lo que hoy copias a mano entre proyectos.",
-        "Haz que cada proyecto apunte a ese repositorio en lugar de duplicar archivos.",
+        "Publica ese repositorio como marketplace de plugins y regístralo en cada proyecto, o guarda las skills personales en ~/.claude/skills para que valgan en todos tus proyectos de ese equipo.",
         "Revisa de vez en cuando qué skills siguen sirviendo y retira las que no."
       ],
       "why": "Evita versiones distintas de las mismas reglas y permite mejorarlas en un solo lugar.",
@@ -573,6 +597,14 @@
       ],
       "github": [],
       "sources": [
+        {
+          "title": "Claude Code: crear un marketplace de plugins en un repositorio",
+          "url": "https://code.claude.com/docs/en/plugins/create-marketplace"
+        },
+        {
+          "title": "Claude Code: dónde viven las skills",
+          "url": "https://code.claude.com/docs/en/skills"
+        },
         {
           "title": "Publicación en X sobre el patrón Home Repo",
           "url": "https://x.com/mattpocockuk/status/2120847219788308872"
@@ -623,21 +655,21 @@
           "title": "Preguntas difíciles sobre la idea",
           "text": "/office-hours",
           "where": "Dentro de una sesión de Claude Code con gstack instalado",
-          "effect": "Hace seis preguntas exigentes sobre la idea antes de planificar; no modifica el código.",
+          "effect": "Cuestiona el planteamiento de la idea antes de programar y escribe un documento de diseño que leen las demás skills; no modifica el código.",
           "source": "https://github.com/garrytan/gstack"
         },
         {
           "title": "Revisión del plan por roles",
           "text": "/autoplan",
           "where": "Dentro de una sesión de Claude Code con gstack instalado",
-          "effect": "Hace que las revisiones de CEO, diseño e ingeniería aprueben o corrijan el plan antes de programar.",
+          "effect": "Ejecuta las revisiones de plan que correspondan (CEO, diseño, experiencia de desarrollo e ingeniería) y te presenta las decisiones de gusto y alcance en una sola aprobación.",
           "source": "https://github.com/garrytan/gstack"
         },
         {
-          "title": "Lanzar el cambio",
-          "text": "/ship",
+          "title": "Revisar, probar y abrir el pull request",
+          "text": "/gstack-ship",
           "where": "Dentro de una sesión de Claude Code con gstack instalado",
-          "effect": "Sincroniza el código, pasa las pruebas y abre un pull request; modifica el repositorio remoto, así que úsalo solo con un plan aprobado.",
+          "effect": "Pasa el panel de revisión y las pruebas y abre un pull request; modifica el repositorio remoto, así que úsalo solo con un plan aprobado.",
           "source": "https://github.com/garrytan/gstack"
         }
       ]
@@ -651,7 +683,7 @@
       "summary": "Un agente puede usar la web inspeccionando un Chrome real, con un navegador ligero sin Chromium, escribiendo código sobre CDP o controlando el escritorio por accesibilidad. Cada opción tiene costos y riesgos distintos.",
       "steps": [
         "Para que el agente compruebe lo que construye, conéctalo a un Chrome real con Chrome DevTools MCP (rendimiento, red, consola y capturas).",
-        "Para capturas o extracción sencilla, prueba un navegador ligero como Kitesurf o agent-browser.",
+        "Para capturas o extracción sencilla, prueba agent-browser o Kitesurf, un motor de navegador experimental de Cloudflare que corre en Workers sin Chromium.",
         "Si usas Browser Use, fija la versión exacta porque publica cambios muy seguido.",
         "Da acceso a tu navegador con sesiones iniciadas, o permisos de accesibilidad, solo a herramientas de confianza."
       ],
@@ -693,6 +725,10 @@
           "url": "https://kitesurf.dev/"
         },
         {
+          "title": "Repositorio de Kitesurf (Cloudflare)",
+          "url": "https://github.com/cloudflare/kitesurf"
+        },
+        {
           "title": "OpenCode Browse",
           "url": "https://opencode.ai/product/browse"
         }
@@ -713,7 +749,7 @@
         "Prohíbe de forma explícita desplegar o migrar sin tu permiso."
       ],
       "why": "Conservas el control de las acciones irreversibles sin renunciar a que el agente investigue.",
-      "caution": "Un prompt no es una barrera técnica y el agente podría ignorarlo: revisa cada acción antes de aprobarla y combina estos frenos con permisos reales.",
+      "caution": "Un prompt no es una barrera técnica y el agente podría ignorarlo: revisa cada acción antes de aprobarla y combina estos frenos con permisos reales, como el modo plan o reglas deny.",
       "tools": [
         "Claude (app de escritorio)",
         "Claude Code",
@@ -722,16 +758,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X: prompts para diagnosticar una computadora lenta",
-          "url": "https://x.com/0xKento_/status/2120596502540382661"
+          "title": "Guía de prompting de Claude: aprobaciones concretas",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#approvals"
         },
         {
-          "title": "Publicación en X: prompts para diagnosticar el WiFi",
-          "url": "https://x.com/HeyAirahAi/status/2119046142189269333"
-        },
-        {
-          "title": "Publicación en X: cuatro prompts prácticos para Codex",
-          "url": "https://x.com/LDT0545/status/2118441074683445641"
+          "title": "Claude Code: modos de permisos (plan, manual y otros)",
+          "url": "https://code.claude.com/docs/en/permission-modes"
         }
       ],
       "commands": []
@@ -750,7 +782,7 @@
         "Lee el código de cualquier skill de terceros antes de instalarla y quédate con pocas, porque cada una ocupa contexto."
       ],
       "why": "Ahorra repetir instrucciones y reduce errores, siempre que las skills sean de fiar.",
-      "caution": "El dato citado de que una de cada cuatro skills revisadas tenía un fallo de seguridad y el caso de clonar una app en 12 minutos por 0,62 USD no están verificados.",
+      "caution": "Lee el código antes de instalar skills de terceros: pueden ejecutar comandos y llevar instrucciones ocultas. Cada skill instalada ocupa algo de contexto aunque no la uses.",
       "tools": [
         "Agent Skills",
         "Hermes Agent",
@@ -787,7 +819,7 @@
         "En Cursor, modela esos estados con las skills de pstack y visualiza los flujos más importantes."
       ],
       "why": "Entender el sistema antes de tocarlo evita efectos inesperados, sobre todo si no escribiste el código.",
-      "caution": "El enlace de Floorplan se dedujo del nombre del proyecto porque no venía en la publicación original; revisa el repositorio antes de instalarlo.",
+      "caution": "Floorplan crea una carpeta floorplan/ y, si aceptas, una sección en CLAUDE.local.md, ambas fuera de Git. Las skills formales de pstack son avanzadas: úsalas cuando las pruebas normales no alcancen el caso.",
       "tools": [
         "Floorplan",
         "pstack",
@@ -811,25 +843,39 @@
       ],
       "commands": [
         {
-          "title": "Pedir el plano de la app",
-          "text": "make me a floorplan of this app",
-          "where": "Dentro de una sesión de Claude Code o Codex con Floorplan instalado",
-          "effect": "Genera un mapa interactivo de la aplicación en unos minutos; trabaja en local y no necesita claves de API.",
+          "title": "Añadir el marketplace de Floorplan",
+          "text": "claude plugin marketplace add haydenschmitty/floorplan",
+          "where": "Terminal o pestaña Code de la app de escritorio de Claude",
+          "effect": "Registra el repositorio de Floorplan como marketplace de plugins; todavía no instala nada.",
           "source": "https://github.com/haydenschmitty/floorplan"
         },
         {
-          "title": "Modelar máquinas de estado",
-          "text": "/create-formal-verification-skill",
-          "where": "Dentro de Cursor con pstack",
-          "effect": "Crea una skill de verificación formal para modelar las máquinas de estado, una por subsistema.",
-          "source": "https://github.com/cursor/plugins"
+          "title": "Instalar Floorplan",
+          "text": "claude plugin install floorplan@floorplan",
+          "where": "Terminal o pestaña Code de la app de escritorio de Claude",
+          "effect": "Instala el plugin; necesita Node.js 18 o posterior y funciona con tu plan, sin claves de API.",
+          "source": "https://github.com/haydenschmitty/floorplan"
         },
         {
-          "title": "Visualizar flujos de usuario",
+          "title": "Pedir el plano de la app",
+          "text": "Make me a floorplan of this app.",
+          "where": "Dentro de una sesión de Claude Code o Codex con Floorplan instalado",
+          "effect": "Genera en unos minutos un mapa interactivo en la carpeta floorplan/; el escaneo, el mapa y su servidor local corren en tu equipo.",
+          "source": "https://github.com/haydenschmitty/floorplan"
+        },
+        {
+          "title": "Verificar una propiedad difícil de probar",
+          "text": "/create-formal-verification-skill",
+          "where": "Dentro de Cursor con pstack",
+          "effect": "Verifica una propiedad (por ejemplo, una máquina de estados o un reintento) con la herramienta adecuada y crea una skill local para recomprobarla en cada cambio.",
+          "source": "https://github.com/cursor/plugins/tree/main/pstack"
+        },
+        {
+          "title": "Dibujar el modelo verificado",
           "text": "/statechart",
           "where": "Dentro de Cursor con pstack",
-          "effect": "Genera un diagrama de estados de los flujos de usuario más importantes.",
-          "source": "https://github.com/cursor/plugins"
+          "effect": "Revisa un modelo TLA+ o una prueba en Lean 4, lo dibuja como diagrama Mermaid y marca cada regla rota o hueco sin probar.",
+          "source": "https://github.com/cursor/plugins/tree/main/pstack"
         }
       ]
     },
@@ -843,22 +889,23 @@
       "steps": [
         "Comprueba tu versión de Claude Code y actualízala si es anterior a la 2.1.323.",
         "Añade la variable experimental de code mode en ~/.claude/settings.json.",
-        "Abre Claude Code, acepta activar code mode y elige Fable 5.2, Opus 5.5 o Sonnet 5.5.",
+        "Abre Claude Code, selecciona Yes, turn on Code Mode y usa Opus 5.5, Sonnet 5.5, Haiku 5.5 o Fable 5.2.",
         "Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió."
       ],
       "why": "Agrupar pasos en un script puede acelerar tareas repetitivas, como cambiar todos los archivos que llaman a una función.",
-      "caution": "Es una función experimental y la mejora de 3,1 veces es una cifra del autor sin verificar; pruébala primero en un repositorio de ensayo.",
+      "caution": "Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo.",
       "tools": [
         "Claude Code",
         "Fable 5.2",
         "Opus 5.5",
-        "Sonnet 5.5"
+        "Sonnet 5.5",
+        "Haiku 5.5"
       ],
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X sobre code mode en Claude Code",
-          "url": "https://x.com/Av1dlive/status/2121643623376941103"
+          "title": "Claude Code: ejecutar herramientas desde código con Code Mode",
+          "url": "https://code.claude.com/docs/en/code-mode"
         }
       ],
       "commands": [
@@ -867,21 +914,21 @@
           "text": "claude --version",
           "where": "Terminal",
           "effect": "Muestra la versión de Claude Code; no cambia nada.",
-          "source": "https://x.com/Av1dlive/status/2121643623376941103"
+          "source": "https://code.claude.com/docs/en/code-mode"
         },
         {
           "title": "Actualizar Claude Code",
           "text": "claude update",
           "where": "Terminal",
           "effect": "Descarga e instala la versión más reciente de Claude Code.",
-          "source": "https://x.com/Av1dlive/status/2121643623376941103"
+          "source": "https://code.claude.com/docs/en/code-mode"
         },
         {
           "title": "Activar la variable de code mode",
           "text": "{\"env\": {\"CLAUDE_CODE_EXPERIMENTAL_CODE_MODE\": \"1\"}}",
           "where": "Archivo ~/.claude/settings.json (configuración de usuario)",
           "effect": "Habilita la función experimental de code mode para todas tus sesiones; si el archivo ya tiene contenido, combina la clave env en lugar de reemplazarlo.",
-          "source": "https://x.com/Av1dlive/status/2121643623376941103"
+          "source": "https://code.claude.com/docs/en/code-mode"
         }
       ]
     },
@@ -900,7 +947,7 @@
         "Para apagarlo, usa /advisor off o elige No advisor en el selector de /advisor. Con CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1 queda desactivado por completo y se ignora advisorModel."
       ],
       "why": "Reservas los tokens caros para los momentos en que más valen.",
-      "caution": "El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas. El ahorro de 3,4 veces es del autor y no está verificado.",
+      "caution": "El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas.",
       "tools": [
         "Claude Code",
         "Sonnet 5.5",
@@ -929,10 +976,10 @@
           "source": "https://code.claude.com/docs/en/advisor"
         },
         {
-          "title": "Sesión con modelo principal y asesor",
-          "text": "claude --model sonnet --advisor opus",
+          "title": "Sesión con asesor",
+          "text": "claude --advisor opus",
           "where": "Terminal, en la carpeta del proyecto",
-          "effect": "Abre Claude Code con Sonnet como modelo principal y Opus como asesor; no modifica archivos.",
+          "effect": "Abre Claude Code con Opus como asesor del modelo principal configurado, solo para esa sesión; no cambia tu ajuste guardado ni modifica archivos.",
           "source": "https://code.claude.com/docs/en/advisor"
         },
         {
@@ -1006,9 +1053,9 @@
         },
         {
           "title": "Ejecutar un plan con el modelo barato",
-          "text": "/improve execute",
+          "text": "/improve execute 001",
           "where": "Dentro de una sesión del agente con la skill instalada",
-          "effect": "Un modelo barato implementa el plan en una carpeta de trabajo aparte y el modelo caro revisa el resultado.",
+          "effect": "Un modelo más barato implementa el plan 001 en un git worktree aislado y el modelo caro revisa el diff contra el plan; la fusión sigue siendo tuya.",
           "source": "https://github.com/shadcn/improve"
         }
       ],
@@ -1043,6 +1090,10 @@
       ],
       "sources": [
         {
+          "title": "Claude Code: gestionar costes y elegir modelo",
+          "url": "https://code.claude.com/docs/en/costs#reduce-token-usage"
+        },
+        {
           "title": "Repositorio de ccusage",
           "url": "https://github.com/ryoppippi/ccusage"
         },
@@ -1071,7 +1122,7 @@
         "Cuando cambies de tarea, compacta la conversación o abre una sesión nueva."
       ],
       "why": "Menos lecturas innecesarias significan menos tokens gastados y respuestas más centradas.",
-      "caution": "Las cifras de ahorro de herramientas de mapeo como Graphify (71,5 veces) no están verificadas; mide en tu propio repositorio y mantén el mapa al día.",
+      "caution": "Mide en tu propio repositorio antes de adoptar herramientas de mapeo y mantén el mapa al día: uno desactualizado lleva al agente a archivos equivocados. Para cambiar de tema sin arrastrar contexto, /clear empieza de cero.",
       "tools": [
         "Claude Code",
         "Codex",
@@ -1082,12 +1133,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X: seis líneas para AGENTS.md",
-          "url": "https://x.com/Voxyz_ai/status/2119535433969500172"
+          "title": "Buenas prácticas de Claude Code: mantener CLAUDE.md corto",
+          "url": "https://code.claude.com/docs/en/best-practices#keep-claude-md-short"
         },
         {
-          "title": "Publicación en X: cinco niveles de memoria para agentes",
-          "url": "https://x.com/tomcrawshaw01/status/2121242210213781620"
+          "title": "Claude Code: reducir el uso de tokens",
+          "url": "https://code.claude.com/docs/en/costs#reduce-token-usage"
         }
       ],
       "commands": [
@@ -1096,7 +1147,7 @@
           "text": "/compact",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Resume la conversación para liberar contexto; no modifica archivos.",
-          "source": "https://x.com/Voxyz_ai/status/2119535433969500172"
+          "source": "https://code.claude.com/docs/en/commands"
         }
       ]
     },
@@ -1115,7 +1166,7 @@
         "Fija un tope de gasto y pasa a un modo de bajo uso si a mitad de semana ya consumiste casi todo."
       ],
       "why": "Atacar a la vez cada factor del consumo multiplica el ahorro.",
-      "caution": "Las cifras de ahorro (del 100 % al 20 %) son del autor y no están verificadas; la guía se escribió para Grok Bot y hay que adaptarla a cada agente.",
+      "caution": "Adapta cada ajuste a tu agente y mide el gasto antes y después de cambiarlo. Una regla de parada demasiado estricta puede dejar tareas a medias: revisa qué se quedó sin hacer.",
       "tools": [
         "Grok Bot",
         "Hermes Agent",
@@ -1124,8 +1175,16 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X sobre reducir el consumo de un bot",
-          "url": "https://x.com/vartekxx/status/2119888915557671408"
+          "title": "Claude Code: reducir el uso de tokens",
+          "url": "https://code.claude.com/docs/en/costs#reduce-token-usage"
+        },
+        {
+          "title": "Claude Code: tareas programadas y disparadores",
+          "url": "https://code.claude.com/docs/en/routines"
+        },
+        {
+          "title": "Anthropic: construir agentes siempre activos",
+          "url": "https://claude.com/resources/articles/building-always-on-agents"
         }
       ],
       "commands": []
@@ -1152,8 +1211,16 @@
       "github": [],
       "sources": [
         {
+          "title": "Claude Code: memoria automática y autoMemoryDirectory",
+          "url": "https://code.claude.com/docs/en/memory"
+        },
+        {
           "title": "Anthropic: componentes de la memoria de agentes",
           "url": "https://www.anthropic.com/research/components-of-agent-memory"
+        },
+        {
+          "title": "Claude Code: tareas programadas con /schedule",
+          "url": "https://code.claude.com/docs/en/routines"
         },
         {
           "title": "Publicación en X sobre memoria compartida entre Claude Code y Codex",
@@ -1163,17 +1230,17 @@
       "commands": [
         {
           "title": "Guardar la memoria dentro del repositorio",
-          "text": "\"autoMemoryDirectory\": \"/absolute/path/to/your/repo/.agents/memory\"",
+          "text": "{\"autoMemoryDirectory\": \"~/my-custom-memory-dir\"}",
           "where": "Archivo .claude/settings.local.json del proyecto",
-          "effect": "Hace que la memoria automática de Claude Code se guarde en esa ruta; sustituye la ruta de ejemplo por la absoluta de tu repositorio. No instala nada.",
-          "source": "https://x.com/Voxyz_ai/status/2118448272742486490"
+          "effect": "Hace que la memoria automática de Claude Code se guarde en esa ruta. Sustituye ~/my-custom-memory-dir por la ruta absoluta de la carpeta .agents/memory de tu repositorio: el valor debe ser absoluto o empezar por ~/. En un proyecto, el ajuste se aplica solo si confías en la carpeta. No instala nada.",
+          "source": "https://code.claude.com/docs/en/memory"
         },
         {
           "title": "Programar la revisión semanal",
           "text": "/schedule",
           "where": "Dentro de una sesión de Claude Code",
-          "effect": "Crea una tarea programada; aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.",
-          "source": "https://x.com/Voxyz_ai/status/2118448272742486490"
+          "effect": "Crea una tarea programada en la nube (planes Pro, Max, Ultra, Team y Enterprise); aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.",
+          "source": "https://code.claude.com/docs/en/routines"
         }
       ]
     },
@@ -1199,8 +1266,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X sobre registrar decisiones con procedencia",
-          "url": "https://x.com/alxai_/status/2121276153109598564"
+          "title": "Michael Nygard: documentar decisiones de arquitectura (ADR)",
+          "url": "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+        },
+        {
+          "title": "Architecture Decision Records",
+          "url": "https://adr.github.io/"
         },
         {
           "title": "Publicación en X: pasos para operar una empresa con agentes",
@@ -1224,7 +1295,7 @@
         "Exige que cada afirmación lleve una cita textual de la fuente que se pueda comprobar."
       ],
       "why": "El conocimiento nuevo se conecta con el anterior y puedes revertir cualquier ingesta errónea.",
-      "caution": "El valor aparece a partir de unas 50 a 100 fuentes bien compiladas, una fuente mala contamina muchas páginas y la primera ejecución de claude-second-brain descarga unos 2 GB de modelos.",
+      "caution": "Una fuente mala contamina muchas páginas, así que revisa cada ingesta. La primera ejecución de csb reindex descarga unos 2 GB de modelos, una vez por equipo.",
       "tools": [
         "claude-second-brain",
         "Obsidian",
@@ -1262,14 +1333,14 @@
           "title": "Instalar claude-second-brain",
           "text": "npx claude-second-brain",
           "where": "Terminal",
-          "effect": "Descarga y ejecuta el instalador, que crea la carpeta del segundo cerebro; la primera ejecución baja unos 2 GB de modelos GGUF al equipo.",
+          "effect": "Descarga y ejecuta el creador del segundo cerebro, que hace cuatro preguntas y crea la carpeta con la wiki.",
           "source": "https://github.com/jessepinkman9900/claude-second-brain"
         },
         {
-          "title": "Reconstruir el índice de búsqueda",
-          "text": "pnpm qmd:reindex",
-          "where": "Terminal, dentro de ~/.claude-second-brain/my-brain",
-          "effect": "Vuelve a generar el índice de búsqueda semántica local.",
+          "title": "Construir o refrescar el índice de búsqueda",
+          "text": "csb reindex",
+          "where": "Terminal, después de crear el segundo cerebro",
+          "effect": "Genera o refresca el índice de búsqueda local de qmd; la primera ejecución descarga unos 2 GB de modelos, una vez por equipo. Si la terminal no reconoce csb, el README indica instalarlo con npm i -g claude-second-brain.",
           "source": "https://github.com/jessepinkman9900/claude-second-brain"
         },
         {
@@ -1281,7 +1352,7 @@
         },
         {
           "title": "Añadir el catálogo de skills de Obsidian",
-          "text": "/plugin marketplace add kepano/obsidian-skills",
+          "text": "/plugin marketplace add obsidianmd/obsidian-skills",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Registra el catálogo de plugins de Obsidian en Claude Code (descarga su lista de plugins).",
           "source": "https://github.com/obsidianmd/obsidian-skills"
@@ -1344,7 +1415,7 @@
           "text": "pip install typesafe-sdk",
           "where": "Terminal, en el entorno de Python del proyecto",
           "effect": "Descarga e instala el SDK de Python de TypeSafe AI para llamar al modelo Jev.",
-          "source": "https://docs.typesafe.ai/api"
+          "source": "https://docs.typesafe.ai/sdk/python"
         }
       ]
     },
@@ -1362,7 +1433,7 @@
         "Pide al agente que elija una dirección clara y la justifique antes de escribir código."
       ],
       "why": "Un sistema de diseño compartido mantiene la coherencia entre páginas y evita el aspecto de plantilla.",
-      "caution": "Las Stitch Skills requieren configurar antes el MCP de Google Stitch, y hubo avisos de usuarios sobre posible malware en copias de Taste: instala solo desde el repositorio oficial y revisa el código.",
+      "caution": "Las Stitch Skills requieren configurar antes el MCP de Google Stitch. Instala Taste Skill solo desde su repositorio oficial y revisa el código; su autor avisa de que no tiene ningún token ni criptomoneda oficial.",
       "tools": [
         "Stitch Skills",
         "Impeccable",
@@ -1413,7 +1484,7 @@
         "Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA."
       ],
       "why": "Las restricciones concretas hacen que el resultado se pueda comprobar.",
-      "caution": "Los prompts originales se publicaron en chino y no se revisaron completos; adapta los valores a tu proyecto.",
+      "caution": "Los valores de ejemplo (tres anchos, cinco variables de color) son un punto de partida: adáptalos a tu proyecto y comprueba las capturas tú mismo.",
       "tools": [
         "Claude Code",
         "Codex"
@@ -1421,8 +1492,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación en X con prompts concretos de UI/UX",
-          "url": "https://x.com/AIExplorerTim/status/2121031543229677574"
+          "title": "W3C: Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/"
+        },
+        {
+          "title": "Buenas prácticas de Claude Code: escribir un prompt específico",
+          "url": "https://code.claude.com/docs/en/best-practices#write-a-specific-prompt"
         }
       ],
       "commands": []
@@ -1453,6 +1528,10 @@
         {
           "title": "Repositorio de skills que incluye learn-taste",
           "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "title": "Ficha oficial de la skill learn-taste",
+          "url": "https://aiforui.dev/skills/learn-taste"
         }
       ],
       "commands": [
@@ -1461,14 +1540,14 @@
           "text": "npx skills@latest add emilkowalski/skills --skill learn-taste",
           "where": "Terminal, en la carpeta del proyecto",
           "effect": "Descarga e instala la skill learn-taste para tu agente.",
-          "source": "https://github.com/emilkowalski/skills"
+          "source": "https://aiforui.dev/skills/learn-taste"
         },
         {
           "title": "Revisar varias sesiones",
           "text": "/learn-taste look at my last 3 sessions too, I keep fixing the same things",
           "where": "Dentro de una sesión de Claude Code, al final del trabajo",
-          "effect": "Analiza las correcciones de la sesión actual y de las tres anteriores y las convierte en reglas de diseño.",
-          "source": "https://github.com/emilkowalski/skills"
+          "effect": "Analiza las correcciones de la sesión actual y de las tres anteriores y las convierte en reglas con su motivo dentro de DESIGN.md.",
+          "source": "https://aiforui.dev/skills/learn-taste"
         }
       ],
       "featured": true
@@ -1525,27 +1604,23 @@
       "steps": [
         "Usa pantallas de carga tipo esqueleto en lugar de pantallas en blanco.",
         "Reduce opciones y texto por pantalla para no saturar a quien la usa (ley de Hick).",
-        "Define tokens de diseño para colores y jerarquía; un acento inesperado sobre una base de dos colores ayuda a recordarla.",
+        "Define tokens de diseño para colores, tipografía y jerarquía, y úsalos en todas las pantallas.",
         "Comprueba etiquetas en formularios, texto alternativo y contraste, y da respuesta inmediata en los botones para evitar dobles clics."
       ],
       "why": "Son ajustes pequeños que cambian mucho la percepción de calidad.",
-      "caution": "Son consejos generales de videos educativos, no una auditoría completa; valida la accesibilidad con herramientas específicas.",
+      "caution": "Son consejos generales, no una auditoría completa; valida la accesibilidad con herramientas específicas y con personas que usen lector de pantalla o teclado.",
       "tools": [
         "Design tokens"
       ],
       "github": [],
       "sources": [
         {
-          "title": "Reel: cuatro principios para que una app no parezca hecha con IA",
-          "url": "https://www.instagram.com/reel/Ddpvozix6wG/"
+          "title": "Nielsen Norman Group: pantallas esqueleto",
+          "url": "https://www.nngroup.com/articles/skeleton-screens/"
         },
         {
-          "title": "Reel: un color de acento inesperado",
-          "url": "https://www.instagram.com/reel/De37Qbfodht/"
-        },
-        {
-          "title": "Reel: mensajes que gestionan la paciencia del usuario",
-          "url": "https://www.instagram.com/reel/DalHWR5JLEO/"
+          "title": "W3C: comprobaciones básicas de accesibilidad",
+          "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
         }
       ],
       "commands": []
@@ -1564,7 +1639,7 @@
         "Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador."
       ],
       "why": "Menos JavaScript propio suele dar páginas más rápidas, accesibles y fáciles de mantener.",
-      "caution": "Las mejoras de tasa de aprobación citadas (por ejemplo, de 57 % a 88 %) no están verificadas; consulta la suite pública de evaluaciones.",
+      "caution": "Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior.",
       "tools": [
         "Modern Web Guidance",
         "Chrome DevTools MCP",
@@ -1590,6 +1665,13 @@
           "text": "npx modern-web-guidance@latest install",
           "where": "Terminal, en la carpeta del proyecto",
           "effect": "Descarga el instalador y añade las guías y skills de Modern Web Guidance para tu agente.",
+          "source": "https://github.com/GoogleChrome/modern-web-guidance"
+        },
+        {
+          "title": "Buscar código heredado",
+          "text": "npx modern-web-guidance@latest legacy-scan .",
+          "where": "Terminal, en la carpeta del proyecto",
+          "effect": "Analiza el código en busca de patrones heredados que se pueden modernizar; no instala las skills.",
           "source": "https://github.com/GoogleChrome/modern-web-guidance"
         }
       ]
@@ -1621,8 +1703,8 @@
       ],
       "sources": [
         {
-          "title": "Reel: simular cinco usuarios con subagentes",
-          "url": "https://www.instagram.com/reel/DeuoJOdOdU7/"
+          "title": "Claude Code: subagentes",
+          "url": "https://code.claude.com/docs/en/sub-agents"
         },
         {
           "title": "Publicación en X: revisión previa al lanzamiento con subagentes",
@@ -1649,7 +1731,7 @@
       "steps": [
         "Pide al agente que busque escrituras una a una, peticiones en serie y dependencias lentas, y mide con Lighthouse antes y después.",
         "Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.",
-        "Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.",
+        "Instala k6 y lanza la prueba de ejemplo de 10 usuarios virtuales durante 30 segundos contra tu sitio; sube a 100 solo en un entorno que puedas cargar.",
         "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.",
         "Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada."
       ],
@@ -1669,12 +1751,12 @@
           "url": "https://github.com/grafana/k6"
         },
         {
-          "title": "Reel: qué le falta a una app antes de recibir 100 usuarios",
-          "url": "https://www.instagram.com/reel/DbEgNMeI2tV/"
+          "title": "Grafana k6: ejecutar una prueba",
+          "url": "https://grafana.com/docs/k6/latest/get-started/running-k6/"
         },
         {
-          "title": "Publicación en X con prompts de rendimiento y Lighthouse",
-          "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
+          "title": "Chrome: Lighthouse",
+          "url": "https://developer.chrome.com/docs/lighthouse/overview"
         },
         {
           "title": "Diagnóstico de entrega de imágenes de Chrome",
@@ -1687,18 +1769,25 @@
       ],
       "commands": [
         {
-          "title": "Instalar k6",
+          "title": "Instalar k6 en macOS",
           "text": "brew install k6",
-          "where": "Terminal en macOS o Linux con Homebrew",
+          "where": "Terminal en macOS con Homebrew",
           "effect": "Descarga e instala la herramienta de pruebas de carga k6.",
-          "source": "https://github.com/grafana/k6"
+          "source": "https://grafana.com/docs/k6/latest/set-up/install-k6/"
         },
         {
-          "title": "Simular 100 usuarios durante 30 segundos",
-          "text": "k6 run --vus 100 --duration 30s script.js",
+          "title": "Instalar k6 en Windows",
+          "text": "winget install k6 --source winget",
+          "where": "Terminal de Windows",
+          "effect": "Descarga e instala k6 con el gestor de paquetes de Windows.",
+          "source": "https://grafana.com/docs/k6/latest/set-up/install-k6/"
+        },
+        {
+          "title": "Simular 10 usuarios durante 30 segundos",
+          "text": "k6 run --vus 10 --duration 30s script.js",
           "where": "Terminal, en la carpeta donde está tu script de prueba",
-          "effect": "Envía tráfico real de 100 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas.",
-          "source": "https://github.com/grafana/k6"
+          "effect": "Envía tráfico real de 10 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas. Cambia 10 por el número de usuarios que quieras simular.",
+          "source": "https://grafana.com/docs/k6/latest/get-started/running-k6/"
         }
       ],
       "featured": true
@@ -1767,7 +1856,7 @@
         "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar."
       ],
       "why": "Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.",
-      "caution": "No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.",
+      "caution": "No es asesoría legal: las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes. Por ejemplo, en EE. UU. CAN-SPAM exige un enlace de baja y una dirección postal válida, y COPPA se aplica a servicios dirigidos a menores de 13 años.",
       "tools": [
         "Claude",
         "Cursor"
@@ -1775,12 +1864,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Reel: 20 cosas que pedirle a Claude antes de publicar",
-          "url": "https://www.instagram.com/reel/Ddo0D6jzpbO/"
+          "title": "FTC: guía de cumplimiento de CAN-SPAM para empresas",
+          "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
         },
         {
-          "title": "Reel: seis riesgos legales de una app hecha con IA",
-          "url": "https://www.instagram.com/reel/DeEqqjoIi-q/"
+          "title": "FTC: preguntas frecuentes sobre COPPA",
+          "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
         },
         {
           "title": "Comprobaciones básicas de accesibilidad del W3C",
@@ -1803,7 +1892,7 @@
         "Haz que pruebe la migración en una base de datos temporal antes de aplicarla."
       ],
       "why": "Las migraciones están entre los cambios que más fácilmente rompen una aplicación en producción.",
-      "caution": "La mejora de 6/10 a 10/10 viene de una prueba del propio autor, no independiente; los ejemplos usan sintaxis de PostgreSQL y en MySQL hay que adaptarlos.",
+      "caution": "Los ejemplos usan sintaxis de PostgreSQL y en MySQL hay que adaptarlos. CREATE INDEX CONCURRENTLY no puede ir dentro de una transacción, así que ponlo en un archivo de migración propio si tu herramienta envuelve cada archivo.",
       "tools": [
         "database-architect",
         "claude-code-templates",
@@ -1815,6 +1904,14 @@
         {
           "title": "Ficha del agente database-architect",
           "url": "https://aitmpl.com/component/agents/database/database-architect"
+        },
+        {
+          "title": "PostgreSQL: CREATE INDEX CONCURRENTLY",
+          "url": "https://www.postgresql.org/docs/current/sql-createindex.html"
+        },
+        {
+          "title": "PostgreSQL: lock_timeout",
+          "url": "https://www.postgresql.org/docs/current/runtime-config-client.html"
         }
       ],
       "commands": [
@@ -1893,6 +1990,10 @@
       "github": [],
       "sources": [
         {
+          "title": "Claude: definir criterios de éxito y crear evaluaciones",
+          "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests"
+        },
+        {
           "title": "Anthropic: recomendaciones para evaluaciones de seguridad de modelos",
           "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
         },
@@ -1921,7 +2022,7 @@
         "Si quieres probar un modelo mayor que tu VRAM, experimenta con AirLLM (carga por capas) o InferSSD (lee los pesos desde el SSD)."
       ],
       "why": "Evitas descargar gigas de modelos que luego no corren bien.",
-      "caution": "AirLLM e InferSSD pueden ser muy lentos en la práctica (InferSSD depende de un NVMe rápido), y el enlace de GitHub de llmfit no venía en la publicación original, así que verifícalo.",
+      "caution": "AirLLM e InferSSD pueden ser muy lentos en la práctica (InferSSD depende de un NVMe rápido); prueba con un modelo pequeño antes de descargar uno grande.",
       "tools": [
         "llmfit",
         "AirLLM",
@@ -1966,7 +2067,7 @@
       "summary": "Algunos programas ofrecen modelos abiertos gratis con un endpoint compatible con OpenAI, que puedes usar en OpenCode, Cline, Cursor o Claude Code cambiando la URL base y la clave.",
       "steps": [
         "Regístrate en el programa, por ejemplo AMD AI Developer Program o NVIDIA build, y crea tu API key.",
-        "En tu cliente, elige un proveedor compatible con OpenAI y pega la URL base y la clave.",
+        "En tu cliente, elige un proveedor compatible con OpenAI y pega la URL base y la clave que muestre la consola del programa.",
         "Prueba primero una tarea pequeña y mide la latencia.",
         "Deja un modelo local con Ollama como respaldo por si el servicio gratuito falla."
       ],
@@ -1993,18 +2094,11 @@
       ],
       "commands": [
         {
-          "title": "URL base de AMD Token Lab",
-          "text": "https://api.tokenlab.amd.com/v1",
-          "where": "Campo de URL base de un cliente compatible con OpenAI (OpenCode, Cline o Cursor)",
-          "effect": "Dirige las peticiones del cliente al endpoint gratuito de AMD Token Lab; necesitas tu propia API key creada en Token Lab.",
-          "source": "https://developer.amd.com/ai-developer-program"
-        },
-        {
           "title": "URL base de NVIDIA build",
           "text": "https://integrate.api.nvidia.com/v1",
           "where": "Campo de URL base de un cliente compatible con OpenAI",
           "effect": "Dirige las peticiones del cliente a la API de NVIDIA; la clave se obtiene en build.nvidia.com y la latencia puede ser alta.",
-          "source": "https://build.nvidia.com"
+          "source": "https://docs.api.nvidia.com/nim/reference/llm-apis"
         }
       ]
     },
@@ -2094,6 +2188,10 @@
           "url": "https://github.com/remotion-dev/skills"
         },
         {
+          "title": "Licencia de Remotion",
+          "url": "https://www.remotion.dev/pricing"
+        },
+        {
           "title": "Publicación sobre skills de video y motion",
           "url": "https://x.com/Y0urDumble/status/2119023461267833047"
         },
@@ -2120,14 +2218,14 @@
           "text": "npx hyperframes skills update",
           "where": "Terminal, en la carpeta del proyecto",
           "effect": "Descarga y actualiza las skills de HyperFrames para el agente; necesita Node.js y conexión a internet.",
-          "source": "https://x.com/Y0urDumble/status/2119023461267833047"
+          "source": "https://github.com/heygen-com/hyperframes"
         },
         {
           "title": "Instalar las skills oficiales de Remotion",
           "text": "npx skills add remotion-dev/skills",
           "where": "Terminal, en la carpeta del proyecto",
           "effect": "Descarga desde GitHub las skills oficiales de Remotion y las añade a la configuración del agente.",
-          "source": "https://x.com/e1genqq/status/2118440874883391727"
+          "source": "https://github.com/remotion-dev/skills"
         }
       ]
     },
@@ -2145,7 +2243,7 @@
         "Usa más esfuerzo de razonamiento para un episodio nuevo y menos para correcciones pequeñas."
       ],
       "why": "Trabajar por tomas aísla los errores y evita rehacer el video completo por un detalle.",
-      "caution": "Las cifras de estrellas de los repositorios citados no se verificaron; no copies personajes, diseños ni estructura de la referencia.",
+      "caution": "La proporción de 160 palabras para unos 65 segundos procede de una publicación y es orientativa; no copies personajes, diseños ni estructura de la referencia.",
       "tools": [
         "Blender MCP",
         "Remotion",
@@ -2159,12 +2257,12 @@
       ],
       "sources": [
         {
-          "title": "Publicación sobre 20 skills creativas y curso 2.5D",
-          "url": "https://x.com/Y0urDumble/status/2119793194435027220"
-        },
-        {
           "title": "Repositorio de Blender MCP",
           "url": "https://github.com/ahujasid/mcp-for-blender"
+        },
+        {
+          "title": "Publicación sobre 20 skills creativas y curso 2.5D",
+          "url": "https://x.com/Y0urDumble/status/2119793194435027220"
         }
       ],
       "commands": []
@@ -2242,74 +2340,16 @@
           "text": "/plugin marketplace add kaankiziltug/logo-design-skill",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Registra el repositorio de GitHub como marketplace de plugins y descarga su catálogo; todavía no instala la skill.",
-          "source": "https://www.instagram.com/reel/De5S7mLRyYf/"
+          "source": "https://github.com/kaankiziltug/logo-design-skill"
         },
         {
           "title": "Instalar la skill de diseño de logos",
           "text": "/plugin install logo-design@logo-design-skill",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Descarga e instala el plugin logo-design desde ese marketplace en tu configuración de Claude Code.",
-          "source": "https://www.instagram.com/reel/De5S7mLRyYf/"
+          "source": "https://github.com/kaankiziltug/logo-design-skill"
         }
       ]
-    },
-    {
-      "id": "leer-curva-de-retencion",
-      "title": "Leer la curva de retención de un Reel para corregirlo",
-      "area": "contenido",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "La forma en que cae la curva de retención indica qué falló: el gancho, la promesa inicial o el desarrollo. Cada tipo de caída pide un arreglo distinto.",
-      "steps": [
-        "Abre las estadísticas del Reel y localiza en qué segundo cae la curva.",
-        "Si cae en el segundo cero, reescribe el gancho y acorta el video.",
-        "Si pierde mucha gente al principio, cumple la promesa del video en la primera frase.",
-        "Si cae tarde, empieza a entregar el contenido antes del segundo 10 y ajusta el guion."
-      ],
-      "why": "Sustituye la intuición por un diagnóstico basado en los datos de tu propia cuenta.",
-      "caution": "Los umbrales de la publicación (por ejemplo, más de 70% como retención alta) no están verificados y varían según el nicho y la duración.",
-      "tools": [
-        "Instagram"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Carrusel sobre cómo leer la retención",
-          "url": "https://www.instagram.com/p/Deuwt1yFEDp/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "guion-corto-con-reganchos",
-      "title": "Guion de video corto con gancho, bucle abierto y reganchos",
-      "area": "contenido",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "Organiza un video corto en bloques: gancho que nombra al cliente, contexto creíble, una pregunta pendiente, cuerpos con pruebas, reganchos y un único llamado final.",
-      "steps": [
-        "Abre con un gancho visual y otro de texto que se complementen y nombren un problema concreto del cliente ideal.",
-        "Añade contexto o credibilidad y deja planteada una pregunta que responderás más adelante.",
-        "Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.",
-        "Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio."
-      ],
-      "why": "Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.",
-      "caution": "El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.",
-      "tools": [
-        "CapCut"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel sobre la estructura de nueve partes",
-          "url": "https://www.instagram.com/reel/De4NlF9BL6W/"
-        },
-        {
-          "title": "Reel sobre gancho visual en CapCut",
-          "url": "https://www.instagram.com/reel/DdHQa7sTIfu/"
-        }
-      ],
-      "commands": []
     },
     {
       "id": "carrusel-que-se-lee",
@@ -2325,79 +2365,19 @@
         "Usa el formato vertical vigente de la plataforma y cierra con una lámina que valga la pena guardar."
       ],
       "why": "Las decisiones de diseño, más que la cantidad de texto, son lo que mantiene a la gente deslizando.",
-      "caution": "Las medidas recomendadas (1080x1440 o 1080x1350) cambian con la plataforma; confírmalas en la ayuda oficial antes de diseñar.",
+      "caution": "Instagram admite fotos de hasta 1080 px de ancho con proporciones entre 1,91:1 y 3:4 y recorta las demás; confirma las medidas en su ayuda antes de diseñar, porque cambian.",
       "tools": [
         "Instagram"
       ],
       "github": [],
       "sources": [
         {
-          "title": "Carrusel sobre cinco errores de diseño",
-          "url": "https://www.instagram.com/p/DeHmlwtFb8C/"
+          "title": "Ayuda de Instagram: resolución de las fotos",
+          "url": "https://www.facebook.com/help/instagram/1631821640426723"
         },
         {
-          "title": "Guía para diseñar carruseles",
-          "url": "https://www.instagram.com/p/DeYTSCWk0el/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "adaptar-idea-viral-sin-copiar",
-      "title": "Adaptar la estructura de un video exitoso a tu marca",
-      "area": "contenido",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "Toma un video que ya funcionó como referencia de estructura y pide a Claude que la adapte a tu marca, con tus palabras e historia, sin copiar su contenido.",
-      "steps": [
-        "Busca por palabra clave un video de tu tema con muchas vistas.",
-        "Carga en Claude el brief de tu marca, su público y su propuesta de valor.",
-        "Pide adaptar solo la estructura y el formato del guion, aclarando que no debe copiar frases ni ideas originales.",
-        "Personaliza con tu experiencia y mide gancho, retención y llamada a la acción para iterar."
-      ],
-      "why": "Partes de una estructura probada sin empezar desde una página en blanco.",
-      "caution": "Descargar videos ajenos puede violar las condiciones de la plataforma, y copiar guion o elementos protegidos infringe derechos de autor.",
-      "tools": [
-        "Claude"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Carrusel con los seis pasos de adaptación",
-          "url": "https://www.instagram.com/p/De2xp7bjghm/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "una-funcion-por-publicacion",
-      "title": "Asignar una función clara a cada publicación",
-      "area": "contenido",
-      "kind": "Recomendación",
-      "level": "inicial",
-      "summary": "Planifica el contenido por funciones (alcanzar, educar, demostrar, generar confianza o vender) y da a cada pieza una sola, en lugar de publicar sin intención.",
-      "steps": [
-        "Define las funciones que necesitas: alcance, educación, demostración, confianza y venta.",
-        "Etiqueta cada idea con una sola función antes de producirla.",
-        "Prefiere demostrar con casos, escenarios o construcciones en vivo antes que enumerar datos sin opinión propia.",
-        "Repite los formatos que sirven al negocio (tu historia, respuestas a preguntas frecuentes, una opinión argumentada) y mide cada uno según su función."
-      ],
-      "why": "Evita medir todo por vistas y asegura que el calendario cubra tanto atraer como convertir.",
-      "caution": "Las categorías vienen de creadores de contenido, no de estudios; ajusta la mezcla según tus propias métricas.",
-      "tools": [],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel sobre contenido de aplicación",
-          "url": "https://www.instagram.com/reel/DdEPZQSOsx2/"
-        },
-        {
-          "title": "Reel sobre formatos que repetir y evitar",
-          "url": "https://www.instagram.com/reel/DduKkQADnmY/"
-        },
-        {
-          "title": "Carrusel sobre cinco tipos de contenido",
-          "url": "https://www.instagram.com/p/DeIczXgjnuW/"
+          "title": "Nielsen Norman Group: lectura en patrón F",
+          "url": "https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/"
         }
       ],
       "commands": []
@@ -2416,7 +2396,7 @@
         "Extrae de los comentarios dudas y objeciones y conviértelas en temas propios."
       ],
       "why": "Medir contra el promedio de cada cuenta revela formatos que funcionan aunque la cuenta tenga pocos seguidores.",
-      "caution": "Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia; respeta las condiciones de cada red.",
+      "caution": "Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia. Volume también es de pago. Respeta las condiciones de cada red.",
       "tools": [
         "Social Media Research Skills",
         "ScrapeCreators",
@@ -2431,8 +2411,8 @@
           "url": "https://github.com/ScrapeCreators/social-media-research-skills"
         },
         {
-          "title": "Biblioteca de Volume",
-          "url": "https://tryvolume.app/library"
+          "title": "Volume (servicio de pago)",
+          "url": "https://tryvolume.app/"
         },
         {
           "title": "Publicación sobre las skills de investigación",
@@ -2479,40 +2459,6 @@
         {
           "title": "Repositorio de Postiz",
           "url": "https://github.com/gitroomhq/postiz-app"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "variantes-visuales-de-producto",
-      "title": "Crear variantes de anuncio a partir de una foto real del producto",
-      "area": "marketing",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "Desde una foto real, pide a un generador de imágenes varias versiones del producto: póster limpio, escena de uso, primer plano y estilo casual, y edita el texto aparte.",
-      "steps": [
-        "Toma una foto nítida del producto real.",
-        "Pide a ChatGPT, Gemini u otro generador cuatro estilos: póster minimalista, escena de uso, macro y foto casual tipo UGC.",
-        "Corrige o añade el texto en un editor como Canva para que quede editable y sin errores.",
-        "Compara las variantes en una prueba antes de invertir en una sola."
-      ],
-      "why": "Da material variado para probar sin organizar una sesión de fotos por cada idea.",
-      "caution": "Nombres como /MetaAd son solo prompts, no funciones oficiales, y hay usuarios que reportan que no generan imagen; no muestres el producto distinto de como es.",
-      "tools": [
-        "ChatGPT",
-        "Gemini",
-        "Meta AI",
-        "Canva"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel con comandos de diseño en ChatGPT",
-          "url": "https://www.instagram.com/reel/De45-O4Nelr/"
-        },
-        {
-          "title": "Reel con comandos para anuncios en Gemini",
-          "url": "https://www.instagram.com/reel/De4gatrRDxU/"
         }
       ],
       "commands": []
@@ -2602,23 +2548,23 @@
       "steps": [
         "Lista tus segmentos de cliente y el problema principal de cada uno.",
         "Crea un anuncio por segmento con un mensaje explícito para esa persona.",
-        "Activa en Ads Manager la columna de diversidad creativa (Columnas, Editar presets) si tu cuenta la muestra.",
+        "Comprueba en Ads Manager si tu cuenta muestra un indicador de diversidad creativa; los nombres de columnas y menús cambian según la cuenta.",
         "Si un conjunto marca diversidad baja, añade variantes visualmente distintas."
       ],
       "why": "La variedad ayuda al sistema a emparejar cada pieza con quien la necesita y retrasa la fatiga creativa.",
-      "caution": "Los nombres de menús y métricas dependen de la versión y la cuenta; la explicación sobre el sistema Andromeda viene de creadores, no de documentación oficial.",
+      "caution": "Meta describe Andromeda en su blog de ingeniería y recomienda diversificar creativos; los nombres de menús y métricas, como un indicador de diversidad creativa, dependen de la cuenta y no se verificaron.",
       "tools": [
         "Meta Ads Manager"
       ],
       "github": [],
       "sources": [
         {
-          "title": "Reel sobre cómo decide Andromeda",
-          "url": "https://www.instagram.com/reel/DfK6cgIu1W-/"
+          "title": "Meta Engineering: Andromeda, el motor de recuperación de anuncios",
+          "url": "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/"
         },
         {
-          "title": "Reel sobre la métrica de diversidad creativa",
-          "url": "https://www.instagram.com/reel/De-AEvhq0BT/"
+          "title": "Meta for Business: diversificación creativa",
+          "url": "https://business.meta.com/news/demystifying-creative-diversification/"
         }
       ],
       "commands": []
@@ -2633,7 +2579,7 @@
       "steps": [
         "Reúne en un solo CRM los mensajes de WhatsApp, Instagram, Facebook y la web.",
         "Extrae de cada mensaje nombre, necesidad y presupuesto, y ubica al contacto en una etapa del embudo.",
-        "Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización.",
+        "Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización. En WhatsApp, pasadas 24 horas desde el último mensaje del cliente solo puedes escribirle con una plantilla aprobada.",
         "Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona.",
         "Simula una pregunta sobre un producto ficticio sin existencias. La respuesta debe reconocer que faltan existencias y abrir un caso para una persona sin enviar una cotización ni inventar una fecha. Si pruebas la conexión con WhatsApp, usa los recursos de prueba de la API oficial y un destinatario de prueba que controles."
       ],
@@ -2646,6 +2592,10 @@
       ],
       "github": [],
       "sources": [
+        {
+          "title": "Política de mensajes de WhatsApp Business",
+          "url": "https://whatsappbusiness.com/es-la/policy/"
+        },
         {
           "title": "Reel con un CRM que da seguimiento",
           "url": "https://www.instagram.com/reel/De4X0FKRLS-/"
@@ -2684,10 +2634,6 @@
       ],
       "github": [],
       "sources": [
-        {
-          "title": "Reel con las seis preguntas del portero",
-          "url": "https://www.instagram.com/reel/DffWecwjyDx/"
-        },
         {
           "title": "Inspección de URLs en Google Search Console",
           "url": "https://support.google.com/webmasters/answer/9012289/"
@@ -2754,13 +2700,13 @@
       "summary": "Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo Google puede acceder a la página. Registra por separado lo que observas en otros asistentes.",
       "steps": [
         "Comprueba que robots.txt y la configuración de Cloudflare no bloqueen a OAI-SearchBot ni a PerplexityBot.",
-        "Reescribe el primer párrafo de tus páginas principales para que responda la pregunta en unas 60 palabras.",
+        "Reescribe el primer párrafo de tus páginas principales para que responda la pregunta de forma directa.",
         "Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.",
         "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.",
         "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos."
       ],
       "why": "Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.",
-      "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Las cifras citadas en redes quedan sin verificar.",
+      "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento.",
       "tools": [
         "Perplexity",
         "ChatGPT",
@@ -2770,16 +2716,16 @@
       "github": [],
       "sources": [
         {
-          "title": "Infografía sobre SEO, AEO y GEO",
-          "url": "https://www.instagram.com/p/DewXWnroNJn/"
-        },
-        {
-          "title": "Carrusel con seis hábitos de SEO con IA",
-          "url": "https://www.instagram.com/p/DfQKl35CDD2/"
-        },
-        {
           "title": "Guía de Google para las funciones de búsqueda con IA",
           "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "title": "OpenAI: rastreadores, incluido OAI-SearchBot",
+          "url": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+          "title": "Perplexity: rastreadores PerplexityBot y Perplexity-User",
+          "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
         }
       ],
       "commands": []
@@ -2798,7 +2744,7 @@
         "Compara cohortes por fecha de llegada y exporta a BigQuery si necesitas análisis más profundos."
       ],
       "why": "Arreglar el paso donde se pierde la gente suele rendir más que comprar más tráfico.",
-      "caution": "Requiere eventos bien configurados, y la exportación a BigQuery puede generar costos en Google Cloud.",
+      "caution": "Requiere eventos bien configurados. La exportación a BigQuery tiene un sandbox sin coste con límites; si los superas o usas la exportación continua, Google Cloud cobra.",
       "tools": [
         "Google Analytics 4",
         "BigQuery"
@@ -2806,41 +2752,16 @@
       "github": [],
       "sources": [
         {
-          "title": "Reel con ocho funciones de GA4",
-          "url": "https://www.instagram.com/reel/Demfapos2O1/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "conversacion-de-venta-sin-presion",
-      "title": "Llevar una venta por prioridad, claridad e inversión",
-      "area": "marketing",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "Avanza la conversación de venta en tres pasos: confirma que el problema es prioritario, muestra con claridad cómo se resuelve y solo entonces habla de precio.",
-      "steps": [
-        "Pregunta qué problema necesita resolver ahora y confirma si de verdad es una prioridad.",
-        "Muestra cómo lo resolverías y pregunta si ve que esa solución le sirve.",
-        "Presenta la inversión comparada con lo que cuesta seguir con el problema.",
-        "Si piden descuento, ofrece reducir el alcance antes que el precio, y usa preguntas que permitan decir que no con comodidad, como si es mal momento para hablar."
-      ],
-      "why": "Evita perseguir prospectos que no están listos y defiende el valor sin regatear.",
-      "caution": "Son técnicas de creadores de contenido sobre ventas; adáptalas a tu sector y no las uses para presionar a personas vulnerables.",
-      "tools": [],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel sobre la regla de las tres puertas",
-          "url": "https://www.instagram.com/reel/DeiDZUrhxz-/"
+          "title": "Ayuda de Google Analytics: exploración de embudos de conversión",
+          "url": "https://support.google.com/analytics/answer/9327974?hl=es"
         },
         {
-          "title": "Reel sobre responder a pedidos de descuento",
-          "url": "https://www.instagram.com/reel/De-M_RejlKj/"
+          "title": "Ayuda de Google Analytics: exploración de rutas",
+          "url": "https://support.google.com/analytics/answer/9317498?hl=es"
         },
         {
-          "title": "Reel sobre preguntas que dan el control",
-          "url": "https://www.instagram.com/reel/DcUeOPOjBDH/"
+          "title": "Ayuda de Google Analytics: exportación a BigQuery",
+          "url": "https://support.google.com/analytics/answer/9358801?hl=es"
         }
       ],
       "commands": []
@@ -2862,7 +2783,7 @@
       "caution": "El correo en frío está regulado (por ejemplo, el RGPD en Europa y leyes antispam locales); revisa la normativa antes de enviar.",
       "tools": [
         "Claude Code",
-        "Harvey",
+        "Sellbird (antes Harvey)",
         "First 100 Customers"
       ],
       "github": [
@@ -2871,7 +2792,7 @@
       ],
       "sources": [
         {
-          "title": "Repositorio del agente de ventas Harvey",
+          "title": "Repositorio de Sellbird (antes Harvey)",
           "url": "https://github.com/ethanplusai/sellbird"
         },
         {
@@ -2881,66 +2802,6 @@
         {
           "title": "Reel sobre el coach de primeros clientes",
           "url": "https://www.instagram.com/reel/De7Lmvagio-/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "pdf-de-ventas-para-taller",
-      "title": "Vender un taller con un PDF corto en lugar de una web",
-      "area": "marketing",
-      "kind": "Idea",
-      "level": "inicial",
-      "summary": "Un documento breve, legible en el celular y fácil de reenviar puede presentar un taller: para quién es, qué se lleva la persona, precio y fecha límite.",
-      "steps": [
-        "Abre con lo que piensa tu cliente ideal antes de decidirse.",
-        "Aclara para quién es y para quién no, y lista de cinco a siete entregables concretos.",
-        "Describe el resultado esperado y compara el precio con el costo de no actuar.",
-        "Cierra con un llamado a la acción y la razón real del límite de cupos."
-      ],
-      "why": "Permite lanzar en una tarde sin esperar a terminar un sitio web.",
-      "caution": "El caso de éxito citado no está verificado; no inventes escasez ni testimonios.",
-      "tools": [],
-      "github": [],
-      "sources": [
-        {
-          "title": "Carrusel sobre el PDF de ventas",
-          "url": "https://www.instagram.com/p/DeSGtZiFg0b/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "contenido-inmobiliario-antes-de-la-compra",
-      "title": "Contenido inmobiliario que acompaña antes de la compra",
-      "area": "negocio",
-      "kind": "Recomendación",
-      "level": "inicial",
-      "summary": "Además del inventario, publica sobre zonas, precios, errores y proceso de compra, y separa el contenido que atrae gente nueva del que la convence.",
-      "steps": [
-        "Divide el calendario en tres objetivos: vender propiedades, captar propietarios y posicionarte en la zona.",
-        "Para crecer, responde cómo: guías, preguntas frecuentes sobre crédito y comparaciones de zonas.",
-        "Para vender, responde por qué: casos, testimonios reales y propiedades con precio claro.",
-        "Mide cada pieza por su objetivo y da más peso a las vistas de gente de la zona que puede comprar."
-      ],
-      "why": "La compra de una vivienda tarda meses, y quien acompaña ese proceso suele ser el primero al que se llama.",
-      "caution": "Los resultados de ventas que citan las cuentas no están verificados.",
-      "tools": [
-        "Instagram"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel sobre estar presente antes de la intención de compra",
-          "url": "https://www.instagram.com/reel/Db3jdmkIEC8/"
-        },
-        {
-          "title": "Reel sobre vender, captar y posicionar",
-          "url": "https://www.instagram.com/reel/Dd2AHNnPUWF/"
-        },
-        {
-          "title": "Carrusel sobre contenido para crecer y para vender",
-          "url": "https://www.instagram.com/p/DfiyI7kGmLT/"
         }
       ],
       "commands": []
@@ -2959,7 +2820,7 @@
         "Mide citas calificadas, no solo la cantidad de mensajes recibidos."
       ],
       "why": "Un mensaje específico aleja a quien no puede comprar y ahorra tiempo al equipo de ventas.",
-      "caution": "Si hablas de plusvalía o rentas, usa datos comprobables y no prometas rendimientos; la publicidad inmobiliaria puede estar regulada.",
+      "caution": "Si hablas de plusvalía o rentas, usa datos comprobables y no prometas rendimientos. En EE. UU., Canadá y varios países de Europa los anuncios de vivienda son una categoría especial: no puedes segmentar por edad, género ni código postal y el radio mínimo es de 15 millas o 25 km (15 km en Europa).",
       "tools": [
         "Meta Ads",
         "Biblioteca de Anuncios de Meta"
@@ -2967,40 +2828,16 @@
       "github": [],
       "sources": [
         {
-          "title": "Carrusel sobre anuncios que atraen compradores",
-          "url": "https://www.instagram.com/p/De3AqlLGjNX/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "reels-de-propiedades-con-telefono",
-      "title": "Grabar Reels de propiedades con solo un teléfono",
-      "area": "negocio",
-      "kind": "Técnica",
-      "level": "inicial",
-      "summary": "Para mostrar una propiedad basta un teléfono: abre con la toma exterior o el dato más llamativo, muévete con calma y elige un formato antes de grabar.",
-      "steps": [
-        "Elige un formato: recorrido narrado, recorrido acelerado, estilo de vida o tomas de apoyo con texto.",
-        "Abre con la fachada, el precio o la característica más llamativa.",
-        "Graba con movimientos lentos y sencillos y edita en CapCut o Instagram Edits.",
-        "Alterna con comparaciones de lo que compra un mismo presupuesto en zonas distintas, de tres a cinco veces por semana."
-      ],
-      "why": "Un sistema simple y constante suele rendir más que producciones complejas esporádicas.",
-      "caution": "Las cifras de vistas y casas vendidas citadas no están verificadas; pide permiso antes de grabar propiedades de terceros.",
-      "tools": [
-        "CapCut",
-        "Instagram Edits"
-      ],
-      "github": [],
-      "sources": [
-        {
-          "title": "Carrusel sobre Reels de propiedades con iPhone",
-          "url": "https://www.instagram.com/p/Dd7RgzVEpK8/"
+          "title": "Meta: categorías especiales de anuncios (vivienda)",
+          "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category"
         },
         {
-          "title": "Carrusel con cuatro formatos para vender casas",
-          "url": "https://www.instagram.com/p/DfGYciLCTg9/"
+          "title": "Ayuda de Meta: qué es la Biblioteca de anuncios",
+          "url": "https://www.facebook.com/help/259468828226154"
+        },
+        {
+          "title": "Carrusel sobre anuncios que atraen compradores",
+          "url": "https://www.instagram.com/p/De3AqlLGjNX/"
         }
       ],
       "commands": []
@@ -3024,38 +2861,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Reel sobre precio pedido y valor de mercado",
-          "url": "https://www.instagram.com/reel/DeI4X01uhpQ/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "prompts-de-visualizacion-arquitectonica",
-      "title": "Prompts ordenados para visualizar proyectos de arquitectura",
-      "area": "negocio",
-      "kind": "Técnica",
-      "level": "intermedio",
-      "summary": "Convierte croquis, capturas de SketchUp o planos en renders, animaciones o diagramas con un prompt que diga qué mostrar, cómo y qué debe entender el cliente.",
-      "steps": [
-        "Parte de una entrada clara: croquis, captura del modelo, plano o render previo.",
-        "Escribe el prompt en tres partes: qué mostrar, cómo mostrarlo (materiales, luz, cámara) y qué debe entender el cliente.",
-        "Genera, ajusta materiales e iluminación y repite con el mismo esquema para mantener la coherencia.",
-        "Para explicar el proyecto, pide también un diagrama isométrico explotado."
-      ],
-      "why": "Un esquema fijo de prompt da resultados repetibles en lugar de pruebas desordenadas.",
-      "caution": "Las imágenes generadas son ilustrativas: márcalas como tales y no las presentes como fotos del proyecto construido.",
-      "tools": [
-        "ChatGPT",
-        "Gemini",
-        "Nano Banana",
-        "SketchUp"
-      ],
-      "github": [],
-      "sources": [
+          "title": "IVSC: glosario de las Normas Internacionales de Valuación",
+          "url": "https://ivsc.org/standards-glossary/"
+        },
         {
-          "title": "Carrusel con cuatro prompts para arquitectura",
-          "url": "https://www.instagram.com/p/DfQFu8gIN8v/"
+          "title": "CFPB: por qué varían las valuaciones de una vivienda",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/"
         }
       ],
       "commands": []
@@ -3120,63 +2931,13 @@
         "Ajusta el plan para atender primero las causas marcadas."
       ],
       "why": "Ponerse en el escenario del fracaso cambia la defensa del plan por la explicación de sus puntos débiles.",
-      "caution": "La mejora de alrededor de 30% que suele citarse midió cuántas causas se generaban, no si eran acertadas.",
+      "caution": "La mejora de alrededor de 30 % que suele citarse procede de un estudio de 1989 que no se pudo consultar; tómala como no verificada.",
       "tools": [],
       "github": [],
       "sources": [
         {
-          "title": "Reel sobre el ejercicio premortem",
-          "url": "https://www.instagram.com/reel/DdHswWXDQ8H/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "subir-precios-por-niveles",
-      "title": "Subir el precio de una suscripción sin perder la confianza",
-      "area": "negocio",
-      "kind": "Técnica",
-      "level": "intermedio",
-      "summary": "Aplica el precio nuevo primero a clientes nuevos, avisa con tiempo a los actuales y ofrece alternativas antes de que decidan irse.",
-      "steps": [
-        "Cobra el precio nuevo a quienes llegan y mantén por un tiempo el anterior a los clientes actuales.",
-        "Envía un aviso claro con al menos 30 días de anticipación, con fecha y precio.",
-        "Ofrece salidas: plan anual al precio anterior o un plan pequeño para quien usa poco el servicio.",
-        "Contesta en persona cada baja preguntando el motivo y calcula el ingreso neto antes de dar marcha atrás."
-      ],
-      "why": "Una subida transparente puede aumentar el ingreso aunque algunos clientes se vayan.",
-      "caution": "El caso numérico de la publicación es ilustrativo; revisa tus contratos y las leyes de consumo sobre cambios de precio.",
-      "tools": [],
-      "github": [],
-      "sources": [
-        {
-          "title": "Reel sobre los cinco niveles para subir precios",
-          "url": "https://www.instagram.com/reel/De97qfDiS3e/"
-        }
-      ],
-      "commands": []
-    },
-    {
-      "id": "metricas-financieras-basicas",
-      "title": "Siete indicadores financieros para revisar cada mes",
-      "area": "negocio",
-      "kind": "Recomendación",
-      "level": "inicial",
-      "summary": "Retorno de inversión, costo de adquisición, ticket promedio, meses de caja, tasa de cancelación, ingreso recurrente y EBITDA resumen la salud de un negocio.",
-      "steps": [
-        "Reúne ingresos, gastos, clientes nuevos y cancelaciones del mes.",
-        "Calcula el costo de adquisición por cliente, la tasa de cancelación y el ingreso recurrente mensual.",
-        "Estima cuántos meses de caja te quedan con el gasto actual.",
-        "Compara con el mes anterior y anota una acción por cada indicador que empeore."
-      ],
-      "why": "Ayuda a distinguir un negocio que crece de uno que solo gasta más.",
-      "caution": "La fuente no detalla las fórmulas; confírmalas con tu contador y adáptalas a tu modelo de negocio.",
-      "tools": [],
-      "github": [],
-      "sources": [
-        {
-          "title": "Carrusel con siete fórmulas financieras",
-          "url": "https://www.instagram.com/p/DezQYAPoCpS/"
+          "title": "Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)",
+          "url": "https://hbr.org/2007/09/performing-a-project-premortem"
         }
       ],
       "commands": []
@@ -3276,7 +3037,7 @@
         "En planes de negocio, añade un rol de inversor escéptico, y muestra para aprobación humana cualquier lista o correo antes de enviarlo."
       ],
       "why": "Reduce la autocomplacencia del modelo y hace visibles los fallos antes de entregar.",
-      "caution": "Más etapas y más esfuerzo consumen más tokens; los precios por proyecto que menciona la fuente no están verificados.",
+      "caution": "Más etapas y más esfuerzo consumen más tokens. Un revisor al que se le pide encontrar problemas siempre encuentra algo: pídele que se limite a lo que afecta al resultado.",
       "tools": [
         "Claude Code",
         "Blender",
@@ -3285,12 +3046,12 @@
       "github": [],
       "sources": [
         {
-          "title": "Publicación con prompt por secciones y bucle crítico",
-          "url": "https://x.com/VisualconAI/status/2121591290790052030"
+          "title": "Anthropic: flujo evaluador-optimizador",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
         },
         {
-          "title": "Hilo con prompts de rol y prueba de realidad",
-          "url": "https://x.com/MartinsJoa_/status/2119616901236085226"
+          "title": "Buenas prácticas de Claude Code: revisar contra la especificación",
+          "url": "https://code.claude.com/docs/en/best-practices#review-against-your-spec"
         }
       ],
       "commands": [
@@ -3299,7 +3060,7 @@
           "text": "/effort high",
           "where": "Dentro de una sesión de Claude Code",
           "effect": "Aumenta el esfuerzo de razonamiento del modelo en la sesión; no instala nada, pero consume más tokens.",
-          "source": "https://x.com/VisualconAI/status/2121591290790052030"
+          "source": "https://code.claude.com/docs/en/commands"
         }
       ]
     },
@@ -3318,7 +3079,7 @@
         "Antes de activar el flujo, pruébalo con una solicitud ficticia completa y otra con un dato obligatorio vacío. Comprueba que la primera continúa y la segunda queda para revisión humana. En Activepieces, cada paso se prueba con Test Step y el flujo no se ejecuta hasta pulsar Publish."
       ],
       "why": "Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.",
-      "caution": "Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.",
+      "caution": "Ajusta el nivel de detalle de los documentos al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.",
       "tools": [
         "Activepieces"
       ],
@@ -3326,14 +3087,6 @@
         "activepieces/activepieces"
       ],
       "sources": [
-        {
-          "title": "Reel sobre seis documentos previos a automatizar",
-          "url": "https://www.instagram.com/reel/DcUgnzEPm0l/"
-        },
-        {
-          "title": "Reel sobre automatizaciones por industria",
-          "url": "https://www.instagram.com/reel/Dbb34dLEvl0/"
-        },
         {
           "title": "Activepieces: probar cada paso al construir un flujo",
           "url": "https://www.activepieces.com/docs/flows/passing-data"
@@ -3355,19 +3108,21 @@
       "steps": [
         "Lista las tareas que haces varias veces por semana.",
         "Elige una corta y de bajo riesgo, como subir un archivo y llenar sus datos.",
-        "Grábala o descríbela paso a paso para que el agente la convierta en una skill.",
+        "Grábala una vez con Record & Replay de ChatGPT o Codex en un Mac, o descríbela paso a paso, para que el agente la convierta en una skill.",
         "Supervisa las primeras ejecuciones antes de dejarla correr sola."
       ],
       "why": "Mostrar una tarea una vez es más rápido que escribir instrucciones detalladas cada vez.",
-      "caution": "La función de grabación de Codex se describe según un video; confirma su disponibilidad y limita los permisos del agente sobre tus cuentas.",
+      "caution": "Record & Replay solo funciona en macOS y requiere tener Computer Use activado. Limita los permisos del agente sobre tus cuentas y supervisa las primeras ejecuciones.",
       "tools": [
-        "Codex"
+        "Codex",
+        "ChatGPT",
+        "Record & Replay"
       ],
       "github": [],
       "sources": [
         {
-          "title": "Reel sobre grabar y repetir tareas en Codex",
-          "url": "https://www.instagram.com/reel/DZv8ndBFPo9/"
+          "title": "OpenAI: Record & Replay",
+          "url": "https://learn.chatgpt.com/docs/extend/record-and-replay"
         }
       ],
       "commands": []
@@ -3662,7 +3417,7 @@
       "summary": "Revisa tu rama con /code-review antes de subirla, deja que /ship abra el PR y atienda checks y comentarios, y fusiona tú. En equipos, prueba Claude Approvals en modo observe antes de aplicarlo.",
       "steps": [
         "Actualiza Claude Code y ejecuta /code-review en tu rama antes de subirla. Lee los hallazgos y corrige solo los que entiendas.",
-        "Comprueba con git status que solo están los archivos que quieres publicar y que ninguno contiene claves. /ship puede crear el commit y subir todo lo pendiente sin pedir una confirmación aparte.",
+        "Comprueba con git status que solo están los archivos que quieres publicar y que ninguno contiene claves. /ship puede crear el commit y subir todo lo pendiente: antes del commit y antes del push muestra unos segundos un aviso para cancelar con Esc y después sigue solo. En un repositorio público no hace commit de los cambios sin confirmar.",
         "Ejecuta /ship en un repositorio donde confíes en quien puede fusionar o subir cambios a tu rama. Claude abre el PR, lo revisa y vigila checks, conflictos y comentarios. Si el PR ya existe, usa /steward.",
         "Fusiona tú cuando los checks pasen. Lleva a CLAUDE.md solo los comentarios que se repitan en al menos dos PR.",
         "En una organización con plan Team o Enterprise, añade .claude/approvals.yml en modo observe. Compara durante unas semanas su decisión con la de tus revisores antes de aplicar la política."
@@ -3817,7 +3572,7 @@
         "Si quieres que las respuestas en Markdown también lleven los datos de descubrimiento, activa Markdown for Agents. Revisa que tus reglas de bots y del WAF no bloqueen a los agentes que sí quieres admitir."
       ],
       "why": "Los agentes leen tu contenido desde una fuente oficial y con menos peticiones que si recorren el sitio página por página.",
-      "caution": "La función está en beta. El cobro de AI Search empieza el 1 de diciembre de 2026 y cada cuenta tiene un uso incluido limitado al mes. Indexa solo contenido que ya quieras publicar. El buscador devuelve tus textos, no respuestas generadas, y respeta los ajustes de bots y del WAF del dominio.",
+      "caution": "La función está en beta. El cobro de AI Search está activo desde el 1 de diciembre de 2026 y cada cuenta tiene un uso incluido limitado al mes. Indexa solo contenido que ya quieras publicar. El buscador devuelve tus textos, no respuestas generadas, y respeta los ajustes de bots y del WAF del dominio.",
       "tools": [
         "Cloudflare",
         "AI Search",
@@ -4105,19 +3860,19 @@
     {
       "name": "60fps.design",
       "url": "https://60fps.design",
-      "purpose": "Colección de animaciones e interacciones de apps móviles para tomar ideas de movimiento.",
+      "purpose": "Colección de animaciones de apps iOS analizadas cuadro a cuadro para tomar ideas de movimiento.",
       "area": "diseno"
     },
     {
-      "name": "Godly",
-      "url": "https://godly.website",
-      "purpose": "Galería de sitios web con diseño destacado para buscar referencias visuales.",
+      "name": "Recent (antes Godly)",
+      "url": "https://recent.design/",
+      "purpose": "Feed de inspiración visual con webs, interfaces, branding, motion e iconos; sustituye a Godly.",
       "area": "diseno"
     },
     {
       "name": "Landdding",
       "url": "https://landdding.com",
-      "purpose": "Galería de páginas de aterrizaje para comparar estructuras, textos y llamadas a la acción.",
+      "purpose": "Galería de diseños de webs y páginas de aterrizaje con filtros por categoría, plataforma y color.",
       "area": "diseno"
     },
     {
@@ -4129,7 +3884,7 @@
     {
       "name": "Ruixen UI",
       "url": "https://ruixen.com",
-      "purpose": "Librería de componentes de interfaz pensada para trabajar junto a asistentes de IA.",
+      "purpose": "Secciones de React para páginas de aterrizaje en proyectos con shadcn; incluye un servidor MCP para usarlas desde un agente.",
       "area": "diseno"
     },
     {
@@ -4141,13 +3896,13 @@
     {
       "name": "Font In Logo",
       "url": "https://fontinlogo.com",
-      "purpose": "Muestra qué tipografías usan logotipos conocidos; ayuda a elegir fuentes con criterio.",
+      "purpose": "Muestra qué tipografías usan logotipos conocidos; muchas coincidencias son aproximadas y algunas tarjetas son promocionadas.",
       "area": "diseno"
     },
     {
       "name": "NVIDIA Build",
       "url": "https://build.nvidia.com",
-      "purpose": "Catálogo para probar modelos abiertos desde el navegador o por API; revisa límites y condiciones.",
+      "purpose": "Catálogo de NVIDIA para probar por API o en el navegador modelos propios y de terceros; revisa límites y condiciones.",
       "area": "modelos"
     },
     {
@@ -4171,7 +3926,7 @@
     {
       "name": "Agentes siempre activos",
       "url": "https://claude.com/resources/articles/building-always-on-agents",
-      "purpose": "Guía sobre las piezas que necesita un agente que trabaja de forma continua.",
+      "purpose": "Guía de Anthropic con las cinco piezas de un agente que trabaja de forma continua: bandeja de eventos, temporizadores, memoria, permisos y bandeja de salida.",
       "area": "aprender"
     },
     {
@@ -4183,7 +3938,7 @@
     {
       "name": "prompts.chat",
       "url": "https://prompts.chat",
-      "purpose": "Biblioteca abierta de prompts aportados por la comunidad, útil como punto de partida para adaptar.",
+      "purpose": "Biblioteca comunitaria de prompts, skills y flujos que puedes adaptar; también se puede autoalojar.",
       "area": "aprender"
     },
     {
@@ -4213,7 +3968,7 @@
     {
       "name": "Antigravity",
       "url": "https://antigravity.google",
-      "purpose": "Entorno de desarrollo de Google con agentes que pueden programar y usar el navegador.",
+      "purpose": "Plataforma de Google con app, CLI, IDE y SDK de agentes que programan y usan el navegador; desde el 18 de junio de 2026 incluye el acceso individual que antes tenía Gemini CLI.",
       "area": "herramientas"
     },
     {
@@ -4230,8 +3985,8 @@
     },
     {
       "name": "Volume",
-      "url": "https://tryvolume.app/library",
-      "purpose": "Biblioteca de contenido viral por nicho para estudiar formatos con tu agente.",
+      "url": "https://tryvolume.app/",
+      "purpose": "Servicio de pago que busca en TikTok e Instagram publicaciones que superan su promedio y las ofrece por MCP para estudiar formatos con tu agente.",
       "area": "marketing"
     },
     {
@@ -4255,7 +4010,7 @@
     {
       "name": "ByteByteGo Big Archive · Diseño de sistemas",
       "url": "https://blog.bytebytego.com/p/free-system-design-pdf-158-pages",
-      "purpose": "Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.",
+      "purpose": "PDF gratuito en inglés (edición 2025) con diagramas de diseño de sistemas; sirve para dibujar cómo viaja una petición. Pesa más de 200 MB.",
       "area": "aprender"
     },
     {

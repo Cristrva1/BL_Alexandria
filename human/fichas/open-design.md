@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Es muy activo (open-design-v0.27.1) y ha crecido muy deprisa (~108k estrellas). Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
+Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Creado en abril de 2026. Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Editores visuales de diseño con IA**: open-design ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **open-design** (esta ficha) ⭐ recomendado | 78 | Si buscas esto: espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural. |
-| 2 | [Onlook](onlook.md) | 56 | Si buscas esto: editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma. |
+| 1 | **open-design** (esta ficha) ⭐ recomendado | 78 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
+| 2 | [Onlook](onlook.md) | 56 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
 
 ## Acceso, coste y equipo
 
@@ -131,7 +131,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [Onlook](onlook.md) | 27.2k | Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma. |
+| [Onlook](onlook.md) | 27.2k | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios. |
 
 ## Enlaces
 

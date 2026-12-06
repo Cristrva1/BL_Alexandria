@@ -45,7 +45,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada 1.11.2 (2026-06-07) · licencia declarada NOASSERTION (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/HandBrake/HandBrake/blob/master/README.markdown) · [2](https://handbrake.fr/docs) · [3](https://github.com/HandBrake/HandBrake/blob/master/LICENSE)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/HandBrake/HandBrake/blob/master/README.markdown) · [2](https://github.com/HandBrake/HandBrake-docs) · [3](https://github.com/HandBrake/HandBrake/blob/master/LICENSE)</sub>
 
 ## Acceso, coste y equipo
 

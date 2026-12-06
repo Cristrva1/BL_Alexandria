@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Deep-Live-Cam (`deep-live-cam`)
 
 - **Repo:** https://github.com/hacksider/Deep-Live-Cam · AGPL-3.0 · nivel 3 · 75/100 · recomendado en «Intercambio de rostros»
-- **Qué es:** Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0.
+- **Qué es:** Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
 - **Cuándo elegirlo:** Casos: Estudiar un efecto facial consentido; Probar un pipeline local de video.
 - **Requisitos:** nivel 3: preparación pesada; Python compatible; FFmpeg; modelos ONNX; CPU o GPU según backend; imágenes autorizadas; hardware prerequisites; API de IA: no; Python compatible; FFmpeg; modelos ONNX; CPU o GPU según backend; imágenes autorizadas.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git` — fuente: https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DeepFace (`deepface`)
 
 - **Repo:** https://github.com/serengil/deepface · MIT · nivel 3 · 70/100
-- **Qué es:** Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Muy popular y activa; su autor ofrece además una API gestionada (deepface.dev).
+- **Qué es:** Biblioteca de código abierto (MIT) creada por Sefik Ilkin Serengil. Su autor ofrece además una API gestionada (deepface.dev).
 - **Cuándo elegirlo:** Casos: verificar si dos fotos propias o autorizadas corresponden a la misma persona; buscar una cara dentro de una carpeta de imágenes con consentimiento de las personas.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, necesita GPU; Python, Dockerfile, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install deepface` — fuente: https://github.com/serengil/deepface/blob/master/README.md
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FaceFusion (`facefusion`)
 
 - **Repo:** https://github.com/facefusion/facefusion · OpenRAIL-AS · nivel 2 · 56/100 · alternativa en «Intercambio de rostros»
-- **Qué es:** FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION). Tiene ~31k estrellas y está activa (3.9.2).
+- **Qué es:** FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Preparar un efecto facial consentido; Evaluar un flujo local de imagen.
 - **Requisitos:** nivel 2: preparación media; Sistema compatible; modelos; CPU o GPU; material autorizado; hardware prerequisites; API de IA: no; Sistema compatible; modelos; CPU o GPU; material autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/facefusion/facefusion` — fuente: https://docs.facefusion.io/installation
@@ -113,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Ultralytics YOLO (`ultralytics`)
 
 - **Repo:** https://github.com/ultralytics/ultralytics · AGPL-3.0 · nivel 2 · 88/100
-- **Qué es:** Ultralytics, paquete con los modelos YOLO para detección, segmentación, clasificación, pose y OBB. Licencia AGPL-3.0, con licencia Enterprise de pago para uso comercial cerrado. Es muy activo (~63k estrellas, v8.4.215).
+- **Qué es:** Ultralytics, paquete con los modelos YOLO para detección, segmentación, clasificación, pose y OBB. Licencia AGPL-3.0, con licencia Enterprise de pago para uso comercial cerrado.
 - **Cuándo elegirlo:** Casos: Contar objetos de muestra; Probar segmentación en un prototipo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; PyTorch; modelo y memoria compatibles; imagen de prueba; hardware prerequisites; API de IA: no; Python; PyTorch; modelo y memoria compatibles; imagen de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install ultralytics` — fuente: https://github.com/ultralytics/ultralytics/blob/main/README.md
@@ -124,7 +124,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### supervision (`supervision`)
 
 - **Repo:** https://github.com/roboflow/supervision · MIT · nivel 2 · 78/100
-- **Qué es:** supervision, herramientas reutilizables de visión por computador de Roboflow. Licencia MIT. Es madura y muy activa (~52k estrellas, 0.31.7).
+- **Qué es:** supervision, herramientas reutilizables de visión por computador de Roboflow. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Visualizar detecciones; Contar cruces en un video de prueba.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; imagen y detecciones de prueba; modelo aparte si lo ejecutas; hardware prerequisites; API de IA: opcional; Python; imagen y detecciones de prueba; modelo aparte si lo ejecutas.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install supervision` — fuente: https://github.com/roboflow/supervision/blob/develop/README.md
@@ -135,7 +135,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mediapipe (`mediapipe`)
 
 - **Repo:** https://github.com/google-ai-edge/mediapipe · Apache-2.0 · nivel 2 · 76/100
-- **Qué es:** MediaPipe, framework de Google AI Edge para ML en dispositivo. Licencia Apache-2.0. Es maduro (~38k estrellas, v1.2.3).
+- **Qué es:** MediaPipe, framework de Google AI Edge para ML en dispositivo. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Crear una interacción con manos; Prototipar visión en dispositivo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Plataforma y SDK elegidos; modelo de tarea; imagen o clip de prueba; hardware prerequisites; API de IA: no; Plataforma y SDK elegidos; modelo de tarea; imagen o clip de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://developers.google.com/edge/mediapipe/solutions/
@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### kornia (`kornia`)
 
 - **Repo:** https://github.com/kornia/kornia · Apache-2.0 · nivel 2 · 74/100
-- **Qué es:** Kornia, biblioteca de visión por computador diferenciable sobre PyTorch. Licencia Apache-2.0. Es madura (~12k estrellas, v0.9.1).
+- **Qué es:** Kornia, biblioteca de visión por computador diferenciable sobre PyTorch. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Preparar datos visuales; Estudiar geometría diferenciable.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; PyTorch; tensor o imagen de prueba; hardware prerequisites; API de IA: no; Python; PyTorch; tensor o imagen de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install kornia` — fuente: https://github.com/kornia/kornia/blob/main/README.md
@@ -157,7 +157,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCV (`opencv`)
 
 - **Repo:** https://github.com/opencv/opencv · Apache-2.0 · nivel 2 · 74/100
-- **Qué es:** OpenCV, la biblioteca open source de visión por computador de referencia, gestionada por OpenCV.org. Licencia Apache-2.0. Es muy madura (~92k estrellas, 5.1.0).
+- **Qué es:** OpenCV, la biblioteca open source de visión por computador de referencia, gestionada por OpenCV.org. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Preparar imágenes antes de OCR; Estudiar procesamiento visual básico.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Paquete OpenCV para el lenguaje elegido; imagen pequeña; hardware prerequisites; API de IA: no; Paquete OpenCV para el lenguaje elegido; imagen pequeña.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/opencv/opencv/blob/5.x/README.md
@@ -168,7 +168,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Label Studio (`label-studio`)
 
 - **Repo:** https://github.com/HumanSignal/label-studio · Apache-2.0 · nivel 1 · 71/100 · recomendado en «Etiquetado de datos para visión»
-- **Qué es:** Label Studio, herramienta open source de etiquetado de datos, de HumanSignal. Licencia Apache-2.0. Es madura (~29k estrellas, 1.23.2) y tiene edición Enterprise de pago.
+- **Qué es:** Label Studio, herramienta open source de etiquetado de datos, de HumanSignal. Licencia Apache-2.0. Tiene una edición Enterprise de pago.
 - **Cuándo elegirlo:** Casos: Preparar un dataset de imágenes; Revisar etiquetas de texto o audio.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o Python compatible; datos de muestra; almacenamiento persistente; hardware prerequisites; API de IA: opcional; Docker o Python compatible; datos de muestra; almacenamiento persistente.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HumanSignal/label-studio/blob/develop/README.md
@@ -185,7 +185,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### CVAT Community (`cvat`)
 
 - **Repo:** https://github.com/cvat-ai/cvat · MIT · nivel 2 · 68/100 · alternativa en «Etiquetado de datos para visión»
-- **Qué es:** Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, una de las herramientas de anotación de datos más usadas en visión por computador desde 2018. Es la base de CVAT Online y CVAT Enterprise (comerciales). Muy activa.
+- **Qué es:** Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, herramienta de anotación de datos para visión por computador. Es la base de CVAT Online y CVAT Enterprise (comerciales).
 - **Cuándo elegirlo:** Casos: etiquetar un dataset de detección o segmentación con varias personas; preanotar vídeos con un modelo y corregir solo los errores.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Python, Dockerfile, docker-compose.yml, package.json, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/cvat-ai/cvat/blob/develop/README.md
@@ -219,7 +219,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### tfjs-models (`tfjs-models`)
 
 - **Repo:** https://github.com/tensorflow/tfjs-models · Apache-2.0 · nivel 3 · 59/100
-- **Qué es:** Colección de modelos preentrenados portados a TensorFlow.js, de Google. Licencia Apache-2.0. Tiene ~15k estrellas y está poco activa (último cambio en junio de 2026).
+- **Qué es:** Colección de modelos preentrenados portados a TensorFlow.js, de Google. Licencia Apache-2.0. Está poco activa: su último commit en la rama principal es de marzo de 2026.
 - **Cuándo elegirlo:** Casos: Probar ML en el navegador; Preparar una demo de landmarks.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Proyecto JavaScript; modelo específico; navegador o runtime compatible; hardware prerequisites; API de IA: no; Proyecto JavaScript; modelo específico; navegador o runtime compatible.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/tensorflow/tfjs-models/blob/master/README.md
@@ -230,7 +230,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mmpose (`mmpose`)
 
 - **Repo:** https://github.com/open-mmlab/mmpose · Apache-2.0 · nivel 3 · 56/100
-- **Qué es:** MMPose, toolbox de estimación de pose de OpenMMLab (incluye RTMPose). Licencia Apache-2.0. Tiene ~8k estrellas, pero no cambia desde agosto de 2025 (v1.3.2).
+- **Qué es:** MMPose, toolbox de estimación de pose de OpenMMLab (incluye RTMPose). Licencia Apache-2.0. No cambia desde agosto de 2025 y su última versión publicada es la v1.3.2, de julio de 2024.
 - **Cuándo elegirlo:** Casos: Comparar modelos de pose; Preparar una demo de análisis de movimiento.
 - **Requisitos:** nivel 3: preparación pesada; Python; PyTorch y dependencias OpenMMLab compatibles; checkpoint; hardware prerequisites; API de IA: no; Python; PyTorch y dependencias OpenMMLab compatibles; checkpoint.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/open-mmlab/mmpose.git` — fuente: https://github.com/open-mmlab/mmpose/blob/main/docs/en/installation.md
@@ -269,7 +269,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### 4D-Humans (`4d-humans`)
 
 - **Repo:** https://github.com/shubham-goel/4D-Humans · MIT · nivel 3 · 47/100
-- **Qué es:** 4DHumans (HMR 2.0), implementación del artículo «Humans in 4D: Reconstructing and Tracking Humans with Transformers» (UC Berkeley). Licencia MIT. Es código de investigación (~1.7k estrellas) sin cambios desde febrero de 2026.
+- **Qué es:** 4DHumans (HMR 2.0), implementación del artículo «Humans in 4D: Reconstructing and Tracking Humans with Transformers» (UC Berkeley). Licencia MIT. Es código de investigación sin cambios desde febrero de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar reconstrucción humana 3D; Explorar seguimiento en un clip corto.
 - **Requisitos:** nivel 3: preparación pesada; Conda; checkpoint; modelo SMPL neutral con acceso y licencia; equipo adecuado; hardware prerequisites; API de IA: no; Conda; checkpoint; modelo SMPL neutral con acceso y licencia; equipo adecuado.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/shubham-goel/4D-Humans/blob/main/README.md
@@ -287,7 +287,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### WHAM (`wham`)
 
 - **Repo:** https://github.com/yohanshin/WHAM · MIT · nivel 3 · 42/100
-- **Qué es:** WHAM, implementación de investigación para reconstruir humanos en 3D anclados al mundo con movimiento preciso a partir de vídeo, de @yohanshin. Licencia MIT. Tiene ~1.2k estrellas y no cambia desde abril de 2024.
+- **Qué es:** WHAM, implementación de investigación para reconstruir humanos en 3D anclados al mundo con movimiento preciso a partir de vídeo, de @yohanshin. Licencia MIT. No cambia desde abril de 2024.
 - **Cuándo elegirlo:** Casos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento.
 - **Requisitos:** nivel 3: preparación pesada; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado; hardware prerequisites; API de IA: no; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest` — fuente: https://github.com/yohanshin/WHAM/blob/main/docs/DOCKER.md

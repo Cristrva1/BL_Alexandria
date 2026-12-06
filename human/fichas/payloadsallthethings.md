@@ -50,8 +50,8 @@ Grupo **Listas de payloads y diccionarios**: PayloadsAllTheThings ocupa la posic
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [SecLists](seclists.md) ⭐ recomendado | 66 | Si buscas esto: colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de referencia para pruebas autorizadas. |
-| 2 | **PayloadsAllTheThings** (esta ficha) | 63 | Si buscas esto: enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida por la comunidad de pentest. |
+| 1 | [SecLists](seclists.md) ⭐ recomendado | 66 | Si necesitas diccionarios de rutas, usuarios o contraseñas para alimentar herramientas como ffuf o dirsearch en pruebas autorizadas. |
+| 2 | **PayloadsAllTheThings** (esta ficha) | 63 | Si quieres entender, por tipo de vulnerabilidad web (XSS, SQLi, SSRF), cómo se prueba y qué la mitiga; es documentación de consulta, no un diccionario. |
 
 ## Acceso, coste y equipo
 

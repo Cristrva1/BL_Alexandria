@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Muy activo; las plantillas las aporta una comunidad grande.
+Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Las plantillas las aporta su comunidad.
 
 ## ¿Qué hace?
 

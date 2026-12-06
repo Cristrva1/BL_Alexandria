@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Es muy reciente (octubre de 2026) y ya tiene ~7.6k estrellas.
+pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Creado en octubre de 2026.
 
 ## ¿Qué hace?
 

@@ -20,7 +20,7 @@ Biblioteca oficial de Google (Apache 2.0) de skills para la API de Gemini, su SD
 
 ## ¿Qué hace?
 
-Cubre el desfase de conocimiento de los modelos sobre la API de Gemini y sus buenas prácticas, por ejemplo la circulación de firmas de pensamiento o los cambios del SDK. Su skill principal, `gemini-api-dev`, sirve para construir apps con la API; según Google, eleva la generación de código correcto al 87 % con Gemini 3 Flash y al 96 % con Gemini 3.1 Pro [DATO NO VERIFICADO: evaluación propia]. La skill de Vertex AI se trasladó a google/skills.
+Cubre el desfase de conocimiento de los modelos sobre la API de Gemini y sus buenas prácticas, por ejemplo la circulación de firmas de pensamiento o los cambios del SDK. Su skill principal, `gemini-api-dev`, sirve para construir apps con la API; según una evaluación de Google citada en el README, eleva la generación de código correcto al 87 % con Gemini 3 Flash y al 96 % con Gemini 3.1 Pro. La skill de Vertex AI se trasladó a google/skills.
 
 ## ¿Cómo lo hace?
 

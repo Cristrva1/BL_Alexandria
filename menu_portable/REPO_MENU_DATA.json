@@ -82,7 +82,7 @@
     {
       "num": 14,
       "title": "Investigar finanzas y mercados",
-      "count": 25
+      "count": 24
     },
     {
       "num": 15,
@@ -92,7 +92,7 @@
     {
       "num": 16,
       "title": "Analizar software y comprobar su seguridad",
-      "count": 146
+      "count": 144
     },
     {
       "num": 17,
@@ -132,7 +132,7 @@
     {
       "num": 24,
       "title": "Modelos abiertos y entrenamiento",
-      "count": 25
+      "count": 24
     },
     {
       "num": 25,
@@ -2038,7 +2038,6 @@
             "semgrep",
             "sqlmap",
             "syzkaller",
-            "thc-hydra",
             "threat-dragon",
             "webgoat",
             "wireshark",
@@ -2046,7 +2045,7 @@
             "wrongsecrets",
             "zaproxy"
           ],
-          "count": 46
+          "count": 45
         },
         {
           "id": "seguridad-ofensiva",
@@ -2246,7 +2245,6 @@
           "repo_ids": [
             "aisvs",
             "asvs",
-            "awesome-ai-reverse-engineering",
             "awesome-reverse-engineering",
             "cheatsheetseries",
             "cybersecurity-skills",
@@ -2262,7 +2260,7 @@
             "seclists",
             "wstg"
           ],
-          "count": 17
+          "count": 16
         },
         {
           "id": "seguridad-ir",
@@ -2383,7 +2381,6 @@
         "atomic-red-team",
         "authentik",
         "autopsy",
-        "awesome-ai-reverse-engineering",
         "awesome-reverse-engineering",
         "bandit",
         "bettercap",
@@ -2510,7 +2507,6 @@
         "suricata",
         "syft",
         "syzkaller",
-        "thc-hydra",
         "threat-dragon",
         "trivy",
         "vault",
@@ -2528,7 +2524,7 @@
         "zaproxy",
         "zeek"
       ],
-      "count": 157
+      "count": 155
     },
     {
       "id": "audiovisual",
@@ -3258,14 +3254,13 @@
             "ccxt"
           ],
           "repo_ids": [
-            "binance-trader",
             "ccxt",
             "freqtrade",
             "hummingbot",
             "open-sol-bot",
             "py-sdk"
           ],
-          "count": 6
+          "count": 5
         },
         {
           "id": "trading-aprender",
@@ -3294,7 +3289,6 @@
       "repo_ids": [
         "autohedge",
         "backtesting-py",
-        "binance-trader",
         "ccxt",
         "daily-stock-analysis",
         "dexter",
@@ -3320,7 +3314,7 @@
         "vibe-trading",
         "yfinance"
       ],
-      "count": 27
+      "count": 26
     },
     {
       "id": "automatizacion",
@@ -4702,13 +4696,12 @@
             "pytorch-lightning",
             "scikit-learn",
             "tensorflow",
-            "torchtune",
             "transformers",
             "trl",
             "unsloth",
             "verl"
           ],
-          "count": 18
+          "count": 17
         },
         {
           "id": "local-servidores",
@@ -4850,7 +4843,6 @@
         "tensorrt-llm",
         "textgen",
         "timesfm",
-        "torchtune",
         "transformers",
         "transformers.js",
         "trl",
@@ -4859,7 +4851,7 @@
         "vllm",
         "xinference"
       ],
-      "count": 72
+      "count": 71
     },
     {
       "id": "documentos",
@@ -16625,8 +16617,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
-      "desc": "Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
+      "one": "Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
+      "desc": "Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
       "stack": "Navegador;  identificar el cliente donde usarás el recurso elegido",
       "repo": "https://github.com/VoltAgent/awesome-agent-skills",
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
@@ -19174,8 +19166,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.",
-      "desc": "Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.",
+      "one": "Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.",
+      "desc": "Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.",
       "stack": "Agente compatible;  proyecto donde comparar un cambio pequeño",
       "repo": "https://github.com/DietrichGebert/ponytail",
       "install": "/plugin marketplace add DietrichGebert/ponytail\n\n/plugin install ponytail@ponytail",
@@ -26751,8 +26743,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.",
-      "desc": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.",
+      "one": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.",
+      "desc": "Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.",
       "stack": "Go, go.mod",
       "repo": "https://github.com/miniflux/v2",
       "install": "Seguir la instalación original: https://github.com/miniflux/v2/blob/main/README.md",
@@ -29188,8 +29180,7 @@
       "combines_with": [
         "ghidra",
         "claude-code",
-        "angr",
-        "awesome-ai-reverse-engineering"
+        "angr"
       ],
       "alt": []
     },
@@ -30753,8 +30744,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
-      "desc": "Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+      "one": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
+      "desc": "Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.",
       "stack": "Navegador; necesidad concreta de datos",
       "repo": "https://github.com/public-apis/public-apis",
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
@@ -31610,8 +31601,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.",
-      "desc": "Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.",
+      "one": "Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.",
+      "desc": "Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.",
       "stack": "Python; entorno virtual; dos documentos de prueba",
       "repo": "https://github.com/chroma-core/chroma",
       "install": "pip install chromadb # python client",
@@ -34513,8 +34504,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.",
-      "desc": "Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.",
+      "one": "Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.",
+      "desc": "Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.",
       "stack": "Node.js para ruta local; modelo elegido; cuenta para Cloud",
       "repo": "https://github.com/supermemoryai/supermemory",
       "install": "npx supermemory local",
@@ -34753,8 +34744,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
-      "desc": "Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
+      "one": "Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
+      "desc": "Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.",
       "stack": "Python, pyproject.toml, setup.py",
       "repo": "https://github.com/neuml/txtai",
       "install": "pip install txtai",
@@ -37600,8 +37591,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.",
-      "desc": "Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.",
+      "one": "Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.",
+      "desc": "Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.",
       "stack": "Rust, Cargo.toml, Dockerfile, pyproject.toml",
       "repo": "https://github.com/astral-sh/ruff",
       "install": "pip install ruff",
@@ -38323,8 +38314,8 @@
         ],
         "installation_tested": false
       },
-      "one": "App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.",
-      "desc": "App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.",
+      "one": "App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.",
+      "desc": "App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.",
       "stack": "App de escritorio o Docker; LLM y embeddings; documento de prueba",
       "repo": "https://github.com/Mintplex-Labs/anything-llm",
       "install": "Seguir la instalación original: https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md",
@@ -39681,8 +39672,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.",
-      "desc": "Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.",
+      "one": "Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.",
+      "desc": "Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.",
       "stack": "Ruta de despliegue elegida; base de datos; proveedor u Ollama",
       "repo": "https://github.com/LibreChat-AI/LibreChat",
       "install": "Seguir la instalación original: https://www.librechat.ai/docs",
@@ -41305,8 +41296,8 @@
         ],
         "installation_tested": false
       },
-      "one": "La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.",
-      "desc": "La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.",
+      "one": "Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.",
+      "desc": "Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.",
       "stack": "Instalador oficial para tu sistema; RAM y disco adecuados al modelo",
       "repo": "https://github.com/ollama/ollama",
       "install": "pip install ollama",
@@ -43037,8 +43028,8 @@
         ],
         "installation_tested": false
       },
-      "one": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
-      "desc": "La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas.",
+      "one": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
+      "desc": "Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar.",
       "stack": "Proyecto con Tailwind compatible; Node y gestor de paquetes",
       "repo": "https://github.com/saadeghi/daisyui",
       "install": "npm i -D daisyui@latest",
@@ -44279,7 +44270,7 @@
       "complejidad": 2,
       "puntuacion": 56,
       "grupo": "g-editores-visuales-de-diseno-con-ia",
-      "mcp": false,
+      "mcp": true,
       "prov": [
         "anthropic"
       ],
@@ -44290,55 +44281,58 @@
         "typescript"
       ],
       "routes": [
-        "api"
+        "no_api",
+        "claude",
+        "codex"
       ],
       "access": {
         "mode": "software",
-        "api": "depends",
+        "api": "not_required",
         "local_model": "not_documented",
-        "claude_code": "not_documented",
-        "codex": "not_documented",
-        "cost": "choice",
+        "claude_code": "project_integration",
+        "codex": "project_integration",
+        "cost": "host_plan",
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "El editor y las funciones AI tienen requisitos distintos; los proveedores y servicios alojados pueden cobrar",
-        "subscription_note": "Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado",
-        "local_note": "Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado",
-        "cost_note": "El editor y las funciones AI tienen requisitos distintos; los proveedores y servicios alojados pueden cobrar",
-        "hardware_note": "Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI",
-        "checked_at": "2026-11-15",
+        "api_note": "No pide clave de API propia: el agente conectado usa tu cuenta de Claude Code o de ChatGPT/Codex",
+        "subscription_note": "Conecta tu cuenta de Claude Code o de ChatGPT/Codex; el consumo cuenta en ese plan",
+        "local_note": "La app y tu código se ejecutan en tu equipo; el modelo es el de tu agente conectado",
+        "cost_note": "La app es gratuita y de código abierto; el coste depende del plan del agente que conectes",
+        "hardware_note": "macOS (Apple silicon o Intel) o Windows x64; sin instalador para Linux",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
-          "https://github.com/onlook-dev/onlook/blob/main/README.md"
+          "https://github.com/onlook-dev/onlook/blob/main/README.md",
+          "https://github.com/onlook-dev/onlook/blob/main/SOURCE_BUILD.md"
         ],
-        "source_blob_sha": "b35352f5884a1e7360fa3326cbe743d571efc25d",
+        "source_blob_sha": "c7f3b61a0d149859fec00c13f865af0dfd7303bd",
         "antigravity": "not_documented"
       },
       "getting_started": {
         "kind": "source",
-        "audience": "setup",
-        "entry_url": "",
+        "audience": "ready_app",
+        "entry_url": "https://www.onlook.com/install",
         "prerequisites": [
-          "Proyecto React/Tailwind compatible",
-          "dependencias de desarrollo",
-          "modelo para AI"
+          "macOS o Windows x64",
+          "un repositorio Git de prueba",
+          "cuenta de Claude Code o de ChatGPT/Codex"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente, úsalo dentro de ese agente.",
-          "Configura la cuenta, el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "Descarga el instalador oficial para tu sistema desde la página enlazada.",
+          "Abre la app y conecta tu cuenta de Claude Code o Codex en la configuración inicial.",
+          "Crea un proyecto a partir de una copia de prueba de tu repositorio y pide un cambio visual pequeño.",
+          "Revisa el diff en Git antes de integrar el cambio."
         ],
-        "command": "docker-compose up -d",
-        "command_language": "bash",
-        "command_status": "documented",
-        "source": "https://github.com/onlook-dev/onlook/blob/main/docs/content/docs/self-hosting/docker-compose.mdx",
-        "note": "Comando copiado literalmente de la documentación del repositorio (sección «5. Deploy with Docker Compose»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.",
-        "checked_at": "2026-11-16"
+        "command": "",
+        "command_language": "",
+        "command_status": "readme",
+        "source": "https://github.com/onlook-dev/onlook/blob/main/README.md",
+        "note": "Instrucciones de la versión 2: ver README oficial (revisado el 2026-12-05, no ejecutadas por Alexandría). La compilación desde código para Mac está en SOURCE_BUILD.md.",
+        "checked_at": "2026-12-05"
       },
       "first_try": {
-        "action": "Abre una app de prueba, cambia un espaciado visualmente y revisa el diff de código",
-        "success": "El cambio visible corresponde a un cambio identificable en los archivos",
+        "action": "Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño",
+        "success": "El cambio aparece en el lienzo y puedes revisar el diff en Git",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -44353,16 +44347,16 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "source": "https://github.com/onlook-dev/onlook/blob/main/README.md",
-        "source_blob_sha": "b35352f5884a1e7360fa3326cbe743d571efc25d",
+        "source_blob_sha": "c7f3b61a0d149859fec00c13f865af0dfd7303bd",
         "previous_source_blob_sha": "b35352f5884a1e7360fa3326cbe743d571efc25d",
         "previous_category": [
           9,
           "diseno"
         ],
         "category_verdict": "confirmed",
-        "note": "Un elemento pendiente de MCP en la hoja de ruta no acredita soporte ya implementado",
+        "note": "Ficha reescrita el 2026-12-05: la versión 2 es una app de escritorio que usa tu agente de código; desapareció la guía de autoalojamiento con Docker Compose",
         "checks": [
           "identity",
           "category",
@@ -44376,18 +44370,19 @@
         ],
         "installation_tested": false
       },
-      "one": "Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.",
-      "desc": "Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma.",
-      "stack": "Proyecto React/Tailwind compatible; dependencias de desarrollo; modelo para AI",
+      "one": "Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.",
+      "desc": "Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios.",
+      "stack": "Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex",
       "repo": "https://github.com/onlook-dev/onlook",
-      "install": "docker-compose up -d",
-      "install_conf": "ok",
-      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "install": "Seguir la instalación original: https://github.com/onlook-dev/onlook/blob/main/README.md",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código",
       "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
       "combines_with": [
+        "claude-code",
+        "codex",
         "tailwindcss",
-        "supabase",
         "ui"
       ],
       "alt": [
@@ -57791,129 +57786,6 @@
       ]
     },
     {
-      "id": "binance-trader",
-      "name": "binance-trader",
-      "cat": 14,
-      "role": "app",
-      "exec": "cloud",
-      "setup": "medium",
-      "complejidad": 2,
-      "puntuacion": 33,
-      "grupo": null,
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "finanzas",
-        "arbitrage",
-        "binance",
-        "bitcoin",
-        "btc",
-        "cryptocurrency",
-        "trade",
-        "python"
-      ],
-      "routes": [
-        "no_api"
-      ],
-      "access": {
-        "mode": "software",
-        "api": "not_required",
-        "local_model": "not_applicable",
-        "claude_code": "not_documented",
-        "codex": "not_documented",
-        "cost": "choice",
-        "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "No usa LLM; operaciones, datos, red y exchange tienen costes propios",
-        "subscription_note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "local_note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "cost_note": "No usa LLM; operaciones, datos, red y exchange tienen costes propios",
-        "hardware_note": "Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado",
-        "checked_at": "2026-11-15",
-        "review": "documented",
-        "sources": [
-          "https://github.com/yasinkuyu/binance-trader/blob/master/README.md"
-        ],
-        "source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "antigravity": "not_documented"
-      },
-      "getting_started": {
-        "kind": "source",
-        "audience": "setup",
-        "entry_url": "",
-        "prerequisites": [
-          "Python y dependencias históricas",
-          "API Binance solo para funciones privadas",
-          "entorno aislado"
-        ],
-        "steps": [
-          "Abre la guía original enlazada y elige tu sistema y la ruta de aplicación, plugin o código fuente que corresponda.",
-          "Prepara los requisitos de la lista y sigue esa ruta paso a paso en un entorno de prueba. Esta ficha no propone un comando cuando no se seleccionó uno verificable."
-        ],
-        "command": "",
-        "command_language": "",
-        "command_status": "readme",
-        "source": "https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-        "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-        "checked_at": "2026-11-16"
-      },
-      "first_try": {
-        "action": "Examina la configuración y localiza las llamadas de lectura y de creación de órdenes sin activar el bot",
-        "success": "Puedes identificar qué credenciales y acciones afectarán una cuenta",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "Estudiar una estrategia de ejemplo",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "Analizar cómo se conecta un bot a un exchange",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-        "source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "previous_source_blob_sha": "511c6adc691ab6516728e18d2047ac5089fee4d8",
-        "previous_category": [
-          14,
-          "bots"
-        ],
-        "category_verdict": "confirmed",
-        "note": "Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-      "desc": "Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.",
-      "stack": "Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado",
-      "repo": "https://github.com/yasinkuyu/binance-trader",
-      "install": "Seguir la instalación original: https://github.com/yasinkuyu/binance-trader/blob/master/README.md",
-      "install_conf": "clone",
-      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar una estrategia de ejemplo; Analizar cómo se conecta un bot a un exchange",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-      "combines_with": [
-        "ccxt",
-        "vectorbt",
-        "coolify"
-      ],
-      "alt": []
-    },
-    {
       "id": "ccxt",
       "name": "ccxt",
       "cat": 14,
@@ -65415,7 +65287,7 @@
           "https://github.com/itsfatduck/optimizerDuck/blob/master/README.md"
         ],
         "mode": "software",
-        "source_blob_sha": "a5212c5805e294377419b782cee947cade945679",
+        "source_blob_sha": "513b7af6f3648459bb3206f90fa525f66abcb0a3",
         "antigravity": "not_documented"
       },
       "getting_started": {
@@ -65434,7 +65306,7 @@
         "command": "",
         "command_language": "",
         "command_status": "readme",
-        "source": "https://optimizerduck.vercel.app/docs/guides/getting-started",
+        "source": "https://optimizerduck.app/docs/guides/getting-started",
         "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
         "checked_at": "2026-11-16"
       },
@@ -65455,16 +65327,16 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "source": "https://github.com/itsfatduck/optimizerDuck/blob/master/README.md",
-        "source_blob_sha": "a5212c5805e294377419b782cee947cade945679",
+        "source_blob_sha": "513b7af6f3648459bb3206f90fa525f66abcb0a3",
         "previous_source_blob_sha": "a5212c5805e294377419b782cee947cade945679",
         "previous_category": [
           15,
           "personal"
         ],
         "category_verdict": "confirmed",
-        "note": "Modifica registro y configuración del sistema; no es una herramienta de diagnóstico que se limite a observar",
+        "note": "Modifica registro y configuración del sistema; no es una herramienta de diagnóstico que se limite a observar. Revisado de nuevo el 2026-12-05: el README declara optimizerduck.app como único sitio oficial y la guía pasó a ese dominio.",
         "checks": [
           "identity",
           "category",
@@ -65482,7 +65354,7 @@
       "desc": "Aplicación para revisar y ajustar opciones de rendimiento, privacidad y configuración de un equipo con Windows.",
       "stack": "Windows compatible; administrador para cambios; respaldo y conocimiento del ajuste elegido",
       "repo": "https://github.com/itsfatduck/optimizerDuck",
-      "install": "Seguir la instalación original: https://optimizerduck.vercel.app/docs/guides/getting-started",
+      "install": "Seguir la instalación original: https://optimizerduck.app/docs/guides/getting-started",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar opciones de privacidad de Windows; Revisar un ajuste concreto de rendimiento",
@@ -67840,123 +67712,6 @@
         "hayabusa",
         "wazuh",
         "sleuthkit"
-      ],
-      "alt": []
-    },
-    {
-      "id": "awesome-ai-reverse-engineering",
-      "name": "awesome-ai-reverse-engineering",
-      "cat": 16,
-      "role": "directory",
-      "exec": "local",
-      "setup": "easy",
-      "complejidad": 1,
-      "puntuacion": 44,
-      "grupo": null,
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "referencias",
-        "reference"
-      ],
-      "routes": [
-        "no_api",
-        "reference"
-      ],
-      "access": {
-        "api": "not_required",
-        "local_model": "not_applicable",
-        "claude_code": "depends",
-        "codex": "depends",
-        "cost": "no_model_fee",
-        "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-        "api_note": "Leer no requiere API; cada herramienta y modelo puede tener costes propios",
-        "subscription_note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "local_note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "cost_note": "Leer no requiere API; cada herramienta y modelo puede tener costes propios",
-        "hardware_note": "Navegador; formato y cliente objetivo",
-        "checked_at": "2026-11-15",
-        "review": "documented",
-        "sources": [
-          "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md"
-        ],
-        "mode": "reference",
-        "source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "antigravity": "depends"
-      },
-      "getting_started": {
-        "kind": "reference",
-        "audience": "reading",
-        "entry_url": "",
-        "prerequisites": [
-          "Navegador",
-          "formato y cliente objetivo"
-        ],
-        "steps": [
-          "Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio.",
-          "Comprueba: Puedes distinguir la evaluación del recopilador de la evidencia del autor."
-        ],
-        "command": "",
-        "command_language": "",
-        "command_status": "reference",
-        "source": "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md",
-        "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-        "checked_at": "2026-11-16"
-      },
-      "first_try": {
-        "action": "Elige una herramienta y contrasta su README, licencia y configuración antes de aceptar la etiqueta del directorio",
-        "success": "Puedes distinguir la evaluación del recopilador de la evidencia del autor",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "Encontrar una integración MCP para análisis",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "Comparar herramientas con backends locales",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/zhuyansen/awesome-ai-reverse-engineering/blob/main/README.md",
-        "source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "previous_source_blob_sha": "8b616a71cb92e8fdf1c52f31f8ec15fe67f9215f",
-        "previous_category": [
-          16,
-          "referencias"
-        ],
-        "category_verdict": "confirmed",
-        "note": "Las etiquetas SAFE son valoraciones de un tercero y no una auditoría ni garantía de seguridad de Alexandría",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-      "desc": "Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA.",
-      "stack": "Navegador; formato y cliente objetivo",
-      "repo": "https://github.com/zhuyansen/awesome-ai-reverse-engineering",
-      "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
-      "install_conf": "clone",
-      "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una integración MCP para análisis; Comparar herramientas con backends locales",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-      "combines_with": [
-        "ghidramcp",
-        "rea",
-        "jadx"
       ],
       "alt": []
     },
@@ -70987,7 +70742,7 @@
         "command_language": "bash"
       },
       "first_try": {
-        "action": "Despliega el stack de prueba con el docker-compose.yml de la documentación oficial y sube un SBOM CycloneDX de un proyecto propio.",
+        "action": "Sigue el tutorial Quickstart de la documentación de la versión 5 para levantar una instancia local con Docker Compose y sube un SBOM CycloneDX de un proyecto propio.",
         "success": "Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web.",
         "execution": "proposed_not_executed"
       },
@@ -71254,8 +71009,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
-      "desc": "Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+      "one": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
+      "desc": "Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.",
       "stack": "Python, Dockerfile, pyproject.toml, requirements.txt, setup.py",
       "repo": "https://github.com/maurosoria/dirsearch",
       "install": "pip3 install git+https://github.com/maurosoria/dirsearch.git",
@@ -73247,8 +73002,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.",
-      "desc": "Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.",
+      "one": "Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.",
+      "desc": "Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.",
       "stack": "C",
       "repo": "https://github.com/hashcat/hashcat",
       "install": "Seguir la instalación original: https://github.com/hashcat/hashcat/blob/master/README.md",
@@ -74079,7 +73834,6 @@
         "apktool",
         "ghidra",
         "rea",
-        "awesome-ai-reverse-engineering",
         "mastg"
       ],
       "alt": []
@@ -77075,7 +76829,7 @@
         "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo."
       },
       "first_try": {
-        "action": "Instala el paquete desde https://osquery.io/downloads y abre `osqueryi` con una query de prueba.",
+        "action": "Instala el paquete desde https://github.com/osquery/osquery/releases/latest y abre `osqueryi` con una query de prueba.",
         "success": "Ves filas SQL del host.",
         "execution": "proposed_not_executed"
       },
@@ -79342,8 +79096,8 @@
         "ghidra",
         "jadx",
         "codex",
-        "awesome-ai-reverse-engineering",
-        "awesome-reverse-engineering"
+        "awesome-reverse-engineering",
+        "bla"
       ],
       "alt": []
     },
@@ -79791,8 +79545,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios.",
-      "desc": "Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios.",
+      "one": "Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios.",
+      "desc": "Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios.",
       "stack": "Rust, Cargo.toml, Makefile",
       "repo": "https://github.com/bee-san/RustScan",
       "install": "brew install rustscan",
@@ -82060,119 +81814,6 @@
       "alt": []
     },
     {
-      "id": "thc-hydra",
-      "name": "THC Hydra",
-      "cat": 16,
-      "role": "app",
-      "exec": "local",
-      "setup": "easy",
-      "complejidad": 1,
-      "puntuacion": 53,
-      "grupo": null,
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "security"
-      ],
-      "routes": [
-        "no_api"
-      ],
-      "access": {
-        "api": "not_required",
-        "local_model": "not_applicable",
-        "claude_code": "not_documented",
-        "codex": "not_documented",
-        "antigravity": "not_documented",
-        "cost": "no_model_fee",
-        "hardware": "ordinary",
-        "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
-        "api_note": "La función básica es software o material que no necesita llamar a un modelo de IA.",
-        "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-        "local_note": "La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.",
-        "cost_note": "No exige consumo de un modelo en esa ruta. Revisar licencia, alojamiento, cuentas y servicios externos.",
-        "hardware_note": "Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.",
-        "checked_at": "2026-11-16",
-        "review": "documented",
-        "sources": [
-          "https://github.com/vanhauser-thc/thc-hydra/blob/master/README"
-        ],
-        "mode": "software",
-        "source_blob_sha": "1fc930f198ce42712a9d47f84829ff8db525770b"
-      },
-      "getting_started": {
-        "kind": "source",
-        "audience": "setup",
-        "prerequisites": [
-          "Un entorno de instalación o servidor y las dependencias indicadas por el README.",
-          "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
-        ],
-        "steps": [
-          "Elige la instalación documentada: aplicación, paquete, contenedor o despliegue desde código.",
-          "Prepara sus dependencias y configura el acceso y los servicios descritos en la ficha.",
-          "Arranca un ejemplo pequeño y verifica el resultado antes de importar datos, conectar servicios reales o programar tareas."
-        ],
-        "command": "docker pull vanhauser/hydra",
-        "command_status": "documented",
-        "entry_url": "",
-        "source": "https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-        "checked_at": "2026-11-16",
-        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
-      },
-      "first_try": {
-        "action": "`docker pull vanhauser/hydra` o compila y lanza un ataque de diccionario contra un servicio de lab.",
-        "success": "Éxitos/fracasos según el diccionario.",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "probar passwords de un lab SSH",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "validar lockout de un portal de prueba",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-16",
-        "source": "https://github.com/vanhauser-thc/thc-hydra/blob/master/README",
-        "source_blob_sha": "1fc930f198ce42712a9d47f84829ff8db525770b",
-        "previous_category": [
-          16,
-          "pruebas"
-        ],
-        "category_verdict": "confirmed",
-        "note": "La función básica es software o material que no necesita llamar a un modelo de IA.",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.",
-      "desc": "Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita.",
-      "stack": "C, Dockerfile, Makefile",
-      "repo": "https://github.com/vanhauser-thc/thc-hydra",
-      "install": "docker pull vanhauser/hydra",
-      "install_conf": "ok",
-      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: probar passwords de un lab SSH; validar lockout de un portal de prueba",
-      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
-      "combines_with": [
-        "seclists",
-        "nmap"
-      ],
-      "alt": []
-    },
-    {
       "id": "threat-dragon",
       "name": "OWASP Threat Dragon",
       "cat": 16,
@@ -83691,8 +83332,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.",
-      "desc": "Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy interceptor, araña y escaneo activo.",
+      "one": "Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo.",
+      "desc": "Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, araña y escaneo activo.",
       "stack": "Java",
       "repo": "https://github.com/zaproxy/zaproxy",
       "install": "Seguir la instalación original: https://github.com/zaproxy/zaproxy/blob/main/README.md",
@@ -86693,8 +86334,8 @@
         ],
         "installation_tested": false
       },
-      "one": "ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
-      "desc": "ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
+      "one": "ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
+      "desc": "ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura.",
       "stack": "Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba",
       "repo": "https://github.com/frappe/erpnext",
       "install": "git clone https://github.com/frappe/frappe_docker\ncd frappe_docker\n\ndocker compose -f pwd.yml up -d",
@@ -88441,8 +88082,8 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "La lista es libre; ejecutar cada implementación tiene costes y requisitos propios",
-        "subscription_note": "Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
-        "local_note": "Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
+        "subscription_note": "En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
+        "local_note": "En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
         "cost_note": "La lista es libre; ejecutar cada implementación tiene costes y requisitos propios",
         "hardware_note": "Navegador; dependencias y proveedor de un agente elegido",
         "checked_at": "2026-11-15",
@@ -88500,7 +88141,7 @@
           "guias"
         ],
         "category_verdict": "confirmed",
-        "note": "Actualmente incluye agentes autocontenidos además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
+        "note": "En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
         "checks": [
           "identity",
           "category",
@@ -92963,7 +92604,7 @@
         ],
         "installation_tested": false
       },
-      "one": "CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.",
+      "one": "CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a Antigravity CLI.",
       "desc": "Agente de terminal de Google. Su aviso actual diferencia el acceso empresarial de Gemini Code Assist, Antigravity CLI para usuarios individuales y Gemini API CLI para llamadas sin estado. Revisa esa distinción antes de instalar o asumir una cuota gratuita.",
       "stack": "Node; acceso empresarial Code Assist o credenciales admitidas; proyecto de prueba",
       "repo": "https://github.com/google-gemini/gemini-cli",
@@ -93219,8 +92860,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.",
-      "desc": "Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.",
+      "one": "Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.",
+      "desc": "Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.",
       "stack": "TypeScript, package.json",
       "repo": "https://github.com/Kilo-Org/kilocode",
       "install": "npm install -g @kilocode/cli",
@@ -93645,8 +93286,8 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "El despliegue tal como está requiere Managed Deep Agents y servicios asociados; adaptar a otro runtime requiere trabajo adicional",
-        "subscription_note": "El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
-        "local_note": "El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
+        "subscription_note": "El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
+        "local_note": "El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
         "cost_note": "El despliegue tal como está requiere Managed Deep Agents y servicios asociados; adaptar a otro runtime requiere trabajo adicional",
         "hardware_note": "Managed Deep Agents para despliegue actual; repositorio y permisos de prueba; servicios integrados",
         "checked_at": "2026-11-15",
@@ -93705,7 +93346,7 @@
           "ingenieria"
         ],
         "category_verdict": "confirmed",
-        "note": "El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
+        "note": "El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios",
         "checks": [
           "identity",
           "category",
@@ -94896,8 +94537,8 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "Usa el plan del agente y cómputo para entrenar el modelo local; el código actual necesita GPU NVIDIA",
-        "subscription_note": "Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
-        "local_note": "Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
+        "subscription_note": "Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
+        "local_note": "Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
         "cost_note": "Usa el plan del agente y cómputo para entrenar el modelo local; el código actual necesita GPU NVIDIA",
         "hardware_note": "GPU NVIDIA; Python 3.10+; uv; agente y presupuesto de cómputo",
         "checked_at": "2026-11-15",
@@ -94957,7 +94598,7 @@
           "research"
         ],
         "category_verdict": "confirmed",
-        "note": "Probado por el autor en H100 y no diseñado actualmente para CPU o MPS; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
+        "note": "Probado por el autor en H100 y sin soporte para CPU o MPS según su README; no se traslada su sugerencia de desactivar permisos como requisito para principiantes",
         "checks": [
           "identity",
           "category",
@@ -96415,8 +96056,8 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "Usa modelos y agentes propios; servidor, proveedores y servicios conectados tienen costes independientes",
-        "subscription_note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas",
-        "local_note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas",
+        "subscription_note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)",
+        "local_note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)",
         "cost_note": "Usa modelos y agentes propios; servidor, proveedores y servicios conectados tienen costes independientes",
         "hardware_note": "Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba",
         "checked_at": "2026-11-15",
@@ -96476,7 +96117,7 @@
           "asistentes"
         ],
         "category_verdict": "confirmed",
-        "note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas",
+        "note": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)",
         "checks": [
           "identity",
           "category",
@@ -97834,8 +97475,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
-      "desc": "Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
+      "one": "Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
+      "desc": "Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.",
       "stack": "Cuenta Composio; CLI o SDK; cuenta externa de prueba",
       "repo": "https://github.com/ComposioHQ/composio",
       "install": "npm install @composio/core @composio/openai-agents @openai/agents",
@@ -98324,8 +97965,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.",
-      "desc": "Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.",
+      "one": "Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.",
+      "desc": "Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.",
       "stack": "Node o Python; cuenta E2B y clave; presupuesto de sandbox",
       "repo": "https://github.com/e2b-dev/E2B",
       "install": "npm i e2b",
@@ -99907,8 +99548,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
-      "desc": "Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
+      "one": "Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
+      "desc": "Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.",
       "stack": "Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional",
       "repo": "https://github.com/agent-infra/sandbox",
       "install": "# Recommended: Enable API Key authentication (protects all services: API, JupyterLab, VNC)\n# - Supports three methods: X-AIO-API-Key header, Authorization: Bearer header, ?api_key= query parameter\n# - Without SANDBOX_API_KEY, services remain open (backward compatible)\ndocker run --security-opt seccomp=unconfined --rm -it \\\n  -e SANDBOX_API_KEY=your-secret-key \\\n  -p 127.0.0.1:8080:8080 ghcr.io/agent-infra/sandbox:latest",
@@ -100622,8 +100263,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.",
-      "desc": "Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.",
+      "one": "Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.",
+      "desc": "Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.",
       "stack": "JavaScript, compose.yaml, package.json",
       "repo": "https://github.com/louislam/uptime-kuma",
       "install": "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
@@ -100739,8 +100380,8 @@
         ],
         "installation_tested": false
       },
-      "one": "La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
-      "desc": "La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
+      "one": "Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
+      "desc": "Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.",
       "stack": "TypeScript, Dockerfile, docker-compose.yml, package.json",
       "repo": "https://github.com/wg-easy/wg-easy",
       "install": "sudo docker compose up / down",
@@ -101947,8 +101588,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.",
-      "desc": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.",
+      "one": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de",
+      "desc": "Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.",
       "stack": "TypeScript, Dockerfile, package.json",
       "repo": "https://github.com/Helicone/helicone",
       "install": "git clone https://github.com/Helicone/helicone.git",
@@ -102451,7 +102092,6 @@
         "vllm",
         "sglang",
         "transformers",
-        "torchtune",
         "gemma"
       ],
       "alt": []
@@ -104672,7 +104312,6 @@
         "vllm"
       ],
       "alt": [
-        "torchtune",
         "llama-factory",
         "unsloth"
       ]
@@ -105888,8 +105527,7 @@
       ],
       "alt": [
         "unsloth",
-        "axolotl",
-        "torchtune"
+        "axolotl"
       ]
     },
     {
@@ -106874,127 +106512,6 @@
       "alt": []
     },
     {
-      "id": "torchtune",
-      "name": "torchtune",
-      "cat": 24,
-      "role": "library",
-      "exec": "local",
-      "setup": "heavy",
-      "complejidad": 3,
-      "puntuacion": 52,
-      "grupo": "g-fine-tuning-de-llm",
-      "mcp": false,
-      "prov": [],
-      "tags": [
-        "training",
-        "python",
-        "pytorch",
-        "llm"
-      ],
-      "routes": [
-        "no_api",
-        "local_model"
-      ],
-      "access": {
-        "api": "not_required",
-        "local_model": "supported",
-        "claude_code": "not_documented",
-        "codex": "not_documented",
-        "antigravity": "not_documented",
-        "cost": "no_model_fee",
-        "hardware": "model_dependent",
-        "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
-        "api_note": "La inferencia o el entrenamiento local documentado no necesita una API de IA alojada; sí necesita preparar sus modelos y dependencias.",
-        "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-        "local_note": "El proyecto documenta ejecución local de modelos. Descarga pesos compatibles y revisa sus condiciones de uso.",
-        "cost_note": "La ruta local no tiene factura por llamada a un modelo remoto. Sí consume hardware, energía y almacenamiento, y puede requerir licencias o acceso a pesos.",
-        "hardware_note": "RAM, disco, VRAM y aceleración dependen del modelo y del backend; no se promete rendimiento sin una prueba.",
-        "checked_at": "2026-11-16",
-        "review": "documented",
-        "sources": [
-          "https://github.com/meta-pytorch/torchtune/blob/main/README.md"
-        ],
-        "mode": "software",
-        "source_blob_sha": "ad44a8d6006a405940af040ded29ce3c2f21922f"
-      },
-      "getting_started": {
-        "kind": "source",
-        "audience": "developer",
-        "prerequisites": [
-          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
-        ],
-        "steps": [
-          "Prepara un proyecto o una copia de ejemplo siguiendo los requisitos originales.",
-          "Instala las dependencias documentadas y configura los datos, modelos o servicios necesarios para ese ejemplo.",
-          "Ejecuta la prueba mínima y revisa la salida antes de integrar la pieza en tu aplicación."
-        ],
-        "command": "pip install torchtune",
-        "command_status": "documented",
-        "entry_url": "",
-        "source": "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-        "checked_at": "2026-11-16",
-        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
-      },
-      "first_try": {
-        "action": "Instala con `pip install torchtune` (junto a torch, torchvision y torchao) y lista las recetas con `tune ls`.",
-        "success": "La CLI muestra las recetas y configuraciones disponibles.",
-        "execution": "proposed_not_executed"
-      },
-      "practical_examples": [
-        {
-          "scenario": "estudiar recetas limpias de ajuste fino en PyTorch puro",
-          "status": "illustrative"
-        },
-        {
-          "scenario": "reproducir un ajuste LoRA con configuraciones existentes",
-          "status": "illustrative"
-        }
-      ],
-      "editorial_review": {
-        "status": "source_reviewed",
-        "checked_at": "2026-11-16",
-        "source": "https://github.com/meta-pytorch/torchtune/blob/main/README.md",
-        "source_blob_sha": "ad44a8d6006a405940af040ded29ce3c2f21922f",
-        "previous_category": [
-          24,
-          "entrenamiento"
-        ],
-        "category_verdict": "confirmed",
-        "note": "La inferencia o el entrenamiento local documentado no necesita una API de IA alojada; sí necesita preparar sus modelos y dependencias.",
-        "checks": [
-          "identity",
-          "category",
-          "examples",
-          "installation_source",
-          "api_costs",
-          "claude_code",
-          "codex",
-          "antigravity",
-          "local_model"
-        ],
-        "installation_tested": false
-      },
-      "one": "Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.",
-      "desc": "Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo.",
-      "stack": "Python, pyproject.toml",
-      "repo": "https://github.com/meta-pytorch/torchtune",
-      "install": "pip install torchtune",
-      "install_conf": "ok",
-      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: estudiar recetas limpias de ajuste fino en PyTorch puro; reproducir un ajuste LoRA con configuraciones existentes",
-      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-      "combines_with": [
-        "pytorch",
-        "lm-eval-harness",
-        "transformers"
-      ],
-      "alt": [
-        "axolotl",
-        "llama-factory",
-        "unsloth"
-      ]
-    },
-    {
       "id": "transformers",
       "name": "Transformers",
       "cat": 24,
@@ -107100,8 +106617,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.",
-      "desc": "Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación.",
+      "one": "Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.",
+      "desc": "Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales.",
       "stack": "Python; PyTorch; pesos de un modelo; memoria suficiente",
       "repo": "https://github.com/huggingface/transformers",
       "install": "# pip\npip install \"transformers[torch]\"",
@@ -107370,8 +106887,7 @@
       ],
       "alt": [
         "llama-factory",
-        "axolotl",
-        "torchtune"
+        "axolotl"
       ]
     },
     {
@@ -118041,8 +117557,8 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "Los scripts no piden API; el agente usa su plan y los recursos conservan sus licencias",
-        "subscription_note": "Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual",
-        "local_note": "Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual",
+        "subscription_note": "En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual",
+        "local_note": "En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual",
         "cost_note": "Los scripts no piden API; el agente usa su plan y los recursos conservan sus licencias",
         "hardware_note": "Node 22+; Chrome, Edge o Chromium; agente; brief de sitio",
         "checked_at": "2026-11-15",
@@ -118102,7 +117618,7 @@
           "skills"
         ],
         "category_verdict": "confirmed",
-        "note": "Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual",
+        "note": "En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual",
         "checks": [
           "identity",
           "category",
@@ -121116,10 +120632,10 @@
         "local_note": "CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas",
         "cost_note": "La ejecución local no necesita API de pago; hardware y modelos tienen sus costes y condiciones; el servicio web tiene términos independientes",
         "hardware_note": "Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
-          "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md"
+          "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md"
         ],
         "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
         "antigravity": "not_documented"
@@ -121143,9 +120659,9 @@
         "command": "# 2. Clone & install\ngit clone https://github.com/ACE-Step/ACE-Step-1.5.git\ncd ACE-Step-1.5\nuv sync\n\n# 3. Launch Gradio UI (models auto-download on first run)\nuv run acestep",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+        "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
         "action": "Genera una pieza muy corta y revisa duración, coherencia y recursos consumidos",
@@ -121164,8 +120680,8 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md",
         "source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
         "previous_source_blob_sha": "f5c20302cde16e37e8a17ea28308495371befbfa",
         "previous_category": [
@@ -121185,12 +120701,13 @@
           "antigravity",
           "local_model"
         ],
-        "installation_tested": false
+        "installation_tested": false,
+        "previous_source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md"
       },
       "one": "Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño.",
       "desc": "Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño.",
       "stack": "Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga",
-      "repo": "https://github.com/ace-step/ACE-Step-1.5",
+      "repo": "https://github.com/ACE-Music/ACE-Step-1.5",
       "install": "# 2. Clone & install\ngit clone https://github.com/ACE-Step/ACE-Step-1.5.git\ncd ACE-Step-1.5\nuv sync\n\n# 3. Launch Gradio UI (models auto-download on first run)\nuv run acestep",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
@@ -122736,10 +122253,10 @@
         "local_note": "El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma",
         "cost_note": "La ruta propia no exige API; GPU, datos y licencias de componentes aparte",
         "hardware_note": "Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
-          "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
+          "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
         ],
         "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
         "antigravity": "not_documented"
@@ -122765,9 +122282,9 @@
         "command": "conda create -n GPTSoVits python=3.10\nconda activate GPTSoVits\n\npip install -r extra-req.txt --no-deps\npip install -r requirements.txt",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+        "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
         "action": "Sintetiza una frase corta con una voz autorizada y compara inteligibilidad antes de entrenar",
@@ -122786,8 +122303,8 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
         "source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
         "previous_source_blob_sha": "ab7ad20a4d4f50828c869bd961e572b9ad4f9cca",
         "previous_category": [
@@ -122807,12 +122324,13 @@
           "antigravity",
           "local_model"
         ],
-        "installation_tested": false
+        "installation_tested": false,
+        "previous_source": "https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md"
       },
       "one": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
       "desc": "Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y requisitos dependen del modelo y datos.",
       "stack": "Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea",
-      "repo": "https://github.com/RVC-Boss/GPT-SoVITS",
+      "repo": "https://github.com/bilibili/GPT-SoVITS",
       "install": "conda create -n GPTSoVits python=3.10\nconda activate GPTSoVits\n\npip install -r extra-req.txt --no-deps\npip install -r requirements.txt",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
@@ -123453,8 +122971,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
-      "desc": "Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
+      "one": "Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
+      "desc": "Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.",
       "stack": "uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba",
       "repo": "https://github.com/NVIDIA-NeMo/Speech",
       "install": "git clone https://github.com/NVIDIA-NeMo/Speech.git\ncd Speech\nuv sync --extra all --extra cu13     # CUDA 13.x (recommended) — use --extra cu12 for CUDA 12.x",
@@ -123578,8 +123096,8 @@
         ],
         "installation_tested": false
       },
-      "one": "App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.",
-      "desc": "App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.",
+      "one": "App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.",
+      "desc": "App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.",
       "stack": "Instalador VoiceStudio para tu sistema; modelos; almacenamiento; voces autorizadas",
       "repo": "https://github.com/debpalash/VoiceStudio",
       "install": "brew install --cask debpalash/tap/voicestudio",
@@ -124810,8 +124328,8 @@
         ],
         "installation_tested": false
       },
-      "one": "VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.",
-      "desc": "VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.",
+      "one": "VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.",
+      "desc": "VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.",
       "stack": "Python >=3.10 y <3.13; PyTorch >=2.5; CUDA según ruta; pesos; audio autorizado",
       "repo": "https://github.com/OpenBMB/VoxCPM",
       "install": "pip install voxcpm",
@@ -126158,8 +125676,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios.",
-      "desc": "Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios.",
+      "one": "Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios.",
+      "desc": "Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios.",
       "stack": "Claude Code; dependencias del estilo; material propio; Kokoro según voz",
       "repo": "https://github.com/lemomo-ai/lemo-opuscar",
       "install": "claude plugin marketplace add lemomo-ai/lemo-opuscar\nclaude plugin install lemo-opuscar@lemolab",
@@ -127151,8 +126669,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.",
-      "desc": "Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.",
+      "one": "Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.",
+      "desc": "Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.",
       "stack": "Python; Node; FFmpeg; dependencias de la ruta; material autorizado",
       "repo": "https://github.com/OpenMontageInc/OpenMontage",
       "install": "git clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup",
@@ -128283,8 +127801,8 @@
         ],
         "installation_tested": false
       },
-      "one": "Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.",
-      "desc": "Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.",
+      "one": "Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.",
+      "desc": "Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.",
       "stack": "Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs",
       "repo": "https://github.com/browser-use/video-use",
       "install": "git clone https://github.com/browser-use/video-use ~/Developer/video-use",
@@ -129216,7 +128734,7 @@
         "command": "npm install mermaid",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md",
+        "source": "https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md",
         "note": "Comando copiado literalmente de la documentación del repositorio (sección «5. Adding Mermaid as a dependency»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.",
         "checked_at": "2026-11-16"
       },
