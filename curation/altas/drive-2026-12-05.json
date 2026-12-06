@@ -1,0 +1,147 @@
+{
+ "lote": "drive-2026-12-05",
+ "fecha": "2026-12-05",
+ "metodo": "Identidad, licencia y avisos leídos con la API de GitHub autenticada. README y código revisados sobre commits fijos, con el estado de la integración continua de esos commits. No se instaló ni ejecutó ningún proyecto.",
+ "alt_groups": [
+  [
+   "auto-ontology",
+   "wrenai"
+  ]
+ ],
+ "repos": [
+  {
+   "gh": "NVIDIA/auto-ontology",
+   "id": "auto-ontology",
+   "name": "NVIDIA Auto Ontology",
+   "cat": 10,
+   "sub": "bi",
+   "kind": "server",
+   "one": "Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.",
+   "how": "Lee esquemas, metadatos e historial de consultas, propone términos de negocio que una persona revisa y responde cada pregunta con la consulta SQL y las filas que la respaldan.",
+   "examples": [
+    "Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL",
+    "Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla"
+   ],
+   "try": [
+    "Con la base de ejemplo Wide World Importers cargada, pregunta en Chat por los ingresos de USB food flash drive - sushi roll en Pennsylvania en junio de 2015",
+    "La respuesta indica 588,80 dólares a partir de 3 líneas de factura y muestra la consulta SQL que la produjo"
+   ],
+   "steps": [
+    "En una máquina de confianza con Docker Compose v2 y uv, clona el repositorio y copia .env.example como .env.",
+    "Escribe la clave de modelos y sustituye cada contraseña de ejemplo: Compose publica todos los servicios en el equipo.",
+    "Arranca solo Postgres con docker compose up -d --wait postgres, carga la base de ejemplo con el script de auto-ontology-eval y arranca el resto con docker compose up -d --build.",
+    "Entra con la cuenta de administrador, activa la compilación semántica en Settings y espera a que termine antes de preguntar en Chat."
+   ],
+   "ai": "depends",
+   "setup": "heavy",
+   "license": "Apache-2.0",
+   "goals": [
+    "datos",
+    "mcp"
+   ],
+   "tags": [
+    "ontología",
+    "text-to-sql",
+    "capa semántica",
+    "mcp",
+    "postgres"
+   ],
+   "url": "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md#quickstart",
+   "caveat": "Mantén los puertos 3001 y 3002 en una red privada: el servicio de ingesta no tiene autenticación propia y el backend confía en la identidad que le reenvía la web. La versión 1.3.0 solo tiene una ejecución de publicación, que falló; la revisión usa el commit d1bc33e, cuya CI con pruebas pasó.",
+   "note": "Revisión documental del README en el commit d1bc33e, con la CI de ese commit en verde (pruebas con Postgres y construcción de imagen). La primera prueba y la respuesta esperada salen del README; Alexandría no las ejecutó.",
+   "avoid": "Solo necesitas un panel de gráficos o no puedes mantener una pila Docker con varios servicios y puertos expuestos.",
+   "access": {
+    "mode": "software",
+    "api": "depends",
+    "cost": "choice",
+    "hardware": "prerequisites",
+    "local_model": "supported",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "scope": "Revisión documental del README y del estado de CI del commit d1bc33e. Alexandría no instaló la pila ni conectó clientes MCP.",
+    "api_note": "Necesita cuatro modelos (razonamiento, rápido, embeddings y reordenación). Por defecto usa la clave de build.nvidia.com; también acepta NIM autoalojado o cualquier endpoint compatible con OpenAI que admita salida estructurada.",
+    "subscription_note": "El servidor MCP de solo lectura usa HTTP; su documentación muestra Cursor y Claude Desktop, y otros clientes MCP como Claude Code o Codex pueden conectarse del mismo modo. Cada llamada se ejecuta con los permisos del usuario que inició sesión en Auto Ontology; el modelo del agente y los modelos de la ontología se pagan por separado.",
+    "local_note": "Puedes apuntar cada rol a modelos propios con <ROLE>_ENDPOINT, <ROLE>_API_KEY y <ROLE>_MODEL. Usa el mismo modelo de embeddings para la ingesta y las consultas.",
+    "cost_note": "El código es Apache-2.0. build.nvidia.com anuncia inferencia gratuita con sus modelos, sujeta a límites de uso; revisa sus condiciones. Los endpoints propios consumen tu hardware o tu proveedor.",
+    "hardware_note": "Docker con Compose v2, uv y una base de datos de prueba. Con modelos remotos funciona sin GPU local.",
+    "sources": [
+     "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+     "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md",
+     "https://github.com/NVIDIA/auto-ontology/actions/runs/47274669889",
+     "https://build.nvidia.com"
+    ]
+   },
+   "cmd": "docker compose up -d --build",
+   "alt": [],
+   "mcp": true
+  },
+  {
+   "gh": "WyattBlue/auto-editor",
+   "id": "auto-editor",
+   "name": "Auto-Editor",
+   "cat": 12,
+   "sub": "edicion",
+   "kind": "app",
+   "one": "Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.",
+   "how": "Analiza el volumen del audio o el movimiento de la imagen, marca qué tramos conservar y renderiza el video recortado o un proyecto para Premiere, DaVinci Resolve, Final Cut Pro, Shotcut o Kdenlive.",
+   "examples": [
+    "Quitar los silencios de una clase grabada antes de editarla a mano",
+    "Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos"
+   ],
+   "try": [
+    "Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas",
+    "Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas"
+   ],
+   "steps": [
+    "Descarga el ejecutable de tu sistema desde la página de versiones o instálalo con brew install auto-editor; la página de instalación explica el aviso de desarrollador no identificado.",
+    "Copia un video corto de prueba en una carpeta nueva y ejecuta auto-editor seguido del nombre del archivo.",
+    "Revisa el archivo _ALTERED y ajusta el margen con --margin si los cortes quedan bruscos.",
+    "Si prefieres revisar los cortes en tu editor, repite con --export kdenlive, --export shotcut u otra opción de exportación."
+   ],
+   "ai": "local",
+   "setup": "easy",
+   "license": "Unlicense",
+   "goals": [
+    "video"
+   ],
+   "tags": [
+    "video",
+    "silencios",
+    "edición automática",
+    "cli",
+    "nim"
+   ],
+   "url": "https://auto-editor.com/installing",
+   "caveat": "Sin clave de licencia, el render se limita a 3200×1800 (y a 720×576 con varias fuentes) y se reduce la escala con un aviso. Exportar líneas de tiempo con varias fuentes y la acción add requieren una clave de pago. Los binarios no están firmados y el sistema puede avisar de un desarrollador no identificado.",
+   "note": "Revisión documental del README, de la skill de transcripción y del código de licencias de la versión 31.11.0 (commit 5a4a5ee). La CI de ese commit compiló en Linux, macOS y Windows y ejecutó las pruebas en Linux y macOS. Alexandría no ejecutó el programa.",
+   "avoid": "Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.",
+   "access": {
+    "mode": "software",
+    "api": "not_required",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "local_model": "supported",
+    "claude_code": "host",
+    "codex": "host",
+    "antigravity": "not_documented",
+    "scope": "Revisión documental del README, la página de instalación y el código de licencias de la versión 31.11.0. Alexandría no ejecutó el programa.",
+    "api_note": "Cortar por silencio o por movimiento no usa IA. La orden auto-editor whisper transcribe en tu equipo con un modelo de Whisper o Parakeet que descargas aparte, y con eso puedes cortar según lo que se dice.",
+    "subscription_note": "El repositorio publica una skill que se instala con npx skills add WyattBlue/auto-editor para que un agente use la CLI; el agente consume su propio plan.",
+    "local_note": "El corte básico y el render ocurren en tu equipo sin modelo. Para transcribir, descarga un modelo ggml de Whisper o Parakeet; en macOS 26 también puede usar el transcriptor de Apple.",
+    "cost_note": "El código es de dominio público (Unlicense). Sin clave de pago, el ejecutable reduce el render a 3200×1800 como máximo (720×576 con varias fuentes); exportar líneas de tiempo con varias fuentes y la acción add exigen clave. La app en línea y la de escritorio tienen recursos propietarios.",
+    "hardware_note": "Equipo con Windows, macOS o Linux y espacio para el video de salida.",
+    "sources": [
+     "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/license.nim",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/render/format.nim",
+     "https://github.com/WyattBlue/auto-editor/actions/runs/46186873243",
+     "https://auto-editor.com/installing",
+     "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/skills/auto-editor-transcribe/SKILL.md"
+    ]
+   },
+   "cmd": "auto-editor path/to/your/video.mp4",
+   "alt": []
+  }
+ ]
+}

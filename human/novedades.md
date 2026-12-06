@@ -7,6 +7,8 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
 | 2026-12-06 | [Pillow](fichas/pillow.md) | Redimensiona, recorta y convierte imágenes desde Python. Sirve para crear miniaturas y preparar imágenes en lote en tu equipo. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-05 | [NVIDIA Auto Ontology](fichas/auto-ontology.md) | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL. | Depende de la ruta elegida |
+| 2026-12-05 | [Auto-Editor](fichas/auto-editor.md) | Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-01 | [OpenAI Math](fichas/openai-math.md) | Colección pública de manuscritos matemáticos de un modelo de IA, con un índice de resultados y pruebas formales en Lean para parte del material. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-27 | [Skills CLI (Vercel Labs)](fichas/vercel-skills.md) | Instala, lista, actualiza y quita skills de agentes de código desde un repositorio o una carpeta propia, en Claude Code, Codex y otros agentes. | Sin clave propia de API de IA en la ruta básica |
 | 2026-11-27 | [Pake](fichas/pake.md) | Convierte una página web o una carpeta con tu web estática en una app de escritorio ligera para macOS, Windows o Linux con un solo comando. | Sin clave propia de API de IA en la ruta básica |

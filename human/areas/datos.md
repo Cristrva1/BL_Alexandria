@@ -4,7 +4,7 @@
 
 Consulta y transforma datos, crea gráficos y mide lo que ocurre en una aplicación o negocio.
 
-42 repos únicos · 8 subcategorías. [Ver en el explorador](../../docs/index.html#/area/datos).
+43 repos únicos · 8 subcategorías. [Ver en el explorador](../../docs/index.html#/area/datos).
 
 ## Opciones para empezar
 
@@ -57,7 +57,7 @@ Explorar datos y compartir una interfaz de análisis.
 
 Consultar indicadores y explorar información de negocio.
 
-[Explorar 6 repos](../../docs/index.html#/explorar?area=datos&topic=datos-bi)
+[Explorar 7 repos](../../docs/index.html#/explorar?area=datos&topic=datos-bi)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -65,6 +65,7 @@ Consultar indicadores y explorar información de negocio.
 | [Evidence](../fichas/evidence.md) | BI como código: informes y visualizaciones interactivas escritos en SQL y Markdown, autoalojables o publicados en Evidence Studio. | Sin clave propia de API de IA en la ruta básica |
 | [Grafana](../fichas/grafana.md) | Plataforma de visualización y observabilidad para métricas, logs y trazas de múltiples fuentes. | Sin clave propia de API de IA en la ruta básica |
 | [metabase](../fichas/metabase.md) | Herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL. | Sin clave propia de API de IA en la ruta básica |
+| [NVIDIA Auto Ontology](../fichas/auto-ontology.md) | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL. | Depende de la ruta elegida |
 | [Redash](../fichas/redash.md) | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards. | Sin clave propia de API de IA en la ruta básica |
 | [WrenAI](../fichas/wrenai.md) | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica gobernada. | Depende de la ruta elegida |
 

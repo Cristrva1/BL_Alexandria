@@ -55,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/teng-lin/notebooklm-py · MIT · nivel 2 · 59/100
 - **Qué es:** API de Python no oficial y skill para agentes para Google NotebookLM, rebautizado como Gemini Notebook en julio de 2026, creada por teng-lin. MIT y muy activa (v0.8.6); usa APIs no documentadas de Google que pueden cambiar sin aviso y no…
-- **Cuándo elegirlo:** Casos: Automatizar consultas documentales; Exportar mapas o resúmenes propios.
+- **Cuándo elegirlo:** Casos: Automatizar consultas documentales; Exportar mapas o resúmenes propios. Evítalo si Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba; hardware prerequisites; API de IA: no; Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install "notebooklm-py[browser]"` — fuente: https://github.com/teng-lin/notebooklm-py/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea un notebook con una fuente propia breve y pregunta por un dato verificable Éxito: La consulta y las referencias aparecen en el mismo notebook de Google
@@ -66,7 +66,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jacob-bd/gemini-notebook-mcp-cli · MIT · nivel 1 · 49/100
 - **Qué es:** CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. MIT y muy activo (v0.16.5); el repositorio se renombró a `gemini-notebook-mcp-cli`.
-- **Cuándo elegirlo:** Casos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM.
+- **Cuándo elegirlo:** Casos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM. Evítalo si Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 - **Requisitos:** nivel 1: preparación sencilla; Python; cuenta Google; cliente MCP; sesión del navegador; hardware prerequisites; API de IA: no; Python; cuenta Google; cliente MCP; sesión del navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install notebooklm-mcp-cli` — fuente: https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta el asistente de setup, conecta un cliente y consulta una fuente ficticia en un notebook de prueba Éxito: Puedes contrastar la respuesta y comprobar el estado de autenticación

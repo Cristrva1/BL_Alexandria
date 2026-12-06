@@ -1,0 +1,61 @@
+{
+  "lote": "drive-2026-12-05",
+  "checked_at": "2026-12-05",
+  "added": [
+    {
+      "id": "auto-ontology",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "NVIDIA/auto-ontology",
+      "github_id": 1222953295,
+      "stars": 19342,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04",
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows."
+    },
+    {
+      "id": "auto-editor",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "WyattBlue/auto-editor",
+      "github_id": 260117248,
+      "stars": 6319,
+      "license": "Unlicense",
+      "pushed_at": "2026-12-05",
+      "archived": false,
+      "topics": [
+        "audio",
+        "audio-editing",
+        "audio-processing",
+        "automatic",
+        "nim",
+        "video",
+        "video-editing",
+        "video-processing"
+      ],
+      "homepage": "https://auto-editor.com",
+      "default_branch": "master",
+      "language": "Nim",
+      "description": "Effort free video editing!"
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "kdenlive": [
+      "auto-editor"
+    ],
+    "shotcut": [
+      "auto-editor"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

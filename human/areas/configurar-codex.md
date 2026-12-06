@@ -325,7 +325,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop/blob/main/README.md), revisado el 2026-11-15.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework/blob/main/README.md), revisado el 2026-11-15.
 - [Agent-Reach](https://github.com/Panniantong/Agent-Reach/blob/main/README.md), revisado el 2026-11-15.
-- [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills/blob/main/README.md), revisado el 2026-11-15.
+- [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md), revisado el 2026-12-05.
 - [agent-toolkit](https://github.com/softaworks/agent-toolkit/blob/main/README.md), revisado el 2026-11-15.
 - [agentes-chat](https://github.com/agentes-chat/agentes-chat/blob/main/README.md), revisado el 2026-11-15.
 - [agentmemory](https://github.com/rohitg00/agentmemory/blob/main/README.md), revisado el 2026-11-15.
@@ -491,7 +491,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [Serena](https://github.com/oraios/serena/blob/main/README.md), revisado el 2026-11-15.
 - [shannon](https://github.com/KeygraphHQ/shannon/blob/main/README.md), revisado el 2026-11-15.
 - [Sim](https://github.com/simstudioai/sim/blob/main/README.md), revisado el 2026-11-15.
-- [skills](https://github.com/mattpocock/skills/blob/main/README.md), revisado el 2026-11-15.
+- [skills](https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md), revisado el 2026-12-05.
 - [skills_emil](https://github.com/emilkowalski/skills/blob/main/README.md), revisado el 2026-11-15.
 - [Remotion Agent Skills](https://github.com/remotion-dev/skills/blob/main/README.md), revisado el 2026-11-15.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector/blob/main/README.md), revisado el 2026-11-15.
