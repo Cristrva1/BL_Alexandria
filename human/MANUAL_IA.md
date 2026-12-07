@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-05. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-07. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -889,12 +889,14 @@ Modelos de lenguaje y multimodales; elige una variante y un motor compatibles co
 ### Primera prueba
 
 1. Define si necesitas texto, visión u otra capacidad.
-2. Elige una variante según memoria, formato y licencia; sigue la ruta oficial de inferencia.
-3. Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado.
+2. Como ejemplo verificable, Qwen3.8-27B publica pesos Apache-2.0 y documenta inferencia con vLLM y SGLang. Abre la ficha del modelo y elige una variante que tu motor y tu memoria puedan manejar.
+3. Elige una variante según memoria, formato y licencia; sigue la ruta oficial de inferencia.
+4. Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado.
+5. Usa la misma pregunta breve al comparar modelos. Guarda el nombre exacto de los pesos, el motor, la cuantización y si el cálculo ocurrió en tu equipo o en una API.
 
 **Qué comprobar:** Puedes identificar exactamente qué variante ejecutaste y repetir la prueba.
 
-**Cuenta y compatibilidad:** Qwen Code es un cliente diferente. Los modelos pueden ejecutarse en motores documentados como Ollama, llama.cpp o vLLM.
+**Cuenta y compatibilidad:** Qwen Code es el cliente. Para 3.8-27B hay pesos descargables y motores documentados. Qwen3.8-Max tiene una ruta de proveedor con API de Alibaba Cloud Model Studio.
 
 **Costes:** Local implica equipo y energía; una API aplica su tarifa. La licencia se consulta en la ficha de cada variante.
 
@@ -907,10 +909,14 @@ Modelos de lenguaje y multimodales; elige una variante y un motor compatibles co
 ### Límites
 
 - No existe una cantidad de RAM universal válida para toda la familia Qwen.
+- La memoria depende de los pesos, la cuantización y la longitud de contexto. Las cifras de tamaño o cómputo de una demostración no se trasladan a cualquier equipo.
 
 ### Fuentes
 
 - [Documentación oficial del proyecto o servicio](https://qwen.readthedocs.io/en/latest/) · 2026-11-15
+- [Qwen3.8-27B: pesos, licencia y motores documentados](https://huggingface.co/Qwen/Qwen3.8-27B) · 2026-12-07
+- [Qwen3.8: documentación oficial del equipo Qwen](https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md) · 2026-12-07
+- [Qwen3.8-Max: acceso mediante Model Studio](https://qwen.ai/blog?id=qwen3.8) · 2026-12-07
 
 <a id="minimax"></a>
 
@@ -4050,6 +4056,7 @@ Marca las que no tienen tiempo límite y propón uno razonable, explicando qué 
 Donde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.
 Revisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.
 Si encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.
+Si el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.
 Comprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.
 Enséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.
 ```

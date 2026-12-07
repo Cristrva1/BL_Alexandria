@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-07",
     "groups": [
       {
         "id": "agentes",
@@ -5574,11 +5574,13 @@
         ],
         "steps": [
           "Define si necesitas texto, visión u otra capacidad.",
+          "Como ejemplo verificable, Qwen3.8-27B publica pesos Apache-2.0 y documenta inferencia con vLLM y SGLang. Abre la ficha del modelo y elige una variante que tu motor y tu memoria puedan manejar.",
           "Elige una variante según memoria, formato y licencia; sigue la ruta oficial de inferencia.",
-          "Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado."
+          "Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado.",
+          "Usa la misma pregunta breve al comparar modelos. Guarda el nombre exacto de los pesos, el motor, la cuantización y si el cálculo ocurrió en tu equipo o en una API."
         ],
         "verify": "Puedes identificar exactamente qué variante ejecutaste y repetir la prueba.",
-        "access": "Qwen Code es un cliente diferente. Los modelos pueden ejecutarse en motores documentados como Ollama, llama.cpp o vLLM.",
+        "access": "Qwen Code es el cliente. Para 3.8-27B hay pesos descargables y motores documentados. Qwen3.8-Max tiene una ruta de proveedor con API de Alibaba Cloud Model Studio.",
         "cost": "Local implica equipo y energía; una API aplica su tarifa. La licencia se consulta en la ficha de cada variante.",
         "improve": [
           "Mide memoria y latencia con tu propio ejemplo.",
@@ -5586,13 +5588,29 @@
           "Verifica soporte de herramientas si lo vas a usar como agente."
         ],
         "limits": [
-          "No existe una cantidad de RAM universal válida para toda la familia Qwen."
+          "No existe una cantidad de RAM universal válida para toda la familia Qwen.",
+          "La memoria depende de los pesos, la cuantización y la longitud de contexto. Las cifras de tamaño o cómputo de una demostración no se trasladan a cualquier equipo."
         ],
         "sources": [
           {
             "title": "Documentación oficial del proyecto o servicio",
             "url": "https://qwen.readthedocs.io/en/latest/",
             "checked_at": "2026-11-15"
+          },
+          {
+            "title": "Qwen3.8-27B: pesos, licencia y motores documentados",
+            "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+            "checked_at": "2026-12-07"
+          },
+          {
+            "title": "Qwen3.8: documentación oficial del equipo Qwen",
+            "url": "https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md",
+            "checked_at": "2026-12-07"
+          },
+          {
+            "title": "Qwen3.8-Max: acceso mediante Model Studio",
+            "url": "https://qwen.ai/blog?id=qwen3.8",
+            "checked_at": "2026-12-07"
           }
         ],
         "repo_ids": [],
@@ -8971,7 +8989,7 @@
           "Servicios externos que usa",
           "Comando de pruebas"
         ],
-        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
+        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nSi el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
         "expect": "Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.",
         "works_with": [
           "Claude Code",
@@ -8982,7 +9000,7 @@
           "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-12-03"
+        "checked_at": "2026-12-07"
       },
       {
         "id": "reglas-de-gusto",
@@ -10230,7 +10248,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-06",
+    "updated_at": "2026-12-07",
     "areas": [
       {
         "id": "agentes",
@@ -10764,7 +10782,8 @@
           "Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.",
           "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
           "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.",
-          "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados."
+          "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.",
+          "Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado."
         ],
         "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
         "caution": "Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.",
@@ -10793,6 +10812,10 @@
           {
             "title": "Hilos independientes y New worktree en T3 Code",
             "url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md"
+          },
+          {
+            "title": "Anthropic: criterios concretos y evaluación separada",
+            "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
           }
         ],
         "commands": [],
@@ -11959,7 +11982,8 @@
           "Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.",
           "Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.",
           "Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.",
-          "Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada."
+          "Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada.",
+          "Si tu app usa PostgreSQL, elige una consulta lenta de solo lectura en una base de prueba. Guarda el plan con EXPLAIN, cambia una sola cosa y compara el nuevo plan. Revisa cuántas filas estima y si usa un índice. Para medir tiempos reales, EXPLAIN ANALYZE ejecuta la consulta."
         ],
         "why": "Detectas caídas y lentitud antes de perder ventas o usuarios.",
         "caution": "Lanza pruebas de carga solo contra sitios propios o con permiso, mejor en un entorno de pruebas, porque pueden tumbar el servicio.",
@@ -11991,6 +12015,10 @@
           {
             "title": "Elemento HTML picture y formato de respaldo",
             "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture"
+          },
+          {
+            "title": "PostgreSQL: leer un plan y medir una consulta",
+            "url": "https://www.postgresql.org/docs/current/using-explain.html"
           }
         ],
         "commands": [
@@ -12025,7 +12053,8 @@
           "Pide al agente que saque los tokens de sesión del localStorage, valide el rol de administrador en el servidor y limite los intentos en login y recuperación de contraseña.",
           "Activa verificación en dos pasos u OTP en las cuentas sensibles.",
           "Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.",
-          "Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado."
+          "Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.",
+          "Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor."
         ],
         "why": "Cierras los fallos más comunes antes de que otra persona los encuentre.",
         "caution": "Los pentesters autónomos como Shannon intentan explotar vulnerabilidades: úsalos solo en entornos de prueba autorizados y sobre sistemas propios.",
@@ -12059,6 +12088,10 @@
           {
             "title": "Repositorio de open-code-review",
             "url": "https://github.com/alibaba/open-code-review"
+          },
+          {
+            "title": "OWASP: comprobar la autorización en cada solicitud",
+            "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
           }
         ],
         "commands": [],
@@ -12645,7 +12678,8 @@
           "Abre con un gancho visual y otro de texto que se complementen y nombren un problema concreto del cliente ideal.",
           "Añade contexto o credibilidad y deja planteada una pregunta que responderás más adelante.",
           "Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.",
-          "Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio."
+          "Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio.",
+          "Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas."
         ],
         "why": "Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.",
         "caution": "El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.",
@@ -12661,6 +12695,10 @@
           {
             "title": "Reel sobre gancho visual en CapCut",
             "url": "https://www.instagram.com/reel/DdHQa7sTIfu/"
+          },
+          {
+            "title": "Andrew Stanton: crear una expectativa y cumplirla en la historia",
+            "url": "https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript"
           }
         ],
         "commands": [],
@@ -14542,6 +14580,67 @@
           {
             "title": "Simular respuestas HTTP con Playwright",
             "url": "https://playwright.dev/python/docs/mock"
+          }
+        ],
+        "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "probar-recuperacion-y-respuesta-en-rag",
+        "title": "Comprobar qué encontró tu RAG y qué dice con esas fuentes",
+        "area": "contexto",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y si la respuesta lo cita sin inventar información ausente.",
+        "steps": [
+          "Prepara dos documentos de prueba. En uno escribe «La sala Olmo cierra a las 18:00». En el otro escribe «La sala Cedro cierra a las 20:00».",
+          "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
+          "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
+          "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones."
+        ],
+        "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
+        "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
+        "tools": [
+          "RAG",
+          "LlamaIndex",
+          "Ragas"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Microsoft: evaluar qué documentos recupera la búsqueda",
+            "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval"
+          },
+          {
+            "title": "Microsoft: evaluar la respuesta usando su contexto",
+            "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase"
+          }
+        ],
+        "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "comparar-shocks-en-volatilidad-garch",
+        "title": "Entender la volatilidad asimétrica con dos movimientos ficticios",
+        "area": "negocio",
+        "kind": "Técnica",
+        "level": "intermedio",
+        "summary": "Compara en papel el efecto de una subida y una caída de igual magnitud en un modelo de volatilidad simétrico y en un GJR-GARCH con efecto asimétrico positivo.",
+        "steps": [
+          "Imagina dos series iguales hasta hoy, con una sorpresa positiva de 2 puntos porcentuales en una y una sorpresa negativa de 2 puntos en la otra.",
+          "Eleva ambas sorpresas al cuadrado. En las dos obtienes 4. Con un peso hipotético de 0,10, el término compartido aporta 0,4 unidades de varianza en cada caso.",
+          "Añade un peso asimétrico hipotético de 0,15 solo al caso negativo. Su aporte adicional es 0,6. Con la misma varianza previa, el modelo simétrico da el mismo resultado en ambos casos y el modelo asimétrico da 0,6 unidades más al caso negativo."
+        ],
+        "why": "Muestra qué cambia cuando el modelo permite que el signo de una sorpresa influya en la volatilidad estimada.",
+        "caution": "Los pesos son ficticios. El ejercicio calcula aportes a la varianza, no predice el precio ni valida una estrategia de inversión.",
+        "tools": [
+          "Hoja de cálculo"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "arch: modelo GJR-GARCH y término asimétrico",
+            "url": "https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_modeling.html#gjr-garch"
           }
         ],
         "commands": [],

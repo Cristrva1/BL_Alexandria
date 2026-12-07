@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-07",
   "groups": [
     {
       "id": "agentes",
@@ -714,11 +714,13 @@
       ],
       "steps": [
         "Define si necesitas texto, visión u otra capacidad.",
+        "Como ejemplo verificable, Qwen3.8-27B publica pesos Apache-2.0 y documenta inferencia con vLLM y SGLang. Abre la ficha del modelo y elige una variante que tu motor y tu memoria puedan manejar.",
         "Elige una variante según memoria, formato y licencia; sigue la ruta oficial de inferencia.",
-        "Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado."
+        "Evalúa el mismo ejemplo pequeño y guarda modelo, cuantización y resultado.",
+        "Usa la misma pregunta breve al comparar modelos. Guarda el nombre exacto de los pesos, el motor, la cuantización y si el cálculo ocurrió en tu equipo o en una API."
       ],
       "verify": "Puedes identificar exactamente qué variante ejecutaste y repetir la prueba.",
-      "access": "Qwen Code es un cliente diferente. Los modelos pueden ejecutarse en motores documentados como Ollama, llama.cpp o vLLM.",
+      "access": "Qwen Code es el cliente. Para 3.8-27B hay pesos descargables y motores documentados. Qwen3.8-Max tiene una ruta de proveedor con API de Alibaba Cloud Model Studio.",
       "cost": "Local implica equipo y energía; una API aplica su tarifa. La licencia se consulta en la ficha de cada variante.",
       "improve": [
         "Mide memoria y latencia con tu propio ejemplo.",
@@ -726,13 +728,29 @@
         "Verifica soporte de herramientas si lo vas a usar como agente."
       ],
       "limits": [
-        "No existe una cantidad de RAM universal válida para toda la familia Qwen."
+        "No existe una cantidad de RAM universal válida para toda la familia Qwen.",
+        "La memoria depende de los pesos, la cuantización y la longitud de contexto. Las cifras de tamaño o cómputo de una demostración no se trasladan a cualquier equipo."
       ],
       "sources": [
         {
           "title": "Documentación oficial del proyecto o servicio",
           "url": "https://qwen.readthedocs.io/en/latest/",
           "checked_at": "2026-11-15"
+        },
+        {
+          "title": "Qwen3.8-27B: pesos, licencia y motores documentados",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "title": "Qwen3.8: documentación oficial del equipo Qwen",
+          "url": "https://github.com/QwenLM/Qwen3.8/blob/2ea10dc725823bf7c3e21ce8557cbe15245132ae/README.md",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "title": "Qwen3.8-Max: acceso mediante Model Studio",
+          "url": "https://qwen.ai/blog?id=qwen3.8",
+          "checked_at": "2026-12-07"
         }
       ],
       "repo_ids": [],
@@ -4111,7 +4129,7 @@
         "Servicios externos que usa",
         "Comando de pruebas"
       ],
-      "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
+      "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nSi el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
       "expect": "Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.",
       "works_with": [
         "Claude Code",
@@ -4122,7 +4140,7 @@
         "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-07"
     },
     {
       "id": "reglas-de-gusto",

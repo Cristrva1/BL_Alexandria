@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-06.
+Revisión: 2026-12-07.
 
 ## Diez reglas para empezar
 
@@ -224,12 +224,13 @@ Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden to
 4. No aceptes un commit sin un comprobante con los resultados reales de las pruebas.
 5. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
 6. Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.
+7. Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
 **Antes de usarla:** Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.
 
-Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md)
+Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -769,6 +770,23 @@ Selecciona un grupo pequeño de herramientas autorizadas antes de entregar sus p
 
 Fuentes: [Tool Retrieval en Gemini](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)
 
+### Comprobar qué encontró tu RAG y qué dice con esas fuentes
+
+*Técnica · nivel inicial*
+
+Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y si la respuesta lo cita sin inventar información ausente.
+
+1. Prepara dos documentos de prueba. En uno escribe «La sala Olmo cierra a las 18:00». En el otro escribe «La sala Cedro cierra a las 20:00».
+2. Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.
+3. Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.
+4. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
+
+**Por qué ayuda:** Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.
+
+**Antes de usarla:** Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.
+
+Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase)
+
 
 ## 🎨 Diseño e interfaces
 
@@ -949,6 +967,7 @@ Que funcione en tu equipo no significa que aguante a 100 personas a la vez. Revi
 3. Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.
 4. Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.
 5. Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada.
+6. Si tu app usa PostgreSQL, elige una consulta lenta de solo lectura en una base de prueba. Guarda el plan con EXPLAIN, cambia una sola cosa y compara el nuevo plan. Revisa cuántas filas estima y si usa un índice. Para medir tiempos reales, EXPLAIN ANALYZE ejecuta la consulta.
 
 **Por qué ayuda:** Detectas caídas y lentitud antes de perder ventas o usuarios.
 
@@ -970,7 +989,7 @@ k6 run --vus 100 --duration 30s script.js
 
 Envía tráfico real de 100 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas.
 
-Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Reel: qué le falta a una app antes de recibir 100 usuarios](https://www.instagram.com/reel/DbEgNMeI2tV/) · [Publicación en X con prompts de rendimiento y Lighthouse](https://x.com/Voxyz_ai/status/2118720058872701273) · [Diagnóstico de entrega de imágenes de Chrome](https://developer.chrome.com/docs/performance/insights/image-delivery) · [Elemento HTML picture y formato de respaldo](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture)
+Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Reel: qué le falta a una app antes de recibir 100 usuarios](https://www.instagram.com/reel/DbEgNMeI2tV/) · [Publicación en X con prompts de rendimiento y Lighthouse](https://x.com/Voxyz_ai/status/2118720058872701273) · [Diagnóstico de entrega de imágenes de Chrome](https://developer.chrome.com/docs/performance/insights/image-delivery) · [Elemento HTML picture y formato de respaldo](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture) · [PostgreSQL: leer un plan y medir una consulta](https://www.postgresql.org/docs/current/using-explain.html)
 
 ### Revisión de seguridad de una app hecha con agentes
 
@@ -982,12 +1001,13 @@ El código generado por agentes suele dejar huecos conocidos en el inicio de ses
 2. Activa verificación en dos pasos u OTP en las cuentas sensibles.
 3. Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.
 4. Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.
+5. Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.
 
 **Por qué ayuda:** Cierras los fallos más comunes antes de que otra persona los encuentre.
 
 **Antes de usarla:** Los pentesters autónomos como Shannon intentan explotar vulnerabilidades: úsalos solo en entornos de prueba autorizados y sobre sistemas propios.
 
-Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review)
+Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review) · [OWASP: comprobar la autorización en cada solicitud](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
 
 ### Lista de comprobación legal y básica antes de publicar una web
 
@@ -1404,12 +1424,13 @@ Organiza un video corto en bloques: gancho que nombra al cliente, contexto creí
 2. Añade contexto o credibilidad y deja planteada una pregunta que responderás más adelante.
 3. Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.
 4. Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio.
+5. Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas.
 
 **Por qué ayuda:** Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.
 
 **Antes de usarla:** El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.
 
-Fuentes: [Reel sobre la estructura de nueve partes](https://www.instagram.com/reel/De4NlF9BL6W/) · [Reel sobre gancho visual en CapCut](https://www.instagram.com/reel/DdHQa7sTIfu/)
+Fuentes: [Reel sobre la estructura de nueve partes](https://www.instagram.com/reel/De4NlF9BL6W/) · [Reel sobre gancho visual en CapCut](https://www.instagram.com/reel/DdHQa7sTIfu/) · [Andrew Stanton: crear una expectativa y cumplirla en la historia](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript)
 
 ### Diseñar carruseles que se lean hasta la última lámina
 
@@ -1977,6 +1998,22 @@ Si experimentas con varios agentes que analizan mercados, trabaja en cuenta de p
 **Antes de usarla:** No es asesoría financiera; las afirmaciones de rentabilidad de las fuentes no están verificadas y pasar a dinero real es decisión exclusiva de la persona.
 
 Fuentes: [Repositorio de TradingAgents](https://github.com/TauricResearch/TradingAgents) · [Publicación sobre reglas para agentes de trading](https://x.com/51bodila/status/2119888296213958908) · [Publicación sobre una mesa de trading con agentes](https://x.com/51bodila/status/2120690095753715975)
+
+### Entender la volatilidad asimétrica con dos movimientos ficticios
+
+*Técnica · nivel intermedio*
+
+Compara en papel el efecto de una subida y una caída de igual magnitud en un modelo de volatilidad simétrico y en un GJR-GARCH con efecto asimétrico positivo.
+
+1. Imagina dos series iguales hasta hoy, con una sorpresa positiva de 2 puntos porcentuales en una y una sorpresa negativa de 2 puntos en la otra.
+2. Eleva ambas sorpresas al cuadrado. En las dos obtienes 4. Con un peso hipotético de 0,10, el término compartido aporta 0,4 unidades de varianza en cada caso.
+3. Añade un peso asimétrico hipotético de 0,15 solo al caso negativo. Su aporte adicional es 0,6. Con la misma varianza previa, el modelo simétrico da el mismo resultado en ambos casos y el modelo asimétrico da 0,6 unidades más al caso negativo.
+
+**Por qué ayuda:** Muestra qué cambia cuando el modelo permite que el signo de una sorpresa influya en la volatilidad estimada.
+
+**Antes de usarla:** Los pesos son ficticios. El ejercicio calcula aportes a la varianza, no predice el precio ni valida una estrategia de inversión.
+
+Fuentes: [arch: modelo GJR-GARCH y término asimétrico](https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_modeling.html#gjr-garch)
 
 
 ## ⚙️ Automatización y utilidades
