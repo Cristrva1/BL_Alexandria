@@ -1,0 +1,95 @@
+{
+ "batch": "altas-drive-2026-12-05",
+ "checked_at": "2026-12-05",
+ "method": "Identidad, licencia y avisos leídos con la API de GitHub autenticada. README y código revisados sobre commits fijos, con el estado de la integración continua de esos commits. No se instaló ni ejecutó ningún proyecto.",
+ "repos": {
+  "auto-ontology": {
+   "que_es": "Biblioteca abierta de NVIDIA (Apache-2.0) que redacta una ontología a partir del contexto que ya existe en tus sistemas y la sirve a agentes. Su primer caso de uso es responder preguntas sobre datos estructurados con SQL (text-to-SQL).",
+   "que_hace": "Lee esquemas, metadatos e historial de consultas, propone términos de negocio con sus relaciones y concilia definiciones distintas entre sistemas. Las personas revisan el borrador y lo certifican con preguntas reales. En Chat, cada respuesta muestra su SQL y las filas, y el agente comprueba antes si la pregunta se puede responder con esos datos.",
+   "como_lo_hace": "Se despliega con Docker Compose: web en Next.js, backend e ingesta en FastAPI, Postgres con pgvector y un servidor MCP de solo lectura (FastMCP) con herramientas como `check_answerable` y `ask_question`. Usa cuatro roles de modelo configurables con modelos NVIDIA NIM o endpoints compatibles con OpenAI, y es compatible con Apache Ossie para intercambiar modelos semánticos.",
+   "combina_con": [
+    {
+     "id": "claude-code",
+     "motivo": "Cliente MCP para consultar la ontología con `ask_question` y `check_answerable` desde el agente.",
+     "orden_instalacion": "Arranca Auto Ontology y después registra su servidor MCP en el agente."
+    },
+    {
+     "id": "codex",
+     "motivo": "Cliente MCP que puede usar las mismas herramientas de solo lectura.",
+     "orden_instalacion": "Arranca Auto Ontology y después registra su servidor MCP en Codex."
+    },
+    {
+     "id": "mcp-inspector",
+     "motivo": "Permite comprobar qué herramientas expone el servidor MCP antes de dárselas a un agente.",
+     "orden_instalacion": "Arranca el servidor MCP y ábrelo con el inspector."
+    },
+    {
+     "id": "vllm",
+     "motivo": "Sirve modelos propios con una API compatible con OpenAI y salida estructurada para los roles de Auto Ontology.",
+     "orden_instalacion": "Levanta vLLM y apunta las variables <ROLE>_ENDPOINT a su URL."
+    },
+    {
+     "id": "litellm",
+     "motivo": "Pasarela compatible con OpenAI para repartir los cuatro roles de modelo entre proveedores.",
+     "orden_instalacion": "Configura LiteLLM y usa su URL como endpoint de cada rol."
+    }
+   ],
+   "notas": "Alternativa (elige una): wrenai, otra capa semántica para preguntas sobre datos.",
+   "fuentes": [
+    "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md",
+    "https://github.com/NVIDIA/auto-ontology/actions/runs/47274669889"
+   ],
+   "github": {
+    "name_with_owner": "NVIDIA/auto-ontology",
+    "archived": false,
+    "pushed_at": "2026-12-04",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-05",
+    "latest_release": "v1.3.0 (2026-11-24)"
+   }
+  },
+  "auto-editor": {
+   "que_es": "Aplicación de línea de comandos de dominio público (Unlicense) que hace la primera pasada de edición de un video o audio: quita el «espacio muerto», normalmente los silencios.",
+   "que_hace": "Detecta tramos silenciosos o sin movimiento y los corta, deja un margen ajustable para que los cortes no sean bruscos, permite acelerar tramos en lugar de cortarlos y exporta el resultado como video, como clips sueltos o como proyecto para Premiere, DaVinci Resolve, Final Cut Pro, Shotcut o Kdenlive.",
+   "como_lo_hace": "Es un ejecutable escrito en Nim que se distribuye como binario y por Homebrew; la página de instalación desaconseja pip. El método de corte se elige con `--edit` (por ejemplo `audio:-19dB` o `motion:threshold=0.02`) y se combinan varios con `or`. También transcribe con modelos locales de Whisper o Parakeet (`auto-editor whisper`). Sin clave de licencia limita la resolución de render y algunas funciones de varias fuentes.",
+   "combina_con": [
+    {
+     "id": "kdenlive",
+     "motivo": "Abre la línea de tiempo que genera `--export kdenlive` para revisar los cortes.",
+     "orden_instalacion": "Corta primero con auto-editor y abre el proyecto en Kdenlive."
+    },
+    {
+     "id": "shotcut",
+     "motivo": "Abre la línea de tiempo que genera `--export shotcut`.",
+     "orden_instalacion": "Corta primero con auto-editor y abre el proyecto en Shotcut."
+    },
+    {
+     "id": "claude-code",
+     "motivo": "El repositorio publica una skill para que el agente ejecute la CLI con las opciones adecuadas.",
+     "orden_instalacion": "Instala auto-editor y después la skill con npx skills add WyattBlue/auto-editor."
+    },
+    {
+     "id": "whisperx",
+     "motivo": "Añade marcas de tiempo por palabra y separación de hablantes cuando la transcripción integrada no basta.",
+     "orden_instalacion": "Corta con auto-editor y transcribe el archivo _ALTERED."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/README.md",
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/license.nim",
+    "https://auto-editor.com/installing",
+    "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/skills/auto-editor-transcribe/SKILL.md"
+   ],
+   "github": {
+    "name_with_owner": "WyattBlue/auto-editor",
+    "archived": false,
+    "pushed_at": "2026-12-05",
+    "license": "Unlicense",
+    "primary_language": "Nim",
+    "checked_at": "2026-12-05",
+    "latest_release": "31.11.0 (2026-11-28)"
+   }
+  }
+ }
+}

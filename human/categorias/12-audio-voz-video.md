@@ -4,7 +4,7 @@
 
 Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos.
 
-22 repos · 2 secciones
+23 repos · 2 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Edición, grabación y subtítulos](#edición-grabación-y-subtítulos) — 14 repos
+- [Edición, grabación y subtítulos](#edición-grabación-y-subtítulos) — 15 repos
 - [Video generativo y pipelines automáticos](#video-generativo-y-pipelines-automáticos) — 8 repos
 
 ## Edición, grabación y subtítulos
@@ -34,6 +34,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [VideoLingo](../fichas/videolingo.md) | App para reconocer voz, traducir subtítulos y preparar doblaje, con ASR local por defecto y proveedores configurables por etapa. | Tu objetivo encaja con estos ejemplos: Subtitular un tutorial propio; Preparar una traducción de una demostración | Depende de la ruta elegida |
 | [Concat](../fichas/concat.md) | Editor de video local con interfaz y mecanismos de automatización mediante JSON-RPC y herramientas MCP. | Tu objetivo encaja con estos ejemplos: Editar un video sin subir el material; Automatizar una variante de montaje mediante MCP | Sin clave propia de API de IA en la ruta básica |
 | [Shotcut](../fichas/shotcut.md) | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz. | Tu objetivo encaja con estos ejemplos: editar vídeos de YouTube o cursos con cortes, transiciones y títulos; generar subtítulos automáticos a partir del audio de un vídeo | Sin clave propia de API de IA en la ruta básica |
+| [Auto-Editor](../fichas/auto-editor.md) | Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor. | Tu objetivo encaja con estos ejemplos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos | Sin clave propia de API de IA en la ruta básica |
 | [Kdenlive](../fichas/kdenlive.md) | Editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz. | Tu objetivo encaja con estos ejemplos: montar vídeos con varias pistas, efectos y corrección de color; subtitular automáticamente entrevistas o tutoriales | Sin clave propia de API de IA en la ruta básica |
 | [DaVinci Resolve MCP](../fichas/davinci-resolve-mcp.md) | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje, media pool, color, Fusion y render. | Tu objetivo encaja con estos ejemplos: Organizar material desde un agente; Preparar ajustes de render con revisión | Sin clave propia de API de IA en la ruta básica |
 | [libass](../fichas/libass.md) | Dibuja subtítulos ASS y SSA con estilos, posiciones y tiempos en programas de video, bibliotecas multimedia y reproductores compatibles. | Necesitas dibujar subtítulos ASS o SSA con estilos y posiciones desde una biblioteca o una integración. | Sin clave propia de API de IA en la ruta básica |

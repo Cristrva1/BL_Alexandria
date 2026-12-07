@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GONE = {"awesome-n8n-templates", "self-hosted-ai-starter-kit"}
 GENERATED = ["README.md", "Guia.md", "Catalogo.md", "human/README.md", "human/areas.md", "human/areas/automatizacion.md",
              "human/categorias/01-automatizaci-n-mensajer-a-crm.md", "menu_portable/REPO_MENU.md", "menu_portable/REPO_AREAS.md",
-             "menu_portable/REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md", "human/MANUAL_IA.md"]
+             "menu_portable/REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md", "human/MANUAL_IA.md", "human/TECNICAS.md"]
 
 
 def test_n8n_ecosystem_is_retired_and_purged():

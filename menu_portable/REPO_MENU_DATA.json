@@ -62,7 +62,7 @@
     {
       "num": 10,
       "title": "Dashboards, analítica y mapas",
-      "count": 33
+      "count": 34
     },
     {
       "num": 11,
@@ -72,7 +72,7 @@
     {
       "num": 12,
       "title": "Editar, grabar y generar video",
-      "count": 22
+      "count": 23
     },
     {
       "num": 13,
@@ -2569,6 +2569,7 @@
             "lossless-cut"
           ],
           "repo_ids": [
+            "auto-editor",
             "cap",
             "concat",
             "davinci-resolve-mcp",
@@ -2585,7 +2586,7 @@
             "video-use",
             "videolingo"
           ],
-          "count": 15
+          "count": 16
         },
         {
           "id": "av-video-ia",
@@ -3024,6 +3025,7 @@
         "ai-youtube-shorts-generator",
         "audacity",
         "audiocraft",
+        "auto-editor",
         "awesome-cad",
         "bevy",
         "blender",
@@ -3143,7 +3145,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 123
+      "count": 124
     },
     {
       "id": "trading",
@@ -5340,6 +5342,7 @@
           "keywords": [],
           "reference_repos": [],
           "repo_ids": [
+            "auto-ontology",
             "evidence",
             "grafana",
             "metabase",
@@ -5347,7 +5350,7 @@
             "superset",
             "wrenai"
           ],
-          "count": 6
+          "count": 7
         },
         {
           "id": "datos-graficos",
@@ -5463,6 +5466,7 @@
       "repo_ids": [
         "apache-iceberg",
         "arrow",
+        "auto-ontology",
         "awesome-bigdata",
         "awesome-dataviz",
         "chart-js",
@@ -5504,7 +5508,7 @@
         "uplot",
         "wrenai"
       ],
-      "count": 42
+      "count": 43
     },
     {
       "id": "productividad",
@@ -7496,9 +7500,9 @@
         },
         {
           "repo_id": "agent-skills",
-          "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-          "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+          "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+          "checked_at": "2026-12-05",
           "usage": "documented_integration"
         },
         {
@@ -8861,9 +8865,9 @@
         },
         {
           "repo_id": "skills",
-          "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
           "readme_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-          "checked_at": "2026-11-15",
+          "checked_at": "2026-12-05",
           "usage": "documented_integration"
         },
         {
@@ -10027,9 +10031,9 @@
         },
         {
           "repo_id": "agent-skills",
-          "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-          "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+          "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+          "checked_at": "2026-12-05",
           "usage": "documented_integration"
         },
         {
@@ -11189,9 +11193,9 @@
         },
         {
           "repo_id": "skills",
-          "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
           "readme_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
-          "checked_at": "2026-11-15",
+          "checked_at": "2026-12-05",
           "usage": "documented_integration"
         },
         {
@@ -12113,9 +12117,9 @@
         },
         {
           "repo_id": "agent-skills",
-          "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-          "readme_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
-          "checked_at": "2026-11-15",
+          "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+          "readme_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+          "checked_at": "2026-12-05",
           "usage": "documented_integration"
         },
         {
@@ -15808,16 +15812,16 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "El repositorio aporta instrucciones; el modelo se factura por el acceso del agente",
-        "subscription_note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
-        "local_note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+        "subscription_note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
+        "local_note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
         "cost_note": "El repositorio aporta instrucciones; el modelo se factura por el acceso del agente",
         "hardware_note": "Node.js y un agente compatible;  instalar solo las skills necesarias",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
-          "https://github.com/addyosmani/agent-skills/blob/main/README.md"
+          "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md"
         ],
-        "source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
+        "source_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
         "antigravity": "host"
       },
       "getting_started": {
@@ -15829,21 +15833,21 @@
           " instalar solo las skills necesarias"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "Elige una ruta de instalación: npx skills para copiar skills sueltas, o el plugin de tu agente. Los 10 comandos existen en Claude Code y Gemini CLI; en Codex (CLI v0.122 o superior) las skills se invocan con @, por ejemplo @spec-driven-development, y en Antigravity o Copilot se llaman por su nombre.",
+          "En un proyecto de prueba, instala primero una sola skill, por ejemplo interview-me.",
+          "Pide al agente que te entreviste sobre una función pequeña y responde una pregunta cada vez.",
+          "Cuando el resumen te parezca correcto, pide la especificación y el plan (/spec y /plan en Claude Code, o las skills spec-driven-development y planning-and-task-breakdown en otros agentes) antes de dejar que escriba código."
         ],
-        "command": "npx skills add addyosmani/agent-skills            # install all 25 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
+        "command": "npx skills add addyosmani/agent-skills --skill interview-me   # una sola skill\nnpx skills add addyosmani/agent-skills --list                 # ver las 26 antes de instalar",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
+        "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
-        "action": "Pide una revisión de calidad sobre un cambio pequeño del proyecto",
-        "success": "La revisión aplica los criterios de la skill y señala archivos concretos",
+        "action": "Instala solo la skill interview-me y pídele que te entreviste sobre una función pequeña antes de escribir código",
+        "success": "El agente hace una pregunta cada vez y termina con un resumen de lo que quieres construir",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -15858,16 +15862,16 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/addyosmani/agent-skills/blob/main/README.md",
-        "source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+        "source_blob_sha": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
         "previous_source_blob_sha": "7f610b8ca80ff9bc7ba7f95f3209430c3481891d",
         "previous_category": [
           2,
           "metodologia"
         ],
         "category_verdict": "confirmed",
-        "note": "Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda",
+        "note": "Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.",
         "checks": [
           "identity",
           "category",
@@ -15885,7 +15889,7 @@
       "desc": "Colección de Addy Osmani con skills de ingeniería para especificar, planificar, construir, verificar y revisar software con agentes.",
       "stack": "Node.js y un agente compatible;  instalar solo las skills necesarias",
       "repo": "https://github.com/addyosmani/agent-skills",
-      "install": "npx skills add addyosmani/agent-skills            # install all 25 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
+      "install": "npx skills add addyosmani/agent-skills --skill interview-me   # una sola skill\nnpx skills add addyosmani/agent-skills --list                 # ver las 26 antes de instalar",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas",
@@ -19329,10 +19333,10 @@
         "local_note": "El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar",
         "cost_note": "Las skills consumen el agente; no suministran un modelo ni créditos de API",
         "hardware_note": "Claude Code o Codex;  carpeta de prueba para la primera skill",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-05",
         "review": "documented",
         "sources": [
-          "https://github.com/mattpocock/skills/blob/main/README.md"
+          "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md"
         ],
         "source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
         "antigravity": "not_documented"
@@ -19346,21 +19350,21 @@
           " carpeta de prueba para la primera skill"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "Instala el plugin en tu agente o copia las skills con npx skills; usa un solo método por agente.",
+          "En un repositorio de prueba, ejecuta /setup-matt-pocock-skills una vez para elegir gestor de incidencias, etiquetas y documentación de dominio.",
+          "Describe una función pequeña y ejecuta /grill-with-docs; responde sus preguntas hasta cerrar el plan.",
+          "Convierte el plan con /to-spec y /to-tickets, y revisa los tickets antes de pedir /implement."
         ],
         "command": "claude plugin install mattpocock-skills@claude-plugins-official",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+        "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
         "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "checked_at": "2026-12-05"
       },
       "first_try": {
-        "action": "Elige una skill de ingeniería e invócala sobre una tarea acotada",
-        "success": "El agente aplica la skill y produce el artefacto que esa tarea pide",
+        "action": "Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña",
+        "success": "El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -19375,8 +19379,8 @@
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
-        "source": "https://github.com/mattpocock/skills/blob/main/README.md",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md",
         "source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
         "previous_source_blob_sha": "f7038f139299985eea6c3e18398dbafb379a0010",
         "previous_category": [
@@ -40850,14 +40854,16 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
-        "subscription_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
+        "subscription_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
         "local_note": "Documenta los tres clientes; instalar CLI o MCP no vuelve local la generación ni evita los cupos de NotebookLM",
         "cost_note": "No exige clave LLM propia; cuenta y límites de Google, servicios y agente anfitrión tienen condiciones separadas",
         "hardware_note": "Python; cuenta Google; cliente MCP; sesión del navegador",
         "checked_at": "2026-11-15",
         "review": "documented",
         "sources": [
-          "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md"
+          "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/main/README.md",
+          "https://developers.google.com/notebook/docs",
+          "https://developers.google.com/notebook/docs/mcp"
         ],
         "source_blob_sha": "135773a47139ec4886db3e01e82aeb6c54e707eb",
         "antigravity": "connector"
@@ -40932,7 +40938,7 @@
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "avoid_if": "Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.",
       "combines_with": [
         "claude-code",
         "codex",
@@ -40973,7 +40979,7 @@
         "hardware": "prerequisites",
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
-        "subscription_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
+        "subscription_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.",
         "local_note": "API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google",
         "cost_note": "Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados",
         "hardware_note": "Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba",
@@ -40981,7 +40987,9 @@
         "review": "documented",
         "sources": [
           "https://github.com/teng-lin/notebooklm-py/blob/main/README.md",
-          "https://antigravity.google/docs/ide-mcp"
+          "https://antigravity.google/docs/ide-mcp",
+          "https://developers.google.com/notebook/docs",
+          "https://developers.google.com/notebook/docs/mcp"
         ],
         "source_blob_sha": "9517d87a7467a95613b598c187392ea1bf34f827",
         "antigravity": "connector"
@@ -41056,7 +41064,7 @@
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
       "choose_if": "Tu objetivo encaja con estos ejemplos: Automatizar consultas documentales; Exportar mapas o resúmenes propios",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "avoid_if": "Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.",
       "combines_with": [
         "claude-code",
         "codex",
@@ -46241,6 +46249,134 @@
       "alt": []
     },
     {
+      "id": "auto-ontology",
+      "name": "NVIDIA Auto Ontology",
+      "cat": 10,
+      "role": "platform",
+      "exec": "hybrid",
+      "setup": "heavy",
+      "complejidad": 3,
+      "puntuacion": 69,
+      "grupo": null,
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "ontología",
+        "text-to-sql",
+        "capa semántica",
+        "mcp",
+        "postgres"
+      ],
+      "routes": [
+        "claude",
+        "codex",
+        "local_model",
+        "api"
+      ],
+      "access": {
+        "api": "depends",
+        "local_model": "supported",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Revisión documental del README y del estado de CI del commit d1bc33e. Alexandría no instaló la pila ni conectó clientes MCP.",
+        "api_note": "Necesita cuatro modelos (razonamiento, rápido, embeddings y reordenación). Por defecto usa la clave de build.nvidia.com; también acepta NIM autoalojado o cualquier endpoint compatible con OpenAI que admita salida estructurada.",
+        "subscription_note": "El servidor MCP de solo lectura usa HTTP; su documentación muestra Cursor y Claude Desktop, y otros clientes MCP como Claude Code o Codex pueden conectarse del mismo modo. Cada llamada se ejecuta con los permisos del usuario que inició sesión en Auto Ontology; el modelo del agente y los modelos de la ontología se pagan por separado.",
+        "local_note": "Puedes apuntar cada rol a modelos propios con <ROLE>_ENDPOINT, <ROLE>_API_KEY y <ROLE>_MODEL. Usa el mismo modelo de embeddings para la ingesta y las consultas.",
+        "cost_note": "El código es Apache-2.0. build.nvidia.com anuncia inferencia gratuita con sus modelos, sujeta a límites de uso; revisa sus condiciones. Los endpoints propios consumen tu hardware o tu proveedor.",
+        "hardware_note": "Docker con Compose v2, uv y una base de datos de prueba. Con modelos remotos funciona sin GPU local.",
+        "checked_at": "2026-12-05",
+        "review": "documented",
+        "sources": [
+          "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+          "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md",
+          "https://github.com/NVIDIA/auto-ontology/actions/runs/47274669889",
+          "https://build.nvidia.com"
+        ],
+        "mode": "software",
+        "source_blob_sha": "dab30a8564e8eea1205c651467329b12615e368d"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "En una máquina de confianza con Docker Compose v2 y uv, clona el repositorio y copia .env.example como .env.",
+          "Escribe la clave de modelos y sustituye cada contraseña de ejemplo: Compose publica todos los servicios en el equipo.",
+          "Arranca solo Postgres con docker compose up -d --wait postgres, carga la base de ejemplo con el script de auto-ontology-eval y arranca el resto con docker compose up -d --build.",
+          "Entra con la cuenta de administrador, activa la compilación semántica en Settings y espera a que termine antes de preguntar en Chat."
+        ],
+        "command": "docker compose up -d --build",
+        "command_status": "documented",
+        "entry_url": "https://github.com/NVIDIA/auto-ontology/blob/d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755/README.md#quickstart",
+        "source": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+        "checked_at": "2026-12-05",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Con la base de ejemplo Wide World Importers cargada, pregunta en Chat por los ingresos de USB food flash drive - sushi roll en Pennsylvania en junio de 2015",
+        "success": "La respuesta indica 588,80 dólares a partir de 3 líneas de factura y muestra la consulta SQL que la produjo",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md",
+        "source_blob_sha": "dab30a8564e8eea1205c651467329b12615e368d",
+        "previous_category": [
+          10,
+          "bi"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Revisión documental del README en el commit d1bc33e, con la CI de ese commit en verde (pruebas con Postgres y construcción de imagen). La primera prueba y la respuesta esperada salen del README; Alexandría no las ejecutó.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.",
+      "desc": "Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL.",
+      "stack": "Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml",
+      "repo": "https://github.com/NVIDIA/auto-ontology",
+      "install": "docker compose up -d --build",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Dar a un agente definiciones comunes de ingresos, clientes y pedidos antes de que escriba SQL; Comprobar si una pregunta de negocio se puede responder con los datos disponibles antes de calcularla",
+      "avoid_if": "Solo necesitas un panel de gráficos o no puedes mantener una pila Docker con varios servicios y puertos expuestos.",
+      "combines_with": [
+        "claude-code",
+        "codex",
+        "mcp-inspector",
+        "vllm",
+        "litellm"
+      ],
+      "alt": [
+        "wrenai"
+      ]
+    },
+    {
       "id": "awesome-bigdata",
       "name": "awesome-bigdata",
       "cat": 10,
@@ -46847,7 +46983,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 69,
+      "puntuacion": 68,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47090,7 +47226,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 58,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47928,7 +48064,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 68,
+      "puntuacion": 67,
       "grupo": "g-mapas-web-interactivos",
       "mcp": false,
       "prov": [],
@@ -48652,7 +48788,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 72,
+      "puntuacion": 71,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -49023,7 +49159,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 70,
+      "puntuacion": 69,
       "grupo": "g-librerias-de-graficos",
       "mcp": false,
       "prov": [],
@@ -49872,7 +50008,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -50110,7 +50246,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -50230,7 +50366,9 @@
         "langchain",
         "superset"
       ],
-      "alt": []
+      "alt": [
+        "auto-ontology"
+      ]
     },
     {
       "id": "chainner",
@@ -51825,6 +51963,133 @@
       "alt": []
     },
     {
+      "id": "auto-editor",
+      "name": "Auto-Editor",
+      "cat": 12,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 60,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "video",
+        "silencios",
+        "edición automática",
+        "cli",
+        "nim"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "local_model"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "supported",
+        "claude_code": "host",
+        "codex": "host",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Revisión documental del README, la página de instalación y el código de licencias de la versión 31.11.0. Alexandría no ejecutó el programa.",
+        "api_note": "Cortar por silencio o por movimiento no usa IA. La orden auto-editor whisper transcribe en tu equipo con un modelo de Whisper o Parakeet que descargas aparte, y con eso puedes cortar según lo que se dice.",
+        "subscription_note": "El repositorio publica una skill que se instala con npx skills add WyattBlue/auto-editor para que un agente use la CLI; el agente consume su propio plan.",
+        "local_note": "El corte básico y el render ocurren en tu equipo sin modelo. Para transcribir, descarga un modelo ggml de Whisper o Parakeet; en macOS 26 también puede usar el transcriptor de Apple.",
+        "cost_note": "El código es de dominio público (Unlicense). Sin clave de pago, el ejecutable reduce el render a 3200×1800 como máximo (720×576 con varias fuentes); exportar líneas de tiempo con varias fuentes y la acción add exigen clave. La app en línea y la de escritorio tienen recursos propietarios.",
+        "hardware_note": "Equipo con Windows, macOS o Linux y espacio para el video de salida.",
+        "checked_at": "2026-12-05",
+        "review": "documented",
+        "sources": [
+          "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+          "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/license.nim",
+          "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/src/render/format.nim",
+          "https://github.com/WyattBlue/auto-editor/actions/runs/46186873243",
+          "https://auto-editor.com/installing",
+          "https://github.com/WyattBlue/auto-editor/blob/5a4a5ee992eb45afaebbdc798ef7cfebd180c33f/skills/auto-editor-transcribe/SKILL.md"
+        ],
+        "mode": "software",
+        "source_blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Descarga el ejecutable de tu sistema desde la página de versiones o instálalo con brew install auto-editor; la página de instalación explica el aviso de desarrollador no identificado.",
+          "Copia un video corto de prueba en una carpeta nueva y ejecuta auto-editor seguido del nombre del archivo.",
+          "Revisa el archivo _ALTERED y ajusta el margen con --margin si los cortes quedan bruscos.",
+          "Si prefieres revisar los cortes en tu editor, repite con --export kdenlive, --export shotcut u otra opción de exportación."
+        ],
+        "command": "auto-editor path/to/your/video.mp4",
+        "command_status": "documented",
+        "entry_url": "https://auto-editor.com/installing",
+        "source": "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+        "checked_at": "2026-12-05",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas",
+        "success": "Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Quitar los silencios de una clase grabada antes de editarla a mano",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-05",
+        "source": "https://github.com/WyattBlue/auto-editor/blob/master/README.md",
+        "source_blob_sha": "c5d3bde7999cc30fe04dc9c924814ea99f513c8f",
+        "previous_category": [
+          12,
+          "edicion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Revisión documental del README, de la skill de transcripción y del código de licencias de la versión 31.11.0 (commit 5a4a5ee). La CI de ese commit compiló en Linux, macOS y Windows y ejecutó las pruebas en Linux y macOS. Alexandría no ejecutó el programa.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.",
+      "desc": "Corta de forma automática los silencios o tramos sin movimiento de un video y exporta el resultado o una línea de tiempo para tu editor.",
+      "stack": "Nim",
+      "repo": "https://github.com/WyattBlue/auto-editor",
+      "install": "auto-editor path/to/your/video.mp4",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos",
+      "avoid_if": "Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.",
+      "combines_with": [
+        "kdenlive",
+        "shotcut",
+        "claude-code",
+        "whisperx"
+      ],
+      "alt": []
+    },
+    {
       "id": "cap",
       "name": "Cap",
       "cat": 12,
@@ -52809,7 +53074,8 @@
       "combines_with": [
         "ffmpeg",
         "whisper",
-        "obs-studio"
+        "obs-studio",
+        "auto-editor"
       ],
       "alt": [
         "shotcut",
@@ -54036,7 +54302,8 @@
       "combines_with": [
         "ffmpeg",
         "whisper-cpp",
-        "obs-studio"
+        "obs-studio",
+        "auto-editor"
       ],
       "alt": [
         "kdenlive",

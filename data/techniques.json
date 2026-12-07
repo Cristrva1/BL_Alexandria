@@ -152,18 +152,25 @@
         "Elige la verificación que debe pasar antes de cerrar una tarea, por ejemplo las pruebas o el linter.",
         "Configura un hook Stop que ejecute esa verificación y envíe su salida a stderr.",
         "Haz que el script termine con código 2 cuando falle, para que Claude reciba el error y lo corrija.",
-        "Rompe algo a propósito y comprueba que el agente vuelve a intentarlo."
+        "Rompe algo a propósito y comprueba que el agente vuelve a intentarlo.",
+        "En Antigravity el mecanismo es otro: declara el hook Stop en .agents/hooks.json y haz que el script escriba en su salida {\"decision\": \"continue\", \"reason\": \"…\"} cuando la verificación falle. Revisa antes el campo continuationActive para no encerrar al agente en un bucle.",
+        "Añade una revisión en solo lectura del diff de las pruebas que liste las aserciones eliminadas, relajadas u omitidas y los mocks nuevos que ocultan llamadas reales. Una prueba en verde que perdió sus aserciones no demuestra nada."
       ],
       "why": "Convierte una instrucción que el modelo podría pasar por alto en un control que se ejecuta siempre.",
-      "caution": "Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar.",
+      "caution": "Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.",
       "tools": [
-        "Claude Code"
+        "Claude Code",
+        "Antigravity"
       ],
       "github": [],
       "sources": [
         {
           "title": "Documentación de hooks de Claude Code",
           "url": "https://code.claude.com/docs/en/hooks"
+        },
+        {
+          "title": "Documentación de hooks de Google Antigravity",
+          "url": "https://antigravity.google/docs/hooks/"
         }
       ],
       "commands": [
@@ -293,6 +300,62 @@
       "commands": []
     },
     {
+      "id": "regla-de-dos-para-agentes",
+      "title": "Regla de dos: qué no debe reunir un agente en una misma sesión",
+      "area": "agentes",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Un agente que lee texto ajeno, accede a datos privados y puede actuar o enviar información queda a merced de una instrucción escondida. Limita cada sesión a dos de esas tres capacidades y autoriza cada acción con la identidad del usuario.",
+      "steps": [
+        "Anota, para cada agente o automatización, qué texto no confiable lee (correos, webs, tickets, archivos subidos o resultados de herramientas), a qué datos privados o sistemas accede y qué puede cambiar o enviar hacia fuera.",
+        "Si una misma sesión reúne las tres capacidades, quita una: por ejemplo, resume correos ajenos en una sesión sin herramientas de envío. Si de verdad necesitas las tres, exige aprobación humana antes de cada acción.",
+        "Revisa todas las salidas, no solo el correo: una petición HTTP, una imagen cargada desde una URL o un enlace que alguien puede pulsar también sirven para sacar datos.",
+        "En cada herramienta que el agente pueda llamar, toma el usuario y la cuenta de la sesión autenticada y comprueba su permiso sobre el registro pedido. Un user_id o un order_id escrito por el modelo no autoriza nada. Si construyes un servidor MCP, no reenvíes tokens que no se emitieron para él.",
+        "Para revisar un proyecto propio, instala la skill vulnerability-scanner de claude-code-templates en una copia de prueba y pide una auditoría en solo lectura. Trata cada hallazgo como una pista hasta que lo reproduzcas."
+      ],
+      "why": "Hoy no se puede detectar de forma fiable la inyección de instrucciones. Limitar lo que el agente combina reduce el daño aunque un texto malicioso logre engañarlo.",
+      "caution": "La regla reduce el riesgo, no lo elimina. La skill es de terceros y el comando instala la versión más reciente: lee sus tres archivos antes y úsala solo en código propio o con autorización. Sus hallazgos no sustituyen una revisión humana.",
+      "tools": [
+        "Claude Code",
+        "claude-code-templates",
+        "vulnerability-scanner"
+      ],
+      "github": [
+        "davila7/claude-code-templates"
+      ],
+      "sources": [
+        {
+          "title": "Meta AI: Agents Rule of Two, un enfoque práctico para la seguridad de agentes",
+          "url": "https://ai.meta.com/blog/practical-ai-agent-security/"
+        },
+        {
+          "title": "Simon Willison: la tríada letal para agentes de IA",
+          "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
+        },
+        {
+          "title": "OWASP API Security: autorización rota a nivel de objeto (API1:2023)",
+          "url": "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization"
+        },
+        {
+          "title": "Model Context Protocol: buenas prácticas de seguridad",
+          "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices"
+        },
+        {
+          "title": "Skill vulnerability-scanner en Claude Code Templates",
+          "url": "https://www.aitmpl.com/component/skills/security/vulnerability-scanner"
+        }
+      ],
+      "commands": [
+        {
+          "title": "Instalar la skill vulnerability-scanner en el proyecto",
+          "text": "npx claude-code-templates@latest --skill security/vulnerability-scanner",
+          "where": "Terminal, en la raíz de una copia de prueba del proyecto",
+          "effect": "Descarga claude-code-templates con npx y escribe tres archivos en .claude/skills/vulnerability-scanner/: SKILL.md y dos referencias. No ejecuta ningún escaneo.",
+          "source": "https://www.aitmpl.com/component/skills/security/vulnerability-scanner"
+        }
+      ]
+    },
+    {
       "id": "describir-el-problema-y-el-dominio",
       "title": "Contarle al agente el problema, no la solución, con tu vocabulario",
       "area": "agentes",
@@ -304,7 +367,7 @@
         "Deja que el agente pregunte y proponga opciones antes de elegir una.",
         "Crea un glosario breve con los términos de tu negocio y pide que los use en nombres y explicaciones.",
         "Si el código usa otros nombres, pide una refactorización para que refleje ese glosario.",
-        "Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar."
+        "Convierte un término de ingeniería en un resultado comprobable. En vez de pedir un sistema robusto, describe qué debe ver la persona si la búsqueda agota su tiempo y qué prueba debe pasar. La técnica «Doce términos de ingeniería para pedir cambios revisables» reúne los más útiles."
       ],
       "why": "El agente tiene margen para encontrar una solución mejor y el código queda alineado con cómo habla tu equipo.",
       "caution": "Es una recomendación de práctica, no un resultado medido; en cambios muy pequeños puede bastar con pedirlos directamente.",
@@ -325,6 +388,52 @@
         {
           "title": "Criterios de éxito y ejemplos de prompts de Anthropic",
           "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+        }
+      ],
+      "commands": []
+    },
+    {
+      "id": "doce-terminos-de-ingenieria-para-pedir-cambios",
+      "title": "Doce términos de ingeniería para pedir cambios revisables",
+      "area": "agentes",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Nombrar el término técnico adecuado, como idempotencia, invariante o interruptor de función (feature flag), le dice al agente qué garantía debe cumplir el cambio y te deja algo concreto que comprobar en el diff y en las pruebas.",
+      "steps": [
+        "Antes de pedir el cambio, decide qué no puede fallar y nómbralo: idempotencia (idempotency: repetir la operación no duplica su efecto), invariante (invariant: una regla que nunca se rompe), fuente única de verdad (single source of truth: cada dato vive en un solo lugar) o cláusulas de guarda (guard clauses: salir pronto ante una entrada inválida).",
+        "Para una función nueva, pide una bala trazadora (tracer bullet): el recorrido más corto que funcione de punta a punta, por ejemplo del formulario de contacto a la base de datos y de vuelta, antes de añadir el resto.",
+        "Para un cambio arriesgado, limita el radio de impacto (blast radius: lo que se rompería si algo falla) a un módulo y entrega el código detrás de un interruptor de función (feature flag) apagado por defecto, para activarlo o revertirlo sin volver a desplegar.",
+        "Para refactorizar o probar, pide pruebas de referencia (golden tests) que congelen la salida actual antes de tocar el código; una costura (seam: un punto donde cambiar un servicio externo por uno falso sin editar el resto); un módulo profundo (deep module: mucha lógica detrás de una interfaz pequeña), y pruebas basadas en propiedades (property-based tests) que comprueben una regla con muchas entradas generadas.",
+        "Para llamadas a otros servicios, pide reintentos con espera exponencial y una variación aleatoria (exponential backoff con jitter, para que los clientes no reintenten todos a la vez), con un máximo de intentos, y una clave de idempotencia (idempotency key: un identificador con el que el servidor reconoce una petición repetida) si la operación cobra o crea registros.",
+        "Combina dos o tres términos en un mismo encargo y comprueba en el diff que se cumplen. Por ejemplo: «Haz idempotente el endpoint de reservas con una clave de idempotencia y añade una prueba que envíe dos veces la misma petición y verifique que solo queda una reserva»."
+      ],
+      "why": "Un término preciso convierte una petición vaga en un criterio verificable y evita cambios tan grandes que nadie puede revisarlos.",
+      "caution": "La lista procede de una publicación con ejemplos ilustrativos, sin resultados medidos. Si no conoces un término, pide primero al agente que te lo explique con un ejemplo de tu proyecto: nombrarlo no garantiza que el código lo cumpla.",
+      "tools": [
+        "Claude Code",
+        "Codex"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "Publicación en X con doce términos y ejemplos de prompts",
+          "url": "https://x.com/vineerpasam/status/2128536866387636702"
+        },
+        {
+          "title": "Stripe: peticiones idempotentes",
+          "url": "https://docs.stripe.com/api/idempotent_requests"
+        },
+        {
+          "title": "AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter",
+          "url": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter"
+        },
+        {
+          "title": "Martin Fowler: Feature Toggles (feature flags)",
+          "url": "https://martinfowler.com/articles/feature-toggles.html"
+        },
+        {
+          "title": "Hypothesis: pruebas basadas en propiedades para Python",
+          "url": "https://hypothesis.readthedocs.io/en/latest/"
         }
       ],
       "commands": []
@@ -784,13 +893,14 @@
       "level": "intermedio",
       "summary": "Trabaja con un modelo más barato en la sesión principal y deja que uno superior actúe como asesor solo al cerrar un plan, ante errores que se repiten y antes de dar el trabajo por terminado.",
       "steps": [
-        "Actualiza Claude Code: el modo advisor requiere la v2.1.321 o superior.",
-        "Inicia la sesión con un modelo principal y un asesor, por ejemplo Sonnet con Opus como asesor.",
-        "Añade en CLAUDE.md una línea que diga cuándo consultar al asesor; sin ella puede no activarse nunca.",
-        "Haz una copia de tu configuración y pide ver el diff antes de aplicar cambios a settings.json."
+        "Actualiza Claude Code. Fable 5.2 como asesor requiere la v2.1.321 o superior; la documentación indica la versión mínima de cada pareja de modelos.",
+        "Inicia la sesión con un modelo principal y un asesor del mismo nivel o superior, por ejemplo Sonnet con Opus como asesor.",
+        "Claude decide cuándo consultar al asesor. Si lo quieres en un momento concreto, pídelo en el mensaje o deja la regla en CLAUDE.md.",
+        "Haz una copia de tu configuración y pide ver el diff antes de aplicar cambios a settings.json.",
+        "Para apagarlo, usa /advisor off o elige No advisor en el selector de /advisor. Con CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1 queda desactivado por completo y se ignora advisorModel."
       ],
       "why": "Reservas los tokens caros para los momentos en que más valen.",
-      "caution": "El ahorro de 3,4 veces y la afirmación de que el asesor Fable no consume el límite semanal no están verificados; confírmalo en la documentación oficial y en la de tu plan.",
+      "caution": "El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas. El ahorro de 3,4 veces es del autor y no está verificado.",
       "tools": [
         "Claude Code",
         "Sonnet 5.5",
@@ -829,7 +939,14 @@
           "title": "Gestionar el modo advisor en la sesión",
           "text": "/advisor",
           "where": "Dentro de una sesión de Claude Code",
-          "effect": "Accede al modo advisor desde la sesión; consulta en la documentación oficial qué opciones ofrece.",
+          "effect": "Abre el selector para elegir el modelo asesor o No advisor. La elección se guarda en advisorModel de tu configuración de usuario.",
+          "source": "https://code.claude.com/docs/en/advisor"
+        },
+        {
+          "title": "Apagar el asesor en la sesión",
+          "text": "/advisor off",
+          "where": "Dentro de una sesión de Claude Code",
+          "effect": "Desactiva el asesor. Activarlo o desactivarlo no invalida la caché del modelo principal.",
           "source": "https://code.claude.com/docs/en/advisor"
         },
         {
@@ -991,6 +1108,7 @@
       "level": "intermedio",
       "summary": "El gasto de un agente autónomo depende de cuántas veces se activa, cuánto contexto carga, cuántos pasos da y cuánto se ramifica. Sumar varios ajustes modestos suele ahorrar más que un solo cambio drástico.",
       "steps": [
+        "Antes de cambiar nada, pide al agente una tabla de sus rutinas con ejecuciones por semana y una lista de lo que más consume, y aprueba los cambios uno a uno. El prompt «Auditar qué consume un agente que trabaja solo» del manual sirve de punto de partida.",
         "Cambia rutinas programadas por disparadores reales, como un correo, una mención o un evento de GitHub.",
         "Recorta el perfil y la memoria que viajan en cada paso y sustituye conversaciones largas por una nota de traspaso breve.",
         "Da a cada tarea una meta y una regla de parada: si falla dos veces, que se detenga y pregunte.",
@@ -2410,7 +2528,7 @@
         "Verifica que el píxel y la API de conversiones registren los eventos que te importan.",
         "Revisa la ventana de atribución y compara CPA, ROAS y MER, además del valor de vida del cliente frente a su costo de adquisición.",
         "Empieza con un presupuesto diario pequeño y busca ángulos creativos en las reseñas de tus clientes.",
-        "Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia.",
+        "Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia. Meta describe la fatiga creativa como una tasa de clics que baja y un costo por acción que sube cuando el mismo público ve la misma pieza; en ese caso prueba otra imagen o video antes de subir el presupuesto.",
         "Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.",
         "Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto."
       ],
@@ -2426,6 +2544,10 @@
         {
           "title": "Normas de publicidad y páginas de destino de Meta",
           "url": "https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices"
+        },
+        {
+          "title": "Meta Marketing API: aviso de fatiga creativa",
+          "url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/ads-webhooks/creative-fatigue"
         },
         {
           "title": "Reel con diez conceptos de Meta Ads",
@@ -2590,6 +2712,7 @@
       "summary": "Con los datos de Search Console y el mapa del sitio de la competencia, encuentra huecos y refuerza páginas que ya reciben impresiones en posiciones intermedias.",
       "steps": [
         "Exporta de Search Console las consultas con impresiones en posiciones 5 a 15 o en la segunda página.",
+        "Para encontrar preguntas largas, filtra las consultas con la opción Custom (regex) y la expresión ^\\S+(\\s+\\S+){3,}$, que deja las de cuatro palabras o más. Search Console usa la sintaxis RE2.",
         "Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.",
         "Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.",
         "Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas."
@@ -2603,6 +2726,10 @@
       ],
       "github": [],
       "sources": [
+        {
+          "title": "Ayuda de Search Console: filtros avanzados del informe de rendimiento",
+          "url": "https://support.google.com/webmasters/answer/17011165"
+        },
         {
           "title": "Reel sobre analizar el SEO de la competencia",
           "url": "https://www.instagram.com/reel/De95jXvMeT7/"
@@ -3188,12 +3315,16 @@
         "Dibuja paso a paso el proceso actual y el futuro.",
         "Escribe un documento de requisitos con lo que se construye y los resultados esperados, y un plan de implementación por etapas.",
         "Planea la capacitación y un ciclo de revisión periódica para que la automatización no se abandone.",
-        "Si usas n8n, prueba un borrador con una solicitud de visita ficticia y otra con un dato obligatorio vacío. Introduce los ejemplos con Edit Fields y fija la salida del nodo para repetir la prueba manual. Comprueba que una solicitud continúa y la otra queda para revisión. Sustituye el CRM y la mensajería por salidas de prueba."
+        "Antes de activar el flujo, pruébalo con una solicitud ficticia completa y otra con un dato obligatorio vacío. Comprueba que la primera continúa y la segunda queda para revisión humana. En Activepieces, cada paso se prueba con Test Step y el flujo no se ejecuta hasta pulsar Publish."
       ],
       "why": "Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.",
-      "caution": "Los datos fijados sirven para ejecuciones manuales en desarrollo. n8n los ignora al ejecutar el flujo en producción. Antes de activar el flujo, comprueba las conexiones y la autorización para escribir o enviar.",
-      "tools": [],
-      "github": [],
+      "caution": "Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.",
+      "tools": [
+        "Activepieces"
+      ],
+      "github": [
+        "activepieces/activepieces"
+      ],
       "sources": [
         {
           "title": "Reel sobre seis documentos previos a automatizar",
@@ -3204,8 +3335,12 @@
           "url": "https://www.instagram.com/reel/Dbb34dLEvl0/"
         },
         {
-          "title": "Datos de prueba y fijación de salidas en n8n",
-          "url": "https://docs.n8n.io/build/work-with-data/pin-and-mock-data"
+          "title": "Activepieces: probar cada paso al construir un flujo",
+          "url": "https://www.activepieces.com/docs/flows/passing-data"
+        },
+        {
+          "title": "Activepieces: publicar un flujo",
+          "url": "https://www.activepieces.com/docs/flows/publishing-flows"
         }
       ],
       "commands": []
@@ -4121,6 +4256,12 @@
       "name": "ByteByteGo Big Archive · Diseño de sistemas",
       "url": "https://blog.bytebytego.com/p/free-system-design-pdf-158-pages",
       "purpose": "Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.",
+      "area": "aprender"
+    },
+    {
+      "name": "LLM Visualization",
+      "url": "https://bbycroft.net/llm",
+      "purpose": "Recorrido interactivo en 3D por un modelo tipo GPT, capa por capa, desde el navegador y sin cuenta; el código es abierto (MIT).",
       "area": "aprender"
     }
   ]

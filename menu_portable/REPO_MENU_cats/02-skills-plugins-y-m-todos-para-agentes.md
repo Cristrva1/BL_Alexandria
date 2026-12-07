@@ -13,7 +13,7 @@ role=skill · exec=local · setup=easy · mcp=False · prov=— · tags=skills,c
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Dentro del agente: skills o instrucciones
-- Modelos locales: La función básica no necesita un modelo. Antigravity tiene una guía propia y limitaciones de comandos en algunas versiones; usa las skills subyacentes cuando corresponda
+- Modelos locales: La función básica no necesita un modelo. Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos heredados no aparecen aunque el plugin se instale, y en GitHub Copilot las skills se usan por su nombre.
 - Coste: Consumo del agente que ya utilizas. El repositorio aporta instrucciones; el modelo se factura por el acceso del agente
 - Equipo: Preparación según la ruta elegida. Node.js y un agente compatible;  instalar solo las skills necesarias
 **Repo:** https://github.com/addyosmani/agent-skills
@@ -21,16 +21,16 @@ role=skill · exec=local · setup=easy · mcp=False · prov=— · tags=skills,c
 **Instalación** [+]:
 
 ```
-npx skills add addyosmani/agent-skills            # install all 25 skills
-npx skills add addyosmani/agent-skills --list     # browse before installing
+npx skills add addyosmani/agent-skills --skill interview-me   # una sola skill
+npx skills add addyosmani/agent-skills --list                 # ver las 26 antes de instalar
 ```
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Pide una revisión de calidad sobre un cambio pequeño del proyecto
-**Qué comprobar:** La revisión aplica los criterios de la skill y señala archivos concretos
+**Primera prueba propuesta:** Instala solo la skill interview-me y pídele que te entreviste sobre una función pequeña antes de escribir código
+**Qué comprobar:** El agente hace una pregunta cada vez y termina con un resumen de lo que quieres construir
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `codex`, `gemini-cli`, `plugins`
 **Alternativas (elige una):** `superpowers`
@@ -924,8 +924,8 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Elige una skill de ingeniería e invócala sobre una tarea acotada
-**Qué comprobar:** El agente aplica la skill y produce el artefacto que esa tarea pide
+**Primera prueba propuesta:** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña
+**Qué comprobar:** El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `claude-plugins-official`, `codex`, `plugins`
 

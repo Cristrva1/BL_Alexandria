@@ -33,6 +33,7 @@ Escrito en C++ con Qt, KDE Frameworks y MLT (que usa FFmpeg). Se instala desde k
 | [FFmpeg](ffmpeg.md) | Kdenlive usa FFmpeg a través de MLT para decodificar y renderizar. | Viene con los paquetes oficiales; comprueba la versión en la configuración si fallan códecs. |
 | [whisper](whisper.md) | La función de voz a texto de Kdenlive puede usar Whisper para generar subtítulos. | Instala Whisper desde la configuración de voz a texto; después genera los subtítulos. |
 | [OBS Studio](obs-studio.md) | Las grabaciones de OBS Studio se montan en Kdenlive (combinación por arquitectura). | Graba con OBS; después importa los clips en Kdenlive. |
+| [Auto-Editor](auto-editor.md) | Combinación recíproca: Auto-Editor lo enlaza como «Abre la línea de tiempo que genera `--export kdenlive` para revisar los cortes». | Orden indicado desde Auto-Editor: Corta primero con auto-editor y abre el proyecto en Kdenlive. |
 
 **Notas:** Alternativas (elige una): shotcut, opencut. Reporta incidencias y contribuye en invent.kde.org, no en el espejo de GitHub.
 

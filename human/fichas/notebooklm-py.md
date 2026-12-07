@@ -40,11 +40,11 @@ Biblioteca Python asíncrona con CLI, un servidor REST local con rutas protegida
 | [Codex CLI](codex.md) | También soportado como agente para la skill. | Igual que con Claude Code; usa un solo agente por flujo. |
 | [obsidian-second-brain](obsidian-second-brain.md) | El README propone ejecutar la CLI desde la raíz de una bóveda de Obsidian para que informes y mapas queden como archivos (combinación por arquitectura con esta plantilla). | Configura la bóveda primero; ejecuta la CLI desde su carpeta raíz. |
 
-**Notas:** Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno.
+**Notas:** Se retiró la combinación con notebooklm-mcp-cli: ambos son clientes no oficiales de la misma API y se solapan; elige uno. Ruta oficial (revisada el 2026-12-05): proyecto de Google Cloud con notebook.googleapis.com activada, OAuth sin claves de API, haber entrado una vez en notebook.google.com y el servidor MCP remoto https://notebook.googleapis.com/mcp con siete herramientas para cuadernos y fuentes. Google indica que es gratuita durante la vista previa, con límites de solicitudes por minuto y de capacidad (en el plan gratuito, 100 cuadernos con 50 fuentes cada uno).
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v0.8.6 (2026-10-29) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/teng-lin/notebooklm-py/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/teng-lin/notebooklm-py/blob/main/README.md) · [2](https://developers.google.com/notebook/docs) · [3](https://developers.google.com/notebook/docs/mcp) · [4](https://developers.google.com/notebook/docs/rate-limits)</sub>
 
 ## Acceso, coste y equipo
 
@@ -60,7 +60,7 @@ Estado en GitHub: activo · último push 2026-11-15 · última versión publicad
 | Coste | El coste depende del proveedor o la ruta. Usa tu cuenta y cupos de NotebookLM, no una API local de modelo; el agente y los planes Google tienen límites separados |
 | Equipo | Preparación según la ruta elegida. Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba |
 
-API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google
+API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.
 
 ## Cómo empezar
 
@@ -108,9 +108,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Automatizar consultas documentales; Exportar mapas o resúmenes propios | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| Tu objetivo encaja con estos ejemplos: Automatizar consultas documentales; Exportar mapas o resúmenes propios | Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook. |
 
-**Limitaciones:** API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google
+**Limitaciones:** API no oficial con endpoints que pueden cambiar; los archivos descargados quedan locales pero la generación ocurre en Google. Google ofrece además la API oficial de Gemini Notebook y un servidor MCP remoto en vista previa pública, solo para cuentas personales: crean y gestionan cuadernos y fuentes con OAuth, sin generar audio ni video. Si eso te basta, empieza por la ruta oficial.
 
 ## Stack y modelos
 
@@ -131,6 +131,8 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 
 - [Fuente 1](https://github.com/teng-lin/notebooklm-py/blob/main/README.md)
 - [Fuente 2](https://antigravity.google/docs/ide-mcp)
+- [Fuente 3](https://developers.google.com/notebook/docs)
+- [Fuente 4](https://developers.google.com/notebook/docs/mcp)
 
 ---
 

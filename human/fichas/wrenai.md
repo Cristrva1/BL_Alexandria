@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0). Fuente: [LICENSE](https://github.com/Canner/WrenAI/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -117,6 +117,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 - **Stack:** Python; Node para skills; base o muestra jaffle_shop; agente
 - **Etiquetas:** `analytics` `data` `agents` `python`
 - **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+
+## Alternativas (elige una)
+
+| Repo | ⭐ | Qué hace |
+|---|---:|---|
+| [NVIDIA Auto Ontology](auto-ontology.md) | 19.3k | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para responder preguntas con su SQL. |
 
 ## Enlaces
 

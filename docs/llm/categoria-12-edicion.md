@@ -1,6 +1,6 @@
 # Alexandría para agentes · Edición, grabación y subtítulos
 
-Categoría 12 «Editar, grabar y generar video» › subcategoría `edicion`. 14 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 12 «Editar, grabar y generar video» › subcategoría `edicion`. 15 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=12&sub=edicion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -25,6 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `lossless-cut` | App de escritorio para cortar, unir y remuxar video y audio sin recodificar, en… | 1 Básico | 63 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `opencut` | Editor de video abierto cuya versión clásica puede probarse en la web mientras… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
 | `concat` | Editor de video local con interfaz y mecanismos de automatización mediante… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `auto-editor` | Corta de forma automática los silencios o tramos sin movimiento de un video y… | 1 Básico | 60 | Unlicense (OSI permisiva) | sin grupo |
 | `handbrake` | Transcodificador de vídeo libre para Linux, macOS y Windows con interfaz… | 1 Básico | 60 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `shotcut` | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de… | 1 Básico | 60 | GPL-3.0 (OSI copyleft) | alternativa |
 | `davinci-resolve-mcp` | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
@@ -123,6 +124,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `yt-dlp` [4/social]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Está en beta; MCP puede usar la ventana o un proceso separado y sus modos tienen límites distintos al editar el mismo proyecto.
 
+### Auto-Editor (`auto-editor`)
+
+- **Repo:** https://github.com/WyattBlue/auto-editor · Unlicense · nivel 1 · 60/100
+- **Qué es:** Aplicación de línea de comandos de dominio público (Unlicense) que hace la primera pasada de edición de un video o audio: quita el «espacio muerto», normalmente los silencios.
+- **Cuándo elegirlo:** Casos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos. Evítalo si Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.
+- **Requisitos:** nivel 1: preparación sencilla; Nim; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `auto-editor path/to/your/video.mp4` — fuente: https://github.com/WyattBlue/auto-editor/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas Éxito: Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas
+- **Combina con:** `kdenlive`, `shotcut`, `claude-code` [20/terminal], `whisperx` [29/stt]
+
 ### HandBrake (`handbrake`)
 
 - **Repo:** https://github.com/HandBrake/HandBrake · GPL-2.0 · nivel 1 · 60/100
@@ -142,7 +153,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mltframework/shotcut/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala Shotcut desde shotcut.org, importa dos clips, córtalos en la línea de tiempo y exporta un MP4. Éxito: El MP4 exportado reproduce los dos clips con el corte aplicado.
-- **Combina con:** `ffmpeg`, `whisper-cpp` [29/stt], `obs-studio`
+- **Combina con:** `ffmpeg`, `whisper-cpp` [29/stt], `obs-studio`, `auto-editor`
 - **Alternativas:** `opencut`, `kdenlive`
 - **Riesgos y avisos:** Alternativas (elige una): kdenlive, opencut.
 
@@ -165,7 +176,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/KDE/kdenlive/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala Kdenlive desde kdenlive.org, crea un proyecto, añade clips a la línea de tiempo y renderiza un MP4. Éxito: El render termina y el archivo reproduce el montaje.
-- **Combina con:** `ffmpeg`, `whisper` [29/stt], `obs-studio`
+- **Combina con:** `ffmpeg`, `whisper` [29/stt], `obs-studio`, `auto-editor`
 - **Alternativas:** `opencut`, `shotcut`
 - **Riesgos y avisos:** Alternativas (elige una): shotcut, opencut. Reporta incidencias y contribuye en invent.kde.org, no en el espejo de GitHub.
 

@@ -24,7 +24,7 @@ Incluye skills para preguntar qué flujo conviene (`ask-matt`), sesiones de inte
 
 ## ¿Cómo lo hace?
 
-Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. Recomienda elegir un solo método por agente e incluir `setup-matt-pocock-skills`.
+Se instalan como plugin con actualización automática en Claude Code (`claude plugin install mattpocock-skills@claude-plugins-official`), Codex y GitHub Copilot (CLI y VS Code), o como archivos editables con `npx skills@latest add mattpocock/skills -a <agente>`. El flujo de ingeniería empieza con `/setup-matt-pocock-skills`, una vez por repositorio, para fijar el gestor de incidencias, las etiquetas y la documentación de dominio. Sigue con `/grill-with-docs`, que interroga el plan y actualiza GLOSSARY.md y los ADR; `/to-spec`, que publica la especificación en el gestor; `/to-tickets`, que la divide en tickets con sus bloqueos, y `/implement`, que aplica `/tdd` y cierra con `/code-review` antes del commit.
 
 ## ¿Con qué otros repos se combina?
 
@@ -39,7 +39,7 @@ Se instalan como plugin con actualización automática en Claude Code (`claude p
 
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v1.3.2 (2026-10-29) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mattpocock/skills/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-05); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md)</sub>
 
 ## Acceso, coste y equipo
 
@@ -66,10 +66,10 @@ Se configura en tu agente. [Entender los términos](../vocabulario.md).
 - Claude Code o Codex
 -  carpeta de prueba para la primera skill
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. Instala el plugin en tu agente o copia las skills con npx skills; usa un solo método por agente.
+2. En un repositorio de prueba, ejecuta /setup-matt-pocock-skills una vez para elegir gestor de incidencias, etiquetas y documentación de dominio.
+3. Describe una función pequeña y ejecuta /grill-with-docs; responde sus preguntas hasta cerrar el plan.
+4. Convierte el plan con /to-spec y /to-tickets, y revisa los tickets antes de pedir /implement.
 
 **Entrada documentada (bash):**
 
@@ -79,17 +79,17 @@ claude plugin install mattpocock-skills@claude-plugins-official
 
 Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
 
-[Instrucciones originales de instalación](https://github.com/mattpocock/skills/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar skills para mi objetivo y necesito pasos guiados. Lee https://github.com/mattpocock/skills/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar skills para mi objetivo y necesito pasos guiados. Lee https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
-Elige una skill de ingeniería e invócala sobre una tarea acotada.
+Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña.
 
-**Qué comprobar:** El agente aplica la skill y produce el artefacto que esa tarea pide.
+**Qué comprobar:** El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR.
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -119,11 +119,11 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-05. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/mattpocock/skills/blob/main/README.md)
+- [Fuente 1](https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md)
 
 ---
 
