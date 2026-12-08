@@ -39,9 +39,9 @@ Está escrito en OCaml con envoltorio Python; se instala con `brew install semgr
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (10). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (11). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[AFL++](aflplusplus.md) · [Checkov](checkov.md) · [DefectDojo](defectdojo.md) · [Gitleaks](gitleaks.md) · [Grype](grype.md) · [OWASP CheatSheet Series](cheatsheetseries.md) · [pre-commit](pre-commit.md) · [Prowler](prowler.md) · [Trivy](trivy.md) · [TruffleHog](trufflehog.md)
+[AFL++](aflplusplus.md) · [Checkov](checkov.md) · [DefectDojo](defectdojo.md) · [Gitleaks](gitleaks.md) · [Grype](grype.md) · [OWASP CheatSheet Series](cheatsheetseries.md) · [pre-commit](pre-commit.md) · [Prowler](prowler.md) · [Trivy](trivy.md) · [TruffleHog](trufflehog.md) · [Vitest](vitest.md)
 
 **Notas:** Alternativas (elige una): ast-grep. La combinación con defending-code-reference-harness pasa a marcarse por arquitectura.
 

@@ -14393,7 +14393,7 @@
    "calidad": {
     "puntuacion": 64.7,
     "ejes": {
-     "adopcion": 17.1,
+     "adopcion": 17.0,
      "mantenimiento": 13.0,
      "madurez": 6.1,
      "licencia": 15.0,
@@ -14908,7 +14908,7 @@
    "calidad": {
     "puntuacion": 66.0,
     "ejes": {
-     "adopcion": 15.4,
+     "adopcion": 15.3,
      "mantenimiento": 11.0,
      "madurez": 9.2,
      "licencia": 15.0,
@@ -42735,14 +42735,14 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 74.9,
+      "puntuacion": 74.7,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 66.1,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
@@ -42930,9 +42930,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 74.9,
+    "puntuacion": 74.7,
     "ejes": {
-     "adopcion": 21.2,
+     "adopcion": 21.0,
      "mantenimiento": 18.5,
      "madurez": 4.8,
      "licencia": 15.0,
@@ -42966,14 +42966,14 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 74.9,
+      "puntuacion": 74.7,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 66.1,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
@@ -43161,9 +43161,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 66.1,
+    "puntuacion": 66.0,
     "ejes": {
-     "adopcion": 16.8,
+     "adopcion": 16.7,
      "mantenimiento": 12.7,
      "madurez": 7.1,
      "licencia": 15.0,
@@ -43197,14 +43197,14 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 74.9,
+      "puntuacion": 74.7,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 66.1,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
@@ -43387,7 +43387,7 @@
    "calidad": {
     "puntuacion": 58.2,
     "ejes": {
-     "adopcion": 11.0,
+     "adopcion": 11.1,
      "mantenimiento": 14.2,
      "madurez": 5.0,
      "licencia": 15.0,
@@ -43427,14 +43427,14 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 74.9,
+      "puntuacion": 74.7,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 66.1,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
@@ -43618,9 +43618,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.6,
+    "puntuacion": 55.5,
     "ejes": {
-     "adopcion": 15.5,
+     "adopcion": 15.4,
      "mantenimiento": 17.7,
      "madurez": 6.2,
      "licencia": 5.0,
@@ -43818,10 +43818,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.8,
+    "puntuacion": 57.4,
     "ejes": {
-     "adopcion": 7.7,
-     "mantenimiento": 13.2,
+     "adopcion": 7.5,
+     "mantenimiento": 13.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -44213,10 +44213,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.9,
+    "puntuacion": 60.6,
     "ejes": {
-     "adopcion": 11.3,
-     "mantenimiento": 11.1,
+     "adopcion": 12.1,
+     "mantenimiento": 11.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -44589,10 +44589,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 52.2,
+    "puntuacion": 50.6,
     "ejes": {
-     "adopcion": 6.5,
-     "mantenimiento": 5.3,
+     "adopcion": 5.5,
+     "mantenimiento": 4.6,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47720,10 +47720,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 73.5,
+    "puntuacion": 73.9,
     "ejes": {
-     "adopcion": 16.3,
-     "mantenimiento": 17.6,
+     "adopcion": 16.7,
+     "mantenimiento": 17.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47927,10 +47927,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 74.9,
+    "puntuacion": 75.2,
     "ejes": {
-     "adopcion": 15.8,
-     "mantenimiento": 19.1,
+     "adopcion": 15.9,
+     "mantenimiento": 19.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -66023,7 +66023,7 @@
    "calidad": {
     "puntuacion": 77.6,
     "ejes": {
-     "adopcion": 19.0,
+     "adopcion": 18.9,
      "mantenimiento": 17.7,
      "madurez": 8.0,
      "licencia": 15.0,
@@ -72219,10 +72219,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 70.3,
+    "puntuacion": 70.1,
     "ejes": {
-     "adopcion": 14.8,
-     "mantenimiento": 20.9,
+     "adopcion": 14.3,
+     "mantenimiento": 21.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -72660,7 +72660,7 @@
     "puntuacion": 62.6,
     "ejes": {
      "adopcion": 22.1,
-     "mantenimiento": 6.2,
+     "mantenimiento": 6.1,
      "madurez": 5.9,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -72717,14 +72717,14 @@
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 60.0,
+      "puntuacion": 59.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -72909,10 +72909,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 68.8,
+    "puntuacion": 69.7,
     "ejes": {
-     "adopcion": 18.2,
-     "mantenimiento": 15.5,
+     "adopcion": 18.6,
+     "mantenimiento": 16.1,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -73118,8 +73118,8 @@
    "calidad": {
     "puntuacion": 63.1,
     "ejes": {
-     "adopcion": 15.8,
-     "mantenimiento": 13.4,
+     "adopcion": 15.3,
+     "mantenimiento": 14.0,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -73308,10 +73308,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.8,
+    "puntuacion": 65.2,
     "ejes": {
-     "adopcion": 18.9,
-     "mantenimiento": 9.4,
+     "adopcion": 18.8,
+     "mantenimiento": 9.9,
      "madurez": 9.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -73493,10 +73493,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.6,
+    "puntuacion": 58.5,
     "ejes": {
-     "adopcion": 7.5,
-     "mantenimiento": 18.3,
+     "adopcion": 7.2,
+     "mantenimiento": 18.6,
      "madurez": 5.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -75470,10 +75470,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 73.8,
+    "puntuacion": 74.0,
     "ejes": {
-     "adopcion": 20.8,
-     "mantenimiento": 18.9,
+     "adopcion": 20.9,
+     "mantenimiento": 19.0,
      "madurez": 6.6,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -75507,14 +75507,14 @@
      {
       "id": "moneyprinterturbo",
       "posicion": 1,
-      "puntuacion": 73.8,
+      "puntuacion": 74.0,
       "papel": "recomendado",
       "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso."
      },
      {
       "id": "short-video-factory",
       "posicion": 2,
-      "puntuacion": 46.7,
+      "puntuacion": 46.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos."
      }
@@ -75693,7 +75693,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 67.3,
+    "puntuacion": 67.2,
     "ejes": {
      "adopcion": 20.2,
      "mantenimiento": 8.3,
@@ -75730,7 +75730,7 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.3,
+      "puntuacion": 67.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
@@ -75744,7 +75744,7 @@
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.6,
+      "puntuacion": 41.4,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -75973,7 +75973,7 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.3,
+      "puntuacion": 67.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
@@ -75987,7 +75987,7 @@
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.6,
+      "puntuacion": 41.4,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -76171,10 +76171,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 52.8,
+    "puntuacion": 53.0,
     "ejes": {
-     "adopcion": 15.1,
-     "mantenimiento": 14.9,
+     "adopcion": 15.2,
+     "mantenimiento": 15.0,
      "madurez": 3.3,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -80031,7 +80031,8 @@
     "mermaid",
     "claude-code",
     "playwright",
-    "diagram-design"
+    "diagram-design",
+    "vhs"
    ],
    "alternatives": [
     "marp",
@@ -80153,6 +80154,12 @@
      "motivo": "Combinación recíproca: diagram-design lo enlaza como «Incrustar diagramas en presentaciones. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde diagram-design: Exporta SVG/PNG e insértalos.",
      "reciproca_de": "diagram-design"
+    },
+    {
+     "id": "vhs",
+     "motivo": "Combinación recíproca: VHS lo enlaza como «Inserta el GIF de terminal en una presentación de documentación».",
+     "orden_instalacion": "Orden indicado desde VHS: Exporta y revisa el GIF antes de referenciarlo desde una diapositiva.",
+     "reciproca_de": "vhs"
     }
    ],
    "descripcion_notas": "Alternativas (elige una): marp, reveal.js.",
@@ -82676,9 +82683,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.4,
+    "puntuacion": 48.2,
     "ejes": {
-     "adopcion": 6.4,
+     "adopcion": 6.2,
      "mantenimiento": 6.8,
      "madurez": 7.7,
      "licencia": 15.0,
@@ -83289,10 +83296,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 46.7,
+    "puntuacion": 46.8,
     "ejes": {
-     "adopcion": 8.4,
-     "mantenimiento": 8.1,
+     "adopcion": 8.1,
+     "mantenimiento": 8.3,
      "madurez": 7.8,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -83331,14 +83338,14 @@
      {
       "id": "moneyprinterturbo",
       "posicion": 1,
-      "puntuacion": 73.8,
+      "puntuacion": 74.0,
       "papel": "recomendado",
       "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso."
      },
      {
       "id": "short-video-factory",
       "posicion": 2,
-      "puntuacion": 46.7,
+      "puntuacion": 46.8,
       "papel": "alternativa",
       "cuando": "Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos."
      }
@@ -95459,10 +95466,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 46.7,
+    "puntuacion": 47.1,
     "ejes": {
-     "adopcion": 3.5,
-     "mantenimiento": 8.7,
+     "adopcion": 3.3,
+     "mantenimiento": 9.4,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -107877,10 +107884,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.5,
+    "puntuacion": 53.3,
     "ejes": {
-     "adopcion": 12.5,
-     "mantenimiento": 9.4,
+     "adopcion": 12.6,
+     "mantenimiento": 9.1,
      "madurez": 4.1,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -110136,10 +110143,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.2,
+    "puntuacion": 62.3,
     "ejes": {
-     "adopcion": 20.9,
-     "mantenimiento": 13.4,
+     "adopcion": 20.7,
+     "mantenimiento": 13.7,
      "madurez": 4.3,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -130734,9 +130741,9 @@
     "installation_tested": false
    },
    "calidad": {
-    "puntuacion": 41.6,
+    "puntuacion": 41.4,
     "ejes": {
-     "adopcion": 7.6,
+     "adopcion": 7.4,
      "mantenimiento": 7.7,
      "madurez": 5.8,
      "licencia": 5.0,
@@ -130780,7 +130787,7 @@
      {
       "id": "wan2-2",
       "posicion": 1,
-      "puntuacion": 67.3,
+      "puntuacion": 67.2,
       "papel": "recomendado",
       "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0."
      },
@@ -130794,7 +130801,7 @@
      {
       "id": "hunyuanvideo-1-5",
       "posicion": 3,
-      "puntuacion": 41.6,
+      "puntuacion": 41.4,
       "papel": "alternativa",
       "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más."
      }
@@ -137680,10 +137687,10 @@
     "latest_release": "0.17.5 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 74.3,
+    "puntuacion": 74.6,
     "ejes": {
-     "adopcion": 19.8,
-     "mantenimiento": 17.0,
+     "adopcion": 19.6,
+     "mantenimiento": 17.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -137866,10 +137873,10 @@
     "latest_release": "v8.30.1 (2026-03-21)"
    },
    "calidad": {
-    "puntuacion": 63.0,
+    "puntuacion": 62.9,
     "ejes": {
      "adopcion": 14.8,
-     "mantenimiento": 7.7,
+     "mantenimiento": 7.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -137903,14 +137910,14 @@
      {
       "id": "gitleaks",
       "posicion": 1,
-      "puntuacion": 63.0,
+      "puntuacion": 62.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI."
      },
      {
       "id": "trufflehog",
       "posicion": 2,
-      "puntuacion": 61.3,
+      "puntuacion": 61.1,
       "papel": "alternativa",
       "cuando": "Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos."
      }
@@ -138076,10 +138083,10 @@
     "latest_release": "v3.99.9 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 61.3,
+    "puntuacion": 61.1,
     "ejes": {
      "adopcion": 6.7,
-     "mantenimiento": 12.8,
+     "mantenimiento": 12.7,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -138110,14 +138117,14 @@
      {
       "id": "gitleaks",
       "posicion": 1,
-      "puntuacion": 63.0,
+      "puntuacion": 62.9,
       "papel": "recomendado",
       "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI."
      },
      {
       "id": "trufflehog",
       "posicion": 2,
-      "puntuacion": 61.3,
+      "puntuacion": 61.1,
       "papel": "alternativa",
       "cuando": "Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos."
      }
@@ -138284,10 +138291,10 @@
     "latest_release": "@biomejs/biome@2.6.8 (2026-11-15)"
    },
    "calidad": {
-    "puntuacion": 70.9,
+    "puntuacion": 72.3,
     "ejes": {
-     "adopcion": 13.9,
-     "mantenimiento": 19.5,
+     "adopcion": 14.9,
+     "mantenimiento": 19.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -138487,10 +138494,10 @@
     "latest_release": "v4.7.0 (2026-10-13)"
    },
    "calidad": {
-    "puntuacion": 61.9,
+    "puntuacion": 60.7,
     "ejes": {
-     "adopcion": 9.6,
-     "mantenimiento": 12.0,
+     "adopcion": 8.8,
+     "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -138534,7 +138541,8 @@
    "combines_with": [
     "ruff",
     "claude-code",
-    "coolify"
+    "coolify",
+    "vitest"
    ],
    "alternatives": [
     "semgrep"
@@ -138653,6 +138661,12 @@
      "id": "coolify",
      "motivo": "La imagen Docker de SonarQube con su base de datos puede desplegarse y respaldarse desde Coolify (combinación por arquitectura).",
      "orden_instalacion": "Coolify primero; luego SonarQube con PostgreSQL y volúmenes persistentes."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Combinación recíproca: Vitest lo enlaza como «Combina pruebas de comportamiento con un informe sobre calidad del código».",
+     "orden_instalacion": "Orden indicado desde Vitest: Comprueba Vitest en local antes de configurar un análisis de calidad en CI.",
+     "reciproca_de": "vitest"
     }
    ],
    "descripcion_notas": "Alternativas (elige una): semgrep.",
@@ -138677,10 +138691,10 @@
     "latest_release": "26.11.0.134175 (2026-11-04)"
    },
    "calidad": {
-    "puntuacion": 56.8,
+    "puntuacion": 57.2,
     "ejes": {
-     "adopcion": 3.6,
-     "mantenimiento": 15.8,
+     "adopcion": 3.1,
+     "mantenimiento": 16.6,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -138867,10 +138881,10 @@
     "latest_release": "v0.75.0 (2026-11-07)"
    },
    "calidad": {
-    "puntuacion": 67.3,
+    "puntuacion": 67.5,
     "ejes": {
-     "adopcion": 16.6,
-     "mantenimiento": 12.4,
+     "adopcion": 16.9,
+     "mantenimiento": 12.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -139050,9 +139064,9 @@
     "latest_release": "v0.66.3 (2026-11-07)"
    },
    "calidad": {
-    "puntuacion": 70.7,
+    "puntuacion": 71.0,
     "ejes": {
-     "adopcion": 19.9,
+     "adopcion": 20.1,
      "mantenimiento": 16.9,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -139235,9 +139249,9 @@
     "latest_release": "15.2.0 (2026-07-15)"
    },
    "calidad": {
-    "puntuacion": 52.3,
+    "puntuacion": 52.2,
     "ejes": {
-     "adopcion": 13.8,
+     "adopcion": 13.9,
      "mantenimiento": 6.9,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -141561,10 +141575,10 @@
     "latest_release": "1.11.2 (2026-06-07)"
    },
    "calidad": {
-    "puntuacion": 60.2,
+    "puntuacion": 60.3,
     "ejes": {
-     "adopcion": 10.7,
-     "mantenimiento": 14.8,
+     "adopcion": 10.5,
+     "mantenimiento": 15.1,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -144221,10 +144235,10 @@
     "latest_release": "v26.9.27 (2026-09-28)"
    },
    "calidad": {
-    "puntuacion": 60.0,
+    "puntuacion": 59.9,
     "ejes": {
-     "adopcion": 10.4,
-     "mantenimiento": 15.1,
+     "adopcion": 10.2,
+     "mantenimiento": 15.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -144271,14 +144285,14 @@
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 60.0,
+      "puntuacion": 59.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -144464,10 +144478,10 @@
     "checked_at": "2026-11-16"
    },
    "calidad": {
-    "puntuacion": 59.3,
+    "puntuacion": 59.2,
     "ejes": {
-     "adopcion": 4.3,
-     "mantenimiento": 18.7,
+     "adopcion": 4.2,
+     "mantenimiento": 18.8,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -144514,14 +144528,14 @@
      {
       "id": "shotcut",
       "posicion": 2,
-      "puntuacion": 60.0,
+      "puntuacion": 59.9,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz."
      },
      {
       "id": "kdenlive",
       "posicion": 3,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz."
      }
@@ -157358,7 +157372,7 @@
    "calidad": {
     "puntuacion": 52.4,
     "ejes": {
-     "adopcion": 9.8,
+     "adopcion": 9.7,
      "mantenimiento": 4.3,
      "madurez": 7.8,
      "licencia": 15.0,
@@ -170163,7 +170177,7 @@
    "calidad": {
     "puntuacion": 59.7,
     "ejes": {
-     "adopcion": 5.1,
+     "adopcion": 5.0,
      "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -194243,10 +194257,10 @@
     "latest_release": "3.11.3 (2026-06-28)"
    },
    "calidad": {
-    "puntuacion": 57.2,
+    "puntuacion": 57.0,
     "ejes": {
-     "adopcion": 10.2,
-     "mantenimiento": 9.1,
+     "adopcion": 10.0,
+     "mantenimiento": 9.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -195431,10 +195445,10 @@
     "latest_release": "v1.4.1 (2025-09-21)"
    },
    "calidad": {
-    "puntuacion": 43.5,
+    "puntuacion": 43.1,
     "ejes": {
-     "adopcion": 6.1,
-     "mantenimiento": 3.4,
+     "adopcion": 5.8,
+     "mantenimiento": 3.3,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -197348,10 +197362,10 @@
     "latest_release": "2.0.0 (2026-11-05)"
    },
    "calidad": {
-    "puntuacion": 53.0,
+    "puntuacion": 52.5,
     "ejes": {
-     "adopcion": 5.6,
-     "mantenimiento": 9.8,
+     "adopcion": 5.4,
+     "mantenimiento": 9.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -198531,10 +198545,10 @@
     "latest_release": "v1.3.0 (2026-02-02)"
    },
    "calidad": {
-    "puntuacion": 58.8,
+    "puntuacion": 58.4,
     "ejes": {
-     "adopcion": 6.3,
-     "mantenimiento": 12.0,
+     "adopcion": 6.0,
+     "mantenimiento": 11.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -200063,10 +200077,10 @@
     "latest_release": "v1.0.0 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 56.4,
+    "puntuacion": 55.9,
     "ejes": {
-     "adopcion": 8.1,
-     "mantenimiento": 7.9,
+     "adopcion": 7.9,
+     "mantenimiento": 7.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -200421,10 +200435,10 @@
    },
    "description_security_scope": "reviewed_public_evidence",
    "calidad": {
-    "puntuacion": 71.0,
+    "puntuacion": 71.2,
     "ejes": {
-     "adopcion": 22.7,
-     "mantenimiento": 13.1,
+     "adopcion": 23.0,
+     "mantenimiento": 12.9,
      "madurez": 6.7,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -201549,10 +201563,10 @@
     "checked_at": "2026-11-24"
    },
    "calidad": {
-    "puntuacion": 50.4,
+    "puntuacion": 50.6,
     "ejes": {
-     "adopcion": 6.0,
-     "mantenimiento": 6.7,
+     "adopcion": 5.9,
+     "mantenimiento": 6.8,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -202094,10 +202108,10 @@
     "latest_release": "0.17.5 (2026-06-24)"
    },
    "calidad": {
-    "puntuacion": 46.6,
+    "puntuacion": 46.5,
     "ejes": {
-     "adopcion": 2.8,
-     "mantenimiento": 10.8,
+     "adopcion": 2.7,
+     "mantenimiento": 10.9,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -202728,9 +202742,9 @@
     "latest_release": "cap-v0.6.3 (2026-11-11)"
    },
    "calidad": {
-    "puntuacion": 67.7,
+    "puntuacion": 68.1,
     "ejes": {
-     "adopcion": 18.7,
+     "adopcion": 19.1,
      "mantenimiento": 16.5,
      "madurez": 10.0,
      "licencia": 10.0,
@@ -202940,10 +202954,10 @@
     "latest_release": "V3.21.0 (2026-11-23)"
    },
    "calidad": {
-    "puntuacion": 60.0,
+    "puntuacion": 60.3,
     "ejes": {
-     "adopcion": 14.4,
-     "mantenimiento": 16.2,
+     "adopcion": 14.5,
+     "mantenimiento": 16.3,
      "madurez": 10.0,
      "licencia": 10.0,
      "respaldo": 5.0,
@@ -204528,15 +204542,15 @@
     "latest_release": "31.11.0 (2026-11-28)"
    },
    "calidad": {
-    "puntuacion": 60.4,
+    "puntuacion": 62.4,
     "ejes": {
-     "adopcion": 8.2,
-     "mantenimiento": 18.1,
+     "adopcion": 7.9,
+     "mantenimiento": 18.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
      "seguridad": 2.1,
-     "encaje": 2.0
+     "encaje": 4.0
     },
     "licencia": "osi_permisiva",
     "notas": [],
@@ -204570,7 +204584,8 @@
    "combines_with": [
     "opencv",
     "ffmpeg",
-    "remotion"
+    "remotion",
+    "lighthouse"
    ],
    "alternatives": [
     "imagemagick"
@@ -204696,6 +204711,12 @@
      "id": "remotion",
      "motivo": "Genera portadas de un tamaño fijo con Pillow e incorpóralas como recursos de una escena.",
      "orden_instalacion": "Exporta una portada con Pillow y agrégala a un proyecto Remotion que ya pueda previsualizarse."
+    },
+    {
+     "id": "lighthouse",
+     "motivo": "Combinación recíproca: Lighthouse lo enlaza como «Reduce el peso o tamaño de una imagen de prueba y repite la medición».",
+     "orden_instalacion": "Orden indicado desde Lighthouse: Guarda el informe inicial, crea una copia optimizada y compara los resultados con las mismas condiciones.",
+     "reciproca_de": "lighthouse"
     }
    ],
    "descripcion_fuentes": [
@@ -204730,6 +204751,580 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "vitest": {
+   "name": "Vitest",
+   "cat": 7,
+   "sub": "calidad",
+   "desc": "Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.",
+   "how": "Lee archivos de prueba, ejecuta las funciones que elijas y muestra por separado los casos aprobados y los fallos.",
+   "install": "Sigue la guía oficial de preparación y primer uso en https://vitest.dev/guide/",
+   "cases": [
+    "Probar el cálculo de un total usando valores de ejemplo.",
+    "Verificar que una función devuelva cero al recibir una lista vacía."
+   ],
+   "stack": "TypeScript, package.json",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía.",
+   "avoid_if": "Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Usa una versión estable con correcciones como 5.1.2. El ejercicio usa el entorno Node local. Los modos de navegador, UI y cobertura tienen dependencias adicionales.",
+   "combines_with": [
+    "playwright",
+    "semgrep",
+    "sonarqube"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/vitest-dev/vitest",
+   "homepage": "https://vitest.dev",
+   "license": "MIT",
+   "lang": "TypeScript",
+   "updated": "2026-12-08",
+   "doc": "human/fichas/vitest.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "MIT. La ejecución local de las pruebas no requiere suscripción o servicio de pago.",
+    "hardware_note": "La versión 5.1.2 admite Node ^22.12.0, ^24.0.0 o >=26.0.0. Las pruebas de funciones no requieren Chrome ni GPU.",
+    "checked_at": "2026-12-08",
+    "review": "documented",
+    "sources": [
+     "https://github.com/vitest-dev/vitest/blob/main/README.md",
+     "https://vitest.dev/guide/",
+     "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+     "https://www.npmjs.com/package/vitest/v/5.1.2",
+     "https://github.com/vitest-dev/vitest/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "developer",
+    "prerequisites": [
+     "Uso de npm y una versión compatible de Node.js."
+    ],
+    "steps": [
+     "Abre una terminal en una carpeta de prueba con package.json y una versión compatible de Node.js. Para la versión revisada, usa Node 24, Node 22 desde 22.12 o Node 26 en adelante.",
+     "Instala Vitest como dependencia de desarrollo siguiendo la guía oficial. La versión 5.1.2 pasó el ejercicio de Alexandría.",
+     "Crea el archivo de prueba del tutorial. Comprueba dos casos de una suma, como valores 2 y 3 y una lista vacía. Ejecuta una sola pasada con la opción de la guía.",
+     "Cambia temporalmente el resultado esperado de 5 a 6. La prueba debe fallar y mostrar los valores esperado y recibido. Después restaura la expectativa."
+    ],
+    "command": "npm install -D vitest",
+    "command_status": "documented",
+    "entry_url": "https://vitest.dev/guide/",
+    "source": "https://vitest.dev/guide/",
+    "checked_at": "2026-12-08",
+    "note": "La guía oficial publica el comando. Se comprobó Vitest 5.1.2 con un proyecto sintético y dos casos."
+   },
+   "first_step": "Abre una terminal en una carpeta de prueba con package.json y una versión compatible de Node.js. Para la versión revisada, usa Node 24, Node 22 desde 22.12 o Node 26 en adelante.",
+   "sources": {
+    "readme_blob_sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755",
+    "root_tree_sha": "a396d57fa97bef131e510273e07ba17f3691e35c",
+    "readme_url": "https://github.com/vitest-dev/vitest/blob/main/README.md",
+    "github_checked": "2026-12-08",
+    "collection": "altas-drive-2026-12-08"
+   },
+   "why": "Usos propuestos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía..",
+   "models": "La primera prueba funciona sin cuenta ni clave de API.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Probar el cálculo de un total usando valores de ejemplo.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Verificar que una función devuelva cero al recibir una lista vacía.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.",
+    "success": "Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-08",
+    "source": "https://github.com/vitest-dev/vitest/blob/main/README.md",
+    "source_blob_sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755",
+    "previous_category": [
+     7,
+     "calidad"
+    ],
+    "category_verdict": "confirmed",
+    "note": "En Windows con Node 24, Vitest 5.1.2 aprobó dos pruebas sintéticas y devolvió error al cambiar una expectativa. Se revisaron los avisos públicos y la auditoría del árbol de dependencias de esta prueba.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Herramienta de pruebas para proyectos JavaScript y TypeScript.",
+   "que_hace": "Comprueba resultados, localiza aserciones que fallan y puede repetir las pruebas al editar archivos.",
+   "como_lo_hace": "Ejecuta los módulos de prueba y compara el resultado observado con lo que afirma cada expect.",
+   "combina_con": [
+    {
+     "id": "playwright",
+     "motivo": "Prueba una función con Vitest y recorre el flujo completo en el navegador con Playwright.",
+     "orden_instalacion": "Empieza con la prueba de la función y luego agrega un recorrido de la aplicación."
+    },
+    {
+     "id": "semgrep",
+     "motivo": "Revisa patrones problemáticos en el código y cubre con pruebas el comportamiento corregido.",
+     "orden_instalacion": "Ejecuta el análisis estático y luego añade o ejecuta las pruebas en la carpeta de prueba."
+    },
+    {
+     "id": "sonarqube",
+     "motivo": "Combina pruebas de comportamiento con un informe sobre calidad del código.",
+     "orden_instalacion": "Comprueba Vitest en local antes de configurar un análisis de calidad en CI."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/vitest-dev/vitest/blob/main/README.md",
+    "https://vitest.dev/guide/",
+    "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+    "https://www.npmjs.com/package/vitest/v/5.1.2",
+    "https://github.com/vitest-dev/vitest/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-08",
+    "checked_at": "2026-12-08",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "vitest-dev/vitest",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "MIT",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-08",
+    "latest_release": "v5.1.2 (2026-11-25)"
+   },
+   "calidad": {
+    "puntuacion": 68.8,
+    "ejes": {
+     "adopcion": 15.2,
+     "mantenimiento": 13.1,
+     "madurez": 10.0,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-08"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación sencilla",
+     "requiere programar con él",
+     "necesita GPU"
+    ],
+    "origen": "auto",
+    "auto": 3
+   }
+  },
+  "lighthouse": {
+   "name": "Lighthouse",
+   "cat": 7,
+   "sub": "calidad",
+   "desc": "Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.",
+   "how": "Abre una página en Chrome o Chromium y reúne mediciones y reglas de comprobación en un informe que puedes volver a generar.",
+   "install": "Sigue la guía oficial de preparación y primer uso en https://developer.chrome.com/docs/lighthouse/overview/",
+   "cases": [
+    "Revisar si los botones de una página de prueba tienen nombre accesible.",
+    "Medir si una imagen optimizada cambia el rendimiento del mismo sitio."
+   ],
+   "stack": "JavaScript, package.json",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio.",
+   "avoid_if": "Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El informe automatizado cubre un subconjunto de accesibilidad. La corrección revisada se incluye en la CLI 13.7.0. Las versiones integradas en otros productos siguen su propio calendario.",
+   "combines_with": [
+    "chrome-devtools-mcp",
+    "playwright",
+    "pillow"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/GoogleChrome/lighthouse",
+   "homepage": "https://developer.chrome.com/docs/lighthouse/overview/",
+   "license": "Apache-2.0",
+   "lang": "JavaScript",
+   "updated": "2026-12-08",
+   "doc": "human/fichas/lighthouse.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "Apache-2.0. La auditoría local con Chrome DevTools o la CLI no requiere pago ni cuenta.",
+    "hardware_note": "Chrome actualizado para DevTools. Para la CLI 13.7.0, Node 22.19 o posterior y un navegador Chrome o Chromium compatible.",
+    "checked_at": "2026-12-08",
+    "review": "documented",
+    "sources": [
+     "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+     "https://developer.chrome.com/docs/lighthouse/overview/",
+     "https://developer.chrome.com/docs/lighthouse/accessibility/button-name",
+     "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0",
+     "https://www.npmjs.com/package/lighthouse/v/13.7.0",
+     "https://github.com/GoogleChrome/lighthouse/security/advisories/GHSA-wc53-g59r-qjv2"
+    ],
+    "mode": "software",
+    "source_blob_sha": "2eaa7464da6e44239a59ee45687df99355d3557d"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "ready_app",
+    "prerequisites": [
+     "Chrome actualizado para la ruta DevTools. Node y Chromium compatibles para CLI."
+    ],
+    "steps": [
+     "Abre tu página de pruebas en Chrome actualizado. El panel Lighthouse de DevTools permite empezar sin instalar un paquete.",
+     "En el panel Lighthouse, elige las comprobaciones de accesibilidad y pulsa Analyze page load.",
+     "Abre una comprobación fallida y corrige un aspecto cada vez. Por ejemplo, da un nombre visible a un botón vacío.",
+     "Genera otro informe con la misma configuración y comprueba si se resolvió ese hallazgo. Si lo automatizas con Node, el paquete lighthouse 13.7.0 contiene la corrección de seguridad revisada."
+    ],
+    "command": "",
+    "command_status": "readme",
+    "entry_url": "https://developer.chrome.com/docs/lighthouse/overview/",
+    "source": "https://developer.chrome.com/docs/lighthouse/overview/",
+    "checked_at": "2026-12-08",
+    "note": "Se comprobó la CLI 13.7.0 en una página de prueba y con dos estados del nombre del botón. El panel DevTools tiene su propia versión."
+   },
+   "first_step": "Abre tu página de pruebas en Chrome actualizado. El panel Lighthouse de DevTools permite empezar sin instalar un paquete.",
+   "sources": {
+    "readme_blob_sha": "2eaa7464da6e44239a59ee45687df99355d3557d",
+    "root_tree_sha": "467b8f4c49d9b8654e72d2acc3f79cc357842004",
+    "readme_url": "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+    "github_checked": "2026-12-08",
+    "collection": "altas-drive-2026-12-08"
+   },
+   "why": "Usos propuestos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio..",
+   "models": "La primera prueba funciona sin cuenta ni clave de API.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Revisar si los botones de una página de prueba tienen nombre accesible.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Medir si una imagen optimizada cambia el rendimiento del mismo sitio.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar.",
+    "success": "La comprobación del nombre del botón falla al principio y se aprueba después del cambio.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-08",
+    "source": "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+    "source_blob_sha": "2eaa7464da6e44239a59ee45687df99355d3557d",
+    "previous_category": [
+     7,
+     "calidad"
+    ],
+    "category_verdict": "confirmed",
+    "note": "La CLI 13.7.0 con Chromium comprobó en Windows una página local antes y después de añadir texto a un botón. El aviso de las versiones hasta 13.6.0 y el changelog se cotejaron por separado.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Auditor de páginas web incluido en Chrome DevTools y disponible como herramienta de automatización.",
+   "que_hace": "Genera informes de rendimiento, accesibilidad, buenas prácticas y SEO con recursos para corregir hallazgos.",
+   "como_lo_hace": "Abre una URL en Chrome o Chromium, observa su carga y evalúa reglas sobre la página y sus recursos.",
+   "combina_con": [
+    {
+     "id": "chrome-devtools-mcp",
+     "motivo": "Inspecciona con DevTools el elemento o recurso señalado por el informe.",
+     "orden_instalacion": "Genera primero el informe y luego investiga el hallazgo con una sesión de prueba."
+    },
+    {
+     "id": "playwright",
+     "motivo": "Prueba el recorrido principal con Playwright además de revisar el informe de la página.",
+     "orden_instalacion": "Define un recorrido de ejemplo y audita la pantalla a la que llega."
+    },
+    {
+     "id": "pillow",
+     "motivo": "Reduce el peso o tamaño de una imagen de prueba y repite la medición.",
+     "orden_instalacion": "Guarda el informe inicial, crea una copia optimizada y compara los resultados con las mismas condiciones."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+    "https://developer.chrome.com/docs/lighthouse/overview/",
+    "https://developer.chrome.com/docs/lighthouse/accessibility/button-name",
+    "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0",
+    "https://www.npmjs.com/package/lighthouse/v/13.7.0",
+    "https://github.com/GoogleChrome/lighthouse/security/advisories/GHSA-wc53-g59r-qjv2"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-08",
+    "checked_at": "2026-12-08",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "GoogleChrome/lighthouse",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "Apache-2.0",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-08",
+    "latest_release": "v13.7.0 (2026-12-02)"
+   },
+   "calidad": {
+    "puntuacion": 65.0,
+    "ejes": {
+     "adopcion": 10.5,
+     "mantenimiento": 13.2,
+     "madurez": 10.0,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 3.2,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [],
+    "fecha": "2026-12-08"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla",
+     "app o instalador listo para usar"
+    ],
+    "origen": "auto",
+    "auto": 1
+   }
+  },
+  "vhs": {
+   "name": "VHS",
+   "cat": 12,
+   "sub": "edicion",
+   "desc": "Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.",
+   "how": "Lee un archivo .tape, ejecuta la secuencia en una terminal y renderiza las imágenes al formato indicado.",
+   "install": "Sigue la guía oficial de preparación y primer uso en https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+   "cases": [
+    "Grabar un GIF corto para explicar el uso de una herramienta de terminal.",
+    "Volver a grabar la misma secuencia para una nueva versión de una guía."
+   ],
+   "stack": "Go, Dockerfile, Makefile, go.mod",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía.",
+   "avoid_if": "Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Usa un guion propio o revisa las acciones de un .tape de terceros antes de ejecutarlo. Evita mostrar claves o carpetas privadas en la grabación.",
+   "combines_with": [
+    "ffmpeg",
+    "remotion",
+    "slidev"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/charmbracelet/vhs",
+   "homepage": null,
+   "license": "MIT",
+   "lang": "Go",
+   "updated": "2026-12-08",
+   "doc": "human/fichas/vhs.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "MIT. Un archivo local se puede generar sin cuenta, tarifa de IA o alojamiento.",
+    "hardware_note": "Binarios para Windows, macOS y Linux. VHS 2 utiliza FFmpeg y un shell disponible en el equipo.",
+    "checked_at": "2026-12-08",
+    "review": "documented",
+    "sources": [
+     "https://github.com/charmbracelet/vhs/blob/main/README.md",
+     "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+     "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+     "https://github.com/charmbracelet/vhs/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "3cd3565eda17a97451d830833d09d2aaa4ab5913"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "setup",
+    "prerequisites": [
+     "VHS 2.0.0, un shell del equipo y FFmpeg disponible."
+    ],
+    "steps": [
+     "Descarga el binario 2.0.0 para tu sistema en la publicación oficial y comprueba su suma. Añade VHS y FFmpeg a la ruta de ejecutables siguiendo la guía.",
+     "Crea demo.tape en una carpeta de prueba. Usa el guion mínimo del README oficial como referencia y elige un texto inventado que pueda mostrarse en pantalla.",
+     "Ejecuta el comando de la guía en esa carpeta. Abre el GIF y revisa que muestre el texto esperado.",
+     "Revisa el archivo .tape antes de repetir o compartir la demo. Las acciones del guion se ejecutan en tu terminal."
+    ],
+    "command": "vhs demo.tape",
+    "command_status": "documented",
+    "entry_url": "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+    "source": "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+    "checked_at": "2026-12-08",
+    "note": "El comando aparece en el README de la versión. El ZIP oficial de Windows generó un GIF con la cinta sintética."
+   },
+   "first_step": "Descarga el binario 2.0.0 para tu sistema en la publicación oficial y comprueba su suma. Añade VHS y FFmpeg a la ruta de ejecutables siguiendo la guía.",
+   "sources": {
+    "readme_blob_sha": "3cd3565eda17a97451d830833d09d2aaa4ab5913",
+    "root_tree_sha": "4aa19596a84f8acf90e53ab3111dcb1550208fe2",
+    "readme_url": "https://github.com/charmbracelet/vhs/blob/main/README.md",
+    "github_checked": "2026-12-08",
+    "collection": "altas-drive-2026-12-08"
+   },
+   "why": "Usos propuestos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía..",
+   "models": "La primera prueba funciona sin cuenta ni clave de API.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Grabar un GIF corto para explicar el uso de una herramienta de terminal.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Volver a grabar la misma secuencia para una nueva versión de una guía.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Prepara demo.tape con una sola acción inocua que imprima un texto ficticio y genera el GIF en tu carpeta de prueba.",
+    "success": "El archivo GIF se abre y muestra la secuencia de terminal. Puedes repetirla con el mismo guion.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-08",
+    "source": "https://github.com/charmbracelet/vhs/blob/main/README.md",
+    "source_blob_sha": "3cd3565eda17a97451d830833d09d2aaa4ab5913",
+    "previous_category": [
+     12,
+     "edicion"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se verificó el SHA-256 del ZIP oficial de Windows. VHS 2.0.0 produjo un GIF de 480 × 240 con 49 fotogramas a partir de una cinta sintética.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Grabador de terminal que crea demostraciones a partir de instrucciones de texto.",
+   "que_hace": "Reproduce acciones, pausas y ajustes de la terminal para exportar demostraciones a varios formatos.",
+   "como_lo_hace": "Lee el guion, reproduce los pasos en el shell y utiliza FFmpeg para codificar las salidas de video.",
+   "combina_con": [
+    {
+     "id": "ffmpeg",
+     "motivo": "Codifica y convierte la grabación de terminal a un formato que puedas reproducir o editar.",
+     "orden_instalacion": "Prepara FFmpeg en la ruta de ejecutables antes de renderizar con VHS."
+    },
+    {
+     "id": "remotion",
+     "motivo": "Integra la grabación como un clip dentro de un video explicativo.",
+     "orden_instalacion": "Genera primero el clip y después impórtalo al proyecto de Remotion."
+    },
+    {
+     "id": "slidev",
+     "motivo": "Inserta el GIF de terminal en una presentación de documentación.",
+     "orden_instalacion": "Exporta y revisa el GIF antes de referenciarlo desde una diapositiva."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/charmbracelet/vhs/blob/main/README.md",
+    "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+    "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+    "https://github.com/charmbracelet/vhs/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-08",
+    "checked_at": "2026-12-08",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "charmbracelet/vhs",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "MIT",
+    "primary_language": "Go",
+    "checked_at": "2026-12-08",
+    "latest_release": "v2.0.0 (2026-12-04)"
+   },
+   "calidad": {
+    "puntuacion": 61.0,
+    "ejes": {
+     "adopcion": 15.4,
+     "mantenimiento": 8.1,
+     "madurez": 7.0,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)"
+    ],
+    "fecha": "2026-12-08"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   }
  },

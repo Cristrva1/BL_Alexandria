@@ -31,6 +31,7 @@ Carga la imagen, aplica una operación como thumbnail y escribe los píxeles en 
 | [OpenCV](opencv.md) | Exporta una imagen anotada por OpenCV y prepara en Pillow la miniatura para mostrarla. | Comprueba OpenCV y Pillow por separado antes de conectarlos mediante un archivo PNG. |
 | [FFmpeg](ffmpeg.md) | Prepara imágenes del mismo tamaño con Pillow y úsalas como fotogramas para crear un video. | Genera los fotogramas con Pillow y ábrelos después con FFmpeg. |
 | [remotion](remotion.md) | Genera portadas de un tamaño fijo con Pillow e incorpóralas como recursos de una escena. | Exporta una portada con Pillow y agrégala a un proyecto Remotion que ya pueda previsualizarse. |
+| [Lighthouse](lighthouse.md) | Combinación recíproca: Lighthouse lo enlaza como «Reduce el peso o tamaño de una imagen de prueba y repite la medición». | Orden indicado desde Lighthouse: Guarda el informe inicial, crea una copia optimizada y compara los resultados con las mismas condiciones. |
 
 Estado en GitHub: activo · último push 2026-12-06 · última versión publicada 13.0.0 (2026-10-16) · licencia declarada NOASSERTION (consultado el 2026-12-06).
 

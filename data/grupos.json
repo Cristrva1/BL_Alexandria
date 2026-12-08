@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-08",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -1042,7 +1042,7 @@
     {
      "id": "graphify",
      "posicion": 1,
-     "puntuacion": 74.9,
+     "puntuacion": 74.7,
      "papel": "recomendado",
      "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable.",
      "cuando_origen": "curado",
@@ -1051,7 +1051,7 @@
     {
      "id": "codegraph",
      "posicion": 2,
-     "puntuacion": 66.1,
+     "puntuacion": 66.0,
      "papel": "alternativa",
      "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias.",
      "cuando_origen": "curado",
@@ -3060,7 +3060,7 @@
     {
      "id": "wan2-2",
      "posicion": 1,
-     "puntuacion": 67.3,
+     "puntuacion": 67.2,
      "papel": "recomendado",
      "cuando": "Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0.",
      "cuando_origen": "plantilla",
@@ -3078,7 +3078,7 @@
     {
      "id": "hunyuanvideo-1-5",
      "posicion": 3,
-     "puntuacion": 41.6,
+     "puntuacion": 41.4,
      "papel": "alternativa",
      "cuando": "Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más.",
      "cuando_origen": "plantilla",
@@ -3159,7 +3159,7 @@
     {
      "id": "shotcut",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 59.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de tiempo, filtros, amplio soporte de formatos y subtítulos por voz.",
      "cuando_origen": "plantilla",
@@ -3168,7 +3168,7 @@
     {
      "id": "kdenlive",
      "posicion": 3,
-     "puntuacion": 59.3,
+     "puntuacion": 59.2,
      "papel": "alternativa",
      "cuando": "Si buscas esto: editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos, titulación, proxys y subtítulos por reconocimiento de voz.",
      "cuando_origen": "plantilla",
@@ -4540,7 +4540,7 @@
     {
      "id": "gitleaks",
      "posicion": 1,
-     "puntuacion": 63.0,
+     "puntuacion": 62.9,
      "papel": "recomendado",
      "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI.",
      "cuando_origen": "plantilla",
@@ -4549,7 +4549,7 @@
     {
      "id": "trufflehog",
      "posicion": 2,
-     "puntuacion": 61.3,
+     "puntuacion": 61.1,
      "papel": "alternativa",
      "cuando": "Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos.",
      "cuando_origen": "plantilla",
@@ -5254,7 +5254,7 @@
     {
      "id": "moneyprinterturbo",
      "posicion": 1,
-     "puntuacion": 73.8,
+     "puntuacion": 74.0,
      "papel": "recomendado",
      "cuando": "Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso.",
      "cuando_origen": "plantilla",
@@ -5263,7 +5263,7 @@
     {
      "id": "short-video-factory",
      "posicion": 2,
-     "puntuacion": 46.7,
+     "puntuacion": 46.8,
      "papel": "alternativa",
      "cuando": "Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos.",
      "cuando_origen": "plantilla",

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-08",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -232,10 +232,10 @@
    "cat": 7,
    "sub": "calidad",
    "titulo": "Calidad, seguridad y benchmarks de código",
-   "repos": 9,
+   "repos": 11,
    "archivo": "categoria-7-calidad.md",
-   "caracteres": 15325,
-   "tokens_estimados": 4379
+   "caracteres": 18027,
+   "tokens_estimados": 5151
   },
   {
    "cat": 7,
@@ -250,10 +250,10 @@
    "cat": 7,
    "sub": null,
    "titulo": "Entender código y comprobar su calidad",
-   "repos": 27,
+   "repos": 29,
    "archivo": "categoria-7.md",
-   "caracteres": 41382,
-   "tokens_estimados": 11824
+   "caracteres": 44103,
+   "tokens_estimados": 12601
   },
   {
    "cat": 8,
@@ -432,8 +432,8 @@
    "titulo": "Restauración, upscaling y edición",
    "repos": 7,
    "archivo": "categoria-11-edicion.md",
-   "caracteres": 13255,
-   "tokens_estimados": 3788
+   "caracteres": 13281,
+   "tokens_estimados": 3795
   },
   {
    "cat": 11,
@@ -441,17 +441,17 @@
    "titulo": "Generar y editar imágenes con IA",
    "repos": 12,
    "archivo": "categoria-11.md",
-   "caracteres": 21325,
-   "tokens_estimados": 6093
+   "caracteres": 21351,
+   "tokens_estimados": 6101
   },
   {
    "cat": 12,
    "sub": "edicion",
    "titulo": "Edición, grabación y subtítulos",
-   "repos": 15,
+   "repos": 16,
    "archivo": "categoria-12-edicion.md",
-   "caracteres": 24871,
-   "tokens_estimados": 7107
+   "caracteres": 26103,
+   "tokens_estimados": 7459
   },
   {
    "cat": 12,
@@ -466,10 +466,10 @@
    "cat": 12,
    "sub": null,
    "titulo": "Editar, grabar y generar video",
-   "repos": 23,
+   "repos": 24,
    "archivo": "categoria-12.md",
-   "caracteres": 39647,
-   "tokens_estimados": 11328
+   "caracteres": 40889,
+   "tokens_estimados": 11683
   },
   {
    "cat": 13,
@@ -1322,8 +1322,8 @@
    "titulo": "Presentaciones",
    "repos": 5,
    "archivo": "categoria-31-slides.md",
-   "caracteres": 10818,
-   "tokens_estimados": 3091
+   "caracteres": 10838,
+   "tokens_estimados": 3097
   },
   {
    "cat": 31,
@@ -1340,8 +1340,8 @@
    "titulo": "Presentaciones, diagramas y explicación visual",
    "repos": 12,
    "archivo": "categoria-31.md",
-   "caracteres": 21156,
-   "tokens_estimados": 6045
+   "caracteres": 21176,
+   "tokens_estimados": 6051
   },
   {
    "cat": 32,

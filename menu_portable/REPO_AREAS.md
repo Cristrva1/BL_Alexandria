@@ -160,7 +160,7 @@ Encuentra las piezas para producir imágenes, audio y video: desde una voz o un 
 
 Montar material existente, capturar pantalla y preparar subtítulos.
 
-`auto-editor`, `cap`, `concat`, `davinci-resolve-mcp`, `ffmpeg`, `handbrake`, `kdenlive`, `libass`, `lossless-cut`, `obs-studio`, `opencut`, `openrv`, `pysubs2`, `shotcut`, `video-use`, `videolingo`
+`auto-editor`, `cap`, `concat`, `davinci-resolve-mcp`, `ffmpeg`, `handbrake`, `kdenlive`, `libass`, `lossless-cut`, `obs-studio`, `opencut`, `openrv`, `pysubs2`, `shotcut`, `vhs`, `video-use`, `videolingo`
 
 ### Video: generación con IA
 
@@ -664,7 +664,7 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `lazygit`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tree-sitter`, `trufflehog`
+`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tree-sitter`, `trufflehog`, `vitest`
 
 ### Backend, alojamiento y despliegue
 

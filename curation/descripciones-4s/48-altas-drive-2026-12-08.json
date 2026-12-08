@@ -1,0 +1,121 @@
+{
+ "batch": "altas-drive-2026-12-08",
+ "checked_at": "2026-12-08",
+ "method": "Revisión de identidad, distribución, CI y avisos. Pruebas aisladas con ejemplos sintéticos para Vitest, Lighthouse y VHS.",
+ "repos": {
+  "vitest": {
+   "que_es": "Herramienta de pruebas para proyectos JavaScript y TypeScript.",
+   "que_hace": "Comprueba resultados, localiza aserciones que fallan y puede repetir las pruebas al editar archivos.",
+   "como_lo_hace": "Ejecuta los módulos de prueba y compara el resultado observado con lo que afirma cada expect.",
+   "combina_con": [
+    {
+     "id": "playwright",
+     "motivo": "Prueba una función con Vitest y recorre el flujo completo en el navegador con Playwright.",
+     "orden_instalacion": "Empieza con la prueba de la función y luego agrega un recorrido de la aplicación."
+    },
+    {
+     "id": "semgrep",
+     "motivo": "Revisa patrones problemáticos en el código y cubre con pruebas el comportamiento corregido.",
+     "orden_instalacion": "Ejecuta el análisis estático y luego añade o ejecuta las pruebas en la carpeta de prueba."
+    },
+    {
+     "id": "sonarqube",
+     "motivo": "Combina pruebas de comportamiento con un informe sobre calidad del código.",
+     "orden_instalacion": "Comprueba Vitest en local antes de configurar un análisis de calidad en CI."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/vitest-dev/vitest/blob/main/README.md",
+    "https://vitest.dev/guide/",
+    "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+    "https://www.npmjs.com/package/vitest/v/5.1.2",
+    "https://github.com/vitest-dev/vitest/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "vitest-dev/vitest",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "MIT",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-08",
+    "latest_release": "v5.1.2 (2026-11-25)"
+   }
+  },
+  "lighthouse": {
+   "que_es": "Auditor de páginas web incluido en Chrome DevTools y disponible como herramienta de automatización.",
+   "que_hace": "Genera informes de rendimiento, accesibilidad, buenas prácticas y SEO con recursos para corregir hallazgos.",
+   "como_lo_hace": "Abre una URL en Chrome o Chromium, observa su carga y evalúa reglas sobre la página y sus recursos.",
+   "combina_con": [
+    {
+     "id": "chrome-devtools-mcp",
+     "motivo": "Inspecciona con DevTools el elemento o recurso señalado por el informe.",
+     "orden_instalacion": "Genera primero el informe y luego investiga el hallazgo con una sesión de prueba."
+    },
+    {
+     "id": "playwright",
+     "motivo": "Prueba el recorrido principal con Playwright además de revisar el informe de la página.",
+     "orden_instalacion": "Define un recorrido de ejemplo y audita la pantalla a la que llega."
+    },
+    {
+     "id": "pillow",
+     "motivo": "Reduce el peso o tamaño de una imagen de prueba y repite la medición.",
+     "orden_instalacion": "Guarda el informe inicial, crea una copia optimizada y compara los resultados con las mismas condiciones."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+    "https://developer.chrome.com/docs/lighthouse/overview/",
+    "https://developer.chrome.com/docs/lighthouse/accessibility/button-name",
+    "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0",
+    "https://www.npmjs.com/package/lighthouse/v/13.7.0",
+    "https://github.com/GoogleChrome/lighthouse/security/advisories/GHSA-wc53-g59r-qjv2"
+   ],
+   "github": {
+    "name_with_owner": "GoogleChrome/lighthouse",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "Apache-2.0",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-08",
+    "latest_release": "v13.7.0 (2026-12-02)"
+   }
+  },
+  "vhs": {
+   "que_es": "Grabador de terminal que crea demostraciones a partir de instrucciones de texto.",
+   "que_hace": "Reproduce acciones, pausas y ajustes de la terminal para exportar demostraciones a varios formatos.",
+   "como_lo_hace": "Lee el guion, reproduce los pasos en el shell y utiliza FFmpeg para codificar las salidas de video.",
+   "combina_con": [
+    {
+     "id": "ffmpeg",
+     "motivo": "Codifica y convierte la grabación de terminal a un formato que puedas reproducir o editar.",
+     "orden_instalacion": "Prepara FFmpeg en la ruta de ejecutables antes de renderizar con VHS."
+    },
+    {
+     "id": "remotion",
+     "motivo": "Integra la grabación como un clip dentro de un video explicativo.",
+     "orden_instalacion": "Genera primero el clip y después impórtalo al proyecto de Remotion."
+    },
+    {
+     "id": "slidev",
+     "motivo": "Inserta el GIF de terminal en una presentación de documentación.",
+     "orden_instalacion": "Exporta y revisa el GIF antes de referenciarlo desde una diapositiva."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/charmbracelet/vhs/blob/main/README.md",
+    "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+    "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+    "https://github.com/charmbracelet/vhs/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "charmbracelet/vhs",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "MIT",
+    "primary_language": "Go",
+    "checked_at": "2026-12-08",
+    "latest_release": "v2.0.0 (2026-12-04)"
+   }
+  }
+ }
+}

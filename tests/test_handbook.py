@@ -14,7 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_handbook_is_separate_from_repository_inventory_and_keeps_verified_identities():
     catalog = build_catalog(ROOT)
     h = catalog['handbook']
-    assert len(h['resources']) == 85
+    sources = load_handbook(ROOT)['resources']
+    assert len(h['resources']) == len(sources)
+    assert {r['id'] for r in h['resources']} == {r['id'] for r in sources}
     assert len(h['prompts']) == 64
     topics = {p['topic'] for p in h['prompts']}
     assert {'disenar', 'lanzar', 'contenido', 'negocio', 'aprender', 'diagnosticar'} <= topics

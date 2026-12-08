@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 977 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 980 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -445,7 +445,7 @@
    "title": "Entender código y comprobar su calidad",
    "desc": "Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.",
    "file": "human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md",
-   "count": 27,
+   "count": 29,
    "subs": [
     {
      "key": "codigo",
@@ -580,7 +580,7 @@
    "title": "Editar, grabar y generar video",
    "desc": "Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos.",
    "file": "human/categorias/12-audio-voz-video.md",
-   "count": 23,
+   "count": 24,
    "subs": [
     {
      "key": "edicion",
@@ -10468,7 +10468,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -10544,7 +10544,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -10621,7 +10621,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 3
   },
   {
@@ -15922,7 +15922,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 1
   },
   {
@@ -16043,7 +16043,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -22691,7 +22691,7 @@
     "programar"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -26914,7 +26914,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 42,
+   "puntuacion": 41,
    "complejidad": 3,
    "grupo": "g-modelos-abiertos-de-video-generativo"
   },
@@ -28203,7 +28203,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 1
   },
   {
@@ -28323,7 +28323,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 1
   },
   {
@@ -28361,7 +28361,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -28438,7 +28438,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -39355,7 +39355,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 44,
+   "puntuacion": 43,
    "complejidad": 2
   },
   {
@@ -39740,7 +39740,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -39984,7 +39984,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -40584,7 +40584,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -40705,7 +40705,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 3
   },
   {
@@ -41248,7 +41248,124 @@
     "codex",
     "local_model"
    ],
-   "puntuacion": 60,
+   "puntuacion": 62,
+   "complejidad": 1
+  },
+  {
+   "id": "vitest",
+   "name": "Vitest",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "library",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "javascript",
+    "typescript",
+    "pruebas unitarias",
+    "vite"
+   ],
+   "stars": 17721,
+   "gh": "vitest-dev/vitest",
+   "lib": false,
+   "pick": false,
+   "one": "Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.",
+   "alt": [],
+   "doc": "human/fichas/vitest.md",
+   "github_id": 434708679,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "added_at": "2026-12-08",
+   "github_checked": "2026-12-08",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 69,
+   "complejidad": 3
+  },
+  {
+   "id": "lighthouse",
+   "name": "Lighthouse",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "rendimiento web",
+    "accesibilidad",
+    "chrome",
+    "seo técnico"
+   ],
+   "stars": 31337,
+   "gh": "GoogleChrome/lighthouse",
+   "lib": false,
+   "pick": false,
+   "one": "Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.",
+   "alt": [],
+   "doc": "human/fichas/lighthouse.md",
+   "github_id": 53370988,
+   "lang": "JavaScript",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-08",
+   "github_checked": "2026-12-08",
+   "goals": [
+    "web",
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 65,
+   "complejidad": 1
+  },
+  {
+   "id": "vhs",
+   "name": "VHS",
+   "cat": 12,
+   "sub": "edicion",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "terminal",
+    "gif",
+    "documentación",
+    "demostración"
+   ],
+   "stars": 21623,
+   "gh": "charmbracelet/vhs",
+   "lib": false,
+   "pick": false,
+   "one": "Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.",
+   "alt": [],
+   "doc": "human/fichas/vhs.md",
+   "github_id": 515619101,
+   "lang": "Go",
+   "license": "MIT",
+   "added_at": "2026-12-08",
+   "github_checked": "2026-12-08",
+   "goals": [
+    "video",
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 61,
    "complejidad": 1
   }
  ],
@@ -41274,6 +41391,7 @@
      2,
      3,
      7,
+     12,
      16,
      17,
      20,

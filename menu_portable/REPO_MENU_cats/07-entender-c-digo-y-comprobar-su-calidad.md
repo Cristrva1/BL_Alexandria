@@ -402,6 +402,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `codex`, `aider`
 
+## `lighthouse`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=rendimiento web,accesibilidad,chrome,seo técnico
+
+**Qué es:** Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.
+**Stack:** JavaScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba funciona sin cuenta ni clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La función básica se ejecuta en el equipo sin un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Apache-2.0. La auditoría local con Chrome DevTools o la CLI no requiere pago ni cuenta.
+- Equipo: Equipo normal; revisar dependencias. Chrome actualizado para DevTools. Para la CLI 13.7.0, Node 22.19 o posterior y un navegador Chrome o Chromium compatible.
+**Repo:** https://github.com/GoogleChrome/lighthouse
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://developer.chrome.com/docs/lighthouse/overview/
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio.
+**Evita si:** Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.
+**Primera prueba propuesta:** Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar.
+**Qué comprobar:** La comprobación del nombre del botón falla al principio y se aprueba después del cambio.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `chrome-devtools-mcp`, `playwright`, `pillow`
+
 ## `npkill`
 role=app · exec=local · setup=easy · mcp=False · prov=—
 
@@ -727,7 +757,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Arranca la imagen Docker oficial, crea un proyecto y analiza un repositorio pequeño con el escáner.
 **Qué comprobar:** El panel muestra problemas, puntos críticos y la puerta de calidad del proyecto.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ruff`, `claude-code`, `coolify`
+**Combina con:** `ruff`, `claude-code`, `coolify`, `vitest`
 **Alternativas (elige una):** `semgrep`
 
 ## `swe-bench`
@@ -822,3 +852,33 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `pre-commit`, `semgrep`, `claude-code`
 **Alternativas (elige una):** `gitleaks`
+
+## `vitest`
+role=library · exec=local · setup=easy · mcp=False · prov=— · tags=javascript,typescript,pruebas unitarias,vite
+
+**Qué es:** Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba funciona sin cuenta ni clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La función básica se ejecuta en el equipo sin un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. MIT. La ejecución local de las pruebas no requiere suscripción o servicio de pago.
+- Equipo: Equipo normal; revisar dependencias. La versión 5.1.2 admite Node ^22.12.0, ^24.0.0 o >=26.0.0. Las pruebas de funciones no requieren Chrome ni GPU.
+**Repo:** https://github.com/vitest-dev/vitest
+
+**Instalación** [+]:
+
+```
+npm install -D vitest
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía.
+**Evita si:** Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.
+**Primera prueba propuesta:** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.
+**Qué comprobar:** Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `playwright`, `semgrep`, `sonarqube`

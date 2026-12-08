@@ -375,5 +375,5 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Crea tres diapositivas Markdown y modifica una antes de exportar
 **Qué comprobar:** Puedes comprobar contenido, notas y navegación
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `mermaid`, `claude-code`, `playwright`, `diagram-design`
+**Combina con:** `mermaid`, `claude-code`, `playwright`, `diagram-design`, `vhs`
 **Alternativas (elige una):** `marp`, `reveal.js`

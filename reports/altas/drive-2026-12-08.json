@@ -1,0 +1,95 @@
+{
+  "lote": "drive-2026-12-08",
+  "checked_at": "2026-12-08",
+  "added": [
+    {
+      "id": "vitest",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "vitest-dev/vitest",
+      "github_id": 434708679,
+      "stars": 17721,
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "archived": false,
+      "topics": [
+        "test",
+        "testing-tools",
+        "vite"
+      ],
+      "homepage": "https://vitest.dev",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Next generation testing framework powered by Vite."
+    },
+    {
+      "id": "lighthouse",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "GoogleChrome/lighthouse",
+      "github_id": 53370988,
+      "stars": 31337,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08",
+      "archived": false,
+      "topics": [
+        "audit",
+        "best-practices",
+        "chrome-devtools",
+        "developer-tools",
+        "performance-analysis",
+        "performance-metrics",
+        "pwa",
+        "web"
+      ],
+      "homepage": "https://developer.chrome.com/docs/lighthouse/overview/",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "description": "Automated auditing, performance metrics, and best practices for the web."
+    },
+    {
+      "id": "vhs",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "charmbracelet/vhs",
+      "github_id": 515619101,
+      "stars": 21623,
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "archived": false,
+      "topics": [
+        "ascii",
+        "cli",
+        "command-line",
+        "gif",
+        "recording",
+        "terminal",
+        "vhs",
+        "video"
+      ],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Go",
+      "description": "Your CLI home video recorder 📼"
+    }
+  ],
+  "skipped": [],
+  "warnings": [
+    "vitest: el comando de entrada «npm install -D vitest» no aparece en el README"
+  ],
+  "reciprocal": {
+    "sonarqube": [
+      "vitest"
+    ],
+    "pillow": [
+      "lighthouse"
+    ],
+    "slidev": [
+      "vhs"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

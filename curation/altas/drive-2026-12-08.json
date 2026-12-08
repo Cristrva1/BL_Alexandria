@@ -1,0 +1,198 @@
+{
+ "lote": "drive-2026-12-08",
+ "fecha": "2026-12-08",
+ "metodo": "Revisión de identidad, distribución, CI y avisos. Pruebas aisladas con ejemplos sintéticos para Vitest, Lighthouse y VHS.",
+ "repos": [
+  {
+   "id": "vitest",
+   "gh": "vitest-dev/vitest",
+   "name": "Vitest",
+   "cat": 7,
+   "sub": "calidad",
+   "kind": "library",
+   "license": "MIT",
+   "setup": "easy",
+   "one": "Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.",
+   "how": "Lee archivos de prueba, ejecuta las funciones que elijas y muestra por separado los casos aprobados y los fallos.",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "tags": [
+    "javascript",
+    "typescript",
+    "pruebas unitarias",
+    "vite"
+   ],
+   "url": "https://vitest.dev/guide/",
+   "cmd": "npm install -D vitest",
+   "steps": [
+    "Abre una terminal en una carpeta de prueba con package.json y una versión compatible de Node.js. Para la versión revisada, usa Node 24, Node 22 desde 22.12 o Node 26 en adelante.",
+    "Instala Vitest como dependencia de desarrollo siguiendo la guía oficial. La versión 5.1.2 pasó el ejercicio de Alexandría.",
+    "Crea el archivo de prueba del tutorial. Comprueba dos casos de una suma, como valores 2 y 3 y una lista vacía. Ejecuta una sola pasada con la opción de la guía.",
+    "Cambia temporalmente el resultado esperado de 5 a 6. La prueba debe fallar y mostrar los valores esperado y recibido. Después restaura la expectativa."
+   ],
+   "examples": [
+    "Probar el cálculo de un total usando valores de ejemplo.",
+    "Verificar que una función devuelva cero al recibir una lista vacía."
+   ],
+   "try": [
+    "Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.",
+    "Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "MIT. La ejecución local de las pruebas no requiere suscripción o servicio de pago.",
+    "hardware_note": "La versión 5.1.2 admite Node ^22.12.0, ^24.0.0 o >=26.0.0. Las pruebas de funciones no requieren Chrome ni GPU.",
+    "sources": [
+     "https://github.com/vitest-dev/vitest/blob/main/README.md",
+     "https://vitest.dev/guide/",
+     "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+     "https://www.npmjs.com/package/vitest/v/5.1.2",
+     "https://github.com/vitest-dev/vitest/security/advisories"
+    ]
+   },
+   "avoid": "Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.",
+   "caveat": "Usa una versión estable con correcciones como 5.1.2. El ejercicio usa el entorno Node local. Los modos de navegador, UI y cobertura tienen dependencias adicionales.",
+   "note": "En Windows con Node 24, Vitest 5.1.2 aprobó dos pruebas sintéticas y devolvió error al cambiar una expectativa. Se revisaron los avisos públicos y la auditoría del árbol de dependencias de esta prueba.",
+   "alt": []
+  },
+  {
+   "id": "lighthouse",
+   "gh": "GoogleChrome/lighthouse",
+   "name": "Lighthouse",
+   "cat": 7,
+   "sub": "calidad",
+   "kind": "app",
+   "license": "Apache-2.0",
+   "setup": "easy",
+   "one": "Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.",
+   "how": "Abre una página en Chrome o Chromium y reúne mediciones y reglas de comprobación en un informe que puedes volver a generar.",
+   "goals": [
+    "web",
+    "programar"
+   ],
+   "tags": [
+    "rendimiento web",
+    "accesibilidad",
+    "chrome",
+    "seo técnico"
+   ],
+   "url": "https://developer.chrome.com/docs/lighthouse/overview/",
+   "steps": [
+    "Abre tu página de pruebas en Chrome actualizado. El panel Lighthouse de DevTools permite empezar sin instalar un paquete.",
+    "En el panel Lighthouse, elige las comprobaciones de accesibilidad y pulsa Analyze page load.",
+    "Abre una comprobación fallida y corrige un aspecto cada vez. Por ejemplo, da un nombre visible a un botón vacío.",
+    "Genera otro informe con la misma configuración y comprueba si se resolvió ese hallazgo. Si lo automatizas con Node, el paquete lighthouse 13.7.0 contiene la corrección de seguridad revisada."
+   ],
+   "examples": [
+    "Revisar si los botones de una página de prueba tienen nombre accesible.",
+    "Medir si una imagen optimizada cambia el rendimiento del mismo sitio."
+   ],
+   "try": [
+    "Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar.",
+    "La comprobación del nombre del botón falla al principio y se aprueba después del cambio."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "Apache-2.0. La auditoría local con Chrome DevTools o la CLI no requiere pago ni cuenta.",
+    "hardware_note": "Chrome actualizado para DevTools. Para la CLI 13.7.0, Node 22.19 o posterior y un navegador Chrome o Chromium compatible.",
+    "sources": [
+     "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+     "https://developer.chrome.com/docs/lighthouse/overview/",
+     "https://developer.chrome.com/docs/lighthouse/accessibility/button-name",
+     "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0",
+     "https://www.npmjs.com/package/lighthouse/v/13.7.0",
+     "https://github.com/GoogleChrome/lighthouse/security/advisories/GHSA-wc53-g59r-qjv2"
+    ]
+   },
+   "avoid": "Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.",
+   "caveat": "El informe automatizado cubre un subconjunto de accesibilidad. La corrección revisada se incluye en la CLI 13.7.0. Las versiones integradas en otros productos siguen su propio calendario.",
+   "note": "La CLI 13.7.0 con Chromium comprobó en Windows una página local antes y después de añadir texto a un botón. El aviso de las versiones hasta 13.6.0 y el changelog se cotejaron por separado.",
+   "alt": []
+  },
+  {
+   "id": "vhs",
+   "gh": "charmbracelet/vhs",
+   "name": "VHS",
+   "cat": 12,
+   "sub": "edicion",
+   "kind": "app",
+   "license": "MIT",
+   "setup": "easy",
+   "one": "Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.",
+   "how": "Lee un archivo .tape, ejecuta la secuencia en una terminal y renderiza las imágenes al formato indicado.",
+   "goals": [
+    "video",
+    "programar"
+   ],
+   "tags": [
+    "terminal",
+    "gif",
+    "documentación",
+    "demostración"
+   ],
+   "url": "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+   "cmd": "vhs demo.tape",
+   "steps": [
+    "Descarga el binario 2.0.0 para tu sistema en la publicación oficial y comprueba su suma. Añade VHS y FFmpeg a la ruta de ejecutables siguiendo la guía.",
+    "Crea demo.tape en una carpeta de prueba. Usa el guion mínimo del README oficial como referencia y elige un texto inventado que pueda mostrarse en pantalla.",
+    "Ejecuta el comando de la guía en esa carpeta. Abre el GIF y revisa que muestre el texto esperado.",
+    "Revisa el archivo .tape antes de repetir o compartir la demo. Las acciones del guion se ejecutan en tu terminal."
+   ],
+   "examples": [
+    "Grabar un GIF corto para explicar el uso de una herramienta de terminal.",
+    "Volver a grabar la misma secuencia para una nueva versión de una guía."
+   ],
+   "try": [
+    "Prepara demo.tape con una sola acción inocua que imprima un texto ficticio y genera el GIF en tu carpeta de prueba.",
+    "El archivo GIF se abre y muestra la secuencia de terminal. Puedes repetirla con el mismo guion."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba local con datos ficticios.",
+    "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+    "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+    "cost_note": "MIT. Un archivo local se puede generar sin cuenta, tarifa de IA o alojamiento.",
+    "hardware_note": "Binarios para Windows, macOS y Linux. VHS 2 utiliza FFmpeg y un shell disponible en el equipo.",
+    "sources": [
+     "https://github.com/charmbracelet/vhs/blob/main/README.md",
+     "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+     "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+     "https://github.com/charmbracelet/vhs/security/advisories"
+    ]
+   },
+   "avoid": "Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general.",
+   "caveat": "Usa un guion propio o revisa las acciones de un .tape de terceros antes de ejecutarlo. Evita mostrar claves o carpetas privadas en la grabación.",
+   "note": "Se verificó el SHA-256 del ZIP oficial de Windows. VHS 2.0.0 produjo un GIF de 480 × 240 con 49 fotogramas a partir de una cinta sintética.",
+   "alt": []
+  }
+ ]
+}

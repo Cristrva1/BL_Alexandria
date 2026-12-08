@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 60/100 · métricas del 2026-12-05 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-05 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

@@ -283,6 +283,12 @@
      "motivo": "Combinación recíproca: diagram-design lo enlaza como «Incrustar diagramas en presentaciones. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde diagram-design: Exporta SVG/PNG e insértalos.",
      "reciproca_de": "diagram-design"
+    },
+    {
+     "id": "vhs",
+     "motivo": "Combinación recíproca: VHS lo enlaza como «Inserta el GIF de terminal en una presentación de documentación».",
+     "orden_instalacion": "Orden indicado desde VHS: Exporta y revisa el GIF antes de referenciarlo desde una diapositiva.",
+     "reciproca_de": "vhs"
     }
    ],
    "notas": "Alternativas (elige una): marp, reveal.js.",

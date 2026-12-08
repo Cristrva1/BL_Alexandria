@@ -1,6 +1,6 @@
 # Alexandría para agentes · Presentaciones
 
-Categoría 31 «Presentaciones, diagramas y explicación visual» › subcategoría `slides`. 5 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 31 «Presentaciones, diagramas y explicación visual» › subcategoría `slides`. 5 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=31&sub=slides · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -36,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla; Node; editor de texto; navegador; contenido propio; hardware prerequisites; API de IA: no; Node; editor de texto; navegador; contenido propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm init slidev` — fuente: https://github.com/slidevjs/slidev/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea tres diapositivas Markdown y modifica una antes de exportar Éxito: Puedes comprobar contenido, notas y navegación
-- **Combina con:** `mermaid` [31/diagramas], `claude-code` [20/terminal], `playwright` [32/bibliotecas], `diagram-design` [31/diagramas]
+- **Combina con:** `mermaid` [31/diagramas], `claude-code` [20/terminal], `playwright` [32/bibliotecas], `diagram-design` [31/diagramas], `vhs` [12/edicion]
 - **Alternativas:** `reveal.js`, `marp`
 - **Riesgos y avisos:** Alternativas (elige una): marp, reveal.js. Es una herramienta orientada a Markdown y componentes Vue; utilizar un agente para escribir el contenido no la convierte en plugin de ese agente.
 
