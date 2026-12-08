@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender código y comprobar su calidad
 
-Categoría 7 completa (27 repos, 3 subcategorías). Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 completa (29 repos, 3 subcategorías). Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,30 +21,32 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | `graphify` | codigo | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | recomendado |
 | `codegraph` | codigo | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 66 | MIT (OSI permisiva) | alternativa |
 | `codebase-memory-mcp` | codigo | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
-| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `gitnexus` | codigo | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 56 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
-| `floorplan` | codigo | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `floorplan` | codigo | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `repomix` | codigo | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
-| `ruff` | calidad | Linter y formateador de Python extremadamente rápido escrito en Rust… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
-| `biome` | calidad | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ruff` | calidad | Linter y formateador de Python extremadamente rápido escrito en Rust… | 1 Básico | 75 | MIT (OSI permisiva) | sin grupo |
+| `biome` | calidad | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `open-code-review` | calidad | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `vitest` | calidad | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 69 | MIT (OSI permisiva) | sin grupo |
+| `lighthouse` | calidad | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gitleaks` | calidad | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 63 | MIT (OSI permisiva) | recomendado |
-| `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `ast-grep` | calidad | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
+| `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
 | `trufflehog` | calidad | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 61 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `ast-grep` | calidad | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
 | `sonarqube` | calidad | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 57 | LGPL-3.0 (OSI copyleft) | sin grupo |
-| `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 52 | MIT (OSI permisiva) | sin grupo |
+| `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 51 | MIT (OSI permisiva) | sin grupo |
 | `openai-python` | herramientas | SDK oficial de OpenAI para Python, tipado, con chat, embeddings, imágenes… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cli` | herramientas | CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
 | `lazygit` | herramientas | Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase… | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
-| `fzf` | herramientas | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
+| `fzf` | herramientas | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 68 | MIT (OSI permisiva) | sin grupo |
 | `pake` | herramientas | Convierte una página web o una carpeta con tu web estática en una app de… | 2 Intermedio | 60 | GPL-3.0 (open-core) | sin grupo |
-| `requests-cache` | herramientas | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 59 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `requests-cache` | herramientas | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `apscheduler` | herramientas | Programa funciones Python para un horario, un intervalo o una fecha concreta… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `npkill` | herramientas | Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
-| `hishel` | herramientas | Añade caché a peticiones HTTP de Python con políticas de expiración y… | 2 Intermedio | 53 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `hishel` | herramientas | Añade caché a peticiones HTTP de Python con políticas de expiración y… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `ripgrep` | herramientas | Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta… | 1 Básico | 52 | Unlicense (OSI permisiva) | sin grupo |
-| `pybreaker` | herramientas | Protege una integración Python con un interruptor que pausa llamadas tras… | 2 Intermedio | 44 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `pybreaker` | herramientas | Protege una integración Python con un interruptor que pausa llamadas tras… | 2 Intermedio | 43 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -93,7 +95,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tree-sitter (`tree-sitter`)
 
-- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 57/100
 - **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
@@ -123,7 +125,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### floorplan (`floorplan`)
 
-- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 53/100
 - **Qué es:** Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Es reciente (~5k estrellas, floorplan--v0.10.0).
 - **Cuándo elegirlo:** Casos: Explicar la arquitectura a alguien nuevo; Encontrar dónde se inicia una petición de la interfaz.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex con plugins; proyecto pequeño de prueba; hardware prerequisites; API de IA: no; Claude Code o Codex con plugins; proyecto pequeño de prueba.
@@ -151,7 +153,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Ruff (`ruff`)
 
-- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 74/100
+- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 75/100
 - **Qué es:** Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Estándar de facto en el ecosistema Python, usado por proyectos como FastAPI, pandas o Apache Airflow.
 - **Cuándo elegirlo:** Casos: sustituir Flake8, isort y Black por una sola herramienta en un proyecto; revisar y corregir el código que genera un agente antes de cada commit.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile, pyproject.toml; API de IA: no.
@@ -162,7 +164,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Biome (`biome`)
 
-- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 71/100
+- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 72/100
 - **Qué es:** Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome. Muy activa y adoptada en proyectos web.
 - **Cuándo elegirlo:** Casos: sustituir ESLint y Prettier en un proyecto web por una sola herramienta; formatear y revisar el código que genera un agente antes de abrir un PR.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, package.json; API de IA: no.
@@ -181,6 +183,26 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pide que revise un cambio ficticio de un proyecto propio, sin permitir escrituras ni cargar un repositorio de origen desconocido. Éxito: El informe nombra archivos, hallazgos y comprobaciones sin modificar el proyecto de ejemplo.
 - **Riesgos y avisos:** GHSA-wwg6-qfxw-xffj afecta versiones anteriores a 1.11.1; el tag 1.14.1 incluye la corrección. Usa solo repositorios propios o de confianza.
 
+### Vitest (`vitest`)
+
+- **Repo:** https://github.com/vitest-dev/vitest · MIT · nivel 3 · 69/100
+- **Qué es:** Herramienta de pruebas para proyectos JavaScript y TypeScript.
+- **Cuándo elegirlo:** Casos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía. Evítalo si Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.
+- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, necesita GPU; TypeScript, package.json; API de IA: no; Uso de npm y una versión compatible de Node.js..
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install -D vitest` — fuente: https://vitest.dev/guide/
+- **Primera prueba propuesta (no ejecutada):** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo. Éxito: Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
+- **Combina con:** `playwright` [32/bibliotecas], `semgrep` [16/defensa], `sonarqube`
+
+### Lighthouse (`lighthouse`)
+
+- **Repo:** https://github.com/GoogleChrome/lighthouse · Apache-2.0 · nivel 1 · 65/100
+- **Qué es:** Auditor de páginas web incluido en Chrome DevTools y disponible como herramienta de automatización.
+- **Cuándo elegirlo:** Casos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio. Evítalo si Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript, package.json; API de IA: no; Chrome actualizado para la ruta DevTools. Node y Chromium compatibles para CLI..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://developer.chrome.com/docs/lighthouse/overview/
+- **Primera prueba propuesta (no ejecutada):** Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar. Éxito: La comprobación del nombre del botón falla al principio y se aprueba después del cambio.
+- **Combina con:** `chrome-devtools-mcp` [5/servidores], `playwright` [32/bibliotecas], `pillow` [11/edicion]
+
 ### Gitleaks (`gitleaks`)
 
 - **Repo:** https://github.com/gitleaks/gitleaks · MIT · nivel 1 · 63/100 · recomendado en «Detección de secretos en repos»
@@ -193,9 +215,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `trufflehog`
 - **Riesgos y avisos:** Alternativas (elige una): trufflehog. Sucesor declarado por el autor: Betterleaks.
 
+### ast-grep (`ast-grep`)
+
+- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 61/100
+- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT. Es activa (~17k estrellas, 0.51.2).
+- **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
+- **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --global @ast-grep/cli` — fuente: https://github.com/ast-grep/ast-grep/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Busca una llamada por su estructura y revisa los resultados antes de reescribir Éxito: Encuentras la expresión aunque varíe el espaciado
+- **Combina con:** `tree-sitter` [7/codigo], `claude-code` [20/terminal], `aider` [20/terminal]
+- **Alternativas:** `semgrep`
+- **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
+
 ### pre-commit (`pre-commit`)
 
-- **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 62/100
+- **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 61/100
 - **Qué es:** Framework de hooks de git de código abierto (MIT) mantenido por Anthony Sottile y la comunidad pre-commit desde 2014. Muy maduro y ampliamente adoptado.
 - **Cuándo elegirlo:** Casos: obligar a pasar formato, lint y escaneo de secretos antes de cada commit; aplicar las mismas comprobaciones en local y en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, setup.py; API de IA: no.
@@ -216,18 +250,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `gitleaks`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
 
-### ast-grep (`ast-grep`)
-
-- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 60/100
-- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT. Es activa (~17k estrellas, 0.51.2).
-- **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
-- **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install --global @ast-grep/cli` — fuente: https://github.com/ast-grep/ast-grep/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Busca una llamada por su estructura y revisa los resultados antes de reescribir Éxito: Encuentras la expresión aunque varíe el espaciado
-- **Combina con:** `tree-sitter` [7/codigo], `claude-code` [20/terminal], `aider` [20/terminal]
-- **Alternativas:** `semgrep`
-- **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
-
 ### SonarQube Community Build (`sonarqube`)
 
 - **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 57/100
@@ -236,13 +258,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media; Java, build.gradle; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/SonarSource/sonarqube/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Arranca la imagen Docker oficial, crea un proyecto y analiza un repositorio pequeño con el escáner. Éxito: El panel muestra problemas, puntos críticos y la puerta de calidad del proyecto.
-- **Combina con:** `ruff`, `claude-code` [20/terminal], `coolify` [22/infraestructura]
+- **Combina con:** `ruff`, `claude-code` [20/terminal], `coolify` [22/infraestructura], `vitest`
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): semgrep.
 
 ### SWE-bench (`swe-bench`)
 
-- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 52/100
+- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 51/100
 - **Qué es:** SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar soluciones a issues reproducibles; Estudiar evaluación de agentes de programación.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python; Docker para evaluación; predicciones y tareas elegidas; hardware prerequisites; API de IA: opcional; Python; Docker para evaluación; predicciones y tareas elegidas.
@@ -297,7 +319,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### fzf (`fzf`)
 
-- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 68/100
 - **Qué es:** Buscador difuso de propósito general de código abierto (MIT) creado y mantenido por Junegunn Choi desde 2013. Muy maduro y extendido.
 - **Cuándo elegirlo:** Casos: buscar archivos y comandos del historial al instante en la terminal; construir menús interactivos en scripts de shell.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Gemfile, go.mod; API de IA: no.
@@ -318,7 +340,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Requests Cache (`requests-cache`)
 
-- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 59/100
+- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 58/100
 - **Qué es:** Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.
 - **Cuándo elegirlo:** Casos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, docker-compose.yml, pyproject.toml; API de IA: no; Python y una aplicación que use requests; SQLite disponible para un ejemplo local..
@@ -348,7 +370,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Hishel (`hishel`)
 
-- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 53/100
+- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.
 - **Cuándo elegirlo:** Casos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: no; Python y el cliente HTTP soportado por el adaptador elegido..
@@ -369,7 +391,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PyBreaker (`pybreaker`)
 
-- **Repo:** https://github.com/danielfm/pybreaker · BSD-3-Clause · nivel 2 · 44/100
+- **Repo:** https://github.com/danielfm/pybreaker · BSD-3-Clause · nivel 2 · 43/100
 - **Qué es:** Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.
 - **Cuándo elegirlo:** Casos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno Python con una función ficticia que pueda fallar..

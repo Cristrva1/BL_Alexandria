@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-07. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-08. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -55,6 +55,7 @@ Revisión: 2026-12-07. Los precios, planes y versiones pueden cambiar.
 - [Qwen3.8-27B adaptado para pi y OpenCode](#qwen-harness-adapters)
 - [NVIDIA Nemotron 3.5 Bolt E4B](#nemotron-bolt)
 - [Gemma 4 en tu equipo](#gemma-local)
+- [Cohere Transcribe 2 y Nano](#cohere-transcribe-2)
 
 ### Android, iPhone y automatizaciones
 
@@ -3782,6 +3783,47 @@ Reúne ejemplos de reglas, prompts y guías por tema para comparar cómo se le p
 - [Ejemplo público de reglas de código](https://copybook.page/t/karpathy-coding-principles-for-claude-md) · 2026-11-29
 - [Planes oficiales de Copybook](https://copybook.page/pricing) · 2026-11-29
 
+<a id="cohere-transcribe-2"></a>
+
+## Cohere Transcribe 2 y Nano
+
+**Tipo:** Modelo de pesos abiertos
+
+Transcribe voz a texto en 14 idiomas, incluido español. Ambas variantes ofrecen detección de idioma y marcas de tiempo por palabra.
+
+### Antes de empezar
+
+- Un audio de prueba con una frase ficticia de pocos segundos
+- Un navegador para la demo o un entorno Python 3.11 o posterior compatible con los pesos
+
+### Primera prueba
+
+1. En la demo oficial elige Nano y prueba un audio sintético o público que se pueda enviar al servicio. Comprueba que el texto coincide con lo que se oye.
+2. Para trabajar localmente, abre la guía de la variante. Comprueba la versión de Transformers que admite el modelo y si tu equipo puede cargar sus pesos. Empieza con Nano, de 450 millones de parámetros.
+3. Repite la prueba con una frase que tenga una pausa y comprueba que las marcas de tiempo siguen el orden de las palabras. Anota la variante y si la ejecución fue local o remota.
+
+**Qué comprobar:** Puedes comparar el texto con el audio y comprobar que la marca de tiempo de una palabra lleva al fragmento correspondiente.
+
+**Cuenta y compatibilidad:** Los pesos Apache-2.0 se documentan para Transformers y vLLM. La API de Cohere usa credenciales de la plataforma. Claude Code, Codex o Antigravity pueden ayudar a preparar la prueba.
+
+**Costes:** La demo pública permite empezar sin una clave de IA. La ejecución local usa tu equipo. La API alojada, el alojamiento y Model Vault tienen condiciones de facturación separadas.
+
+### Mejoras después de la primera prueba
+
+- Compara Nano y la variante mayor con el mismo audio y guarda el tiempo de ejecución y las palabras que se transcribieron mal.
+
+### Límites
+
+- La demo envía el audio a un servicio. Para grabaciones privadas, prepara la ruta local. Los requisitos de memoria varían por entorno y formato de pesos.
+
+Fichas del catálogo: [transformers](fichas/transformers.md) · [vllm](fichas/vllm.md)
+
+### Fuentes
+
+- [Cohere: variantes, idiomas, motores y API](https://docs.cohere.com/changelog/transcribe-2) · 2026-12-08
+- [Ficha oficial de Nano y requisitos de instalación](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) · 2026-12-08
+- [Demo de Cohere Labs](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0) · 2026-12-08
+
 ## Prompts
 
 Sustituye los campos entre corchetes. Revisa la respuesta antes de ejecutar acciones.
@@ -3854,6 +3896,7 @@ Antes de commit, merge o publicación.
 Revisa [cambio o diff] para comprobar [comportamiento esperado]. Lee el contexto necesario. Busca errores con un caso concreto que los reproduzca y explica su impacto.
 Comprueba entradas vacías o extremas, permisos, errores de red y persistencia cuando apliquen. No conviertas preferencias de estilo en fallos funcionales. Ejecuta las comprobaciones relevantes y distingue lo probado de lo inferido.
 Entrega primero los problemas que impiden usar el cambio, con ubicación y propuesta de corrección. Si no encuentras problemas, indica el alcance de la revisión y qué sigue sin estar verificado.
+Si el objetivo es simplificar el código, elige una duplicación concreta y propón un cambio pequeño. Usa los mismos datos de prueba antes y después y compara el resultado. Presenta por separado cualquier cambio de comportamiento. Consulta https://refactoring.com/ para el criterio de preservar el comportamiento.
 ```
 
 **Resultado esperado:** Hallazgos concretos o una revisión con límites explícitos.

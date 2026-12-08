@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; requiere programar con él
 
-**Puntuación de calidad** 47/100 · métricas del 2026-11-27 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 46/100 · métricas del 2026-11-27 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

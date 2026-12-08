@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **977 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **980 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -18,12 +18,12 @@ Las **977 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 4 | [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) | 28 | Buscadores, crawlers, extracción y seguimiento de páginas o redes. Para hacer clic y operar interfaces utiliza la sala de navegadores y automatización web. |
 | 5 | [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) | 27 | SDKs, servidores, clientes y directorios MCP. Un servidor aporta acciones o datos; el modelo y su acceso pertenecen al cliente que lo utiliza. |
 | 6 | [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) | 30 | Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda. |
-| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 27 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
+| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 29 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
 | 8 | [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) | 33 | Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza que el modelo sea local: comprueba su backend y los requisitos de cada ficha. |
 | 9 | [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) | 33 | Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas. |
 | 10 | [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) | 34 | Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes. |
 | 11 | [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) | 12 | Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen. |
-| 12 | [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) | 23 | Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos. |
+| 12 | [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) | 24 | Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos. |
 | 13 | [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) | 23 | Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el formato de entrada y comprueba con una muestra si conserva el contenido que necesitas. |
 | 14 | [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) | 25 | Agentes de investigación, análisis cuantitativo, backtesting y bots de ejemplo. Distingue una explicación o simulación de una operación con fondos reales. |
 | 15 | [🗂️ Organizar notas, archivos y servicios personales](#️-15-organizar-notas-archivos-y-servicios-personales) | 51 | Notas, sincronización, privacidad, aprendizaje y servidores personales. Distingue una aplicación lista, un plugin y la infraestructura que debes administrar. |
@@ -2073,6 +2073,15 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Combina con:** [pre-commit](human/fichas/pre-commit.md) · [SonarQube Community Build](human/fichas/sonarqube.md) · [Claude Code](human/fichas/claude-code.md)<br>
 **Más:** [ficha completa](human/fichas/ruff.md) · [GitHub](https://github.com/astral-sh/ruff)
 
+#### 🖥️ Lighthouse
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 31.3k<br>
+**Qué es:** Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Arranque:** [Instrucciones originales](https://developer.chrome.com/docs/lighthouse/overview/); no se deduce un paquete por el nombre.<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio — **Evita si:** Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga<br>
+**Combina con:** [Chrome DevTools MCP](human/fichas/chrome-devtools-mcp.md) · [playwright](human/fichas/playwright.md) · [Pillow](human/fichas/pillow.md)<br>
+**Más:** [ficha completa](human/fichas/lighthouse.md) · [GitHub](https://github.com/GoogleChrome/lighthouse)
+
 #### 🖥️ Gitleaks
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 31.1k<br>
 **Qué es:** Detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI.<br>
@@ -2100,6 +2109,15 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Combina con:** [pre-commit](human/fichas/pre-commit.md) · [tailwindcss](human/fichas/tailwindcss.md) · [Claude Code](human/fichas/claude-code.md)<br>
 **Más:** [ficha completa](human/fichas/biome.md) · [GitHub](https://github.com/biomejs/biome)
 
+#### 📚 Vitest
+**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 17.7k<br>
+**Qué es:** Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `npm install -D vitest` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía — **Evita si:** Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [Semgrep](human/fichas/semgrep.md) · [SonarQube Community Build](human/fichas/sonarqube.md)<br>
+**Más:** [ficha completa](human/fichas/vitest.md) · [GitHub](https://github.com/vitest-dev/vitest)
+
 #### 🖥️ pre-commit
 **Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 15.7k<br>
 **Qué es:** Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada commit: linters, formateadores y escáneres declarados en YAML.<br>
@@ -2115,7 +2133,7 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/SonarSource/sonarqube/blob/master/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: vigilar la calidad y seguridad de un repositorio en cada PR; revisar el código generado por IA con reglas consistentes antes de fusionarlo — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
-**Combina con:** [Ruff](human/fichas/ruff.md) · [Claude Code](human/fichas/claude-code.md) · [coolify](human/fichas/coolify.md)<br>
+**Combina con:** [Ruff](human/fichas/ruff.md) · [Claude Code](human/fichas/claude-code.md) · [coolify](human/fichas/coolify.md) · [Vitest](human/fichas/vitest.md)<br>
 **Más:** [ficha completa](human/fichas/sonarqube.md) · [GitHub](https://github.com/SonarSource/sonarqube)
 
 #### 🛡️ SWE-bench
@@ -3458,7 +3476,7 @@ pip install -e . --extra-index-url https://download.pytorch.org/whl/cu129 --no-c
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `python3 -m pip install --upgrade Pillow` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta — **Evita si:** Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick<br>
-**Combina con:** [OpenCV](human/fichas/opencv.md) · [FFmpeg](human/fichas/ffmpeg.md) · [remotion](human/fichas/remotion.md)<br>
+**Combina con:** [OpenCV](human/fichas/opencv.md) · [FFmpeg](human/fichas/ffmpeg.md) · [remotion](human/fichas/remotion.md) · [Lighthouse](human/fichas/lighthouse.md)<br>
 **Más:** [ficha completa](human/fichas/pillow.md) · [GitHub](https://github.com/python-pillow/Pillow)
 
 #### 🖥️ chaiNNer
@@ -3561,6 +3579,15 @@ Editores, grabadores, utilidades de medios y modelos de video generativo. La edi
 **Elige si:** Tu objetivo encaja con estos ejemplos: convertir grabaciones de cámara o pantalla a MP4 compatibles con móviles y webs; reducir el tamaño de una videoteca manteniendo la calidad — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
 **Combina con:** [FFmpeg](human/fichas/ffmpeg.md) · [OBS Studio](human/fichas/obs-studio.md) · [LosslessCut](human/fichas/lossless-cut.md) · [Jellyfin](human/fichas/jellyfin.md)<br>
 **Más:** [ficha completa](human/fichas/handbrake.md) · [GitHub](https://github.com/HandBrake/HandBrake)
+
+#### 🖥️ VHS
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 21.6k<br>
+**Qué es:** Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `vhs demo.tape` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía — **Evita si:** Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general<br>
+**Combina con:** [FFmpeg](human/fichas/ffmpeg.md) · [remotion](human/fichas/remotion.md) · [Slidev](human/fichas/slidev.md)<br>
+**Más:** [ficha completa](human/fichas/vhs.md) · [GitHub](https://github.com/charmbracelet/vhs)
 
 #### ✂️ VideoLingo
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 🖥️ app · Setup 🟡 medio · ⭐ 19.3k<br>
@@ -10267,7 +10294,7 @@ Presentaciones, diagramas y documentación visual. Elige entre editar una pieza,
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm init slidev` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una charla técnica; Explicar un ejemplo de código — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [Mermaid](human/fichas/mermaid.md) · [Claude Code](human/fichas/claude-code.md) · [playwright](human/fichas/playwright.md) · [diagram-design](human/fichas/diagram-design.md)<br>
+**Combina con:** [Mermaid](human/fichas/mermaid.md) · [Claude Code](human/fichas/claude-code.md) · [playwright](human/fichas/playwright.md) · [diagram-design](human/fichas/diagram-design.md) · [VHS](human/fichas/vhs.md)<br>
 **Más:** [ficha completa](human/fichas/slidev.md) · [GitHub](https://github.com/slidevjs/slidev)
 
 #### 📊 ppt-master

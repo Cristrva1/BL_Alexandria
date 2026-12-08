@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-07.
+Revisión: 2026-12-08.
 
 ## Diez reglas para empezar
 
@@ -1493,12 +1493,13 @@ Busca ideas comparando cada publicación con el rendimiento habitual de su propi
 2. Marca las publicaciones que superan con claridad el promedio de su cuenta.
 3. Analiza gancho, formato, duración y llamada a la acción de esas publicaciones.
 4. Extrae de los comentarios dudas y objeciones y conviértelas en temas propios.
+5. Usa los estudios de plataformas para elegir una hipótesis. Si quieres probar si los compartidos aumentan, compara publicaciones del mismo formato y periodo en tu propia cuenta y anota el tamaño de la muestra. Conserva la media del informe como contexto.
 
 **Por qué ayuda:** Medir contra el promedio de cada cuenta revela formatos que funcionan aunque la cuenta tenga pocos seguidores.
 
 **Antes de usarla:** Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia; respeta las condiciones de cada red.
 
-Fuentes: [Repositorio de Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) · [Biblioteca de Volume](https://tryvolume.app/library) · [Publicación sobre las skills de investigación](https://x.com/Fluyeporlaweb/status/2119872903608934402)
+Fuentes: [Repositorio de Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) · [Biblioteca de Volume](https://tryvolume.app/library) · [Publicación sobre las skills de investigación](https://x.com/Fluyeporlaweb/status/2119872903608934402) · [Metricool: Estado de las Redes Sociales 2027 y resultados por plataforma](https://metricool.com/es/estudio-redes-sociales/)
 
 ### Que el agente redacte y planifique, pero la persona publique
 
@@ -1567,12 +1568,13 @@ Antes de gastar más, confirma que la medición funciona, entiende la atribució
 4. Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia. Meta describe la fatiga creativa como una tasa de clics que baja y un costo por acción que sube cuando el mismo público ve la misma pieza; en ese caso prueba otra imagen o video antes de subir el presupuesto.
 5. Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.
 6. Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto.
+7. Practica con datos ficticios antes de tocar una campaña. Si gastaras 240 unidades y obtuvieras 80 clics y 4 conversiones, el costo promedio por clic sería 3 y el costo por conversión sería 60. Anota qué acción cuenta como conversión y compara ese resultado con el costo por clic.
 
 **Por qué ayuda:** Evita escalar campañas que miden mal o que ya agotaron a su público.
 
 **Antes de usarla:** El recorrido manual comprueba que el destino y la confirmación funcionan. La atribución y el rendimiento se evalúan por separado con las métricas de campaña.
 
-Fuentes: [Normas de publicidad y páginas de destino de Meta](https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices) · [Meta Marketing API: aviso de fatiga creativa](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ads-webhooks/creative-fatigue) · [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/)
+Fuentes: [Normas de publicidad y páginas de destino de Meta](https://business-auth.facebook.com/business/learn/lessons/advertising-standards-best-practices) · [Meta Marketing API: aviso de fatiga creativa](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ads-webhooks/creative-fatigue) · [Reel con diez conceptos de Meta Ads](https://www.instagram.com/reel/DfZ_v5ghHw6/) · [Reel con videos para principiantes en Meta Ads](https://www.instagram.com/reel/DfIt_rVOKJj/) · [Google Ads: costo promedio por clic y medición de conversiones](https://support.google.com/google-ads/answer/14074?hl=es)
 
 ### Explicar tu servicio en una página con lenguaje claro
 

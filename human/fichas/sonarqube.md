@@ -33,6 +33,7 @@ Servidor en Java con PostgreSQL u otra base soportada; se despliega con la image
 | [Ruff](ruff.md) | SonarQube puede importar informes de Ruff como problemas externos del análisis de Python. | Genera el informe de Ruff; después configura su importación en el escáner. |
 | [Claude Code](claude-code.md) | SonarSource publica un servidor MCP de SonarQube para que los agentes consulten problemas y analicen fragmentos. | SonarQube en marcha con un token; después registra el servidor MCP en Claude Code. |
 | [coolify](coolify.md) | La imagen Docker de SonarQube con su base de datos puede desplegarse y respaldarse desde Coolify (combinación por arquitectura). | Coolify primero; luego SonarQube con PostgreSQL y volúmenes persistentes. |
+| [Vitest](vitest.md) | Combinación recíproca: Vitest lo enlaza como «Combina pruebas de comportamiento con un informe sobre calidad del código». | Orden indicado desde Vitest: Comprueba Vitest en local antes de configurar un análisis de calidad en CI. |
 
 **Notas:** Alternativas (elige una): semgrep.
 

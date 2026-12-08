@@ -1,6 +1,6 @@
 # Alexandría para agentes · Video generativo y pipelines automáticos
 
-Categoría 12 «Editar, grabar y generar video» › subcategoría `generativo`. 8 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 12 «Editar, grabar y generar video» › subcategoría `generativo`. 8 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=12&sub=generativo · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `wan2gp` | App web local que reúne modelos abiertos de video, imagen, audio y 3D (Wan… | 3 Avanzado | 53 | WanGP Community License 2.0 (no OSI) (source-available) | sin grupo |
 | `ai-youtube-shorts-generator` | Pipeline de Python que extrae clips verticales de videos de YouTube mediante… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `short-video-factory` | Aplicación de escritorio para crear videos cortos de producto combinando guion… | 2 Intermedio | 47 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `hunyuanvideo-1-5` | Modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o… | 3 Avanzado | 42 | Tencent Hunyuan Community License (source-available) | alternativa |
+| `hunyuanvideo-1-5` | Modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o… | 3 Avanzado | 41 | Tencent Hunyuan Community License (source-available) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -138,7 +138,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### HunyuanVideo 1.5 (`hunyuanvideo-1-5`)
 
-- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5 · Tencent Hunyuan Community License · nivel 3 · 42/100 · alternativa en «Modelos abiertos de video generativo»
+- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5 · Tencent Hunyuan Community License · nivel 3 · 41/100 · alternativa en «Modelos abiertos de video generativo»
 - **Qué es:** Modelo de generación de video de Tencent Hunyuan, publicado en noviembre de 2025 con código de inferencia y entrenamiento en Python. Usa la Tencent Hunyuan Community License (GitHub muestra NOASSERTION), que no se aplica en la UE, el Reino…
 - **Cuándo elegirlo:** Casos: Generar un clip corto desde texto con GPU de consumo; Animar una imagen fija en 480p. Evítalo si no tienes una GPU NVIDIA con memoria suficiente o te afecta la exclusión territorial de la licencia.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, requirements.txt; hardware gpu; API de IA: opcional; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..

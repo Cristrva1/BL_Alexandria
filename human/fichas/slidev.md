@@ -34,6 +34,7 @@ Requiere Node.js 22.12+ y se inicia con `npm init slidev`. Usa Vite para la reca
 | [Claude Code](claude-code.md) | Generar diapositivas en Markdown. (combinación por arquitectura) | Pide al agente el slides.md. |
 | [playwright](playwright.md) | Exportación a PDF o PNG. | Instala playwright-chromium cuando lo pida. |
 | [diagram-design](diagram-design.md) | Combinación recíproca: diagram-design lo enlaza como «Incrustar diagramas en presentaciones. (combinación por arquitectura)». | Orden indicado desde diagram-design: Exporta SVG/PNG e insértalos. |
+| [VHS](vhs.md) | Combinación recíproca: VHS lo enlaza como «Inserta el GIF de terminal en una presentación de documentación». | Orden indicado desde VHS: Exporta y revisa el GIF antes de referenciarlo desde una diapositiva. |
 
 ## Usado por
 

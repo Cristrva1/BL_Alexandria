@@ -6,7 +6,7 @@ Estas rutas se pueden combinar con un objetivo o categoría. Revisa la ficha: ca
 
 | Ruta | Repos | Abrir |
 |---|---:|---|
-| Sin clave de API de IA | 872 | [Explorar](../docs/index.html#/explorar?route=no_api) |
+| Sin clave de API de IA | 875 | [Explorar](../docs/index.html#/explorar?route=no_api) |
 | Con Claude Code | 256 | [Explorar](../docs/index.html#/explorar?route=claude) |
 | Con Codex | 222 | [Explorar](../docs/index.html#/explorar?route=codex) |
 | Con Antigravity | 165 | [Explorar](../docs/index.html#/explorar?route=antigravity) |

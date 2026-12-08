@@ -1,6 +1,6 @@
 # Alexandría para agentes · CLIs y SDKs de desarrollo
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `herramientas`. 11 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `herramientas`. 11 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=herramientas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,14 +21,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | `openai-python` | SDK oficial de OpenAI para Python, tipado, con chat, embeddings, imágenes… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cli` | CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
 | `lazygit` | Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase… | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
-| `fzf` | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
+| `fzf` | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 68 | MIT (OSI permisiva) | sin grupo |
 | `pake` | Convierte una página web o una carpeta con tu web estática en una app de… | 2 Intermedio | 60 | GPL-3.0 (open-core) | sin grupo |
-| `requests-cache` | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 59 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `requests-cache` | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `apscheduler` | Programa funciones Python para un horario, un intervalo o una fecha concreta… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `npkill` | Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
-| `hishel` | Añade caché a peticiones HTTP de Python con políticas de expiración y… | 2 Intermedio | 53 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `hishel` | Añade caché a peticiones HTTP de Python con políticas de expiración y… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `ripgrep` | Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta… | 1 Básico | 52 | Unlicense (OSI permisiva) | sin grupo |
-| `pybreaker` | Protege una integración Python con un interruptor que pausa llamadas tras… | 2 Intermedio | 44 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `pybreaker` | Protege una integración Python con un interruptor que pausa llamadas tras… | 2 Intermedio | 43 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### fzf (`fzf`)
 
-- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 68/100
 - **Qué es:** Buscador difuso de propósito general de código abierto (MIT) creado y mantenido por Junegunn Choi desde 2013. Muy maduro y extendido.
 - **Cuándo elegirlo:** Casos: buscar archivos y comandos del historial al instante en la terminal; construir menús interactivos en scripts de shell.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Gemfile, go.mod; API de IA: no.
@@ -95,7 +95,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Requests Cache (`requests-cache`)
 
-- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 59/100
+- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 58/100
 - **Qué es:** Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.
 - **Cuándo elegirlo:** Casos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, docker-compose.yml, pyproject.toml; API de IA: no; Python y una aplicación que use requests; SQLite disponible para un ejemplo local..
@@ -125,7 +125,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Hishel (`hishel`)
 
-- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 53/100
+- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.
 - **Cuándo elegirlo:** Casos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: no; Python y el cliente HTTP soportado por el adaptador elegido..
@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PyBreaker (`pybreaker`)
 
-- **Repo:** https://github.com/danielfm/pybreaker · BSD-3-Clause · nivel 2 · 44/100
+- **Repo:** https://github.com/danielfm/pybreaker · BSD-3-Clause · nivel 2 · 43/100
 - **Qué es:** Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.
 - **Cuándo elegirlo:** Casos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno Python con una función ficticia que pueda fallar..

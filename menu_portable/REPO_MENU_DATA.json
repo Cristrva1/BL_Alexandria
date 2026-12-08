@@ -47,7 +47,7 @@
     {
       "num": 7,
       "title": "Entender código y comprobar su calidad",
-      "count": 27
+      "count": 29
     },
     {
       "num": 8,
@@ -72,7 +72,7 @@
     {
       "num": 12,
       "title": "Editar, grabar y generar video",
-      "count": 23
+      "count": 24
     },
     {
       "num": 13,
@@ -2583,10 +2583,11 @@
             "openrv",
             "pysubs2",
             "shotcut",
+            "vhs",
             "video-use",
             "videolingo"
           ],
-          "count": 16
+          "count": 17
         },
         {
           "id": "av-video-ia",
@@ -3130,6 +3131,7 @@
         "ten-framework",
         "ultimate-vocal-remover",
         "upscayl",
+        "vhs",
         "vibevoice",
         "video-shotcraft",
         "video-use",
@@ -3145,7 +3147,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 124
+      "count": 125
     },
     {
       "id": "trading",
@@ -5909,6 +5911,7 @@
             "graphify",
             "hishel",
             "lazygit",
+            "lighthouse",
             "npkill",
             "open-code-review",
             "openai-python",
@@ -5922,9 +5925,10 @@
             "sonarqube",
             "swe-bench",
             "tree-sitter",
-            "trufflehog"
+            "trufflehog",
+            "vitest"
           ],
-          "count": 27
+          "count": 29
         },
         {
           "id": "dev-infra",
@@ -6153,6 +6157,7 @@
         "langfuse",
         "lazygit",
         "libretranslate",
+        "lighthouse",
         "litellm",
         "llmlingua",
         "lm-eval-harness",
@@ -6208,12 +6213,13 @@
         "tree-sitter",
         "trufflehog",
         "uptime-kuma",
+        "vitest",
         "vllm",
         "wg-easy",
         "xinference",
         "zed"
       ],
-      "count": 112
+      "count": 114
     },
     {
       "id": "vision",
@@ -35011,7 +35017,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 60,
+      "puntuacion": 61,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35131,7 +35137,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 71,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35625,7 +35631,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 54,
+      "puntuacion": 53,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35746,7 +35752,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 67,
+      "puntuacion": 68,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -36228,7 +36234,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 53,
+      "puntuacion": 52,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -36442,6 +36448,128 @@
         "claude-code",
         "codex",
         "aider"
+      ],
+      "alt": []
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse",
+      "cat": 7,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 65,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "rendimiento web",
+        "accesibilidad",
+        "chrome",
+        "seo técnico"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba local con datos ficticios.",
+        "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+        "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+        "cost_note": "Apache-2.0. La auditoría local con Chrome DevTools o la CLI no requiere pago ni cuenta.",
+        "hardware_note": "Chrome actualizado para DevTools. Para la CLI 13.7.0, Node 22.19 o posterior y un navegador Chrome o Chromium compatible.",
+        "checked_at": "2026-12-08",
+        "review": "documented",
+        "sources": [
+          "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+          "https://developer.chrome.com/docs/lighthouse/overview/",
+          "https://developer.chrome.com/docs/lighthouse/accessibility/button-name",
+          "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.7.0",
+          "https://www.npmjs.com/package/lighthouse/v/13.7.0",
+          "https://github.com/GoogleChrome/lighthouse/security/advisories/GHSA-wc53-g59r-qjv2"
+        ],
+        "mode": "software",
+        "source_blob_sha": "2eaa7464da6e44239a59ee45687df99355d3557d"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "ready_app",
+        "prerequisites": [
+          "Chrome actualizado para la ruta DevTools. Node y Chromium compatibles para CLI."
+        ],
+        "steps": [
+          "Abre tu página de pruebas en Chrome actualizado. El panel Lighthouse de DevTools permite empezar sin instalar un paquete.",
+          "En el panel Lighthouse, elige las comprobaciones de accesibilidad y pulsa Analyze page load.",
+          "Abre una comprobación fallida y corrige un aspecto cada vez. Por ejemplo, da un nombre visible a un botón vacío.",
+          "Genera otro informe con la misma configuración y comprueba si se resolvió ese hallazgo. Si lo automatizas con Node, el paquete lighthouse 13.7.0 contiene la corrección de seguridad revisada."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://developer.chrome.com/docs/lighthouse/overview/",
+        "source": "https://developer.chrome.com/docs/lighthouse/overview/",
+        "checked_at": "2026-12-08",
+        "note": "Se comprobó la CLI 13.7.0 en una página de prueba y con dos estados del nombre del botón. El panel DevTools tiene su propia versión."
+      },
+      "first_try": {
+        "action": "Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar.",
+        "success": "La comprobación del nombre del botón falla al principio y se aprueba después del cambio.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Revisar si los botones de una página de prueba tienen nombre accesible.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Medir si una imagen optimizada cambia el rendimiento del mismo sitio.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-08",
+        "source": "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+        "source_blob_sha": "2eaa7464da6e44239a59ee45687df99355d3557d",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La CLI 13.7.0 con Chromium comprobó en Windows una página local antes y después de añadir texto a un botón. El aviso de las versiones hasta 13.6.0 y el changelog se cotejaron por separado.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.",
+      "desc": "Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla.",
+      "stack": "JavaScript, package.json",
+      "repo": "https://github.com/GoogleChrome/lighthouse",
+      "install": "Seguir la instalación original: https://developer.chrome.com/docs/lighthouse/overview/",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio.",
+      "avoid_if": "Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.",
+      "combines_with": [
+        "chrome-devtools-mcp",
+        "playwright",
+        "pillow"
       ],
       "alt": []
     },
@@ -36933,7 +37061,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 62,
+      "puntuacion": 61,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37052,7 +37180,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 44,
+      "puntuacion": 43,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37283,7 +37411,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 59,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37508,7 +37636,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 74,
+      "puntuacion": 75,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37728,7 +37856,8 @@
       "combines_with": [
         "ruff",
         "claude-code",
-        "coolify"
+        "coolify",
+        "vitest"
       ],
       "alt": [
         "semgrep"
@@ -37742,7 +37871,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 52,
+      "puntuacion": 51,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37863,7 +37992,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 58,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -38089,6 +38218,127 @@
       "alt": [
         "gitleaks"
       ]
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "cat": 7,
+      "role": "library",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 3,
+      "puntuacion": 69,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "javascript",
+        "typescript",
+        "pruebas unitarias",
+        "vite"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba local con datos ficticios.",
+        "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+        "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+        "cost_note": "MIT. La ejecución local de las pruebas no requiere suscripción o servicio de pago.",
+        "hardware_note": "La versión 5.1.2 admite Node ^22.12.0, ^24.0.0 o >=26.0.0. Las pruebas de funciones no requieren Chrome ni GPU.",
+        "checked_at": "2026-12-08",
+        "review": "documented",
+        "sources": [
+          "https://github.com/vitest-dev/vitest/blob/main/README.md",
+          "https://vitest.dev/guide/",
+          "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+          "https://www.npmjs.com/package/vitest/v/5.1.2",
+          "https://github.com/vitest-dev/vitest/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Uso de npm y una versión compatible de Node.js."
+        ],
+        "steps": [
+          "Abre una terminal en una carpeta de prueba con package.json y una versión compatible de Node.js. Para la versión revisada, usa Node 24, Node 22 desde 22.12 o Node 26 en adelante.",
+          "Instala Vitest como dependencia de desarrollo siguiendo la guía oficial. La versión 5.1.2 pasó el ejercicio de Alexandría.",
+          "Crea el archivo de prueba del tutorial. Comprueba dos casos de una suma, como valores 2 y 3 y una lista vacía. Ejecuta una sola pasada con la opción de la guía.",
+          "Cambia temporalmente el resultado esperado de 5 a 6. La prueba debe fallar y mostrar los valores esperado y recibido. Después restaura la expectativa."
+        ],
+        "command": "npm install -D vitest",
+        "command_status": "documented",
+        "entry_url": "https://vitest.dev/guide/",
+        "source": "https://vitest.dev/guide/",
+        "checked_at": "2026-12-08",
+        "note": "La guía oficial publica el comando. Se comprobó Vitest 5.1.2 con un proyecto sintético y dos casos."
+      },
+      "first_try": {
+        "action": "Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.",
+        "success": "Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Probar el cálculo de un total usando valores de ejemplo.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Verificar que una función devuelva cero al recibir una lista vacía.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-08",
+        "source": "https://github.com/vitest-dev/vitest/blob/main/README.md",
+        "source_blob_sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "En Windows con Node 24, Vitest 5.1.2 aprobó dos pruebas sintéticas y devolvió error al cambiar una expectativa. Se revisaron los avisos públicos y la auditoría del árbol de dependencias de esta prueba.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.",
+      "desc": "Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/vitest-dev/vitest",
+      "install": "npm install -D vitest",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía.",
+      "avoid_if": "Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.",
+      "combines_with": [
+        "playwright",
+        "semgrep",
+        "sonarqube"
+      ],
+      "alt": []
     },
     {
       "id": "airllm",
@@ -51469,7 +51719,8 @@
       "combines_with": [
         "opencv",
         "ffmpeg",
-        "remotion"
+        "remotion",
+        "lighthouse"
       ],
       "alt": [
         "imagemagick"
@@ -51970,7 +52221,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 60,
+      "puntuacion": 62,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -52357,7 +52608,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 59,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": true,
       "prov": [
@@ -52846,7 +53097,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 42,
+      "puntuacion": 41,
       "grupo": "g-modelos-abiertos-de-video-generativo",
       "mcp": false,
       "prov": [
@@ -53090,7 +53341,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 47,
+      "puntuacion": 46,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -53591,7 +53842,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 69,
+      "puntuacion": 70,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -53955,7 +54206,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 50,
+      "puntuacion": 51,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -54309,6 +54560,126 @@
         "kdenlive",
         "opencut"
       ]
+    },
+    {
+      "id": "vhs",
+      "name": "VHS",
+      "cat": 12,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 61,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "terminal",
+        "gif",
+        "documentación",
+        "demostración"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba local con datos ficticios.",
+        "api_note": "La primera prueba funciona sin cuenta ni clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. La ejecución local usa la herramienta instalada.",
+        "local_note": "La función básica se ejecuta en el equipo sin un modelo de IA.",
+        "cost_note": "MIT. Un archivo local se puede generar sin cuenta, tarifa de IA o alojamiento.",
+        "hardware_note": "Binarios para Windows, macOS y Linux. VHS 2 utiliza FFmpeg y un shell disponible en el equipo.",
+        "checked_at": "2026-12-08",
+        "review": "documented",
+        "sources": [
+          "https://github.com/charmbracelet/vhs/blob/main/README.md",
+          "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+          "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+          "https://github.com/charmbracelet/vhs/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "3cd3565eda17a97451d830833d09d2aaa4ab5913"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "VHS 2.0.0, un shell del equipo y FFmpeg disponible."
+        ],
+        "steps": [
+          "Descarga el binario 2.0.0 para tu sistema en la publicación oficial y comprueba su suma. Añade VHS y FFmpeg a la ruta de ejecutables siguiendo la guía.",
+          "Crea demo.tape en una carpeta de prueba. Usa el guion mínimo del README oficial como referencia y elige un texto inventado que pueda mostrarse en pantalla.",
+          "Ejecuta el comando de la guía en esa carpeta. Abre el GIF y revisa que muestre el texto esperado.",
+          "Revisa el archivo .tape antes de repetir o compartir la demo. Las acciones del guion se ejecutan en tu terminal."
+        ],
+        "command": "vhs demo.tape",
+        "command_status": "documented",
+        "entry_url": "https://github.com/charmbracelet/vhs/releases/tag/v2.0.0",
+        "source": "https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md",
+        "checked_at": "2026-12-08",
+        "note": "El comando aparece en el README de la versión. El ZIP oficial de Windows generó un GIF con la cinta sintética."
+      },
+      "first_try": {
+        "action": "Prepara demo.tape con una sola acción inocua que imprima un texto ficticio y genera el GIF en tu carpeta de prueba.",
+        "success": "El archivo GIF se abre y muestra la secuencia de terminal. Puedes repetirla con el mismo guion.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Grabar un GIF corto para explicar el uso de una herramienta de terminal.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Volver a grabar la misma secuencia para una nueva versión de una guía.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-08",
+        "source": "https://github.com/charmbracelet/vhs/blob/main/README.md",
+        "source_blob_sha": "3cd3565eda17a97451d830833d09d2aaa4ab5913",
+        "previous_category": [
+          12,
+          "edicion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificó el SHA-256 del ZIP oficial de Windows. VHS 2.0.0 produjo un GIF de 480 × 240 con 49 fotogramas a partir de una cinta sintética.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.",
+      "desc": "Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.",
+      "stack": "Go, Dockerfile, Makefile, go.mod",
+      "repo": "https://github.com/charmbracelet/vhs",
+      "install": "vhs demo.tape",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía.",
+      "avoid_if": "Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general.",
+      "combines_with": [
+        "ffmpeg",
+        "remotion",
+        "slidev"
+      ],
+      "alt": []
     },
     {
       "id": "videolingo",
@@ -129899,7 +130270,8 @@
         "mermaid",
         "claude-code",
         "playwright",
-        "diagram-design"
+        "diagram-design",
+        "vhs"
       ],
       "alt": [
         "marp",

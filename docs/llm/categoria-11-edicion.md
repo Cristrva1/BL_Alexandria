@@ -1,6 +1,6 @@
 # Alexandría para agentes · Restauración, upscaling y edición
 
-Categoría 11 «Generar y editar imágenes con IA» › subcategoría `edicion`. 7 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 11 «Generar y editar imágenes con IA» › subcategoría `edicion`. 7 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=11&sub=edicion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -117,7 +117,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python 3.11 o posterior y pip en un entorno virtual..
 - **Instalación (documentada en la fuente; no ejecutada):** `python3 -m pip install --upgrade Pillow` — fuente: https://pillow.readthedocs.io/en/stable/installation/basic-installation.html
 - **Primera prueba propuesta (no ejecutada):** Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial. Éxito: El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.
-- **Combina con:** `opencv` [28/vision], `ffmpeg` [12/edicion], `remotion` [30/motores]
+- **Combina con:** `opencv` [28/vision], `ffmpeg` [12/edicion], `remotion` [30/motores], `lighthouse` [7/calidad]
 - **Alternativas:** `imagemagick`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

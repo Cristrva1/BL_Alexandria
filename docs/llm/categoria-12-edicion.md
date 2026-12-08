@@ -1,6 +1,6 @@
 # Alexandría para agentes · Edición, grabación y subtítulos
 
-Categoría 12 «Editar, grabar y generar video» › subcategoría `edicion`. 15 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 12 «Editar, grabar y generar video» › subcategoría `edicion`. 16 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=12&sub=edicion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,20 +19,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `ffmpeg` | Conjunto de librerías y CLI para convertir, cortar, filtrar y transmitir audio… | 2 Intermedio | 70 | LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) (OSI copyleft) | sin grupo |
-| `obs-studio` | App de escritorio libre para grabar pantalla y transmitir en directo, con… | 1 Básico | 69 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `obs-studio` | App de escritorio libre para grabar pantalla y transmitir en directo, con… | 1 Básico | 70 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `cap` | Graba pantalla, cámara y micrófono, edita el video en tu equipo con fondos… | 1 Básico | 68 | AGPL-3.0 (partes MIT) (open-core) | sin grupo |
 | `videolingo` | App para reconocer voz, traducir subtítulos y preparar doblaje, con ASR local… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lossless-cut` | App de escritorio para cortar, unir y remuxar video y audio sin recodificar, en… | 1 Básico | 63 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `opencut` | Editor de video abierto cuya versión clásica puede probarse en la web mientras… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
+| `auto-editor` | Corta de forma automática los silencios o tramos sin movimiento de un video y… | 1 Básico | 62 | Unlicense (OSI permisiva) | sin grupo |
 | `concat` | Editor de video local con interfaz y mecanismos de automatización mediante… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `auto-editor` | Corta de forma automática los silencios o tramos sin movimiento de un video y… | 1 Básico | 60 | Unlicense (OSI permisiva) | sin grupo |
+| `vhs` | Graba demostraciones reproducibles de terminal desde un guion de texto y las… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
 | `handbrake` | Transcodificador de vídeo libre para Linux, macOS y Windows con interfaz… | 1 Básico | 60 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `shotcut` | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de… | 1 Básico | 60 | GPL-3.0 (OSI copyleft) | alternativa |
-| `davinci-resolve-mcp` | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
 | `kdenlive` | Editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | alternativa |
-| `pysubs2` | Convierte formatos de subtítulos y ajusta sus tiempos en lote desde Python o la… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
-| `libass` | Dibuja subtítulos ASS y SSA con estilos, posiciones y tiempos en programas de… | 3 Avanzado | 47 | ISC (OSI permisiva) | sin grupo |
+| `davinci-resolve-mcp` | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `pysubs2` | Convierte formatos de subtítulos y ajusta sus tiempos en lote desde Python o la… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `openrv` | Reproductor de revisión de video y secuencias de imágenes para comparar tomas y… | 1 Básico | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `libass` | Dibuja subtítulos ASS y SSA con estilos, posiciones y tiempos en programas de… | 3 Avanzado | 46 | ISC (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -51,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OBS Studio (`obs-studio`)
 
-- **Repo:** https://github.com/obsproject/obs-studio · GPL-2.0 · nivel 1 · 69/100
+- **Repo:** https://github.com/obsproject/obs-studio · GPL-2.0 · nivel 1 · 70/100
 - **Qué es:** OBS Studio, software libre para grabar y transmitir vídeo en directo. Licencia GPL-2.0 o posterior. Es muy maduro (~80k estrellas, 33.0.1).
 - **Cuándo elegirlo:** Casos: Grabar una explicación de pantalla; Preparar escenas para una transmisión.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador oficial; permisos de captura; micrófono opcional; disco; hardware prerequisites; API de IA: no; Instalador oficial; permisos de captura; micrófono opcional; disco.
@@ -113,6 +114,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `shotcut`, `kdenlive`
 - **Riesgos y avisos:** Sin alternativas declaradas. En reescritura: el código del repo principal aún no es un editor utilizable. El proyecto se reescribe; la versión clásica web y la rama principal no tienen necesariamente las mismas funciones ni instalación.
 
+### Auto-Editor (`auto-editor`)
+
+- **Repo:** https://github.com/WyattBlue/auto-editor · Unlicense · nivel 1 · 62/100
+- **Qué es:** Aplicación de línea de comandos de dominio público (Unlicense) que hace la primera pasada de edición de un video o audio: quita el «espacio muerto», normalmente los silencios.
+- **Cuándo elegirlo:** Casos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos. Evítalo si Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.
+- **Requisitos:** nivel 1: preparación sencilla; Nim; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `auto-editor path/to/your/video.mp4` — fuente: https://github.com/WyattBlue/auto-editor/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas Éxito: Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas
+- **Combina con:** `kdenlive`, `shotcut`, `claude-code` [20/terminal], `whisperx` [29/stt]
+
 ### Concat (`concat`)
 
 - **Repo:** https://github.com/jub0t/Concat · AGPL-3.0 · nivel 2 · 62/100
@@ -124,15 +135,15 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `yt-dlp` [4/social]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Está en beta; MCP puede usar la ventana o un proceso separado y sus modos tienen límites distintos al editar el mismo proyecto.
 
-### Auto-Editor (`auto-editor`)
+### VHS (`vhs`)
 
-- **Repo:** https://github.com/WyattBlue/auto-editor · Unlicense · nivel 1 · 60/100
-- **Qué es:** Aplicación de línea de comandos de dominio público (Unlicense) que hace la primera pasada de edición de un video o audio: quita el «espacio muerto», normalmente los silencios.
-- **Cuándo elegirlo:** Casos: Quitar los silencios de una clase grabada antes de editarla a mano; Llevar a Kdenlive o Shotcut una línea de tiempo con los cortes ya marcados para revisarlos. Evítalo si Necesitas editar con varias fuentes o renderizar por encima de 3200×1800 sin pagar una licencia.
-- **Requisitos:** nivel 1: preparación sencilla; Nim; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `auto-editor path/to/your/video.mp4` — fuente: https://github.com/WyattBlue/auto-editor/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas Éxito: Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas
-- **Combina con:** `kdenlive`, `shotcut`, `claude-code` [20/terminal], `whisperx` [29/stt]
+- **Repo:** https://github.com/charmbracelet/vhs · MIT · nivel 1 · 61/100
+- **Qué es:** Grabador de terminal que crea demostraciones a partir de instrucciones de texto.
+- **Cuándo elegirlo:** Casos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía. Evítalo si Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no; VHS 2.0.0, un shell del equipo y FFmpeg disponible..
+- **Instalación (documentada en la fuente; no ejecutada):** `vhs demo.tape` — fuente: https://github.com/charmbracelet/vhs/blob/v2.0.0/README.md
+- **Primera prueba propuesta (no ejecutada):** Prepara demo.tape con una sola acción inocua que imprima un texto ficticio y genera el GIF en tu carpeta de prueba. Éxito: El archivo GIF se abre y muestra la secuencia de terminal. Puedes repetirla con el mismo guion.
+- **Combina con:** `ffmpeg`, `remotion` [30/motores], `slidev` [31/slides]
 
 ### HandBrake (`handbrake`)
 
@@ -157,17 +168,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `opencut`, `kdenlive`
 - **Riesgos y avisos:** Alternativas (elige una): kdenlive, opencut.
 
-### DaVinci Resolve MCP (`davinci-resolve-mcp`)
-
-- **Repo:** https://github.com/samuelgursky/davinci-resolve-mcp · MIT · nivel 2 · 59/100
-- **Qué es:** DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT. Es activo (~4k estrellas, v5.2.11).
-- **Cuándo elegirlo:** Casos: Organizar material desde un agente; Preparar ajustes de render con revisión.
-- **Requisitos:** nivel 2: preparación media; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita; hardware prerequisites; API de IA: no; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx davinci-resolve-mcp setup` — fuente: https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** En un proyecto de prueba consulta el media pool y añade un marcador antes de automatizar montaje Éxito: El marcador aparece en el clip o timeline esperado
-- **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `whisper` [29/stt]
-- **Riesgos y avisos:** Sin alternativas declaradas. Trabaja sobre copias de proyectos: el agente puede modificar la línea de tiempo. Studio permite scripting externo Local; la edición gratuita usa un puente interno documentado; instalar MCP no activa por sí solo Resolve.
-
 ### Kdenlive (`kdenlive`)
 
 - **Repo:** https://github.com/KDE/kdenlive · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Editores de video»
@@ -180,24 +180,25 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `opencut`, `shotcut`
 - **Riesgos y avisos:** Alternativas (elige una): shotcut, opencut. Reporta incidencias y contribuye en invent.kde.org, no en el espejo de GitHub.
 
+### DaVinci Resolve MCP (`davinci-resolve-mcp`)
+
+- **Repo:** https://github.com/samuelgursky/davinci-resolve-mcp · MIT · nivel 2 · 58/100
+- **Qué es:** DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT. Es activo (~4k estrellas, v5.2.11).
+- **Cuándo elegirlo:** Casos: Organizar material desde un agente; Preparar ajustes de render con revisión.
+- **Requisitos:** nivel 2: preparación media; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita; hardware prerequisites; API de IA: no; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx davinci-resolve-mcp setup` — fuente: https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** En un proyecto de prueba consulta el media pool y añade un marcador antes de automatizar montaje Éxito: El marcador aparece en el clip o timeline esperado
+- **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `whisper` [29/stt]
+- **Riesgos y avisos:** Sin alternativas declaradas. Trabaja sobre copias de proyectos: el agente puede modificar la línea de tiempo. Studio permite scripting externo Local; la edición gratuita usa un puente interno documentado; instalar MCP no activa por sí solo Resolve.
+
 ### pysubs2 (`pysubs2`)
 
-- **Repo:** https://github.com/tkarabela/pysubs2 · MIT · nivel 2 · 50/100
+- **Repo:** https://github.com/tkarabela/pysubs2 · MIT · nivel 2 · 51/100
 - **Qué es:** pysubs2 es una biblioteca Python y una utilidad de terminal para transformar archivos de subtítulos.
 - **Cuándo elegirlo:** Casos: Convertir un archivo ASS de edición a SRT para compartirlo con un reproductor.; Corregir un desfase constante de los subtítulos en varios clips propios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Python 3.12 o posterior y entorno virtual.; Un archivo de subtítulos de ejemplo..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pysubs2` — fuente: https://github.com/tkarabela/pysubs2/blob/6371ae8bc2f9fed19aeb51a8e09d920e8bb86ce5/README.md
 - **Primera prueba propuesta (no ejecutada):** Convierte una copia de un ASS de dos líneas a SRT siguiendo el ejemplo del README fijado. Éxito: Abre el SRT y comprueba que conserva las dos líneas y sus tiempos.
-
-### libass (`libass`)
-
-- **Repo:** https://github.com/libass/libass · ISC · nivel 3 · 47/100
-- **Qué es:** Biblioteca en C para renderizar subtítulos con formato ASS y SSA.
-- **Cuándo elegirlo:** Necesitas dibujar subtítulos ASS o SSA con estilos y posiciones desde una biblioteca o una integración. Evítalo si Prefieres editar o sincronizar subtítulos desde una interfaz gráfica.
-- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; C; API de IA: no; Linux y terminal; Compilador C, make y pkg-config; Bibliotecas de desarrollo FreeType, FriBidi, HarfBuzz y libpng; Un ASS propio con un subtítulo activo durante el segundo 1.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/libass/libass/releases/tag/0.17.5
-- **Primera prueba propuesta (no ejecutada):** En una compilación Autotools con el programa de prueba habilitado, ejecuta ./test/test subtitulo.png muestra.ass 1.0 con una línea ASS propia activa durante el segundo 1 Éxito: Abre subtitulo.png. La imagen muestra el texto con el estilo del archivo y la línea original se conserva
-- **Combina con:** `ffmpeg`, `pysubs2`
 
 ### OpenRV (`openrv`)
 
@@ -209,6 +210,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre dos versiones de una toma y compara fotogramas en el mismo punto Éxito: Puedes observar diferencias de imagen sin desalinear el tiempo
 - **Combina con:** `blender` [26/creacion-3d], `ffmpeg`, `comfyui` [11/interfaces]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Es una herramienta de revisión y reproducción, no un generador de escenas ni un editor de montaje completo.
+
+### libass (`libass`)
+
+- **Repo:** https://github.com/libass/libass · ISC · nivel 3 · 46/100
+- **Qué es:** Biblioteca en C para renderizar subtítulos con formato ASS y SSA.
+- **Cuándo elegirlo:** Necesitas dibujar subtítulos ASS o SSA con estilos y posiciones desde una biblioteca o una integración. Evítalo si Prefieres editar o sincronizar subtítulos desde una interfaz gráfica.
+- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; C; API de IA: no; Linux y terminal; Compilador C, make y pkg-config; Bibliotecas de desarrollo FreeType, FriBidi, HarfBuzz y libpng; Un ASS propio con un subtítulo activo durante el segundo 1.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/libass/libass/releases/tag/0.17.5
+- **Primera prueba propuesta (no ejecutada):** En una compilación Autotools con el programa de prueba habilitado, ejecuta ./test/test subtitulo.png muestra.ass 1.0 con una línea ASS propia activa durante el segundo 1 Éxito: Abre subtitulo.png. La imagen muestra el texto con el estilo del archivo y la línea original se conserva
+- **Combina con:** `ffmpeg`, `pysubs2`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "areas": [
     {
       "id": "agentes",
@@ -2433,7 +2433,8 @@
         "Reúne cuentas de tu nicho, incluidas cuentas pequeñas.",
         "Marca las publicaciones que superan con claridad el promedio de su cuenta.",
         "Analiza gancho, formato, duración y llamada a la acción de esas publicaciones.",
-        "Extrae de los comentarios dudas y objeciones y conviértelas en temas propios."
+        "Extrae de los comentarios dudas y objeciones y conviértelas en temas propios.",
+        "Usa los estudios de plataformas para elegir una hipótesis. Si quieres probar si los compartidos aumentan, compara publicaciones del mismo formato y periodo en tu propia cuenta y anota el tamaño de la muestra. Conserva la media del informe como contexto."
       ],
       "why": "Medir contra el promedio de cada cuenta revela formatos que funcionan aunque la cuenta tenga pocos seguidores.",
       "caution": "Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia; respeta las condiciones de cada red.",
@@ -2457,6 +2458,10 @@
         {
           "title": "Publicación sobre las skills de investigación",
           "url": "https://x.com/Fluyeporlaweb/status/2119872903608934402"
+        },
+        {
+          "title": "Metricool: Estado de las Redes Sociales 2027 y resultados por plataforma",
+          "url": "https://metricool.com/es/estudio-redes-sociales/"
         }
       ],
       "commands": []
@@ -2550,7 +2555,8 @@
         "Empieza con un presupuesto diario pequeño y busca ángulos creativos en las reseñas de tus clientes.",
         "Asegura que anuncio y página de destino digan lo mismo y, si el rendimiento cae, separa fatiga creativa de saturación de audiencia. Meta describe la fatiga creativa como una tasa de clics que baja y un costo por acción que sube cuando el mismo público ve la misma pieza; en ese caso prueba otra imagen o video antes de subir el presupuesto.",
         "Abre desde un teléfono la URL que configuraste para el anuncio. Comprueba que el texto confirma la oferta y que el botón lleva al siguiente paso esperado.",
-        "Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto."
+        "Si tienes un entorno de prueba, recorre el formulario con un dato ficticio y confirma que se ve el mensaje de recepción. Registra dónde se interrumpe el proceso antes de cambiar el anuncio o el presupuesto.",
+        "Practica con datos ficticios antes de tocar una campaña. Si gastaras 240 unidades y obtuvieras 80 clics y 4 conversiones, el costo promedio por clic sería 3 y el costo por conversión sería 60. Anota qué acción cuenta como conversión y compara ese resultado con el costo por clic."
       ],
       "why": "Evita escalar campañas que miden mal o que ya agotaron a su público.",
       "caution": "El recorrido manual comprueba que el destino y la confirmación funcionan. La atribución y el rendimiento se evalúan por separado con las métricas de campaña.",
@@ -2576,6 +2582,10 @@
         {
           "title": "Reel con videos para principiantes en Meta Ads",
           "url": "https://www.instagram.com/reel/DfIt_rVOKJj/"
+        },
+        {
+          "title": "Google Ads: costo promedio por clic y medición de conversiones",
+          "url": "https://support.google.com/google-ads/answer/14074?hl=es"
         }
       ],
       "commands": []

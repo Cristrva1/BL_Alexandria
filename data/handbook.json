@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "groups": [
     {
       "id": "agentes",
@@ -3787,6 +3787,60 @@
         "reglas de agentes"
       ],
       "commands": []
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "name": "Cohere Transcribe 2 y Nano",
+      "group": "local",
+      "kind": "Modelo de pesos abiertos",
+      "summary": "Transcribe voz a texto en 14 idiomas, incluido español. Ambas variantes ofrecen detección de idioma y marcas de tiempo por palabra.",
+      "prepare": [
+        "Un audio de prueba con una frase ficticia de pocos segundos",
+        "Un navegador para la demo o un entorno Python 3.11 o posterior compatible con los pesos"
+      ],
+      "steps": [
+        "En la demo oficial elige Nano y prueba un audio sintético o público que se pueda enviar al servicio. Comprueba que el texto coincide con lo que se oye.",
+        "Para trabajar localmente, abre la guía de la variante. Comprueba la versión de Transformers que admite el modelo y si tu equipo puede cargar sus pesos. Empieza con Nano, de 450 millones de parámetros.",
+        "Repite la prueba con una frase que tenga una pausa y comprueba que las marcas de tiempo siguen el orden de las palabras. Anota la variante y si la ejecución fue local o remota."
+      ],
+      "verify": "Puedes comparar el texto con el audio y comprobar que la marca de tiempo de una palabra lleva al fragmento correspondiente.",
+      "access": "Los pesos Apache-2.0 se documentan para Transformers y vLLM. La API de Cohere usa credenciales de la plataforma. Claude Code, Codex o Antigravity pueden ayudar a preparar la prueba.",
+      "cost": "La demo pública permite empezar sin una clave de IA. La ejecución local usa tu equipo. La API alojada, el alojamiento y Model Vault tienen condiciones de facturación separadas.",
+      "improve": [
+        "Compara Nano y la variante mayor con el mismo audio y guarda el tiempo de ejecución y las palabras que se transcribieron mal."
+      ],
+      "limits": [
+        "La demo envía el audio a un servicio. Para grabaciones privadas, prepara la ruta local. Los requisitos de memoria varían por entorno y formato de pesos."
+      ],
+      "sources": [
+        {
+          "title": "Cohere: variantes, idiomas, motores y API",
+          "url": "https://docs.cohere.com/changelog/transcribe-2",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "title": "Ficha oficial de Nano y requisitos de instalación",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "title": "Demo de Cohere Labs",
+          "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+          "checked_at": "2026-12-08"
+        }
+      ],
+      "repo_ids": [
+        "transformers",
+        "vllm"
+      ],
+      "aliases": [
+        "cohere",
+        "transcribe",
+        "nano",
+        "transcribir en español",
+        "audio a texto"
+      ],
+      "commands": []
     }
   ],
   "prompts": [
@@ -3869,10 +3923,10 @@
         "Cambio o diff",
         "Comportamiento esperado"
       ],
-      "body": "Revisa [cambio o diff] para comprobar [comportamiento esperado]. Lee el contexto necesario. Busca errores con un caso concreto que los reproduzca y explica su impacto.\nComprueba entradas vacías o extremas, permisos, errores de red y persistencia cuando apliquen. No conviertas preferencias de estilo en fallos funcionales. Ejecuta las comprobaciones relevantes y distingue lo probado de lo inferido.\nEntrega primero los problemas que impiden usar el cambio, con ubicación y propuesta de corrección. Si no encuentras problemas, indica el alcance de la revisión y qué sigue sin estar verificado.",
+      "body": "Revisa [cambio o diff] para comprobar [comportamiento esperado]. Lee el contexto necesario. Busca errores con un caso concreto que los reproduzca y explica su impacto.\nComprueba entradas vacías o extremas, permisos, errores de red y persistencia cuando apliquen. No conviertas preferencias de estilo en fallos funcionales. Ejecuta las comprobaciones relevantes y distingue lo probado de lo inferido.\nEntrega primero los problemas que impiden usar el cambio, con ubicación y propuesta de corrección. Si no encuentras problemas, indica el alcance de la revisión y qué sigue sin estar verificado.\nSi el objetivo es simplificar el código, elige una duplicación concreta y propón un cambio pequeño. Usa los mismos datos de prueba antes y después y compara el resultado. Presenta por separado cualquier cambio de comportamiento. Consulta https://refactoring.com/ para el criterio de preservar el comportamiento.",
       "expect": "Hallazgos concretos o una revisión con límites explícitos.",
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15"
+      "checked_at": "2026-12-08"
     },
     {
       "id": "ui-principiantes",

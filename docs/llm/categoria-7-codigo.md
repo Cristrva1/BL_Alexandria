@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender y empaquetar código para agentes
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 7 repos. Generado el 2026-12-06 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 7 repos. Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=codigo · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,9 +21,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | `graphify` | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | recomendado |
 | `codegraph` | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 66 | MIT (OSI permisiva) | alternativa |
 | `codebase-memory-mcp` | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
-| `tree-sitter` | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `tree-sitter` | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `gitnexus` | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 56 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
-| `floorplan` | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `floorplan` | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `repomix` | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tree-sitter (`tree-sitter`)
 
-- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 57/100
 - **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### floorplan (`floorplan`)
 
-- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 53/100
 - **Qué es:** Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Es reciente (~5k estrellas, floorplan--v0.10.0).
 - **Cuándo elegirlo:** Casos: Explicar la arquitectura a alguien nuevo; Encontrar dónde se inicia una petición de la interfaz.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex con plugins; proyecto pequeño de prueba; hardware prerequisites; API de IA: no; Claude Code o Codex con plugins; proyecto pequeño de prueba.

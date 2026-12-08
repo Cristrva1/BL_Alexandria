@@ -505,6 +505,12 @@
      "id": "coolify",
      "motivo": "La imagen Docker de SonarQube con su base de datos puede desplegarse y respaldarse desde Coolify (combinación por arquitectura).",
      "orden_instalacion": "Coolify primero; luego SonarQube con PostgreSQL y volúmenes persistentes."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Combinación recíproca: Vitest lo enlaza como «Combina pruebas de comportamiento con un informe sobre calidad del código».",
+     "orden_instalacion": "Orden indicado desde Vitest: Comprueba Vitest en local antes de configurar un análisis de calidad en CI.",
+     "reciproca_de": "vitest"
     }
    ],
    "notas": "Alternativas (elige una): semgrep.",

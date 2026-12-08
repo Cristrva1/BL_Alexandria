@@ -617,6 +617,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `ffmpeg`, `whisper-cpp`, `obs-studio`, `auto-editor`
 **Alternativas (elige una):** `kdenlive`, `opencut`
 
+## `vhs`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=terminal,gif,documentación,demostración
+
+**Qué es:** Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM.
+**Stack:** Go, Dockerfile, Makefile, go.mod
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba funciona sin cuenta ni clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La función básica se ejecuta en el equipo sin un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. MIT. Un archivo local se puede generar sin cuenta, tarifa de IA o alojamiento.
+- Equipo: Equipo normal; revisar dependencias. Binarios para Windows, macOS y Linux. VHS 2 utiliza FFmpeg y un shell disponible en el equipo.
+**Repo:** https://github.com/charmbracelet/vhs
+
+**Instalación** [+]:
+
+```
+vhs demo.tape
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Grabar un GIF corto para explicar el uso de una herramienta de terminal.; Volver a grabar la misma secuencia para una nueva versión de una guía.
+**Evita si:** Para grabar cara, voz y escritorio completo, usa un grabador de pantalla general.
+**Primera prueba propuesta:** Prepara demo.tape con una sola acción inocua que imprima un texto ficticio y genera el GIF en tu carpeta de prueba.
+**Qué comprobar:** El archivo GIF se abre y muestra la secuencia de terminal. Puedes repetirla con el mismo guion.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `ffmpeg`, `remotion`, `slidev`
+
 ## `videolingo`
 role=app · exec=hybrid · setup=medium · mcp=False · prov=openai · tags=video,stt,tts,python
 

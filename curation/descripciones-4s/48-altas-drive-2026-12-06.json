@@ -22,6 +22,12 @@
      "id": "remotion",
      "motivo": "Genera portadas de un tamaño fijo con Pillow e incorpóralas como recursos de una escena.",
      "orden_instalacion": "Exporta una portada con Pillow y agrégala a un proyecto Remotion que ya pueda previsualizarse."
+    },
+    {
+     "id": "lighthouse",
+     "motivo": "Combinación recíproca: Lighthouse lo enlaza como «Reduce el peso o tamaño de una imagen de prueba y repite la medición».",
+     "orden_instalacion": "Orden indicado desde Lighthouse: Guarda el informe inicial, crea una copia optimizada y compara los resultados con las mismas condiciones.",
+     "reciproca_de": "lighthouse"
     }
    ],
    "fuentes": [

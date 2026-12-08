@@ -277,7 +277,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial.
 **Qué comprobar:** El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `opencv`, `ffmpeg`, `remotion`
+**Combina con:** `opencv`, `ffmpeg`, `remotion`, `lighthouse`
 **Alternativas (elige una):** `imagemagick`
 
 ## `real-esrgan`
