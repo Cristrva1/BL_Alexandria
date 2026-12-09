@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-08 · 980 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-09 · 981 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **980 repos** de IA y
+proyecto concreto. Tienes un menú curado de **981 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -598,12 +598,13 @@ Detalle: `REPO_MENU_cats/12-editar-grabar-y-generar-video.md`
 - `wan2-2` [R|loc|H|+] — Familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y li — tags: video,inference,local,python — prov: local — alt: hunyuanvideo,hunyuanvideo-1-5
 - `wan2gp` [A|loc|H|+] — App web local que reúne modelos abiertos de video, imagen, audio y 3D (Wan, LTX, Hunyuan, Flux) para GPU modes — tags: video,image,tts,local,python — prov: local,mcp — alt: comfyui
 
-### 13. PDF, OCR y procesamiento de documentos (23)
+### 13. PDF, OCR y procesamiento de documentos (24)
 Detalle: `REPO_MENU_cats/13-pdf-ocr-y-procesamiento-de-documentos.md`
 
 - `docling` [L|loc|E|+] — Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON listos para IA. — tags: docs,pdf,ocr,python — alt: marker,mineru,unstructured,olmocr
 - `documenso` [A|hyb|H|?] — Plataforma abierta de firma electrónica para enviar un PDF a firmantes por correo y obtener el documento sella — tags: firma electrónica,pdf,autoalojado,docker,auditoría — alt: docuseal
 - `docuseal` [P|loc|H|+] — Aplicación para preparar formularios y gestionar la firma electrónica de documentos, con opciones de despliegu — tags: pdf,server,ruby — alt: documenso
+- `langextract` [L|hyb|M|+] — Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas compr — tags: extracción estructurada,citas,python,ollama
 - `marker` [L|loc|E|+] — Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas y código. — tags: docs,pdf,python — alt: docling,mineru,pdf-craft
 - `markitdown` [L|loc|E|+] — Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word, Excel, PowerPoint, HTML, imágenes, a — tags: docs,python
 - `mineru` [A|loc|M|+] — Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos con agentes. — tags: docs,pdf,ocr,python — alt: docling,marker

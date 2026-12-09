@@ -1,0 +1,46 @@
+{
+ "batch": "altas-drive-2026-12-09",
+ "checked_at": "2026-12-09",
+ "method": "Identidades, documentación, manifiestos, CI y avisos revisados. Prueba con texto sintético y respuesta local simulada.",
+ "repos": {
+  "langextract": {
+   "que_es": "Biblioteca de Python para convertir texto en campos estructurados con referencia al fragmento de origen.",
+   "que_hace": "Extrae clases de datos definidas con ejemplos, devuelve sus atributos y permite revisar la correspondencia con el documento.",
+   "como_lo_hace": "Divide el texto para enviarlo al modelo y alinea las extracciones con pasajes originales. El modelo puede ejecutarse con un proveedor de nube o en Ollama.",
+   "combina_con": [
+    {
+     "id": "ollama",
+     "motivo": "Ejecuta el modelo local para el ejemplo de extracción sin clave de API.",
+     "orden_instalacion": "Descarga un modelo en Ollama y comprueba su servicio antes de probar el script."
+    },
+    {
+     "id": "docling",
+     "motivo": "Convierte primero un PDF de texto en una representación que LangExtract pueda leer.",
+     "orden_instalacion": "Abre el PDF con Docling. Usa el texto exportado como entrada de LangExtract."
+    },
+    {
+     "id": "pandas",
+     "motivo": "Agrupa las filas de extracción y revisa los valores ausentes en una tabla.",
+     "orden_instalacion": "Verifica unos campos con LangExtract antes de pasar los resultados a pandas."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/google/langextract/blob/main/README.md",
+    "https://github.com/google/langextract/blob/v1.7.2/README.md",
+    "https://github.com/google/langextract/tree/v1.7.2/examples/ollama",
+    "https://github.com/google/langextract/releases/tag/v1.7.2",
+    "https://pypi.org/project/langextract/1.7.2/",
+    "https://github.com/google/langextract/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "google/langextract",
+    "archived": false,
+    "pushed_at": "2026-12-07",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-09",
+    "latest_release": "v1.7.2 (2026-11-07)"
+   }
+  }
+ }
+}

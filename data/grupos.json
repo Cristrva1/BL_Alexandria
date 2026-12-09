@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -843,7 +843,7 @@
     {
      "id": "docling",
      "posicion": 1,
-     "puntuacion": 77.9,
+     "puntuacion": 78.1,
      "papel": "recomendado",
      "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local.",
      "cuando_origen": "curado",
@@ -861,7 +861,7 @@
     {
      "id": "xberg",
      "posicion": 3,
-     "puntuacion": 63.3,
+     "puntuacion": 63.1,
      "papel": "alternativa",
      "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario.",
      "cuando_origen": "curado",
@@ -870,7 +870,7 @@
     {
      "id": "marker",
      "posicion": 4,
-     "puntuacion": 60.5,
+     "puntuacion": 60.3,
      "papel": "alternativa",
      "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional.",
      "cuando_origen": "curado",
@@ -888,7 +888,7 @@
     {
      "id": "unstructured",
      "posicion": 6,
-     "puntuacion": 58.3,
+     "puntuacion": 58.5,
      "papel": "alternativa",
      "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG.",
      "cuando_origen": "curado",
@@ -2116,7 +2116,7 @@
     {
      "id": "paddleocr",
      "posicion": 1,
-     "puntuacion": 72.7,
+     "puntuacion": 72.5,
      "papel": "recomendado",
      "cuando": "Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación.",
      "cuando_origen": "curado",
@@ -2134,7 +2134,7 @@
     {
      "id": "unlimited-ocr",
      "posicion": 3,
-     "puntuacion": 62.3,
+     "puntuacion": 62.2,
      "papel": "alternativa",
      "cuando": "Si quieres parsear documentos largos de una sola pasada con visión.",
      "cuando_origen": "curado",
@@ -2143,7 +2143,7 @@
     {
      "id": "olmocr",
      "posicion": 4,
-     "puntuacion": 50.6,
+     "puntuacion": 50.5,
      "papel": "alternativa",
      "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU).",
      "cuando_origen": "curado",
@@ -5560,7 +5560,7 @@
     {
      "id": "stirling-pdf",
      "posicion": 1,
-     "puntuacion": 75.9,
+     "puntuacion": 75.8,
      "papel": "recomendado",
      "cuando": "Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs.",
      "cuando_origen": "plantilla",
@@ -5569,7 +5569,7 @@
     {
      "id": "pdfcraft",
      "posicion": 2,
-     "puntuacion": 54.7,
+     "puntuacion": 54.5,
      "papel": "alternativa",
      "cuando": "Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada.",
      "cuando_origen": "plantilla",

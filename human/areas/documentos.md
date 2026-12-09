@@ -4,7 +4,7 @@
 
 Lee y transforma archivos, crea explicaciones visuales y construye búsquedas sobre tus documentos.
 
-68 repos únicos · 9 subcategorías. [Ver en el explorador](../../docs/index.html#/area/documentos).
+69 repos únicos · 9 subcategorías. [Ver en el explorador](../../docs/index.html#/area/documentos).
 
 ## Opciones para empezar
 
@@ -18,7 +18,7 @@ Son opciones para comparar. No es necesario instalar todas.
 
 Leer, convertir, firmar y organizar archivos.
 
-[Explorar 16 repos](../../docs/index.html#/explorar?area=documentos&topic=docs-conversion)
+[Explorar 17 repos](../../docs/index.html#/explorar?area=documentos&topic=docs-conversion)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -26,6 +26,7 @@ Leer, convertir, firmar y organizar archivos.
 | [Docling](../fichas/docling.md) | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON listos para IA. | API de IA opcional |
 | [Documenso](../fichas/documenso.md) | Plataforma abierta de firma electrónica para enviar un PDF a firmantes por correo y obtener el documento sellado con su registro de auditoría. | API de IA opcional |
 | [docuseal](../fichas/docuseal.md) | Aplicación para preparar formularios y gestionar la firma electrónica de documentos, con opciones de despliegue propio. | Sin clave propia de API de IA en la ruta básica |
+| [LangExtract](../fichas/langextract.md) | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato. | API de IA opcional |
 | [Marker](../fichas/marker.md) | Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas y código. | API de IA opcional |
 | [markitdown](../fichas/markitdown.md) | Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word, Excel, PowerPoint, HTML, imágenes, audio) a Markdown limpio optimizado para que los LLMs lo consuman. | API de IA opcional |
 | [MinerU](../fichas/mineru.md) | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos con agentes. | API de IA opcional |

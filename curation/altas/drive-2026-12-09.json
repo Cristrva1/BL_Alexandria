@@ -1,0 +1,74 @@
+{
+ "lote": "drive-2026-12-09",
+ "fecha": "2026-12-09",
+ "metodo": "Identidades, documentación, manifiestos, CI y avisos revisados. Prueba con texto sintético y respuesta local simulada.",
+ "repos": [
+  {
+   "gh": "google/langextract",
+   "id": "langextract",
+   "cat": 13,
+   "sub": "conversion",
+   "kind": "library",
+   "name": "LangExtract",
+   "license": "Apache-2.0",
+   "setup": "medium",
+   "one": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+   "how": "Pasa texto y ejemplos de los campos que quieres a un modelo de lenguaje. Después vincula las extracciones con fragmentos de la fuente cuando puede identificarlos.",
+   "goals": [
+    "documentos",
+    "datos",
+    "local"
+   ],
+   "tags": [
+    "extracción estructurada",
+    "citas",
+    "python",
+    "ollama"
+   ],
+   "url": "https://github.com/google/langextract/blob/v1.7.2/README.md",
+   "cmd": "pip install langextract",
+   "steps": [
+    "Abre una terminal en una carpeta con un entorno virtual de Python 3.10 o posterior. Instala LangExtract como indica la guía de la versión revisada.",
+    "Para la ruta local, abre el ejemplo de Ollama. Descarga un modelo compatible y comprueba que el servidor esté disponible en tu equipo. El modelo y el tamaño de entrada afectan la memoria.",
+    "En el ejemplo de Python, sustituye el texto por un pedido ficticio y define un campo como importe. Para la primera prueba, usa una frase que contenga exactamente «500 MXN».",
+    "Verifica el campo devuelto y abre su fragmento de origen. Si la cifra, la moneda o el intervalo no coinciden con el original, revisa el ejemplo de extracción antes de procesar otros textos."
+   ],
+   "examples": [
+    "Extraer importes y moneda de notas de pedido ficticias que ya están en texto.",
+    "Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen."
+   ],
+   "try": [
+    "Extrae el campo importe de una nota inventada que dice que un pedido cuesta 500 MXN.",
+    "El campo contiene 500 MXN y el intervalo señalado coincide con ese texto en el documento."
+   ],
+   "access": {
+    "api": "optional",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "supported",
+    "cost": "choice",
+    "hardware": "model_dependent",
+    "scope": "Extracción de campos desde texto con la ruta Ollama del README o con un proveedor alojado.",
+    "api_note": "Ollama local no requiere clave de API. Gemini, OpenAI y otros proveedores alojados necesitan sus credenciales según la ruta elegida.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar el script. LangExtract carga el modelo que tú configures.",
+    "local_note": "La guía oficial documenta Ollama. Verifica que la URL del modelo corresponda al equipo local antes de usar texto privado.",
+    "cost_note": "LangExtract es Apache-2.0. La ruta local usa tu equipo y los pesos escogidos. La ruta alojada aplica el plan y las tarifas del proveedor.",
+    "hardware_note": "Python 3.10 o posterior para 1.7.2. Los requisitos de CPU, memoria o GPU dependen del modelo y de la longitud del texto.",
+    "sources": [
+     "https://github.com/google/langextract/blob/main/README.md",
+     "https://github.com/google/langextract/blob/v1.7.2/README.md",
+     "https://github.com/google/langextract/tree/v1.7.2/examples/ollama",
+     "https://github.com/google/langextract/releases/tag/v1.7.2",
+     "https://pypi.org/project/langextract/1.7.2/",
+     "https://github.com/google/langextract/security/advisories"
+    ]
+   },
+   "models": "Ollama para el camino local documentado. Las rutas de Gemini y OpenAI requieren acceso propio.",
+   "avoid": "Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.",
+   "caveat": "Comprueba cada campo importante contra el texto. Los fragmentos que no se pueden alinear requieren revisión.",
+   "note": "LangExtract 1.7.2 se instaló desde PyPI. Una prueba sintetizada contra un servidor Ollama simulado comprobó el campo y el intervalo de caracteres. La precisión de un modelo real queda fuera de esa prueba.",
+   "alt": []
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 980 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 981 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -599,7 +599,7 @@
    "title": "PDF, OCR y procesamiento de documentos",
    "desc": "Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el formato de entrada y comprueba con una muestra si conserva el contenido que necesitas.",
    "file": "human/categorias/13-documentos-presentaciones.md",
-   "count": 23,
+   "count": 24,
    "subs": [
     {
      "key": "conversion",
@@ -16698,7 +16698,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 69,
    "complejidad": 2
   },
   {
@@ -16776,7 +16776,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 57,
    "complejidad": 1
   },
   {
@@ -16855,7 +16855,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -16936,7 +16936,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-ocr-de-documentos"
   },
@@ -16973,7 +16973,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -17095,7 +17095,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 51,
+   "puntuacion": 50,
    "complejidad": 3,
    "grupo": "g-ocr-de-documentos"
   },
@@ -17213,7 +17213,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-suites-de-herramientas-pdf"
   },
@@ -21752,7 +21752,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 3
   },
   {
@@ -24801,7 +24801,7 @@
     "documentos"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -41367,6 +41367,48 @@
    ],
    "puntuacion": 61,
    "complejidad": 1
+  },
+  {
+   "id": "langextract",
+   "name": "LangExtract",
+   "cat": 13,
+   "sub": "conversion",
+   "role": "library",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "extracción estructurada",
+    "citas",
+    "python",
+    "ollama"
+   ],
+   "stars": 39533,
+   "gh": "google/langextract",
+   "lib": false,
+   "pick": false,
+   "one": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+   "alt": [],
+   "doc": "human/fichas/langextract.md",
+   "github_id": 1016323751,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-09",
+   "github_checked": "2026-12-09",
+   "goals": [
+    "documentos",
+    "datos",
+    "local"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "local_model",
+    "api"
+   ],
+   "puntuacion": 60,
+   "complejidad": 2
   }
  ],
  "discovery": {
@@ -41593,6 +41635,7 @@
     "categories": [
      8,
      11,
+     13,
      15,
      21,
      22,
@@ -41894,6 +41937,7 @@
     ],
     "categories": [
      10,
+     13,
      24,
      25,
      28
