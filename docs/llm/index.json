@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -475,10 +475,10 @@
    "cat": 13,
    "sub": "conversion",
    "titulo": "Conversión de documentos para IA",
-   "repos": 9,
+   "repos": 10,
    "archivo": "categoria-13-conversion.md",
-   "caracteres": 17833,
-   "tokens_estimados": 5096
+   "caracteres": 19306,
+   "tokens_estimados": 5517
   },
   {
    "cat": 13,
@@ -511,10 +511,10 @@
    "cat": 13,
    "sub": null,
    "titulo": "PDF, OCR y procesamiento de documentos",
-   "repos": 23,
+   "repos": 24,
    "archivo": "categoria-13.md",
-   "caracteres": 41405,
-   "tokens_estimados": 11831
+   "caracteres": 42890,
+   "tokens_estimados": 12255
   },
   {
    "cat": 14,

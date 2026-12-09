@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08",
-  "title": "Índice IA — 980 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-09",
+  "title": "Índice IA — 981 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 980,
+    "repos": 981,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -10302,7 +10302,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "areas": [
       {
         "id": "agentes",
@@ -10795,7 +10795,8 @@
           "Da al agente pocas herramientas, estrechas y bien documentadas, en vez de muchas que se solapan.",
           "Escribe la verificación antes del código y comprueba que falla una vez.",
           "Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.",
-          "Pide aprobación humana solo en los pasos que no se pueden deshacer."
+          "Pide aprobación humana solo en los pasos que no se pueden deshacer.",
+          "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración."
         ],
         "why": "Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.",
         "caution": "Los porcentajes y costes del estudio citado (por ejemplo, 51,4 % frente a 27,3 %) vienen de una publicación y no se verificaron. La configuración que mejor funciona varía de un modelo a otro.",
@@ -10816,6 +10817,10 @@
           {
             "title": "Lista de patrones de harness engineering",
             "url": "https://github.com/ai-boost/awesome-harness-engineering"
+          },
+          {
+            "title": "Anthropic: enrutamiento y cuándo conviene usarlo",
+            "url": "https://www.anthropic.com/research/building-effective-agents#workflow-routing"
           }
         ],
         "commands": [],
@@ -12167,7 +12172,8 @@
           "Comprueba texto alternativo, contraste, versión móvil, validación de formularios, protección antispam, analítica y una llamada a la acción clara.",
           "Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.",
           "Consulta con un profesional qué leyes aplican donde operas.",
-          "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar."
+          "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar.",
+          "Haz una prueba en el formulario de tu sitio de ensayo. Envía un campo obligatorio vacío, verifica que el texto indique qué falta y corrígelo con datos ficticios. Comprueba que aparece una confirmación clara de que el envío se completó."
         ],
         "why": "Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.",
         "caution": "No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.",
@@ -12188,6 +12194,10 @@
           {
             "title": "Comprobaciones básicas de accesibilidad del W3C",
             "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
+          },
+          {
+            "title": "W3C: mensajes de error y confirmación en formularios",
+            "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
           }
         ],
         "commands": [],
@@ -13146,7 +13156,8 @@
           "En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.",
           "Incluye en cada título de página el servicio y el nombre del negocio.",
           "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.",
-          "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta."
+          "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.",
+          "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión."
         ],
         "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
         "caution": "La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.",
@@ -13172,6 +13183,10 @@
           {
             "title": "Registro oficial de la actualización de diciembre de 2026",
             "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+          },
+          {
+            "title": "Google Search Central: política de abuso de reputación de sitios",
+            "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse"
           }
         ],
         "commands": [],
@@ -13891,7 +13906,8 @@
           "Prueba la calidad en la demo pública con un documento que no sea sensible.",
           "Instala la herramienta en tu equipo para procesar documentos privados.",
           "Exporta el resultado a Markdown o a texto estructurado.",
-          "Pásalo a un asistente para resumirlo o a tu sistema de búsqueda sobre documentos (RAG)."
+          "Pásalo a un asistente para resumirlo o a tu sistema de búsqueda sobre documentos (RAG).",
+          "Para probar OCR en CPU, abre la guía de LiteParse con OCRia-nano. Prepara una página ficticia con dos columnas y una tabla pequeña. Compara el Markdown con el original para detectar filas, columnas o caracteres que cambiaron de orden. Revisa la licencia de los pesos si incorporarás esa variante a un producto."
         ],
         "why": "Protege la privacidad y evita preparar los PDF a mano.",
         "caution": "Una demo en línea sí sube el archivo; revisa la licencia y los requisitos de hardware antes de usarla en un negocio.",
@@ -13917,6 +13933,10 @@
           {
             "title": "Repositorio de PaddleOCR",
             "url": "https://github.com/PaddlePaddle/PaddleOCR"
+          },
+          {
+            "title": "LlamaIndex: OCRia-nano, ejecución en CPU y licencia de los pesos",
+            "url": "https://huggingface.co/llamaindex/OCRia-nano"
           }
         ],
         "commands": [],
@@ -15106,6 +15126,7 @@
         "categories": [
           8,
           11,
+          13,
           15,
           21,
           22,
@@ -15407,6 +15428,7 @@
         ],
         "categories": [
           10,
+          13,
           24,
           25,
           28
@@ -19230,6 +19252,7 @@
               "docling",
               "documenso",
               "docuseal",
+              "langextract",
               "marker",
               "markitdown",
               "mineru",
@@ -19244,7 +19267,7 @@
               "unstructured",
               "xberg"
             ],
-            "count": 16
+            "count": 17
           },
           {
             "id": "docs-ocr",
@@ -19521,6 +19544,7 @@
           "kotaemon",
           "kroki",
           "lancedb",
+          "langextract",
           "letta",
           "libretranslate",
           "lightrag",
@@ -19566,7 +19590,7 @@
           "weaviate",
           "xberg"
         ],
-        "count": 68
+        "count": 69
       },
       {
         "id": "datos",
@@ -28536,7 +28560,7 @@
           "title": "Gestión y archivo de documentos"
         }
       ],
-      "count": 23,
+      "count": 24,
       "starters": [
         "ocrmypdf",
         "pandoc",
@@ -89942,6 +89966,7 @@
         "kotaemon",
         "langchain",
         "langchain4j",
+        "langextract",
         "langflow",
         "letta",
         "librechat",
@@ -117813,7 +117838,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -117827,14 +117852,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -117848,7 +117873,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -118090,7 +118115,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.9,
+        "puntuacion": 78.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -118113,7 +118138,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -118127,14 +118152,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -118148,7 +118173,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -118234,6 +118259,7 @@
         "deeptutor",
         "graphrag",
         "kotaemon",
+        "langextract",
         "lightrag",
         "openai-math"
       ],
@@ -118655,7 +118681,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.5,
+        "puntuacion": 62.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -118717,6 +118743,232 @@
         {
           "id": "pdfcraft",
           "label": "pdfcraft"
+        }
+      ],
+      "areas": [
+        "documentos"
+      ],
+      "topics": [
+        "docs-conversion"
+      ],
+      "discovery_text": " Documentos, presentaciones y conocimiento documentos pdf presentaciones rag conocimiento PDF y conversión de documentos"
+    },
+    {
+      "id": "langextract",
+      "name": "LangExtract",
+      "cat": 13,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "extracción estructurada",
+        "citas",
+        "python",
+        "ollama"
+      ],
+      "one": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "desc": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen.",
+      "avoid_if": "Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.",
+      "combines_with": [
+        "ollama",
+        "docling",
+        "pandas"
+      ],
+      "alt": [],
+      "stack": "Python, Dockerfile, pyproject.toml",
+      "repo_url": "https://github.com/google/langextract",
+      "doc": "human/fichas/langextract.md",
+      "agent_tools": [],
+      "sub": "conversion",
+      "how": "Pasa texto y ejemplos de los campos que quieres a un modelo de lenguaje. Después vincula las extracciones con fragmentos de la fuente cuando puede identificarlos.",
+      "why": "Usos propuestos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen..",
+      "cases": [
+        "Extraer importes y moneda de notas de pedido ficticias que ya están en texto.",
+        "Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen."
+      ],
+      "gh": "google/langextract",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Comprueba cada campo importante contra el texto. Los fragmentos que no se pueden alinear requieren revisión.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Python 3.10 o posterior para LangExtract 1.7.2.",
+          "Un motor Ollama con un modelo compatible para la ruta local, o credenciales para la ruta alojada."
+        ],
+        "steps": [
+          "Abre una terminal en una carpeta con un entorno virtual de Python 3.10 o posterior. Instala LangExtract como indica la guía de la versión revisada.",
+          "Para la ruta local, abre el ejemplo de Ollama. Descarga un modelo compatible y comprueba que el servidor esté disponible en tu equipo. El modelo y el tamaño de entrada afectan la memoria.",
+          "En el ejemplo de Python, sustituye el texto por un pedido ficticio y define un campo como importe. Para la primera prueba, usa una frase que contenga exactamente «500 MXN».",
+          "Verifica el campo devuelto y abre su fragmento de origen. Si la cifra, la moneda o el intervalo no coinciden con el original, revisa el ejemplo de extracción antes de procesar otros textos."
+        ],
+        "command": "pip install langextract",
+        "command_status": "documented",
+        "entry_url": "https://github.com/google/langextract/blob/v1.7.2/README.md",
+        "source": "https://github.com/google/langextract/blob/v1.7.2/README.md",
+        "checked_at": "2026-12-09",
+        "note": "Comando cotejado con el README de la versión. Se comprobó la instalación y la alineación de un campo con una respuesta simulada por HTTP local."
+      },
+      "first_try": {
+        "action": "Extrae el campo importe de una nota inventada que dice que un pedido cuesta 500 MXN.",
+        "success": "El campo contiene 500 MXN y el intervalo señalado coincide con ese texto en el documento.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Extraer importes y moneda de notas de pedido ficticias que ya están en texto.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-09",
+        "source": "https://github.com/google/langextract/blob/main/README.md",
+        "source_blob_sha": "7fdba9d5d447e20aeabbf58288ed523d8ef5c43b",
+        "previous_category": [
+          13,
+          "conversion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "LangExtract 1.7.2 se instaló desde PyPI. Una prueba sintetizada contra un servidor Ollama simulado comprobó el campo y el intervalo de caracteres. La precisión de un modelo real queda fuera de esa prueba.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "model_dependent",
+        "scope": "Extracción de campos desde texto con la ruta Ollama del README o con un proveedor alojado.",
+        "api_note": "Ollama local no requiere clave de API. Gemini, OpenAI y otros proveedores alojados necesitan sus credenciales según la ruta elegida.",
+        "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar el script. LangExtract carga el modelo que tú configures.",
+        "local_note": "La guía oficial documenta Ollama. Verifica que la URL del modelo corresponda al equipo local antes de usar texto privado.",
+        "cost_note": "LangExtract es Apache-2.0. La ruta local usa tu equipo y los pesos escogidos. La ruta alojada aplica el plan y las tarifas del proveedor.",
+        "hardware_note": "Python 3.10 o posterior para 1.7.2. Los requisitos de CPU, memoria o GPU dependen del modelo y de la longitud del texto.",
+        "checked_at": "2026-12-09",
+        "review": "documented",
+        "sources": [
+          "https://github.com/google/langextract/blob/main/README.md",
+          "https://github.com/google/langextract/blob/v1.7.2/README.md",
+          "https://github.com/google/langextract/tree/v1.7.2/examples/ollama",
+          "https://github.com/google/langextract/releases/tag/v1.7.2",
+          "https://pypi.org/project/langextract/1.7.2/",
+          "https://github.com/google/langextract/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "7fdba9d5d447e20aeabbf58288ed523d8ef5c43b"
+      },
+      "routes": [
+        "no_api",
+        "local_model",
+        "api"
+      ],
+      "goals": [
+        "documentos",
+        "datos",
+        "local"
+      ],
+      "added_at": "2026-12-09",
+      "status": "",
+      "pick": false,
+      "stars": 39533,
+      "license": "Apache-2.0",
+      "homepage": "https://pypi.org/project/langextract/",
+      "combina_con": [
+        {
+          "id": "ollama",
+          "motivo": "Ejecuta el modelo local para el ejemplo de extracción sin clave de API.",
+          "orden_instalacion": "Descarga un modelo en Ollama y comprueba su servicio antes de probar el script."
+        },
+        {
+          "id": "docling",
+          "motivo": "Convierte primero un PDF de texto en una representación que LangExtract pueda leer.",
+          "orden_instalacion": "Abre el PDF con Docling. Usa el texto exportado como entrada de LangExtract."
+        },
+        {
+          "id": "pandas",
+          "motivo": "Agrupa las filas de extracción y revisa los valores ausentes en una tabla.",
+          "orden_instalacion": "Verifica unos campos con LangExtract antes de pasar los resultados a pandas."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 60.1,
+        "fecha": "2026-12-09"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Biblioteca de Python para convertir texto en campos estructurados con referencia al fragmento de origen.",
+      "que_hace": "Extrae clases de datos definidas con ejemplos, devuelve sus atributos y permite revisar la correspondencia con el documento.",
+      "como_lo_hace": "Divide el texto para enviarlo al modelo y alinea las extracciones con pasajes originales. El modelo puede ejecutarse con un proveedor de nube o en Ollama.",
+      "descripcion_fuentes": [
+        "https://github.com/google/langextract/blob/main/README.md",
+        "https://github.com/google/langextract/blob/v1.7.2/README.md",
+        "https://github.com/google/langextract/tree/v1.7.2/examples/ollama",
+        "https://github.com/google/langextract/releases/tag/v1.7.2",
+        "https://pypi.org/project/langextract/1.7.2/",
+        "https://github.com/google/langextract/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-09",
+        "checked_at": "2026-12-09",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "google/langextract",
+        "archived": false,
+        "pushed_at": "2026-12-07",
+        "license": "Apache-2.0",
+        "primary_language": "Python",
+        "checked_at": "2026-12-09",
+        "latest_release": "v1.7.2 (2026-11-07)"
+      },
+      "lead": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "body": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "install": {
+        "command": "pip install langextract",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "ollama",
+          "label": "ollama"
+        },
+        {
+          "id": "docling",
+          "label": "docling"
+        },
+        {
+          "id": "pandas",
+          "label": "pandas"
         }
       ],
       "areas": [
@@ -118892,7 +119144,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.5,
+        "puntuacion": 60.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -118915,7 +119167,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -118929,14 +119181,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -118950,7 +119202,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -119182,7 +119434,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.1,
+        "puntuacion": 68.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -119439,7 +119691,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -119453,14 +119705,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -119474,7 +119726,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -119728,7 +119980,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.3,
+        "puntuacion": 65.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -119959,7 +120211,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.6,
+        "puntuacion": 50.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -119982,7 +120234,7 @@
           {
             "id": "paddleocr",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 72.5,
             "papel": "recomendado",
             "cuando": "Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación."
           },
@@ -119996,14 +120248,14 @@
           {
             "id": "unlimited-ocr",
             "posicion": 3,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres parsear documentos largos de una sola pasada con visión."
           },
           {
             "id": "olmocr",
             "posicion": 4,
-            "puntuacion": 50.6,
+            "puntuacion": 50.5,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU)."
           }
@@ -120241,7 +120493,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.7,
+        "puntuacion": 72.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -120264,7 +120516,7 @@
           {
             "id": "paddleocr",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 72.5,
             "papel": "recomendado",
             "cuando": "Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación."
           },
@@ -120278,14 +120530,14 @@
           {
             "id": "unlimited-ocr",
             "posicion": 3,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres parsear documentos largos de una sola pasada con visión."
           },
           {
             "id": "olmocr",
             "posicion": 4,
-            "puntuacion": 50.6,
+            "puntuacion": 50.5,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU)."
           }
@@ -120533,7 +120785,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.9,
+        "puntuacion": 57.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -120998,7 +121250,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.9,
+        "puntuacion": 56.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -121221,7 +121473,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.5,
+        "puntuacion": 58.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -121441,7 +121693,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.7,
+        "puntuacion": 54.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -121464,14 +121716,14 @@
           {
             "id": "stirling-pdf",
             "posicion": 1,
-            "puntuacion": 75.9,
+            "puntuacion": 75.8,
             "papel": "recomendado",
             "cuando": "Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs."
           },
           {
             "id": "pdfcraft",
             "posicion": 2,
-            "puntuacion": 54.7,
+            "puntuacion": 54.5,
             "papel": "alternativa",
             "cuando": "Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada."
           }
@@ -121942,7 +122194,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.8,
+        "puntuacion": 67.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -122179,7 +122431,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.9,
+        "puntuacion": 75.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -122201,14 +122453,14 @@
           {
             "id": "stirling-pdf",
             "posicion": 1,
-            "puntuacion": 75.9,
+            "puntuacion": 75.8,
             "papel": "recomendado",
             "cuando": "Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs."
           },
           {
             "id": "pdfcraft",
             "posicion": 2,
-            "puntuacion": 54.7,
+            "puntuacion": 54.5,
             "papel": "alternativa",
             "cuando": "Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada."
           }
@@ -122439,7 +122691,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.3,
+        "puntuacion": 62.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -122692,7 +122944,7 @@
           {
             "id": "paddleocr",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 72.5,
             "papel": "recomendado",
             "cuando": "Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación."
           },
@@ -122706,14 +122958,14 @@
           {
             "id": "unlimited-ocr",
             "posicion": 3,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres parsear documentos largos de una sola pasada con visión."
           },
           {
             "id": "olmocr",
             "posicion": 4,
-            "puntuacion": 50.6,
+            "puntuacion": 50.5,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU)."
           }
@@ -122944,7 +123196,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.3,
+        "puntuacion": 62.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -122968,7 +123220,7 @@
           {
             "id": "paddleocr",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 72.5,
             "papel": "recomendado",
             "cuando": "Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación."
           },
@@ -122982,14 +123234,14 @@
           {
             "id": "unlimited-ocr",
             "posicion": 3,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres parsear documentos largos de una sola pasada con visión."
           },
           {
             "id": "olmocr",
             "posicion": 4,
-            "puntuacion": 50.6,
+            "puntuacion": 50.5,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU)."
           }
@@ -123216,7 +123468,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.3,
+        "puntuacion": 58.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -123239,7 +123491,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -123253,14 +123505,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -123274,7 +123526,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -123501,7 +123753,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.3,
+        "puntuacion": 63.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -123524,7 +123776,7 @@
           {
             "id": "docling",
             "posicion": 1,
-            "puntuacion": 77.9,
+            "puntuacion": 78.1,
             "papel": "recomendado",
             "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local."
           },
@@ -123538,14 +123790,14 @@
           {
             "id": "xberg",
             "posicion": 3,
-            "puntuacion": 63.3,
+            "puntuacion": 63.1,
             "papel": "alternativa",
             "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario."
           },
           {
             "id": "marker",
             "posicion": 4,
-            "puntuacion": 60.5,
+            "puntuacion": 60.3,
             "papel": "alternativa",
             "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional."
           },
@@ -123559,7 +123811,7 @@
           {
             "id": "unstructured",
             "posicion": 6,
-            "puntuacion": 58.3,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG."
           }
@@ -227533,6 +227785,7 @@
       "used_by": [
         "spark",
         "ibis",
+        "langextract",
         "nicegui"
       ],
       "areas": [
@@ -274179,7 +274432,7 @@
     },
     "13/conversion": {
       "file": "llm/categoria-13-conversion.md",
-      "tokens": 5096,
+      "tokens": 5517,
       "parts": []
     },
     "13/ocr": {
@@ -274199,7 +274452,7 @@
     },
     "13": {
       "file": "llm/categoria-13.md",
-      "tokens": 11831,
+      "tokens": 12255,
       "parts": []
     },
     "14/agentes": {

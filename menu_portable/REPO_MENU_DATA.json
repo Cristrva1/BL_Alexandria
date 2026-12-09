@@ -77,7 +77,7 @@
     {
       "num": 13,
       "title": "PDF, OCR y procesamiento de documentos",
-      "count": 23
+      "count": 24
     },
     {
       "num": 14,
@@ -4907,6 +4907,7 @@
             "docling",
             "documenso",
             "docuseal",
+            "langextract",
             "marker",
             "markitdown",
             "mineru",
@@ -4921,7 +4922,7 @@
             "unstructured",
             "xberg"
           ],
-          "count": 16
+          "count": 17
         },
         {
           "id": "docs-ocr",
@@ -5198,6 +5199,7 @@
         "kotaemon",
         "kroki",
         "lancedb",
+        "langextract",
         "letta",
         "libretranslate",
         "lightrag",
@@ -5243,7 +5245,7 @@
         "weaviate",
         "xberg"
       ],
-      "count": 68
+      "count": 69
     },
     {
       "id": "datos",
@@ -55339,7 +55341,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 62,
+      "puntuacion": 63,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -55452,6 +55454,131 @@
       "alt": [
         "documenso"
       ]
+    },
+    {
+      "id": "langextract",
+      "name": "LangExtract",
+      "cat": 13,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 60,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "extracción estructurada",
+        "citas",
+        "python",
+        "ollama"
+      ],
+      "routes": [
+        "no_api",
+        "local_model",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "model_dependent",
+        "scope": "Extracción de campos desde texto con la ruta Ollama del README o con un proveedor alojado.",
+        "api_note": "Ollama local no requiere clave de API. Gemini, OpenAI y otros proveedores alojados necesitan sus credenciales según la ruta elegida.",
+        "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar el script. LangExtract carga el modelo que tú configures.",
+        "local_note": "La guía oficial documenta Ollama. Verifica que la URL del modelo corresponda al equipo local antes de usar texto privado.",
+        "cost_note": "LangExtract es Apache-2.0. La ruta local usa tu equipo y los pesos escogidos. La ruta alojada aplica el plan y las tarifas del proveedor.",
+        "hardware_note": "Python 3.10 o posterior para 1.7.2. Los requisitos de CPU, memoria o GPU dependen del modelo y de la longitud del texto.",
+        "checked_at": "2026-12-09",
+        "review": "documented",
+        "sources": [
+          "https://github.com/google/langextract/blob/main/README.md",
+          "https://github.com/google/langextract/blob/v1.7.2/README.md",
+          "https://github.com/google/langextract/tree/v1.7.2/examples/ollama",
+          "https://github.com/google/langextract/releases/tag/v1.7.2",
+          "https://pypi.org/project/langextract/1.7.2/",
+          "https://github.com/google/langextract/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "7fdba9d5d447e20aeabbf58288ed523d8ef5c43b"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Python 3.10 o posterior para LangExtract 1.7.2.",
+          "Un motor Ollama con un modelo compatible para la ruta local, o credenciales para la ruta alojada."
+        ],
+        "steps": [
+          "Abre una terminal en una carpeta con un entorno virtual de Python 3.10 o posterior. Instala LangExtract como indica la guía de la versión revisada.",
+          "Para la ruta local, abre el ejemplo de Ollama. Descarga un modelo compatible y comprueba que el servidor esté disponible en tu equipo. El modelo y el tamaño de entrada afectan la memoria.",
+          "En el ejemplo de Python, sustituye el texto por un pedido ficticio y define un campo como importe. Para la primera prueba, usa una frase que contenga exactamente «500 MXN».",
+          "Verifica el campo devuelto y abre su fragmento de origen. Si la cifra, la moneda o el intervalo no coinciden con el original, revisa el ejemplo de extracción antes de procesar otros textos."
+        ],
+        "command": "pip install langextract",
+        "command_status": "documented",
+        "entry_url": "https://github.com/google/langextract/blob/v1.7.2/README.md",
+        "source": "https://github.com/google/langextract/blob/v1.7.2/README.md",
+        "checked_at": "2026-12-09",
+        "note": "Comando cotejado con el README de la versión. Se comprobó la instalación y la alineación de un campo con una respuesta simulada por HTTP local."
+      },
+      "first_try": {
+        "action": "Extrae el campo importe de una nota inventada que dice que un pedido cuesta 500 MXN.",
+        "success": "El campo contiene 500 MXN y el intervalo señalado coincide con ese texto en el documento.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Extraer importes y moneda de notas de pedido ficticias que ya están en texto.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-09",
+        "source": "https://github.com/google/langextract/blob/main/README.md",
+        "source_blob_sha": "7fdba9d5d447e20aeabbf58288ed523d8ef5c43b",
+        "previous_category": [
+          13,
+          "conversion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "LangExtract 1.7.2 se instaló desde PyPI. Una prueba sintetizada contra un servidor Ollama simulado comprobó el campo y el intervalo de caracteres. La precisión de un modelo real queda fuera de esa prueba.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "desc": "Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.",
+      "stack": "Python, Dockerfile, pyproject.toml",
+      "repo": "https://github.com/google/langextract",
+      "install": "pip install langextract",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen.",
+      "avoid_if": "Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.",
+      "combines_with": [
+        "ollama",
+        "docling",
+        "pandas"
+      ],
+      "alt": []
     },
     {
       "id": "marker",
@@ -55589,7 +55716,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 67,
+      "puntuacion": 69,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -55839,7 +55966,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 65,
+      "puntuacion": 66,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -55964,7 +56091,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 51,
+      "puntuacion": 50,
       "grupo": "g-ocr-de-documentos",
       "mcp": false,
       "prov": [
@@ -56092,7 +56219,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 73,
+      "puntuacion": 72,
       "grupo": "g-ocr-de-documentos",
       "mcp": false,
       "prov": [],
@@ -56218,7 +56345,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 56,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -56459,7 +56586,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 58,
+      "puntuacion": 59,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -56584,7 +56711,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 56,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -56706,7 +56833,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 55,
+      "puntuacion": 54,
       "grupo": "g-suites-de-herramientas-pdf",
       "mcp": false,
       "prov": [],

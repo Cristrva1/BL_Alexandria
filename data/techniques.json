@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "areas": [
     {
       "id": "agentes",
@@ -481,7 +481,8 @@
         "Da al agente pocas herramientas, estrechas y bien documentadas, en vez de muchas que se solapan.",
         "Escribe la verificación antes del código y comprueba que falla una vez.",
         "Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.",
-        "Pide aprobación humana solo en los pasos que no se pueden deshacer."
+        "Pide aprobación humana solo en los pasos que no se pueden deshacer.",
+        "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración."
       ],
       "why": "Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.",
       "caution": "Los porcentajes y costes del estudio citado (por ejemplo, 51,4 % frente a 27,3 %) vienen de una publicación y no se verificaron. La configuración que mejor funciona varía de un modelo a otro.",
@@ -502,6 +503,10 @@
         {
           "title": "Lista de patrones de harness engineering",
           "url": "https://github.com/ai-boost/awesome-harness-engineering"
+        },
+        {
+          "title": "Anthropic: enrutamiento y cuándo conviene usarlo",
+          "url": "https://www.anthropic.com/research/building-effective-agents#workflow-routing"
         }
       ],
       "commands": []
@@ -1779,7 +1784,8 @@
         "Comprueba texto alternativo, contraste, versión móvil, validación de formularios, protección antispam, analítica y una llamada a la acción clara.",
         "Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.",
         "Consulta con un profesional qué leyes aplican donde operas.",
-        "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar."
+        "Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar.",
+        "Haz una prueba en el formulario de tu sitio de ensayo. Envía un campo obligatorio vacío, verifica que el texto indique qué falta y corrígelo con datos ficticios. Comprueba que aparece una confirmación clara de que el envío se completó."
       ],
       "why": "Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.",
       "caution": "No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.",
@@ -1800,6 +1806,10 @@
         {
           "title": "Comprobaciones básicas de accesibilidad del W3C",
           "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
+        },
+        {
+          "title": "W3C: mensajes de error y confirmación en formularios",
+          "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
         }
       ],
       "commands": []
@@ -2703,7 +2713,8 @@
         "En Search Console, abre Inspección de URLs y pega la dirección completa de la página en una propiedad verificada. Compara la versión que conoce Google con la prueba en directo para revisar si Google puede acceder después de un arreglo.",
         "Incluye en cada título de página el servicio y el nombre del negocio.",
         "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.",
-        "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta."
+        "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.",
+        "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión."
       ],
       "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
       "caution": "La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.",
@@ -2729,6 +2740,10 @@
         {
           "title": "Registro oficial de la actualización de diciembre de 2026",
           "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"
+        },
+        {
+          "title": "Google Search Central: política de abuso de reputación de sitios",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse"
         }
       ],
       "commands": []
@@ -3413,7 +3428,8 @@
         "Prueba la calidad en la demo pública con un documento que no sea sensible.",
         "Instala la herramienta en tu equipo para procesar documentos privados.",
         "Exporta el resultado a Markdown o a texto estructurado.",
-        "Pásalo a un asistente para resumirlo o a tu sistema de búsqueda sobre documentos (RAG)."
+        "Pásalo a un asistente para resumirlo o a tu sistema de búsqueda sobre documentos (RAG).",
+        "Para probar OCR en CPU, abre la guía de LiteParse con OCRia-nano. Prepara una página ficticia con dos columnas y una tabla pequeña. Compara el Markdown con el original para detectar filas, columnas o caracteres que cambiaron de orden. Revisa la licencia de los pesos si incorporarás esa variante a un producto."
       ],
       "why": "Protege la privacidad y evita preparar los PDF a mano.",
       "caution": "Una demo en línea sí sube el archivo; revisa la licencia y los requisitos de hardware antes de usarla en un negocio.",
@@ -3439,6 +3455,10 @@
         {
           "title": "Repositorio de PaddleOCR",
           "url": "https://github.com/PaddlePaddle/PaddleOCR"
+        },
+        {
+          "title": "LlamaIndex: OCRia-nano, ejecución en CPU y licencia de los pesos",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano"
         }
       ],
       "commands": []

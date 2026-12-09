@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-08.
+Revisión: 2026-12-09.
 
 ## Diez reglas para empezar
 
@@ -205,12 +205,13 @@ Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites,
 2. Escribe la verificación antes del código y comprueba que falla una vez.
 3. Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.
 4. Pide aprobación humana solo en los pasos que no se pueden deshacer.
+5. Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.
 
 **Por qué ayuda:** Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.
 
 **Antes de usarla:** Los porcentajes y costes del estudio citado (por ejemplo, 51,4 % frente a 27,3 %) vienen de una publicación y no se verificaron. La configuración que mejor funciona varía de un modelo a otro.
 
-Fuentes: [Publicación en X sobre el estudio de harness](https://x.com/AnnatarXBT/status/2120499784708395178) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering)
+Fuentes: [Publicación en X sobre el estudio de harness](https://x.com/AnnatarXBT/status/2120499784708395178) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing)
 
 ### Contrato de tarea, worktrees y revisor escéptico para agentes
 
@@ -1020,12 +1021,13 @@ Antes de publicar, repasa con el agente lo básico (privacidad, términos, HTTPS
 3. Revisa riesgos legales: fuentes cargadas desde servidores externos, grabación de sesiones activada por defecto, registro sin verificar la edad, correos sin enlace de baja ni dirección y renovaciones poco visibles.
 4. Consulta con un profesional qué leyes aplican donde operas.
 5. Sin usar el ratón, pulsa Tab y Mayús+Tab para recorrer el menú y el formulario. Comprueba que el foco se ve y avanza en un orden lógico. Guarda un ejemplo de cualquier control al que no puedas llegar.
+6. Haz una prueba en el formulario de tu sitio de ensayo. Envía un campo obligatorio vacío, verifica que el texto indique qué falta y corrígelo con datos ficticios. Comprueba que aparece una confirmación clara de que el envío se completó.
 
 **Por qué ayuda:** Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.
 
 **Antes de usarla:** No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.
 
-Fuentes: [Reel: 20 cosas que pedirle a Claude antes de publicar](https://www.instagram.com/reel/Ddo0D6jzpbO/) · [Reel: seis riesgos legales de una app hecha con IA](https://www.instagram.com/reel/DeEqqjoIi-q/) · [Comprobaciones básicas de accesibilidad del W3C](https://www.w3.org/WAI/test-evaluate/easy-checks/)
+Fuentes: [Reel: 20 cosas que pedirle a Claude antes de publicar](https://www.instagram.com/reel/Ddo0D6jzpbO/) · [Reel: seis riesgos legales de una app hecha con IA](https://www.instagram.com/reel/DeEqqjoIi-q/) · [Comprobaciones básicas de accesibilidad del W3C](https://www.w3.org/WAI/test-evaluate/easy-checks/) · [W3C: mensajes de error y confirmación en formularios](https://www.w3.org/WAI/tutorials/forms/notifications/)
 
 ### Migraciones de base de datos sin tumbar producción
 
@@ -1639,12 +1641,13 @@ Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, i
 3. Incluye en cada título de página el servicio y el nombre del negocio.
 4. Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.
 5. Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.
+6. Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión.
 
 **Por qué ayuda:** Muchos sitios invisibles fallan en uno de estos pasos sencillos.
 
 **Antes de usarla:** La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.
 
-Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
+Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) · [Google Search Central: política de abuso de reputación de sitios](https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse)
 
 ### Mejorar primero las páginas que casi llegan a la primera página
 
@@ -2092,12 +2095,13 @@ Herramientas de OCR de código abierto convierten PDF escaneados en texto estruc
 2. Instala la herramienta en tu equipo para procesar documentos privados.
 3. Exporta el resultado a Markdown o a texto estructurado.
 4. Pásalo a un asistente para resumirlo o a tu sistema de búsqueda sobre documentos (RAG).
+5. Para probar OCR en CPU, abre la guía de LiteParse con OCRia-nano. Prepara una página ficticia con dos columnas y una tabla pequeña. Compara el Markdown con el original para detectar filas, columnas o caracteres que cambiaron de orden. Revisa la licencia de los pesos si incorporarás esa variante a un producto.
 
 **Por qué ayuda:** Protege la privacidad y evita preparar los PDF a mano.
 
 **Antes de usarla:** Una demo en línea sí sube el archivo; revisa la licencia y los requisitos de hardware antes de usarla en un negocio.
 
-Fuentes: [Repositorio de Unlimited OCR](https://github.com/baidu/Unlimited-OCR) · [Repositorio de pdf-craft](https://github.com/oomol-lab/pdf-craft) · [Repositorio de PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)
+Fuentes: [Repositorio de Unlimited OCR](https://github.com/baidu/Unlimited-OCR) · [Repositorio de pdf-craft](https://github.com/oomol-lab/pdf-craft) · [Repositorio de PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [LlamaIndex: OCRia-nano, ejecución en CPU y licencia de los pesos](https://huggingface.co/llamaindex/OCRia-nano)
 
 ### Reemplazar suscripciones con software autoalojado y su mantenimiento
 

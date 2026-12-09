@@ -4,7 +4,7 @@
 
 Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el formato de entrada y comprueba con una muestra si conserva el contenido que necesitas.
 
-23 repos · 4 secciones
+24 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Conversión de documentos para IA](#conversión-de-documentos-para-ia) — 9 repos
+- [Conversión de documentos para IA](#conversión-de-documentos-para-ia) — 10 repos
 - [OCR](#ocr) — 7 repos
 - [Herramientas PDF](#herramientas-pdf) — 5 repos
 - [Gestión y archivo de documentos](#gestión-y-archivo-de-documentos) — 2 repos
@@ -33,6 +33,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [MinerU](../fichas/mineru.md) | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos con agentes. | Tu objetivo encaja con estos ejemplos: Preparar PDFs complejos para un índice; Extraer tablas y fórmulas de un documento propio | API de IA opcional |
 | [Pandoc](../fichas/pandoc.md) | Conversor universal de documentos entre Markdown, Word, HTML, LaTeX, EPUB y decenas de formatos. | Tu objetivo encaja con estos ejemplos: Generar documentos desde Markdown; Convertir un libro propio a EPUB | Sin clave propia de API de IA en la ruta básica |
 | [Marker](../fichas/marker.md) | Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas y código. | Tu objetivo encaja con estos ejemplos: Extraer contenido de informes; Preparar documentos escaneados para búsqueda | API de IA opcional |
+| [LangExtract](../fichas/langextract.md) | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato. | Tu objetivo encaja con estos ejemplos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen. | API de IA opcional |
 | [PDF Inspector](../fichas/pdf-inspector.md) | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con coordenadas. | Tu objetivo encaja con estos ejemplos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF | Sin clave propia de API de IA en la ruta básica |
 | [Unstructured](../fichas/unstructured.md) | ETL open source que transforma documentos complejos en datos estructurados para LLM. | Tu objetivo encaja con estos ejemplos: Preparar documentos para una base de conocimiento; Crear un pipeline ETL de archivos | API de IA opcional |
 | [Xberg (antes Kreuzberg)](../fichas/xberg.md) | Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de 100 formatos, con OCR, transcripción, embeddings y MCP. | Tu objetivo encaja con estos ejemplos: preparar documentos variados (PDF, Office, correos, archivos comprimidos) para un sistema RAG; extraer texto y tablas de escaneos con OCR en lote sin GPU | API de IA opcional |

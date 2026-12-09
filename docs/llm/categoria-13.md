@@ -1,6 +1,6 @@
 # Alexandría para agentes · PDF, OCR y procesamiento de documentos
 
-Categoría 13 completa (23 repos, 4 subcategorías). Generado el 2026-12-08 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 13 completa (24 repos, 4 subcategorías). Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=13 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,25 +19,26 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `docling` | conversion | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
+| `markitdown` | conversion | Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
 | `mineru` | conversion | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos… | 2 Intermedio | 68 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
-| `markitdown` | conversion | Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
 | `xberg` | conversion | Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `langextract` | conversion | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `marker` | conversion | Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `tika` | conversion | Kit de Apache que detecta y extrae texto y metadatos de más de mil tipos de… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `unstructured` | conversion | ETL open source que transforma documentos complejos en datos estructurados para… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `pandoc` | conversion | Conversor universal de documentos entre Markdown, Word, HTML, LaTeX, EPUB y… | 1 Básico | 56 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `pdf-inspector` | conversion | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
-| `paddleocr` | ocr | Toolkit de OCR ligero y potente que convierte imágenes y PDFs en datos… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | recomendado |
-| `ocrmypdf` | ocr | Añade una capa de texto OCR a PDFs escaneados para poder buscarlos y copiarlos. | 1 Básico | 65 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `pandoc` | conversion | Conversor universal de documentos entre Markdown, Word, HTML, LaTeX, EPUB y… | 1 Básico | 57 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `pdf-inspector` | conversion | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `paddleocr` | ocr | Toolkit de OCR ligero y potente que convierte imágenes y PDFs en datos… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
+| `ocrmypdf` | ocr | Añade una capa de texto OCR a PDFs escaneados para poder buscarlos y copiarlos. | 1 Básico | 66 | MPL-2.0 (OSI copyleft) | sin grupo |
 | `tesseract` | ocr | Motor de OCR de código abierto que reconoce texto en imágenes y documentos… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `surya` | ocr | OCR multilingüe y análisis de layout con un VLM de 689M parámetros: orden de… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `unlimited-ocr` | ocr | Modelo de Baidu para parsear documentos largos de una sola pasada con visión. | 3 Avanzado | 62 | MIT (OSI permisiva) | alternativa |
-| `pdf-craft` | ocr | Herramienta para convertir libros escaneados en PDF a documentos editables… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `olmocr` | ocr | Toolkit de Allen AI que convierte PDFs en texto limpio con un modelo de visión… | 3 Avanzado | 51 | Apache-2.0 (OSI permisiva) | alternativa |
+| `pdf-craft` | ocr | Herramienta para convertir libros escaneados en PDF a documentos editables… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `olmocr` | ocr | Toolkit de Allen AI que convierte PDFs en texto limpio con un modelo de visión… | 3 Avanzado | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 | `stirling-pdf` | pdf | Aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar… | 1 Básico | 76 | MIT + licencia propietaria (app/proprietary/, app/saas/) (open-core) | recomendado |
 | `pdfmathtranslate` | pdf | Traduce papers en PDF conservando el formato, fórmulas y figuras, con versión… | 1 Básico | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `docuseal` | pdf | Aplicación para preparar formularios y gestionar la firma electrónica de… | 3 Avanzado | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `pdfcraft` | pdf | Conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para… | 1 Básico | 55 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `docuseal` | pdf | Aplicación para preparar formularios y gestionar la firma electrónica de… | 3 Avanzado | 63 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `pdfcraft` | pdf | Conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para… | 1 Básico | 54 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `documenso` | pdf | Plataforma abierta de firma electrónica para enviar un PDF a firmantes por… | 3 Avanzado | 53 | AGPL-3.0 (open-core) | sin grupo |
 | `paperless-ngx` | gestion | Gestor documental autoalojado para importar, reconocer texto, buscar y archivar… | 2 Intermedio | 79 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `pdfding` | gestion | Gestor, visor y editor de PDF autoalojado (AGPL-3.0) con colecciones… | 1 Básico | 45 | AGPL-3.0 (OSI copyleft) | sin grupo |
@@ -58,6 +59,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `mineru`, `xberg`, `marker`, `tika`, `unstructured`, `olmocr`
 - **Riesgos y avisos:** Alternativas (elige una): marker, mineru, unstructured, olmocr. ragflow trae su propio analizador de documentos, por eso se retiró de las combinaciones. MCP es un paquete complementario y convierte localmente por defecto; configura explícitamente cualquier delegación a un servicio remoto.
 
+### markitdown (`markitdown`)
+
+- **Repo:** https://github.com/microsoft/markitdown · MIT · nivel 2 · 69/100
+- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. Activa (v0.1.9); el repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
+- **Cuándo elegirlo:** Casos: Preparar documentos Office para consulta; Crear una copia textual de un informe.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; entorno virtual; extras del formato elegido; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; entorno virtual; extras del formato elegido.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install 'markitdown[all]'` — fuente: https://github.com/microsoft/markitdown/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Convierte un DOCX ficticio a Markdown y revisa títulos, listas y tablas Éxito: El texto y el orden se pueden contrastar con el documento
+- **Combina con:** `claude-code` [20/terminal], `khoj` [8/workspaces], `pandoc`
+- **Riesgos y avisos:** Se retiraron las combinaciones antiguas con ppt-master y open-notebook por falta de relación documentada. Instala los extras necesarios; convertir a Markdown no conserva toda la maquetación del original.
+
 ### MinerU (`mineru`)
 
 - **Repo:** https://github.com/opendatalab/MinerU · Apache-2.0 con condiciones adicionales · nivel 2 · 68/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
@@ -70,17 +82,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `docling`, `xberg`, `marker`, `tika`, `unstructured`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): docling, marker. Revisa las condiciones adicionales de su licencia antes de uso comercial. Se retiró ragflow por no estar documentado. La skill ayuda al agente a operar la herramienta; no es un modelo incluido en la suscripción del cliente; la telemetría tiene configuración propia.
 
-### markitdown (`markitdown`)
-
-- **Repo:** https://github.com/microsoft/markitdown · MIT · nivel 2 · 67/100
-- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. Activa (v0.1.9); el repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
-- **Cuándo elegirlo:** Casos: Preparar documentos Office para consulta; Crear una copia textual de un informe.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; entorno virtual; extras del formato elegido; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; entorno virtual; extras del formato elegido.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install 'markitdown[all]'` — fuente: https://github.com/microsoft/markitdown/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Convierte un DOCX ficticio a Markdown y revisa títulos, listas y tablas Éxito: El texto y el orden se pueden contrastar con el documento
-- **Combina con:** `claude-code` [20/terminal], `khoj` [8/workspaces], `pandoc`
-- **Riesgos y avisos:** Se retiraron las combinaciones antiguas con ppt-master y open-notebook por falta de relación documentada. Instala los extras necesarios; convertir a Markdown no conserva toda la maquetación del original.
-
 ### Xberg (antes Kreuzberg) (`xberg`)
 
 - **Repo:** https://github.com/xberg-io/xberg · MIT · nivel 2 · 63/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
@@ -92,6 +93,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `tesseract` [13/ocr], `qdrant` [6/vectores]
 - **Alternativas:** `docling`, `mineru`, `marker`, `tika`, `unstructured`
 - **Riesgos y avisos:** Alternativas (elige una): tika, unstructured. Proyectos que usaban Kreuzberg deben revisar la migración a la línea v1 de Xberg; la rama Kreuzberg v4 LTS sigue….
+
+### LangExtract (`langextract`)
+
+- **Repo:** https://github.com/google/langextract · Apache-2.0 · nivel 2 · 60/100
+- **Qué es:** Biblioteca de Python para convertir texto en campos estructurados con referencia al fragmento de origen.
+- **Cuándo elegirlo:** Casos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen. Evítalo si Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: opcional; Python 3.10 o posterior para LangExtract 1.7.2.; Un motor Ollama con un modelo compatible para la ruta local, o credenciales para la ruta alojada..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install langextract` — fuente: https://github.com/google/langextract/blob/v1.7.2/README.md
+- **Primera prueba propuesta (no ejecutada):** Extrae el campo importe de una nota inventada que dice que un pedido cuesta 500 MXN. Éxito: El campo contiene 500 MXN y el intervalo señalado coincide con ese texto en el documento.
+- **Combina con:** `ollama` [8/motores], `docling`, `pandas` [25/datos]
 
 ### Marker (`marker`)
 
@@ -131,7 +142,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Pandoc (`pandoc`)
 
-- **Repo:** https://github.com/jgm/pandoc · GPL-2.0 · nivel 1 · 56/100
+- **Repo:** https://github.com/jgm/pandoc · GPL-2.0 · nivel 1 · 57/100
 - **Qué es:** Conversor universal de formatos de marcado de John MacFarlane: una biblioteca Haskell y una herramienta de línea de comandos. GPL-2.0, muy madura y activa (versión 3.14).
 - **Cuándo elegirlo:** Casos: Generar documentos desde Markdown; Convertir un libro propio a EPUB.
 - **Requisitos:** nivel 1: preparación sencilla; Binario de tu sistema; motor PDF solo si generas PDF; archivo de prueba; hardware prerequisites; API de IA: no; Binario de tu sistema; motor PDF solo si generas PDF; archivo de prueba.
@@ -142,7 +153,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PDF Inspector (`pdf-inspector`)
 
-- **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 56/100
+- **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 57/100
 - **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
 - **Cuándo elegirlo:** Casos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba; hardware prerequisites; API de IA: no; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba.
@@ -153,7 +164,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PaddleOCR (`paddleocr`)
 
-- **Repo:** https://github.com/PaddlePaddle/PaddleOCR · Apache-2.0 · nivel 2 · 73/100 · recomendado en «OCR de documentos»
+- **Repo:** https://github.com/PaddlePaddle/PaddleOCR · Apache-2.0 · nivel 2 · 72/100 · recomendado en «OCR de documentos»
 - **Qué es:** Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).
 - **Cuándo elegirlo:** Casos: Digitalizar un formulario propio; Extraer texto y estructura de una página escaneada.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba; hardware prerequisites; API de IA: no; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba.
@@ -165,7 +176,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OCRmyPDF (`ocrmypdf`)
 
-- **Repo:** https://github.com/ocrmypdf/OCRmyPDF · MPL-2.0 · nivel 1 · 65/100
+- **Repo:** https://github.com/ocrmypdf/OCRmyPDF · MPL-2.0 · nivel 1 · 66/100
 - **Qué es:** Herramienta de línea de comandos de código abierto (MPL-2.0) que añade una capa de texto OCR a PDF escaneados. Muy madura (v17.14) y probada en millones de PDF.
 - **Cuándo elegirlo:** Casos: Hacer buscables documentos escaneados; Preparar un archivo histórico propio para indexación.
 - **Requisitos:** nivel 1: preparación sencilla; Python; Ghostscript; Tesseract; paquete del idioma; PDF de prueba; hardware prerequisites; API de IA: no; Python; Ghostscript; Tesseract; paquete del idioma; PDF de prueba.
@@ -216,7 +227,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pdf-craft (`pdf-craft`)
 
-- **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 59/100
 - **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.
 - **Cuándo elegirlo:** Casos: Crear una versión editable de un escaneo propio; Preparar un EPUB desde material autorizado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota; hardware prerequisites; API de IA: depends; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota.
@@ -228,7 +239,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### olmOCR (`olmocr`)
 
-- **Repo:** https://github.com/allenai/olmocr · Apache-2.0 · nivel 3 · 51/100 · alternativa en «OCR de documentos»
+- **Repo:** https://github.com/allenai/olmocr · Apache-2.0 · nivel 3 · 50/100 · alternativa en «OCR de documentos»
 - **Qué es:** Kit del Allen Institute for AI (Apache 2.0) para convertir PDF y documentos de imagen en texto limpio. Versión v0.4.27; el último push es de marzo de 2026 y el último modelo anunciado en el README, de octubre de 2025.
 - **Cuándo elegirlo:** Casos: Preparar PDFs para entrenamiento documental; Procesar escaneos con un VLM.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python y dependencias del sistema; GPU para inferencia local o proveedor remoto; PDF; hardware prerequisites; API de IA: opcional; Python y dependencias del sistema; GPU para inferencia local o proveedor remoto; PDF.
@@ -268,7 +279,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### docuseal (`docuseal`)
 
-- **Repo:** https://github.com/docusealco/docuseal · AGPL-3.0 · nivel 3 · 62/100
+- **Repo:** https://github.com/docusealco/docuseal · AGPL-3.0 · nivel 3 · 63/100
 - **Qué es:** Plataforma de código abierto (AGPL-3.0) para rellenar y firmar documentos, de DocuSeal. Activa (3.3.6), con nube de pago y funciones Pro.
 - **Cuándo elegirlo:** Casos: Preparar formularios internos de prueba; Evaluar un flujo de firma documental.
 - **Requisitos:** nivel 3: preparación pesada; Docker; dominio y correo solo para despliegue real; documento y destinatario ficticios; hardware prerequisites; API de IA: no; Docker; dominio y correo solo para despliegue real; documento y destinatario ficticios.
@@ -280,7 +291,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pdfcraft (`pdfcraft`)
 
-- **Repo:** https://github.com/PDFCraftTool/pdfcraft · AGPL-3.0 · nivel 1 · 55/100 · alternativa en «Suites de herramientas PDF»
+- **Repo:** https://github.com/PDFCraftTool/pdfcraft · AGPL-3.0 · nivel 1 · 54/100 · alternativa en «Suites de herramientas PDF»
 - **Qué es:** Suite de herramientas PDF en el navegador de PDFCraftTool, AGPL-3.0, activa con versiones por fecha. Tiene un proyecto hermano de escritorio, LibrePDF (Apache 2.0).
 - **Cuándo elegirlo:** Casos: Editar PDFs desde un navegador; Convertir o dividir un documento de prueba.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador moderno; PDFs de prueba; Node solo para self-hosting; hardware prerequisites; API de IA: no; Navegador moderno; PDFs de prueba; Node solo para self-hosting.

@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-09 | [LangExtract](fichas/langextract.md) | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato. | API de IA opcional |
 | 2026-12-08 | [Vitest](fichas/vitest.md) | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-08 | [VHS](fichas/vhs.md) | Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-08 | [Lighthouse](fichas/lighthouse.md) | Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla. | Sin clave propia de API de IA en la ruta básica |

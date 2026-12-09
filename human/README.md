@@ -1,6 +1,6 @@
 # Biblioteca de Alexandría
 
-980 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
+981 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
 
 ## Empieza por tu pregunta
 
@@ -31,7 +31,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | [Marketing y Redes Sociales](areas/marketing-redes-sociales.md) | Estrategia, copy y conversión, Gestión y publicación en redes sociales, Tendencias, audiencias y competencia, SEO y buscadores con IA, Email, newsletters y campañas, Contenido visual, videos y anuncios, Analítica web y conversión | 24 |
 | [Agentes de IA, investigación y navegación](areas/agentes.md) | Frameworks y equipos de agentes, Constructores visuales de agentes, Asistentes personales y autónomos, Investigación con fuentes, Scraping y extracción web, Navegadores y automatización web, MCP: conectar herramientas, Ejecución de navegadores, Diagnóstico de MCP, Directorios de frameworks y APIs | 131 |
 | [IA local, modelos y entrenamiento](areas/ia-local.md) | Chats y asistentes privados, Motores para modelos locales, Modelos abiertos y pesos, Entrenamiento y ajuste fino, Inferencia, servidores y gateways, Elegir equipo y modelo, Experimentos de entrenamiento | 72 |
-| [Documentos, presentaciones y conocimiento](areas/documentos.md) | PDF y conversión de documentos, OCR y documentos escaneados, Presentaciones y diapositivas, Diagramas y documentación visual, Preguntar a documentos y buscar conocimiento, Memoria y contexto para agentes, Lectura y archivo de PDF, Traducción de texto y documentos, Aprender a preparar una búsqueda documental | 68 |
+| [Documentos, presentaciones y conocimiento](areas/documentos.md) | PDF y conversión de documentos, OCR y documentos escaneados, Presentaciones y diapositivas, Diagramas y documentación visual, Preguntar a documentos y buscar conocimiento, Memoria y contexto para agentes, Lectura y archivo de PDF, Traducción de texto y documentos, Aprender a preparar una búsqueda documental | 69 |
 | [Datos, dashboards y analítica](areas/datos.md) | Consulta y procesamiento de datos, Notebooks y aplicaciones de datos, Dashboards y BI, Gráficos y visualización, Analítica web y de producto, Aprender análisis de datos, Datos y capas geoespaciales, Clasificación y salidas estructuradas | 43 |
 | [Productividad, notas y servicios personales](areas/productividad.md) | Notas, Obsidian y segundo cerebro, Archivos, lectura y bibliotecas, Contraseñas y privacidad, Hogar, dispositivos y utilidades, Aprendizaje asistido, Escritura y calidad de texto, Documentación y complementos de Obsidian | 55 |
 | [Programación, backend y despliegue](areas/desarrollo.md) | Agentes y editores para programar, Comprender y revisar código, Backend, alojamiento y despliegue, Evaluación, trazas y observabilidad, Contexto, consumo y enrutamiento, Desarrollo móvil, Integración continua y entrega | 114 |
@@ -57,7 +57,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | 10 | [📊 Dashboards, analítica y mapas](categorias/10-anal-tica-visualizaci-n.md) | 34 | [Umami](fichas/umami.md), [Apache Superset](fichas/superset.md), [WrenAI](fichas/wrenai.md), [Recharts](fichas/recharts.md) |
 | 11 | [🖼️ Generar y editar imágenes con IA](categorias/11-generaci-n-de-imagen-visi-n.md) | 12 | [ComfyUI](fichas/comfyui.md), [FLUX.2](fichas/flux2.md), [rembg](fichas/rembg.md) |
 | 12 | [🎬 Editar, grabar y generar video](categorias/12-audio-voz-video.md) | 24 | [FFmpeg](fichas/ffmpeg.md), [MoneyPrinterTurbo](fichas/moneyprinterturbo.md), [Wan2.2](fichas/wan2-2.md) |
-| 13 | [📄 PDF, OCR y procesamiento de documentos](categorias/13-documentos-presentaciones.md) | 23 | [Docling](fichas/docling.md), [PaddleOCR](fichas/paddleocr.md), [OCRmyPDF](fichas/ocrmypdf.md), [Stirling-PDF](fichas/stirling-pdf.md) |
+| 13 | [📄 PDF, OCR y procesamiento de documentos](categorias/13-documentos-presentaciones.md) | 24 | [Docling](fichas/docling.md), [PaddleOCR](fichas/paddleocr.md), [OCRmyPDF](fichas/ocrmypdf.md), [Stirling-PDF](fichas/stirling-pdf.md) |
 | 14 | [📈 Investigar finanzas y mercados](categorias/14-investigar-finanzas-y-mercados.md) | 25 | [daily_stock_analysis](fichas/daily-stock-analysis.md), [dexter](fichas/dexter.md), [qlib](fichas/qlib.md), [machine-learning-for-trading](fichas/machine-learning-for-trading.md) |
 | 15 | [🗂️ Organizar notas, archivos y servicios personales](categorias/15-notas-archivos-y-servicios-personales.md) | 51 | [Anytype Desktop](fichas/anytype-ts.md) |
 | 16 | [🔍 Analizar software y comprobar su seguridad](categorias/16-analisis-de-software-y-seguridad.md) | 146 | [ghidra](fichas/ghidra.md), [Semgrep](fichas/semgrep.md) |

@@ -96,6 +96,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `activepieces`, `twenty-main`, `stirling-pdf`, `pdfcraft`
 **Alternativas (elige una):** `documenso`
 
+## `langextract`
+role=library · exec=hybrid · setup=medium · mcp=False · prov=— · tags=extracción estructurada,citas,python,ollama
+
+**Qué es:** Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato.
+**Stack:** Python, Dockerfile, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. Ollama local no requiere clave de API. Gemini, OpenAI y otros proveedores alojados necesitan sus credenciales según la ruta elegida.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. La guía oficial documenta Ollama. Verifica que la URL del modelo corresponda al equipo local antes de usar texto privado.
+- Coste: El coste depende del proveedor o la ruta. LangExtract es Apache-2.0. La ruta local usa tu equipo y los pesos escogidos. La ruta alojada aplica el plan y las tarifas del proveedor.
+- Equipo: Memoria y GPU según el modelo. Python 3.10 o posterior para 1.7.2. Los requisitos de CPU, memoria o GPU dependen del modelo y de la longitud del texto.
+**Repo:** https://github.com/google/langextract
+
+**Instalación** [+]:
+
+```
+pip install langextract
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen.
+**Evita si:** Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.
+**Primera prueba propuesta:** Extrae el campo importe de una nota inventada que dice que un pedido cuesta 500 MXN.
+**Qué comprobar:** El campo contiene 500 MXN y el intervalo señalado coincide con ese texto en el documento.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `ollama`, `docling`, `pandas`
+
 ## `marker`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=docs,pdf,python
 

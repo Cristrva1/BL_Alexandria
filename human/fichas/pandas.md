@@ -39,9 +39,9 @@ Se instala con `pip install pandas` o desde conda-forge. Está escrita en Python
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (4). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Apache Spark](spark.md) · [Ibis](ibis.md) · [NiceGUI](nicegui.md)
+[Apache Spark](spark.md) · [Ibis](ibis.md) · [LangExtract](langextract.md) · [NiceGUI](nicegui.md)
 
 **Notas:** Para volúmenes grandes, Polars (alternativa) o DuckDB suelen ser más rápidos y usan menos memoria; pandas sigue siendo la API más compatible con el ecosistema.
 

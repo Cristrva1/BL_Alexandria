@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**980 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**981 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -20,7 +20,7 @@
 10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 34
 11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 12
 12. [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) — 24
-13. [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) — 23
+13. [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) — 24
 14. [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) — 25
 15. [🗂️ Organizar notas, archivos y servicios personales](#️-15-organizar-notas-archivos-y-servicios-personales) — 51
 16. [🔍 Analizar software y comprobar su seguridad](#-16-analizar-software-y-comprobar-su-seguridad) — 146
@@ -640,6 +640,7 @@ _Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el format
 | [MinerU](human/fichas/mineru.md) | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos con agentes. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [Pandoc](human/fichas/pandoc.md) | Conversor universal de documentos entre Markdown, Word, HTML, LaTeX, EPUB y decenas de formatos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Marker](human/fichas/marker.md) | Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas y código. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
+| [LangExtract](human/fichas/langextract.md) | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [PDF Inspector](human/fichas/pdf-inspector.md) | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con coordenadas. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [Unstructured](human/fichas/unstructured.md) | ETL open source que transforma documentos complejos en datos estructurados para LLM. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [Xberg (antes Kreuzberg)](human/fichas/xberg.md) | Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de 100 formatos, con OCR, transcripción, embeddings y MCP. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
