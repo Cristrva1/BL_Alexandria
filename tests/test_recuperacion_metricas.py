@@ -261,6 +261,64 @@ def test_partial_scores_keep_peer_published_after_calculation(tmp_path, added_la
     assert assert_synced(tmp_path, {"stable", "peer"}) == {**earlier, **fresher}
 
 
+@pytest.mark.parametrize("offline", [False, True], ids=["consulta-focalizada", "captura-reutilizada"])
+def test_score_solo_ids_keeps_other_scores_and_uses_cached_peers(tmp_path, monkeypatch, offline):
+    seed_indices(tmp_path, [{**target(rid), "exec": "local"} for rid in ("peer", "legacy", "new")])
+    config = score.load_config(tmp_path)
+    peer = {**target("peer"), "fecha": START.date().isoformat(), "estrellas": 10}
+    legacy = {**target("legacy"), "fecha": START.date().isoformat(), "estrellas": 5}
+    capture = {**target("new"), "fecha": RECOVERED.date().isoformat(), "estrellas": 100}
+    metrics.save_cache(tmp_path, "peer", peer)
+    previously_published = score.score_all(
+        {"peer": peer, "legacy": legacy}, read(tmp_path, COMPACT), read(tmp_path, DETAIL)["repos"],
+        config, today=START.date().isoformat(),
+    )
+    score.publish_scores(tmp_path, previously_published, config, START.date().isoformat(), reconcile_all=True)
+    if offline:
+        metrics.save_cache(tmp_path, "new", capture)
+
+    def collect_fixture(root, targets, *, refresh, **kwargs):
+        assert [(t["id"], t["gh"]) for t in targets] == [("new", "fixture/new")]
+        assert refresh
+        metrics.save_cache(root, "new", capture)
+        return {"new": capture}
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(metrics, "collect", no_network if offline else collect_fixture)
+    monkeypatch.setattr("repo_intelligence.cli._now", lambda: RECOVERED.isoformat())
+    flags = ["score", "--id", "new", "--solo-ids"] + (["--sin-red"] if offline else [])
+    result = CliRunner().invoke(app, flags)
+    assert result.exit_code == 0, result.exception or result.output
+    assert "Puntuados 1 repos" in result.output
+    published = assert_synced(tmp_path, {"peer", "legacy", "new"})
+    assert {rid: published[rid] for rid in previously_published} == previously_published
+    assert published["new"]["percentiles"] == {"estrellas": 0.75}
+    assert published["new"]["fecha_metricas"] == capture["fecha"]
+
+    monkeypatch.setattr(metrics, "collect", no_network)
+    legacy_mode = CliRunner().invoke(app, ["score", "--id", "new", "--sin-red"])
+    assert legacy_mode.exit_code == 0, legacy_mode.exception or legacy_mode.output
+    rescored = assert_synced(tmp_path, {"peer", "new"})
+    assert rescored["new"] == published["new"]
+    assert rescored["peer"] != published["peer"]
+
+
+def test_score_solo_ids_requires_valid_captures_without_writing_scores(tmp_path, monkeypatch):
+    seed_indices(tmp_path, [target("peer"), target("missing")])
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(metrics, "collect", no_network)
+    runner = CliRunner()
+    for flags, message in (
+        ([], "requiere al menos un --id"),
+        (["--id", "unknown"], "Ids sin fuente de métricas"),
+        (["--id", "missing"], "Ids sin captura válida"),
+    ):
+        result = runner.invoke(app, ["score", "--sin-red", "--solo-ids", *flags])
+        assert result.exit_code == 2, result.exception or result.output
+        assert message in result.output
+    assert not (tmp_path / score.SCORES_FILE).exists()
+
+
 def test_scores_batch_finishes_after_interrupted_replace(tmp_path, monkeypatch):
     seed_indices(tmp_path, [{"id": "stable", "gh": "fixture/stable"}, {"id": "missing", "gh": "fixture/missing"}])
     config = score.load_config(tmp_path)

@@ -152,6 +152,7 @@ def score_command(
     refrescar: Annotated[bool, typer.Option("--refrescar", help="Vuelve a pedir todas las métricas aunque la caché esté vigente.")] = False,
     sin_red: Annotated[bool, typer.Option("--sin-red", help="Solo puntúa con la caché de data/metricas/cache (no llama a ninguna API).")] = False,
     ids: Annotated[list[str] | None, typer.Option("--id", help="Limita la obtención de métricas a estos ids (la puntuación se recalcula para todos).")] = None,
+    solo_ids: Annotated[bool, typer.Option("--solo-ids", help="Publica solo los ids indicados y usa toda la caché válida para compararlos.")] = False,
     mostrar: Annotated[str | None, typer.Option("--mostrar", help="Imprime el desglose de un id.")] = None,
 ) -> None:
     """Métricas públicas + rúbrica de calidad (0-100) para cada repo del catálogo.
@@ -170,16 +171,27 @@ def score_command(
     compact = _json.loads((root / "INDICE_IA.json").read_text(encoding="utf8"))
     detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
     targets = metrics_mod.catalog_targets(compact, detail)
+    selected = set(ids or [])
+    chosen = [t for t in targets if not selected or t["id"] in selected]
+    if solo_ids:
+        if not selected:
+            raise typer.BadParameter("--solo-ids requiere al menos un --id.")
+        if unknown := selected - {t["id"] for t in chosen}:
+            raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
     metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_target_cache(root, t))}
     if not sin_red:
-        chosen = [t for t in targets if not ids or t["id"] in ids]
-        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(ids), log=console.print))
+        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected), log=console.print))
+    if solo_ids and (missing := selected - {rid for rid, capture in metrics.items() if not capture.get("error")}):
+        raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(missing))}")
     today = _now()[:10]
-    scores = score_mod.score_all(metrics, compact, detail, config, score_mod.load_groups(root), today=today)
-    out, n = score_mod.publish_scores(root, scores, config, today, reconcile_all=True)
+    membership = score_mod.load_groups(root)
+    scores = score_mod.score_all(metrics, compact, detail, config, membership, today=today)
+    if solo_ids:
+        scores = {rid: scores[rid] for rid in selected}
+    out, n = score_mod.publish_scores(root, scores, config, today, reconcile_all=not solo_ids)
     errors = sorted(i for i, m in metrics.items() if m.get("error"))
     console.print(f"Puntuados {n} repos. Escrito {out}")
-    if (root / "curation" / "grupos.yaml").exists():
+    if (not solo_ids or not selected.isdisjoint(membership)) and (root / "curation" / "grupos.yaml").exists():
         from repo_intelligence.quality import similar as similar_mod
 
         groups = similar_mod.rebuild(root, today)
