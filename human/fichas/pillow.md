@@ -12,6 +12,8 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
+**Puntuación de calidad** 71/100 · métricas del 2026-12-10 · [cómo se calcula](../calidad.md)
+
 ## ¿Qué es?
 
 Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.

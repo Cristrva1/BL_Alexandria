@@ -111814,6 +111814,10 @@
           "reciproca_de": "lighthouse"
         }
       ],
+      "calidad": {
+        "puntuacion": 71.0,
+        "fecha": "2026-12-10"
+      },
       "complejidad": {
         "nivel": 2,
         "nombre": "Intermedio",
@@ -274260,12 +274264,12 @@
     },
     "11/edicion": {
       "file": "llm/categoria-11-edicion.md",
-      "tokens": 3780,
+      "tokens": 3785,
       "parts": []
     },
     "11": {
       "file": "llm/categoria-11.md",
-      "tokens": 6029,
+      "tokens": 6034,
       "parts": []
     },
     "12/edicion": {
