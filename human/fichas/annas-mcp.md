@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Es pequeño (~1k estrellas, v0.1) y su último cambio es de junio de 2026.
+Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.
 
 ## ¿Qué hace?
 

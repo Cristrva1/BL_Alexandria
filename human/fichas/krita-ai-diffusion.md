@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0. Es maduro (~11k estrellas, v1.53.0).
+Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Interfaces de creación de imágenes**: Krita AI Diffusion ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [InvokeAI](invokeai.md) ⭐ recomendado | 73 | Si buscas esto: suite profesional y unificada para Stable Diffusion que combina una UI web pulida con canvas por capas, inpainting, gestión de modelos y workflows encadenables. |
-| 2 | **Krita AI Diffusion** (esta ficha) | 55 | Si buscas esto: plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y outpainting. |
+| 1 | [InvokeAI](invokeai.md) ⭐ recomendado | 73 | Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos. |
+| 2 | **Krita AI Diffusion** (esta ficha) | 55 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
 
 ## Acceso, coste y equipo
 

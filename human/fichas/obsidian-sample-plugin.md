@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/obsidianmd/ob
 
 ## ¿Qué es?
 
-Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable (~5k estrellas, 1.0.0).
+Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
 
 ## ¿Qué hace?
 

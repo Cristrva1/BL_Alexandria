@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-La biblioteca de prompts open source más grande, mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv, PROMPTS.md y los que envía la comunidad) son dominio público CC0 1.0. Por eso GitHub la marca como NOASSERTION. Es muy activa y popular (~178k estrellas).
+Biblioteca de prompts open source mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv, PROMPTS.md y los que envía la comunidad) son dominio público CC0 1.0. Por eso GitHub la marca como NOASSERTION.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Colecciones de prompts**: prompts.chat ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: la colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts), auto-hospedable. |
-| 2 | [Fabric](fabric.md) | 63 | Si buscas esto: cLI con cientos de patrones de prompts para resumir, extraer y transformar texto desde la terminal. |
+| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 69 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
+| 2 | [Fabric](fabric.md) | 63 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
 
 ## Acceso, coste y equipo
 

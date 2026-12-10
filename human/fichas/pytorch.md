@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION). Es muy madura (~106k estrellas, v2.15.0).
+PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 
@@ -38,9 +38,9 @@ Se instala con binarios por plataforma (pip o conda, con selector CUDA, ROCm o C
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (34). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (33). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[4D-Humans](4d-humans.md) · [Accelerate](accelerate.md) · [awesome-machine-learning](awesome-machine-learning.md) · [BentoML](bentoml.md) · [bionemo-recipes](bionemo-recipes.md) · [chaiNNer](chainner.md) · [cosmos](cosmos.md) · [Demucs](demucs.md) · [Detectron2](detectron2.md) · [F5-TTS](f5-tts.md) · [FinGPT](fingpt.md) · [Genesis World](genesis-world.md) · [how-to-train-your-gpt](how-to-train-your-gpt.md) · [JupyterLab](jupyterlab.md) · [Keras 3](keras.md) · [kornia](kornia.md) · [labml.ai Annotated Paper Implementations](annotated-dl-papers.md) · [LLM Course](llm-course.md) · [llm.c](llm-c.md) · [LLMs from Scratch](llms-from-scratch.md) · [LTX-2](ltx-2.md) · [mmpose](mmpose.md) · [nanochat](nanochat.md) · [NeMo Speech](nemo.md) · [pyannote.audio](pyannote-audio.md) · [PyTorch Lightning](pytorch-lightning.md) · [Ray](ray.md) · [TimesFM](timesfm.md) · [torchtune](torchtune.md) · [train-llm-from-scratch](train-llm-from-scratch.md) · [warp](warp.md) · [WHAM](wham.md) · [whisper](whisper.md) · [YuE2](yue.md)
+[4D-Humans](4d-humans.md) · [Accelerate](accelerate.md) · [awesome-machine-learning](awesome-machine-learning.md) · [BentoML](bentoml.md) · [bionemo-recipes](bionemo-recipes.md) · [chaiNNer](chainner.md) · [cosmos](cosmos.md) · [Demucs](demucs.md) · [Detectron2](detectron2.md) · [F5-TTS](f5-tts.md) · [FinGPT](fingpt.md) · [Genesis World](genesis-world.md) · [how-to-train-your-gpt](how-to-train-your-gpt.md) · [JupyterLab](jupyterlab.md) · [Keras 3](keras.md) · [kornia](kornia.md) · [labml.ai Annotated Paper Implementations](annotated-dl-papers.md) · [LLM Course](llm-course.md) · [llm.c](llm-c.md) · [LLMs from Scratch](llms-from-scratch.md) · [LTX-2](ltx-2.md) · [mmpose](mmpose.md) · [nanochat](nanochat.md) · [NeMo Speech](nemo.md) · [pyannote.audio](pyannote-audio.md) · [PyTorch Lightning](pytorch-lightning.md) · [Ray](ray.md) · [TimesFM](timesfm.md) · [train-llm-from-scratch](train-llm-from-scratch.md) · [warp](warp.md) · [WHAM](wham.md) · [whisper](whisper.md) · [YuE2](yue.md)
 
 **Notas:** Alternativa (elige una): tensorflow.
 
@@ -54,9 +54,9 @@ Grupo **Frameworks de deep learning**: PyTorch ocupa la posición 2 de 3 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si buscas esto: framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos. |
-| 2 | **PyTorch** (esta ficha) | 78 | Si buscas esto: framework de deep learning con tensores y redes neuronales dinámicas acelerados en GPU. |
-| 3 | [JAX](jax.md) | 65 | Si buscas esto: biblioteca de Google para cómputo numérico de alto rendimiento: NumPy diferenciable, compilación JIT con XLA y vectorización en CPU, GPU y TPU. |
+| 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
+| 2 | **PyTorch** (esta ficha) | 78 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
+| 3 | [JAX](jax.md) | 65 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

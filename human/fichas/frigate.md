@@ -101,7 +101,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Grabar personas o espacios ajenos puede estar regulado; revisa la normativa de videovigilancia y privacidad aplicable.
+**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Grabar personas o espacios ajenos puede estar regulado; revisa la normativa de videovigilancia y privacidad aplicable. Aviso GHSA-4xp7-86rr-9758 (consultado el 5 de diciembre de 2026): la v0.18.3 incluye go2rtc 1.9.14, y una fuente RTSP maliciosa o comprometida puede detener el restreaming; añade solo cámaras de confianza hasta que se publique la corrección.
 
 ## Stack y modelos
 

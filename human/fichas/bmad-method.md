@@ -48,8 +48,8 @@ Grupo **Desarrollo guiado por especificaciones**: BMAD Method ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Spec Kit](spec-kit.md) ⭐ recomendado | 76 | Si buscas esto: kit de GitHub para desarrollo guiado por especificaciones con agentes de código. |
-| 2 | **BMAD Method** (esta ficha) | 57 | Si buscas esto: metodología ágil con agentes especializados (analista, PM, arquitecto, dev) para desarrollar con IA. |
+| 1 | [Spec Kit](spec-kit.md) ⭐ recomendado | 76 | Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente. |
+| 2 | **BMAD Method** (esta ficha) | 57 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
 
 ## Acceso, coste y equipo
 

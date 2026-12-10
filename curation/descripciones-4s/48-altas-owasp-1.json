@@ -434,7 +434,7 @@
   "owasp-top10": {
    "que_es": "Proyecto insignia de OWASP: el documento de referencia sobre los riesgos de seguridad más críticos en aplicaciones web.",
    "que_hace": "Clasifica y explica diez categorías de riesgo a partir de datos de la industria y una encuesta comunitaria, con ejemplos, prevención y referencias.",
-   "como_lo_hace": "Contenido Markdown en GitHub publicado en owasp.org con traducciones; se actualiza por ediciones (2017, 2021 y siguientes).",
+   "como_lo_hace": "Contenido Markdown en GitHub publicado en owasp.org con traducciones; se actualiza por ediciones (2017, 2021 y 2025), y la de 2025 sustituye a la de 2021.",
    "combina_con": [
     {
      "id": "asvs",
@@ -474,7 +474,7 @@
   "owasp-llm-top10": {
    "que_es": "Proyecto insignia de OWASP (GenAI Security Project) con los diez riesgos principales de las aplicaciones basadas en modelos de lenguaje.",
    "que_hace": "Describe riesgos como inyección de prompts, divulgación de información sensible, cadena de suministro, envenenamiento de datos, salida mal gestionada y agencia excesiva, con mitigaciones.",
-   "como_lo_hace": "Repositorio del sitio y del contenido del proyecto; las ediciones se publican en genai.owasp.org con traducciones. Licencia CC BY-SA 4.0 (LICENSE.md).",
+   "como_lo_hace": "El contenido fuente está en GenAI-Security-Project/GenAI-LLM-Top10 y el repositorio de OWASP queda como archivo histórico. Las ediciones se publican en genai.owasp.org con traducciones; la vigente es la de 2026, publicada el 4 de agosto de 2026. Licencia CC BY-SA 4.0 (LICENSE.md).",
    "combina_con": [
     {
      "id": "garak",

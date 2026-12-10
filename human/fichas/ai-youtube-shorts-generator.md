@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/Anil-matcha/A
 
 ## ¿Qué es?
 
-AI YouTube Shorts Generator, pipeline en Python para extraer clips verticales de vídeos largos de YouTube, de @Anil-matcha. Licencia MIT. Tiene ~6k estrellas (sin releases) y lo «impulsa» MuAPI, cuyas APIs de pago se promocionan en el README.
+AI YouTube Shorts Generator, pipeline en Python para extraer clips verticales de vídeos largos de YouTube, de @Anil-matcha. Licencia MIT. No publica releases y lo «impulsa» MuAPI, cuyas APIs de pago se promocionan en el README.
 
 ## ¿Qué hace?
 

@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### graphify (`graphify`)
 
 - **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Mapas e índices de código para agentes»
-- **Qué es:** Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Tiene un recuento de estrellas excepcionalmente alto (~149k), publica muy a menudo (v0.9.111) y ofrece…
+- **Qué es:** Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Publica versiones con mucha frecuencia y ofrece un servicio de pago, Graphify Cloud.
 - **Cuándo elegirlo:** Casos: Explorar impacto de un cambio; Relacionar documentación y estructura de código.
 - **Requisitos:** nivel 2: preparación media; Python 3.10+; uv o pipx; carpeta de código; hardware prerequisites; API de IA: opcional; Python 3.10+; uv o pipx; carpeta de código.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Graphify-Labs/graphify/blob/v8/README.md
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### codegraph (`codegraph`)
 
 - **Repo:** https://github.com/colbymchenry/codegraph · MIT · nivel 1 · 66/100 · alternativa en «Mapas e índices de código para agentes»
-- **Qué es:** CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Es muy popular (~78k estrellas, v1.6.2) y prepara una plataforma alojada.
+- **Qué es:** CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Su autor prepara además una plataforma alojada.
 - **Cuándo elegirlo:** Casos: Preparar una refactorización; Encontrar rutas de ejecución de un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial o Node y npm; repositorio de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial o Node y npm; repositorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g @colbymchenry/codegraph` — fuente: https://github.com/colbymchenry/codegraph/blob/main/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### codebase-memory-mcp (`codebase-memory-mcp`)
 
 - **Repo:** https://github.com/DeusData/codebase-memory-mcp · MIT · nivel 1 · 58/100 · alternativa en «Mapas e índices de código para agentes»
-- **Qué es:** codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT. Es muy activo (~49k estrellas, v0.12.1).
+- **Qué es:** codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Navegar dependencias de código; Seleccionar pruebas afectadas por un cambio.
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; repositorio de prueba; Node 22+ solo para compilar CBM Lens; hardware prerequisites; API de IA: opcional; Binario para tu sistema; repositorio de prueba; Node 22+ solo para compilar CBM Lens.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash` — fuente: https://github.com/DeusData/codebase-memory-mcp/blob/main/README.md
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### tree-sitter (`tree-sitter`)
 
 - **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
-- **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
+- **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Lo usan muchos editores y herramientas de programación.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://tree-sitter.github.io/tree-sitter/
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### floorplan (`floorplan`)
 
 - **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 53/100
-- **Qué es:** Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Es reciente (~5k estrellas, floorplan--v0.10.0).
+- **Qué es:** Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Se publicó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Explicar la arquitectura a alguien nuevo; Encontrar dónde se inicia una petición de la interfaz.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex con plugins; proyecto pequeño de prueba; hardware prerequisites; API de IA: no; Claude Code o Codex con plugins; proyecto pequeño de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/haydenschmitty/floorplan/blob/main/README.md
@@ -120,7 +120,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Repomix (`repomix`)
 
 - **Repo:** https://github.com/yamadashy/repomix · MIT · nivel 1 · 53/100 · alternativa en «Mapas e índices de código para agentes»
-- **Qué es:** Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT. Es madura y muy usada (~29k estrellas, v1.19.0) y tiene patrocinadores destacados en el README.
+- **Qué es:** Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar contexto de código para una consulta; Compartir una muestra reproducible de un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js; repositorio de prueba; filtros de inclusión; hardware prerequisites; API de IA: no; Node.js; repositorio de prueba; filtros de inclusión.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx repomix@latest` — fuente: https://github.com/yamadashy/repomix/blob/main/README.md

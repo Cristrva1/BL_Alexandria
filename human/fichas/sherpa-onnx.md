@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Muy activo y con muchos proyectos que lo usan en móviles y dispositivos embebidos.
+Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Funciona en móviles y dispositivos embebidos.
 
 ## ¿Qué hace?
 

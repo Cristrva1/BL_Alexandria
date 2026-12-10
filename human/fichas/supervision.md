@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-supervision, herramientas reutilizables de visión por computador de Roboflow. Licencia MIT. Es madura y muy activa (~52k estrellas, 0.31.7).
+supervision, herramientas reutilizables de visión por computador de Roboflow. Licencia MIT.
 
 ## ¿Qué hace?
 

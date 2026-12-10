@@ -41,7 +41,7 @@
    }
   },
   "trivy": {
-   "que_es": "Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Muy popular y maduro; Aqua ofrece una plataforma comercial aparte.",
+   "que_es": "Escáner de seguridad de código abierto (Apache-2.0) de Aqua Security. Aqua ofrece una plataforma comercial aparte.",
    "que_hace": "Detecta paquetes y dependencias (SBOM), vulnerabilidades conocidas, problemas de IaC y configuración, secretos y licencias en imágenes de contenedor, sistemas de archivos, repositorios remotos, imágenes de VM y Kubernetes, con salidas para CI.",
    "como_lo_hace": "Se distribuye como binario Go (Homebrew, Docker `aquasec/trivy`, paquetes y GitHub Action). Descarga bases de vulnerabilidades al ejecutarse; ofrece un plugin oficial (trivy-mcp) que lo expone como servidor MCP.",
    "combina_con": [
@@ -136,7 +136,7 @@
    }
   },
   "sqlmap": {
-   "que_es": "Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar. Muy madura y activa desde 2006.",
+   "que_es": "Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar.",
    "que_hace": "Detecta y explota inyecciones SQL con varias técnicas (booleana, basada en tiempo, errores, UNION, consultas apiladas), identifica el motor, enumera bases de datos, tablas y usuarios, extrae datos y puede acceder al sistema de archivos o ejecutar comandos según el motor.",
    "como_lo_hace": "Escrito en Python; funciona con Python 2.7 y 3.x sin dependencias tras clonar el repositorio. Admite proxies, peticiones guardadas y registros de proxies, y tamper scripts.",
    "combina_con": [
@@ -178,7 +178,7 @@
    }
   },
   "nuclei": {
-   "que_es": "Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Muy activo; las plantillas las aporta una comunidad grande.",
+   "que_es": "Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Las plantillas las aporta su comunidad.",
    "que_hace": "Ejecuta plantillas que simulan pasos reales para confirmar vulnerabilidades y reducir falsos positivos, sobre HTTP, DNS, TCP, SSL, WHOIS, JavaScript y código; se integra en CI/CD y envía resultados a Jira, Splunk, GitHub, Elastic o GitLab.",
    "como_lo_hace": "Escrito en Go; se instala con `go install`, Docker o binarios. Las plantillas se descargan y actualizan automáticamente; acepta listas de objetivos por stdin, lo que permite encadenarlo con otras herramientas de ProjectDiscovery.",
    "combina_con": [
@@ -262,7 +262,7 @@
    }
   },
   "ml-for-beginners": {
-   "que_es": "Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Muy popular; mantenimiento continuo con traducciones automáticas.",
+   "que_es": "Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.",
    "que_hace": "Enseña machine learning clásico en 12 semanas: regresión, clasificación, clustering, procesamiento de lenguaje natural, series temporales y aprendizaje por refuerzo, con proyectos basados en datos de culturas de todo el mundo y cuestionarios antes y después de cada lección.",
    "como_lo_hace": "Lecciones en Markdown con cuadernos Jupyter en Python (Scikit-learn) y R; se clona el repositorio (recomienda descarga dispersa para evitar las traducciones) o se abre en Codespaces.",
    "combina_con": [
@@ -302,7 +302,7 @@
    }
   },
   "agents-course": {
-   "que_es": "Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.",
+   "que_es": "Curso de código abierto (Apache-2.0) de Hugging Face. Contenido estable con unidades extra añadidas con el tiempo.",
    "que_hace": "Enseña qué son los agentes, cómo usan herramientas, los frameworks smolagents, LangGraph y LlamaIndex, ajuste fino para llamadas a funciones, observabilidad y evaluación, RAG agéntico y un proyecto final evaluado con benchmark.",
    "como_lo_hace": "El contenido está en MDX y se publica en la web de Hugging Face; los ejercicios usan cuadernos y Spaces. Requisitos: Python y nociones de LLM.",
    "combina_con": [
@@ -342,7 +342,7 @@
    }
   },
   "wazuh": {
-   "que_es": "Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). Muy madura; la empresa vende cloud y soporte.",
+   "que_es": "Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.",
    "que_hace": "Detecta intrusiones y malware con agentes, analiza registros con reglas, vigila la integridad de archivos, detecta vulnerabilidades, evalúa configuración y cumplimiento, responde a incidentes y protege cargas en contenedores y nube.",
    "como_lo_hace": "Componentes: agente (C/C++) en cada equipo, servidor de gestión, indexador y panel. Se instala con el asistente, paquetes, Docker, Kubernetes u OVA; necesita recursos de servidor según el número de agentes.",
    "combina_con": [
@@ -378,7 +378,7 @@
    }
   },
   "lynis": {
-   "que_es": "Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago. Muy madura; ritmo de cambios moderado (último push en septiembre de 2026).",
+   "que_es": "Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago.",
    "que_hace": "Audita la seguridad del sistema en el que se ejecuta: configuración, servicios, cuentas, kernel, red, permisos y software, con pruebas de cumplimiento, detección de vulnerabilidades y sugerencias de endurecimiento; también ayuda en gestión de parches y pentesting interno.",
    "como_lo_hace": "Script de shell sin dependencias ni instalación obligatoria; se ejecuta desde el repositorio o con paquetes de la distribución. Algunas pruebas requieren privilegios de root.",
    "combina_con": [
@@ -426,7 +426,7 @@
    }
   },
   "crowdsec": {
-   "que_es": "Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago. Muy activa.",
+   "que_es": "Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.",
    "que_hace": "Detecta comportamientos maliciosos en registros y peticiones HTTP, bloquea IP mediante componentes de remediación, incluye un WAF basado en Coraza compatible con OWASP CRS y comparte señales para alimentar una lista de bloqueo comunitaria.",
    "como_lo_hace": "Escrito en Go; se instala con paquetes, Docker o Helm. Las reglas y escenarios vienen del hub (MIT); los bouncers se integran con nftables/iptables, Nginx, Traefik, Cloudflare y otros. Expone métricas Prometheus.",
    "combina_con": [
@@ -480,7 +480,7 @@
    }
   },
   "locust": {
-   "que_es": "Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio. Muy madura.",
+   "que_es": "Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio.",
    "que_hace": "Simula muchos usuarios concurrentes definidos en código Python con lógica arbitraria, sobre HTTP u otros protocolos, y muestra rendimiento, tiempos de respuesta y errores en vivo o los exporta; escala en modo distribuido.",
    "como_lo_hace": "Se instala con pip (Python 3); se ejecuta desde la CLI o la interfaz web. El paquete comunitario locust-plugins añade usuarios para Playwright, Kafka y otros, y exportación a bases de datos.",
    "combina_con": [
@@ -517,8 +517,8 @@
    }
   },
   "hashcat": {
-   "que_es": "Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube. Muy madura y activa.",
-   "que_hace": "Recupera contraseñas a partir de hashes con más de 630 modos (incluidas recetas de hash compuestas), 10 modos de ataque, motor de reglas en el kernel, cadenas de Markov, reanudación de sesiones, Brain para evitar repeticiones y redes de cracking distribuido.",
+   "que_es": "Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube.",
+   "que_hace": "Recupera contraseñas a partir de hashes con más de 780 modos de hash según su README (incluidas recetas de hash compuestas), 12 modos de ataque, motor de reglas en el kernel, cadenas de Markov, reanudación de sesiones, Brain para evitar repeticiones y redes de cracking distribuido.",
    "como_lo_hace": "Escrito en C; se usa con binarios de la release o paquetes de la plataforma. Requiere los drivers y runtimes de la GPU (CUDA, HIP, Metal u OpenCL) indicados en su documentación.",
    "combina_con": [
     {
@@ -606,7 +606,7 @@
    }
   },
   "zaproxy": {
-   "que_es": "Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx. Muy maduro y comunitario.",
+   "que_es": "Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx.",
    "que_hace": "Encuentra vulnerabilidades en aplicaciones web durante el desarrollo y en pruebas manuales: intercepta y modifica tráfico, rastrea la aplicación, detecta problemas de forma pasiva y activa, y se automatiza con API, marco de automatización, Docker y acciones de CI.",
    "como_lo_hace": "Escrito en Java; se instala con los instaladores multiplataforma, paquetes o imágenes Docker. Requiere Java para la versión de escritorio; el marketplace añade complementos.",
    "combina_con": [
@@ -648,7 +648,7 @@
    }
   },
   "subfinder": {
-   "que_es": "Herramienta de código abierto (MIT) de ProjectDiscovery. Muy activa y usada en reconocimiento y bug bounty.",
+   "que_es": "Herramienta de código abierto (MIT) de ProjectDiscovery.",
    "que_hace": "Descubre subdominios válidos de un dominio mediante fuentes pasivas seleccionadas, con resolución y eliminación de comodines, varios formatos de salida y entrada y salida por stdin/stdout para integrarse en flujos. También se usa como biblioteca Go.",
    "como_lo_hace": "Escrito en Go; se instala con `go install`, binarios o Docker. Las claves de API de las fuentes se configuran en su archivo provider-config.yaml.",
    "combina_con": [
@@ -785,7 +785,7 @@
    }
   },
   "bloodhound": {
-   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. Muy usada por equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
+   "que_es": "Herramienta de código abierto (Apache-2.0) de SpecterOps, que vende BloodHound Enterprise. La usan equipos rojos y azules; la edición comunitaria es la versión actual del proyecto original.",
    "que_hace": "Revela relaciones ocultas y no intencionadas en sistemas de identidad y acceso mediante teoría de grafos, mostrando rutas de ataque en Active Directory y Entra ID, y extensible con OpenGraph a otras plataformas.",
    "como_lo_hace": "Backend en Go con frontend React; se despliega con Docker Compose (PostgreSQL y base de grafos) según la guía rápida. Los colectores se ejecutan en el entorno a analizar.",
    "combina_con": [
@@ -839,7 +839,7 @@
    }
   },
   "annotated-dl-papers": {
-   "que_es": "Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores). Muy popular; se añaden implementaciones con frecuencia.",
+   "que_es": "Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).",
    "que_hace": "Ofrece implementaciones anotadas de transformers (original, XL, Switch, ViT, RoPE, Flash Attention…), modelos de difusión, GAN, optimizadores, normalización, aprendizaje por refuerzo (PPO, DQN), LoRA y otros, con explicaciones línea a línea.",
    "como_lo_hace": "Código Python sobre PyTorch (alguna implementación en JAX y Triton); se instala con `pip install labml-nn` o se lee en la web. Algunos ejemplos grandes (NeoX) requieren GPU de 48 GB.",
    "combina_con": [

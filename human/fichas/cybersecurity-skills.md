@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/mukul975/Anth
 
 ## ¿Qué es?
 
-Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre. Tiene ~36k estrellas (v1.3.0) y su último cambio es de agosto de 2026.
+Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
 
 ## ¿Qué hace?
 

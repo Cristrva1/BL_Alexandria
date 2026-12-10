@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0. Es activo (~4k estrellas, v0.9.1).
+Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **Ingeniería inversa y desensambladores**: rizin ocupa la posición 3 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ghidra](ghidra.md) ⭐ recomendado | 71 | Si buscas esto: conjunto de herramientas para desensamblar, descompilar y analizar programas y su estructura binaria. |
-| 2 | [radare2](radare2.md) | 69 | Si buscas esto: conjunto de herramientas de consola para inspeccionar, desensamblar y depurar programas y archivos binarios. |
-| 3 | **rizin** (esta ficha) | 48 | Si buscas esto: herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones de consola. |
+| 1 | [ghidra](ghidra.md) ⭐ recomendado | 71 | Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido. |
+| 2 | [radare2](radare2.md) | 69 | Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2. |
+| 3 | **rizin** (esta ficha) | 48 | Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin. |
 
 ## Acceso, coste y equipo
 
@@ -112,7 +112,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables
+**Limitaciones:** Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables. Avisos de seguridad publicados el 28 de noviembre de 2026 (entre ellos GHSA-hpq2-24jp-rw63, inyección de comandos en `mv`) afectan a la v0.9.1 y anteriores; a 5 de diciembre de 2026 no hay versión corregida publicada, así que analiza archivos de origen desconocido en una máquina aislada.
 
 ## Stack y modelos
 

@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/samuelgursky/
 
 ## ¿Qué es?
 
-DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT. Es activo (~4k estrellas, v5.2.11).
+DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT.
 
 ## ¿Qué hace?
 

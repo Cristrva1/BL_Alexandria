@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/JCodesMore/ai
 
 ## ¿Qué es?
 
-Plantilla (MIT) de @JCodesMore para que un agente de programación estudie una web de referencia y la recree como app Next.js. Es activa (v0.6.1) y popular (~39k estrellas). El README incluye un patrocinio de un servicio de proxies residenciales.
+Plantilla (MIT) de @JCodesMore para que un agente de programación estudie una web de referencia y la recree como app Next.js. El README incluye un patrocinio de un servicio de proxies residenciales.
 
 ## ¿Qué hace?
 

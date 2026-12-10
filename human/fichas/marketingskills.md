@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados. Muy activa (v2.14.12).
+Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.
 
 ## ¿Qué hace?
 

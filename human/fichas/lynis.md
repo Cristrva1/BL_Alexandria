@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago. Muy madura; ritmo de cambios moderado (último push en septiembre de 2026).
+Herramienta de auditoría de código abierto (GPL-3.0) de CISOfy, con versión Enterprise de pago.
 
 ## ¿Qué hace?
 

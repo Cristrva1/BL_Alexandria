@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MoneyPrinterTurbo, app para generar vídeos cortos a partir de un tema o palabra clave, de @harry0703. Licencia MIT. Es muy popular (~144k estrellas, v1.3.10) y su README está lleno de patrocinios y enlaces de afiliado a proveedores de modelos.
+MoneyPrinterTurbo, app para generar vídeos cortos a partir de un tema o palabra clave, de @harry0703. Licencia MIT. Su README incluye patrocinios y enlaces de afiliado a proveedores de modelos.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Generación automática de videos cortos**: MoneyPrinterTurbo ocupa la p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **MoneyPrinterTurbo** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: app que genera videos cortos a partir de un tema: guion con LLM, material de stock, voz, subtítulos y música en un solo paso. |
-| 2 | [short-video-factory](short-video-factory.md) | 47 | Si buscas esto: aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos. |
+| 1 | **MoneyPrinterTurbo** (esta ficha) ⭐ recomendado | 74 | Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local. |
+| 2 | [short-video-factory](short-video-factory.md) | 47 | Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino. |
 
 ## Acceso, coste y equipo
 
@@ -127,7 +127,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [OpenMontage](openmontage.md) | 80.5k | Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales. |
+| [OpenMontage](openmontage.md) | 80.5k | Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales. |
 | [videofy_minimal](videofy-minimal.md) | 656 | Aplicación local que transforma artículos de noticias en videos breves mediante guion, voz y un flujo de revisión. |
 | [short-video-factory](short-video-factory.md) | 6.1k | Aplicación de escritorio para crear videos cortos de producto combinando guion, narración, clips y subtítulos. |
 

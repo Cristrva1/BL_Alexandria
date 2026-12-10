@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-/brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Creado en junio de 2026, tiene ~22k estrellas (v0.6.0). Tiene versión web alojada (letsbrag.app).
+/brag, skill que convierte el proyecto que has construido en un vídeo de lanzamiento corto y compartible, con música, movimiento y textos para redes, de latent-spaces. Licencia MIT. Se creó en junio de 2026. Tiene versión web alojada (letsbrag.app).
 
 ## ¿Qué hace?
 

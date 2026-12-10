@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/AI4Finance-Fo
 
 ## ¿Qué es?
 
-FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Es maduro (~17k estrellas, v0.3.8) y su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
+FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
 
 ## ¿Qué hace?
 

@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. MIT y muy activo (v0.16.5); el repositorio se renombró a `gemini-notebook-mcp-cli`. Las cuentas personales se prueban con regularidad; el soporte Enterprise es experimental.
+CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. Licencia MIT; el repositorio se renombró a `gemini-notebook-mcp-cli`. Las cuentas personales se prueban con regularidad; el soporte Enterprise es experimental.
 
 ## ¿Qué hace?
 

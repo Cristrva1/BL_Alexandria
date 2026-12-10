@@ -41,7 +41,7 @@
    }
   },
   "twenty-main": {
-   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. Es muy activo (versión 2.58 en 2026); su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
+   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
    "que_hace": "Gestiona empresas, personas, oportunidades y tareas con objetos, campos y vistas personalizables. Permite crear «apps» propias con objetos, vistas, agentes y funciones lógicas definidas como código y publicarlas en tu espacio de trabajo. Se usa en la nube de Twenty o autoalojado.",
    "como_lo_hace": "Backend NestJS en TypeScript con BullMQ, PostgreSQL y Redis, y frontend en React. Las apps se crean con la CLI (`npm install -g twenty`, `twenty app init`, `twenty app publish`) y el SDK `twenty-sdk`; hay skills oficiales para agentes de código instalables con `npx skills add`. El autoalojamiento se hace con Docker Compose según su documentación.",
    "combina_con": [
@@ -88,7 +88,7 @@
    }
   },
   "erpnext": {
-   "que_es": "Sistema ERP 100 % de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. Es maduro y muy activo (serie v16 en 2026), con hospedaje gestionado opcional en Frappe Cloud.",
+   "que_es": "Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.",
    "que_hace": "Cubre contabilidad (desde el registro de transacciones hasta informes financieros), gestión de pedidos e inventario, clientes y proveedores, fabricación con planificación de capacidad y subcontratación, gestión de activos y proyectos con tareas, partes de horas e incidencias. Pensado para que una empresa sustituya varias herramientas separadas por un solo sistema.",
    "como_lo_hace": "Se basa en Frappe Framework, un framework web completo en Python y JavaScript con capa de abstracción de base de datos, autenticación y API REST, y en Frappe UI (Vue) para la interfaz. Para autoalojar se usa `frappe_docker` con Docker y Docker Compose v2; el entorno rápido es solo de evaluación y no admite apps personalizadas, por lo que para producción se sigue la guía completa. Frappe Cloud gestiona instalación, actualizaciones y copias.",
    "combina_con": [
@@ -204,7 +204,7 @@
   },
   "mautic": {
    "que_es": "Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y publica versiones activas (7.2 en 2026); también existen pruebas alojadas por terceros.",
-   "que_hace": "Crea campañas de marketing integradas y multicanal con segmentación y automatización sin límites, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.",
+   "que_hace": "Crea campañas de marketing integradas y multicanal con segmentación y automatización configurable, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.",
    "como_lo_hace": "Es una aplicación PHP que se instala con Composer siguiendo la documentación de línea de comandos (o descargando el paquete), con requisitos y versiones soportadas publicados en su documentación; el repositorio incluye configuración DDEV para desarrollo local. Necesita un servidor web con PHP y una base de datos MySQL/MariaDB [DATO NO VERIFICADO: versiones exactas] y tareas cron para procesar segmentos y campañas.",
    "combina_con": [
     {
@@ -239,7 +239,7 @@
    }
   },
   "cal.diy": {
-   "que_es": "Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, 100 % bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos comerciales; no existe versión alojada.",
+   "que_es": "Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, todo bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos comerciales; no existe versión alojada.",
    "que_hace": "Permite publicar tipos de evento, compartir enlaces de reserva, conectar calendarios y recibir citas sin cuenta ni clave de licencia de Cal.com. Respecto a Cal.com elimina equipos, organizaciones, Insights, Workflows, SSO/SAML y otras funciones EE. Las integraciones disponibles requieren credenciales propias de cada servicio.",
    "como_lo_hace": "Monorepo en TypeScript con Next.js, tRPC y Prisma sobre PostgreSQL 13 o superior; requiere Node.js 18 o superior y se recomienda Yarn. Se instala clonando el repositorio, instalando paquetes con yarn y configurando variables de entorno, o con la imagen Docker `calcom/cal.diy`.",
    "combina_con": [
@@ -285,7 +285,7 @@
    }
   },
   "compai-crm": {
-   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas. Es reciente y activo (v1.16 en 2026).",
+   "que_es": "CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.",
    "que_hace": "Un agente que corre en su propio despliegue, con su calendario y cola de trabajo, decide qué investigar, programa sus propios seguimientos, gasta un presupuesto de investigación y se detiene al agotarlo. Identifica contactos, investiga personas y empresas y registra hechos solo con evidencia observada: la evidencia fuerte se escribe en la ficha y la débil queda como sugerencia para que una persona decida. Sin claves de API también funciona leyendo el historial de tus propios hilos de correo.",
    "como_lo_hace": "Monorepo TypeScript: front end Next.js (puerto 3000), API NestJS con tRPC, autenticación y sincronización de buzones (puerto 3001) y un agente sobre el framework eve con 18 herramientas propias, 4 skills en Markdown y un único programador. Los modelos pasan por Vercel AI Gateway; el agente usa un sandbox (Vercel Sandbox en producción, Docker o microsandbox en local) sin salida a internet por defecto. Datos en Prisma con PostgreSQL (Neon) y Redis opcional (Upstash); autenticación con Better Auth (Google, Microsoft o tu IdP).",
    "combina_con": [
@@ -322,7 +322,7 @@
   "sellbird": {
    "que_es": "Plataforma de prospección («outreach») de código abierto (AGPL-3.0) que funciona con tu plan de Claude o ChatGPT, antes llamada Harvey. Es reciente (v0.4 en 2026) y tiene una versión alojada en acceso anticipado.",
    "que_hace": "Ejecuta un pipeline completo o por pasos: encuentra empresas que encajan con tu cliente ideal (gratis en OpenStreetMap o en fuentes de pago que muestran el coste antes), detecta señales de compra en su web, identifica hasta dos personas que deciden, verifica su email, escribe secuencias personalizadas y las envía desde Gmail, Microsoft 365 o SMTP dentro de límites diarios y horario de oficina. Lee las respuestas, redacta contestaciones, respeta bajas al instante y te pasa lo que no debe contestar solo; por defecto nada sale sin tu aprobación.",
-   "como_lo_hace": "Es una aplicación Python 3.11+ que corre en tu máquina; piensa a través de la CLI de Claude Code (plan Pro o Max) o de Codex (plan de ChatGPT), sin API key ni cobro por token, y se limita a sí misma para dejar margen en el plan. Se instala con `pip install -e .` en un entorno virtual o con Docker en Linux; `sellbird dashboard` abre un panel privado en el puerto 5555. El `CLAUDE.md` del repositorio convierte a Claude Code en guía de instalación.",
+   "como_lo_hace": "Es una aplicación Python 3.11+ que corre en tu máquina; piensa a través de la CLI de Claude Code o de Codex con la suscripción del usuario. Según su README no necesita API key ni cobra por token, y se limita a sí misma para dejar margen en el plan; qué planes incluyen cada CLI se consulta en sus páginas oficiales. Se instala con `pip install -e.` en un entorno virtual o con Docker en Linux; `sellbird dashboard` abre un panel privado en el puerto 5555. El `CLAUDE.md` del repositorio convierte a Claude Code en guía de instalación.",
    "combina_con": [
     {
      "id": "claude-code",
@@ -355,9 +355,9 @@
    }
   },
   "open-seo": {
-   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Es reciente y activa (v0.1.x en 2026), con versión alojada de pago opcional.",
+   "que_es": "Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.",
    "que_hace": "Cubre investigación de palabras clave, seguimiento de posiciones, análisis de competidores, backlinks, auditorías de sitio y visibilidad en IA. Funciona por consumo: usas tu propia clave de DataForSEO y pagas solo lo que consultas. Expone un servidor MCP y skills para que agentes como Claude Code, OpenClaw o Hermes usen tus datos SEO; también se integra con ChatGPT y Codex.",
-   "como_lo_hace": "Aplicación en TypeScript con dos vías de autoalojamiento: Docker con imagen precompilada (compatible con Coolify, Portainer y Dokploy) o un despliegue de un comando en tu cuenta de Cloudflare (funciona en el plan gratuito), opcionalmente detrás de Cloudflare Access. Usa cuentas con email y contraseña: el primer visitante es administrador y el resto entra por invitación.",
+   "como_lo_hace": "Aplicación en TypeScript con dos vías de autoalojamiento: Docker con imagen precompilada (compatible con Coolify, Portainer y Dokploy) o un despliegue de un comando en tu cuenta de Cloudflare, opcionalmente detrás de Cloudflare Access. Usa cuentas con email y contraseña: el primer visitante es administrador y el resto entra por invitación.",
    "combina_con": [
     {
      "id": "claude-code",
@@ -457,7 +457,7 @@
    }
   },
   "cloud-mail": {
-   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés; publica versiones activas (v3.5 en 2026).",
+   "que_es": "Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.",
    "que_hace": "Crea múltiples direcciones de correo con tu dominio, recibe y envía emails (incluido envío masivo) con adjuntos, y reenvía correos recibidos a un bot de Telegram u otro buzón. Incluye administración de usuarios y correos con permisos RBAC, API abierta para crear usuarios en lote y consultar correos, reconocimiento automático de códigos de verificación con Workers AI y gráficos de uso con ECharts.",
    "como_lo_hace": "Se despliega en Cloudflare Workers para reducir costes de servidor: backend con el framework Hono y el ORM Drizzle, frontend Vue 3 con Element Plus, base de datos Cloudflare D1, caché KV y archivos en R2. El envío usa Cloudflare Email o Resend.",
    "combina_con": [

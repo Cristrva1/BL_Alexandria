@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Humanizer (`humanizer`)
 
 - **Repo:** https://github.com/blader/humanizer · MIT · nivel 1 · 70/100 · recomendado en «Skills para quitar el tono de IA a los textos»
-- **Qué es:** Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. Muy popular y activa (v4.0.0); el README lleva un patrocinio.
+- **Qué es:** Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.
 - **Cuándo elegirlo:** Casos: Mejorar claridad de un correo; Revisar prosa repetitiva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; texto propio breve; hardware prerequisites; API de IA: no; Agente con skills; texto propio breve.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add blader/humanizer --global --agent codex` — fuente: https://github.com/blader/humanizer/blob/main/README.md
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### i-have-adhd (`i-have-adhd`)
 
 - **Repo:** https://github.com/ayghri/i-have-adhd · MIT · nivel 2 · 66/100
-- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»). Popular y activo (v0.4.1).
+- **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).
 - **Cuándo elegirlo:** Casos: Reducir distracciones en instrucciones; Organizar una explicación de trabajo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente soportado; preferencia personal de presentación; hardware prerequisites; API de IA: no; Agente soportado; preferencia personal de presentación.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install i-have-adhd@i-have-adhd` — fuente: https://github.com/ayghri/i-have-adhd/blob/main/README.md

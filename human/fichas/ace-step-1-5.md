@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 14.8k | MIT | Python | 2026-11-14 |
+| 15.5k | MIT | Python | 2026-11-14 |
 
 **Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🔴 pesado
 
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-ACE-Step 1.5, modelo y herramientas open source para generar música en local, de ace-step (ACE Studio y StepFun). Licencia MIT. Tiene ~15k estrellas (v0.1.8); la serie XL (DiT de 4B) salió en abril de 2026.
+ACE-Step 1.5, modelo y herramientas open source para generar música en local, de la organización ACE-Music (antes en ace-step), de ACE Studio y StepFun. Licencia MIT. La serie XL (DiT de 4B) salió en abril de 2026.
 
 ## ¿Qué hace?
 
@@ -36,9 +36,9 @@ Requiere Python 3.11–3.12 y GPU CUDA recomendada (también MPS, ROCm, Intel XP
 
 **Notas:** Sin alternativas declaradas.
 
-Estado en GitHub: activo · último push 2026-11-08 · última versión publicada v0.1.8 (2026-05-18) · licencia declarada MIT (consultado el 2026-11-15).
+Estado en GitHub: activo · último push 2026-11-08 · última versión publicada v0.1.8 (2026-05-18) · licencia declarada MIT (consultado el 2026-12-05).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md)</sub>
 
 ## Ver similares
 
@@ -46,9 +46,9 @@ Grupo **Generación de música**: ACE-Step-1.5 ocupa la posición 1 de 3 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **ACE-Step-1.5** (esta ficha) ⭐ recomendado | 70 | Si buscas esto: modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
-| 2 | [YuE2](yue.md) | 67 | Si buscas esto: modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
-| 3 | [AudioCraft](audiocraft.md) | 52 | Si buscas esto: librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec. |
+| 1 | **ACE-Step-1.5** (esta ficha) ⭐ recomendado | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
+| 2 | [YuE2](yue.md) | 67 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
+| 3 | [AudioCraft](audiocraft.md) | 52 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
 
 ## Acceso, coste y equipo
 
@@ -96,11 +96,11 @@ uv run acestep
 
 Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
 
-[Instrucciones originales de instalación](https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar ACE-Step-1.5 para mi objetivo y necesito pasos guiados. Lee https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar ACE-Step-1.5 para mi objetivo y necesito pasos guiados. Lee https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -138,16 +138,16 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Enlaces
 
-- 🐙 GitHub: [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5)
+- 🐙 GitHub: [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)
 - 🌐 Web: <https://acemusic.ai/>
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-05. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/ace-step/ACE-Step-1.5/blob/main/README.md)
+- [Fuente 1](https://github.com/ACE-Music/ACE-Step-1.5/blob/main/README.md)
 
 ---
 

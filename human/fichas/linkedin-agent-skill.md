@@ -46,8 +46,8 @@ Grupo **Skills para redes sociales**: linkedin-agent-skill ocupa la posición 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [instagram-agent-skill](instagram-agent-skill.md) ⭐ recomendado | 55 | Si buscas esto: skills de Claude para investigar ideas, preparar guiones y revisar contenido y publicaciones de una cuenta de Instagram. |
-| 2 | **linkedin-agent-skill** (esta ficha) | 48 | Si buscas esto: skills de Claude para preparar publicaciones, comentarios y planificación de contenidos de una cuenta de LinkedIn. |
+| 1 | [instagram-agent-skill](instagram-agent-skill.md) ⭐ recomendado | 55 | Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram. |
+| 2 | **linkedin-agent-skill** (esta ficha) | 48 | Si preparas publicaciones y comentarios para LinkedIn y los publicas a mano. |
 
 ## Acceso, coste y equipo
 

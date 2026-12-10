@@ -47,13 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Qué es:** Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos.
 - **Cuándo elegirlo:** Casos: Migrar una prueba de Semantic Kernel; Coordinar especialistas con un flujo explícito.
 - **Requisitos:** nivel 2: preparación media; Python o .NET; proveedor configurado; hardware prerequisites; API de IA: depends; Python o .NET; proveedor configurado.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/microsoft/agent-framework/blob/main/README.md
-
-  ```bash
-  pip install agent-framework
-  # This installs the standard package set; install `agent-framework-lab` separately for experimental modules.
-  # It may take a minute on first install on Windows.
-  ```
+- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install agent-framework==1.26.0` — fuente: https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/
 - **Primera prueba propuesta (no ejecutada):** Prueba un agente y después un workflow con dos pasos y un punto de control Éxito: Puedes seguir las transiciones y recuperar el estado
 - **Combina con:** `langfuse` [23/observabilidad], `copilotkit` [9/ia-ui], `ag2` [3/py], `ollama` [8/motores], `ai-agents-for-beginners` [19/guias]
 - **Riesgos y avisos:** Sin alternativas declaradas en el catálogo; frameworks comparables: langgraph, crewai, openai-agents-python. La skill de construcción usa el agente; el runtime tiene autenticación y costes propios; módulos Lab son experimentales.

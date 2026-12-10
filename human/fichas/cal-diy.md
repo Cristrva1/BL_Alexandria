@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/calcom/cal.di
 
 ## ¿Qué es?
 
-Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, 100 % bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos comerciales; no existe versión alojada.
+Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, todo bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos comerciales; no existe versión alojada.
 
 ## ¿Qué hace?
 
@@ -51,8 +51,8 @@ Grupo **Reservas y citas**: cal.diy ocupa la posición 1 de 2 (recomendado). Ord
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **cal.diy** (esta ficha) ⭐ recomendado | 70 | Si buscas esto: edición comunitaria de Cal.com para experimentar con agendas y reservas en una instalación propia. |
-| 2 | [Easy!Appointments](easyappointments.md) | 47 | Si buscas esto: aplicación web autoalojada de reserva de citas: clientes reservan online según la disponibilidad de proveedores y servicios, con sincronización con Google Calendar. |
+| 1 | **cal.diy** (esta ficha) ⭐ recomendado | 70 | Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo. |
+| 2 | [Easy!Appointments](easyappointments.md) | 47 | Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio. |
 
 ## Acceso, coste y equipo
 

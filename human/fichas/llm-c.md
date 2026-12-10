@@ -20,7 +20,7 @@ Implementación de entrenamiento de LLMs en C/CUDA puro (MIT) de Andrej Karpathy
 
 ## ¿Qué hace?
 
-Se centra en el preentrenamiento, en particular en reproducir GPT-2 y GPT-3 (miniseries). La mejor introducción, según el README, es reproducir GPT-2 (124M). Incluye una versión fp32 'legacy' sencilla para aprender CUDA y una versión de precisión mixta para multi-GPU y multinodo, además de una ruta para CPU limitada.
+Se centra en el preentrenamiento, en particular en reproducir GPT-2 y GPT-3 (miniseries). El README recomienda empezar reproduciendo GPT-2 (124M). Incluye una versión fp32 'legacy' sencilla para aprender CUDA y una versión de precisión mixta para multi-GPU y multinodo, además de una ruta para CPU limitada.
 
 ## ¿Cómo lo hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DigitalPlat FreeDomain, servicio de registro gratuito de subdominios con guías de DNS. El repo contiene información pública y tutoriales; el código de la aplicación está en DigitalPlatDev/Domain-OSS. Licencia AGPL-3.0. Tiene ~208k estrellas, una cifra inusualmente alta para un repo de documentación.
+DigitalPlat FreeDomain, servicio de registro gratuito de subdominios con guías de DNS. El repo contiene información pública y tutoriales; el código de la aplicación está en DigitalPlatDev/Domain-OSS. Licencia AGPL-3.0.
 
 ## ¿Qué hace?
 

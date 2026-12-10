@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION); ~14k estrellas.
+SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **SDKs de MCP en TypeScript**: MCP TypeScript SDK ocupa la posición 2 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [mcp-use](mcp-use.md) ⭐ recomendado | 64 | Si buscas esto: framework fullstack para construir MCP Apps y MCP Servers en TypeScript o Python, con utilidades para pasar de un prototipo local a una app desplegable. |
-| 2 | **MCP TypeScript SDK** (esta ficha) | 60 | Si buscas esto: sDK oficial de TypeScript para crear servidores y clientes del Model Context Protocol. |
+| 1 | [mcp-use](mcp-use.md) ⭐ recomendado | 64 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
+| 2 | **MCP TypeScript SDK** (esta ficha) | 60 | Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo
 

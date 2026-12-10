@@ -96,7 +96,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `chroma`
 role=runtime · exec=local · setup=easy · mcp=False · prov=— · tags=vector-db,rag,rust
 
-**Qué es:** Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local.
+**Qué es:** Base de datos de búsqueda para IA, pensada para empezar con embeddings en local.
 **Stack:** Python; entorno virtual; dos documentos de prueba
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La ruta embebida del ejemplo no pide API; funciones de embeddings elegidas y Chroma Cloud pueden tener costes
@@ -804,7 +804,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `supermemory`
 role=platform · exec=hybrid · setup=easy · mcp=True · prov=— · tags=memory,rag,typescript
 
-**Qué es:** Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local.
+**Qué es:** Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local.
 **Stack:** Node.js para ruta local; modelo elegido; cuenta para Cloud
 **Acceso y costes:**
 - API de IA: Depende de la ruta elegida. La instancia local admite embeddings locales y Ollama; API Cloud y proveedores remotos tienen planes y consumo separados
@@ -865,7 +865,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `txtai`
 role=library · exec=hybrid · setup=easy · mcp=False · prov=— · tags=rag,python,library,mcp
 
-**Qué es:** Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.
+**Qué es:** Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings propia.
 **Stack:** Python, pyproject.toml, setup.py
 **Acceso y costes:**
 - API de IA: API de IA opcional. El proyecto describe rutas locales y remotas. Las funciones seleccionadas determinan modelos, credenciales y consumos.

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Muy activo; sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
+Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Motores de navegador independientes**: Servo ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Ladybird](ladybird.md) ⭐ recomendado | 72 | Si buscas esto: navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Chromium, WebKit ni Gecko; aún en pre-alfa. |
-| 2 | **Servo** (esta ficha) | 58 | Si buscas esto: motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; prototipo de la Linux Foundation Europe. |
+| 1 | [Ladybird](ladybird.md) ⭐ recomendado | 72 | Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario. |
+| 2 | **Servo** (esta ficha) | 58 | Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación. |
 
 ## Acceso, coste y equipo
 

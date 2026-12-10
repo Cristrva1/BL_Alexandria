@@ -51,6 +51,9 @@ def load_handbook(root: Path, repo_ids: set[str] | None = None) -> dict:
         inspired = prompt.get('inspired_by')
         if inspired and (not _https(inspired.get('url', '')) or 'docs.google.com' in inspired['url']):
             raise ValueError(f"Invalid prompt inspiration source: {prompt['id']}")
+        reference = prompt.get('reference')
+        if reference and (not _https(reference.get('url', '')) or not reference.get('title') or not reference.get('checked_at')):
+            raise ValueError(f"Invalid prompt reference: {prompt['id']}")
     for route in data['paths']:
         if route['section'] not in {'configurar', 'servicios'} or not route['steps']:
             raise ValueError(f"Invalid learning path: {route['id']}")
@@ -102,6 +105,8 @@ def render_handbook(root: Path) -> Path:
                   f"**Resultado esperado:** {prompt['expect']}", '']
         if prompt.get('inspired_by'):
             lines += [f"Idea de partida: [{prompt['inspired_by']['title']}]({prompt['inspired_by']['url']}). Texto reescrito por Alexandría.", '']
+        if prompt.get('reference'):
+            lines += [f"Referencia oficial: [{prompt['reference']['title']}]({prompt['reference']['url']}) · {prompt['reference']['checked_at']}.", '']
     output = Path(root) / 'human' / 'MANUAL_IA.md'
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text('\n'.join(lines), encoding='utf-8')

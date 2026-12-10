@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. Activo (v0.14.26), pero el README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.
+Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.
 
 ## ¿Qué hace?
 
@@ -53,9 +53,9 @@ Grupo **Frameworks de RAG y orquestación de LLM**: LlamaIndex ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [langchain](langchain.md) ⭐ recomendado | 80 | Si buscas esto: framework base para construir aplicaciones con LLMs (cadenas, agentes, RAG, herramientas). |
-| 2 | [Haystack](haystack.md) | 66 | Si buscas esto: framework de deepset para pipelines de RAG y agentes listos para producción. |
-| 3 | **LlamaIndex** (esta ficha) | 63 | Si buscas esto: framework para conectar LLM con tus datos: ingesta, indexación, RAG y agentes sobre documentos. |
+| 1 | [langchain](langchain.md) ⭐ recomendado | 80 | Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos. |
+| 2 | [Haystack](haystack.md) | 66 | Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso. |
+| 3 | **LlamaIndex** (esta ficha) | 63 | Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos. |
 
 ## Acceso, coste y equipo
 

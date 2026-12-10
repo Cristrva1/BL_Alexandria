@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. El README anuncia que el desarrollo activo se ha trasladado a Codeberg; GitHub sigue recibiendo cambios.
+Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. Desde el 5 de abril de 2026 el desarrollo activo está en Codeberg; según el anuncio del autor, GitHub se conserva para CI, binarios e imágenes Docker y ya no recibe código nuevo.
 
 ## ¿Qué hace?
 

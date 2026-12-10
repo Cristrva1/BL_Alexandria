@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Proyecto de investigación de Baidu (MIT) sobre análisis de documentos ultralargos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay releases en GitHub.
+Proyecto de investigación de Baidu (MIT) sobre análisis de documentos muy largos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay releases en GitHub.
 
 ## ¿Qué hace?
 
@@ -24,7 +24,7 @@ Busca analizar documentos de longitud «ilimitada» (lo que llaman OCR-3.0) con 
 
 ## ¿Cómo lo hace?
 
-Se ejecuta con Transformers para pruebas rápidas (probado con Python 3.10, torch 2.13 y transformers 4.52.1 en una NVIDIA A800 de 80 GB) o con SGLang, recomendado para servir; también admite inferencia con vLLM. Requiere GPU con mucha memoria [DATO NO VERIFICADO: mínimo de VRAM].
+Se ejecuta con Transformers para pruebas rápidas (probado con Python 3.10, torch 2.13 y transformers 4.52.1 en una NVIDIA A800 de 80 GB) o con SGLang, recomendado para servir; también admite inferencia con vLLM. Requiere una GPU con mucha memoria.
 
 ## ¿Con qué otros repos se combina?
 

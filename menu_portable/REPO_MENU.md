@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-10 · 984 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-10 · 980 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **984 repos** de IA y
+proyecto concreto. Tienes un menú curado de **980 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -243,7 +243,7 @@ Detalle: `REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md`
 - `anthropic-skills` [S|cld|E|+] — Colección oficial de skills de Anthropic para Claude: ejemplos, skills de documentos Office/PDF y la especific — tags: skills,docs,pdf,coding-agent,python — prov: anthropic
 - `antigravity-awesome-skills` [S|hyb|E|+] — Biblioteca de skills para varios agentes con selección revisable y distribución desde GitHub; antes llamada An — tags: skills,coding-agent,mcp,javascript — alt: awesome-agent-skills,wshobson-agents
 - `autoskills` [A|loc|E|+] — CLI que detecta tecnologías de un proyecto y selecciona skills de IA desde un registro de referencia. — tags: catalogos,ruby — alt: vercel-skills
-- `awesome-agent-skills` [D|hyb|E|?] — Lista curada de más de 1.000 skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comu — tags: skills,coding-agent,agents — alt: antigravity-awesome-skills
+- `awesome-agent-skills` [D|hyb|E|?] — Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para v — tags: skills,coding-agent,agents — alt: antigravity-awesome-skills
 - `awesome-agents` [D|hyb|E|?] — Directorio de herramientas y proyectos abiertos para construir y operar agentes de inteligencia artificial. — tags: catalogos
 - `awesome-claude-code` [D|cld|E|?] — Lista curada de recursos para Claude Code: skills, plugins, hooks, status lines, orquestadores, clientes alter — tags: coding-agent,skills,agents — prov: anthropic
 - `awesome-claude-code-subagents` [D|loc|M|?] — Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio pr
@@ -264,7 +264,7 @@ Detalle: `REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md`
 - `gstack` [S|loc|M|+] — Conjunto de skills y herramientas para organizar planificación, implementación, revisión y pruebas con Claude — tags: metodologia,skill,typescript — alt: superpowers,ecc
 - `humans-md-plugins` [S|loc|M|?] — Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el p
 - `plugins` [D|loc|E|?] — Especificación y colección oficial de plugins de Cursor para estudiar e instalar extensiones de ese agente. — tags: catalogos,reference,typescript
-- `ponytail` [S|loc|E|+] — Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribe — tags: skills,coding-agent
+- `ponytail` [S|loc|E|+] — Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace f — tags: skills,coding-agent
 - `shadcn-improve` [S|loc|M|?] — Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión
 - `skills` [S|cld|E|+] — Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño, implementación y revisión, con plu — tags: skills,coding-agent
 - `spec-kit` [S|loc|E|+] — Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. — tags: coding-agent,skills,python — alt: bmad-method,claude-task-master
@@ -333,7 +333,7 @@ Detalle: `REPO_MENU_cats/04-buscar-extraer-y-monitorear-informaci-n-web.md`
 - `last30days-skill` [S|cld|E|+] — Skill para agentes que investiga un tema en Reddit, X, YouTube, HN, Polymarket y la web de los últimos 30 días — tags: research,skills,python — alt: social-media-research-skills
 - `llm-scraper` [L|hyb|E|+] — Librería TypeScript que convierte cualquier página web en datos estructurados definiendo un esquema Zod que el — tags: scraping,typescript — alt: maxun
 - `maxun` [P|loc|M|+] — Plataforma sin código para convertir sitios web en APIs y hojas de datos entrenando robots de extracción. — tags: scraping,automation,typescript — alt: scrapegraph-ai,llm-scraper
-- `miniflux` [P|loc|E|?] — Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más — tags: research,rss,go,docker — alt: freshrss
+- `miniflux` [P|loc|E|?] — Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e inte — tags: research,rss,go,docker — alt: freshrss
 - `rsshub` [P|loc|E|+] — Generador de feeds RSS para miles de webs y redes sin RSS propio; instancia pública o autoalojada con Docker. — tags: research,rss,typescript,docker
 - `scrapegraph-ai` [L|hyb|M|+] — Framework de scraping en Python basado en grafos potenciado por LLM, donde describes en lenguaje natural qué e — tags: scraping,python — alt: maxun
 - `scrapling` [L|loc|M|+] — Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de estructura del sitio y reubica — tags: automation,scraping,python
@@ -370,7 +370,7 @@ Detalle: `REPO_MENU_cats/05-conectar-herramientas-con-mcp.md`
 - `mcp-use` [L|hyb|M|+] — Framework fullstack para construir MCP Apps y MCP Servers en TypeScript o Python, con utilidades para pasar de — tags: automation,mcp,typescript — alt: mcp-typescript-sdk
 - `neo4j-mcp` [R|loc|M|+] — Servidor MCP oficial de Neo4j para que un asistente lea el esquema de un grafo y ejecute consultas Cypher de l — tags: mcp,graph,neo4j,cypher,go — alt: mcp-neo4j
 - `playwright-mcp` [R|loc|E|+] — Servidor MCP oficial de Microsoft que permite a los agentes navegar y operar páginas con Playwright. — tags: mcp,browser,typescript — prov: mcp — alt: chrome-devtools-mcp,browser-use,browser-harness
-- `public-apis` [D|cld|E|?] — Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyect — tags: mcp,python
+- `public-apis` [D|cld|E|?] — Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos. — tags: mcp,python
 - `serena` [R|loc|E|+] — Toolkit MCP que da a tu agente búsqueda y edición semántica de código, como un IDE. — tags: mcp,coding-agent,code,python — prov: mcp — alt: codegraph,codebase-memory-mcp,graphify
 - `servers` [D|hyb|M|?] — Colección oficial de implementaciones de referencia de servidores MCP mantenida por el steering group, con enl — tags: mcp,typescript
 - `unity-mcp` [R|loc|M|?] — Servidor MCP que permite a un asistente operar escenas, scripts y recursos dentro de un proyecto del editor Un — tags: servidores,mcp,c
@@ -381,7 +381,7 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `agentic-rag-for-dummies` [L|hyb|M|+] — Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta local basada en Ollama. — tags: rag,template,jupyter-notebook — prov: local
 - `agentmemory` [L|hyb|E|+] — Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex…), construida — tags: agents,memory,typescript — alt: engram,supermemory,claude-mem
 - `chonkie` [L|hyb|M|?] — Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas
-- `chroma` [R|loc|E|+] — Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings en local. — tags: vector-db,rag,rust — alt: qdrant,pgvector,milvus,faiss,lancedb
+- `chroma` [R|loc|E|+] — Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. — tags: vector-db,rag,rust — alt: qdrant,pgvector,milvus,faiss,lancedb
 - `claude-mem` [S|loc|E|+] — Plugin que da memoria persistente entre sesiones a Claude Code y otros agentes, comprimida con IA. — tags: memory,coding-agent,mcp,typescript — prov: anthropic,mcp — alt: engram,agentmemory
 - `cognee` [L|hyb|E|+] — Plataforma de memoria para agentes que combina grafos de conocimiento y vectores, usable con modelos pequeños. — tags: memory,rag,python — prov: openai,local — alt: graphiti,mem0,graphrag,letta
 - `dsh-noema` [L|loc|M|?] — Plugin de memoria persistente para DeepSeek Harness con herramientas de consulta y opciones de configuración. — tags: memoria,plugin,typescript
@@ -404,9 +404,9 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `pgvector` [L|loc|E|+] — Extensión de PostgreSQL para búsqueda de similitud vectorial junto a tus datos relacionales. — tags: vector-db,postgres,rag — alt: qdrant,chroma,milvus
 - `qdrant` [R|loc|E|+] — Base de datos vectorial de alto rendimiento escrita en Rust, con filtros y búsqueda híbrida. — tags: vector-db,rag,rust,docker — alt: milvus,chroma,pgvector,faiss,weaviate
 - `ragflow` [P|loc|H|+] — Motor de RAG con comprensión profunda de documentos, citas y agentes, auto-hospedable. — tags: rag,docs,agents,docker — prov: openai,local — alt: dify,lightrag
-- `supermemory` [P|hyb|E|+] — Motor de memoria y contexto muy rápido, con API para apps de IA y app propia, ejecutable en local. — tags: memory,rag,typescript — alt: mem0,agentmemory
+- `supermemory` [P|hyb|E|+] — Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local. — tags: memory,rag,typescript — alt: mem0,agentmemory
 - `turbovec` [L|loc|E|+] — Librería de búsqueda vectorial rápida basada en la cuantización TurboQuant, pensada como capa de recuperación — tags: automation,vector-db,rust
-- `txtai` [L|hyb|E|+] — Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base d — tags: rag,python,library,mcp
+- `txtai` [L|hyb|E|+] — Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings — tags: rag,python,library,mcp
 - `weaviate` [P|hyb|M|+] — Base de datos vectorial nativa de la nube que guarda objetos y vectores, con búsqueda híbrida, filtros, RAG y — tags: vector-db,rag,go,docker — alt: qdrant,milvus
 
 ### 7. Entender código y comprobar su calidad (31)
@@ -437,7 +437,7 @@ Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 - `repomix` [A|loc|E|+] — Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. — tags: code,coding-agent,typescript
 - `requests-cache` [L|loc|M|?] — Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un
 - `ripgrep` [A|loc|E|+] — Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta .gitignore y omite archivos ocult — tags: cli,rust,code,search
-- `ruff` [A|loc|E|+] — Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, co — tags: code,python,rust,cli
+- `ruff` [A|loc|E|+] — Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas se — tags: code,python,rust,cli
 - `sonarqube` [P|loc|M|?] — Plataforma de inspección continua de calidad y seguridad del código: análisis estático de bugs, vulnerabilidad — tags: code,java,security,docker — alt: semgrep
 - `swe-bench` [L|loc|H|+] — Benchmark para evaluar si los modelos resuelven issues reales de GitHub. — tags: evaluation,coding-agent,python
 - `tree-sitter` [L|loc|M|?] — Sistema de parsing incremental para herramientas de programación, base de editores y agentes de código. — tags: code,rust
@@ -448,7 +448,7 @@ Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 Detalle: `REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md`
 
 - `airllm` [R|loc|H|+] — Biblioteca para ejecutar modelos de lenguaje en hardware limitado mediante carga y procesamiento de sus compon — tags: motores,engine,jupyter-notebook — prov: local
-- `anything-llm` [A|loc|E|?] — App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. — tags: rag,agents,local,javascript — prov: openai,anthropic,local — alt: open-webui,khoj,private-gpt,onyx
+- `anything-llm` [A|loc|E|?] — App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. — tags: rag,agents,local,javascript — prov: openai,anthropic,local — alt: open-webui,khoj,private-gpt,onyx
 - `chatbox` [A|hyb|E|+] — Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos locales desde una interfaz comú — tags: chats,assistant,chatbot,chatgpt,claude,claude-code,copilot,deepseek — alt: jan,nextchat,lobehub
 - `cherry-studio` [A|hyb|E|?] — App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de productividad. — tags: chatbot,agents,typescript — prov: openai,anthropic,google,local — alt: jan,lobehub
 - `claude-second-brain` [L|loc|M|?] — Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda lo
@@ -459,7 +459,7 @@ Detalle: `REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md`
 - `jan` [A|loc|E|+] — Aplicación de escritorio para conversar con modelos locales y configurar proveedores remotos desde una misma i — tags: chatbot,local,rust — prov: local,openai — alt: cherry-studio,textgen,chatbox
 - `khoj` [A|hyb|M|+] — Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. — tags: research,rag,agents,python — prov: openai,anthropic,local — alt: anything-llm,surfsense
 - `koboldcpp` [R|loc|E|+] — Ejecutable único basado en llama.cpp para correr modelos GGUF en local con interfaz web KoboldAI Lite y APIs c — tags: inference,cpp,local,app — alt: llamafile
-- `librechat` [A|hyb|M|?] — Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada. — tags: chatbot,agents,typescript,docker — prov: openai,anthropic,google,local — alt: open-webui,lobehub
+- `librechat` [A|hyb|M|?] — Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. — tags: chatbot,agents,typescript,docker — prov: openai,anthropic,google,local — alt: open-webui,lobehub
 - `llama-cpp` [R|loc|M|+] — Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi cualquier equipo. — tags: inference,local,cpp — prov: local — alt: ollama,llamafile,localai
 - `llamafile` [R|loc|E|+] — Distribuye y ejecuta un LLM como un solo archivo ejecutable en cualquier sistema operativo. — tags: inference,local,cpp — prov: local — alt: ollama,llama-cpp,koboldcpp
 - `llmfit` [A|hyb|E|+] — Inspector de hardware que estima qué modelos de lenguaje y cuantizaciones caben en tu CPU, RAM y GPU. — tags: inference,local,rust
@@ -472,7 +472,7 @@ Detalle: `REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md`
 - `notebooklm-mcp-cli` [R|cld|E|+] — CLI interactivo y servidor MCP para NotebookLM de Google, pensado para operar notebooks en la nube desde termi — tags: mcp,notebooks,python
 - `notebooklm-py` [L|cld|E|+] — API Python no oficial para interactuar programáticamente con NotebookLM de Google, controlando notebooks, fuen — tags: notebooks,research,python
 - `odysseus` [P|loc|H|+] — Workspace auto-hospedado que unifica chats, research, documentos, correo, calendario y tareas operados por age — tags: agents,local,python,docker
-- `ollama` [R|loc|E|+] — La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. — tags: inference,local,go — prov: local — alt: llama-cpp,localai,llamafile
+- `ollama` [R|loc|E|+] — Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. — tags: inference,local,go — prov: local — alt: llama-cpp,localai,llamafile
 - `open-notebook` [A|loc|M|+] — Clon open-source y privado de Google NotebookLM para procesar notas y fuentes locales (PDFs, webs, texto) y ge — tags: notebooks,research,typescript,docker — alt: deeptutor,surfsense
 - `open-webui` [A|loc|E|+] — Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. — tags: chatbot,local,rag,docker — prov: openai,local — alt: librechat,lobehub,anything-llm,textgen
 - `private-gpt` [P|loc|M|+] — Capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP. — tags: rag,local,python — prov: local,openai — alt: anything-llm
@@ -490,7 +490,7 @@ Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 - `astryx` [L|loc|M|?] — Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento des
 - `chakra-ui` [L|loc|E|+] — Sistema de componentes React accesibles para crear productos y sistemas de diseño con rapidez, compatible con — tags: ui,typescript,react,library — alt: mantine,mui
 - `copilotkit` [L|hyb|E|+] — Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. — tags: ui,agents,react,typescript — prov: openai,anthropic — alt: assistant-ui
-- `daisyui` [L|loc|E|+] — La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. — tags: ui,design,javascript — alt: ui
+- `daisyui` [L|loc|E|+] — Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. — tags: ui,design,javascript — alt: ui
 - `excalidraw` [A|loc|E|?] — Pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa. — tags: design,docs,typescript — alt: tldraw,mermaid
 - `flexoki` [D|loc|E|?] — Paleta de color para texto, código e interfaces que puede servir de referencia al definir un sistema visual. — tags: estilos,reference,css
 - `heroui` [L|loc|E|+] — Librería de componentes React accesibles y lista para producción (React Aria + Tailwind), orientada a SaaS, da — tags: ui,typescript — alt: mui
@@ -501,7 +501,7 @@ Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 - `mantine` [L|loc|E|?] — Biblioteca de componentes React completa con más de 100 componentes, hooks, formularios, gráficos, fechas y no — tags: ui,typescript,react,library — alt: chakra-ui,mui
 - `mui` [L|loc|E|?] — Librería de componentes React completa que implementa Material Design de Google. — tags: ui,react,javascript — alt: ant-design,ui,heroui,chakra-ui,mantine
 - `normalize.css` [L|loc|E|+] — Hoja de estilos que normaliza los defaults entre navegadores para partir de una base de rendering uniforme. — tags: ui,design
-- `onlook` [A|loc|E|+] — Editor visual con IA para construir, estilar y editar apps React y Tailwind como en Figma. — tags: design,ui,coding-agent,typescript — prov: anthropic — alt: open-design
+- `onlook` [A|loc|E|?] — Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Clau — tags: design,ui,coding-agent,typescript — prov: anthropic — alt: open-design
 - `open-design` [A|hyb|M|+] — Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural. — tags: agents,design,typescript — alt: onlook
 - `openui` [L|hyb|E|+] — Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces, no solo texto. — tags: ui,agents,typescript
 - `penpot` [A|loc|H|?] — Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que qui — tags: design,docker
@@ -629,12 +629,11 @@ Detalle: `REPO_MENU_cats/13-pdf-ocr-y-procesamiento-de-documentos.md`
 - `unstructured` [L|hyb|M|+] — ETL open source que transforma documentos complejos en datos estructurados para LLM. — tags: docs,data,python — alt: docling,xberg,tika
 - `xberg` [L|hyb|E|+] — Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de 100 formatos, con OCR, transcri — tags: docs,rust,pdf,mcp — alt: tika,unstructured
 
-### 14. Investigar finanzas y mercados (25)
+### 14. Investigar finanzas y mercados (24)
 Detalle: `REPO_MENU_cats/14-investigar-finanzas-y-mercados.md`
 
 - `autohedge` [R|cld|H|+] — Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de trading automatizado. — tags: finanzas,ai,blackrock,finance,goldmansachs,hedgefund,jpmorgan,ml
 - `backtesting-py` [L|loc|E|+] — Framework ligero de Python para hacer backtesting de estrategias de trading sobre datos OHLC, con optimización — tags: finanzas,python,library — alt: vectorbt
-- `binance-trader` [A|cld|M|?] — Bot experimental de Python para estudiar estrategias y automatización con la API de Binance. — tags: finanzas,arbitrage,binance,bitcoin,btc,cryptocurrency,trade,python
 - `ccxt` [L|loc|M|+] — Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar integraciones de trading. — tags: bots,library,python
 - `daily-stock-analysis` [A|cld|M|+] — Sistema que analiza acciones de varios mercados con LLM y envía un tablero de decisiones diario. — tags: analytics,agents,python — prov: openai,google
 - `dexter` [A|cld|M|+] — Agente de investigación financiera que planifica consultas, obtiene datos de mercado y revisa sus análisis. — tags: finanzas,typescript
@@ -713,7 +712,7 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `vaultwarden` [P|loc|H|+] — Servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructur — tags: privacidad,server,rust — alt: keepassxc
 - `zigbee2mqtt` [P|loc|M|?] — Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin pasarelas propietarias, integrable — tags: automation,typescript,iot,self-hosted
 
-### 16. Analizar software y comprobar su seguridad (146)
+### 16. Analizar software y comprobar su seguridad (144)
 Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 
 - `aflplusplus` [A|loc|-|+] — Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado. — tags: security
@@ -726,7 +725,6 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `asvs` [D|loc|E|?] — Estándar OWASP de verificación de seguridad de aplicaciones: requisitos verificables en tres niveles para dise — tags: security,standard,requirements,appsec
 - `atomic-red-team` [D|loc|M|?] — Biblioteca de pruebas ATT&CK pequeñas y documentadas para validar detecciones y controles en un laboratorio pr — tags: security,attack,purple
 - `autopsy` [A|loc|M|?] — GUI forense sobre The Sleuth Kit: casos, timelines e ingest modules para investigar discos en laboratorio. — tags: security
-- `awesome-ai-reverse-engineering` [D|loc|E|?] — Directorio de herramientas de ingeniería inversa y análisis de software que pueden trabajar con agentes de IA. — tags: referencias,reference
 - `awesome-reverse-engineering` [D|loc|E|?] — Directorio de herramientas y recursos para aprender análisis de binarios, aplicaciones, firmware y protocolos. — tags: referencias,reference,python
 - `bandit` [A|loc|E|?] — Revisa código Python en busca de fallos de seguridad habituales, como comandos con shell=True o yaml.load inse — tags: python,análisis estático,seguridad,cli
 - `bettercap` [A|loc|M|?] — Framework MITM/red/Wi-Fi: sniffing, proxying y ataques de red en ejercicios con autorización escrita. — tags: security
@@ -754,7 +752,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `dependency-check` [A|loc|E|+] — Análisis de composición de software (SCA) de OWASP: detecta dependencias con CVE publicados en Java, .NET, Jav — tags: security,sca,dependencies,cve,java
 - `dependency-track` [P|loc|M|+] — Plataforma OWASP que ingiere SBOM CycloneDX y vigila de forma continua vulnerabilidades, licencias y riesgo de — tags: security,sbom,sca,supply-chain,cyclonedx,java
 - `detection-rules` [D|loc|M|+] — Reglas de detección de Elastic Security (ELv2): punto de partida para SIEM Elastic; licencia no OSI. — tags: security
-- `dirsearch` [A|loc|E|+] — Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio. — tags: security — alt: gobuster,feroxbuster
+- `dirsearch` [A|loc|E|+] — Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio. — tags: security — alt: gobuster,feroxbuster
 - `dnspy` [A|loc|E|+] — Depurador y editor de ensamblados .NET para inspeccionar y analizar aplicaciones de esa plataforma. — tags: depuracion,app,c
 - `dnsx` [A|loc|E|+] — Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más, lista para encadenar con Subfinder — tags: security
 - `empire` [A|loc|-|+] — Framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados. — tags: security — alt: mythic,sliver
@@ -771,7 +769,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `gosec` [A|hyb|E|?] — Revisa código Go en busca de problemas de seguridad, como criptografía débil, comandos armados con datos exter — tags: go,análisis estático,seguridad,sarif
 - `grype` [A|loc|E|+] — Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja paquetes con CVE y prioriza remediac — tags: security,containers,sbom — alt: trivy
 - `hacktricks` [D|loc|E|+] — Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con técnicas actualizadas por la comunid — tags: security
-- `hashcat` [A|loc|M|?] — Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos — tags: pruebas,c,security,cli — alt: john
+- `hashcat` [A|loc|M|?] — Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 — tags: pruebas,c,security,cli — alt: john
 - `hayabusa` [A|loc|E|?] — Triaje forense de event logs Windows con reglas Sigma: rápido, firmado y orientado a DFIR. — tags: security
 - `httpx` [A|loc|E|+] — Sondea URLs y hosts HTTP/HTTPS a gran velocidad: códigos, títulos, tecnologías y cadenas de redirección para f — tags: security,http,recon,go
 - `ilspy` [A|loc|E|?] — Descompilador de .NET para explorar ensamblados y estudiar el código y metadatos de aplicaciones compatibles. — tags: reversing,app,c
@@ -827,7 +825,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `responder` [A|loc|M|+] — Envenena LLMNR/NBT-NS/mDNS y captura hashes en redes internas de laboratorio. — tags: security
 - `rizin` [A|loc|M|+] — Herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones — tags: reversing,app,c — alt: radare2
 - `rubeus` [A|loc|M|?] — Toolkit C# de abuso Kerberos (TGT/TGS, kerberoast, AS-REP) para laboratorios AD autorizados. — tags: security
-- `rustscan` [A|loc|E|+] — Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios. — tags: security
+- `rustscan` [A|loc|E|+] — Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicio — tags: security
 - `scubagear` [A|loc|M|+] — Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra baselines de seguridad. — tags: security
 - `seclists` [D|loc|E|+] — Colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de referencia para pruebas autorizad — tags: security,wordlists — alt: payloadsallthethings
 - `securecodebox` [A|loc|-|+] — Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en Kubernetes para automatizar análisis con — tags: security,kubernetes,scanner,devsecops,go
@@ -847,7 +845,6 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `suricata` [A|loc|-|?] — IDS/IPS y motor de inspección de tráfico de red de referencia (OISF): firmas, protocolos y captura a alta velo — tags: security,ids,network
 - `syft` [A|loc|E|+] — Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes para alimentar Grype u otros scan — tags: security — alt: cdxgen
 - `syzkaller` [A|loc|-|+] — Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran escala; infraestructura pesada. — tags: security
-- `thc-hydra` [A|loc|E|+] — Fuerza bruta multi-protocolo (SSH, HTTP, FTP…) solo contra objetivos con autorización explícita. — tags: security
 - `threat-dragon` [A|loc|E|+] — Herramienta OWASP de modelado de amenazas: diagramas de flujo de datos con amenazas STRIDE, LINDDUN o CIA, en — tags: security,threat-modeling,stride,javascript — alt: pytm
 - `trivy` [A|loc|E|+] — Escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC, secretos y licencias en imágenes, r — tags: security,go,cli,devops — alt: grype
 - `velociraptor` [A|loc|-|+] — EDR/IR open source para recolección forense a escala: consultas VQL sobre endpoints Windows, Linux y macOS. — tags: security,ir,edr
@@ -860,7 +857,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `wstg` [D|loc|E|?] — Guía OWASP de referencia para probar la seguridad de aplicaciones web: metodología y casos de prueba con ident — tags: security,testing,guide,web
 - `x64dbg` [A|loc|E|?] — Depurador de Windows para inspeccionar programas en ejecución y estudiar instrucciones, memoria y llamadas. — tags: depuracion,app,c
 - `yara` [A|loc|M|+] — Motor de reglas para identificar malware y artefactos por patrones de bytes, strings y condiciones lógicas. — tags: security,malware,yara
-- `zaproxy` [A|loc|M|?] — Escáner de seguridad de aplicaciones web más usado (antes OWASP ZAP, ahora ZAP by Checkmarx): proxy intercepto — tags: pruebas,java,security,app — alt: caido
+- `zaproxy` [A|loc|M|?] — Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, arañ — tags: pruebas,java,security,app — alt: caido
 - `zeek` [A|loc|-|+] — Analizador de tráfico de red (ex Bro): telemetría rica de protocolos para caza de amenazas y forense de red. — tags: security,network,nsm
 
 ### 17. WhatsApp, mensajería y chatbots (18)
@@ -893,7 +890,7 @@ Detalle: `REPO_MENU_cats/18-crm-ventas-y-marketing.md`
 - `cloud-mail` [P|loc|H|?] — Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y funciones de mensajería de un — tags: marketing,server,javascript
 - `compai-crm` [P|cld|H|+] — CRM de Comp AI diseñado alrededor de agentes que investigan contactos, organizan tareas y registran evidencia. — tags: crm,typescript
 - `easyappointments` [P|loc|M|+] — Aplicación web autoalojada de reserva de citas: clientes reservan online según la disponibilidad de proveedore — tags: booking,php,self-hosted,server — alt: cal.diy
-- `erpnext` [P|loc|H|+] — ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. — tags: crm,python — alt: odoo
+- `erpnext` [P|loc|H|+] — ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. — tags: crm,python — alt: odoo
 - `espocrm` [P|loc|M|?] — CRM web ligero y autoalojable para gestionar contactos, cuentas, oportunidades y actividades, con API REST y p — tags: crm,php,self-hosted,server — alt: twenty-main,suitecrm,odoo
 - `formbricks` [A|loc|M|+] — Encuestas y experience management open source (alternativa a Qualtrics): formularios, in-app surveys y analiti — tags: forms,surveys,self-hosted
 - `freescout` [P|loc|E|+] — Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help Scout y Zendesk, en PHP y desp — tags: helpdesk,php,self-hosted,server — alt: zammad
@@ -952,9 +949,9 @@ Detalle: `REPO_MENU_cats/20-programar-con-agentes-de-c-digo.md`
 - `cline` [R|hyb|E|+] — Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo. — tags: coding-agent,agents,typescript — prov: openai,anthropic,google,local — alt: aider,kilocode
 - `codex` [R|cld|E|+] — Agente de código ligero de OpenAI para la terminal, escrito en Rust y open source. — tags: coding-agent,agents,rust — prov: openai,mcp — alt: claude-code,gemini-cli,opencode,antigravity-cli
 - `deepseek-harness` [A|hyb|M|+] — Harness de agentes de DeepSeek en vista previa, con arquitectura de plugins, Web UI local y proveedores de mod — tags: agents,coding,plugins,typescript — prov: deepseek,anthropic,openai,local
-- `gemini-cli` [R|cld|E|+] — CLI de Google orientado actualmente a Code Assist empresarial; el README remite el acceso individual a Antigra — tags: coding-agent,agents,typescript — prov: google,mcp — alt: claude-code,codex,opencode,antigravity-cli,qwen-code
+- `gemini-cli` [R|cld|E|+] — CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el README remite el acceso individual a — tags: coding-agent,agents,typescript — prov: google,mcp — alt: claude-code,codex,opencode,antigravity-cli,qwen-code
 - `goose` [R|hyb|E|+] — Agente de IA open source, extensible por MCP, que instala, ejecuta, edita y prueba con cualquier LLM. — tags: coding-agent,agents,mcp,rust — prov: openai,anthropic,google,local — alt: claude-code,open-interpreter
-- `kilocode` [A|hyb|E|+] — Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y mar — tags: coding,agent,typescript,vscode — alt: cline
+- `kilocode` [A|hyb|E|+] — Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de tr — tags: coding,agent,typescript,vscode — alt: cline
 - `mimo-code` [A|hyb|M|?] — Asistente de código de Xiaomi MiMo para la terminal con herramientas de archivos, comandos, Git y memoria pers — tags: coding,ai,ai-agents,cli,mimo,mimo-code,typescript — alt: opencode
 - `mini-swe-agent` [A|hyb|E|+] — Agente de ingeniería de software mínimo (unas 100 líneas) del equipo de SWE-bench y SWE-agent: solo usa bash y — tags: coding,agent,python,research — alt: openhands
 - `open-interpreter` [R|loc|E|+] — Agente de código para modelos abiertos como Kimi y GLM, pensado para correr con modelos locales o baratos. — tags: coding-agent,local,rust — prov: openai,local — alt: goose
@@ -999,11 +996,11 @@ Detalle: `REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agent
 - `caddy` [P|loc|E|+] — Servidor web y proxy inverso extensible con HTTPS automático por defecto, configurable con Caddyfile o JSON y — tags: web,go,self-hosted,server — alt: traefik
 - `casaos` [P|loc|H|+] — Entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos doméstic — tags: infraestructura,server,go — alt: coolify
 - `claude-task-master` [A|hyb|M|+] — Sistema de gestión de tareas con IA que prepara y organiza trabajo de desarrollo mediante CLI y servidor MCP. — tags: infra,agent,javascript — alt: spec-kit
-- `composio` [P|cld|E|+] — Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps real — tags: agents,mcp,automation,typescript — prov: openai,anthropic,mcp
+- `composio` [P|cld|E|+] — Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales. — tags: agents,mcp,automation,typescript — prov: openai,anthropic,mcp
 - `computer-use-preview` [R|cld|M|+] — Implementación de referencia de Google para que Gemini vea la pantalla y opere interfaces web. — tags: browser,agents,python — prov: google — alt: browser-use,skyvern
 - `coolify` [P|loc|H|+] — Plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores pro — tags: infraestructura,server,php — alt: casaos,dokploy
 - `dokploy` [P|loc|M|+] — Plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku, para desplegar aplicaciones y ba — tags: self-hosted,paas,typescript,docker — alt: coolify
-- `e2b` [P|cld|E|+] — Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas. — tags: agents,security,python — alt: sandbox
+- `e2b` [P|cld|E|+] — Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. — tags: agents,security,python — alt: sandbox
 - `free-for-dev` [D|cld|E|?] — Directorio de servicios de infraestructura y desarrollo que ofrecen planes o niveles gratuitos. — tags: recursos,awesome-list,free-for-developers,html
 - `freedomain` [D|cld|E|?] — Recursos de registro de dominios y aprendizaje práctico de DNS publicados por DigitalPlat. — tags: recursos,digitalplat,dns,dns-tutorial,documentation,domain,domain-platform,domain-registration
 - `frp` [A|loc|M|?] — Proxy inverso rápido para exponer servidores locales detrás de NAT o cortafuegos a internet, con TCP, UDP, HTT — tags: network,go,self-hosted,cli
@@ -1016,14 +1013,14 @@ Detalle: `REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agent
 - `nodeterm` [A|loc|M|+] — Gestor visual de terminales y sesiones de agentes sobre un lienzo de nodos con organización por proyecto. — tags: infra,adhd,agent-orchestration,ai-agents,canvas,claude-code,codex,coding-agents
 - `pangolin` [P|hyb|H|?] — Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y reglas de acceso administradas
 - `portainer` [P|loc|E|?] — Interfaz web ligera para gestionar contenedores en Docker, Swarm, Podman, Kubernetes y ACI (Community Edition) — tags: containers,go,self-hosted,docker
-- `sandbox` [P|hyb|M|+] — Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un m — tags: agents,automation,python,docker — alt: nemoclaw,e2b
+- `sandbox` [P|hyb|M|+] — Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espaci — tags: agents,automation,python,docker — alt: nemoclaw,e2b
 - `screen-relay` [A|loc|H|?] — Muestra en el navegador un escritorio de prueba para ver una aplicación gráfica sin usar tu escritorio persona
 - `shepherd` [L|loc|M|+] — Capa de ejecución que registra acciones y estado de un agente para permitir reproducir, bifurcar y revisar sus — tags: infra,framework,python
 - `supabase` [P|loc|H|?] — Plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras funciones de backend para aplic — tags: infraestructura,server,typescript — alt: appwrite
 - `tailcat` [A|hyb|M|?] — Conecta dos equipos propios para el intercambio temporal de datos mediante un enlace cifrado entre los extremo
 - `traefik` [P|loc|M|+] — Proxy inverso y balanceador de carga dinámico para contenedores y microservicios que se configura automáticame — tags: network,go,self-hosted,server — alt: caddy
-- `uptime-kuma` [P|loc|E|+] — Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 c — tags: monitoring,self-hosted,javascript,docker
-- `wg-easy` [P|loc|E|+] — La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadíst — tags: network,self-hosted,docker,vpn
+- `uptime-kuma` [P|loc|E|+] — Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de n — tags: monitoring,self-hosted,javascript,docker
+- `wg-easy` [P|loc|E|+] — Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA. — tags: network,self-hosted,docker,vpn
 
 ### 23. Operar, evaluar y medir modelos de IA (30)
 Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
@@ -1059,11 +1056,11 @@ Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
 - `vllm` [R|loc|H|+] — Motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de memoria en GPU. — tags: inference,python — prov: local — alt: sglang
 - `xinference` [P|loc|M|+] — Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings, reranking, imagen, audio y víde — tags: serving,python,llm,self-hosted
 
-### 24. Modelos abiertos y entrenamiento (25)
+### 24. Modelos abiertos y entrenamiento (24)
 Detalle: `REPO_MENU_cats/24-modelos-abiertos-y-entrenamiento.md`
 
 - `accelerate` [L|loc|E|+] — Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU, varias, TPU o con DeepSpeed y — tags: training,python,pytorch
-- `axolotl` [L|loc|H|+] — Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimod — tags: training,python,llm,gpu — alt: torchtune,llama-factory,unsloth
+- `axolotl` [L|loc|H|+] — Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimod — tags: training,python,llm,gpu — alt: llama-factory,unsloth
 - `bionemo-recipes` [D|loc|H|?] — Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. — tags: entrenamiento,drug-discovery,gpu,machine-learning,pytorch,python
 - `cosmos` [R|hyb|H|?] — Plataforma de "world foundation models" de NVIDIA para IA física y embodiment, capaz de generar mundos y datos — tags: inference
 - `deepseek-v3` [R|hyb|H|+] — Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código y razonamiento; se usa por su — tags: llm,inference,python
@@ -1073,7 +1070,7 @@ Detalle: `REPO_MENU_cats/24-modelos-abiertos-y-entrenamiento.md`
 - `keras` [L|loc|E|+] — API de deep learning multibackend: el mismo código de modelo se ejecuta sobre JAX, TensorFlow o PyTorch (y Ope — tags: ml,python,library,deep-learning
 - `kimi-k2-7-code` [R|hyb|H|?] — Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos oficiales se publican en Huggi — tags: kimi,moonshot,modelo,programacion,pesos-abiertos,huggingface — prov: local
 - `laya` [R|loc|H|+] — Motor de decisiones que clasifica texto o selecciona opciones mediante modelos y resultados estructurados. — tags: modelos,model,python — prov: local
-- `llama-factory` [A|loc|M|+] — Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código. — tags: training,python — prov: local — alt: unsloth,axolotl,torchtune
+- `llama-factory` [A|loc|M|+] — Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código. — tags: training,python — prov: local — alt: unsloth,axolotl
 - `nemotron` [D|loc|H|+] — Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron: recetas, datasets y ejemplos. — tags: training,inference — prov: local
 - `openrlhf` [L|loc|H|+] — Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entr — tags: training,python,rl,gpu — alt: verl
 - `peft` [L|loc|M|+] — Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. — tags: training,python
@@ -1082,10 +1079,9 @@ Detalle: `REPO_MENU_cats/24-modelos-abiertos-y-entrenamiento.md`
 - `scikit-learn` [L|loc|E|+] — La biblioteca de machine learning clásico en Python: clasificación, regresión, clustering, reducción de dimens — tags: ml,python,library,data
 - `tensorflow` [L|loc|H|+] — Framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entor — tags: entrenamiento,deep-learning,deep-neural-networks,distributed,machine-learning,ml,neural-network,python — alt: pytorch,jax
 - `timesfm` [L|loc|M|+] — Modelos preentrenados de Google para pronóstico de series temporales; las licencias de los pesos cambian por v — tags: data,analytics,python
-- `torchtune` [L|loc|H|+] — Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y — tags: training,python,pytorch,llm — alt: axolotl,llama-factory,unsloth
-- `transformers` [L|loc|E|+] — Librería de Hugging Face para usar y entrenar modelos de texto, visión y audio de última generación. — tags: training,inference,python
+- `transformers` [L|loc|E|+] — Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales. — tags: training,inference,python
 - `trl` [L|loc|M|+] — Librería de Hugging Face para entrenar LLM con aprendizaje por refuerzo: SFT, DPO, GRPO y más. — tags: training,python
-- `unsloth` [A|loc|M|+] — App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcional — tags: training,local,python — prov: local — alt: llama-factory,axolotl,torchtune
+- `unsloth` [A|loc|M|+] — App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcional — tags: training,local,python — prov: local — alt: llama-factory,axolotl
 - `verl` [L|loc|H|+] — Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM (HybridFlow): PPO, GRPO y otros alg — tags: training,python,rl,gpu — alt: openrlhf
 
 ### 25. Procesar datos y trabajar con notebooks (21)
@@ -1237,8 +1233,8 @@ Detalle: `REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md`
 - `kokoro` [L|loc|E|+] — Modelo y biblioteca de texto a voz para generar narración localmente con distintas voces e idiomas compatibles — tags: tts,audio,local — prov: local — alt: luxtts,edge-tts
 - `livekit-agents` [R|hyb|M|+] — Framework para agentes de voz y video en tiempo real sobre la infraestructura WebRTC de LiveKit. — tags: audio,agents,video,python — prov: openai,anthropic,google — alt: pipecat,dograh,ten-framework
 - `luxtts` [L|loc|E|+] — Modelo de texto a voz con herramientas para sintetizar y adaptar voces en una instalación local. — tags: tts,audio,python — prov: local — alt: kokoro
-- `nemo` [L|loc|H|+] — Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenami — tags: stt,tts,audio,python — alt: whisperx
-- `omnivoice-studio` [A|loc|M|+] — App local de voz con modelos descargables,edición AGPL y una oferta comercial separada. — tags: tts,audio,python — alt: videolingo
+- `nemo` [L|loc|H|+] — Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenam — tags: stt,tts,audio,python — alt: whisperx
+- `omnivoice-studio` [A|loc|M|+] — App local de voz con modelos descargables, edición AGPL y una oferta comercial separada. — tags: tts,audio,python — alt: videolingo
 - `pipecat` [R|hyb|M|+] — Framework open source para agentes de voz y apps multimodales en tiempo real. — tags: audio,agents,stt,tts,python — prov: openai,anthropic,google — alt: livekit-agents,dograh,ten-framework
 - `pyannote-audio` [L|hyb|M|+] — Kit de PyTorch para diarización de hablantes (quién habla y cuándo) con modelos preentrenados y un servicio pr — tags: audio,diarization,pytorch,python — prov: local
 - `rnnoise` [R|loc|M|?] — Biblioteca de reducción de ruido de audio que utiliza una red neuronal para mejorar señales de voz localmente. — tags: edicion,model,c — prov: local
@@ -1248,7 +1244,7 @@ Detalle: `REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md`
 - `ten-framework` [L|hyb|-|+] — Framework para agentes de voz conversacionales en tiempo real, con grafo de extensiones (ASR, LLM, TTS, VAD, t — tags: voice,agents,realtime,framework — alt: pipecat,livekit-agents,dograh
 - `ultimate-vocal-remover` [A|loc|E|?] — Aplicación de escritorio para separar voz e instrumentos de canciones con modelos de IA (MDX-Net, VR, Demucs), — tags: audio,music,separation,app
 - `vibevoice` [L|loc|H|+] — Familia de modelos de voz de Microsoft con herramientas para generación y procesamiento de audio. — tags: tts,audio,python — prov: local
-- `voxcpm` [R|loc|H|+] — VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz. — tags: tts,audio,python
+- `voxcpm` [R|loc|H|+] — VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz. — tags: tts,audio,python
 - `whisper` [R|loc|M|+] — Modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución en tu equipo. — tags: stt,audio,python — alt: whisper-cpp
 - `whisper-cpp` [R|loc|E|+] — Port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y móviles. — tags: stt,audio,local,cpp — prov: local — alt: faster-whisper,whisper
 - `whisperx` [R|loc|M|+] — Pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes. — tags: stt,audio,python — alt: nemo
@@ -1263,7 +1259,7 @@ Detalle: `REPO_MENU_cats/30-video-con-c-digo-y-agentes-creativos.md`
 - `huashu-motion` [S|loc|M|+] — Skill para crear videos de presentación de productos con un agente de código, composición, música y revisión v — tags: programatico,skill,javascript
 - `hyperframes` [R|loc|E|+] — Framework de HeyGen que convierte HTML, CSS y animaciones en videos MP4 deterministas, pensado para que lo use — tags: video,agents,skills,typescript — prov: mcp — alt: remotion,moviepy
 - `hyperframes-launches` [D|loc|M|?] — Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escena
-- `lemo-opuscar` [S|loc|M|+] — Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y me — tags: programatico,skill,javascript
+- `lemo-opuscar` [S|loc|M|+] — Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y — tags: programatico,skill,javascript
 - `manim` [L|loc|M|+] — Motor de animación en Python para videos matemáticos explicativos, creado por 3Blue1Brown, con render en OpenG — tags: video,dataviz,learning,python — alt: manim-community
 - `manim-community` [L|loc|M|+] — Motor de animación de Python para producir videos explicativos de matemáticas mediante escenas programadas. — tags: programatico,animations,hacktoberfest,manim,math,python — alt: manim
 - `mediabunny` [L|loc|M|+] — Biblioteca TypeScript para leer, escribir y convertir archivos de audio y video directamente en aplicaciones w — tags: edicion,library,typescript
@@ -1271,7 +1267,7 @@ Detalle: `REPO_MENU_cats/30-video-con-c-digo-y-agentes-creativos.md`
 - `motionmaxxing` [S|loc|M|+] — Skill para mejorar composición, ritmo y movimiento de videos creados con agentes y herramientas de código. — tags: programatico,skill,javascript
 - `moviepy` [L|loc|E|+] — Librería Python para editar video por código: cortes, concatenaciones, títulos, composición por capas y efecto — tags: video,audio,automation,python — alt: remotion,hyperframes
 - `openfilm` [S|loc|M|+] — Herramientas y skill para que un agente cree proyectos de video y permita editar después sus elementos. — tags: programatico,skill,typescript
-- `openmontage` [S|loc|M|+] — Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcion — tags: video,coding-agent,skills — alt: remotion-superpowers,moneyprinterturbo
+- `openmontage` [S|loc|M|+] — Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opci — tags: video,coding-agent,skills — alt: remotion-superpowers,moneyprinterturbo
 - `papermorph` [S|loc|M|+] — Skill que convierte libros en experiencias web animadas y narradas, con distintas rutas de voz y recursos visu — tags: programatico,skill,javascript
 - `rea-video` [S|hyb|M|+] — Herramienta y skills para descomponer un video plano por plano y documentar cómo recrearlo en un archivo VIDEO — tags: programatico,agent-skills,ai-video,aigc-detection,claude-code,codex,ffmpeg,prompt-engineering
 - `remotion` [L|loc|M|+] — Framework de React para crear videos por código y renderizar composiciones con contenido y tiempos definidos. — tags: video,typescript — alt: moviepy,hyperframes,motion-canvas,revideo
@@ -1280,7 +1276,7 @@ Detalle: `REPO_MENU_cats/30-video-con-c-digo-y-agentes-creativos.md`
 - `skills-remotion` [S|loc|E|+] — Skills oficiales de Remotion para que tu agente de código cree videos con React. — tags: video,skills
 - `srt-whiteboard-animation` [S|loc|M|?] — Skill para crear animaciones de pizarra con trazos y contenido organizados a partir de archivos de subtítulos — tags: programatico,skill,python
 - `video-shotcraft` [S|loc|M|+] — Skill para crear videos de producto editables con Remotion, composición de planos, movimiento y trabajo de son — tags: programatico,skill,typescript
-- `video-use` [S|loc|E|+] — Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe. — tags: video,coding-agent,skills,python — alt: remotion-superpowers
+- `video-use` [S|loc|E|+] — Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe. — tags: video,coding-agent,skills,python — alt: remotion-superpowers
 - `videofy-minimal` [A|loc|E|+] — Aplicación local que transforma artículos de noticias en videos breves mediante guion, voz y un flujo de revis — tags: video,typescript — alt: moneyprinterturbo
 
 ### 31. Presentaciones, diagramas y explicación visual (12)

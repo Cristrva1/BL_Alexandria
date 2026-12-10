@@ -40,7 +40,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 | `claude-context` | servidores | Permite que asistentes busquen funciones y conceptos por significado en una… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 | `ghidramcp` | servidores | Servidor MCP que conecta asistentes con funciones de Ghidra para consultar y… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `annas-mcp` | servidores | Servidor MCP y CLI de Go para buscar y recuperar documentos desde Anna's… | 2 Intermedio | 27 | — (sin licencia detectada) | sin grupo |
-| `public-apis` | directorios | Directorio masivo y muy popular que lista por categorías miles de APIs públicas… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
+| `public-apis` | directorios | Directorio que lista por categorías miles de APIs públicas gratuitas para usar… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-servers` | directorios | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `mcp-for-beginners` | directorios | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-clients` | directorios | Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y… | 1 Básico | 42 | MIT (OSI permisiva) | sin grupo |
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### FastMCP (`fastmcp`)
 
 - **Repo:** https://github.com/PrefectHQ/fastmcp · Apache-2.0 · nivel 2 · 74/100 · recomendado en «SDKs de MCP en Python»
-- **Qué es:** Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0.
+- **Qué es:** Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Su versión 1.0 se incorporó al SDK oficial de Python en 2024.
 - **Cuándo elegirlo:** Casos: Exponer una función de inventario como herramienta; Probar autenticación de un servidor propio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; proyecto de prueba; hardware prerequisites; API de IA: no; Python y uv; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add fastmcp` — fuente: https://github.com/PrefectHQ/fastmcp/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP Inspector (`mcp-inspector`)
 
 - **Repo:** https://github.com/modelcontextprotocol/inspector · Apache-2.0 (en transición desde MIT) · nivel 1 · 68/100
-- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Es activa (~11k estrellas, 2.15.0).
+- **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Depurar un esquema MCP; Reproducir un fallo de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx @modelcontextprotocol/inspector                   # web UI (default)` — fuente: https://github.com/modelcontextprotocol/inspector/blob/main/README.md
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mcp-use (`mcp-use`)
 
 - **Repo:** https://github.com/mcp-use/mcp-use · MIT · nivel 2 · 64/100 · recomendado en «SDKs de MCP en TypeScript»
-- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Es activo (~11k estrellas, mcp-use@2.12.4).
+- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Construir una herramienta con interfaz embebida; Desplegar un servidor MCP para una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; plantilla elegida; Python solo para su ruta correspondiente; hardware prerequisites; API de IA: opcional; Node.js; plantilla elegida; Python solo para su ruta correspondiente.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx -y create-mcp-use-app@latest` — fuente: https://github.com/mcp-use/mcp-use/blob/main/README.md
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP Python SDK (`mcp-python-sdk`)
 
 - **Repo:** https://github.com/modelcontextprotocol/python-sdk · MIT · nivel 2 · 62/100 · alternativa en «SDKs de MCP en Python»
-- **Qué es:** SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Es muy usado (~25k estrellas, v2.3.0).
+- **Qué es:** SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Última versión: v2.3.0 (2 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Conectar una función Python a MCP; Servir un recurso de texto desde una aplicación.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.11+; uv; directorio de proyecto; hardware prerequisites; API de IA: no; Python 3.11+; uv; directorio de proyecto.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add "mcp[cli]"      # or: pip install "mcp[cli]"` — fuente: https://github.com/modelcontextprotocol/python-sdk/blob/main/README.md
@@ -100,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP TypeScript SDK (`mcp-typescript-sdk`)
 
 - **Repo:** https://github.com/modelcontextprotocol/typescript-sdk · Apache-2.0 (en transición desde MIT) · nivel 2 · 60/100 · alternativa en «SDKs de MCP en TypeScript»
-- **Qué es:** SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28.
+- **Qué es:** SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Construir un servidor MCP en TypeScript; Crear un cliente que enumere herramientas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js; TypeScript; gestor de paquetes; hardware prerequisites; API de IA: no; Node.js; TypeScript; gestor de paquetes.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install @modelcontextprotocol/server` — fuente: https://github.com/modelcontextprotocol/typescript-sdk/blob/main/README.md
@@ -112,7 +112,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### servers (`servers`)
 
 - **Repo:** https://github.com/modelcontextprotocol/servers · Apache-2.0 (en transición desde MIT) · nivel 1 · 79/100
-- **Qué es:** Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Es muy popular (~92k estrellas, v2.4.0).
+- **Qué es:** Repositorio oficial de servidores de referencia del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender cómo se implementa memoria MCP; Estudiar acceso a un repositorio Git de prueba.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Node o Python según el servidor elegido; hardware prerequisites; API de IA: no; Navegador; Node o Python según el servidor elegido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/modelcontextprotocol/servers/blob/main/README.md
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Context7 (`context7`)
 
 - **Repo:** https://github.com/upstash/context7 · MIT · nivel 1 · 75/100
-- **Qué es:** Context7, servicio de Upstash que da a los agentes documentación actualizada y ejemplos de código de librerías. Licencia MIT para el repo; el servicio es alojado y requiere clave. Es muy popular (~65k estrellas).
+- **Qué es:** Context7, servicio de Upstash que da a los agentes documentación actualizada y ejemplos de código de librerías. Licencia MIT para el repo; el servicio es alojado y requiere clave.
 - **Cuándo elegirlo:** Casos: Consultar APIs recientes durante programación; Evitar mezclar instrucciones de versiones distintas.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js >=22.13; cliente MCP; clave Context7 recomendada; hardware prerequisites; API de IA: no; Node.js >=22.13; cliente MCP; clave Context7 recomendada.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx ctx7 setup` — fuente: https://github.com/upstash/context7/blob/master/README.md
@@ -134,7 +134,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chrome DevTools MCP (`chrome-devtools-mcp`)
 
 - **Repo:** https://github.com/ChromeDevTools/chrome-devtools-mcp · Apache-2.0 · nivel 1 · 72/100 · recomendado en «Servidores MCP de navegador»
-- **Qué es:** Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Es muy popular (~57k estrellas, v1.13.0).
+- **Qué es:** Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Diagnosticar una pantalla que falla; Inspeccionar rendimiento de una página propia.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js LTS; npm; Chrome estable; cliente MCP; hardware prerequisites; API de IA: no; Node.js LTS; npm; Chrome estable; cliente MCP.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` — fuente: https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md
@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### GitHub MCP Server (`github-mcp-server`)
 
 - **Repo:** https://github.com/github/github-mcp-server · MIT · nivel 1 · 68/100
-- **Qué es:** Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Es muy activo (~35k estrellas, v2.1.0).
+- **Qué es:** Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar una base de código; Revisar el estado de una pull request.
 - **Requisitos:** nivel 1: preparación sencilla; Cuenta GitHub; cliente MCP; token con permisos adecuados o autenticación remota; hardware prerequisites; API de IA: no; Cuenta GitHub; cliente MCP; token con permisos adecuados o autenticación remota.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/github/github-mcp-server/blob/main/README.md
@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### unity-mcp (`unity-mcp`)
 
 - **Repo:** https://github.com/CoplayDev/unity-mcp · MIT · nivel 2 · 66/100
-- **Qué es:** MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Es activo (~16k estrellas, v10.3.0).
+- **Qué es:** MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Última versión: v10.3.0 (4 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Bocetar escenas de una demo; Ejecutar pruebas del proyecto desde un agente.
 - **Requisitos:** nivel 2: preparación media; Unity 2021.3 LTS a 6.x; Python 3.10+ mediante uv; cliente MCP; hardware prerequisites; API de IA: no; Unity 2021.3 LTS a 6.x; Python 3.10+ mediante uv; cliente MCP.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/CoplayDev/unity-mcp/blob/beta/README.md
@@ -183,7 +183,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Serena (`serena`)
 
 - **Repo:** https://github.com/oraios/serena · GPL-3.0-or-later (SolidLSP: MIT) · nivel 1 · 65/100
-- **Qué es:** Serena, un kit de herramientas de código semántico para agentes («el IDE de tu agente»), de Oraios AI. La aplicación es GPL-3.0-or-later y el componente SolidLSP es MIT (GitHub muestra NOASSERTION). Es muy activa (~31k estrellas, v2.1.0).
+- **Qué es:** Serena, un kit de herramientas de código semántico para agentes («el IDE de tu agente»), de Oraios AI. La aplicación es GPL-3.0-or-later y el componente SolidLSP es MIT (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Navegar una base de código grande; Refactorizar un símbolo con contexto semántico.
 - **Requisitos:** nivel 1: preparación sencilla; uv; servidor de lenguaje del proyecto; repositorio de prueba; hardware prerequisites; API de IA: no; uv; servidor de lenguaje del proyecto; repositorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install -p 3.13 serena-agent` — fuente: https://github.com/oraios/serena/blob/main/README.md
@@ -206,7 +206,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Playwright MCP (`playwright-mcp`)
 
 - **Repo:** https://github.com/microsoft/playwright-mcp · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Servidores MCP de navegador»
-- **Qué es:** Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Es muy popular y activo (~40k estrellas, v0.0.85, aún 0.x).
+- **Qué es:** Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Casos: Probar una navegación de tu app; Inspeccionar un formulario de desarrollo.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js; npm; cliente MCP; navegador de prueba; hardware prerequisites; API de IA: no; Node.js; npm; cliente MCP; navegador de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add playwright npx @playwright/mcp@latest` — fuente: https://github.com/microsoft/playwright-mcp/blob/main/README.md
@@ -218,7 +218,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP servers for AWS (`aws-mcp`)
 
 - **Repo:** https://github.com/awslabs/mcp · Apache-2.0 · nivel 2 · 60/100
-- **Qué es:** Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Muy activo; desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y…
+- **Qué es:** Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando…
 - **Cuándo elegirlo:** Casos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; API de IA: no; Un cliente MCP compatible y el programa o servicio que va a controlar la herramienta..
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest` — fuente: https://github.com/awslabs/mcp/blob/main/README.md
@@ -241,7 +241,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Blender MCP (`blender-mcp`)
 
 - **Repo:** https://github.com/ahujasid/mcp-for-blender · MIT · nivel 1 · 59/100
-- **Qué es:** MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. Es muy popular (~35k estrellas) y no está hecha por la Blender Foundation; el paquete PyPI pasó a…
+- **Qué es:** MCP for Blender (antes blender-mcp), integración de terceros que conecta Blender con cualquier LLM, creada por @ahujasid. Licencia MIT. No está hecha por la Blender Foundation; el paquete PyPI pasó a llamarse `mcp-for-blender`.
 - **Cuándo elegirlo:** Casos: Bocetar una escena 3D; Automatizar ajustes de objetos y materiales.
 - **Requisitos:** nivel 1: preparación sencilla; Blender >=3; uv; cliente MCP; escena de prueba; hardware prerequisites; API de IA: opcional; Blender >=3; uv; cliente MCP; escena de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/ahujasid/mcp-for-blender/blob/main/README.md
@@ -257,7 +257,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Figma Context MCP (`figma-context-mcp`)
 
 - **Repo:** https://github.com/GLips/Figma-Context-MCP · MIT · nivel 1 · 54/100
-- **Qué es:** Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Es popular (~16k estrellas, v0.13.2).
+- **Qué es:** Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Última versión: v0.13.2 (18 de junio de 2026).
 - **Cuándo elegirlo:** Casos: Implementar una tarjeta a partir de un diseño; Consultar tipografía y espaciado de una pantalla.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js; token Figma; archivo de diseño accesible; cliente MCP; hardware prerequisites; API de IA: no; Node.js; token Figma; archivo de diseño accesible; cliente MCP.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/GLips/Figma-Context-MCP/blob/main/README.md
@@ -268,7 +268,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mcp-neo4j (`mcp-neo4j`)
 
 - **Repo:** https://github.com/neo4j-contrib/mcp-neo4j · MIT · nivel 2 · 52/100 · alternativa en «Servidores MCP de Neo4j»
-- **Qué es:** Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales (~1k estrellas, mcp-neo4j-cypher-v0.6.0) y el README remite al servidor MCP oficial de producto (neo4j/mcp).
+- **Qué es:** Servidores MCP de Neo4j Labs, mantenidos por el equipo Field GenAI de Neo4j. Licencia MIT. Son experimentales y el README remite al servidor MCP oficial de producto (neo4j/mcp).
 - **Cuándo elegirlo:** Casos: Consultar relaciones en un grafo; Estudiar memoria de entidades entre sesiones.
 - **Requisitos:** nivel 2: preparación media; Neo4j; credenciales; APOC para inspección de esquema; servidor elegido; hardware prerequisites; API de IA: no; Neo4j; credenciales; APOC para inspección de esquema; servidor elegido.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/neo4j-contrib/mcp-neo4j/blob/main/README.md
@@ -290,18 +290,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### GhidraMCP (`ghidramcp`)
 
 - **Repo:** https://github.com/LaurieWired/GhidraMCP · Apache-2.0 · nivel 2 · 42/100
-- **Qué es:** GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Es popular (~12k estrellas, versión 2.0).
+- **Qué es:** GhidraMCP, servidor MCP y plugin que permite a los LLM hacer ingeniería inversa autónoma con Ghidra, de @LaurieWired. Licencia Apache-2.0. Última versión: 2.0 (10 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Documentar funciones de un binario propio; Estudiar llamadas en un ejecutable de laboratorio.
 - **Requisitos:** nivel 2: preparación media; Ghidra y su plugin; uv; binario propio de prueba; hardware prerequisites; API de IA: no; Ghidra y su plugin; uv; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add ghidra -- uvx --from git+https://github.com/LaurieWired/GhidraMCP ghidra-mcp --ghidra-server http://127.0.0.1:8080/` — fuente: https://github.com/LaurieWired/GhidraMCP/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Carga un programa de prueba y pide enumerar funciones sin modificar el análisis Éxito: Obtienes nombres y ubicaciones verificables en Ghidra
-- **Combina con:** `ghidra` [16/reversing], `claude-code` [20/terminal], `angr` [16/reversing], `awesome-ai-reverse-engineering` [16/referencias]
+- **Combina con:** `ghidra` [16/reversing], `claude-code` [20/terminal], `angr` [16/reversing]
 - **Riesgos y avisos:** Sin alternativas declaradas. Analiza solo software que tengas derecho a analizar. La integración de los clientes se basa en stdio o HTTP documentados; esta revisión no prueba su instalación ni el análisis de binarios.
 
 ### annas-mcp (`annas-mcp`)
 
 - **Repo:** https://github.com/iosifache/annas-mcp · — · nivel 2 · 27/100
-- **Qué es:** Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Es pequeño (~1k estrellas, v0.1) y su último cambio es de junio de 2026.
+- **Qué es:** Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.
 - **Cuándo elegirlo:** Casos: Localizar un documento de dominio público; Estudiar una interfaz de búsqueda documental MCP.
 - **Requisitos:** nivel 2: preparación media; Binario oficial para tu sistema; cliente MCP; clave solo para descargas; hardware prerequisites; API de IA: no; Binario oficial para tu sistema; cliente MCP; clave solo para descargas.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/iosifache/annas-mcp/blob/main/README.md
@@ -312,7 +312,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### public-apis (`public-apis`)
 
 - **Repo:** https://github.com/public-apis/public-apis · MIT · nivel 1 · 73/100
-- **Qué es:** Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Es uno de los repos más populares de GitHub (~499k estrellas) y está patrocinado por APILayer, cuyo anuncio encabeza el README.
+- **Qué es:** Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Está patrocinado por APILayer, cuyo anuncio encabeza el README.
 - **Cuándo elegirlo:** Casos: Encontrar datos de clima para una demo; Comparar APIs públicas de geocodificación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; necesidad concreta de datos; hardware prerequisites; API de IA: no; Navegador; necesidad concreta de datos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/public-apis/public-apis/blob/master/README.md
@@ -323,7 +323,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### awesome-mcp-servers (`awesome-mcp-servers`)
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-servers · MIT · nivel 1 · 67/100
-- **Qué es:** Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Es muy popular (~98k estrellas) y su README empieza con un anuncio.
+- **Qué es:** Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Su README empieza con un anuncio.
 - **Cuándo elegirlo:** Casos: Buscar una conexión a archivos propios; Encontrar un servidor para una base de datos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; cliente y tarea elegidos; hardware prerequisites; API de IA: no; Navegador; cliente y tarea elegidos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-servers/blob/main/README.md
@@ -334,7 +334,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MCP for Beginners (`mcp-for-beginners`)
 
 - **Repo:** https://github.com/microsoft/mcp-for-beginners · MIT · nivel 1 · 59/100
-- **Qué es:** Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. Es popular (~18k estrellas, sin releases) y tiene más de 50 traducciones automáticas.
+- **Qué es:** Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. No publica releases y tiene más de 50 traducciones automáticas.
 - **Cuándo elegirlo:** Casos: Aprender conceptos MCP desde cero; Comparar un servidor Python con otro TypeScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje elegido para los ejercicios; hardware prerequisites; API de IA: no; Navegador; lenguaje elegido para los ejercicios.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/mcp-for-beginners.git` — fuente: https://github.com/microsoft/mcp-for-beginners/blob/main/README.md
@@ -345,7 +345,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Awesome MCP Clients (`awesome-mcp-clients`)
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 42/100
-- **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Es pequeña (~7k estrellas) y poco activa (último cambio en junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
+- **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
 - **Cuándo elegirlo:** Casos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; preferencias de sistema y modelo; hardware prerequisites; API de IA: no; Navegador; preferencias de sistema y modelo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md
@@ -356,7 +356,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Google MCP (`mcp`)
 
 - **Repo:** https://github.com/google/mcp · Apache-2.0 · nivel 1 · 39/100
-- **Qué es:** Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Es pequeño (~5k estrellas) y su último cambio es de agosto de 2026.
+- **Qué es:** Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Su último cambio es del 17 de agosto de 2026.
 - **Cuándo elegirlo:** Casos: Conectar un servicio Google a un agente; Aprender a alojar un servidor MCP en Cloud Run.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; servicio Google objetivo; hardware prerequisites; API de IA: no; Navegador; servicio Google objetivo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/google/mcp/blob/main/README.md

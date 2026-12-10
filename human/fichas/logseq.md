@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. Muy popular; el equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
+Plataforma de conocimiento de código abierto (AGPL-3.0) de Logseq Inc. El equipo trabaja en una versión basada en base de datos que sustituirá al modelo de archivos.
 
 ## ¿Qué hace?
 

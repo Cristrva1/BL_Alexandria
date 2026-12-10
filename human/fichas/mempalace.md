@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
+Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
 
 ## ¿Qué hace?
 
-Guarda el historial de conversaciones de forma literal (sin resumir ni parafrasear) y lo recupera con búsqueda semántica, organizado en «alas» (personas y proyectos), «salas» (temas) y «cajones» (contenido original) para acotar las búsquedas. Según su README alcanza 96,6 % R@5 en LongMemEval sin llamadas a API [DATO NO VERIFICADO: benchmark propio]. Puede funcionar como memoria privada local, como «cerebro compartido» o como cliente de un hub existente.
+Guarda el historial de conversaciones de forma literal (sin resumir ni parafrasear) y lo recupera con búsqueda semántica, organizado en «alas» (personas y proyectos), «salas» (temas) y «cajones» (contenido original) para acotar las búsquedas. Según su README, alcanza 96,6 % R@5 en LongMemEval sin llamadas a API; es una medición del propio proyecto. Puede funcionar como memoria privada local, como «cerebro compartido» o como cliente de un hub existente.
 
 ## ¿Cómo lo hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-QuantHarness, sistema multiagente con LLM para trading de alta frecuencia guiado por precios, de investigadores de Stony Brook, CMU, UBC, Yale y Fudan. Licencia MIT. Es un prototipo de investigación (~3k estrellas, sin releases) con último cambio en agosto de 2026.
+QuantHarness, sistema multiagente con LLM para trading de alta frecuencia guiado por precios, de investigadores de Stony Brook, CMU, UBC, Yale y Fudan. Licencia MIT. Es un prototipo de investigación sin releases, con último cambio en agosto de 2026.
 
 ## ¿Qué hace?
 

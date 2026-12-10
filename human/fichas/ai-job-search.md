@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. Ha crecido muy rápido (~72k estrellas, v1.7.5). No está afiliado a Anthropic.
+Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 
 ## ¿Qué hace?
 
@@ -24,7 +24,7 @@ Convierte Claude Code en un asistente de candidaturas con comandos: `/setup` con
 
 ## ¿Cómo lo hace?
 
-Requiere Claude Code (sin plan gratuito: suscripción o créditos de API), Python 3.10+, Bun para las CLI de portales y una distribución LaTeX con `lualatex` y `xelatex`; `pypdf` es opcional para la comprobación ATS. Se clona el repo y se ejecuta `tools/install_portal_clis.py`. `AGENTS.md` permite usarlo con Codex, Gemini CLI o Antigravity. `/setup` escribe datos personales en el repo, así que no lo publiques.
+Requiere Claude Code (consulta en la página oficial de Claude qué planes lo incluyen), Python 3.10+, Bun para las CLI de portales y una distribución LaTeX con `lualatex` y `xelatex`; `pypdf` es opcional para la comprobación ATS. Se clona el repo y se ejecuta `tools/install_portal_clis.py`. `AGENTS.md` permite usarlo con Codex, Gemini CLI o Antigravity. `/setup` escribe datos personales en el repo, así que no lo publiques.
 
 ## ¿Con qué otros repos se combina?
 

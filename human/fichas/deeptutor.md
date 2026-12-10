@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Es muy activo, con releases casi semanales (v1.7.3), tiene ~60k estrellas y busca mantenedores.
+DeepTutor, sistema de tutoría personalizada con agentes, de la organización HKUDS. Licencia Apache-2.0. Busca mantenedores.
 
 ## ¿Qué hace?
 

@@ -47,8 +47,8 @@ Grupo **Mapas web interactivos**: MapLibre GL JS ocupa la posición 2 de 2 (alte
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Leaflet](leaflet.md) ⭐ recomendado | 71 | Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins. |
-| 2 | **MapLibre GL JS** (esta ficha) | 68 | Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. |
+| 1 | [Leaflet](leaflet.md) ⭐ recomendado | 71 | Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins. |
+| 2 | **MapLibre GL JS** (esta ficha) | 68 | Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox. |
 
 ## Acceso, coste y equipo
 

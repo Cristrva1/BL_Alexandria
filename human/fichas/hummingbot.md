@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Es maduro (~21k estrellas, v2.17.0) y recibe patrocinio de exchanges mediante acuerdos de broker.
+Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Recibe patrocinio de exchanges mediante acuerdos de broker.
 
 ## ¿Qué hace?
 

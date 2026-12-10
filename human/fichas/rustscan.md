@@ -2,7 +2,7 @@
 
 # 🖥️ RustScan
 
-> Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap para el detalle de servicios.
+> Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicios.
 
 Referencia descriptiva de seguridad.
 

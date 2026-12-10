@@ -4,7 +4,7 @@
 
 | | [ERPNext](../fichas/erpnext.md) | [Odoo](../fichas/odoo.md) |
 |---|---|---|
-| Qué hace | ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. |
+| Qué hace | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. |
 | ⭐ Estrellas | 41.3k | 55.8k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Evaluar inventario y ventas; Estudiar un ERP con datos de muestra | Tu objetivo encaja con estos ejemplos: Evaluar un CRM para un negocio; Estudiar cómo se conectan ventas e inventario |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

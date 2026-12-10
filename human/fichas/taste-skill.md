@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.
+Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.
 
 ## ¿Qué hace?
 
@@ -61,11 +61,11 @@ Grupo **Skills de diseño de interfaces para agentes**: taste-skill ocupa la pos
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
 | Antigravity | Dentro del agente: skills o instrucciones |
-| Modelos locales | La función básica no necesita un modelo. Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual |
+| Modelos locales | La función básica no necesita un modelo. En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual |
 | Coste | Consumo del agente que ya utilizas. Los scripts no piden API; el agente usa su plan y los recursos conservan sus licencias |
 | Equipo | Preparación según la ruta elegida. Node 22+; Chrome, Edge o Chromium; agente; brief de sitio |
 
-Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual
+En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual
 
 ## Cómo empezar
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Preparar una web de empresa; Revisar dirección visual de una landing | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual
+**Limitaciones:** En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se debe presentar el pack completo como contenido actual
 
 ## Stack y modelos
 

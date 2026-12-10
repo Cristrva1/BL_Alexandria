@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados. Muy activo (v1.4.0).
+Kit de código abierto de GitHub (MIT) que da a los agentes de código procesos estructurados, plantillas reutilizables y resultados documentados.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Desarrollo guiado por especificaciones**: Spec Kit ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Spec Kit** (esta ficha) ⭐ recomendado | 76 | Si buscas esto: kit de GitHub para desarrollo guiado por especificaciones con agentes de código. |
-| 2 | [BMAD Method](bmad-method.md) | 57 | Si buscas esto: metodología ágil con agentes especializados (analista, PM, arquitecto, dev) para desarrollar con IA. |
+| 1 | **Spec Kit** (esta ficha) ⭐ recomendado | 76 | Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente. |
+| 2 | [BMAD Method](bmad-method.md) | 57 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
 
 ## Acceso, coste y equipo
 

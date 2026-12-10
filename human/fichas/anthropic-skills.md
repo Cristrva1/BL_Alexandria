@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. Muy activo y sin releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.
+Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. No tiene releases. GitHub no detecta una licencia de repositorio, pero el README dice que muchas skills son Apache 2.0, incluidas las de documentos.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección (Apache-2.0) de @Shubhamsaboo con más de 100 plantillas open source de agentes, skills de agente y apps RAG. Es muy popular (~145k estrellas) y se actualiza a diario. El README afirma que cada plantilla está probada de principio a fin [DATO NO VERIFICADO].
+Colección (Apache-2.0) de @Shubhamsaboo con plantillas open source de agentes, skills de agente y apps RAG (más de 100, según su README). Se actualiza con frecuencia. El README afirma que cada plantilla está probada de principio a fin; Alexandría no lo ha comprobado.
 
 ## ¿Qué hace?
 
@@ -47,9 +47,9 @@ Grupo **Cookbooks y ejemplos de apps con LLM**: Awesome LLM Apps ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Awesome LLM Apps** (esta ficha) ⭐ recomendado | 75 | Si buscas esto: colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos multiagente, RAG, voz, MCP y skills, con varios LLM. |
-| 2 | [OpenAI Cookbook](openai-cookbook.md) | 58 | Si buscas esto: ejemplos y guías oficiales en notebooks para usar la API de OpenAI en casos reales. |
-| 3 | [Claude Cookbooks](claude-cookbooks.md) | 53 | Si buscas esto: recetario oficial de Anthropic con notebooks de Python para la API de Claude: tool use, RAG, visión, evals, caché y optimización. |
+| 1 | **Awesome LLM Apps** (esta ficha) ⭐ recomendado | 75 | Si quieres recorrer ejemplos ejecutables de agentes, RAG y MCP con varios proveedores y adaptar uno. |
+| 2 | [OpenAI Cookbook](openai-cookbook.md) | 58 | Si ya usas la API de OpenAI y necesitas un ejemplo oficial en notebook para una tarea concreta. |
+| 3 | [Claude Cookbooks](claude-cookbooks.md) | 53 | Si ya usas la API de Claude y necesitas una receta oficial en notebook: herramientas, RAG, caché o evaluaciones. |
 
 ## Acceso, coste y equipo
 

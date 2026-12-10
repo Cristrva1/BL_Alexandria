@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Es madura y activa (~29k estrellas, v0.9.77).
+Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
 
 ## ¿Qué hace?
 

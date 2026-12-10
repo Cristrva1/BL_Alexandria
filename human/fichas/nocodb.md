@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde hace un tiempo usa la Sustainable Use License (no es OSI); es un proyecto muy popular con versiones mensuales.
+Plataforma para crear bases de datos en línea con interfaz de hoja de cálculo, alternativa abierta a Airtable. Desde enero de 2026 usa la Sustainable Use License (no es OSI) en sus ramas master y develop.
 
 ## ¿Qué hace?
 

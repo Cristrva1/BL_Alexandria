@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. Muy activo, pero el propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.
+Motor de juegos de código abierto en Rust, con licencia dual MIT o Apache-2.0, impulsado por la comunidad y la Bevy Foundation. El propio README advierte que está en una fase temprana, con funciones importantes ausentes y cambios incompatibles en cada versión.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Motores de videojuegos**: Bevy ocupa la posición 2 de 2 (alternativa). 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Godot Engine](godot.md) ⭐ recomendado | 77 | Si buscas esto: motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en GDScript o C# y exportación a escritorio, móvil, web y consolas. |
-| 2 | **Bevy** (esta ficha) | 66 | Si buscas esto: motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o Apache-2.0), modular y con funciones 2D y 3D para juegos y simulaciones. |
+| 1 | [Godot Engine](godot.md) ⭐ recomendado | 77 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
+| 2 | **Bevy** (esta ficha) | 66 | Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS. |
 
 ## Acceso, coste y equipo
 

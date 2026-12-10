@@ -20,7 +20,7 @@ Biblioteca Python de código abierto (Apache 2.0) de lyogavin para reducir la me
 
 ## ¿Qué hace?
 
-Permite ejecutar modelos de 70B en una sola GPU de 4 GB sin cuantización, destilación ni poda, según el README, que también afirma ejecutar modelos mucho mayores (DeepSeek-V3 671B en unos 12 GB, Kimi K3 con muy poca VRAM) [DATO NO VERIFICADO: cifras de memoria y velocidad]. Desde 2026 también entrena adaptadores cargando los pesos congelados capa a capa. Funciona en macOS además de en GPU NVIDIA.
+Permite ejecutar modelos de 70B en una sola GPU de 4 GB sin cuantización, destilación ni poda, según el README, que también afirma ejecutar modelos mucho mayores (DeepSeek-V3 671B en unos 12 GB, Kimi K3 con muy poca VRAM); son cifras del propio proyecto. Desde 2026 también entrena adaptadores cargando los pesos congelados capa a capa. Funciona en macOS además de en GPU NVIDIA.
 
 ## ¿Cómo lo hace?
 

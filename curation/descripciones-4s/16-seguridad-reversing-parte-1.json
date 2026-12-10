@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "ghidra": {
-   "que_es": "Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. Es muy maduro y popular (~100k estrellas, Ghidra 12.2). El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.",
+   "que_es": "Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.",
    "que_hace": "Analiza código compilado de muchas arquitecturas en Windows, macOS y Linux: desensambla, ensambla, decompila a pseudo-C, genera grafos y permite scripting. Incluye cientos de funciones (análisis automático, tipos, referencias cruzadas, depurador, parcheo) y modo colaborativo con servidor. Se extiende con scripts y extensiones en Java o Python.",
    "como_lo_hace": "Es una aplicación Java: se instala el JDK 25 de 64 bits, se descarga la release y se descomprime en una carpeta nueva (no encima de otra instalación). Se lanza con `ghidraRun` y también tiene modo headless para análisis por lotes. Compilarlo desde el código usa Gradle.",
    "combina_con": [
@@ -46,7 +46,7 @@
    }
   },
   "radare2": {
-   "que_es": "Framework libre de ingeniería inversa para línea de comandos (r2), reescritura completa de radare. Licencia LGPL-3.0, aunque cada plugin puede tener la suya (GitHub muestra NOASSERTION; `r2 -Lj` lista las licencias). Es muy maduro y activo (~25k estrellas, 6.2.6).",
+   "que_es": "Framework libre de ingeniería inversa para línea de comandos (r2), reescritura completa de radare. Licencia LGPL-3.0, aunque cada plugin puede tener la suya (GitHub muestra NOASSERTION; `r2 -Lj` lista las licencias).",
    "que_hace": "Ofrece librerías, herramientas y plugins para desensamblar, analizar, depurar, parchear y editar binarios en hexadecimal, con soporte para muchísimas arquitecturas y formatos. Se automatiza con su intérprete JavaScript embebido o con r2pipe desde cualquier lenguaje. Tiene un ecosistema de plugins como r2frida (instrumentación con Frida) y r2ghidra.",
    "como_lo_hace": "Está escrito en C; se recomienda instalarlo desde git con `sys/install.sh` (o paquetes) y añadir plugins con su gestor `r2pm`. Funciona en Linux, macOS, Windows, BSD, Android e iOS. La curva de aprendizaje de su interfaz de comandos es alta.",
    "combina_con": [
@@ -89,7 +89,7 @@
    }
   },
   "rizin": {
-   "que_es": "Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0. Es activo (~4k estrellas, v0.9.1).",
+   "que_es": "Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.",
    "que_hace": "Analiza binarios, desensambla, depura, sirve como herramienta forense y como editor hexadecimal scriptable capaz de abrir archivos de disco. Comparte el modelo de comandos de radare2, pero con una API y comandos reorganizados. Se extiende con plugins como rz-ghidra, que integra el decompilador de Ghidra.",
    "como_lo_hace": "Está escrito en C y se compila con Meson según el README; también hay binarios y paquetes. El libro oficial (book.rizin.re) documenta su uso. Se automatiza con rz-pipe.",
    "combina_con": [
@@ -126,7 +126,7 @@
    }
   },
   "angr": {
-   "que_es": "Framework de análisis binario en Python, independiente de la plataforma, del Computer Security Lab de UC Santa Barbara, SEFCOM de Arizona State University y el equipo CTF Shellphish. Licencia BSD-2-Clause. Es maduro y muy usado en investigación y CTF (~9k estrellas).",
+   "que_es": "Framework de análisis binario en Python, independiente de la plataforma, del Computer Security Lab de UC Santa Barbara, SEFCOM de Arizona State University y el equipo CTF Shellphish. Licencia BSD-2-Clause.",
    "que_hace": "Carga un binario y permite desensamblarlo y elevarlo a una representación intermedia, instrumentarlo, ejecutarlo simbólicamente, analizar el flujo de control y las dependencias de datos, hacer análisis de conjuntos de valores (VSA) y decompilar. Sirve para encontrar entradas que alcanzan cierto código, resolver retos o automatizar análisis de vulnerabilidades.",
    "como_lo_hace": "Es un conjunto de librerías Python 3: se instala con `pip install angr`, en un entorno virtual propio, como recomienda el README. Se usa desde scripts o un REPL como IPython. La ejecución simbólica puede consumir mucha memoria y tiempo con binarios grandes.",
    "combina_con": [
@@ -173,7 +173,7 @@
    }
   },
   "frida": {
-   "que_es": "Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION). Es muy maduro y activo (~23k estrellas, 17.26.3).",
+   "que_es": "Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION).",
    "que_hace": "Inyecta JavaScript en procesos en ejecución para interceptar funciones, leer y modificar memoria, trazar llamadas y cambiar comportamiento en tiempo real. Funciona en Windows, macOS, Linux, iOS, Android y otros. Otras herramientas se apoyan en él, como el plugin r2frida de radare2.",
    "como_lo_hace": "Se instala con `pip install frida-tools` (CLI), `pip install frida` (Python) o `npm install frida` (Node.js), o desde binarios precompilados. En Android o iOS se ejecuta `frida-server` en el dispositivo (normalmente con root o jailbreak) o se incrusta Frida Gadget en la app. Compilarlo desde el código es complejo y está documentado aparte.",
    "combina_con": [
@@ -210,7 +210,7 @@
    }
   },
   "apktool": {
-   "que_es": "Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0. Es muy madura (~27k estrellas, v3.0.3).",
+   "que_es": "Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0.",
    "que_hace": "Decodifica los recursos de una APK casi a su forma original (XML, manifest, smali) y vuelve a construir la app tras modificarla. Facilita depurar smali paso a paso y trabajar con la estructura de proyecto de la app. Sirve para localización, auditoría o parches.",
    "como_lo_hace": "Es una herramienta Java: se descarga el JAR y el script envoltorio según la guía de apktool.org (requiere Java). Se usa con `apktool d app.apk` y `apktool b carpeta`; la APK reconstruida debe alinearse y firmarse antes de instalarla. No convierte smali a Java legible: para eso se usa un decompilador.",
    "combina_con": [
@@ -252,7 +252,7 @@
    }
   },
   "jadx": {
-   "que_es": "Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0. Es muy maduro y popular (~52k estrellas, v1.5.6).",
+   "que_es": "Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.",
    "que_hace": "Produce código Java a partir de APK, DEX, AAB, APKS, APKM, XAPK y ZIP, y también decompila bytecode Java (jar, class) y smali. Decodifica `AndroidManifest.xml` y recursos, e incluye desofuscador. La GUI permite resaltar sintaxis, saltar a declaraciones, buscar usos y texto completo, y tiene un depurador smali. El README avisa que casi nunca decompila el 100 % del código.",
    "como_lo_hace": "Es Java (requiere Java 11+); se instala desde las releases, con `brew install jadx` u otros gestores. Se usa con `jadx -d salida app.apk` o con `jadx-gui`. Admite plugins y opciones para modos de decompilación alternativos cuando falla el principal.",
    "combina_con": [
@@ -278,12 +278,6 @@
      "reciproca_de": "rea"
     },
     {
-     "id": "awesome-ai-reverse-engineering",
-     "motivo": "Combinación recíproca: awesome-ai-reverse-engineering lo enlaza como «Herramienta móvil de la lista. (combinación por arquitectura)».",
-     "orden_instalacion": "Orden indicado desde awesome-ai-reverse-engineering: Úsalo con un servidor MCP de Android si lo necesitas.",
-     "reciproca_de": "awesome-ai-reverse-engineering"
-    },
-    {
      "id": "mastg",
      "motivo": "Combinación recíproca: OWASP MASTG lo enlaza como «jadx decompila a Java para revisar la lógica de la app».",
      "orden_instalacion": "Orden indicado desde OWASP MASTG: Abre la APK en jadx durante las pruebas estáticas.",
@@ -306,7 +300,7 @@
    }
   },
   "ilspy": {
-   "que_es": "Navegador y decompilador de ensamblados .NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Es muy maduro (~27k estrellas, v11.2) y su motor se publica como paquete NuGet (ICSharpCode.Decompiler).",
+   "que_es": "Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).",
    "que_hace": "Decompila ensamblados .NET a C# legible, permite navegar tipos y miembros, buscar, analizar usos y exportar proyectos. Su motor de decompilación lo reutilizan otras herramientas, como dnSpyEx. El README declara que no usa servicios de telemetría.",
    "como_lo_hace": "La interfaz de escritorio usa Avalonia y funciona en Windows, Linux y macOS; se descarga desde las releases. También existen `ilspycmd` (herramienta de línea de comandos para dotnet), el paquete NuGet del decompilador y extensiones para Visual Studio y VS Code; Visual Studio 2022/2026 ya trae sus motores para F12. Compilarlo requiere el SDK de .NET.",
    "combina_con": [
@@ -342,7 +336,7 @@
    }
   },
   "dnspy": {
-   "que_es": "dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados .NET. Licencia GPL-3.0. Es activo (~11k estrellas, v6.6.0).",
+   "que_es": "dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.",
    "que_hace": "Permite depurar y editar ensamblados .NET y Unity aunque no tengas el código fuente. Pone breakpoints y tracepoints, depura varios procesos a la vez, evalúa expresiones C# o Visual Basic y depura ensamblados que se descifran en memoria; decompila con el motor de ILSpy y permite editar el código. Para depurar juegos Unity necesita el repositorio adicional dnSpy-Unity-mono.",
    "como_lo_hace": "Es una aplicación de escritorio para Windows que se descarga desde las releases; también hay builds de CI. Para compilarlo se necesita el SDK de .NET, según el README.",
    "combina_con": [
@@ -378,7 +372,7 @@
    }
   },
   "x64dbg": {
-   "que_es": "Depurador binario open source para Windows orientado a análisis de malware e ingeniería inversa de ejecutables sin código fuente, con @mrexodia entre sus autores según los créditos. Licencia GPL-3.0 (GitHub muestra NOASSERTION). Es muy maduro y activo (~50k estrellas, snapshot 2026.05.27).",
+   "que_es": "Depurador binario open source para Windows orientado a análisis de malware e ingeniería inversa de ejecutables sin código fuente, con @mrexodia entre sus autores según los créditos. Licencia GPL-3.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Depura ejecutables de 32 bits (x32dbg) y 64 bits (x64dbg) con breakpoints, trazas, edición de memoria, ensamblado en línea, análisis gráfico y búsqueda de patrones. Tiene un sistema de plugins y scripting muy amplio. Su documentación oficial está en help.x64dbg.com.",
    "como_lo_hace": "Se descarga un snapshot, se descomprime y se ejecuta `x32\\x32dbg.exe` o `x64\\x64dbg.exe` según el binario. Solo funciona en Windows. Está escrito sobre todo en C++.",
    "combina_con": [
@@ -420,7 +414,7 @@
    }
   },
   "raddebugger": {
-   "que_es": "RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Está en alfa (v0.9.29-alpha), aunque ya tiene ~9k estrellas.",
+   "que_es": "RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.",
    "que_hace": "Depura procesos de modo usuario y varios procesos a la vez con una interfaz rápida, pensada para proyectos grandes en C y C++. Ahora mismo solo depura localmente x64 en Windows y Linux (el soporte Linux es muy temprano); el equipo planea otras arquitecturas y depuración remota. El repo incluye el RAD Linker, un enlazador PE/COFF x64 orientado a rendimiento, y convertidores al formato de depuración RDI.",
    "como_lo_hace": "Está escrito en C; se descargan binarios desde las releases o se compila con los scripts `build` del repo (el README detalla los requisitos por plataforma). Convierte PDB y DWARF a su formato RDI bajo demanda. El README del repo es técnico; las instrucciones de uso vienen con cada release.",
    "combina_con": [
@@ -456,7 +450,7 @@
    }
   },
   "imhex": {
-   "que_es": "Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins). Es muy popular y activo (~56k estrellas, v1.38.1).",
+   "que_es": "Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).",
    "que_hace": "Además de la vista hexadecimal, ofrece un lenguaje de patrones tipo C++ para describir y resaltar formatos, inspector de datos, preprocesador por nodos, búsquedas, hashes, diffs, desensamblador integrado, reglas YARA, marcadores y visualizadores. Carga datos de archivos, procesos, discos y otras fuentes. Tiene un actualizador de contenido con patrones y bibliotecas de la comunidad.",
    "como_lo_hace": "Es una aplicación de escritorio en C++ (Dear ImGui) para Windows, macOS y Linux; se instala desde las releases o gestores de paquetes. Requiere una GPU con OpenGL 3.0. Se extiende con plugins y con su lenguaje de patrones.",
    "combina_con": [
@@ -492,7 +486,7 @@
    }
   },
   "mitmproxy": {
-   "que_es": "Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT. Es muy maduro y activo (~47k estrellas, v12.3.1).",
+   "que_es": "Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT.",
    "que_hace": "Intercepta, inspecciona, modifica y reproduce tráfico. Tiene tres interfaces: `mitmproxy` (consola interactiva), `mitmdump` (línea de comandos, «tcpdump para HTTP») y `mitmweb` (web). Se automatiza con addons en Python y funciona en modos proxy normal, transparente, inverso, SOCKS y otros.",
    "como_lo_hace": "Está escrito en Python; se instala con los binarios oficiales, `pipx install mitmproxy` o gestores de paquetes según la guía. Para ver HTTPS, el cliente debe confiar en la CA que genera mitmproxy. Las apps con certificate pinning necesitan pasos adicionales.",
    "combina_con": [

@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-FFmpeg, conjunto de librerías y herramientas para procesar contenido multimedia. Licencia mayoritariamente LGPL con componentes opcionales GPL (GitHub muestra NOASSERTION). Es infraestructura fundamental (~67k estrellas en el espejo de GitHub).
+FFmpeg, conjunto de librerías y herramientas para procesar contenido multimedia. Licencia mayoritariamente LGPL con componentes opcionales GPL (GitHub muestra NOASSERTION). El repositorio de GitHub es un espejo de git.ffmpeg.org.
 
 ## ¿Qué hace?
 

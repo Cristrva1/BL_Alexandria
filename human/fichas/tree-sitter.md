@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
+Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Lo usan muchos editores y herramientas de programación.
 
 ## ¿Qué hace?
 

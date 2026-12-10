@@ -2,7 +2,7 @@
 
 # 🖥️ dirsearch
 
-> Dirbuster en Python ampliamente usado para descubrir rutas y ficheros en aplicaciones web de laboratorio.
+> Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|

@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/hacksider/Dee
 
 ## ¿Qué es?
 
-Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Tiene ~98k estrellas y versión 2.8, y vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
+Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.
 
 ## ¿Qué hace?
 
@@ -54,8 +54,8 @@ Grupo **Intercambio de rostros**: Deep-Live-Cam ocupa la posición 1 de 2 (recom
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Deep-Live-Cam** (esta ficha) ⭐ recomendado | 75 | Si buscas esto: herramienta de face swap y deepfake en tiempo real a partir de una sola imagen, aplicable a webcam o video. |
-| 2 | [FaceFusion](facefusion.md) | 56 | Si buscas esto: plataforma para intercambio y mejora de rostros en imágenes y video. |
+| 1 | **Deep-Live-Cam** (esta ficha) ⭐ recomendado | 75 | Si necesitas el efecto en directo sobre webcam o video, con el consentimiento de quien aparece. |
+| 2 | [FaceFusion](facefusion.md) | 56 | Si haces posproducción de material grabado y quieres también mejorar caras o sincronizar labios. |
 
 ## Acceso, coste y equipo
 

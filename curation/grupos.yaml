@@ -72,7 +72,7 @@ grupos:
     librechat: Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso.
     lobehub: Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo.
     nextchat: Si quieres desplegar una interfaz ligera en Vercel con un clic.
-    open-webui: Si quieres la interfaz más completa para Ollama o APIs, multiusuario y con RAG.
+    open-webui: "Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG."
     textgen: Si quieres experimentar con muchos backends y formatos de modelos locales (GGUF, EXL2, Transformers).
   caso_unico:
   - textgen
@@ -169,7 +169,7 @@ grupos:
     chakra-ui: Si priorizas accesibilidad y estilos por props.
     heroui: Si quieres componentes bonitos sobre Tailwind (antes NextUI).
     mantine: Si quieres componentes y hooks completos con buena documentación y poca configuración.
-    mui: Si quieres Material Design y la biblioteca de componentes React más usada.
+    mui: "Si quieres componentes React que sigan Material Design de Google."
     ui: Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui).
 - id: g-catalogos-de-skills-y-plugins-para-agentes
   titulo: Catálogos de skills y plugins para agentes
@@ -267,7 +267,7 @@ grupos:
   - webdriverio
   cuando:
     cypress: Si haces pruebas de componentes y E2E de frontend dentro del navegador.
-    playwright: 'Si empiezas hoy: pruebas E2E y automatización multi-navegador con la mejor experiencia.'
+    playwright: "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API."
     puppeteer: Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas.
     selenium: Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes.
     webdriverio: Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js.
@@ -316,7 +316,7 @@ grupos:
   - phoenix
   cuando:
     helicone: Si quieres observabilidad como proxy con solo cambiar la URL base.
-    langfuse: Si quieres trazas, prompts y evaluaciones de LLM auto-hospedables con la comunidad más grande.
+    langfuse: "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
     mlflow: Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM.
     opik: Si quieres trazas y evaluación de LLM con integración en pruebas.
     phoenix: Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks.
@@ -351,7 +351,7 @@ grupos:
     llama-cpp: Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento.
     llamafile: Si quieres distribuir un modelo como un solo ejecutable que funciona en cualquier sistema.
     localai: Si quieres un servidor compatible con OpenAI para texto, imagen y voz en un contenedor.
-    ollama: Si quieres la forma más sencilla de descargar y servir modelos locales con API compatible.
+    ollama: "Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI."
   caso_unico:
   - llamafile
 - id: g-builders-visuales-de-agentes
@@ -371,12 +371,10 @@ grupos:
   miembros:
   - axolotl
   - llama-factory
-  - torchtune
   - unsloth
   cuando:
     axolotl: Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU.
-    llama-factory: Si quieres una interfaz web para afinar cientos de modelos sin programar.
-    torchtune: Si prefieres recetas nativas de PyTorch fáciles de modificar.
+    llama-factory: "Si quieres una interfaz web para afinar modelos sin programar."
     unsloth: Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU.
 - id: g-pasarelas-y-routers-de-proveedores-llm
   titulo: Pasarelas y routers de proveedores LLM
@@ -386,7 +384,7 @@ grupos:
   - omniroute
   cuando:
     claude-code-router: Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea.
-    litellm: Si necesitas una pasarela estándar para 100+ proveedores con presupuestos y claves.
+    litellm: "Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves."
     omniroute: Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores.
 - id: g-agentes-que-navegan-la-web
   titulo: Agentes que navegan la web
@@ -397,7 +395,7 @@ grupos:
   - stagehand
   cuando:
     browser-harness: Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión.
-    browser-use: Si quieres el framework Python más usado para que un LLM controle el navegador.
+    browser-use: "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita."
     skyvern: Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles.
     stagehand: Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural.
 - id: g-librerias-de-graficos
@@ -494,60 +492,100 @@ grupos:
   - ace-step-1.5
   - audiocraft
   - yue
+  cuando:
+    audiocraft: "Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales)."
+    yue: "Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB."
+    ace-step-1.5: "Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM."
 - id: g-animacion-web-en-javascript
   titulo: Animación web en JavaScript
   miembros:
   - animejs
   - gsap
   - motion
+  cuando:
+    gsap: "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
+    animejs: "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
+    motion: "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
 - id: g-workspaces-privados-con-documentos-y-chat
   titulo: Workspaces privados con documentos y chat
   miembros:
   - anything-llm
   - khoj
   - private-gpt
+  cuando:
+    khoj: "Si quieres un segundo cerebro personal que responda desde tus notas y la web y ejecute tareas automáticas."
+    private-gpt: "Si vas a integrar en una aplicación propia una API privada de documentos y RAG sobre modelos locales, más que usar una app terminada."
+    anything-llm: "Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas."
 - id: g-formatos-de-tabla-para-data-lakes
   titulo: Formatos de tabla para data lakes
   miembros:
   - apache-iceberg
   - delta-lake
   - hudi
+  cuando:
+    hudi: "Si recibes altas, cambios y borrados frecuentes de registros y necesitas ingestión incremental sobre el lago."
+    apache-iceberg: "Si partes de cero y quieres un formato de tabla abierto que puedan leer y escribir varios motores a la vez."
+    delta-lake: "Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema."
 - id: g-cookbooks-y-ejemplos-de-apps-con-llm
   titulo: Cookbooks y ejemplos de apps con LLM
   miembros:
   - awesome-llm-apps
   - claude-cookbooks
   - openai-cookbook
+  cuando:
+    claude-cookbooks: "Si ya usas la API de Claude y necesitas una receta oficial en notebook: herramientas, RAG, caché o evaluaciones."
+    openai-cookbook: "Si ya usas la API de OpenAI y necesitas un ejemplo oficial en notebook para una tarea concreta."
+    awesome-llm-apps: "Si quieres recorrer ejemplos ejecutables de agentes, RAG y MCP con varios proveedores y adaptar uno."
 - id: g-motores-3d-para-la-web
   titulo: Motores 3D para la web
   miembros:
   - babylonjs
   - playcanvas
   - three.js
+  cuando:
+    playcanvas: "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
+    babylonjs: "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
+    three.js: "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
 - id: g-paneles-de-auto-hospedaje-y-paas-propios
   titulo: Paneles de auto-hospedaje y PaaS propios
   miembros:
   - casaos
   - coolify
   - dokploy
+  cuando:
+    casaos: "Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código."
+    dokploy: "Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos."
+    coolify: "Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube."
 - id: g-crawlers-que-entregan-contenido-listo-para-llm
   titulo: Crawlers que entregan contenido listo para LLM
   miembros:
   - crawl4ai
   - firecrawl
   - jina-reader
+  cuando:
+    jina-reader: "Si solo necesitas convertir una URL suelta en Markdown sin instalar nada, anteponiendo r.jina.ai a la dirección."
+    firecrawl: "Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0."
+    crawl4ai: "Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago."
 - id: g-diagramas-como-codigo
   titulo: Diagramas como código
   miembros:
   - d2
   - mermaid
   - plantuml
+  cuando:
+    plantuml: "Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java."
+    d2: "Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición."
+    mermaid: "Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada."
 - id: g-evaluacion-y-pruebas-de-llm
   titulo: Evaluación y pruebas de LLM
   miembros:
   - deepeval
   - promptfoo
   - ragas
+  cuando:
+    ragas: "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos."
+    deepeval: "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest."
+    promptfoo: "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal."
 - id: g-procesamiento-de-datos-tabulares
   titulo: Procesamiento de datos tabulares
   miembros:
@@ -556,18 +594,30 @@ grupos:
   - polars
   caso_unico:
   - duckdb
+  cuando:
+    polars: "Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python."
+    duckdb: "Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos."
+    pandas: "Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema."
 - id: g-sandboxes-para-agentes
   titulo: Sandboxes para agentes
   miembros:
   - e2b
   - nemoclaw
   - sandbox
+  cuando:
+    nemoclaw: "Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell."
+    sandbox: "Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro."
+    e2b: "Si tu aplicación necesita ejecutar en la nube, de forma aislada, el código que genera un agente."
 - id: g-tts-ligero-y-rapido
   titulo: TTS ligero y rápido
   miembros:
   - edge-tts
   - kokoro
   - luxtts
+  cuando:
+    kokoro: "Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera."
+    luxtts: "Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor)."
+    edge-tts: "Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse."
 - id: g-frameworks-de-c2-y-post-explotacion
   titulo: Frameworks de C2 y post-explotación
   miembros:
@@ -580,261 +630,424 @@ grupos:
   - faster-whisper
   - whisper
   - whisper-cpp
+  cuando:
+    whisper: "Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados."
+    faster-whisper: "Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD."
+    whisper-cpp: "Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP."
 - id: g-ingenieria-inversa-y-desensambladores
   titulo: Ingeniería inversa y desensambladores
   miembros:
   - ghidra
   - radare2
   - rizin
+  cuando:
+    rizin: "Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin."
+    radare2: "Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2."
+    ghidra: "Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido."
 - id: g-agentes-de-investigacion-autonoma
   titulo: Agentes de investigación autónoma
   miembros:
   - gpt-researcher
   - local-deep-research
   - storm
+  cuando:
+    local-deep-research: "Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo."
+    storm: "Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025."
+    gpt-researcher: "Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada."
 - id: g-frameworks-de-rag-y-orquestacion-de-llm
   titulo: Frameworks de RAG y orquestación de LLM
   miembros:
   - haystack
   - langchain
   - llama-index
+  cuando:
+    llama-index: "Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos."
+    haystack: "Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso."
+    langchain: "Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos."
 - id: g-asistentes-personales-autonomos
   titulo: Asistentes personales autónomos
   miembros:
   - hermes-agent
   - mercury-agent
   - openclaw
+  cuando:
+    mercury-agent: "Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar."
+    hermes-agent: "Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local."
+    openclaw: "Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales."
 - id: g-skills-para-quitar-el-tono-de-ia-a-los-textos
   titulo: Skills para quitar el tono de IA a los textos
   miembros:
   - humanizer
   - stop-slop
+  cuando:
+    stop-slop: "Si prefieres una lista de frases y estructuras a evitar para editar tú mismo, más que una reescritura automática."
+    humanizer: "Si quieres una primera skill general para revisar y reescribir textos conservando su sentido."
 - id: g-modelos-abiertos-de-video-generativo
   titulo: Modelos abiertos de video generativo
   miembros:
   - hunyuanvideo
   - hunyuanvideo-1-5
   - wan2-2
+  cuando:
+    hunyuanvideo-1-5: "Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur."
+    hunyuanvideo: "Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B."
+    wan2-2: "Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB."
 - id: g-frameworks-de-deep-learning
   titulo: Frameworks de deep learning
   miembros:
   - jax
   - pytorch
   - tensorflow
+  cuando:
+    jax: "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU."
+    tensorflow: "Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow."
+    pytorch: "Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general."
 - id: g-editores-de-video
   titulo: Editores de video
   miembros:
   - kdenlive
   - opencut
   - shotcut
+  cuando:
+    kdenlive: "Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy."
+    shotcut: "Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz."
+    opencut: "Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe."
 - id: g-frameworks-de-agentes-en-typescript
   titulo: Frameworks de agentes en TypeScript
   miembros:
   - langgraphjs
   - mastra
   - vercel-ai
+  cuando:
+    langgraphjs: "Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript."
+    mastra: "Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript."
+    vercel-ai: "Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores."
 - id: g-scraping-guiado-por-llm
   titulo: Scraping guiado por LLM
   miembros:
   - llm-scraper
   - maxun
   - scrapegraph-ai
+  cuando:
+    llm-scraper: "Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti."
+    maxun: "Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada."
+    scrapegraph-ai: "Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página."
 - id: g-presentaciones-desde-markdown
   titulo: Presentaciones desde Markdown
   miembros:
   - marp
   - reveal.js
   - slidev
+  cuando:
+    marp: "Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar."
+    reveal.js: "Si quieres presentaciones HTML con control total del diseño y publicarlas como página web."
+    slidev: "Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado."
 - id: g-analitica-web-auto-hospedada
   titulo: Analítica web auto-hospedada
   miembros:
   - matomo
   - plausible
   - umami
+  cuando:
+    matomo: "Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor."
+    plausible: "Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL."
+    umami: "Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT."
 - id: g-chat-de-equipo-auto-hospedado
   titulo: Chat de equipo auto-hospedado
   miembros:
   - mattermost
   - rocket-chat
   - zulip
+  cuando:
+    zulip: "Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema."
+    mattermost: "Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins."
+    rocket-chat: "Si además del chat interno quieres atender clientes por varios canales o federarte."
 - id: g-bi-y-dashboards
   titulo: BI y dashboards
   miembros:
   - metabase
   - redash
   - superset
+  cuando:
+    redash: "Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles."
+    metabase: "Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles."
+    superset: "Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo."
 - id: g-agentes-que-resuelven-issues-de-software
   titulo: Agentes que resuelven issues de software
   miembros:
   - mini-swe-agent
   - open-swe
   - openhands
+  cuando:
+    mini-swe-agent: "Si quieres estudiar o medir un agente mínimo que solo usa bash, como referencia de investigación y benchmarks."
+    open-swe: "Si quieres convertir tareas de ingeniería en propuestas de cambio revisables con el flujo de LangChain sobre Deep Agents."
+    openhands: "Si quieres un espacio autoalojado para lanzar y revisar sesiones de varios agentes de código sobre tus repositorios."
 - id: g-skills-y-flujos-de-produccion-de-video
   titulo: Skills y flujos de producción de video
   miembros:
   - openmontage
   - remotion-superpowers
   - video-use
+  cuando:
+    remotion-superpowers: "Si ya usas Remotion y quieres sumar servicios externos de voz, música o imagen con sus claves."
+    video-use: "Si ya tienes material grabado y quieres que el agente lo corte y subtitule con FFmpeg."
+    openmontage: "Si quieres que un agente produzca un video completo, del guion al montaje en Remotion."
 - id: g-skills-de-visualizacion-3d
   titulo: Skills de visualización 3D
   miembros:
   - 3dviz-pro-max
   - threejs-skills
+  cuando:
+    3dviz-pro-max: "Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web."
+    threejs-skills: "Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual."
 - id: g-finanzas-personales
   titulo: Finanzas personales
   miembros:
   - actual
   - firefly-iii
+  cuando:
+    firefly-iii: "Si necesitas contabilidad de doble entrada, reglas automáticas e informes en un servidor propio."
+    actual: "Si quieres un presupuesto doméstico por sobres, local y con sincronización opcional."
 - id: g-bloqueo-de-anuncios-por-dns
   titulo: Bloqueo de anuncios por DNS
   miembros:
   - adguardhome
   - pi-hole
+  cuando:
+    adguardhome: "Si priorizas DNS cifrado o el control parental integrado."
+    pi-hole: "Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo."
 - id: g-clis-de-navegador-para-agentes
   titulo: CLIs de navegador para agentes
   miembros:
   - agent-browser
   - playwright-cli
+  cuando:
+    playwright-cli: "Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente."
+    agent-browser: "Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos."
 - id: g-cursos-de-microsoft-para-principiantes
   titulo: Cursos de Microsoft para principiantes
   miembros:
   - ai-agents-for-beginners
   - generative-ai-for-beginners
+  cuando:
+    ai-agents-for-beginners: "Si ya tienes los fundamentos y quieres un curso centrado en construir agentes."
+    generative-ai-for-beginners: "Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto."
 - id: g-espacios-de-trabajo-local-first-tipo-notion
   titulo: Espacios de trabajo local-first tipo Notion
   miembros:
   - anytype-ts
   - appflowy
+  cuando:
+    anytype-ts: "Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos."
+    appflowy: "Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio."
 - id: g-backends-como-servicio-auto-hospedados
   titulo: Backends como servicio auto-hospedados
   miembros:
   - appwrite
   - supabase
+  cuando:
+    appwrite: "Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados."
+    supabase: "Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor."
 - id: g-skills-de-diagramas-de-arquitectura
   titulo: Skills de diagramas de arquitectura
   miembros:
   - archify
   - diagram-design
+  cuando:
+    diagram-design: "Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición."
+    archify: "Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo."
 - id: g-componentes-de-chat-y-copilotos-para-react
   titulo: Componentes de chat y copilotos para React
   miembros:
   - assistant-ui
   - copilotkit
+  cuando:
+    assistant-ui: "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA."
+    copilotkit: "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear."
 - id: g-proveedores-de-identidad-y-sso
   titulo: Proveedores de identidad y SSO
   miembros:
   - authentik
   - keycloak
+  cuando:
+    authentik: "Si prefieres diseñar los flujos de acceso de forma visual desde su panel."
+    keycloak: "Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa."
 - id: g-backtesting-en-python
   titulo: Backtesting en Python
   miembros:
   - backtesting-py
   - vectorbt
+  cuando:
+    backtesting-py: "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos."
+    vectorbt: "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados."
 - id: g-motores-de-videojuegos
   titulo: Motores de videojuegos
   miembros:
   - bevy
   - godot
+  cuando:
+    bevy: "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS."
+    godot: "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas."
 - id: g-desarrollo-guiado-por-especificaciones
   titulo: Desarrollo guiado por especificaciones
   miembros:
   - bmad-method
   - spec-kit
+  cuando:
+    bmad-method: "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo."
+    spec-kit: "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente."
 - id: g-proxies-inversos-con-https-automatico
   titulo: Proxies inversos con HTTPS automático
   miembros:
   - caddy
   - traefik
+  cuando:
+    traefik: "Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo."
+    caddy: "Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile."
 - id: g-proxies-de-pruebas-de-aplicaciones-web
   titulo: Proxies de pruebas de aplicaciones web
   miembros:
   - caido
   - zaproxy
+  cuando:
+    caido: "Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo."
+    zaproxy: "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web."
 - id: g-reservas-y-citas
   titulo: Reservas y citas
   miembros:
   - cal.diy
   - easyappointments
+  cuando:
+    cal.diy: "Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo."
+    easyappointments: "Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio."
 - id: g-bibliotecas-de-libros-y-comics
   titulo: Bibliotecas de libros y cómics
   miembros:
   - calibre-web
   - kavita
+  cuando:
+    calibre-web: "Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador."
+    kavita: "Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo."
 - id: g-servidores-mcp-de-navegador
   titulo: Servidores MCP de navegador
   miembros:
   - chrome-devtools-mcp
   - playwright-mcp
+  cuando:
+    playwright-mcp: "Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright."
+    chrome-devtools-mcp: "Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real."
 - id: g-obsidian-como-segundo-cerebro-para-agentes
   titulo: Obsidian como segundo cerebro para agentes
   miembros:
   - claude-obsidian
   - obsidian-second-brain
+  cuando:
+    claude-obsidian: "Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada."
+    obsidian-second-brain: "Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda."
 - id: g-agentes-de-codigo-en-el-editor
   titulo: Agentes de código en el editor
   miembros:
   - cline
   - kilocode
+  cuando:
+    kilocode: "Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor."
+    cline: "Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI."
 - id: g-crawlee-node-js-y-python
   titulo: Crawlee (Node.js y Python)
   miembros:
   - crawlee
   - crawlee-python
+  cuando:
+    crawlee: "Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee."
+    crawlee-python: "Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos."
 - id: g-bloqueo-de-ip-por-comportamiento
   titulo: Bloqueo de IP por comportamiento
   miembros:
   - crowdsec
   - fail2ban
+  cuando:
+    fail2ban: "Si proteges un solo servidor y basta con bloquear IP a partir de sus propios logs (SSH, web), sin cuentas ni servicios externos."
+    crowdsec: "Si proteges varios servicios o servidores y quieres compartir y recibir una lista comunitaria de IP maliciosas, con WAF opcional."
 - id: g-etiquetado-de-datos-para-vision
   titulo: Etiquetado de datos para visión
   miembros:
   - cvat
   - label-studio
+  cuando:
+    cvat: "Si tu equipo anota mucho video, imagen o 3D con preanotación por modelos y exporta a COCO o YOLO."
+    label-studio: "Si etiquetas imagen, texto, audio o series temporales y quieres empezar con un solo contenedor."
 - id: g-intercambio-de-rostros
   titulo: Intercambio de rostros
   miembros:
   - deep-live-cam
   - facefusion
+  cuando:
+    facefusion: "Si haces posproducción de material grabado y quieres también mejorar caras o sincronizar labios."
+    deep-live-cam: "Si necesitas el efecto en directo sobre webcam o video, con el consentimiento de quien aparece."
 - id: g-pizarras-y-diagramas-a-mano-alzada
   titulo: Pizarras y diagramas a mano alzada
   miembros:
   - excalidraw
   - tldraw
+  cuando:
+    tldraw: "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción."
+    excalidraw: "Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada."
 - id: g-colecciones-de-prompts
   titulo: Colecciones de prompts
   miembros:
   - fabric
   - prompts-chat
+  cuando:
+    fabric: "Si quieres aplicar patrones de prompts a textos desde la terminal."
+    prompts-chat: "Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar."
 - id: g-sdks-de-mcp-en-python
   titulo: SDKs de MCP en Python
   miembros:
   - fastmcp
   - mcp-python-sdk
+  cuando:
+    mcp-python-sdk: "Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP."
+    fastmcp: "Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas."
 - id: g-help-desk-y-tickets
   titulo: Help desk y tickets
   miembros:
   - freescout
   - zammad
+  cuando:
+    zammad: "Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda."
+    freescout: "Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido."
 - id: g-lectores-rss-auto-hospedados
   titulo: Lectores RSS auto-hospedados
   miembros:
   - freshrss
   - miniflux
+  cuando:
+    miniflux: "Si prefieres un lector minimalista sobre PostgreSQL con pocas funciones que mantener."
+    freshrss: "Si quieres un lector RSS para varios usuarios, con extensiones y compatibilidad con apps móviles."
 - id: g-deteccion-de-secretos-en-repos
   titulo: Detección de secretos en repos
   miembros:
   - gitleaks
   - trufflehog
+  cuando:
+    trufflehog: "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas."
+    gitleaks: "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git."
 - id: g-paneles-osint-sobre-globo-3d
   titulo: Paneles OSINT sobre globo 3D
   miembros:
   - gods-eye-view
   - osiris
+  cuando:
+    osiris: "Si quieres seguir noticias y eventos mundiales, como vuelos o sismos, en un panel con mapa integrado."
+    gods-eye-view: "Si quieres explorar capas de datos públicos geolocalizados sobre un globo 3D en el navegador."
 - id: g-escaneres-de-vulnerabilidades-de-contenedores
   titulo: Escáneres de vulnerabilidades de contenedores
   miembros:
   - grype
   - trivy
+  cuando:
+    grype: "Si ya generas SBOM con Syft y quieres un escáner centrado solo en vulnerabilidades de paquetes."
+    trivy: "Si quieres una sola herramienta que revise imágenes, repositorios, IaC, secretos y licencias."
 - id: g-cracking-de-contrasenas
   titulo: Cracking de contraseñas
   miembros:
@@ -845,126 +1058,201 @@ grupos:
   miembros:
   - headroom
   - rtk
+  cuando:
+    headroom: "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP."
+    rtk: "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto."
 - id: g-redes-privadas-tipo-mesh-wireguard
   titulo: Redes privadas tipo mesh (WireGuard)
   miembros:
   - headscale
   - netbird
+  cuando:
+    headscale: "Si ya usas los clientes de Tailscale y quieres alojar tú el servidor de control."
+    netbird: "Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso."
 - id: g-automatizacion-por-eventos-auto-hospedada
   titulo: Automatización por eventos auto-hospedada
   miembros:
   - huginn
   - node-red
+  cuando:
+    huginn: "Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones."
+    node-red: "Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT."
 - id: g-gestion-de-fotos-auto-hospedada
   titulo: Gestión de fotos auto-hospedada
   miembros:
   - immich
   - photoprism
+  cuando:
+    photoprism: "Si ya tienes un archivo de fotos y quieres organizarlo y etiquetarlo desde el navegador."
+    immich: "Si quieres sustituir Google Photos con copia automática de fotos y vídeos desde el móvil."
 - id: g-skills-para-redes-sociales
   titulo: Skills para redes sociales
   miembros:
   - instagram-agent-skill
   - linkedin-agent-skill
+  cuando:
+    linkedin-agent-skill: "Si preparas publicaciones y comentarios para LinkedIn y los publicas a mano."
+    instagram-agent-skill: "Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram."
 - id: g-interfaces-de-creacion-de-imagenes
   titulo: Interfaces de creación de imágenes
   miembros:
   - invokeai
   - krita-ai-diffusion
+  cuando:
+    krita-ai-diffusion: "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa."
+    invokeai: "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos."
 - id: g-notebooks
   titulo: Notebooks
   miembros:
   - jupyterlab
   - marimo
+  cuando:
+    jupyterlab: "Si necesitas el formato .ipynb estándar, sus extensiones o compatibilidad con cursos y servidores que usan Jupyter."
+    marimo: "Si quieres notebooks guardados como archivos .py, fáciles de versionar en Git, reactivos y publicables como app."
 - id: g-pruebas-de-carga
   titulo: Pruebas de carga
   miembros:
   - k6
   - locust
+  cuando:
+    k6: "Si prefieres escribir los escenarios en JavaScript, fijar umbrales para CI o enviar resultados a Grafana."
+    locust: "Si tu equipo programa en Python y quiere escribir los escenarios de usuario como código Python, con una interfaz web para seguir la prueba."
 - id: g-gestores-de-contrasenas
   titulo: Gestores de contraseñas
   miembros:
   - keepassxc
   - vaultwarden
+  cuando:
+    vaultwarden: "Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio."
+    keepassxc: "Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor."
 - id: g-motores-de-navegador-independientes
   titulo: Motores de navegador independientes
   miembros:
   - ladybird
   - servo
+  cuando:
+    servo: "Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación."
+    ladybird: "Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario."
 - id: g-mapas-web-interactivos
   titulo: Mapas web interactivos
   miembros:
   - leaflet
   - maplibre
+  cuando:
+    maplibre: "Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox."
+    leaflet: "Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins."
 - id: g-aprender-llm-desde-cero
   titulo: Aprender LLM desde cero
   miembros:
   - llm-course
   - llms-from-scratch
+  cuando:
+    llm-course: "Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab."
+    llms-from-scratch: "Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch."
 - id: g-componentes-animados-para-react
   titulo: Componentes animados para React
   miembros:
   - magicui
   - react-bits
+  cuando:
+    magicui: "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT."
+    react-bits: "Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause."
 - id: g-busqueda-de-usuarios-en-redes-sociales
   titulo: Búsqueda de usuarios en redes sociales
   miembros:
   - maigret
   - sherlock
+  cuando:
+    maigret: "Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización."
+    sherlock: "Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet."
 - id: g-animaciones-matematicas-manim
   titulo: Animaciones matemáticas (Manim)
   miembros:
   - manim
   - manim-community
+  cuando:
+    manim: "Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl)."
+    manim-community: "Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad."
 - id: g-servidores-mcp-de-neo4j
   titulo: Servidores MCP de Neo4j
   miembros:
   - mcp-neo4j
   - neo4j-mcp
+  cuando:
+    mcp-neo4j: "Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs."
+    neo4j-mcp: "Si quieres el servidor oficial de Neo4j para leer el esquema del grafo y ejecutar consultas Cypher."
 - id: g-sdks-de-mcp-en-typescript
   titulo: SDKs de MCP en TypeScript
   miembros:
   - mcp-typescript-sdk
   - mcp-use
+  cuando:
+    mcp-typescript-sdk: "Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP."
+    mcp-use: "Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python."
 - id: g-generacion-automatica-de-videos-cortos
   titulo: Generación automática de videos cortos
   miembros:
   - moneyprinterturbo
   - short-video-factory
+  cuando:
+    short-video-factory: "Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino."
+    moneyprinterturbo: "Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local."
 - id: g-paneles-para-coordinar-equipos-de-agentes
   titulo: Paneles para coordinar equipos de agentes
   miembros:
   - multica
   - paperclip
+  cuando:
+    multica: "Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso."
+    paperclip: "Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio."
 - id: g-transcripcion-con-modelos-nvidia-y-alineacion
   titulo: Transcripción con modelos NVIDIA y alineación
   miembros:
   - nemo
   - whisperx
+  cuando:
+    nemo: "Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA."
+    whisperx: "Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face)."
 - id: g-fotogrametria-con-drones
   titulo: Fotogrametría con drones
   miembros:
   - odm
   - webodm
+  cuando:
+    odm: "Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores."
+    webodm: "Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal."
 - id: g-editores-visuales-de-diseno-con-ia
   titulo: Editores visuales de diseño con IA
   miembros:
   - onlook
   - open-design
+  cuando:
+    onlook: "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real."
+    open-design: "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo."
 - id: g-alternativas-a-notebooklm
   titulo: Alternativas a NotebookLM
   miembros:
   - open-notebook
   - surfsense
+  cuando:
+    surfsense: "Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio."
+    open-notebook: "Si quieres un cuaderno de fuentes privado al estilo NotebookLM para resumir, conversar y generar audio."
 - id: g-gestores-de-sesiones-de-agentes-de-codigo
   titulo: Gestores de sesiones de agentes de código
   miembros:
   - opencode-manager
   - t3code
+  cuando:
+    opencode-manager: "Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas."
+    t3code: "Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina."
 - id: g-aprendizaje-por-refuerzo-para-llm
   titulo: Aprendizaje por refuerzo para LLM
   miembros:
   - openrlhf
   - verl
+  cuando:
+    openrlhf: "Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono."
+    verl: "Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang."
 - id: g-listas-de-payloads-y-diccionarios
   titulo: Listas de payloads y diccionarios
   miembros:
@@ -975,21 +1263,33 @@ grupos:
   miembros:
   - pdfcraft
   - stirling-pdf
+  cuando:
+    pdfcraft: "Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada."
+    stirling-pdf: "Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API."
 - id: g-generacion-de-presentaciones-con-ia
   titulo: Generación de presentaciones con IA
   miembros:
   - ppt-master
   - presenton
+  cuando:
+    presenton: "Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones."
+    ppt-master: "Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable."
 - id: g-de-diseno-o-captura-a-codigo
   titulo: De diseño o captura a código
   miembros:
   - screenshot-to-code
   - stitch-sdk
+  cuando:
+    stitch-sdk: "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código."
+    screenshot-to-code: "Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue."
 - id: g-servidores-de-inferencia-de-alto-rendimiento
   titulo: Servidores de inferencia de alto rendimiento
   miembros:
   - sglang
   - vllm
+  cuando:
+    sglang: "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime."
+    vllm: "Si necesitas un servidor general de inferencia de LLM en GPU."
 - id: g-pentesting-autonomo-con-agentes
   titulo: Pentesting autónomo con agentes
   miembros:
@@ -1000,6 +1300,9 @@ grupos:
   miembros:
   - swr
   - tanstack-query
+  cuando:
+    swr: "Si solo necesitas lecturas en caché que se revalidan solas en una app React o Next.js, con una API mínima."
+    tanstack-query: "Si tu app lee y modifica datos del servidor con caché, reintentos, paginación y mutaciones, en React u otros frameworks."
 - id: g-waf-compatibles-con-seclang
   titulo: WAF compatibles con SecLang y el OWASP CRS
   miembros:

@@ -48,7 +48,7 @@ Grupo **Motores para correr LLM en local**: llamafile ocupa la posición 4 de 5 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Ollama](ollama.md) ⭐ recomendado | 85 | Si quieres la forma más sencilla de descargar y servir modelos locales con API compatible. |
+| 1 | [Ollama](ollama.md) ⭐ recomendado | 85 | Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI. |
 | 2 | [llama.cpp](llama-cpp.md) | 78 | Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento. |
 | 3 | [LocalAI](localai.md) | 72 | Si quieres un servidor compatible con OpenAI para texto, imagen y voz en un contenedor. |
 | 4 | **llamafile** (esta ficha) | 53 | Si quieres distribuir un modelo como un solo ejecutable que funciona en cualquier sistema. |
@@ -130,7 +130,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [Ollama](ollama.md) | 187k | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. |
+| [Ollama](ollama.md) | 187k | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. |
 | [llama.cpp](llama-cpp.md) | 135k | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi cualquier equipo. |
 | [KoboldCpp](koboldcpp.md) | 12.3k | Ejecutable único basado en llama.cpp para correr modelos GGUF en local con interfaz web KoboldAI Lite y APIs compatibles con OpenAI y Ollama. |
 

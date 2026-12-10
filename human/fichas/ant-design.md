@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Es muy madura (versión 6.7.0, ~100k estrellas), está escrita en TypeScript y se financia con patrocinios en Open Collective.
+Lenguaje de diseño empresarial y biblioteca de componentes React (MIT) de Ant Group. Está escrita en TypeScript y se financia con patrocinios en Open Collective.
 
 ## ¿Qué hace?
 
@@ -48,7 +48,7 @@ Grupo **Bibliotecas de componentes React**: Ant Design ocupa la posición 1 de 6
 |---:|---|---:|---|
 | 1 | **Ant Design** (esta ficha) ⭐ recomendado | 77 | Si construyes paneles empresariales densos en datos. |
 | 2 | [ui](ui.md) | 73 | Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui). |
-| 3 | [Material UI](mui.md) | 70 | Si quieres Material Design y la biblioteca de componentes React más usada. |
+| 3 | [Material UI](mui.md) | 70 | Si quieres componentes React que sigan Material Design de Google. |
 | 4 | [Chakra UI](chakra-ui.md) | 64 | Si priorizas accesibilidad y estilos por props. |
 | 5 | [heroui](heroui.md) | 62 | Si quieres componentes bonitos sobre Tailwind (antes NextUI). |
 | 6 | [Mantine](mantine.md) | 58 | Si quieres componentes y hooks completos con buena documentación y poca configuración. |

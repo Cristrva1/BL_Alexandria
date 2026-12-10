@@ -82,9 +82,7 @@ role=runtime · exec=hybrid · setup=medium · mcp=False · prov=openai,anthropi
 **Instalación** [+]:
 
 ```
-pip install agent-framework
-# This installs the standard package set; install `agent-framework-lab` separately for experimental modules.
-# It may take a minute on first install on Windows.
+python -m pip install agent-framework==1.26.0
 ```
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._

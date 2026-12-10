@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Es muy activo (~35k estrellas, v2.1.0).
+Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.
 
 ## ¿Qué hace?
 

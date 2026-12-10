@@ -20,7 +20,7 @@ Herramienta de programación low-code para aplicaciones basadas en eventos, proy
 
 ## ¿Qué hace?
 
-Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Es muy usado en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.
+Conecta dispositivos, APIs y servicios en línea dibujando flujos en el navegador. Se usa en IoT, domótica, integración de APIs y automatizaciones ligeras; su biblioteca comunitaria ofrece miles de nodos, flujos compartidos y colecciones listas para importar.
 
 ## ¿Cómo lo hace?
 
@@ -47,8 +47,8 @@ Grupo **Automatización por eventos auto-hospedada**: Node-RED ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Node-RED** (esta ficha) ⭐ recomendado | 64 | Si buscas esto: editor visual de flujos por eventos para IoT, APIs y automatizaciones ligeras en Node.js. |
-| 2 | [huginn](huginn.md) | 60 | Si buscas esto: sistema de agentes self-hosted para automatizar tareas online y reaccionar a eventos, a menudo descrito como un "IFTTT/Zapier que controlas tú". |
+| 1 | **Node-RED** (esta ficha) ⭐ recomendado | 64 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
+| 2 | [huginn](huginn.md) | 60 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-vLLM, motor de inferencia y servicio de LLM nacido en el Sky Computing Lab de UC Berkeley y mantenido por una comunidad amplia. Licencia Apache-2.0. Es uno de los proyectos open source de IA más activos (~97k estrellas; última versión candidata v0.33.0rc3).
+vLLM, motor de inferencia y servicio de LLM nacido en el Sky Computing Lab de UC Berkeley y mantenido por una comunidad amplia. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **Servidores de inferencia de alto rendimiento**: vLLM ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **vLLM** (esta ficha) ⭐ recomendado | 79 | Si buscas esto: motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de memoria en GPU. |
-| 2 | [SGLang](sglang.md) | 68 | Si buscas esto: framework de servicio de alto rendimiento para LLM y modelos multimodales. |
+| 1 | **vLLM** (esta ficha) ⭐ recomendado | 79 | Si necesitas un servidor general de inferencia de LLM en GPU. |
+| 2 | [SGLang](sglang.md) | 68 | Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime. |
 
 ## Acceso, coste y equipo
 

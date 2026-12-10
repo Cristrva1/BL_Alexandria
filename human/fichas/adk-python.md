@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Muy activo (v2.14.1), con versiones en Java, Kotlin, Go y TypeScript.
+Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Tiene versiones en Java, Kotlin, Go y TypeScript.
 
 ## ¿Qué hace?
 

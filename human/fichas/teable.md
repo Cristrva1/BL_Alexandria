@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Proyecto muy activo que se posiciona como alternativa a Airtable sobre PostgreSQL.
+Plataforma de base de datos sin código de código abierto mantenida por Teable (teableio). El núcleo es AGPL-3.0 y los paquetes compartidos MIT; las funciones Enterprise se activan con licencia comercial. Se posiciona como alternativa a Airtable sobre PostgreSQL.
 
 ## ¿Qué hace?
 

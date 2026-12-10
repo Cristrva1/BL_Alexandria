@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION). Tiene ~31k estrellas y está activa (3.9.2).
+FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Intercambio de rostros**: FaceFusion ocupa la posición 2 de 2 (alternat
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Deep-Live-Cam](deep-live-cam.md) ⭐ recomendado | 75 | Si buscas esto: herramienta de face swap y deepfake en tiempo real a partir de una sola imagen, aplicable a webcam o video. |
-| 2 | **FaceFusion** (esta ficha) | 56 | Si buscas esto: plataforma para intercambio y mejora de rostros en imágenes y video. |
+| 1 | [Deep-Live-Cam](deep-live-cam.md) ⭐ recomendado | 75 | Si necesitas el efecto en directo sobre webcam o video, con el consentimiento de quien aparece. |
+| 2 | **FaceFusion** (esta ficha) | 56 | Si haces posproducción de material grabado y quieres también mejorar caras o sincronizar labios. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. Muy usada; el README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
+Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **Detección de secretos en repos**: Gitleaks ocupa la posición 1 de 2 (r
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Gitleaks** (esta ficha) ⭐ recomendado | 63 | Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI. |
-| 2 | [TruffleHog](trufflehog.md) | 61 | Si buscas esto: busca, clasifica, verifica y analiza credenciales filtradas en git, chats, wikis, logs, almacenes de objetos y sistemas de archivos. |
+| 1 | **Gitleaks** (esta ficha) ⭐ recomendado | 63 | Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git. |
+| 2 | [TruffleHog](trufflehog.md) | 61 | Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas. |
 
 ## Acceso, coste y equipo
 

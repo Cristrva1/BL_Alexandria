@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. Es muy maduro (~46k estrellas, 1.67.0) y ahora se presenta como «agent-native».
+Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».
 
 ## ¿Qué hace?
 

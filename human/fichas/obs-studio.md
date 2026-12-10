@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OBS Studio, software libre para grabar y transmitir vídeo en directo. Licencia GPL-2.0 o posterior. Es muy maduro (~80k estrellas, 33.0.1).
+OBS Studio, software libre para grabar y transmitir vídeo en directo. Licencia GPL-2.0 o posterior.
 
 ## ¿Qué hace?
 

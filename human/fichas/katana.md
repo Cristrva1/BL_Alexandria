@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Muy activo y orientado a reconocimiento de seguridad.
+Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 
 ## ¿Qué hace?
 

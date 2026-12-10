@@ -4,7 +4,7 @@
 
 | | [E2B](../fichas/e2b.md) | [sandbox](../fichas/sandbox.md) |
 |---|---|---|
-| Qué hace | Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas. | Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
+| Qué hace | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado. |
 | ⭐ Estrellas | 14.9k | 6.3k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Ejecutar código aislado de una app; Preparar un entorno temporal para un agente | Tu objetivo encaja con estos ejemplos: Probar herramientas de un agente en un contenedor; Consultar una interfaz de navegador aislada |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

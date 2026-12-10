@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. Es popular (~12k estrellas, sin releases) y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
+Reader, de Jina AI: convierte cualquier URL en entrada apta para LLM y busca en la web. Licencia Apache-2.0. No publica releases y el código abierto se resincronizó con el SaaS en abril de 2026 sin la capa de almacenamiento.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **Crawlers que entregan contenido listo para LLM**: Jina Reader ocupa la p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [crawl4ai](crawl4ai.md) ⭐ recomendado | 72 | Si buscas esto: librería open-source de crawling y extracción web a gran escala con foco en fiabilidad, velocidad y costo, pensada explícitamente para generar datos listos para IA. |
-| 2 | [firecrawl](firecrawl.md) | 71 | Si buscas esto: convierte páginas autorizadas en Markdown y mapas de enlaces mediante un programa local, un servidor autoalojado o el servicio de Firecrawl. |
-| 3 | **Jina Reader** (esta ficha) | 52 | Si buscas esto: servicio que convierte cualquier URL en Markdown listo para LLM con solo anteponer r.jina.ai. |
+| 1 | [crawl4ai](crawl4ai.md) ⭐ recomendado | 72 | Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago. |
+| 2 | [firecrawl](firecrawl.md) | 71 | Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0. |
+| 3 | **Jina Reader** (esta ficha) | 52 | Si solo necesitas convertir una URL suelta en Markdown sin instalar nada, anteponiendo r.jina.ai a la dirección. |
 
 ## Acceso, coste y equipo
 

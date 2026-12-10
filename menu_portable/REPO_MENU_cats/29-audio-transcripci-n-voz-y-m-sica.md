@@ -16,7 +16,7 @@ role=platform · exec=local · setup=heavy · mcp=False · prov=— · tags=musi
 - Modelos locales: Modelos locales documentados. CUDA es recomendado y existen rutas MPS, ROCm, XPU o CPU; disponibilidad de una ruta no garantiza igual velocidad o memoria en todas
 - Coste: Sin pago a un modelo en la ruta básica. La ejecución local no necesita API de pago; hardware y modelos tienen sus costes y condiciones; el servicio web tiene términos independientes
 - Equipo: Preparación según la ruta elegida. Python 3.11–3.12; uv; modelo y equipo compatibles; espacio para descarga
-**Repo:** https://github.com/ace-step/ACE-Step-1.5
+**Repo:** https://github.com/ACE-Music/ACE-Step-1.5
 
 **Instalación** [+]:
 
@@ -424,7 +424,7 @@ role=app · exec=local · setup=medium · mcp=False · prov=local · tags=tts,au
 - Modelos locales: Modelos locales documentados. El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma
 - Coste: Sin pago a un modelo en la ruta básica. La ruta propia no exige API; GPU, datos y licencias de componentes aparte
 - Equipo: Preparación según la ruta elegida. Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea
-**Repo:** https://github.com/RVC-Boss/GPT-SoVITS
+**Repo:** https://github.com/bilibili/GPT-SoVITS
 
 **Instalación** [+]:
 
@@ -577,7 +577,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `nemo`
 role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=stt,tts,audio,python
 
-**Qué es:** Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.
+**Qué es:** Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.
 **Stack:** uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. Ejecución propia sin API obligatoria; GPU, pesos y datasets tienen condiciones independientes
@@ -610,7 +610,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `omnivoice-studio`
 role=app · exec=local · setup=medium · mcp=False · prov=— · tags=tts,audio,python
 
-**Qué es:** App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.
+**Qué es:** App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.
 **Stack:** Instalador VoiceStudio para tu sistema; modelos; almacenamiento; voces autorizadas
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La app AGPL puede usarse incluso comercialmente bajo sus términos; existe una edición cerrada comercial y pesos o voces con licencias separadas
@@ -916,7 +916,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `voxcpm`
 role=runtime · exec=local · setup=heavy · mcp=False · prov=— · tags=tts,audio,python
 
-**Qué es:** VoxCPM2: modelos y herramientas locales de TTS multilingüe,diseño y adaptación de voz.
+**Qué es:** VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz.
 **Stack:** Python >=3.10 y <3.13; PyTorch >=2.5; CUDA según ruta; pesos; audio autorizado
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. El README declara código y pesos Apache-2.0; hardware y datos propios siguen teniendo costes y permisos

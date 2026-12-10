@@ -24,7 +24,13 @@ def test_verified_stars_resolve_to_their_github_identity():
         repo = catalog.get(star["catalog_id"])
         assert repo is not None, star["full_name"]
         assert repo["github_id"] == star["github_id"]
-        assert repo["gh"].lower() == star["full_name"].lower()
+        if repo["gh"].lower() != star["full_name"].lower():
+            # A transfer after the snapshot keeps the GitHub id and must be recorded with its evidence.
+            github, review = repo.get("descripcion_github") or {}, repo["editorial_review"]
+            assert star["full_name"].lower() == (github.get("previous_name_with_owner") or "").lower(), star["full_name"]
+            assert repo["gh"].lower() == github["name_with_owner"].lower(), star["full_name"]
+            assert min(github["checked_at"], review["checked_at"]) > snapshot["checked_at"], star["full_name"]
+            assert f"github.com/{star['full_name'].lower()}/" in (review.get("previous_source") or "").lower(), star["full_name"]
         assert repo["starred_by"] == snapshot["user"]
 
 

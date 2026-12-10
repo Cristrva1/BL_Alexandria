@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. Muy activo; GitHub no detecta licencia de repositorio.
+Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.
 
 ## ¿Qué hace?
 

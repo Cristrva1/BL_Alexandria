@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (noviembre de 2026, ~1.5k estrellas) y tiene app de escritorio.
+agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (creado en noviembre de 2026) y tiene app de escritorio.
 
 ## ¿Qué hace?
 

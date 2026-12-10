@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Navegador y decompilador de ensamblados .NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Es muy maduro (~27k estrellas, v11.2) y su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
+Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
 
 ## ¿Qué hace?
 

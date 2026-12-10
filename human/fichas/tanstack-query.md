@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://tanstack.com/query/lates
 
 ## ¿Qué es?
 
-Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Proyecto maduro (desde 2019), ~50k estrellas, con publicaciones frecuentes (última: noviembre de 2026).
+Biblioteca de gestión de estado asíncrono de TanStack (antes React Query), en TypeScript con licencia MIT. Existe desde 2019 y publica versiones con frecuencia.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **Obtención de datos en React**: TanStack Query ocupa la posición 1 de 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **TanStack Query** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: biblioteca para obtener, cachear, sincronizar y actualizar datos del servidor en React, Vue, Solid, Svelte, Angular y otros frameworks. |
-| 2 | [swr](swr.md) | 59 | Si buscas esto: librería de data fetching para React (stale-while-revalidate) que sirve datos cacheados al instante y los revalida en segundo plano. |
+| 1 | **TanStack Query** (esta ficha) ⭐ recomendado | 74 | Si tu app lee y modifica datos del servidor con caché, reintentos, paginación y mutaciones, en React u otros frameworks. |
+| 2 | [swr](swr.md) | 59 | Si solo necesitas lecturas en caché que se revalidan solas en una app React o Next.js, con una API mínima. |
 
 ## Acceso, coste y equipo
 

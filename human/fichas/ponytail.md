@@ -2,7 +2,7 @@
 
 # 🧭 Ponytail
 
-> Skill que hace que tu agente de código piense como un senior minimalista: el mejor código es el que no escribes.
+> Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Activa (v5.3.3); sus benchmarks son del propio proyecto.
+Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.
 
 ## ¿Qué hace?
 
-Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. El README dice que, frente a no usarla, reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens [DATO NO VERIFICADO: benchmark propio en Claude Code, 39 tareas].
+Antes de escribir código, sube una «escalera» de preguntas (¿hace falta?, ¿ya existe en el código?, ¿lo resuelve la plataforma?) y nunca recorta validación, gestión de errores, seguridad ni accesibilidad. Según el benchmark del propio autor (39 tareas en Claude Code, con y sin la skill), reduce un 53 % el código, un 41 % el tiempo, un 26 % el coste y un 45 % los tokens; no es una medición independiente.
 
 ## ¿Cómo lo hace?
 

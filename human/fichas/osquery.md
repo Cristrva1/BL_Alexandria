@@ -81,7 +81,7 @@ Sin comando de instalación literal en el README ni en la documentación revisad
 
 ## Tu primera prueba
 
-Instala el paquete desde https://osquery.io/downloads y abre `osqueryi` con una query de prueba..
+Instala el paquete desde https://github.com/osquery/osquery/releases/latest y abre `osqueryi` con una query de prueba..
 
 **Qué comprobar:** Ves filas SQL del host..
 

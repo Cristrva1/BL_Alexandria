@@ -64,36 +64,6 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `yfinance`, `jupyterlab`, `claude-code`, `openbb`
 **Alternativas (elige una):** `vectorbt`
 
-## `binance-trader`
-role=app · exec=cloud · setup=medium · mcp=False · prov=— · tags=finanzas,arbitrage,binance,bitcoin,btc,cryptocurrency,trade,python
-
-**Qué es:** Bot experimental de Python para estudiar estrategias y automatización con la API de Binance.
-**Stack:** Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado
-**Acceso y costes:**
-- API de IA: Sin clave propia de API de IA en la ruta básica. No usa LLM; operaciones, datos, red y exchange tienen costes propios
-- Claude Code: Integración no documentada
-- Codex: Integración no documentada
-- Antigravity: Integración no documentada
-- Modelos locales: La función básica no necesita un modelo. Bot experimental con documentación antigua; no se confirma que sus endpoints funcionen hoy ni que tenga una simulación completa
-- Coste: El coste depende del proveedor o la ruta. No usa LLM; operaciones, datos, red y exchange tienen costes propios
-- Equipo: Preparación según la ruta elegida. Python y dependencias históricas; API Binance solo para funciones privadas; entorno aislado
-**Repo:** https://github.com/yasinkuyu/binance-trader
-
-**Instalación** [?]:
-
-```
-Seguir la instalación original: https://github.com/yasinkuyu/binance-trader/blob/master/README.md
-```
-
-_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
-
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar una estrategia de ejemplo; Analizar cómo se conecta un bot a un exchange
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Examina la configuración y localiza las llamadas de lectura y de creación de órdenes sin activar el bot
-**Qué comprobar:** Puedes identificar qué credenciales y acciones afectarán una cuenta
-Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ccxt`, `vectorbt`, `coolify`
-
 ## `ccxt`
 role=library · exec=local · setup=medium · mcp=True · prov=— · tags=bots,library,python
 

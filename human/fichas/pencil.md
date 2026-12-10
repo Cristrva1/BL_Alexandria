@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://www.pencil2d.org/doc/use
 
 ## ¿Qué es?
 
-Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Tiene ~1.9k estrellas y su última release es v0.7.2 (marzo de 2026).
+Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Su última release es v0.7.2 (marzo de 2026).
 
 ## ¿Qué hace?
 

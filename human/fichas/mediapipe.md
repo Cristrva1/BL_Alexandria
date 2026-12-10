@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MediaPipe, framework de Google AI Edge para ML en dispositivo. Licencia Apache-2.0. Es maduro (~38k estrellas, v1.2.3).
+MediaPipe, framework de Google AI Edge para ML en dispositivo. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

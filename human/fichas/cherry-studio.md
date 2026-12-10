@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise); muy activa (v2.2.2).
+Estación de trabajo de IA de escritorio para Windows, macOS y Linux, de CherryHQ, con app móvil aparte. La edición comunitaria es AGPL-3.0 (el uso comercial se permite cumpliendo la AGPL; hay licencia comercial y una edición Enterprise).
 
 ## ¿Qué hace?
 
@@ -46,7 +46,7 @@ Grupo **Interfaces de chat con LLM**: Cherry Studio ocupa la posición 2 de 8 (a
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres la interfaz más completa para Ollama o APIs, multiusuario y con RAG. |
+| 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG. |
 | 2 | **Cherry Studio** (esta ficha) | 72 | Si quieres un cliente de escritorio para muchos proveedores con asistentes predefinidos. |
 | 3 | [LobeHub](lobehub.md) | 70 | Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo. |
 | 4 | [LibreChat](librechat.md) | 69 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |

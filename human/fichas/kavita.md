@@ -46,8 +46,8 @@ Grupo **Bibliotecas de libros y cómics**: Kavita ocupa la posición 1 de 2 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Kavita** (esta ficha) ⭐ recomendado | 57 | Si buscas esto: servidor de lectura rápido y multiplataforma para manga, cómics y libros, con lector web, usuarios, OPDS y metadatos. |
-| 2 | [Calibre-Web](calibre-web.md) | 42 | Si buscas esto: aplicación web para explorar, leer y descargar libros electrónicos de una base de datos de Calibre, con usuarios, OPDS y lector en el navegador. |
+| 1 | **Kavita** (esta ficha) ⭐ recomendado | 57 | Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo. |
+| 2 | [Calibre-Web](calibre-web.md) | 42 | Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador. |
 
 ## Acceso, coste y equipo
 

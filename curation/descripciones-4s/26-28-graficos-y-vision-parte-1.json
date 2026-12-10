@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "scenejs": {
-   "que_es": "Scene.js, biblioteca JavaScript y CSS de animación basada en líneas de tiempo, de @daybrush. Licencia MIT. Tiene ~2.8k estrellas y no se actualiza desde junio de 2023 (1.10.3).",
+   "que_es": "Scene.js, biblioteca JavaScript y CSS de animación basada en líneas de tiempo, de @daybrush. Licencia MIT. Su último commit es de junio de 2023 (1.10.3).",
    "que_hace": "Organiza animaciones de propiedades CSS y objetos JS en escenas y fotogramas clave con control de reproducción. Con `@scenejs/media` también sincroniza audio y vídeo.",
    "como_lo_hace": "Se instala con `npm install scenejs` o desde CDN. Forma parte del ecosistema de @daybrush (Moveable, Selecto).",
    "combina_con": [
@@ -39,7 +39,7 @@
    }
   },
   "filament": {
-   "que_es": "Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0. Es maduro (~21k estrellas, v1.80.1).",
+   "que_es": "Filament, motor de renderizado físicamente basado (PBR) en tiempo real de Google. Licencia Apache-2.0.",
    "que_hace": "Renderiza en Android, iOS, Linux, macOS, Windows y WebAssembly con materiales PBR, iluminación basada en imagen, sombras y postprocesado, priorizando tamaño y eficiencia en Android. Incluye un visor y una librería glTF (gltfio).",
    "como_lo_hace": "Se descargan las releases estables o se compila con CMake. Soporta Vulkan, Metal, OpenGL y WebGL, y trae herramientas como `matc` (compilador de materiales) y `cmgen` (mapas de entorno).",
    "combina_con": [
@@ -80,7 +80,7 @@
    }
   },
   "ozz-animation": {
-   "que_es": "ozz-animation, biblioteca C++ open source de animación esquelética 3D con herramientas, de @guillaumeblanc. El README indica licencia MIT (GitHub muestra NOASSERTION). Es madura (~3.1k estrellas, 0.17.0).",
+   "que_es": "ozz-animation, biblioteca C++ open source de animación esquelética 3D con herramientas, de @guillaumeblanc. El README indica licencia MIT (GitHub muestra NOASSERTION).",
    "que_hace": "Ofrece reproducción de animación de personajes en runtime (carga, muestreo, mezcla), independiente del renderer y del motor de juego, centrada en rendimiento y memoria.",
    "como_lo_hace": "Incluye herramientas para convertir desde glTF, FBX, Collada, OBJ, 3ds o DXF a estructuras optimizadas, y librerías offline. Se compila con CMake.",
    "combina_con": [
@@ -115,7 +115,7 @@
    }
   },
   "zdog": {
-   "que_es": "Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia. Tiene ~11k estrellas y no se actualiza desde julio de 2023 (v1.1.1).",
+   "que_es": "Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia. Su último commit en la rama principal es de enero de 2022 (versión 1.1.3, la última publicada en npm).",
    "que_hace": "Dibuja y anima ilustraciones 3D simples con formas planas y redondeadas sobre canvas o SVG. Es muy ligero.",
    "como_lo_hace": "Se instala con `npm install zdog` o descargando el script. La documentación y demos están en zzz.dog.",
    "combina_con": [
@@ -156,7 +156,7 @@
    }
   },
   "awesome-cad": {
-   "que_es": "Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Es reciente (enero de 2026) y de nicho (~240 estrellas).",
+   "que_es": "Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.",
    "que_hace": "Organiza por categorías proyectos de CAD prácticos y reutilizables: modeladores, kernels geométricos, parsers DXF/DWG, CAD en navegador, CAD programable y herramientas con IA.",
    "como_lo_hace": "Es un README en Markdown y no requiere instalación.",
    "combina_con": [
@@ -201,7 +201,7 @@
    }
   },
   "pixelfx": {
-   "que_es": "pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Es muy reciente (octubre de 2026) y ya tiene ~7.6k estrellas.",
+   "que_es": "pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Creado en octubre de 2026.",
    "que_hace": "Ofrece efectos de fuego, explosiones, magia, clima, UI, objetos recogibles, criaturas y más, que se reproducen en vivo, se recolorean y se exportan como sprite sheets para cualquier motor. Incluye una skill de Claude Code para crear efectos nuevos con un ciclo de borrador, render, revisión y refinado.",
    "como_lo_hace": "Se instala con `npm i github:patch-gg/pixelfx` o copiando `src/core` y los efectos deseados. También funciona como bloque en Patch (patch.gg), cuya CLI se promociona en el README.",
    "combina_con": [
@@ -242,7 +242,7 @@
    }
   },
   "pencil": {
-   "que_es": "Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Tiene ~1.9k estrellas y su última release es v0.7.2 (marzo de 2026).",
+   "que_es": "Pencil2D, software libre de animación 2D tradicional dibujada a mano, desarrollado por voluntarios. Licencia GPL-2.0. Su última release es v0.7.2 (marzo de 2026).",
    "que_hace": "Permite crear animación cuadro a cuadro con gráficos bitmap y vectoriales, papel cebolla, capas, cámara y sonido. Es sencillo y ligero, pensado para animación tipo cartoon.",
    "como_lo_hace": "Hay instaladores para Windows, macOS, Linux y FreeBSD en pencil2d.org. Está construido con Qt y C++.",
    "combina_con": [
@@ -278,7 +278,7 @@
    }
   },
   "planck-js": {
-   "que_es": "Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT. Es madura (~5.3k estrellas) y está activa.",
+   "que_es": "Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT.",
    "que_hace": "Simula cuerpos rígidos, colisiones, uniones y fuerzas para juegos HTML5 multiplataforma, con código legible y editable que aprovecha el diseño de Box2D.",
    "como_lo_hace": "Se instala con `npm install planck` (o `planck-js`) y funciona en navegador y Node. Incluye un testbed para depurar.",
    "combina_con": [
@@ -318,7 +318,7 @@
    }
   },
   "react-three-rapier": {
-   "que_es": "@react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Tiene ~1.7k estrellas (v2.2.0).",
+   "que_es": "@react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Su última versión, 2.2.0, es de noviembre de 2025.",
    "que_hace": "Añade cuerpos rígidos, colisionadores, uniones y eventos de colisión a escenas R3F con una API pequeña y directa. La v2 soporta R3F v9 y React 19; con React 18 hay que usar la v1.",
    "como_lo_hace": "Se instala con `npm install @react-three/rapier` junto a `@react-three/fiber` y three.",
    "combina_con": [
@@ -354,7 +354,7 @@
    }
   },
   "regl": {
-   "que_es": "regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT. Es madura y estable (~5.6k estrellas).",
+   "que_es": "regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.",
    "que_hace": "Encapsula el estado de WebGL en comandos declarativos que combinan shaders, buffers y uniforms, eliminando el estado global mutable y reduciendo errores. Se usa en visualizaciones de datos de alto rendimiento.",
    "como_lo_hace": "Se instala con `npm i -S regl` y no tiene dependencias.",
    "combina_con": [
@@ -388,7 +388,7 @@
    }
   },
   "meshoptimizer": {
-   "que_es": "meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT. Es madura y muy usada en la industria (~8.9k estrellas, v1.3).",
+   "que_es": "meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT.",
    "que_hace": "Ofrece algoritmos de optimización de caché de vértices, overdraw y fetch, cuantización, simplificación, construcción de meshlets y compresión. Su compresión es la extensión glTF EXT_meshopt_compression.",
    "como_lo_hace": "Tiene interfaz C y C++ (usable por FFI desde otros lenguajes; en Rust, el crate meshopt). Se distribuye junto a gltfpack, CLI para optimizar glTF disponible como binario o vía npm, y clusterlod.h.",
    "combina_con": [
@@ -435,7 +435,7 @@
    }
   },
   "deep-live-cam": {
-   "que_es": "Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Tiene ~98k estrellas y versión 2.8, y vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.",
+   "que_es": "Deep-Live-Cam, herramienta de intercambio de rostros (face swap) y deepfake en tiempo real a partir de una sola imagen, de @hacksider. Licencia AGPL-3.0. Vende una versión precompilada «Ultimate» (quickstart) en deeplivecam.net.",
    "que_hace": "Sustituye rostros en webcam o vídeo en tiempo real con un clic. El README incluye un descargo ético y un filtro integrado contra contenido inapropiado, y pide consentimiento y etiquetar los deepfakes.",
    "como_lo_hace": "La instalación manual requiere conocimientos técnicos: Python (el README menciona 3.14), `pip install -r requirements.txt` y descargar los modelos ONNX `inswapper_128_fp16` y `gfpgan-1024` de Hugging Face. Soporta CUDA, CoreML (Apple Silicon) y otros proveedores de ONNX Runtime.",
    "combina_con": [
@@ -470,7 +470,7 @@
    }
   },
   "facefusion": {
-   "que_es": "FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION). Tiene ~31k estrellas y está activa (3.9.2).",
+   "que_es": "FaceFusion, plataforma de manipulación facial (intercambio y mejora de rostros) para imágenes y vídeo. Licencia OpenRAIL-AS (GitHub muestra NOASSERTION).",
    "que_hace": "Intercambia rostros, mejora caras y fotogramas, sincroniza labios y aplica otros procesadores mediante UI o CLI (`python facefusion.py [commands]`). Incluye controles de contenido.",
    "como_lo_hace": "La instalación requiere conocimientos técnicos según el propio README (docs.facefusion.io) y usa Python, ONNX Runtime con aceleración CUDA, ROCm, CoreML u OpenVINO, y FFmpeg.",
    "combina_con": [

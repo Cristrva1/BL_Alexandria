@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. Muy activa (v2.72.0); K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.
+Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.
 
 ## ¿Qué hace?
 

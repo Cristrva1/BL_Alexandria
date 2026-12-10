@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Es muy popular (~29k estrellas, v4.2.0); su versión 1.0 se incorporó al SDK oficial de Python en 2024.
+Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Su versión 1.0 se incorporó al SDK oficial de Python en 2024.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **SDKs de MCP en Python**: FastMCP ocupa la posición 1 de 2 (recomendado)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **FastMCP** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: la forma rápida y pythónica de crear servidores y clientes MCP, con auth, despliegue y pruebas. |
-| 2 | [MCP Python SDK](mcp-python-sdk.md) | 62 | Si buscas esto: sDK oficial de Python para crear servidores y clientes del Model Context Protocol. |
+| 1 | **FastMCP** (esta ficha) ⭐ recomendado | 74 | Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas. |
+| 2 | [MCP Python SDK](mcp-python-sdk.md) | 62 | Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo
 

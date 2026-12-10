@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "awesome-bigdata": {
-   "que_es": "Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT. Tiene ~15k estrellas y recibe contribuciones activas.",
+   "que_es": "Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT.",
    "que_hace": "Organiza enlaces por categorías: RDBMS, frameworks, programación distribuida, almacenes columnares, key-value, grafos, ingestión, BI, visualización, machine learning y más. Mezcla proyectos vigentes con otros históricos o descontinuados, así que conviene verificar cada uno.",
    "como_lo_hace": "Es un README en Markdown y no requiere instalación. Las contribuciones se hacen por pull request.",
    "combina_con": [
@@ -37,7 +37,7 @@
    }
   },
   "gradio": {
-   "que_es": "Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0. Es muy maduro (~44k estrellas, gradio@6.32.0).",
+   "que_es": "Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0.",
    "que_hace": "Con pocas líneas genera una interfaz (Interface o Blocks) con componentes de entrada y salida, chat (`ChatInterface`) y enlaces públicos temporales para compartir. Cada app expone además una API y un cliente Python/JS, y puede servir como servidor MCP.",
    "como_lo_hace": "Requiere Python 3.10+ y se instala con `pip install --upgrade gradio`. Se despliega en Hugging Face Spaces o en servidor propio.",
    "combina_con": [
@@ -85,7 +85,7 @@
    }
   },
   "streamlit": {
-   "que_es": "Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. Es muy maduro (~46k estrellas, 1.67.0) y ahora se presenta como «agent-native».",
+   "que_es": "Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».",
    "que_hace": "Convierte scripts Python en apps web (dashboards, herramientas de pronóstico, flujos de revisión y aprobación) sin frontend ni API separados. Gestiona interfaz, estado, caché, inicio de sesión y temas.",
    "como_lo_hace": "Se instala con `pip install streamlit` y se ejecuta con `streamlit run app.py`. Se despliega en Streamlit Community Cloud, Snowflake o servidor propio.",
    "combina_con": [
@@ -132,7 +132,7 @@
    }
   },
   "dash": {
-   "que_es": "Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Es maduro (~24k estrellas, v4.5.0) y tiene versión comercial (Dash Enterprise).",
+   "que_es": "Dash, framework de Plotly para construir apps analíticas web en Python (también R y Julia), sobre Plotly.js, React y Flask. Licencia MIT. Tiene una versión comercial, Dash Enterprise.",
    "que_hace": "Une componentes de interfaz (desplegables, sliders, gráficos) con código Python analítico mediante callbacks, sin escribir JavaScript. Tiene una galería de apps de ejemplo.",
    "como_lo_hace": "Se instala con `pip install dash` y se ejecuta como app Flask. Dash Enterprise añade despliegue y autenticación corporativa.",
    "combina_con": [
@@ -168,7 +168,7 @@
    }
   },
   "globalbuildingatlas": {
-   "que_es": "GlobalBuildingAtlas, dataset global de edificios en nivel de detalle LoD1 (polígonos, alturas y modelos 3D) del grupo zhu-xlab (TUM). Tiene licencias mixtas: polígonos ODbL más polígonos, LoD1 y mapas de altura CC BY-NC 4.0 (GitHub muestra NOASSERTION). Tiene ~2.3k estrellas (v1.0.0) y no cambia desde julio de 2026.",
+   "que_es": "GlobalBuildingAtlas, dataset global de edificios en nivel de detalle LoD1 (polígonos, alturas y modelos 3D) del grupo zhu-xlab (TUM). Tiene licencias mixtas: polígonos ODbL más polígonos, LoD1 y mapas de altura CC BY-NC 4.0 (GitHub muestra NOASSERTION). Su única release es v1.0.0 (noviembre de 2025) y su último commit es de julio de 2026.",
    "que_hace": "Ofrece polígonos y alturas de edificios a escala mundial, con un visor web. El README advierte que combinar las partes del dataset puede tener implicaciones de licencia.",
    "como_lo_hace": "Los datos se descargan por partes (`GBA.ODbLPolygon`, `GBA.Polygon`, `GBA.LoD1`, `GBA.Height`) y el código de procesamiento está en el repo. El visor web puede reiniciarse por tráfico alto.",
    "combina_con": [
@@ -203,7 +203,7 @@
    }
   },
   "hudi": {
-   "que_es": "Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0. Es madura (~6.4k estrellas, release-1.2.1).",
+   "que_es": "Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0.",
    "que_hace": "Ingiere, indexa, almacena, sirve y transforma datos en almacenamiento cloud con upserts, borrados, consultas incrementales y time travel. Sus servicios de tabla (compactación, clustering, limpieza) son automáticos.",
    "como_lo_hace": "Se integra con Apache Spark y Flink (herramientas de ingestión integradas) y lo consultan motores como Trino, Presto o Hive. Se compila con Maven (`mvn clean package -Dspark3.5 -Dflink2.2`) o se usan los paquetes publicados.",
    "combina_con": [
@@ -244,7 +244,7 @@
    }
   },
   "three.js": {
-   "que_es": "three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT. Es muy madura (~119k estrellas, r187).",
+   "que_es": "three.js, biblioteca JavaScript 3D de propósito general, de @mrdoob y comunidad. Licencia MIT.",
    "que_hace": "Crea escenas 3D interactivas en el navegador con renderizadores WebGL y WebGPU (SVG y CSS3D como addons), cámaras, luces, materiales, cargadores (glTF y otros), animación y postprocesado.",
    "como_lo_hace": "Se instala con `npm install three` o se importa desde CDN como módulo ES. Tiene una amplia colección de ejemplos y addons.",
    "combina_con": [
@@ -285,7 +285,7 @@
    }
   },
   "animejs": {
-   "que_es": "Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Es maduro (~75k estrellas, v4.5.0) y se financia con patrocinios.",
+   "que_es": "Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Se financia con patrocinios.",
    "que_hace": "Anima propiedades CSS, SVG, atributos DOM y objetos JavaScript con una API simple: timelines, stagger, easing, scroll y arrastre en la v4.",
    "como_lo_hace": "Se instala con `npm install animejs` o desde CDN como módulo ES.",
    "combina_con": [
@@ -326,7 +326,7 @@
    }
   },
   "motion": {
-   "que_es": "Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Es madura (~35k estrellas) y tiene oferta de pago (Motion+).",
+   "que_es": "Motion (antes Framer Motion), librería de animación open source para JavaScript, React y Vue, de motiondivision. Licencia MIT. Tiene una oferta de pago, Motion+.",
    "que_hace": "Ofrece animaciones declarativas, gestos, layout animations, scroll y transiciones de salida, con aceleración por hardware. Incluye una skill de agente y servidores MCP (`npx motion-ai`) para Claude Code, Cursor, OpenCode y otros.",
    "como_lo_hace": "Se instala con `npm install motion` (React/JS) o `npm install motion-v` (Vue).",
    "combina_con": [
@@ -378,7 +378,7 @@
    }
   },
   "react-three-fiber": {
-   "que_es": "react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT. Es madura (~34k estrellas, v9.8.2).",
+   "que_es": "react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT.",
    "que_hace": "Expresa escenas 3D como componentes declarativos y reutilizables que reaccionan al estado y participan del ecosistema React, sin capa de abstracción extra ni pérdida de rendimiento. Funciona también en React Native.",
    "como_lo_hace": "Se instala con `npm install three @types/three @react-three/fiber`. El ecosistema de pmndrs añade drei, rapier y postprocesado.",
    "combina_con": [
@@ -425,7 +425,7 @@
    }
   },
   "gsap": {
-   "que_es": "GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge», gratuita pero no OSI (GitHub no detecta licencia). Es muy madura (~31k estrellas) y está en más de 12 millones de sitios, según el proyecto.",
+   "que_es": "GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso comercial, pero no OSI (GitHub no detecta licencia), y prohíbe usar GSAP en herramientas de animación visual sin código que compitan con Webflow. Según el proyecto, está en más de 12 millones de sitios.",
    "que_hace": "Anima CSS, SVG, canvas, React, Vue, WebGL y objetos genéricos con secuenciación avanzada mediante timelines. Desde la compra por Webflow todos sus plugins son gratuitos: ScrollTrigger, SplitText, MorphSVG y otros.",
    "como_lo_hace": "Se instala con `npm install gsap` o desde CDN y no tiene dependencias.",
    "combina_con": [
@@ -459,7 +459,7 @@
    }
   },
   "warp": {
-   "que_es": "NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0. Es maduro (~7.3k estrellas, v1.19.0).",
+   "que_es": "NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0.",
    "que_hace": "Compila con JIT funciones Python normales a kernels eficientes para CPU o GPU. Ofrece primitivas de simulación física, geometría y robótica, y sus kernels son diferenciables, así que se integran en pipelines de ML.",
    "como_lo_hace": "Requiere Python 3.11+ y se instala con `pip install warp-lang` (extras `[examples]` para USD). Hay wheels para Windows, Linux y macOS (Apple Silicon solo CPU); la GPU requiere CUDA.",
    "combina_con": [
@@ -501,7 +501,7 @@
    }
   },
   "webgl-noise": {
-   "que_es": "webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Es un repo histórico y estable (~3k estrellas, sin cambios desde noviembre de 2024).",
+   "que_es": "webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Su README pide usar la copia del coautor, stegu/webgl-noise, que recibió correcciones hasta abril de 2025; este repo tiene su último commit en noviembre de 2024.",
    "que_hace": "Proporciona funciones de ruido para shaders WebGL, útiles para texturas procedurales, terrenos y efectos. No usa texturas ni tablas, todo se calcula en el shader.",
    "como_lo_hace": "Se copian las funciones GLSL al shader. La wiki del repo tiene más información.",
    "combina_con": [
@@ -535,7 +535,7 @@
    }
   },
   "blender": {
-   "que_es": "Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION). El repo de GitHub es un espejo del desarrollo oficial, con ~22k estrellas.",
+   "que_es": "Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION). El repo de GitHub es un espejo del desarrollo oficial.",
    "que_hace": "Cubre modelado, escultura, rigging, animación, simulación, render (Cycles y EEVEE), composición, edición de vídeo y Grease Pencil, y es extensible con Python.",
    "como_lo_hace": "Los binarios se descargan de blender.org. Para compilar desde el espejo hay que clonar con `GIT_LFS_SKIP_SMUDGE=1` para evitar errores de LFS.",
    "combina_con": [

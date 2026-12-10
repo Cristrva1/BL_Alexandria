@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "nextcloud-server": {
-   "que_es": "Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es muy madura y activa (~37k estrellas, v33.0.11).",
+   "que_es": "Servidor de Nextcloud: la plataforma autoalojada de archivos, colaboración y productividad mantenida por Nextcloud GmbH y su comunidad. Licencia AGPL-3.0-or-later, sin CLA. Es madura y activa.",
    "que_hace": "Sincroniza y comparte archivos entre escritorio, móvil y web, y es la base sobre la que se instalan apps como calendario, contactos, Talk, ofimática y flujos de trabajo. Las apps oficiales y de terceros se instalan desde su tienda de apps. Ofrece funciones de IA (Nextcloud Assistant) que pueden usar modelos locales o proveedores externos según los backends que configures.",
    "como_lo_hace": "Es una aplicación PHP con frontend en JavaScript/Vue; necesita servidor web, PHP y una base de datos (MySQL/MariaDB, PostgreSQL o SQLite para pruebas). La vía recomendada para autoalojarlo es Nextcloud All-in-One (contenedores Docker que gestionan Apache, base de datos, copias y actualizaciones); también hay paquetes, appliances y proveedores. Este repositorio es el código del servidor para desarrolladores; para producción conviene usar las releases o AIO, no el árbol `master`.",
    "combina_con": [
@@ -62,7 +62,7 @@
    }
   },
   "adguardhome": {
-   "que_es": "Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Es muy maduro (~38k estrellas, v0.107.80) y sigue en la serie 0.107 desde hace años.",
+   "que_es": "Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.",
    "que_hace": "Actúa como servidor DNS de la red y bloquea dominios de anuncios, rastreo y malware para todos los dispositivos sin instalar nada en ellos. Admite listas de bloqueo, reglas propias, control parental, búsqueda segura y estadísticas por cliente. Ofrece DNS cifrado (DNS-over-HTTPS, DNS-over-TLS, DNSCrypt), reescrituras DNS locales y servidor DHCP opcional.",
    "como_lo_hace": "Es un binario único en Go con interfaz web (TypeScript). Se instala con el script oficial, con Docker (`adguard/adguardhome`), con Snap o descargando el binario; después un asistente web configura los puertos. Requiere que los dispositivos o el router usen su IP como DNS, y expone una API HTTP documentada en OpenAPI.",
    "combina_con": [
@@ -111,15 +111,15 @@
    "github": {
     "name_with_owner": "AdguardTeam/AdGuardHome",
     "archived": false,
-    "pushed_at": "2026-11-13",
+    "pushed_at": "2026-12-05",
     "license": "GPL-3.0",
     "primary_language": "TypeScript",
-    "latest_release": "v0.107.80 (2026-11-03)",
-    "checked_at": "2026-11-15"
+    "latest_release": "v1.0.1 (2026-12-02)",
+    "checked_at": "2026-12-05"
    }
   },
   "audiobookshelf": {
-   "que_es": "Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo (~15k estrellas, v2.37.2), pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.",
+   "que_es": "Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo, pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.",
    "que_hace": "Transmite cualquier formato de audio, guarda el progreso por usuario y lo sincroniza entre dispositivos. Busca y descarga podcasts con descarga automática, obtiene metadatos y portadas, y admite subida masiva, varios usuarios con permisos y copias de seguridad diarias. Tiene PWA, soporte de Chromecast y apps para Android e iOS (en beta) en un repositorio aparte.",
    "como_lo_hace": "Es una aplicación Node.js con frontend en Vue (en migración a React). Se instala sobre todo con Docker o Docker Compose; la documentación oficial describe otros métodos. Si va detrás de un proxy inverso, este debe permitir WebSockets, que el README marca como obligatorios. Tiene una API REST documentada.",
    "combina_con": [
@@ -169,7 +169,7 @@
    }
   },
   "bitwarden-clients": {
-   "que_es": "Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. Es muy maduro (~14k estrellas, desktop-v2026.10.4). GitHub muestra licencia NOASSERTION porque el repo combina GPL-3.0 (por defecto) con la Bitwarden License v1.0 para el código del directorio `bitwarden_license/`.",
+   "que_es": "Monorepo de los clientes oficiales de Bitwarden: web vault, extensión de navegador, escritorio y CLI. Lo mantiene Bitwarden, Inc. GitHub muestra licencia NOASSERTION porque el repo combina GPL-3.0 (por defecto) con la Bitwarden License v1.0 para el código del directorio `bitwarden_license/`.",
    "que_hace": "Reúne todas las aplicaciones cliente de Bitwarden salvo las móviles, que viven en `bitwarden/ios` y `bitwarden/android`. Permite guardar, autocompletar y compartir contraseñas, notas, tarjetas, identidades y passkeys con cifrado de extremo a extremo. La CLI (`bw`) da acceso al vault desde scripts.",
    "como_lo_hace": "Es TypeScript con Angular para la web y la extensión, y Electron para el escritorio. Los usuarios instalan las versiones publicadas (tiendas de extensiones, instaladores, `npm install -g @bitwarden/cli`), no este repo. Para desarrollar se necesita Node.js y npm, y la documentación de contribución de Bitwarden. Los clientes funcionan contra Bitwarden Cloud, contra un servidor Bitwarden autoalojado o contra servidores compatibles como Vaultwarden.",
    "combina_con": [
@@ -206,7 +206,7 @@
    }
   },
   "vaultwarden": {
-   "que_es": "Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es muy madura y popular para autoalojar (~71k estrellas, 1.37.5). No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.",
+   "que_es": "Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es una opción madura para autoalojar. No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.",
    "que_hace": "Implementa la API de cliente de Bitwarden para que las apps oficiales funcionen contra tu propio servidor con pocos recursos. Incluye vault personal, organizaciones, adjuntos, Send, 2FA, emergency access, panel de administración y la web vault. Algunas funciones empresariales de Bitwarden no existen o se comportan distinto.",
    "como_lo_hace": "Es un servidor Rust que usa SQLite por defecto y admite MySQL/MariaDB o PostgreSQL. Se despliega normalmente con la imagen Docker `vaultwarden/server` detrás de un proxy inverso. Necesita HTTPS, porque los clientes y la web vault dependen de las API criptográficas del navegador, que solo funcionan en contextos seguros. La configuración se hace con variables de entorno, documentadas en la wiki.",
    "combina_con": [
@@ -243,7 +243,7 @@
    }
   },
   "home-assistant": {
-   "que_es": "Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation con una comunidad enorme (~92k estrellas, 2026.11.1, publica versión mensual).",
+   "que_es": "Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation junto a una comunidad amplia.",
    "que_hace": "Integra miles de dispositivos y servicios (luces, sensores, climatización, cámaras, servicios web) y permite automatizaciones, escenas, paneles y control por voz. Tiene integraciones de IA: puede usar Ollama como agente de conversación local y exponer sus entidades a clientes de IA mediante su servidor MCP. También puede usar servidores MCP externos como herramientas.",
    "como_lo_hace": "Está escrito en Python (asyncio). La instalación recomendada es Home Assistant OS en un equipo dedicado (Raspberry Pi, mini PC o máquina virtual) o el contenedor Docker; los métodos Core y Supervised son para usuarios avanzados. Las integraciones se añaden desde la interfaz y las automatizaciones se editan en la UI o en YAML. Este repositorio es el núcleo; el frontend y el sistema operativo viven en otros repos.",
    "combina_con": [
@@ -294,7 +294,7 @@
    }
   },
   "syncthing": {
-   "que_es": "Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario muy maduro (~90k estrellas, v2.1.7) que prioriza la seguridad de los datos.",
+   "que_es": "Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario maduro que prioriza la seguridad de los datos.",
    "que_hace": "Sincroniza carpetas entre dos o más equipos directamente, punto a punto, con cifrado TLS y dispositivos autenticados por ID. Sus objetivos declarados, en orden, son: evitar la pérdida de datos, ser seguro frente a atacantes, ser fácil de usar y automático. Ofrece versionado de archivos, carpetas de solo envío o solo recepción y patrones de exclusión.",
    "como_lo_hace": "Es un binario en Go con interfaz web local. Se instala con paquetes del sistema, binarios oficiales, Docker (según `README-Docker.md`) o envoltorios de la comunidad. Usa servidores públicos de descubrimiento y relés de la comunidad para encontrar dispositivos y atravesar NAT, y puedes autoalojarlos. No es una copia de seguridad: los borrados también se sincronizan.",
    "combina_con": [
@@ -343,7 +343,7 @@
    }
   },
   "karakeep": {
-   "que_es": "Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo y popular (~31k estrellas, v0.35.0).",
+   "que_es": "Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo.",
    "que_hace": "Guarda enlaces, notas, imágenes y PDF, obtiene título, descripción e imagen de los enlaces y archiva páginas completas. Usa LLM para etiquetar y resumir automáticamente, también con modelos locales vía Ollama, y hace OCR de imágenes. Ofrece búsqueda de texto completo, listas, reglas, importadores (Chrome, Pocket, Linkwarden, Omnivore), sincronización con marcadores del navegador vía floccus, extensiones de Chrome y Firefox y apps de iOS y Android.",
    "como_lo_hace": "Es una app TypeScript (Next.js) desplegada con Docker Compose, que incluye Meilisearch para la búsqueda y un Chrome sin interfaz para capturar páginas. La IA se configura con variables de entorno (clave de OpenAI o URL de Ollama). Tiene API REST, CLI y skills para agentes de programación documentadas.",
    "combina_con": [
@@ -389,7 +389,7 @@
    }
   },
   "anytype-ts": {
-   "que_es": "Cliente de escritorio de Anytype, una base de conocimiento local-first, P2P y cifrada de extremo a extremo, de Any, una asociación suiza (organización anyproto). Su licencia es la Any Source Available License 1.0, que no es OSI (GitHub muestra NOASSERTION). Sigue en alfa (v0.57.8-alpha), aunque ya tiene ~9k estrellas.",
+   "que_es": "Cliente de escritorio de Anytype, una base de conocimiento local-first, P2P y cifrada de extremo a extremo, de Any, una asociación suiza (organización anyproto). Su licencia es la Any Source Available License 1.0, que no es OSI (GitHub muestra NOASSERTION). Sigue en alfa.",
    "que_hace": "Permite crear páginas, tareas, wikis, diarios y bases de datos con bloques componibles (texto, bases, kanban, calendario) y tipos de objeto propios. Funciona sin conexión con almacenamiento local, y sincroniza opcionalmente entre dispositivos P2P con cifrado de conocimiento cero (any-sync). Se extiende mediante una API gRPC.",
    "como_lo_hace": "Es una app Electron con TypeScript para macOS, Windows y Linux; el núcleo (anytype-heart) está en Go y se comunica por gRPC/protobuf. Los usuarios descargan los instaladores; compilarlo requiere Node.js, el middleware y, en ARM, un compilador de C++ para recompilar `keytar`. El repo incluye `AGENTS.md` con instrucciones para agentes de programación que contribuyan.",
    "combina_con": [
@@ -426,7 +426,7 @@
    }
   },
   "appflowy": {
-   "que_es": "Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y popular (~79k estrellas, 0.15.1) y sigue versionado como 0.x.",
+   "que_es": "Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).",
    "que_hace": "Ofrece documentos, wikis, bases de datos (tablas, kanban, calendario), proyectos y colaboración en equipo. Incluye funciones de IA (resúmenes, «pregunta a la IA», escritura asistida) con modelos en la nube o, en escritorio, IA local con Ollama. Prioriza el control de los datos: funciona en local y se puede autoalojar el servidor de sincronización.",
    "como_lo_hace": "El cliente está hecho con Flutter (Dart) y Rust, y tiene apps para escritorio y móvil. El servidor (AppFlowy-Cloud, repo aparte) se autoaloja con Docker siguiendo la guía oficial. La IA local requiere instalar Ollama y descargar los modelos indicados en la guía.",
    "combina_con": [
@@ -464,7 +464,7 @@
    }
   },
   "cleanyourtv": {
-   "que_es": "Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION. Ha tenido un crecimiento enorme y rápido (~58k estrellas, v3.5.0); el README enlaza patrocinios (0G Private Computer).",
+   "que_es": "Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION. Es muy reciente (creado el 17 de octubre de 2026); el README enlaza patrocinios (0G Private Computer).",
    "que_hace": "Desactiva telemetría del fabricante, servicios de anuncios, filas de contenido y apps preinstaladas con `pm disable-user`, sin desinstalar nada ni requerir root. Instala un lanzador nativo ligero como pantalla de inicio y deja un script de restauración de una línea. Dice cubrir 481 modelos de 131 marcas [DATO NO VERIFICADO]; para Samsung, LG, Roku, Vizio o VIDAA ofrece solo guías, porque no puede ejecutarse allí.",
    "como_lo_hace": "Se activa la depuración (USB o red) en el televisor y un agente (Claude Code, Codex, Gemini CLI, entre otros) sigue las instrucciones del repo, ejecuta ADB y compila el lanzador con build-tools de Android. También existe un procedimiento manual con los mismos comandos y apps comunitarias para móvil y escritorio. Desactivar paquetes del sistema puede romper funciones; revisa la lista antes de aplicarla.",
    "combina_con": [
@@ -512,7 +512,7 @@
    }
   },
   "optimizerduck": {
-   "que_es": "Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa (~12k estrellas, v2.29.0).",
+   "que_es": "Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.",
    "que_hace": "Aplica ajustes de rendimiento, energía y privacidad: desactiva telemetría, informes de errores, ID de publicidad, ubicación, Cortana, Copilot y sugerencias de contenido. También desactiva servicios y tareas programadas y quita apps preinstaladas. Cada cambio guarda un archivo de reversión, permite deshacer con un clic y sugiere un punto de restauración antes del primer uso.",
    "como_lo_hace": "Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Modifica el registro y la configuración del sistema, así que necesita privilegios de administrador. El binario no está firmado, por lo que SmartScreen lo advertirá. Dice no tener telemetría ni conexiones salientes [DATO NO VERIFICADO].",
    "combina_con": [
@@ -535,7 +535,7 @@
    "notas": "Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (GPL-3.0). Binario sin firmar con permisos de administrador: verifica la release y crea un punto de restauración.",
    "fuentes": [
     "https://github.com/itsfatduck/optimizerDuck/blob/master/README.md",
-    "https://optimizerduck.vercel.app/docs/guides/how-it-works"
+    "https://optimizerduck.app/docs/guides/how-it-works"
    ],
    "github": {
     "name_with_owner": "itsfatduck/optimizerDuck",
@@ -548,7 +548,7 @@
    }
   },
   "universal-android-debloater-next-generation": {
-   "que_es": "Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo (~10k estrellas, v1.3.1).",
+   "que_es": "Fork independiente y mantenido de Universal Android Debloater (UAD), de la Universal-Debloater-Alliance. Licencia GPL-3.0. Es activo.",
    "que_hace": "Ofrece una interfaz gráfica para quitar apps de sistema innecesarias u opacas en Android sin root, con el objetivo de mejorar privacidad, eficiencia (energía, velocidad, memoria) y seguridad al reducir la superficie de ataque. Usa la Universal Debloat List, una lista comunitaria de paquetes con recomendaciones que también reutilizan otros proyectos como Canta. Según el README, no recoge datos y su única conexión externa son peticiones GET a GitHub para descargar la lista de paquetes.",
    "como_lo_hace": "Es una app en Rust con GUI que habla con el móvil mediante ADB. Se descargan los binarios de Releases (o se compila desde el código), se instala ADB (platform-tools) y se activa la depuración USB en el teléfono, según la guía de inicio de la wiki. El README avisa que se usa bajo tu propio riesgo: quitar paquetes críticos puede dejar el dispositivo inutilizable, así que sigue las recomendaciones y haz copia de seguridad.",
    "combina_con": [
@@ -584,9 +584,9 @@
    }
   },
   "ai-job-search": {
-   "que_es": "Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. Ha crecido muy rápido (~72k estrellas, v1.7.5). No está afiliado a Anthropic.",
+   "que_es": "Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.",
    "que_hace": "Convierte Claude Code en un asistente de candidaturas con comandos: `/setup` construye tu perfil (desde CV, exportación de LinkedIn u otros documentos), `/scrape` busca ofertas en portales, `/rank` las prioriza, `/apply` redacta CV y carta adaptados con un ciclo redactor-revisor, y hay seguimiento de resultados. Evalúa el encaje con criterios estructurados y ofrece referencias salariales opcionales. El flujo central no depende del país, pero las skills de portales están pensadas para el mercado danés.",
-   "como_lo_hace": "Requiere Claude Code (sin plan gratuito: suscripción o créditos de API), Python 3.10+, Bun para las CLI de portales y una distribución LaTeX con `lualatex` y `xelatex`; `pypdf` es opcional para la comprobación ATS. Se clona el repo y se ejecuta `tools/install_portal_clis.py`. `AGENTS.md` permite usarlo con Codex, Gemini CLI o Antigravity. `/setup` escribe datos personales en el repo, así que no lo publiques.",
+   "como_lo_hace": "Requiere Claude Code (consulta en la página oficial de Claude qué planes lo incluyen), Python 3.10+, Bun para las CLI de portales y una distribución LaTeX con `lualatex` y `xelatex`; `pypdf` es opcional para la comprobación ATS. Se clona el repo y se ejecuta `tools/install_portal_clis.py`. `AGENTS.md` permite usarlo con Codex, Gemini CLI o Antigravity. `/setup` escribe datos personales en el repo, así que no lo publiques.",
    "combina_con": [
     {
      "id": "claude-code",

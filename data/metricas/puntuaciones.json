@@ -2957,39 +2957,6 @@
    "fecha_metricas": "2026-11-16",
    "fecha_puntuacion": "2026-12-10"
   },
-  "awesome-ai-reverse-engineering": {
-   "puntuacion": 43.7,
-   "ejes": {
-    "adopcion": 5.7,
-    "mantenimiento": 8.9,
-    "madurez": 4.6,
-    "licencia": 15.0,
-    "respaldo": 5.0,
-    "seguridad": 2.5,
-    "encaje": 2.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.313,
-    "estrellas": 0.02,
-    "commits_90d": 0.448,
-    "releases_365d": 0.209
-   },
-   "licencia": {
-    "clase": "osi_permisiva",
-    "detalle": "NOASSERTION: MIT/Apache/BSD/ISC/CC0 o equivalente según el texto"
-   },
-   "respaldo": "individual",
-   "encaje": [
-    "se ejecuta en local"
-   ],
-   "notas": [
-    "Adopción: sin dato de descargas_mes (se reparte el peso)",
-    "Mantenimiento: sin dato de primera_respuesta_dias, ratio_cerradas, bus_factor (se reparte el peso)",
-    "Sin OpenSSF Scorecard publicado: seguridad neutral"
-   ],
-   "fecha_metricas": "2026-11-16",
-   "fecha_puntuacion": "2026-12-10"
-  },
   "awesome-bigdata": {
    "puntuacion": 55.7,
    "ejes": {
@@ -3888,40 +3855,6 @@
    "respaldo": "organizacion",
    "encaje": [
     "se ejecuta en local"
-   ],
-   "notas": [
-    "Adopción: sin dato de descargas_mes (se reparte el peso)"
-   ],
-   "fecha_metricas": "2026-11-16",
-   "fecha_puntuacion": "2026-12-10"
-  },
-  "binance-trader": {
-   "puntuacion": 32.9,
-   "ejes": {
-    "adopcion": 6.9,
-    "mantenimiento": 6.5,
-    "madurez": 5.5,
-    "licencia": 5.0,
-    "respaldo": 5.0,
-    "seguridad": 1.0,
-    "encaje": 3.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.258,
-    "estrellas": 0.318,
-    "commits_90d": 0.143,
-    "releases_365d": 0.133,
-    "primera_respuesta_dias": 0.052,
-    "ratio_cerradas": 0.938,
-    "bus_factor": 0.232
-   },
-   "licencia": {
-    "clase": "desconocida",
-    "detalle": "sin SPDX: sin archivo de licencia"
-   },
-   "respaldo": "individual",
-   "encaje": [
-    "lenguaje Python"
    ],
    "notas": [
     "Adopción: sin dato de descargas_mes (se reparte el peso)"
@@ -31184,40 +31117,6 @@
    "fecha_metricas": "2026-11-16",
    "fecha_puntuacion": "2026-12-10"
   },
-  "thc-hydra": {
-   "puntuacion": 53.3,
-   "ejes": {
-    "adopcion": 10.8,
-    "mantenimiento": 11.2,
-    "madurez": 7.0,
-    "licencia": 12.0,
-    "respaldo": 5.0,
-    "seguridad": 2.3,
-    "encaje": 5.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.573,
-    "descargas_mes": 0.093,
-    "estrellas": 0.635,
-    "commits_90d": 0.309,
-    "releases_365d": 0.306,
-    "primera_respuesta_dias": 0.717,
-    "ratio_cerradas": 0.648,
-    "bus_factor": 0.349
-   },
-   "licencia": {
-    "clase": "osi_copyleft",
-    "detalle": "AGPL-3.0"
-   },
-   "respaldo": "individual",
-   "encaje": [
-    "Docker disponible",
-    "se ejecuta en local"
-   ],
-   "notas": [],
-   "fecha_metricas": "2026-11-16",
-   "fecha_puntuacion": "2026-12-10"
-  },
   "theharvester": {
    "puntuacion": 66.0,
    "ejes": {
@@ -31571,43 +31470,6 @@
     "Sin OpenSSF Scorecard publicado: seguridad neutral"
    ],
    "fecha_metricas": "2026-11-26",
-   "fecha_puntuacion": "2026-12-10"
-  },
-  "torchtune": {
-   "puntuacion": 52.4,
-   "ejes": {
-    "adopcion": 5.8,
-    "mantenimiento": 6.1,
-    "madurez": 8.0,
-    "licencia": 15.0,
-    "respaldo": 8.0,
-    "seguridad": 2.5,
-    "encaje": 7.0
-   },
-   "percentiles": {
-    "estrellas_anio": 0.113,
-    "descargas_mes": 0.475,
-    "estrellas": 0.133,
-    "commits_90d": 0.113,
-    "releases_365d": 0.083,
-    "primera_respuesta_dias": 0.323,
-    "ratio_cerradas": 0.177,
-    "bus_factor": 0.807
-   },
-   "licencia": {
-    "clase": "osi_permisiva",
-    "detalle": "BSD-3-Clause"
-   },
-   "respaldo": "organizacion",
-   "encaje": [
-    "lenguaje Python",
-    "se ejecuta en local",
-    "admite modelos locales/Ollama"
-   ],
-   "notas": [
-    "Sin OpenSSF Scorecard publicado: seguridad neutral"
-   ],
-   "fecha_metricas": "2026-11-16",
    "fecha_puntuacion": "2026-12-10"
   },
   "tradingagents": {

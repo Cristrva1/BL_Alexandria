@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CCXT, librería que unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT. Es muy madura (~45k estrellas, v4.5.92).
+CCXT, librería que, según el proyecto, unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -36,9 +36,9 @@ Está disponible en JavaScript/TypeScript (`npm install ccxt`), Python (`pip ins
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (6). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (5). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[AutoHedge](autohedge.md) · [binance-trader](binance-trader.md) · [FinceptTerminal](finceptterminal.md) · [hummingbot](hummingbot.md) · [nautilus_trader](nautilus-trader.md) · [py-sdk](py-sdk.md)
+[AutoHedge](autohedge.md) · [FinceptTerminal](finceptterminal.md) · [hummingbot](hummingbot.md) · [nautilus_trader](nautilus-trader.md) · [py-sdk](py-sdk.md)
 
 **Notas:** Sin alternativas declaradas. Riesgo financiero: usa claves sin permiso de retiro.
 

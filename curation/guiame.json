@@ -641,10 +641,6 @@
     "llama-factory": {
      "role": "alternative",
      "note": "Interfaz visual para ejecutar una afinación guiada."
-    },
-    "torchtune": {
-     "role": "alternative",
-     "note": "Recetas modificables con piezas nativas de PyTorch."
     }
    }
   },

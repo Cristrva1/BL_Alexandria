@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ui-ux-pro-max-skill (`ui-ux-pro-max-skill`)
 
 - **Repo:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · MIT · nivel 1 · 73/100 · recomendado en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. Muy popular y activa (v2.15.0); el README promociona otros productos del mismo equipo.
+- **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.
 - **Cuándo elegirlo:** Casos: Preparar un sistema de diseño; Revisar un formulario.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; Python para las utilidades según ruta; agente; brief; hardware prerequisites; API de IA: no; Node; Python para las utilidades según ruta; agente; brief.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### anatomy (`anatomy`)
 
 - **Repo:** https://github.com/wheresryan22/anatomy · MIT · nivel 2 · 71/100
-- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code. Activa (v1.1.0).
+- **Qué es:** Skill de Claude (MIT) de wheresryan22 que explica ideas construyéndolas como objetos interactivos; también funciona en Antigravity, OpenCode, Codex y MiniMax Code.
 - **Cuándo elegirlo:** Casos: Explicar un mecanismo; Crear una ilustración isométrica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente soportado; objeto o sistema definido; hardware prerequisites; API de IA: no; Node; agente soportado; objeto o sistema definido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add wheresryan22/anatomy -g` — fuente: https://github.com/wheresryan22/anatomy/blob/main/README.md
@@ -76,14 +76,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### taste-skill (`taste-skill`)
 
 - **Repo:** https://github.com/Leonxlnx/taste-skill · MIT · nivel 1 · 70/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Muy popular y activa (v2.5.1), con patrocinadores.
+- **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.
 - **Cuándo elegirlo:** Casos: Preparar una web de empresa; Revisar dirección visual de una landing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 22+; Chrome, Edge o Chromium; agente; brief de sitio; hardware prerequisites; API de IA: no; Node 22+; Chrome, Edge o Chromium; agente; brief de sitio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` — fuente: https://github.com/Leonxlnx/taste-skill/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Diseña una página de prueba con referencias acreditadas y ejecuta su comprobación visual Éxito: Puedes revisar composición, texto y créditos de recursos
 - **Combina con:** `claude-code` [20/terminal], `ffmpeg` [12/edicion], `stitch-skills`
 - **Alternativas:** `ui-ux-pro-max-skill`, `impeccable`, `hallmark`
-- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, impeccable, hallmark. Actualmente contiene design-taste-frontend y otros skills se movieron a repos propios; no se debe presentar el pack antiguo completo como contenido actual.
+- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, impeccable, hallmark. En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se….
 
 ### design.md (`design.md`)
 
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### impeccable (`impeccable`)
 
 - **Repo:** https://github.com/pbakaus/impeccable · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0. Muy popular y activo (CLI v4.9.2).
+- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Auditar una interfaz; Pulir un componente concreto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node para instalador; agente; Chrome o Edge para revisión de página; hardware prerequisites; API de IA: opcional; Node para instalador; agente; Chrome o Edge para revisión de página.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx impeccable install` — fuente: https://github.com/pbakaus/impeccable/blob/main/README.md
@@ -144,7 +144,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### logo-design-skill (`logo-design-skill`)
 
 - **Repo:** https://github.com/kaankiziltug/logo-design-skill · MIT · nivel 2 · 60/100
-- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot). Activa (v1.4.5).
+- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
 - **Cuándo elegirlo:** Casos: Explorar un logotipo; Preparar variantes monocromas.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; brief de marca; Python para utilidades; renderer opcional; hardware prerequisites; API de IA: no; Agente compatible; brief de marca; Python para utilidades; renderer opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add kaankiziltug/logo-design-skill` — fuente: https://github.com/kaankiziltug/logo-design-skill/blob/main/README.md
@@ -177,7 +177,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### genjutsu (`genjutsu`)
 
 - **Repo:** https://github.com/AThevon/genjutsu · MIT · nivel 2 · 55/100
-- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar. Activo (v4.2.1).
+- **Qué es:** Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar.
 - **Cuándo elegirlo:** Casos: Diseñar una microinteracción; Planificar movimiento en una app.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea; hardware prerequisites; API de IA: no; Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add https://genjutsu.athevon.dev -g` — fuente: https://github.com/AThevon/genjutsu/blob/main/README.md
@@ -295,7 +295,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Creative Architect (`creative-architect`)
 
 - **Repo:** https://github.com/Hainrixz/creative-architect · MIT · nivel 1 · 40/100
-- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA. Muy nuevo y con poca adopción (v1.0.1, 24 estrellas).
+- **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.
 - **Cuándo elegirlo:** Casos: Preparar una foto de producto; Planificar un anuncio UGC.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto; hardware prerequisites; API de IA: opcional; Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/creative-architect/blob/main/README.md

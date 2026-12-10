@@ -100,7 +100,7 @@
    }
   },
   "sherlock": {
-   "que_es": "Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. Muy popular; el README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.",
+   "que_es": "Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.",
    "que_hace": "Busca cuentas por nombre de usuario en más de 400 redes sociales y sitios, informa de las URL encontradas y exporta resultados en texto, CSV o XLSX, con opciones de proxy, Tor y tiempo de espera.",
    "como_lo_hace": "Escrito en Python; se instala con pipx, pip, uv o Docker (`docker run -it --rm sherlock/sherlock`). La lista de sitios y sus reglas de detección vive en un archivo JSON mantenido por la comunidad, por lo que los falsos positivos y negativos cambian con el tiempo.",
    "combina_con": [
@@ -171,7 +171,7 @@
    }
   },
   "upscayl": {
-   "que_es": "Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl. Muy popular y con versiones frecuentes (v2.15 según el README).",
+   "que_es": "Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl.",
    "que_hace": "Amplía y mejora imágenes de baja resolución con modelos de IA, en modo individual o por lotes, con varios modelos incluidos y soporte de modelos personalizados.",
    "como_lo_hace": "App Electron/TypeScript con backend upscayl-ncnn (Real-ESRGAN y Vulkan). Se instala con las releases, Flathub, Snap, AppImage o `brew install --cask upscayl`. Requiere una GPU compatible con Vulkan: muchas gráficas integradas y CPU no funcionan.",
    "combina_con": [
@@ -236,7 +236,7 @@
    "notas": "No elimina protecciones anticopia; respeta los derechos del material que conviertes.",
    "fuentes": [
     "https://github.com/HandBrake/HandBrake/blob/master/README.markdown",
-    "https://handbrake.fr/docs",
+    "https://github.com/HandBrake/HandBrake-docs",
     "https://github.com/HandBrake/HandBrake/blob/master/LICENSE"
    ],
    "github": {
@@ -357,7 +357,7 @@
    }
   },
   "mantine": {
-   "que_es": "Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective. Madura y muy activa.",
+   "que_es": "Biblioteca de componentes de código abierto (MIT) creada por Vitaly Rtishchev y financiada por patrocinadores en Open Collective.",
    "que_hace": "Ofrece más de 100 componentes y 50 hooks, gestión de formularios, gráficos (Mantine Charts, sobre Recharts), selectores de fecha, notificaciones, editor de texto enriquecido, spotlight y modales, con temas y modo oscuro.",
    "como_lo_hace": "Paquetes npm en TypeScript con estilos basados en CSS modules y variables CSS; plantillas para Next.js y Vite. Publica guías de integración (Storybook, entre otras) y documentación en formato llms.txt.",
    "combina_con": [
@@ -816,7 +816,7 @@
    }
   },
   "xberg": {
-   "que_es": "Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre. Muy activo.",
+   "que_es": "Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre.",
    "que_hace": "Extrae texto limpio, tablas, metadatos y datos estructurados de 107 formatos (PDF, Office, imágenes, HTML, correo, e-books, publicaciones científicas, código fuente), recorre archivos comprimidos anidados con límites de seguridad, descarga y rastrea URL, transcribe audio y vídeo, aplica OCR bajo demanda y genera embeddings.",
    "como_lo_hace": "Núcleo en Rust; se instala con `pip install xberg`, npm, Homebrew, Docker o Helm, y funciona en CPU sin GPU. Ofrece biblioteca, CLI de 14 comandos, API REST (`xberg serve`), servidor MCP y skills de agente (`npx skills add xberg-io/xberg`).",
    "combina_con": [

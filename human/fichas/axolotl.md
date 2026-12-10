@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de código abierto (Apache-2.0) de Axolotl AI. Muy activo y usado por la comunidad de ajuste fino.
+Framework de código abierto (Apache-2.0) de Axolotl AI.
 
 ## ¿Qué hace?
 
@@ -35,7 +35,7 @@ Se instala con uv o pip (o imágenes Docker) en Linux con GPU NVIDIA o AMD. Usa 
 | [Transformers](transformers.md) | Axolotl carga y guarda modelos en formato Hugging Face Transformers. | Indica el modelo base del Hub en el YAML. |
 | [vLLM](vllm.md) | Para GRPO, Axolotl lanza un servidor vLLM (`axolotl vllm-serve`) que genera las muestras. | Instala vLLM; después arranca `axolotl vllm-serve` antes del entrenamiento. |
 
-**Notas:** Alternativas (elige una): llama-factory, unsloth, torchtune.
+**Notas:** Alternativas (elige una): llama-factory, unsloth.
 
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v0.21.1 (2026-10-27) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 
@@ -43,14 +43,13 @@ Estado en GitHub: activo · último push 2026-11-13 · última versión publicad
 
 ## Ver similares
 
-Grupo **Fine-tuning de LLM**: Axolotl ocupa la posición 2 de 4 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Fine-tuning de LLM**: Axolotl ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Unsloth](unsloth.md) ⭐ recomendado | 82 | Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU. |
 | 2 | **Axolotl** (esta ficha) | 65 | Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU. |
-| 3 | [LLaMA-Factory](llama-factory.md) | 60 | Si quieres una interfaz web para afinar cientos de modelos sin programar. |
-| 4 | [torchtune](torchtune.md) | 52 | Si prefieres recetas nativas de PyTorch fáciles de modificar. |
+| 3 | [LLaMA-Factory](llama-factory.md) | 60 | Si quieres una interfaz web para afinar modelos sin programar. |
 
 ## Acceso, coste y equipo
 
@@ -125,7 +124,6 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
-| [torchtune](torchtune.md) | 5.8k | Biblioteca nativa de PyTorch para post-entrenamiento de LLM con recetas de ajuste completo, LoRA/QLoRA, DPO y destilación; ya sin mantenimiento activo. |
 | [LLaMA-Factory](llama-factory.md) | 76k | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web sin código. |
 | [Unsloth](unsloth.md) | 79.5k | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a agentes y proveedores opcionales. |
 

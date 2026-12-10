@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Es muy popular (~81k estrellas) y activa, y tiene versión alojada de pago (screenshottocode.com).
+Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **De diseño o captura a código**: screenshot-to-code ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **screenshot-to-code** (esta ficha) ⭐ recomendado | 63 | Si buscas esto: convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind, React o Vue. |
-| 2 | [Stitch SDK](stitch-sdk.md) | 49 | Si buscas esto: sDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y capturas por código. |
+| 1 | **screenshot-to-code** (esta ficha) ⭐ recomendado | 63 | Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue. |
+| 2 | [Stitch SDK](stitch-sdk.md) | 49 | Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código. |
 
 ## Acceso, coste y equipo
 

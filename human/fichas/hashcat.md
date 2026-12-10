@@ -2,7 +2,7 @@
 
 # 🖥️ hashcat
 
-> Utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque.
+> Herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube. Muy madura y activa.
+Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube.
 
 ## ¿Qué hace?
 
-Recupera contraseñas a partir de hashes con más de 630 modos (incluidas recetas de hash compuestas), 10 modos de ataque, motor de reglas en el kernel, cadenas de Markov, reanudación de sesiones, Brain para evitar repeticiones y redes de cracking distribuido.
+Recupera contraseñas a partir de hashes con más de 780 modos de hash según su README (incluidas recetas de hash compuestas), 12 modos de ataque, motor de reglas en el kernel, cadenas de Markov, reanudación de sesiones, Brain para evitar repeticiones y redes de cracking distribuido.
 
 ## ¿Cómo lo hace?
 
@@ -53,7 +53,7 @@ Grupo **Cracking de contraseñas**: hashcat ocupa la posición 1 de 2 (recomenda
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **hashcat** (esta ficha) ⭐ recomendado | 62 | Si buscas esto: utilidad de recuperación de contraseñas más rápida, acelerada por GPU, con más de 630 modos de hash y 10 modos de ataque. |
+| 1 | **hashcat** (esta ficha) ⭐ recomendado | 62 | Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. |
 | 2 | [John the Ripper (jumbo)](john.md) | 54 | Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. |
 
 ## Acceso, coste y equipo

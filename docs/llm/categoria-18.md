@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `twenty-main` | crm | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna… | 3 Avanzado | 75 | AGPL-3.0 + licencia comercial (archivos @license Enterprise) (open-core) | recomendado |
-| `erpnext` | crm | ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 74 | GPL-3.0 (OSI copyleft) | alternativa |
+| `erpnext` | crm | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 74 | GPL-3.0 (OSI copyleft) | alternativa |
 | `compai-crm` | crm | CRM de Comp AI diseñado alrededor de agentes que investigan contactos… | 3 Avanzado | 66 | MIT (OSI permisiva) | sin grupo |
 | `odoo` | crm | Suite ERP y CRM de código abierto con módulos de ventas, inventario… | 3 Avanzado | 66 | LGPL-3.0 (OSI copyleft) | alternativa |
 | `chatwoot` | crm | Plataforma open-source de soporte al cliente que unifica conversaciones de… | 3 Avanzado | 65 | MIT + licencia Enterprise (enterprise/) (open-core) | sin grupo |
@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### twenty-main (`twenty-main`)
 
 - **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 75/100 · recomendado en «CRM y ERP auto-hospedados»
-- **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. Es muy activo (versión 2.58 en 2026); su licencia no figura como estándar en GitHub y combina…
+- **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código…
 - **Cuándo elegirlo:** Casos: Modelar un proceso comercial propio; Desarrollar una app sobre un CRM.
 - **Requisitos:** nivel 3: preparación pesada; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI; hardware prerequisites; API de IA: opcional; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g twenty` — fuente: https://github.com/twentyhq/twenty/blob/main/README.md
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ERPNext (`erpnext`)
 
 - **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 74/100 · alternativa en «CRM y ERP auto-hospedados»
-- **Qué es:** Sistema ERP 100 % de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. Es maduro y muy activo (serie v16 en 2026), con hospedaje gestionado opcional en Frappe Cloud.
+- **Qué es:** Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.
 - **Cuándo elegirlo:** Casos: Evaluar inventario y ventas; Estudiar un ERP con datos de muestra.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba; hardware prerequisites; API de IA: no; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/frappe/erpnext/blob/develop/README.md
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### crm (`compai-crm`)
 
 - **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 66/100
-- **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas. Es reciente y activo (v1.16 en 2026).
+- **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.
 - **Cuándo elegirlo:** Casos: Estudiar un CRM con investigación de contactos; Organizar tareas con evidencia de su origen.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel; hardware prerequisites; API de IA: opcional; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/trycompai/crm/blob/release/README.md
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### chatwoot (`chatwoot`)
 
 - **Repo:** https://github.com/chatwoot/chatwoot · MIT + licencia Enterprise (enterprise/) · nivel 3 · 65/100
-- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION).
+- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.
 - **Cuándo elegirlo:** Casos: Organizar una mesa de soporte; Comparar atención humana y asistencia AI.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI; hardware prerequisites; API de IA: opcional; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
@@ -181,7 +181,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### open-seo (`open-seo`)
 
 - **Repo:** https://github.com/every-app/open-seo · MIT · nivel 3 · 68/100
-- **Qué es:** Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Es reciente y activa (v0.1.x en 2026), con versión alojada de pago opcional.
+- **Qué es:** Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.
 - **Cuándo elegirlo:** Casos: Investigar palabras clave de una web propia; Preparar una revisión técnica SEO.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba; hardware prerequisites; API de IA: no; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/every-app/open-seo/blob/main/README.md
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cloud-mail (`cloud-mail`)
 
 - **Repo:** https://github.com/maillab/cloud-mail · MIT · nivel 3 · 60/100
-- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés; publica…
+- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
 - **Cuándo elegirlo:** Casos: Estudiar correo sobre Workers; Gestionar buzones de un dominio de prueba.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío; hardware prerequisites; API de IA: no; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maillab/cloud-mail/blob/main/README.md
@@ -260,7 +260,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cal.diy (`cal.diy`)
 
 - **Repo:** https://github.com/calcom/cal.diy · MIT · nivel 3 · 70/100 · recomendado en «Reservas y citas»
-- **Qué es:** Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, 100 % bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos…
+- **Qué es:** Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, todo bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos…
 - **Cuándo elegirlo:** Casos: Experimentar con una agenda personal autoalojada; Probar la duración y disponibilidad de distintos tipos de cita.
 - **Requisitos:** nivel 3: preparación pesada; Node.js y Yarn según el proyecto;  PostgreSQL;  Docker para el entorno de desarrollo; hardware prerequisites; API de IA: no; Node.js y Yarn según el proyecto; PostgreSQL; Docker para el entorno de desarrollo.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/calcom/cal.diy.git` — fuente: https://github.com/calcom/cal.diy/blob/main/README.md

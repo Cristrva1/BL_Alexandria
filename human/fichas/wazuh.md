@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). Muy madura; la empresa vende cloud y soporte.
+Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.
 
 ## ¿Qué hace?
 

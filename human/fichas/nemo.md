@@ -2,7 +2,7 @@
 
 # 🎙️ NeMo Speech
 
-> Framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento.
+> Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0. Es maduro (~19k estrellas, v3.0.0).
+NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Transcripción con modelos NVIDIA y alineación**: NeMo Speech ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **NeMo Speech** (esta ficha) ⭐ recomendado | 66 | Si buscas esto: framework actual de NVIDIA para reconocimiento,síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
-| 2 | [whisperX](whisperx.md) | 64 | Si buscas esto: pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes. |
+| 1 | **NeMo Speech** (esta ficha) ⭐ recomendado | 66 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
+| 2 | [whisperX](whisperx.md) | 64 | Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face). |
 
 ## Acceso, coste y equipo
 

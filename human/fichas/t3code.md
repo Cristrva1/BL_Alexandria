@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/pingdotgg/t3c
 
 ## ¿Qué es?
 
-T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Es muy popular (~62k estrellas, v0.1.9).
+T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **Gestores de sesiones de agentes de código**: T3 Code ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **T3 Code** (esta ficha) ⭐ recomendado | 72 | Si buscas esto: interfaz para controlar desde web, móvil o escritorio los agentes de código que ya corren en tu máquina. |
-| 2 | [opencode-manager](opencode-manager.md) | 44 | Si buscas esto: interfaz autoalojada para gestionar sesiones de OpenCode, repositorios, terminal y tareas desde web o móvil. |
+| 1 | **T3 Code** (esta ficha) ⭐ recomendado | 72 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
+| 2 | [opencode-manager](opencode-manager.md) | 44 | Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas. |
 
 ## Acceso, coste y equipo
 

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 1 de 3)
 
-Categoría 16 completa (146 repos, 14 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -32,7 +32,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### ghidra (`ghidra`)
 
 - **Repo:** https://github.com/NationalSecurityAgency/ghidra · Apache-2.0 · nivel 3 · 71/100 · recomendado en «Ingeniería inversa y desensambladores»
-- **Qué es:** Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. Es muy maduro y popular (~100k estrellas, Ghidra 12.2).
+- **Qué es:** Framework de ingeniería inversa de software creado y mantenido por la Research Directorate de la NSA. Licencia Apache-2.0. El README avisa de vulnerabilidades conocidas en algunas versiones y remite a sus avisos de seguridad.
 - **Cuándo elegirlo:** Casos: Estudiar código nativo compilado; Documentar una biblioteca propia sin símbolos.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; JDK 25 de 64 bits para release revisada; ZIP de release; binario de laboratorio; hardware prerequisites; API de IA: no; JDK 25 de 64 bits para release revisada; ZIP de release; binario de laboratorio.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/NationalSecurityAgency/ghidra.git` — fuente: https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md
@@ -44,7 +44,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### ILSpy (`ilspy`)
 
 - **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 69/100
-- **Qué es:** Navegador y decompilador de ensamblados .NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Es muy maduro (~27k estrellas, v11.2) y su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
+- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
 - **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
 - **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
@@ -67,7 +67,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Apktool (`apktool`)
 
 - **Repo:** https://github.com/iBotPeaches/Apktool · Apache-2.0 · nivel 3 · 65/100
-- **Qué es:** Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0. Es muy madura (~27k estrellas, v3.0.3).
+- **Qué es:** Herramienta para hacer ingeniería inversa de apps Android binarias y cerradas, de @iBotPeaches. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar recursos de una app Android; Revisar una configuración de manifiesto propia.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Java y distribución de Apktool; APK propio de prueba; hardware prerequisites; API de IA: no; Java y distribución de Apktool; APK propio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://apktool.org/wiki/the-basics/intro
@@ -78,7 +78,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### ImHex (`imhex`)
 
 - **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 64/100
-- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins). Es muy popular y activo (~56k estrellas, v1.38.1).
+- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
 - **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
 - **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
@@ -89,12 +89,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### jadx (`jadx`)
 
 - **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 64/100
-- **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0. Es muy maduro y popular (~52k estrellas, v1.5.6).
+- **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar una app Android propia; Documentar recursos y referencias de un APK.
 - **Requisitos:** nivel 2: app con interfaz gráfica; hay que saber leer código Java; Java y release apropiada; APK o DEX propio; hardware prerequisites; API de IA: no; Java y release apropiada; APK o DEX propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install jadx` — fuente: https://github.com/skylot/jadx/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre una app Android de prueba y navega por una clase y sus recursos Éxito: Puedes identificar métodos y líneas que no se reconstruyen correctamente
-- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `awesome-ai-reverse-engineering` [16/referencias], `mastg` [16/referencias]
+- **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. El Java reconstruido no es necesariamente el código original ni compila de nuevo sin cambios.
 
 ### capa (`capa`)
@@ -110,7 +110,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### frida (`frida`)
 
 - **Repo:** https://github.com/frida/frida · wxWindows Library Licence 3.1 · nivel 3 · 59/100
-- **Qué es:** Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION). Es muy maduro y activo (~23k estrellas, 17.26.3).
+- **Qué es:** Kit de instrumentación dinámica para desarrolladores, ingenieros inversos e investigadores de seguridad. Licencia wxWindows Library Licence 3.1 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Estudiar comportamiento dinámico de una app propia; Depurar una llamada que no aparece en logs.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Paquetes de plataforma; programa propio de laboratorio; permisos del entorno; hardware prerequisites; API de IA: no; Paquetes de plataforma; programa propio de laboratorio; permisos del entorno.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://frida.re/docs/home/
@@ -121,7 +121,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### YARA (`yara`)
 
 - **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 54/100
-- **Qué es:** Motor open source (BSD-3-Clause) mantenido en el org VirusTotal para matching de malware.
+- **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
 - **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install yara` — fuente: https://github.com/VirusTotal/yara/blob/master/docs/gettingstarted.rst
@@ -131,7 +131,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### rizin (`rizin`)
 
 - **Repo:** https://github.com/rizinorg/rizin · LGPL-3.0 · nivel 3 · 48/100 · alternativa en «Ingeniería inversa y desensambladores»
-- **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0. Es activo (~4k estrellas, v0.9.1).
+- **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
 - **Cuándo elegirlo:** Casos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Distribución del sistema; binario propio de prueba; hardware prerequisites; API de IA: no; Distribución del sistema; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/rizinorg/rizin` — fuente: https://github.com/rizinorg/rizin/blob/dev/README.md
@@ -164,7 +164,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### raddebugger (`raddebugger`)
 
 - **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 61/100
-- **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Está en alfa (v0.9.29-alpha), aunque ya tiene ~9k estrellas.
+- **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.
 - **Cuándo elegirlo:** Casos: Aprender depuración nativa; Inspeccionar un fallo de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba; hardware prerequisites; API de IA: no; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/EpicGames/raddebugger/blob/master/README.md
@@ -175,7 +175,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### dnSpyEx (`dnspy`)
 
 - **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 51/100
-- **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados .NET. Licencia GPL-3.0. Es activo (~11k estrellas, v6.6.0).
+- **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar estructura de una app .NET; Depurar un programa propio sin proyecto fuente completo.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba; hardware prerequisites; API de IA: no; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone --recursive https://github.com/dnSpyEx/dnSpy.git` — fuente: https://github.com/dnSpyEx/dnSpy/blob/master/README.md
@@ -186,7 +186,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Nuclei (`nuclei`)
 
 - **Repo:** https://github.com/projectdiscovery/nuclei · MIT · nivel 1 · 85/100
-- **Qué es:** Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Muy activo; las plantillas las aporta una comunidad grande.
+- **Qué es:** Escáner de vulnerabilidades de código abierto (MIT) de ProjectDiscovery, con ediciones Pro y Enterprise de pago. Las plantillas las aporta su comunidad.
 - **Cuándo elegirlo:** Casos: revisar tus propios servicios expuestos frente a CVE recientes; añadir pruebas de regresión de seguridad a un pipeline de CI.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest` — fuente: https://github.com/projectdiscovery/nuclei/blob/dev/README.md
@@ -197,7 +197,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### mitmproxy (`mitmproxy`)
 
 - **Repo:** https://github.com/mitmproxy/mitmproxy · MIT · nivel 2 · 79/100
-- **Qué es:** Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT. Es muy maduro y activo (~47k estrellas, v12.3.1).
+- **Qué es:** Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Depurar llamadas HTTP de una app propia; Comprender un error de integración de desarrollo.
 - **Requisitos:** nivel 2: preparación media; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo; hardware prerequisites; API de IA: no; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run --rm -it -v ~/.mitmproxy:/home/mitmproxy/.mitmproxy -p 8080:8080 mitmproxy/mitmproxy` — fuente: https://github.com/mitmproxy/mitmproxy/blob/main/release/docker/DockerHub-README.md
@@ -208,7 +208,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Locust (`locust`)
 
 - **Repo:** https://github.com/locustio/locust · MIT · nivel 1 · 78/100 · recomendado en «Pruebas de carga»
-- **Qué es:** Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio. Muy madura.
+- **Qué es:** Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio.
 - **Cuándo elegirlo:** Casos: medir cuántos usuarios concurrentes aguanta tu API; reproducir un flujo de usuario realista con login y varias peticiones.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, package.json, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --prefer-binary locust` — fuente: https://github.com/locustio/locust/blob/master/docs/installation.rst
@@ -232,7 +232,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### ZAP (Zed Attack Proxy) (`zaproxy`)
 
 - **Repo:** https://github.com/zaproxy/zaproxy · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Proxies de pruebas de aplicaciones web»
-- **Qué es:** Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx. Muy maduro y comunitario.
+- **Qué es:** Escáner de aplicaciones web de código abierto (Apache-2.0), nacido en OWASP y patrocinado ahora por Checkmarx.
 - **Cuándo elegirlo:** Casos: buscar vulnerabilidades comunes en tu aplicación web durante el desarrollo; integrar un escaneo DAST en el pipeline de CI.
 - **Requisitos:** nivel 2: preparación media; Java; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/zaproxy/zaproxy/blob/main/README.md
@@ -244,7 +244,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### sqlmap (`sqlmap`)
 
 - **Repo:** https://github.com/sqlmapproject/sqlmap · GPL-2.0 · nivel 1 · 73/100
-- **Qué es:** Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar. Muy madura y activa desde 2006.
+- **Qué es:** Herramienta de código abierto (GPL-2.0 con aclaraciones propias; ver LICENSE) de Bernardo Damele y Miroslav Stampar.
 - **Cuándo elegirlo:** Casos: comprobar si un formulario de tu aplicación es vulnerable a inyección SQL; reproducir un hallazgo de inyección en una auditoría autorizada.
 - **Requisitos:** nivel 1: preparación sencilla; Python; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sqlmapproject/sqlmap/blob/master/README.md
@@ -266,7 +266,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### k6 (`k6`)
 
 - **Repo:** https://github.com/grafana/k6 · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Pruebas de carga»
-- **Qué es:** Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0. Es muy madura y activa (~32k estrellas, v2.4.0).
+- **Qué es:** Herramienta de pruebas de carga y rendimiento de Grafana Labs. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Medir un endpoint en desarrollo; Definir un umbral reproducible de rendimiento.
 - **Requisitos:** nivel 2: preparación media; Binario k6; servicio propio de prueba; script JavaScript; hardware prerequisites; API de IA: no; Binario k6; servicio propio de prueba; script JavaScript.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://grafana.com/docs/k6/latest/set-up/install-k6/
@@ -323,7 +323,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### hashcat (`hashcat`)
 
 - **Repo:** https://github.com/hashcat/hashcat · MIT · nivel 2 · 62/100 · recomendado en «Cracking de contraseñas»
-- **Qué es:** Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube. Muy madura y activa.
+- **Qué es:** Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube.
 - **Cuándo elegirlo:** Casos: auditar la fortaleza de las contraseñas de tu organización a partir de hashes autorizados; recuperar la contraseña de un archivo propio olvidado.
 - **Requisitos:** nivel 2: preparación media; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/hashcat/hashcat/blob/master/README.md
@@ -404,7 +404,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### Gobuster (`gobuster`)
 
 - **Repo:** https://github.com/OJ/gobuster · Apache-2.0 · nivel 1 · 56/100 · alternativa en «Fuzzing de rutas y contenido web»
-- **Qué es:** Dirbuster/fuzzer en Go muy usado en pentest.
+- **Qué es:** Dirbuster/fuzzer en Go para pentest.
 - **Cuándo elegirlo:** Casos: descubrir rutas ocultas en una app de lab; enumerar vhosts de un dominio propio.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/OJ/gobuster/v3@latest` — fuente: https://github.com/OJ/gobuster/blob/master/README.md
@@ -452,17 +452,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `metasploit` [16/explotacion-c2], `wireshark`, `bloodhound` [16/ad-interno]
 - **Alternativas:** `hashcat`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Alternativas (elige una): hashcat.
-
-### THC Hydra (`thc-hydra`)
-
-- **Repo:** https://github.com/vanhauser-thc/thc-hydra · AGPL-3.0 · nivel 1 · 53/100
-- **Qué es:** Login cracker multi-protocolo (AGPL).
-- **Cuándo elegirlo:** Casos: probar passwords de un lab SSH; validar lockout de un portal de prueba.
-- **Requisitos:** nivel 1: preparación sencilla; C, Dockerfile, Makefile; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker pull vanhauser/hydra` — fuente: https://github.com/vanhauser-thc/thc-hydra/blob/master/README
-- **Primera prueba propuesta (no ejecutada):** `docker pull vanhauser/hydra` o compila y lanza un ataque de diccionario contra un servicio de lab. Éxito: Éxitos/fracasos según el diccionario.
-- **Combina con:** `seclists` [16/referencias], `nmap` [16/reconocimiento]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
 ### WPScan (`wpscan`)
 
@@ -523,7 +512,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 ### subfinder (`subfinder`)
 
 - **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 77/100
-- **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery. Muy activa y usada en reconocimiento y bug bounty.
+- **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery.
 - **Cuándo elegirlo:** Casos: inventariar los subdominios públicos de tu propia organización; preparar el alcance de un programa de bug bounty.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest` — fuente: https://github.com/projectdiscovery/subfinder/blob/dev/README.md
@@ -596,6 +585,28 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Instala con `brew install rustscan` y escanea un host de lab. Éxito: Lista puertos y, si configuras, salida Nmap.
 - **Combina con:** `nmap`, `naabu`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+
+### masscan (`masscan`)
+
+- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 51/100
+- **Qué es:** Port scanner asíncrono de Robert David Graham.
+- **Cuándo elegirlo:** Casos: barrer un rango RFC1918 de lab; validar exposición de un /24 propio.
+- **Requisitos:** nivel 2: preparación media; C, Makefile; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/robertdavidgraham/masscan/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Compila con `make` tras clonar o usa el paquete, y escanea solo un rango de laboratorio. Éxito: Obtienes puertos abiertos a alta velocidad.
+- **Combina con:** `nmap`, `rustscan`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
+
+### Metasploit Framework (`metasploit`)
+
+- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 73/100
+- **Qué es:** Framework de explotación de código abierto (licencia de estilo BSD; ver COPYING) de Rapid7 y la comunidad. Estándar del sector desde hace más de 15 años; Rapid7 vende Metasploit Pro aparte.
+- **Cuándo elegirlo:** Casos: validar en un laboratorio si una vulnerabilidad conocida es explotable; practicar post-explotación y escalada en máquinas vulnerables de entrenamiento.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Ruby, Dockerfile, Gemfile, docker-compose.yml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/rapid7/metasploit-framework/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Metasploit con los instaladores oficiales en una VM de laboratorio y arranca `msfconsole` para buscar un módulo auxiliar de escaneo. Éxito: La consola muestra los módulos disponibles y sus opciones.
+- **Combina con:** `nmap` [16/reconocimiento], `hashcat` [16/pruebas], `john` [16/pruebas], `bloodhound` [16/ad-interno]
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Mantén Metasploit en una VM o laboratorio aislado; los antivirus suelen detectar sus cargas útiles.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

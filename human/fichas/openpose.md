@@ -26,7 +26,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/CMU-Perceptua
 
 ## ¿Qué es?
 
-OpenPose, sistema de CMU que fue el primero en detectar en tiempo real keypoints de cuerpo, manos, cara y pies de varias personas. Licencia académica, gratuita solo para uso no comercial (GitHub muestra NOASSERTION). Tiene ~35k estrellas, pero es histórico: sin cambios desde agosto de 2024 (v1.7.0).
+OpenPose, sistema de CMU que fue el primero en detectar en tiempo real keypoints de cuerpo, manos, cara y pies de varias personas. Licencia académica, gratuita solo para uso no comercial (GitHub muestra NOASSERTION). Es un proyecto histórico: sin cambios desde agosto de 2024, con la última versión (v1.7.0) de noviembre de 2020.
 
 ## ¿Qué hace?
 

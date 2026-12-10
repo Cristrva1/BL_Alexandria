@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es muy madura y popular para autoalojar (~71k estrellas, 1.37.5). No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.
+Implementación alternativa no oficial del servidor de Bitwarden escrita en Rust, iniciada por @dani-garcia. Licencia AGPL-3.0. Es una opción madura para autoalojar. No está afiliada a Bitwarden: los fallos se reportan a Vaultwarden, no al soporte de Bitwarden.
 
 ## ¿Qué hace?
 
@@ -52,8 +52,8 @@ Grupo **Gestores de contraseñas**: vaultwarden ocupa la posición 1 de 2 (recom
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **vaultwarden** (esta ficha) ⭐ recomendado | 68 | Si buscas esto: servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructura propia. |
-| 2 | [KeePassXC](keepassxc.md) | 55 | Si buscas esto: gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con TOTP, SSH agent y navegador. |
+| 1 | **vaultwarden** (esta ficha) ⭐ recomendado | 68 | Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio. |
+| 2 | [KeePassXC](keepassxc.md) | 55 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Muy popular; mantenimiento continuo con traducciones automáticas.
+Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.
 
 ## ¿Qué hace?
 

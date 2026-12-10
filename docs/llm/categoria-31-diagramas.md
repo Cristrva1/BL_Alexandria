@@ -33,10 +33,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Mermaid (`mermaid`)
 
 - **Repo:** https://github.com/mermaid-js/mermaid · MIT · nivel 2 · 78/100 · recomendado en «Diagramas como código»
-- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Es madura y muy extendida (~91k estrellas), y tiene soporte nativo en GitHub, Slidev y muchas otras herramientas.
+- **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Según su README, GitHub y otras aplicaciones muestran sus diagramas directamente en archivos Markdown.
 - **Cuándo elegirlo:** Casos: Documentar un proceso; Preparar un diagrama de secuencia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Editor o entorno que renderice Mermaid; texto del proceso; hardware prerequisites; API de IA: no; Editor o entorno que renderice Mermaid; texto del proceso.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/docs/intro/getting-started.md
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install mermaid` — fuente: https://github.com/mermaid-js/mermaid/blob/develop/packages/docs/intro/getting-started.md
 - **Primera prueba propuesta (no ejecutada):** Escribe un flujo con una decisión y comprueba que sus flechas representan el proceso real Éxito: Puedes relacionar cada nodo con un paso
 - **Combina con:** `slidev` [31/slides], `claude-code` [20/terminal], `archify`, `marp` [31/slides], `reveal.js` [31/slides], `drawio`
 - **Alternativas:** `d2`, `plantuml`, `excalidraw`
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### draw.io (`drawio`)
 
 - **Repo:** https://github.com/jgraph/drawio · Apache-2.0 · nivel 1 · 69/100
-- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph, muy usado y activo. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
+- **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
 - **Cuándo elegirlo:** Casos: dibujar diagramas de arquitectura o redes con iconos de AWS, Azure o GCP; convertir un diagrama Mermaid en uno editable a mano.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jgraph/drawio/blob/dev/README.md
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### D2 (`d2`)
 
 - **Repo:** https://github.com/d2lang/d2 · MPL-2.0 · nivel 1 · 58/100 · alternativa en «Diagramas como código»
-- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Muy popular y activo. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
+- **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
 - **Cuándo elegirlo:** Casos: mantener diagramas de arquitectura como texto versionado junto al código; generar diagramas desde scripts o documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://d2lang.com/install.sh | sh -s --` — fuente: https://github.com/d2lang/d2/blob/master/README.md
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### diagram-design (`diagram-design`)
 
 - **Repo:** https://github.com/cathrynlavery/diagram-design · MIT · nivel 2 · 56/100 · alternativa en «Skills de diagramas de arquitectura»
-- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, tiene ~67k estrellas y sin releases.
+- **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.
 - **Cuándo elegirlo:** Casos: Documentar un proceso comercial; Explicar una arquitectura con SVG.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proceso descrito; marca opcional; navegador; hardware prerequisites; API de IA: no; Agente compatible; proceso descrito; marca opcional; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add cathrynlavery/diagram-design` — fuente: https://github.com/cathrynlavery/diagram-design/blob/main/README.md
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PlantUML (`plantuml`)
 
 - **Repo:** https://github.com/plantuml/plantuml · Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) · nivel 1 · 55/100 · alternativa en «Diagramas como código»
-- **Qué es:** Proyecto de código abierto veterano y muy activo, publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Muy integrado en wikis, IDEs y herramientas de documentación.
+- **Qué es:** Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.
 - **Cuándo elegirlo:** Casos: documentar diagramas de secuencia y clases como texto en el repositorio; generar diagramas automáticamente en la documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Java, Dockerfile; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/plantuml/plantuml.git` — fuente: https://github.com/plantuml/plantuml/blob/master/README.md

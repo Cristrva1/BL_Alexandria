@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Es activa (~18k estrellas) pero joven (v0.1.0) y muestra patrocinadores de proxies.
+Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **Scraping guiado por LLM**: Maxun ocupa la posición 2 de 3 (alternativa)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Scrapegraph-ai](scrapegraph-ai.md) ⭐ recomendado | 70 | Si buscas esto: framework de scraping en Python basado en grafos potenciado por LLM, donde describes en lenguaje natural qué extraer y el pipeline arma el flujo de scraping. |
-| 2 | **Maxun** (esta ficha) | 70 | Si buscas esto: plataforma sin código para convertir sitios web en APIs y hojas de datos entrenando robots de extracción. |
-| 3 | [llm-scraper](llm-scraper.md) | 44 | Si buscas esto: librería TypeScript que convierte cualquier página web en datos estructurados definiendo un esquema Zod que el LLM rellena a partir del contenido extraído. |
+| 1 | [Scrapegraph-ai](scrapegraph-ai.md) ⭐ recomendado | 70 | Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página. |
+| 2 | **Maxun** (esta ficha) | 70 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
+| 3 | [llm-scraper](llm-scraper.md) | 44 | Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti. |
 
 ## Acceso, coste y equipo
 

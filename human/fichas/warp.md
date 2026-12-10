@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0. Es maduro (~7.3k estrellas, v1.19.0).
+NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

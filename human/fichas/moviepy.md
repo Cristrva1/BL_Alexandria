@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. Es madura (~15k estrellas, v2.2.1); la v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
+MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. La v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
 
 ## ¿Qué hace?
 

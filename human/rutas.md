@@ -71,7 +71,7 @@ Extraer el contenido y elegir una solución de búsqueda o RAG.
 | Punto de partida | Qué hace | Acceso básico |
 |---|---|---|
 | [Docling](fichas/docling.md) | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON listos para IA. | API de IA opcional |
-| [AnythingLLM](fichas/anything-llm.md) | App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube. | API de IA opcional |
+| [AnythingLLM](fichas/anything-llm.md) | App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker. | API de IA opcional |
 | [RAGFlow](fichas/ragflow.md) | Motor de RAG con comprensión profunda de documentos, citas y agentes, auto-hospedable. | Depende de la ruta elegida |
 
 [Ver la ruta en el explorador](../docs/index.html#/rutas?goal=documentos)
@@ -106,7 +106,7 @@ Elegir un motor, un modelo y una interfaz que funcionen con tu equipo.
 
 | Punto de partida | Qué hace | Acceso básico |
 |---|---|---|
-| [Ollama](fichas/ollama.md) | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. | API de IA opcional |
+| [Ollama](fichas/ollama.md) | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. | API de IA opcional |
 | [Jan](fichas/jan.md) | Aplicación de escritorio para conversar con modelos locales y configurar proveedores remotos desde una misma interfaz. | API de IA opcional |
 | [Open WebUI](fichas/open-webui.md) | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI, con RAG, voz y herramientas. | API de IA opcional |
 

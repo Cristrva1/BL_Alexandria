@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Aplicación de notas de código abierto (MIT) del proyecto usememos. Muy popular y activa; versiones con formato YY.MM.N.
+Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.
 
 ## ¿Qué hace?
 

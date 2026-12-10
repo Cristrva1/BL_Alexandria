@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Es muy activo (v1.88.0). Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje continuo.
+Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje continuo.
 
 ## ¿Qué hace?
 
@@ -54,8 +54,8 @@ Grupo **Componentes de chat y copilotos para React**: CopilotKit ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **CopilotKit** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. |
-| 2 | [assistant-ui](assistant-ui.md) | 62 | Si buscas esto: librería React y TypeScript para interfaces de chat con IA de calidad producción. |
+| 1 | **CopilotKit** (esta ficha) ⭐ recomendado | 69 | Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear. |
+| 2 | [assistant-ui](assistant-ui.md) | 62 | Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA. |
 
 ## Acceso, coste y equipo
 

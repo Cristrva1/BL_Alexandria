@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Es popular (~16k estrellas, v0.13.2).
+Framelink MCP for Figma, servidor que da a los agentes de programación acceso a los datos de Figma, de @GLips. Licencia MIT. Última versión: v0.13.2 (18 de junio de 2026).
 
 ## ¿Qué hace?
 

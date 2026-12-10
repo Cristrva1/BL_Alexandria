@@ -762,7 +762,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `ruff`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=code,python,rust,cli
 
-**Qué es:** Linter y formateador de Python extremadamente rápido escrito en Rust, compatible con Flake8, isort y Black, con más de 800 reglas.
+**Qué es:** Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README.
 **Stack:** Rust, Cargo.toml, Dockerfile, pyproject.toml
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.

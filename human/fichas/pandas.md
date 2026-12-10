@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas. Muy activa.
+Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.
 
 ## ¿Qué hace?
 
@@ -55,9 +55,9 @@ Grupo **Procesamiento de datos tabulares**: pandas ocupa la posición 1 de 3 (re
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **pandas** (esta ficha) ⭐ recomendado | 77 | Si buscas esto: biblioteca estándar de Python para analizar y transformar datos tabulares con DataFrame y Series: limpieza, agrupaciones, uniones, series temporales y E/S. |
-| 2 | [DuckDB](duckdb.md) | 67 | Si buscas esto: base de datos analítica en proceso, muy rápida, que consulta CSV, Parquet y JSON con SQL. |
-| 3 | [Polars](polars.md) | 67 | Si buscas esto: motor de consultas y DataFrames en Rust con API Python para procesar datos tabulares. |
+| 1 | **pandas** (esta ficha) ⭐ recomendado | 77 | Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema. |
+| 2 | [DuckDB](duckdb.md) | 67 | Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos. |
+| 3 | [Polars](polars.md) | 67 | Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python. |
 
 ## Acceso, coste y equipo
 
