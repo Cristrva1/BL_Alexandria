@@ -36,7 +36,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `anything-llm`
 role=app · exec=local · setup=easy · mcp=True · prov=openai,anthropic,local · tags=rag,agents,local,javascript
 
-**Qué es:** App todo en uno para chatear con tus documentos y usar agentes con modelos locales o en la nube.
+**Qué es:** App para chatear con tus documentos y usar agentes con modelos locales o en la nube, en escritorio o Docker.
 **Stack:** App de escritorio o Docker; LLM y embeddings; documento de prueba
 **Acceso y costes:**
 - API de IA: API de IA opcional. Puede usar motor local y proveedores remotos; los modelos, servicios y alojamiento tienen costes separados
@@ -370,7 +370,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `librechat`
 role=app · exec=hybrid · setup=medium · mcp=True · prov=openai,anthropic,google,local · tags=chatbot,agents,typescript,docker
 
-**Qué es:** Clon mejorado de ChatGPT con agentes, MCP y todos los proveedores en una sola interfaz auto-hospedada.
+**Qué es:** Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores.
 **Stack:** Ruta de despliegue elegida; base de datos; proveedor u Ollama
 **Acceso y costes:**
 - API de IA: API de IA opcional. La interfaz abierta no incluye crédito de modelos; almacenamiento, herramientas y proveedores tienen costes propios
@@ -771,7 +771,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `ollama`
 role=runtime · exec=local · setup=easy · mcp=False · prov=local · tags=inference,local,go
 
-**Qué es:** La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI.
+**Qué es:** Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI.
 **Stack:** Instalador oficial para tu sistema; RAM y disco adecuados al modelo
 **Acceso y costes:**
 - API de IA: API de IA opcional. Los modelos locales usan tu hardware; modelos Cloud y búsqueda web tienen autenticación y condiciones propias

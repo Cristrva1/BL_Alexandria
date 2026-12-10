@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario muy maduro (~90k estrellas, v2.1.7) que prioriza la seguridad de los datos.
+Programa de sincronización continua de archivos entre dispositivos, sin servidor central. Licencia MPL-2.0. Es un proyecto comunitario maduro que prioriza la seguridad de los datos.
 
 ## ¿Qué hace?
 

@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-Loguru, librería de logging para Python de @Delgan. Licencia MIT. Es madura y muy usada (~24k estrellas, 0.8.0).
+Loguru, librería de logging para Python de @Delgan. Licencia MIT.
 
 ## ¿Qué hace?
 

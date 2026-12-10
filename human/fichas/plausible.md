@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT. Es madura (~30k estrellas, v3.2.1).
+Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **Analítica web auto-hospedada**: Plausible Analytics ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Umami](umami.md) ⭐ recomendado | 74 | Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics. |
-| 2 | **Plausible Analytics** (esta ficha) | 60 | Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada. |
-| 3 | [Matomo](matomo.md) | 58 | Si buscas esto: alternativa open source a Google Analytics con control total de los datos. |
+| 1 | [Umami](umami.md) ⭐ recomendado | 74 | Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT. |
+| 2 | **Plausible Analytics** (esta ficha) | 60 | Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL. |
+| 3 | [Matomo](matomo.md) | 58 | Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Es muy activo (~94k estrellas, v1.40.0).
+OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -48,9 +48,9 @@ Grupo **Agentes que resuelven issues de software**: OpenHands ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OpenHands** (esta ficha) ⭐ recomendado | 74 | Si buscas esto: agent Canvas: centro de sesiones autoalojado para OpenHands, Claude Code, Codex y agentes ACP. |
-| 2 | [Open SWE](open-swe.md) | 61 | Si buscas esto: robin, fábrica de cambios sobre Deep Agents que despliega con Managed Deep Agents y entrega propuestas revisables. |
-| 3 | [mini-swe-agent](mini-swe-agent.md) | 52 | Si buscas esto: agente de ingeniería de software mínimo (unas 100 líneas) del equipo de SWE-bench y SWE-agent: solo usa bash y rinde alto en SWE-bench. |
+| 1 | **OpenHands** (esta ficha) ⭐ recomendado | 74 | Si quieres un espacio autoalojado para lanzar y revisar sesiones de varios agentes de código sobre tus repositorios. |
+| 2 | [Open SWE](open-swe.md) | 61 | Si quieres convertir tareas de ingeniería en propuestas de cambio revisables con el flujo de LangChain sobre Deep Agents. |
+| 3 | [mini-swe-agent](mini-swe-agent.md) | 52 | Si quieres estudiar o medir un agente mínimo que solo usa bash, como referencia de investigación y benchmarks. |
 
 ## Acceso, coste y equipo
 

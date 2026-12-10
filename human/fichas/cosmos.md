@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION). Tiene ~12k estrellas; la familia actual es Cosmos 3 (mayo de 2026) y Cosmos3-Edge (4B) está pensado para dispositivos.
+NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION). Según su README (consultado el 5 de diciembre de 2026), la familia más reciente es Cosmos 3 (mayo de 2026) y Cosmos3-Edge (4B, julio de 2026) está pensado para dispositivos.
 
 ## ¿Qué hace?
 

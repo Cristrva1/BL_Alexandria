@@ -46,8 +46,8 @@ Grupo **Bibliotecas de libros y cómics**: Calibre-Web ocupa la posición 2 de 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Kavita](kavita.md) ⭐ recomendado | 57 | Si buscas esto: servidor de lectura rápido y multiplataforma para manga, cómics y libros, con lector web, usuarios, OPDS y metadatos. |
-| 2 | **Calibre-Web** (esta ficha) | 42 | Si buscas esto: aplicación web para explorar, leer y descargar libros electrónicos de una base de datos de Calibre, con usuarios, OPDS y lector en el navegador. |
+| 1 | [Kavita](kavita.md) ⭐ recomendado | 57 | Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo. |
+| 2 | **Calibre-Web** (esta ficha) | 42 | Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025, tiene ~77k estrellas (v6.9.0); el README incluye patrocinios de servicios de reventa de APIs.
+PPT Master, workflow (skill) que genera presentaciones PowerPoint nativas y editables a partir de cualquier documento, de @hugohe3. Licencia MIT. Creado en diciembre de 2025; el README incluye patrocinios de servicios de reventa de APIs.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Generación de presentaciones con IA**: ppt-master ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **ppt-master** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: herramientas e instrucciones para que un agente cree presentaciones PowerPoint editables a partir de documentos. |
-| 2 | [Presenton](presenton.md) | 60 | Si buscas esto: generador de presentaciones con IA, open source y con API, alternativa a Gamma o Beautiful.ai. |
+| 1 | **ppt-master** (esta ficha) ⭐ recomendado | 69 | Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable. |
+| 2 | [Presenton](presenton.md) | 60 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
 
 ## Acceso, coste y equipo
 

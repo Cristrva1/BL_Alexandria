@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Wan2.2, familia de modelos abiertos de generación de vídeo de Alibaba (Wan-AI). Licencia Apache-2.0 para los modelos; no reclaman derechos sobre el contenido generado. Tiene ~19k estrellas (sin releases) y su último cambio es de septiembre de 2026.
+Wan2.2, familia de modelos abiertos de generación de vídeo de Alibaba (Wan-AI). Licencia Apache-2.0 para los modelos; no reclaman derechos sobre el contenido generado. No publica releases y su último cambio es de septiembre de 2026.
 
 ## ¿Qué hace?
 
@@ -48,9 +48,9 @@ Grupo **Modelos abiertos de video generativo**: Wan2.2 ocupa la posición 1 de 3
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Wan2.2** (esta ficha) ⭐ recomendado | 67 | Si buscas esto: familia de modelos abiertos de Alibaba para generar video desde texto, imagen o voz, con arquitectura MoE y licencia Apache 2.0. |
-| 2 | [HunyuanVideo](hunyuanvideo.md) | 57 | Si buscas esto: modelo abierto de Tencent de 13B parámetros para generar video a partir de texto, con pesos y código de inferencia. |
-| 3 | [HunyuanVideo 1.5](hunyuanvideo-1-5.md) | 41 | Si buscas esto: modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o imagen en 480p y 720p con GPU de 14 GB o más. |
+| 1 | **Wan2.2** (esta ficha) ⭐ recomendado | 67 | Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB. |
+| 2 | [HunyuanVideo](hunyuanvideo.md) | 57 | Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B. |
+| 3 | [HunyuanVideo 1.5](hunyuanvideo-1-5.md) | 41 | Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur. |
 
 ## Acceso, coste y equipo
 

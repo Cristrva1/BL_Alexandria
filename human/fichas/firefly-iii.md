@@ -46,8 +46,8 @@ Grupo **Finanzas personales**: Firefly III ocupa la posición 2 de 2 (alternativ
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Actual Budget](actual.md) ⭐ recomendado | 73 | Si buscas esto: app de finanzas personales local-first basada en presupuesto por sobres, con sincronización entre dispositivos y servidor autoalojable. |
-| 2 | **Firefly III** (esta ficha) | 62 | Si buscas esto: gestor autoalojado de finanzas personales con contabilidad de doble entrada, presupuestos, reglas, informes y API, sin IA ni nube. |
+| 1 | [Actual Budget](actual.md) ⭐ recomendado | 73 | Si quieres un presupuesto doméstico por sobres, local y con sincronización opcional. |
+| 2 | **Firefly III** (esta ficha) | 62 | Si necesitas contabilidad de doble entrada, reglas automáticas e informes en un servidor propio. |
 
 ## Acceso, coste y equipo
 

@@ -60,7 +60,7 @@ Gestionar clientes, oportunidades y conversaciones con personas.
 |---|---|---|
 | [chatwoot](../fichas/chatwoot.md) | Plataforma open-source de soporte al cliente que unifica conversaciones de múltiples canales (WhatsApp, web, email, redes) en una sola bandeja de entrada. | API de IA opcional |
 | [crm](../fichas/compai-crm.md) | CRM de Comp AI diseñado alrededor de agentes que investigan contactos, organizan tareas y registran evidencia. | API de IA opcional |
-| [ERPNext](../fichas/erpnext.md) | ERP 100 % libre sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Sin clave propia de API de IA en la ruta básica |
+| [ERPNext](../fichas/erpnext.md) | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y manufactura. | Sin clave propia de API de IA en la ruta básica |
 | [EspoCRM](../fichas/espocrm.md) | CRM web ligero y autoalojable para gestionar contactos, cuentas, oportunidades y actividades, con API REST y personalización sin código. | Sin clave propia de API de IA en la ruta básica |
 | [FreeScout](../fichas/freescout.md) | Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help Scout y Zendesk, en PHP y desplegable incluso en hosting compartido. | Sin clave propia de API de IA en la ruta básica |
 | [Odoo](../fichas/odoo.md) | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. | API de IA opcional |

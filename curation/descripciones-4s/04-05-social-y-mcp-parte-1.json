@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "agent-reach": {
-   "que_es": "Herramienta para que agentes de IA de línea de comandos busquen y lean plataformas a las que no llegan solos (X, Reddit, YouTube, Xiaohongshu y otras), de @Panniantong. Licencia MIT. Es muy popular (~112k estrellas, v1.6.1); el README está sobre todo en chino y muestra patrocinadores de proxies y scraping.",
+   "que_es": "Herramienta para que agentes de IA de línea de comandos busquen y lean plataformas a las que no llegan solos (X, Reddit, YouTube, Xiaohongshu y otras), de @Panniantong. Licencia MIT. El README está sobre todo en chino y muestra patrocinadores de proxies y scraping.",
    "que_hace": "Añade a agentes como Claude Code, Codex, Hermes Agent u OpenClaw la capacidad de buscar publicaciones, leer contenidos, comentarios y perfiles en plataformas sociales y de vídeo. Cada plataforma tiene un estado (estable, opcional o experimental) y algunas requieren iniciar sesión. Para las que piden login usa un navegador dedicado que corre en segundo plano.",
    "como_lo_hace": "Se instala pidiéndole al agente que siga `docs/install.md` del repo. El README advierte que el paquete `agent-reach` de PyPI no es este proyecto y no debe instalarse desde allí. Las plataformas con login usan tus cuentas, con el riesgo de bloqueo que eso implica.",
    "combina_con": [
@@ -40,7 +40,7 @@
    }
   },
   "last30days-skill": {
-   "que_es": "Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT. Es muy popular y activa (~68k estrellas, v4.0.5).",
+   "que_es": "Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.",
    "que_hace": "Busca en Reddit, Hacker News, Polymarket y GitHub sin configuración, y con un asistente desbloquea X, YouTube (transcripciones), TikTok, arXiv, Techmeme y otras fuentes. Algunas fuentes opcionales usan servicios de terceros (ScrapeCreators, Bright Data) o sesiones propias. Prioriza lo que la gente vota o apuesta frente a lo que eligen los editores.",
    "como_lo_hace": "Se instala con `npx skills add mvanhorn/last30days-skill -g` (Claude Code, Codex, Cursor, Copilot, Gemini CLI y más de 50 hosts de Agent Skills), o como extensión `.mcpb` en Claude Desktop. Se usa con `/last30days <tema>`. Las fuentes de pago consumen tus créditos.",
    "combina_con": [
@@ -75,7 +75,7 @@
    }
   },
   "changedetection": {
-   "que_es": "Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Es maduro y activo (~36k estrellas, 0.70.3) y tiene versión alojada de pago.",
+   "que_es": "Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.",
    "que_hace": "Vigila páginas y avisa por Discord, email, Slack, Telegram, webhook y muchos otros canales cuando cambian precios, textos o condiciones. Puede filtrar por selectores, ejecutar pasos de navegador (login, clics) y resumir o filtrar los cambios con un LLM (OpenAI, Gemini, Anthropic u Ollama local). Incluye servidor MCP para conectar asistentes.",
    "como_lo_hace": "Se instala con Docker o Docker Compose (`docker compose up -d`). Los pasos de navegador y las páginas con JavaScript requieren activar Playwright con un navegador aparte. Tiene selector visual para elegir qué parte de la página vigilar.",
    "combina_con": [
@@ -129,7 +129,7 @@
    }
   },
   "yt-dlp": {
-   "que_es": "Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC. Es muy maduro y activo (~208k estrellas, 2026.10.26).",
+   "que_es": "Descargador de audio y vídeo por línea de comandos con soporte para miles de sitios, fork de youtube-dl. El código del repositorio es Unlicense, pero los ejecutables publicados incluyen código GPLv3+ o ISC.",
    "que_hace": "Descarga vídeos, audio, listas, subtítulos y metadatos, con selección avanzada de formatos, posprocesado, integración con SponsorBlock y plantillas de nombres. Se mantiene al día con los cambios de los sitios mediante versiones frecuentes. También se usa como librería Python.",
    "como_lo_hace": "Se instala con los binarios oficiales, `pip install -U \"yt-dlp[default]\"` o gestores de paquetes. Usa FFmpeg para unir formatos y convertir. Algunos sitios necesitan cookies o un runtime de JavaScript.",
    "combina_con": [
@@ -165,7 +165,7 @@
    }
   },
   "instaloader": {
-   "que_es": "Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Es madura (~14k estrellas, v4.16) y muestra un patrocinador de APIs sociales.",
+   "que_es": "Herramienta Python para descargar fotos, vídeos y metadatos de Instagram. Licencia MIT. Su README muestra un patrocinador de APIs sociales.",
    "que_hace": "Descarga perfiles públicos y privados (si inicias sesión y tienes acceso), hashtags, historias, destacados, reels, publicaciones etiquetadas y guardadas, con comentarios, geoetiquetas y textos. Actualiza descargas de forma incremental (`--fast-update`) y detecta cambios de nombre de perfil. También sirve como librería Python.",
    "como_lo_hace": "Se instala con `pip install instaloader` y se usa con `instaloader <perfil> [--stories] [--login USUARIO]`. Instagram limita las peticiones y puede bloquear cuentas que descargan mucho.",
    "combina_con": [
@@ -201,7 +201,7 @@
    }
   },
   "fastmcp": {
-   "que_es": "Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Es muy popular (~29k estrellas, v4.2.0); su versión 1.0 se incorporó al SDK oficial de Python en 2024.",
+   "que_es": "Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Su versión 1.0 se incorporó al SDK oficial de Python en 2024.",
    "que_hace": "Define herramientas, recursos y prompts con funciones Python decoradas y genera el esquema, la validación y el transporte. Incluye cliente, composición y proxy de servidores, autenticación, pruebas y despliegue. Prefect ofrece aparte FastMCP Gateway (producto comercial) para operar servidores a escala.",
    "como_lo_hace": "Se instala con `uv pip install fastmcp` o `pip install fastmcp` y se ejecuta con `fastmcp run`. Tiene comandos para instalar el servidor en clientes como Claude Code y una contraparte TypeScript mantenida por el mismo equipo.",
    "combina_con": [
@@ -238,7 +238,7 @@
    }
   },
   "mcp-typescript-sdk": {
-   "que_es": "SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION); ~14k estrellas.",
+   "que_es": "SDK oficial en TypeScript del Model Context Protocol. La rama principal es la v2 estable (v2.4.0), que implementa la especificación MCP 2026-07-28. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Proporciona librerías de servidor (herramientas, recursos, prompts, Streamable HTTP, stdio, ayudas de autenticación) y de cliente (transportes, ayudas OAuth). Se publica en paquetes separados: `@modelcontextprotocol/server` y `@modelcontextprotocol/client`. Funciona en Node.js, Bun y Deno.",
    "como_lo_hace": "Se instala con npm (`npm install @modelcontextprotocol/server`, más `zod` para los esquemas). Hay guía de migración desde la v1. Es la base de muchos servidores MCP en JavaScript.",
    "combina_con": [
@@ -275,7 +275,7 @@
    }
   },
   "mcp-python-sdk": {
-   "que_es": "SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Es muy usado (~25k estrellas, v2.3.0).",
+   "que_es": "SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Última versión: v2.3.0 (2 de octubre de 2026).",
    "que_hace": "Permite crear servidores MCP que exponen herramientas, recursos y prompts a cualquier host, y clientes que se conectan a cualquier servidor. Incluye transportes estándar y la API de alto nivel heredada de FastMCP 1.0. La v2 trae cambios documentados en «What's new in v2».",
    "como_lo_hace": "Se instala con `uv add \"mcp[cli]\"` o `pip install \"mcp[cli]\"`; el extra `cli` añade los comandos `mcp dev`, `mcp run` y `mcp install`. La documentación está en py.sdk.modelcontextprotocol.io.",
    "combina_con": [
@@ -317,7 +317,7 @@
    }
   },
   "mcp-inspector": {
-   "que_es": "Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION). Es activa (~11k estrellas, 2.15.0).",
+   "que_es": "Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).",
    "que_hace": "Se conecta a un servidor MCP y permite listar y llamar herramientas, leer recursos, probar prompts y ver los mensajes intercambiados. Ofrece cuatro modos en un solo paquete: interfaz web, CLI, TUI y `mcpdo` (experimental, conexiones persistentes). Gestiona secretos como tokens OAuth y los guarda en el llavero del sistema si existe.",
    "como_lo_hace": "Se ejecuta con `npx @modelcontextprotocol/inspector` (web), `--cli` o `--tui`. La v2 cambia flags y requisitos de Node respecto a la v1. En equipos sin llavero, revisa el aviso del README sobre dónde se guardan los secretos.",
    "combina_con": [
@@ -353,7 +353,7 @@
    }
   },
   "mcp-use": {
-   "que_es": "Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT. Es activo (~11k estrellas, mcp-use@2.12.4).",
+   "que_es": "Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.",
    "que_hace": "Ofrece tipado completo, vistas nativas y soporte de MCP Apps, un Inspector integrado y una experiencia pensada para agentes: andamiaje, invocación, inspección, capturas y despliegue desde el propio agente. Incluye ejemplos y opción de despliegue en su plataforma.",
    "como_lo_hace": "Se instala con npm (`mcp-use`) y se crea un proyecto con su CLI; la v2 tiene guía de migración que puede ejecutar el agente. La documentación está en docs.mcp-use.com.",
    "combina_con": [
@@ -395,7 +395,7 @@
    }
   },
   "context7": {
-   "que_es": "Context7, servicio de Upstash que da a los agentes documentación actualizada y ejemplos de código de librerías. Licencia MIT para el repo; el servicio es alojado y requiere clave. Es muy popular (~65k estrellas).",
+   "que_es": "Context7, servicio de Upstash que da a los agentes documentación actualizada y ejemplos de código de librerías. Licencia MIT para el repo; el servicio es alojado y requiere clave.",
    "que_hace": "Evita APIs inventadas o ejemplos viejos: el agente consulta la documentación vigente y por versión de la librería que usa. Funciona en dos modos: CLI + skill (`ctx7`, sin MCP) o servidor MCP con herramientas de documentación. Tiene paquetes como un toolkit para el AI SDK.",
    "como_lo_hace": "Se configura con `npx ctx7 setup` (Node.js 22.13+), que autentica por OAuth, genera una clave e instala la skill o el MCP (`--cursor`, `--claude`, `--opencode`…). También se puede usar el servidor remoto `https://mcp.context7.com/mcp` con cabecera de autorización. La documentación lista la instalación manual para más de 30 clientes.",
    "combina_con": [
@@ -431,7 +431,7 @@
    }
   },
   "playwright-mcp": {
-   "que_es": "Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Es muy popular y activo (~40k estrellas, v0.0.85, aún 0.x).",
+   "que_es": "Servidor MCP oficial de Microsoft que da a los LLM automatización de navegador con Playwright. Licencia Apache-2.0. Sigue en versiones 0.x.",
    "que_hace": "Permite a un modelo navegar, hacer clic, rellenar formularios y leer páginas a través del árbol de accesibilidad (instantáneas estructuradas), sin depender de capturas de pantalla ni modelos de visión. El README recomienda Playwright CLI + skills para agentes de programación (más eficiente en tokens) y reserva el MCP para bucles que se benefician de estado persistente e inspección rica.",
    "como_lo_hace": "Se añade al cliente MCP con `npx @playwright/mcp@latest` (VS Code, Cursor, Windsurf, Claude Desktop, Goose, Grok, Junie y otros); requiere Node.js. Tiene opciones de navegador, perfil, modo headless y capacidades adicionales.",
    "combina_con": [
@@ -466,7 +466,7 @@
    }
   },
   "chrome-devtools-mcp": {
-   "que_es": "Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0. Es muy popular (~57k estrellas, v1.13.0).",
+   "que_es": "Chrome DevTools para agentes: servidor MCP y CLI del equipo de Chrome DevTools para controlar e inspeccionar un Chrome real. Licencia Apache-2.0.",
    "que_hace": "Permite a agentes como Antigravity, Claude, Cursor o Copilot automatizar el navegador, depurar (consola, red), analizar rendimiento con trazas e inspeccionar páginas en vivo. Expone el contenido del navegador al cliente MCP, así que no debe usarse con datos sensibles. Solo soporta oficialmente Google Chrome y Chrome for Testing.",
    "como_lo_hace": "Se añade con `npx -y chrome-devtools-mcp@latest`, como extensión de Gemini CLI o como plugin de otros agentes. Google recopila estadísticas de uso por defecto; se desactivan con `--no-usage-statistics` o con las variables `CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS` o `CI`.",
    "combina_con": [
@@ -519,7 +519,7 @@
    }
   },
   "github-mcp-server": {
-   "que_es": "Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT. Es muy activo (~35k estrellas, v2.1.0).",
+   "que_es": "Servidor MCP oficial de GitHub que conecta herramientas de IA con la plataforma. Licencia MIT.",
    "que_hace": "Permite a agentes leer repositorios y código, gestionar issues y PR, analizar código, revisar workflows de Actions y automatizar tareas, organizados en toolsets que se pueden activar o desactivar. Tiene modo de solo lectura y políticas de gobierno para organizaciones. Se publica también como módulo Go.",
    "como_lo_hace": "Se usa en remoto (alojado por GitHub, con OAuth o token) en hosts compatibles, o en local con Docker (`ghcr.io/github/github-mcp-server`) o el binario y un token personal. Hay guías de instalación para Claude, Codex y otros clientes. Limita los toolsets y permisos del token a lo necesario.",
    "combina_con": [

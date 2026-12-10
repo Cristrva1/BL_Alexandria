@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Tiene ~113k estrellas y su release es v20250625; el repo recibe pocos cambios.
+Whisper, modelo de reconocimiento de voz de propósito general de OpenAI, entrenado con datos débilmente supervisados. Licencia MIT para código y pesos. Su última release es v20250625 y el repo recibe pocos cambios.
 
 ## ¿Qué hace?
 
@@ -52,9 +52,9 @@ Grupo **Transcripción con Whisper**: whisper ocupa la posición 3 de 3 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [whisper.cpp](whisper-cpp.md) ⭐ recomendado | 70 | Si buscas esto: port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y móviles. |
-| 2 | [faster-whisper](faster-whisper.md) | 66 | Si buscas esto: runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU, GPU y cuantización. |
-| 3 | **whisper** (esta ficha) | 64 | Si buscas esto: modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución en tu equipo. |
+| 1 | [whisper.cpp](whisper-cpp.md) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
+| 2 | [faster-whisper](faster-whisper.md) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 3 | **whisper** (esta ficha) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo
 

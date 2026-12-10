@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago. Muy activa.
+Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.
 
 ## ¿Qué hace?
 
@@ -49,8 +49,8 @@ Grupo **Bloqueo de IP por comportamiento**: CrowdSec ocupa la posición 1 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **CrowdSec** (esta ficha) ⭐ recomendado | 76 | Si buscas esto: iDS/IPS, WAF y detección de bots abiertos con lista de bloqueo colaborativa de IP maliciosas, para Linux, Windows, Docker y Kubernetes. |
-| 2 | [Fail2ban](fail2ban.md) | 62 | Si buscas esto: bloquea IPs tras intentos fallidos de autenticación leyendo logs (ssh, web…); defensa clásica de hosts. |
+| 1 | **CrowdSec** (esta ficha) ⭐ recomendado | 76 | Si proteges varios servicios o servidores y quieres compartir y recibir una lista comunitaria de IP maliciosas, con WAF opcional. |
+| 2 | [Fail2ban](fail2ban.md) | 62 | Si proteges un solo servidor y basta con bloquear IP a partir de sus propios logs (SSH, web), sin cuentas ni servicios externos. |
 
 ## Acceso, coste y equipo
 

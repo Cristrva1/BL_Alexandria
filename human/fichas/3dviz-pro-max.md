@@ -48,8 +48,8 @@ Grupo **Skills de visualización 3D**: 3dviz-pro-max ocupa la posición 1 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **3dviz-pro-max** (esta ficha) ⭐ recomendado | 53 | Si buscas esto: skill para convertir ideas en escenas y visualizaciones 3D con Three.js o Blender desde un agente de código. |
-| 2 | [threejs-skills](threejs-skills.md) | 53 | Si buscas esto: colección de instrucciones para que agentes programen escenas y experiencias 3D en la web con Three.js. |
+| 1 | **3dviz-pro-max** (esta ficha) ⭐ recomendado | 53 | Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web. |
+| 2 | [threejs-skills](threejs-skills.md) | 53 | Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Activa (v0.5.5), con un servicio alojado por Volcengine y un Studio web.
+Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
 
 ## ¿Qué hace?
 

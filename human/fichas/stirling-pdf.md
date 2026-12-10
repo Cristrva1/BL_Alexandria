@@ -18,11 +18,11 @@
 
 ## ¿Qué es?
 
-Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.
+Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.
 
 ## ¿Qué hace?
 
-Ofrece más de 50 herramientas para editar, unir, dividir, firmar, censurar, convertir, aplicar OCR y comprimir PDF, con canalizaciones sin código en la interfaz y API REST para casi todas. Funciona como app de escritorio, en el navegador o autoalojado con API privada; interfaz en más de 40 idiomas, y SSO y auditoría en la oferta Enterprise.
+Según su documentación, ofrece más de 50 herramientas para editar, unir, dividir, firmar, censurar, convertir, aplicar OCR y comprimir PDF, con canalizaciones sin código en la interfaz y API REST para casi todas. Funciona como app de escritorio, en el navegador o autoalojado con API privada; interfaz en más de 40 idiomas, y SSO y auditoría en la oferta Enterprise.
 
 ## ¿Cómo lo hace?
 
@@ -55,8 +55,8 @@ Grupo **Suites de herramientas PDF**: Stirling-PDF ocupa la posición 1 de 2 (re
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Stirling-PDF** (esta ficha) ⭐ recomendado | 76 | Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs. |
-| 2 | [pdfcraft](pdfcraft.md) | 54 | Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada. |
+| 1 | **Stirling-PDF** (esta ficha) ⭐ recomendado | 76 | Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API. |
+| 2 | [pdfcraft](pdfcraft.md) | 54 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0. Es madura (~29k estrellas, v6.14.4).
+Invoke (InvokeAI), suite creativa de IA para medios visuales, de Invoke AI. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Interfaces de creación de imágenes**: InvokeAI ocupa la posición 1 de
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **InvokeAI** (esta ficha) ⭐ recomendado | 73 | Si buscas esto: suite profesional y unificada para Stable Diffusion que combina una UI web pulida con canvas por capas, inpainting, gestión de modelos y workflows encadenables. |
-| 2 | [Krita AI Diffusion](krita-ai-diffusion.md) | 55 | Si buscas esto: plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y outpainting. |
+| 1 | **InvokeAI** (esta ficha) ⭐ recomendado | 73 | Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos. |
+| 2 | [Krita AI Diffusion](krita-ai-diffusion.md) | 55 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
 
 ## Acceso, coste y equipo
 

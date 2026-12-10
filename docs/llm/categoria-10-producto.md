@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Umami (`umami`)
 
 - **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 74/100 · recomendado en «Analítica web auto-hospedada»
-- **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT. Es madura (~40k estrellas, v3.5.0).
+- **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Medir visitas de una web; Comparar campañas mediante eventos propios.
 - **Requisitos:** nivel 1: preparación sencilla; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env; hardware prerequisites; API de IA: no; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/umami-software/umami/blob/master/README.md
@@ -48,7 +48,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### posthog (`posthog`)
 
 - **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 72/100
-- **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION). Es muy activa (~41k estrellas).
+- **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Entender abandono en un flujo de registro; Revisar errores y sesiones de una app.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta y región de datos; SDK o snippet; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Cuenta y región de datos; SDK o snippet; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx -y @posthog/wizard@latest` — fuente: https://github.com/PostHog/posthog/blob/master/README.md
@@ -59,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Plausible Analytics (`plausible`)
 
 - **Repo:** https://github.com/plausible/analytics · AGPL-3.0 · nivel 2 · 60/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT. Es madura (~30k estrellas, v3.2.1).
+- **Qué es:** Plausible Analytics, analítica web ligera y sin cookies hecha y alojada en la UE. Plausible CE es AGPL-3.0 o posterior y el script de seguimiento es MIT.
 - **Cuándo elegirlo:** Casos: Medir una web de contenido; Comparar conversiones de una landing.
 - **Requisitos:** nivel 2: preparación media; Cuenta Cloud o servidor CE; web propia para el script; hardware prerequisites; API de IA: no; Cuenta Cloud o servidor CE; web propia para el script.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/plausible/community-edition/
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Matomo (`matomo`)
 
 - **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 58/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Es muy madura (~22k estrellas, 5.14.2) y el README cita más de 1,4 millones de sitios.
+- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
 - **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
 - **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/

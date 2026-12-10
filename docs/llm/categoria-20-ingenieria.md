@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenHands (`openhands`)
 
 - **Repo:** https://github.com/OpenHands/OpenHands · MIT · nivel 2 · 74/100 · recomendado en «Agentes que resuelven issues de software»
-- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT. Es muy activo (~94k estrellas, v1.40.0).
+- **Qué es:** OpenHands, cuyo repo principal es ahora Agent Canvas, centro de control autoalojado para agentes de programación y automatizaciones. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Centralizar sesiones de agentes; Preparar una automatización de ingeniería.
 - **Requisitos:** nivel 2: preparación media; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend; hardware prerequisites; API de IA: opcional; Node 24 o posterior; uv; repositorio de prueba; agente autenticado; Docker según backend.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/OpenHands/OpenHands/blob/main/README.md
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Lee el flujo de issue a PR y prueba un issue ficticio sin habilitar entregas automáticas Éxito: Puedes inspeccionar planificación, sandbox y validación por separado
 - **Combina con:** `deepagents` [3/py], `langgraph` [3/py], `e2b` [22/infra]
 - **Alternativas:** `openhands`, `mini-swe-agent`
-- **Riesgos y avisos:** Alternativas (elige una): openhands. Fuerte dependencia de servicios de LangSmith. El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios.
+- **Riesgos y avisos:** Alternativas (elige una): openhands. Fuerte dependencia de servicios de LangSmith. El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios.
 
 ### mini-swe-agent (`mini-swe-agent`)
 

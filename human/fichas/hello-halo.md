@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Tiene ~1.9k estrellas (v3.0.5).
+Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Última versión: v3.0.5 (1 de noviembre de 2026).
 
 ## ¿Qué hace?
 

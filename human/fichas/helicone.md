@@ -2,7 +2,7 @@
 
 # ⚙️ Helicone
 
-> Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta a más de 100 modelos.
+> Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Plataforma de código abierto (Apache-2.0) de Helicone (Y Combinator W23), con n
 
 ## ¿Qué hace?
 
-Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela con más de 100 modelos, enrutamiento y fallbacks.
+Registra todas las peticiones a LLM con coste, tokens y latencia, agrupa sesiones y trazas de agentes, ofrece playground, gestión de prompts versionados, evaluaciones y una pasarela que, según su README, da acceso a más de 100 modelos, con enrutamiento y fallbacks.
 
 ## ¿Cómo lo hace?
 
@@ -46,7 +46,7 @@ Grupo **Observabilidad y trazas de LLM**: Helicone ocupa la posición 5 de 5 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [langfuse](langfuse.md) ⭐ recomendado | 79 | Si quieres trazas, prompts y evaluaciones de LLM auto-hospedables con la comunidad más grande. |
+| 1 | [langfuse](langfuse.md) ⭐ recomendado | 79 | Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable. |
 | 2 | [Opik](opik.md) | 75 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
 | 3 | [MLflow](mlflow.md) | 70 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
 | 4 | [Phoenix](phoenix.md) | 53 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |

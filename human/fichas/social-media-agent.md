@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Tiene ~3k estrellas; es más una plantilla que un producto.
+Social Media Agent, agente de ejemplo de LangChain que convierte una URL en publicaciones para X y LinkedIn. Licencia MIT. Es más una plantilla que un producto.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MMPose, toolbox de estimación de pose de OpenMMLab (incluye RTMPose). Licencia Apache-2.0. Tiene ~8k estrellas, pero no cambia desde agosto de 2025 (v1.3.2).
+MMPose, toolbox de estimación de pose de OpenMMLab (incluye RTMPose). Licencia Apache-2.0. No cambia desde agosto de 2025 y su última versión publicada es la v1.3.2, de julio de 2024.
 
 ## ¿Qué hace?
 

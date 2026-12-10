@@ -36,17 +36,17 @@ Un hook Stop puede obligar a Claude Code a seguir trabajando cuando una verifica
 
 **Por qué ayuda:** Convierte una instrucción que el modelo podría pasar por alto en un control que se ejecuta siempre.
 
-**Antes de usarla:** Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.
+**Antes de usarla:** Un código 1 también puede significar que el propio hook falló (por ejemplo, falta una dependencia); revisa el script si el agente termina sin reintentar y asegúrate de que la verificación pueda llegar a pasar. Claude Code marca stop_hook_active cuando ya sigue trabajando por un hook Stop y, tras ocho bloqueos seguidos sin usar herramientas, termina el turno. En Antigravity, un hook Stop que siempre devuelve continue deja al agente trabajando sin fin.
 
-**Comando — Patrón de verificación con código de salida 2** (Dentro del comando de un hook Stop en la configuración de Claude Code (settings.json)):
+**Comando — Ejemplo oficial: comprobación de tipos en un hook Stop** (Campo command de un hook Stop en .claude/settings.json del proyecto):
 
 ```text
-[tu comando] >&2 || { echo failed; exit 2; }
+pnpm tsc --noEmit 1>&2 || exit 2
 ```
 
-Ejecuta tu verificación, manda su salida a stderr y, si falla, termina con código 2 para que Claude vea el error y reintente. Sustituye [tu comando] por tu verificación real; no instala nada.
+Ejecuta la comprobación de tipos de TypeScript y manda su salida a stderr; si falla, termina con código 2 y Claude recibe los errores para corregirlos. Sustituye pnpm tsc --noEmit por la verificación de tu proyecto; no instala nada.
 
-Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Documentación de hooks de Google Antigravity](https://antigravity.google/docs/hooks/)
+Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Buenas prácticas de Claude Code: imponer la comprobación con un hook Stop](https://code.claude.com/docs/en/best-practices#enforce-the-check-with-a-stop-hook) · [Documentación de hooks de Google Antigravity](https://antigravity.google/docs/hooks/)
 
 ### Auditar CLAUDE.md y AGENTS.md cada vez que cambias de modelo
 
@@ -58,11 +58,11 @@ Las reglas escritas para corregir modelos anteriores pueden contradecirse o fren
 2. Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.
 3. Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.
 4. Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.
-5. Si usas Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones. En un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión.
+5. Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.
 
 **Por qué ayuda:** Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.
 
-**Antes de usarla:** Las cifras del estudio citado sobre agentes que siguen instrucciones obsoletas (90,1 % y 91,4 %) no están verificadas; separa siempre las propuestas que tocan permisos o seguridad.
+**Antes de usarla:** Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.
 
 **Comando — Cambiar de modelo** (Dentro de una sesión de Claude Code):
 
@@ -78,7 +78,7 @@ Abre el selector para cambiar el modelo de la sesión; no modifica archivos.
 /doctor prompt-audit
 ```
 
-Revisa CLAUDE.md y los archivos de instrucciones en busca de reglas antiguas o contradictorias tras un cambio de modelo.
+Revisa CLAUDE.md, AGENTS.md y las reglas, skills y subagentes de .claude/ en busca de instrucciones antiguas o contradictorias y propone cambios sin aplicarlos. Requiere Claude Code v2.1.283 o posterior.
 
 **Comando — Abrir Claude Code en modo plan** (Terminal, en la carpeta del proyecto):
 
@@ -96,7 +96,7 @@ Inicia Claude Code en modo plan, en el que propone cambios sin editar archivos h
 
 Muestra las instrucciones que cargó de sus archivos de contexto. La comprobación sirve para detectar reglas ausentes o repetidas.
 
-Fuentes: [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Publicación en X sobre cambiar de modelo y auditar reglas](https://x.com/Voxyz_ai/status/2121317171078869472) · [Publicación en X sobre instrucciones obsoletas y auditoría](https://x.com/LimestoneHQ/status/2119808229236699466) · [Archivos de contexto GEMINI.md](https://google-gemini.github.io/gemini-cli/docs/cli/gemini-md.html)
+Fuentes: [Claude Code: auditar los archivos de instrucciones con /doctor prompt-audit](https://code.claude.com/docs/en/memory#audit-your-instruction-files) · [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Gemini CLI: archivos de contexto GEMINI.md](https://geminicli.com/docs/cli/gemini-md/) · [Gemini CLI: estado del producto y cuentas admitidas](https://github.com/google-gemini/gemini-cli) · [Antigravity CLI: migrar desde Gemini CLI](https://antigravity.google/docs/cli/gcli-migration/)
 
 ### Pasar las reglas críticas de CLAUDE.md a hooks, permisos y lint
 
@@ -113,7 +113,7 @@ Lo que escribes en CLAUDE.md orienta al modelo, pero puede pasarlo por alto. Par
 
 **Antes de usarla:** Hooks y reglas mal escritos pueden bloquear trabajo legítimo; pruébalos en un repositorio de ensayo antes de extenderlos a todos tus proyectos.
 
-Fuentes: [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Plugins oficiales de Claude Code](https://github.com/anthropics/claude-plugins-official) · [Ejemplos y guía de hooks de Claude Code](https://github.com/disler/claude-code-hooks-mastery)
+Fuentes: [Buenas prácticas de Claude Code: instrucciones deterministas y no deterministas](https://code.claude.com/docs/en/best-practices#deterministic-and-non-deterministic-instructions) · [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Plugins oficiales de Claude Code](https://github.com/anthropics/claude-plugins-official) · [Ejemplos y guía de hooks de Claude Code](https://github.com/disler/claude-code-hooks-mastery)
 
 ### Regla de dos: qué no debe reunir un agente en una misma sesión
 
@@ -157,7 +157,7 @@ Si empiezas pidiendo una solución concreta, el agente la da por decidida. Descr
 
 **Antes de usarla:** Es una recomendación de práctica, no un resultado medido; en cambios muy pequeños puede bastar con pedirlos directamente.
 
-Fuentes: [Publicación en X: describir el problema y no la solución](https://x.com/mattpocockuk/status/2119888414736859356) · [Publicación en X: diseño guiado por el dominio con agentes](https://x.com/mattpocockuk/status/2120503390333768170) · [Criterios de éxito y ejemplos de prompts de Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
+Fuentes: [Skills de Matt Pocock: sesiones de preguntas y lenguaje común del dominio](https://github.com/mattpocock/skills) · [Buenas prácticas de Claude Code: pedir que el agente te entreviste](https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first) · [Publicación en X: describir el problema y no la solución](https://x.com/mattpocockuk/status/2119888414736859356) · [Publicación en X: diseño guiado por el dominio con agentes](https://x.com/mattpocockuk/status/2120503390333768170) · [Criterios de éxito y ejemplos de prompts de Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
 
 ### Doce términos de ingeniería para pedir cambios revisables
 
@@ -176,7 +176,7 @@ Nombrar el término técnico adecuado, como idempotencia, invariante o interrupt
 
 **Antes de usarla:** La lista procede de una publicación con ejemplos ilustrativos, sin resultados medidos. Si no conoces un término, pide primero al agente que te lo explique con un ejemplo de tu proyecto: nombrarlo no garantiza que el código lo cumpla.
 
-Fuentes: [Publicación en X con doce términos y ejemplos de prompts](https://x.com/vineerpasam/status/2128536866387636702) · [Stripe: peticiones idempotentes](https://docs.stripe.com/api/idempotent_requests) · [AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · [Martin Fowler: Feature Toggles (feature flags)](https://martinfowler.com/articles/feature-toggles.html) · [Hypothesis: pruebas basadas en propiedades para Python](https://hypothesis.readthedocs.io/en/latest/)
+Fuentes: [Stripe: peticiones idempotentes](https://docs.stripe.com/api/idempotent_requests) · [AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · [Martin Fowler: Feature Toggles (feature flags)](https://martinfowler.com/articles/feature-toggles.html) · [Hypothesis: pruebas basadas en propiedades para Python](https://hypothesis.readthedocs.io/en/latest/) · [Publicación en X con doce términos y ejemplos de prompts](https://x.com/vineerpasam/status/2128536866387636702)
 
 ### Agentes siempre activos: eventos, memoria mínima y permisos fuera
 
@@ -209,9 +209,9 @@ Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites,
 
 **Por qué ayuda:** Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.
 
-**Antes de usarla:** Los porcentajes y costes del estudio citado (por ejemplo, 51,4 % frente a 27,3 %) vienen de una publicación y no se verificaron. La configuración que mejor funciona varía de un modelo a otro.
+**Antes de usarla:** El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.
 
-Fuentes: [Publicación en X sobre el estudio de harness](https://x.com/AnnatarXBT/status/2120499784708395178) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing)
+Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https://arxiv.org/abs/2605.23950) · [Anthropic: escribir herramientas eficaces para agentes](https://www.anthropic.com/research/writing-tools-for-agents) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing)
 
 ### Contrato de tarea, worktrees y revisor escéptico para agentes
 
@@ -229,9 +229,9 @@ Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden to
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
-**Antes de usarla:** Las cifras de éxito (18 % en chat frente a 95 % con harness) se atribuyen a Anthropic sin fuente enlazada y no están verificadas; el prompt y los scripts originales no estaban disponibles.
+**Antes de usarla:** Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.
 
-Fuentes: [Publicación en X sobre harness engineering](https://x.com/marfinxx/status/2118689949088166189) · [Publicación en X sobre equipos de agentes con contrato compartido](https://x.com/0xMovez/status/2118756438550196404) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps)
+Fuentes: [Anthropic: entornos eficaces para agentes de larga duración](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Claude Code: sesiones en paralelo con git worktrees](https://code.claude.com/docs/en/worktrees) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -241,14 +241,14 @@ Si trabajas con agentes en muchos repositorios, reúne en uno solo las skills, l
 
 1. Crea un repositorio propio para skills, plantillas de AGENTS.md o CLAUDE.md y scripts comunes.
 2. Mueve allí lo que hoy copias a mano entre proyectos.
-3. Haz que cada proyecto apunte a ese repositorio en lugar de duplicar archivos.
+3. Publica ese repositorio como marketplace de plugins y regístralo en cada proyecto, o guarda las skills personales en ~/.claude/skills para que valgan en todos tus proyectos de ese equipo.
 4. Revisa de vez en cuando qué skills siguen sirviendo y retira las que no.
 
 **Por qué ayuda:** Evita versiones distintas de las mismas reglas y permite mejorarlas en un solo lugar.
 
 **Antes de usarla:** La publicación remite el prompt de configuración a un enlace externo que no se revisó; adapta la estructura a tus herramientas.
 
-Fuentes: [Publicación en X sobre el patrón Home Repo](https://x.com/mattpocockuk/status/2120847219788308872)
+Fuentes: [Claude Code: crear un marketplace de plugins en un repositorio](https://code.claude.com/docs/en/plugins/create-marketplace) · [Claude Code: dónde viven las skills](https://code.claude.com/docs/en/skills) · [Publicación en X sobre el patrón Home Repo](https://x.com/mattpocockuk/status/2120847219788308872)
 
 ### Atacar el plan antes de escribir código (pre-mortem)
 
@@ -271,7 +271,7 @@ Antes de programar, pide al modelo que imagine que el plan ya fracasó y expliqu
 /office-hours
 ```
 
-Hace seis preguntas exigentes sobre la idea antes de planificar; no modifica el código.
+Cuestiona el planteamiento de la idea antes de programar y escribe un documento de diseño que leen las demás skills; no modifica el código.
 
 **Comando — Revisión del plan por roles** (Dentro de una sesión de Claude Code con gstack instalado):
 
@@ -279,15 +279,15 @@ Hace seis preguntas exigentes sobre la idea antes de planificar; no modifica el 
 /autoplan
 ```
 
-Hace que las revisiones de CEO, diseño e ingeniería aprueben o corrijan el plan antes de programar.
+Ejecuta las revisiones de plan que correspondan (CEO, diseño, experiencia de desarrollo e ingeniería) y te presenta las decisiones de gusto y alcance en una sola aprobación.
 
-**Comando — Lanzar el cambio** (Dentro de una sesión de Claude Code con gstack instalado):
+**Comando — Revisar, probar y abrir el pull request** (Dentro de una sesión de Claude Code con gstack instalado):
 
 ```text
-/ship
+/gstack-ship
 ```
 
-Sincroniza el código, pasa las pruebas y abre un pull request; modifica el repositorio remoto, así que úsalo solo con un plan aprobado.
+Pasa el panel de revisión y las pruebas y abre un pull request; modifica el repositorio remoto, así que úsalo solo con un plan aprobado.
 
 Fuentes: [Repositorio de gstack](https://github.com/garrytan/gstack) · [Plugin de Google para diseñar y revisar software con agentes](https://github.com/google/elephant-goldfish-model) · [Publicación en X con el prompt de red team del plan](https://x.com/Voxyz_ai/status/2120260216046727370)
 
@@ -298,7 +298,7 @@ Fuentes: [Repositorio de gstack](https://github.com/garrytan/gstack) · [Plugin 
 Un agente puede usar la web inspeccionando un Chrome real, con un navegador ligero sin Chromium, escribiendo código sobre CDP o controlando el escritorio por accesibilidad. Cada opción tiene costos y riesgos distintos.
 
 1. Para que el agente compruebe lo que construye, conéctalo a un Chrome real con Chrome DevTools MCP (rendimiento, red, consola y capturas).
-2. Para capturas o extracción sencilla, prueba un navegador ligero como Kitesurf o agent-browser.
+2. Para capturas o extracción sencilla, prueba agent-browser o Kitesurf, un motor de navegador experimental de Cloudflare que corre en Workers sin Chromium.
 3. Si usas Browser Use, fija la versión exacta porque publica cambios muy seguido.
 4. Da acceso a tu navegador con sesiones iniciadas, o permisos de accesibilidad, solo a herramientas de confianza.
 
@@ -306,7 +306,7 @@ Un agente puede usar la web inspeccionando un Chrome real, con un navegador lige
 
 **Antes de usarla:** Las cifras de consumo y velocidad de Kitesurf, Browser Use 1.0 y agent-browser vienen de sus anuncios y no están verificadas; respeta los términos de los sitios y no uses estas herramientas para saltarte captchas.
 
-Fuentes: [Repositorio de Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [Repositorio de agent-browser](https://github.com/vercel-labs/agent-browser) · [Repositorio de Browser Use](https://github.com/browser-use/browser-use) · [Repositorio de agent-desktop](https://github.com/vercel-labs/agent-desktop) · [Sitio de Kitesurf](https://kitesurf.dev/) · [OpenCode Browse](https://opencode.ai/product/browse)
+Fuentes: [Repositorio de Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [Repositorio de agent-browser](https://github.com/vercel-labs/agent-browser) · [Repositorio de Browser Use](https://github.com/browser-use/browser-use) · [Repositorio de agent-desktop](https://github.com/vercel-labs/agent-desktop) · [Sitio de Kitesurf](https://kitesurf.dev/) · [Repositorio de Kitesurf (Cloudflare)](https://github.com/cloudflare/kitesurf) · [OpenCode Browse](https://opencode.ai/product/browse)
 
 ### Añadir frenos explícitos a los prompts que actúan en tu equipo
 
@@ -321,9 +321,9 @@ Cuando el agente puede tocar tu computadora o tu proyecto, escribe límites clar
 
 **Por qué ayuda:** Conservas el control de las acciones irreversibles sin renunciar a que el agente investigue.
 
-**Antes de usarla:** Un prompt no es una barrera técnica y el agente podría ignorarlo: revisa cada acción antes de aprobarla y combina estos frenos con permisos reales.
+**Antes de usarla:** Un prompt no es una barrera técnica y el agente podría ignorarlo: revisa cada acción antes de aprobarla y combina estos frenos con permisos reales, como el modo plan o reglas deny.
 
-Fuentes: [Publicación en X: prompts para diagnosticar una computadora lenta](https://x.com/0xKento_/status/2120596502540382661) · [Publicación en X: prompts para diagnosticar el WiFi](https://x.com/HeyAirahAi/status/2119046142189269333) · [Publicación en X: cuatro prompts prácticos para Codex](https://x.com/LDT0545/status/2118441074683445641)
+Fuentes: [Guía de prompting de Claude: aprobaciones concretas](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#approvals) · [Claude Code: modos de permisos (plan, manual y otros)](https://code.claude.com/docs/en/permission-modes)
 
 ### Convertir tus flujos en skills y revisar las de terceros
 
@@ -338,7 +338,7 @@ Un proceso que repites puede volverse una skill pequeña y reutilizable, y un ag
 
 **Por qué ayuda:** Ahorra repetir instrucciones y reduce errores, siempre que las skills sean de fiar.
 
-**Antes de usarla:** El dato citado de que una de cada cuatro skills revisadas tenía un fallo de seguridad y el caso de clonar una app en 12 minutos por 0,62 USD no están verificados.
+**Antes de usarla:** Lee el código antes de instalar skills de terceros: pueden ejecutar comandos y llevar instrucciones ocultas. Cada skill instalada ocupa algo de contexto aunque no la uses.
 
 Fuentes: [Repositorio público de Agent Skills de Anthropic](https://github.com/anthropics/skills) · [Repositorio de craft-anything](https://github.com/storytold/craft-anything)
 
@@ -355,31 +355,47 @@ Un mapa en lenguaje sencillo de pantallas, archivos, endpoints y conexiones ayud
 
 **Por qué ayuda:** Entender el sistema antes de tocarlo evita efectos inesperados, sobre todo si no escribiste el código.
 
-**Antes de usarla:** El enlace de Floorplan se dedujo del nombre del proyecto porque no venía en la publicación original; revisa el repositorio antes de instalarlo.
+**Antes de usarla:** Floorplan crea una carpeta floorplan/ y, si aceptas, una sección en CLAUDE.local.md, ambas fuera de Git. Las skills formales de pstack son avanzadas: úsalas cuando las pruebas normales no alcancen el caso.
+
+**Comando — Añadir el marketplace de Floorplan** (Terminal o pestaña Code de la app de escritorio de Claude):
+
+```text
+claude plugin marketplace add haydenschmitty/floorplan
+```
+
+Registra el repositorio de Floorplan como marketplace de plugins; todavía no instala nada.
+
+**Comando — Instalar Floorplan** (Terminal o pestaña Code de la app de escritorio de Claude):
+
+```text
+claude plugin install floorplan@floorplan
+```
+
+Instala el plugin; necesita Node.js 18 o posterior y funciona con tu plan, sin claves de API.
 
 **Comando — Pedir el plano de la app** (Dentro de una sesión de Claude Code o Codex con Floorplan instalado):
 
 ```text
-make me a floorplan of this app
+Make me a floorplan of this app.
 ```
 
-Genera un mapa interactivo de la aplicación en unos minutos; trabaja en local y no necesita claves de API.
+Genera en unos minutos un mapa interactivo en la carpeta floorplan/; el escaneo, el mapa y su servidor local corren en tu equipo.
 
-**Comando — Modelar máquinas de estado** (Dentro de Cursor con pstack):
+**Comando — Verificar una propiedad difícil de probar** (Dentro de Cursor con pstack):
 
 ```text
 /create-formal-verification-skill
 ```
 
-Crea una skill de verificación formal para modelar las máquinas de estado, una por subsistema.
+Verifica una propiedad (por ejemplo, una máquina de estados o un reintento) con la herramienta adecuada y crea una skill local para recomprobarla en cada cambio.
 
-**Comando — Visualizar flujos de usuario** (Dentro de Cursor con pstack):
+**Comando — Dibujar el modelo verificado** (Dentro de Cursor con pstack):
 
 ```text
 /statechart
 ```
 
-Genera un diagrama de estados de los flujos de usuario más importantes.
+Revisa un modelo TLA+ o una prueba en Lean 4, lo dibuja como diagrama Mermaid y marca cada regla rota o hueco sin probar.
 
 Fuentes: [Repositorio de Floorplan](https://github.com/haydenschmitty/floorplan) · [Plugins oficiales de Cursor (incluye pstack)](https://github.com/cursor/plugins)
 
@@ -391,12 +407,12 @@ Una opción experimental de Claude Code hace que, en tareas largas, el agente es
 
 1. Comprueba tu versión de Claude Code y actualízala si es anterior a la 2.1.323.
 2. Añade la variable experimental de code mode en ~/.claude/settings.json.
-3. Abre Claude Code, acepta activar code mode y elige Fable 5.2, Opus 5.5 o Sonnet 5.5.
+3. Abre Claude Code, selecciona Yes, turn on Code Mode y usa Opus 5.5, Sonnet 5.5, Haiku 5.5 o Fable 5.2.
 4. Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió.
 
 **Por qué ayuda:** Agrupar pasos en un script puede acelerar tareas repetitivas, como cambiar todos los archivos que llaman a una función.
 
-**Antes de usarla:** Es una función experimental y la mejora de 3,1 veces es una cifra del autor sin verificar; pruébala primero en un repositorio de ensayo.
+**Antes de usarla:** Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo.
 
 **Comando — Ver la versión instalada** (Terminal):
 
@@ -422,7 +438,7 @@ Descarga e instala la versión más reciente de Claude Code.
 
 Habilita la función experimental de code mode para todas tus sesiones; si el archivo ya tiene contenido, combina la clave env en lugar de reemplazarlo.
 
-Fuentes: [Publicación en X sobre code mode en Claude Code](https://x.com/Av1dlive/status/2121643623376941103)
+Fuentes: [Claude Code: ejecutar herramientas desde código con Code Mode](https://code.claude.com/docs/en/code-mode)
 
 ### Evaluar y abaratar skills con casos reales y pruebas sin la skill
 
@@ -461,7 +477,7 @@ Trabaja con un modelo más barato en la sesión principal y deja que uno superio
 
 **Por qué ayuda:** Reservas los tokens caros para los momentos en que más valen.
 
-**Antes de usarla:** El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas. El ahorro de 3,4 veces es del autor y no está verificado.
+**Antes de usarla:** El asesor es experimental. Funciona con la API de Anthropic, Claude Platform on AWS y Claude Models on Google Cloud gestionado por Anthropic; no está disponible en Amazon Bedrock, Google Cloud Agent Platform ni Microsoft Foundry. Cada consulta procesa la conversación completa, sin caché, a la tarifa del modelo asesor; en los planes de suscripción cuenta para los límites de uso y un asesor Fable puede facturarse con créditos de uso. Fuera de AWS y Google Cloud necesita un indicador de función que se descarga de Anthropic y que no llega si una variable como DISABLE_TELEMETRY desactiva esas descargas.
 
 **Comando — Actualizar antes de configurar** (Terminal):
 
@@ -471,13 +487,13 @@ claude update
 
 Descarga e instala la versión más reciente de Claude Code.
 
-**Comando — Sesión con modelo principal y asesor** (Terminal, en la carpeta del proyecto):
+**Comando — Sesión con asesor** (Terminal, en la carpeta del proyecto):
 
 ```text
-claude --model sonnet --advisor opus
+claude --advisor opus
 ```
 
-Abre Claude Code con Sonnet como modelo principal y Opus como asesor; no modifica archivos.
+Abre Claude Code con Opus como asesor del modelo principal configurado, solo para esa sesión; no cambia tu ajuste guardado ni modifica archivos.
 
 **Comando — Gestionar el modo advisor en la sesión** (Dentro de una sesión de Claude Code):
 
@@ -539,10 +555,10 @@ Recorre el repositorio, muestra una tabla de problemas y guarda los elegidos com
 **Comando — Ejecutar un plan con el modelo barato** (Dentro de una sesión del agente con la skill instalada):
 
 ```text
-/improve execute
+/improve execute 001
 ```
 
-Un modelo barato implementa el plan en una carpeta de trabajo aparte y el modelo caro revisa el resultado.
+Un modelo más barato implementa el plan 001 en un git worktree aislado y el modelo caro revisa el diff contra el plan; la fusión sigue siendo tuya.
 
 Fuentes: [Repositorio de la skill improve](https://github.com/shadcn/improve)
 
@@ -561,7 +577,7 @@ No todas las tareas necesitan el modelo superior. Manda el trabajo de fondo a mo
 
 **Antes de usarla:** Cada plugin instalado ocupa contexto, y las cifras de ahorro de las listas citadas son de sus autores, sin verificar.
 
-Fuentes: [Repositorio de ccusage](https://github.com/ryoppippi/ccusage) · [Monitor de uso de Claude Code](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · [Repositorio de claude-code-router](https://github.com/musistudio/claude-code-router)
+Fuentes: [Claude Code: gestionar costes y elegir modelo](https://code.claude.com/docs/en/costs#reduce-token-usage) · [Repositorio de ccusage](https://github.com/ryoppippi/ccusage) · [Monitor de uso de Claude Code](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · [Repositorio de claude-code-router](https://github.com/musistudio/claude-code-router)
 
 ### Un AGENTS.md corto que sirva de índice y ahorre tokens
 
@@ -576,7 +592,7 @@ Mantén el archivo de instrucciones breve, como un índice que apunta a un mapa 
 
 **Por qué ayuda:** Menos lecturas innecesarias significan menos tokens gastados y respuestas más centradas.
 
-**Antes de usarla:** Las cifras de ahorro de herramientas de mapeo como Graphify (71,5 veces) no están verificadas; mide en tu propio repositorio y mantén el mapa al día.
+**Antes de usarla:** Mide en tu propio repositorio antes de adoptar herramientas de mapeo y mantén el mapa al día: uno desactualizado lleva al agente a archivos equivocados. Para cambiar de tema sin arrastrar contexto, /clear empieza de cero.
 
 **Comando — Compactar la conversación** (Dentro de una sesión de Claude Code):
 
@@ -586,7 +602,7 @@ Mantén el archivo de instrucciones breve, como un índice que apunta a un mapa 
 
 Resume la conversación para liberar contexto; no modifica archivos.
 
-Fuentes: [Publicación en X: seis líneas para AGENTS.md](https://x.com/Voxyz_ai/status/2119535433969500172) · [Publicación en X: cinco niveles de memoria para agentes](https://x.com/tomcrawshaw01/status/2121242210213781620)
+Fuentes: [Buenas prácticas de Claude Code: mantener CLAUDE.md corto](https://code.claude.com/docs/en/best-practices#keep-claude-md-short) · [Claude Code: reducir el uso de tokens](https://code.claude.com/docs/en/costs#reduce-token-usage)
 
 ### Recortar el consumo de un agente que trabaja solo
 
@@ -602,9 +618,9 @@ El gasto de un agente autónomo depende de cuántas veces se activa, cuánto con
 
 **Por qué ayuda:** Atacar a la vez cada factor del consumo multiplica el ahorro.
 
-**Antes de usarla:** Las cifras de ahorro (del 100 % al 20 %) son del autor y no están verificadas; la guía se escribió para Grok Bot y hay que adaptarla a cada agente.
+**Antes de usarla:** Adapta cada ajuste a tu agente y mide el gasto antes y después de cambiarlo. Una regla de parada demasiado estricta puede dejar tareas a medias: revisa qué se quedó sin hacer.
 
-Fuentes: [Publicación en X sobre reducir el consumo de un bot](https://x.com/vartekxx/status/2119888915557671408)
+Fuentes: [Claude Code: reducir el uso de tokens](https://code.claude.com/docs/en/costs#reduce-token-usage) · [Claude Code: tareas programadas y disparadores](https://code.claude.com/docs/en/routines) · [Anthropic: construir agentes siempre activos](https://claude.com/resources/articles/building-always-on-agents)
 
 ### Memoria del agente dentro del repo y revisada contra los hechos
 
@@ -624,10 +640,10 @@ Guardar la memoria automática dentro del repositorio permite que Claude Code y 
 **Comando — Guardar la memoria dentro del repositorio** (Archivo .claude/settings.local.json del proyecto):
 
 ```text
-"autoMemoryDirectory": "/absolute/path/to/your/repo/.agents/memory"
+{"autoMemoryDirectory": "~/my-custom-memory-dir"}
 ```
 
-Hace que la memoria automática de Claude Code se guarde en esa ruta; sustituye la ruta de ejemplo por la absoluta de tu repositorio. No instala nada.
+Hace que la memoria automática de Claude Code se guarde en esa ruta. Sustituye ~/my-custom-memory-dir por la ruta absoluta de la carpeta .agents/memory de tu repositorio: el valor debe ser absoluto o empezar por ~/. En un proyecto, el ajuste se aplica solo si confías en la carpeta. No instala nada.
 
 **Comando — Programar la revisión semanal** (Dentro de una sesión de Claude Code):
 
@@ -635,9 +651,9 @@ Hace que la memoria automática de Claude Code se guarde en esa ruta; sustituye 
 /schedule
 ```
 
-Crea una tarea programada; aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.
+Crea una tarea programada en la nube (planes Pro, Max, Ultra, Team y Enterprise); aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.
 
-Fuentes: [Anthropic: componentes de la memoria de agentes](https://www.anthropic.com/research/components-of-agent-memory) · [Publicación en X sobre memoria compartida entre Claude Code y Codex](https://x.com/Voxyz_ai/status/2118448272742486490)
+Fuentes: [Claude Code: memoria automática y autoMemoryDirectory](https://code.claude.com/docs/en/memory) · [Anthropic: componentes de la memoria de agentes](https://www.anthropic.com/research/components-of-agent-memory) · [Claude Code: tareas programadas con /schedule](https://code.claude.com/docs/en/routines) · [Publicación en X sobre memoria compartida entre Claude Code y Codex](https://x.com/Voxyz_ai/status/2118448272742486490)
 
 ### Llevar un registro de decisiones con su origen
 
@@ -654,7 +670,7 @@ Pide al agente que anote cada decisión del proyecto con fecha, quién o qué la
 
 **Antes de usarla:** Solo ayuda si el agente lo consulta antes de decidir y alguien lo mantiene al día.
 
-Fuentes: [Publicación en X sobre registrar decisiones con procedencia](https://x.com/alxai_/status/2121276153109598564) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340)
+Fuentes: [Michael Nygard: documentar decisiones de arquitectura (ADR)](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions) · [Architecture Decision Records](https://adr.github.io/) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340)
 
 ### Segundo cerebro: una wiki que el agente compila y mantiene
 
@@ -670,7 +686,7 @@ En vez de chatear con notas sueltas, el agente lee tus fuentes, las resume en p�
 
 **Por qué ayuda:** El conocimiento nuevo se conecta con el anterior y puedes revertir cualquier ingesta errónea.
 
-**Antes de usarla:** El valor aparece a partir de unas 50 a 100 fuentes bien compiladas, una fuente mala contamina muchas páginas y la primera ejecución de claude-second-brain descarga unos 2 GB de modelos.
+**Antes de usarla:** Una fuente mala contamina muchas páginas, así que revisa cada ingesta. La primera ejecución de csb reindex descarga unos 2 GB de modelos, una vez por equipo.
 
 **Comando — Instalar claude-second-brain** (Terminal):
 
@@ -678,15 +694,15 @@ En vez de chatear con notas sueltas, el agente lee tus fuentes, las resume en p�
 npx claude-second-brain
 ```
 
-Descarga y ejecuta el instalador, que crea la carpeta del segundo cerebro; la primera ejecución baja unos 2 GB de modelos GGUF al equipo.
+Descarga y ejecuta el creador del segundo cerebro, que hace cuatro preguntas y crea la carpeta con la wiki.
 
-**Comando — Reconstruir el índice de búsqueda** (Terminal, dentro de ~/.claude-second-brain/my-brain):
+**Comando — Construir o refrescar el índice de búsqueda** (Terminal, después de crear el segundo cerebro):
 
 ```text
-pnpm qmd:reindex
+csb reindex
 ```
 
-Vuelve a generar el índice de búsqueda semántica local.
+Genera o refresca el índice de búsqueda local de qmd; la primera ejecución descarga unos 2 GB de modelos, una vez por equipo. Si la terminal no reconoce csb, el README indica instalarlo con npm i -g claude-second-brain.
 
 **Comando — Añadir fuentes a la wiki** (Dentro de una sesión de Claude Code con claude-second-brain):
 
@@ -699,7 +715,7 @@ Incorpora fuentes nuevas, extrae lo importante y actualiza las páginas enlazada
 **Comando — Añadir el catálogo de skills de Obsidian** (Dentro de una sesión de Claude Code):
 
 ```text
-/plugin marketplace add kepano/obsidian-skills
+/plugin marketplace add obsidianmd/obsidian-skills
 ```
 
 Registra el catálogo de plugins de Obsidian en Claude Code (descarga su lista de plugins).
@@ -806,7 +822,7 @@ Sin restricciones explícitas, la interfaz generada sale genérica. Reúne refer
 
 **Por qué ayuda:** Un sistema de diseño compartido mantiene la coherencia entre páginas y evita el aspecto de plantilla.
 
-**Antes de usarla:** Las Stitch Skills requieren configurar antes el MCP de Google Stitch, y hubo avisos de usuarios sobre posible malware en copias de Taste: instala solo desde el repositorio oficial y revisa el código.
+**Antes de usarla:** Las Stitch Skills requieren configurar antes el MCP de Google Stitch. Instala Taste Skill solo desde su repositorio oficial y revisa el código; su autor avisa de que no tiene ningún token ni criptomoneda oficial.
 
 Fuentes: [Stitch Skills de Google Labs](https://github.com/google-labs-code/stitch-skills) · [Impeccable](https://impeccable.style/) · [Repositorio de Taste Skill](https://github.com/Leonxlnx/taste-skill) · [Mobbin: pantallas reales de apps](https://mobbin.com) · [60fps.design: animaciones de interfaz móvil](https://60fps.design)
 
@@ -823,9 +839,9 @@ Frases como 'hazlo más moderno' dan resultados vagos. Funciona mejor fijar esca
 
 **Por qué ayuda:** Las restricciones concretas hacen que el resultado se pueda comprobar.
 
-**Antes de usarla:** Los prompts originales se publicaron en chino y no se revisaron completos; adapta los valores a tu proyecto.
+**Antes de usarla:** Los valores de ejemplo (tres anchos, cinco variables de color) son un punto de partida: adáptalos a tu proyecto y comprueba las capturas tú mismo.
 
-Fuentes: [Publicación en X con prompts concretos de UI/UX](https://x.com/AIExplorerTim/status/2121031543229677574)
+Fuentes: [W3C: Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) · [Buenas prácticas de Claude Code: escribir un prompt específico](https://code.claude.com/docs/en/best-practices#write-a-specific-prompt)
 
 ### Convertir tus correcciones de diseño en reglas permanentes
 
@@ -856,9 +872,9 @@ Descarga e instala la skill learn-taste para tu agente.
 /learn-taste look at my last 3 sessions too, I keep fixing the same things
 ```
 
-Analiza las correcciones de la sesión actual y de las tres anteriores y las convierte en reglas de diseño.
+Analiza las correcciones de la sesión actual y de las tres anteriores y las convierte en reglas con su motivo dentro de DESIGN.md.
 
-Fuentes: [Repositorio de skills que incluye learn-taste](https://github.com/emilkowalski/skills)
+Fuentes: [Repositorio de skills que incluye learn-taste](https://github.com/emilkowalski/skills) · [Ficha oficial de la skill learn-taste](https://aiforui.dev/skills/learn-taste)
 
 ### Nombrar la animación y el timing al pedírsela al agente
 
@@ -885,14 +901,14 @@ Una app puede funcionar y aun así verse improvisada. Revisa la carga, la cantid
 
 1. Usa pantallas de carga tipo esqueleto en lugar de pantallas en blanco.
 2. Reduce opciones y texto por pantalla para no saturar a quien la usa (ley de Hick).
-3. Define tokens de diseño para colores y jerarquía; un acento inesperado sobre una base de dos colores ayuda a recordarla.
+3. Define tokens de diseño para colores, tipografía y jerarquía, y úsalos en todas las pantallas.
 4. Comprueba etiquetas en formularios, texto alternativo y contraste, y da respuesta inmediata en los botones para evitar dobles clics.
 
 **Por qué ayuda:** Son ajustes pequeños que cambian mucho la percepción de calidad.
 
-**Antes de usarla:** Son consejos generales de videos educativos, no una auditoría completa; valida la accesibilidad con herramientas específicas.
+**Antes de usarla:** Son consejos generales, no una auditoría completa; valida la accesibilidad con herramientas específicas y con personas que usen lector de pantalla o teclado.
 
-Fuentes: [Reel: cuatro principios para que una app no parezca hecha con IA](https://www.instagram.com/reel/Ddpvozix6wG/) · [Reel: un color de acento inesperado](https://www.instagram.com/reel/De37Qbfodht/) · [Reel: mensajes que gestionan la paciencia del usuario](https://www.instagram.com/reel/DalHWR5JLEO/)
+Fuentes: [Nielsen Norman Group: pantallas esqueleto](https://www.nngroup.com/articles/skeleton-screens/) · [W3C: comprobaciones básicas de accesibilidad](https://www.w3.org/WAI/test-evaluate/easy-checks/)
 
 ### Modern Web Guidance: que el agente use HTML y CSS actuales
 
@@ -907,7 +923,7 @@ Paquete oficial de guías y skills de Chrome, con Firefox, MDN y Edge, para que 
 
 **Por qué ayuda:** Menos JavaScript propio suele dar páginas más rápidas, accesibles y fáciles de mantener.
 
-**Antes de usarla:** Las mejoras de tasa de aprobación citadas (por ejemplo, de 57 % a 88 %) no están verificadas; consulta la suite pública de evaluaciones.
+**Antes de usarla:** Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior.
 
 **Comando — Instalación guiada** (Terminal, en la carpeta del proyecto):
 
@@ -916,6 +932,14 @@ npx modern-web-guidance@latest install
 ```
 
 Descarga el instalador y añade las guías y skills de Modern Web Guidance para tu agente.
+
+**Comando — Buscar código heredado** (Terminal, en la carpeta del proyecto):
+
+```text
+npx modern-web-guidance@latest legacy-scan .
+```
+
+Analiza el código en busca de patrones heredados que se pueden modernizar; no instala las skills.
 
 Fuentes: [Blog de Chrome: resumen de Modern Web Guidance](https://developer.chrome.com/blog/modern-web-guidance-recap) · [Repositorio de Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
 
@@ -955,7 +979,7 @@ Quien abandona tu app rara vez cuenta el motivo. Subagentes con perfiles distint
 
 **Antes de usarla:** Los usuarios simulados no sustituyen a personas reales; herramientas como Breken prometen más (usuarios sintéticos y fallos provocados), pero sus resultados publicados no están verificados.
 
-Fuentes: [Reel: simular cinco usuarios con subagentes](https://www.instagram.com/reel/DeuoJOdOdU7/) · [Publicación en X: revisión previa al lanzamiento con subagentes](https://x.com/Voxyz_ai/status/2118720058872701273) · [Breken: producción simulada con usuarios sintéticos](https://breken.ai) · [Plugin DSH QA para generar pruebas reproducibles](https://github.com/ZSeven-W/dsh-qa)
+Fuentes: [Claude Code: subagentes](https://code.claude.com/docs/en/sub-agents) · [Publicación en X: revisión previa al lanzamiento con subagentes](https://x.com/Voxyz_ai/status/2118720058872701273) · [Breken: producción simulada con usuarios sintéticos](https://breken.ai) · [Plugin DSH QA para generar pruebas reproducibles](https://github.com/ZSeven-W/dsh-qa)
 
 ### Revisar rendimiento y probar carga antes de lanzar
 
@@ -965,7 +989,7 @@ Que funcione en tu equipo no significa que aguante a 100 personas a la vez. Revi
 
 1. Pide al agente que busque escrituras una a una, peticiones en serie y dependencias lentas, y mide con Lighthouse antes y después.
 2. Revisa connection pooling, caché, índices en la base de datos y una CDN para imágenes, JS y CSS.
-3. Instala k6 y lanza una prueba de 100 usuarios virtuales durante 30 segundos contra tu sitio.
+3. Instala k6 y lanza la prueba de ejemplo de 10 usuarios virtuales durante 30 segundos contra tu sitio; sube a 100 solo en un entorno que puedas cargar.
 4. Mira la duración de las peticiones y las fallidas, corrige y añade logs y monitoreo.
 5. Si la imagen principal domina la descarga, compara su tamaño transferido y su nitidez antes y después de optimizarla. Puedes ofrecer WebP con picture y dejar una imagen de respaldo en img. Verifica qué archivo se descargó en la pestaña Red con la caché desactivada.
 6. Si tu app usa PostgreSQL, elige una consulta lenta de solo lectura en una base de prueba. Guarda el plan con EXPLAIN, cambia una sola cosa y compara el nuevo plan. Revisa cuántas filas estima y si usa un índice. Para medir tiempos reales, EXPLAIN ANALYZE ejecuta la consulta.
@@ -974,7 +998,7 @@ Que funcione en tu equipo no significa que aguante a 100 personas a la vez. Revi
 
 **Antes de usarla:** Lanza pruebas de carga solo contra sitios propios o con permiso, mejor en un entorno de pruebas, porque pueden tumbar el servicio.
 
-**Comando — Instalar k6** (Terminal en macOS o Linux con Homebrew):
+**Comando — Instalar k6 en macOS** (Terminal en macOS con Homebrew):
 
 ```text
 brew install k6
@@ -982,15 +1006,23 @@ brew install k6
 
 Descarga e instala la herramienta de pruebas de carga k6.
 
-**Comando — Simular 100 usuarios durante 30 segundos** (Terminal, en la carpeta donde está tu script de prueba):
+**Comando — Instalar k6 en Windows** (Terminal de Windows):
 
 ```text
-k6 run --vus 100 --duration 30s script.js
+winget install k6 --source winget
 ```
 
-Envía tráfico real de 100 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas.
+Descarga e instala k6 con el gestor de paquetes de Windows.
 
-Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Reel: qué le falta a una app antes de recibir 100 usuarios](https://www.instagram.com/reel/DbEgNMeI2tV/) · [Publicación en X con prompts de rendimiento y Lighthouse](https://x.com/Voxyz_ai/status/2118720058872701273) · [Diagnóstico de entrega de imágenes de Chrome](https://developer.chrome.com/docs/performance/insights/image-delivery) · [Elemento HTML picture y formato de respaldo](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture) · [PostgreSQL: leer un plan y medir una consulta](https://www.postgresql.org/docs/current/using-explain.html)
+**Comando — Simular 10 usuarios durante 30 segundos** (Terminal, en la carpeta donde está tu script de prueba):
+
+```text
+k6 run --vus 10 --duration 30s script.js
+```
+
+Envía tráfico real de 10 usuarios virtuales durante 30 segundos al sitio definido en script.js y muestra tiempos y peticiones fallidas. Cambia 10 por el número de usuarios que quieras simular.
+
+Fuentes: [Repositorio de Grafana k6](https://github.com/grafana/k6) · [Grafana k6: ejecutar una prueba](https://grafana.com/docs/k6/latest/get-started/running-k6/) · [Chrome: Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) · [Diagnóstico de entrega de imágenes de Chrome](https://developer.chrome.com/docs/performance/insights/image-delivery) · [Elemento HTML picture y formato de respaldo](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture) · [PostgreSQL: leer un plan y medir una consulta](https://www.postgresql.org/docs/current/using-explain.html)
 
 ### Revisión de seguridad de una app hecha con agentes
 
@@ -1025,9 +1057,9 @@ Antes de publicar, repasa con el agente lo básico (privacidad, términos, HTTPS
 
 **Por qué ayuda:** Muchas sanciones se calculan por visitante, sesión o correo, así que importan aunque todavía no vendas.
 
-**Antes de usarla:** No es asesoría legal: las cifras de multas citadas en los videos no están verificadas y las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes.
+**Antes de usarla:** No es asesoría legal: las normas mencionadas (UE, California, COPPA, CAN-SPAM, DMCA) dependen de dónde operes. Por ejemplo, en EE. UU. CAN-SPAM exige un enlace de baja y una dirección postal válida, y COPPA se aplica a servicios dirigidos a menores de 13 años.
 
-Fuentes: [Reel: 20 cosas que pedirle a Claude antes de publicar](https://www.instagram.com/reel/Ddo0D6jzpbO/) · [Reel: seis riesgos legales de una app hecha con IA](https://www.instagram.com/reel/DeEqqjoIi-q/) · [Comprobaciones básicas de accesibilidad del W3C](https://www.w3.org/WAI/test-evaluate/easy-checks/) · [W3C: mensajes de error y confirmación en formularios](https://www.w3.org/WAI/tutorials/forms/notifications/)
+Fuentes: [FTC: guía de cumplimiento de CAN-SPAM para empresas](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) · [FTC: preguntas frecuentes sobre COPPA](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions) · [Comprobaciones básicas de accesibilidad del W3C](https://www.w3.org/WAI/test-evaluate/easy-checks/) · [W3C: mensajes de error y confirmación en formularios](https://www.w3.org/WAI/tutorials/forms/notifications/)
 
 ### Migraciones de base de datos sin tumbar producción
 
@@ -1042,7 +1074,7 @@ Un agente especializado lee el esquema y las migraciones, detecta bloqueos y cam
 
 **Por qué ayuda:** Las migraciones están entre los cambios que más fácilmente rompen una aplicación en producción.
 
-**Antes de usarla:** La mejora de 6/10 a 10/10 viene de una prueba del propio autor, no independiente; los ejemplos usan sintaxis de PostgreSQL y en MySQL hay que adaptarlos.
+**Antes de usarla:** Los ejemplos usan sintaxis de PostgreSQL y en MySQL hay que adaptarlos. CREATE INDEX CONCURRENTLY no puede ir dentro de una transacción, así que ponlo en un archivo de migración propio si tu herramienta envuelve cada archivo.
 
 **Comando — Instalar el agente database-architect** (Terminal, en la carpeta del proyecto):
 
@@ -1052,7 +1084,7 @@ npx claude-code-templates@latest --agent database/database-architect
 
 Descarga claude-code-templates con npx y añade el agente database-architect a la configuración de Claude Code del proyecto.
 
-Fuentes: [Ficha del agente database-architect](https://aitmpl.com/component/agents/database/database-architect)
+Fuentes: [Ficha del agente database-architect](https://aitmpl.com/component/agents/database/database-architect) · [PostgreSQL: CREATE INDEX CONCURRENTLY](https://www.postgresql.org/docs/current/sql-createindex.html) · [PostgreSQL: lock_timeout](https://www.postgresql.org/docs/current/runtime-config-client.html)
 
 ### Ver qué datos envía tu app y qué código los envía
 
@@ -1094,7 +1126,7 @@ Mantén un conjunto de tareas reales con su respuesta correcta y vuelve a ejecut
 
 **Antes de usarla:** Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.
 
-Fuentes: [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671)
+Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671)
 
 ### Llevar un PR hasta la fusión con /code-review, /ship y /steward
 
@@ -1103,7 +1135,7 @@ Fuentes: [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](
 Revisa tu rama con /code-review antes de subirla, deja que /ship abra el PR y atienda checks y comentarios, y fusiona tú. En equipos, prueba Claude Approvals en modo observe antes de aplicarlo.
 
 1. Actualiza Claude Code y ejecuta /code-review en tu rama antes de subirla. Lee los hallazgos y corrige solo los que entiendas.
-2. Comprueba con git status que solo están los archivos que quieres publicar y que ninguno contiene claves. /ship puede crear el commit y subir todo lo pendiente sin pedir una confirmación aparte.
+2. Comprueba con git status que solo están los archivos que quieres publicar y que ninguno contiene claves. /ship puede crear el commit y subir todo lo pendiente: antes del commit y antes del push muestra unos segundos un aviso para cancelar con Esc y después sigue solo. En un repositorio público no hace commit de los cambios sin confirmar.
 3. Ejecuta /ship en un repositorio donde confíes en quien puede fusionar o subir cambios a tu rama. Claude abre el PR, lo revisa y vigila checks, conflictos y comentarios. Si el PR ya existe, usa /steward.
 4. Fusiona tú cuando los checks pasen. Lleva a CLAUDE.md solo los comentarios que se repitan en al menos dos PR.
 5. En una organización con plan Team o Enterprise, añade .claude/approvals.yml en modo observe. Compara durante unas semanas su decisión con la de tus revisores antes de aplicar la política.
@@ -1231,7 +1263,7 @@ Antes de descargar modelos, mide qué puede ejecutar tu equipo. llmfit analiza C
 
 **Por qué ayuda:** Evitas descargar gigas de modelos que luego no corren bien.
 
-**Antes de usarla:** AirLLM e InferSSD pueden ser muy lentos en la práctica (InferSSD depende de un NVMe rápido), y el enlace de GitHub de llmfit no venía en la publicación original, así que verifícalo.
+**Antes de usarla:** AirLLM e InferSSD pueden ser muy lentos en la práctica (InferSSD depende de un NVMe rápido); prueba con un modelo pequeño antes de descargar uno grande.
 
 **Comando — Instalar llmfit** (Terminal con Homebrew (Mac o Linux)):
 
@@ -1250,21 +1282,13 @@ Fuentes: [Repositorio de llmfit](https://github.com/AlexsJones/llmfit) · [Repos
 Algunos programas ofrecen modelos abiertos gratis con un endpoint compatible con OpenAI, que puedes usar en OpenCode, Cline, Cursor o Claude Code cambiando la URL base y la clave.
 
 1. Regístrate en el programa, por ejemplo AMD AI Developer Program o NVIDIA build, y crea tu API key.
-2. En tu cliente, elige un proveedor compatible con OpenAI y pega la URL base y la clave.
+2. En tu cliente, elige un proveedor compatible con OpenAI y pega la URL base y la clave que muestre la consola del programa.
 3. Prueba primero una tarea pequeña y mide la latencia.
 4. Deja un modelo local con Ollama como respaldo por si el servicio gratuito falla.
 
 **Por qué ayuda:** Permite experimentar con agentes sin pagar tokens al principio.
 
 **Antes de usarla:** La lista de modelos, los límites y la duración de estas ofertas no están verificados; revisa los términos antes de usarlas en producción y no envíes datos sensibles.
-
-**Comando — URL base de AMD Token Lab** (Campo de URL base de un cliente compatible con OpenAI (OpenCode, Cline o Cursor)):
-
-```text
-https://api.tokenlab.amd.com/v1
-```
-
-Dirige las peticiones del cliente al endpoint gratuito de AMD Token Lab; necesitas tu propia API key creada en Token Lab.
 
 **Comando — URL base de NVIDIA build** (Campo de URL base de un cliente compatible con OpenAI):
 
@@ -1330,7 +1354,7 @@ npx skills add remotion-dev/skills
 
 Descarga desde GitHub las skills oficiales de Remotion y las añade a la configuración del agente.
 
-Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727) · [Galería oficial de estilos de Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Integrar escenas 3D con ThreeCanvas en Remotion](https://www.remotion.dev/docs/three-canvas) · [Iluminación en el manual de Blender](https://docs.blender.org/manual/en/latest/render/workbench/lighting.html)
+Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Licencia de Remotion](https://www.remotion.dev/pricing) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727) · [Galería oficial de estilos de Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Integrar escenas 3D con ThreeCanvas en Remotion](https://www.remotion.dev/docs/three-canvas) · [Iluminación en el manual de Blender](https://docs.blender.org/manual/en/latest/render/workbench/lighting.html)
 
 ### Planear un corto animado toma por toma con un agente
 
@@ -1345,9 +1369,9 @@ Para un corto animado hecho con agentes, escribe un guion breve, divídelo en to
 
 **Por qué ayuda:** Trabajar por tomas aísla los errores y evita rehacer el video completo por un detalle.
 
-**Antes de usarla:** Las cifras de estrellas de los repositorios citados no se verificaron; no copies personajes, diseños ni estructura de la referencia.
+**Antes de usarla:** La proporción de 160 palabras para unos 65 segundos procede de una publicación y es orientativa; no copies personajes, diseños ni estructura de la referencia.
 
-Fuentes: [Publicación sobre 20 skills creativas y curso 2.5D](https://x.com/Y0urDumble/status/2119793194435027220) · [Repositorio de Blender MCP](https://github.com/ahujasid/mcp-for-blender)
+Fuentes: [Repositorio de Blender MCP](https://github.com/ahujasid/mcp-for-blender) · [Publicación sobre 20 skills creativas y curso 2.5D](https://x.com/Y0urDumble/status/2119793194435027220)
 
 ### Descomponer un video plano a plano para aprender su edición
 
@@ -1399,23 +1423,6 @@ Descarga e instala el plugin logo-design desde ese marketplace en tu configuraci
 
 Fuentes: [Repositorio de logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) · [Reel con la demostración y la instalación](https://www.instagram.com/reel/De5S7mLRyYf/)
 
-### Leer la curva de retención de un Reel para corregirlo
-
-*Técnica · nivel inicial*
-
-La forma en que cae la curva de retención indica qué falló: el gancho, la promesa inicial o el desarrollo. Cada tipo de caída pide un arreglo distinto.
-
-1. Abre las estadísticas del Reel y localiza en qué segundo cae la curva.
-2. Si cae en el segundo cero, reescribe el gancho y acorta el video.
-3. Si pierde mucha gente al principio, cumple la promesa del video en la primera frase.
-4. Si cae tarde, empieza a entregar el contenido antes del segundo 10 y ajusta el guion.
-
-**Por qué ayuda:** Sustituye la intuición por un diagnóstico basado en los datos de tu propia cuenta.
-
-**Antes de usarla:** Los umbrales de la publicación (por ejemplo, más de 70% como retención alta) no están verificados y varían según el nicho y la duración.
-
-Fuentes: [Carrusel sobre cómo leer la retención](https://www.instagram.com/p/Deuwt1yFEDp/)
-
 ### Guion de video corto con gancho, bucle abierto y reganchos
 
 *Técnica · nivel inicial*
@@ -1447,43 +1454,9 @@ Un carrusel funciona cuando cada lámina tiene una sola idea, buen contraste, un
 
 **Por qué ayuda:** Las decisiones de diseño, más que la cantidad de texto, son lo que mantiene a la gente deslizando.
 
-**Antes de usarla:** Las medidas recomendadas (1080x1440 o 1080x1350) cambian con la plataforma; confírmalas en la ayuda oficial antes de diseñar.
+**Antes de usarla:** Instagram admite fotos de hasta 1080 px de ancho con proporciones entre 1,91:1 y 3:4 y recorta las demás; confirma las medidas en su ayuda antes de diseñar, porque cambian.
 
-Fuentes: [Carrusel sobre cinco errores de diseño](https://www.instagram.com/p/DeHmlwtFb8C/) · [Guía para diseñar carruseles](https://www.instagram.com/p/DeYTSCWk0el/)
-
-### Adaptar la estructura de un video exitoso a tu marca
-
-*Técnica · nivel inicial*
-
-Toma un video que ya funcionó como referencia de estructura y pide a Claude que la adapte a tu marca, con tus palabras e historia, sin copiar su contenido.
-
-1. Busca por palabra clave un video de tu tema con muchas vistas.
-2. Carga en Claude el brief de tu marca, su público y su propuesta de valor.
-3. Pide adaptar solo la estructura y el formato del guion, aclarando que no debe copiar frases ni ideas originales.
-4. Personaliza con tu experiencia y mide gancho, retención y llamada a la acción para iterar.
-
-**Por qué ayuda:** Partes de una estructura probada sin empezar desde una página en blanco.
-
-**Antes de usarla:** Descargar videos ajenos puede violar las condiciones de la plataforma, y copiar guion o elementos protegidos infringe derechos de autor.
-
-Fuentes: [Carrusel con los seis pasos de adaptación](https://www.instagram.com/p/De2xp7bjghm/)
-
-### Asignar una función clara a cada publicación
-
-*Recomendación · nivel inicial*
-
-Planifica el contenido por funciones (alcanzar, educar, demostrar, generar confianza o vender) y da a cada pieza una sola, en lugar de publicar sin intención.
-
-1. Define las funciones que necesitas: alcance, educación, demostración, confianza y venta.
-2. Etiqueta cada idea con una sola función antes de producirla.
-3. Prefiere demostrar con casos, escenarios o construcciones en vivo antes que enumerar datos sin opinión propia.
-4. Repite los formatos que sirven al negocio (tu historia, respuestas a preguntas frecuentes, una opinión argumentada) y mide cada uno según su función.
-
-**Por qué ayuda:** Evita medir todo por vistas y asegura que el calendario cubra tanto atraer como convertir.
-
-**Antes de usarla:** Las categorías vienen de creadores de contenido, no de estudios; ajusta la mezcla según tus propias métricas.
-
-Fuentes: [Reel sobre contenido de aplicación](https://www.instagram.com/reel/DdEPZQSOsx2/) · [Reel sobre formatos que repetir y evitar](https://www.instagram.com/reel/DduKkQADnmY/) · [Carrusel sobre cinco tipos de contenido](https://www.instagram.com/p/DeIczXgjnuW/)
+Fuentes: [Ayuda de Instagram: resolución de las fotos](https://www.facebook.com/help/instagram/1631821640426723) · [Nielsen Norman Group: lectura en patrón F](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/)
 
 ### Detectar publicaciones que superan el promedio de su cuenta
 
@@ -1499,9 +1472,9 @@ Busca ideas comparando cada publicación con el rendimiento habitual de su propi
 
 **Por qué ayuda:** Medir contra el promedio de cada cuenta revela formatos que funcionan aunque la cuenta tenga pocos seguidores.
 
-**Antes de usarla:** Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia; respeta las condiciones de cada red.
+**Antes de usarla:** Las skills citadas son gratuitas, pero sus datos vienen de una API de pago que exige clave propia. Volume también es de pago. Respeta las condiciones de cada red.
 
-Fuentes: [Repositorio de Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) · [Biblioteca de Volume](https://tryvolume.app/library) · [Publicación sobre las skills de investigación](https://x.com/Fluyeporlaweb/status/2119872903608934402) · [Metricool: Estado de las Redes Sociales 2027 y resultados por plataforma](https://metricool.com/es/estudio-redes-sociales/)
+Fuentes: [Repositorio de Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) · [Volume (servicio de pago)](https://tryvolume.app/) · [Publicación sobre las skills de investigación](https://x.com/Fluyeporlaweb/status/2119872903608934402) · [Metricool: Estado de las Redes Sociales 2027 y resultados por plataforma](https://metricool.com/es/estudio-redes-sociales/)
 
 ### Que el agente redacte y planifique, pero la persona publique
 
@@ -1541,23 +1514,6 @@ Fuentes: [Filtros de FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#tile)
 ## 📣 Marketing, SEO y ventas
 
 Anuncios, posicionamiento, analítica y conversaciones de venta con revisión humana.
-
-### Crear variantes de anuncio a partir de una foto real del producto
-
-*Técnica · nivel inicial*
-
-Desde una foto real, pide a un generador de imágenes varias versiones del producto: póster limpio, escena de uso, primer plano y estilo casual, y edita el texto aparte.
-
-1. Toma una foto nítida del producto real.
-2. Pide a ChatGPT, Gemini u otro generador cuatro estilos: póster minimalista, escena de uso, macro y foto casual tipo UGC.
-3. Corrige o añade el texto en un editor como Canva para que quede editable y sin errores.
-4. Compara las variantes en una prueba antes de invertir en una sola.
-
-**Por qué ayuda:** Da material variado para probar sin organizar una sesión de fotos por cada idea.
-
-**Antes de usarla:** Nombres como /MetaAd son solo prompts, no funciones oficiales, y hay usuarios que reportan que no generan imagen; no muestres el producto distinto de como es.
-
-Fuentes: [Reel con comandos de diseño en ChatGPT](https://www.instagram.com/reel/De45-O4Nelr/) · [Reel con comandos para anuncios en Gemini](https://www.instagram.com/reel/De4gatrRDxU/)
 
 ### Revisar medición y aprendizaje antes de subir el gasto en Meta Ads
 
@@ -1604,14 +1560,14 @@ La entrega de anuncios de Meta depende mucho del creativo. Dale piezas variadas 
 
 1. Lista tus segmentos de cliente y el problema principal de cada uno.
 2. Crea un anuncio por segmento con un mensaje explícito para esa persona.
-3. Activa en Ads Manager la columna de diversidad creativa (Columnas, Editar presets) si tu cuenta la muestra.
+3. Comprueba en Ads Manager si tu cuenta muestra un indicador de diversidad creativa; los nombres de columnas y menús cambian según la cuenta.
 4. Si un conjunto marca diversidad baja, añade variantes visualmente distintas.
 
 **Por qué ayuda:** La variedad ayuda al sistema a emparejar cada pieza con quien la necesita y retrasa la fatiga creativa.
 
-**Antes de usarla:** Los nombres de menús y métricas dependen de la versión y la cuenta; la explicación sobre el sistema Andromeda viene de creadores, no de documentación oficial.
+**Antes de usarla:** Meta describe Andromeda en su blog de ingeniería y recomienda diversificar creativos; los nombres de menús y métricas, como un indicador de diversidad creativa, dependen de la cuenta y no se verificaron.
 
-Fuentes: [Reel sobre cómo decide Andromeda](https://www.instagram.com/reel/DfK6cgIu1W-/) · [Reel sobre la métrica de diversidad creativa](https://www.instagram.com/reel/De-AEvhq0BT/)
+Fuentes: [Meta Engineering: Andromeda, el motor de recuperación de anuncios](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) · [Meta for Business: diversificación creativa](https://business.meta.com/news/demystifying-creative-diversification/)
 
 ### Responder rápido a los leads y darles seguimiento automático
 
@@ -1621,7 +1577,7 @@ Muchas ventas se pierden después del primer mensaje. Reúne los contactos en un
 
 1. Reúne en un solo CRM los mensajes de WhatsApp, Instagram, Facebook y la web.
 2. Extrae de cada mensaje nombre, necesidad y presupuesto, y ubica al contacto en una etapa del embudo.
-3. Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización.
+3. Programa un recordatorio si no hay respuesta 24 horas después de enviar una cotización. En WhatsApp, pasadas 24 horas desde el último mensaje del cliente solo puedes escribirle con una plantilla aprobada.
 4. Genera cada mañana un resumen de prospectos calientes y deja el cierre a una persona.
 5. Simula una pregunta sobre un producto ficticio sin existencias. La respuesta debe reconocer que faltan existencias y abrir un caso para una persona sin enviar una cotización ni inventar una fecha. Si pruebas la conexión con WhatsApp, usa los recursos de prueba de la API oficial y un destinatario de prueba que controles.
 
@@ -1629,7 +1585,7 @@ Muchas ventas se pierden después del primer mensaje. Reúne los contactos en un
 
 **Antes de usarla:** Las cifras de ingresos de los ejemplos no están verificadas; usa integraciones oficiales de WhatsApp y respeta el consentimiento y las leyes de protección de datos.
 
-Fuentes: [Reel con un CRM que da seguimiento](https://www.instagram.com/reel/De4X0FKRLS-/) · [Reel con un sistema de seguimiento de leads](https://www.instagram.com/reel/De8QN5nJ0As/) · [Guía oficial para probar WhatsApp Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started)
+Fuentes: [Política de mensajes de WhatsApp Business](https://whatsappbusiness.com/es-la/policy/) · [Reel con un CRM que da seguimiento](https://www.instagram.com/reel/De4X0FKRLS-/) · [Reel con un sistema de seguimiento de leads](https://www.instagram.com/reel/De8QN5nJ0As/) · [Guía oficial para probar WhatsApp Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started)
 
 ### Seis comprobaciones si tu web no aparece en Google
 
@@ -1648,7 +1604,7 @@ Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, i
 
 **Antes de usarla:** La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.
 
-Fuentes: [Reel con las seis preguntas del portero](https://www.instagram.com/reel/DffWecwjyDx/) · [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) · [Google Search Central: política de abuso de reputación de sitios](https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse)
+Fuentes: [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) · [Google Search Central: política de abuso de reputación de sitios](https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse)
 
 ### Mejorar primero las páginas que casi llegan a la primera página
 
@@ -1675,16 +1631,16 @@ Fuentes: [Ayuda de Search Console: filtros avanzados del informe de rendimiento]
 Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo Google puede acceder a la página. Registra por separado lo que observas en otros asistentes.
 
 1. Comprueba que robots.txt y la configuración de Cloudflare no bloqueen a OAI-SearchBot ni a PerplexityBot.
-2. Reescribe el primer párrafo de tus páginas principales para que responda la pregunta en unas 60 palabras.
+2. Reescribe el primer párrafo de tus páginas principales para que responda la pregunta de forma directa.
 3. Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.
 4. Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.
 5. En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.
 
 **Por qué ayuda:** Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.
 
-**Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Las cifras citadas en redes quedan sin verificar.
+**Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento.
 
-Fuentes: [Infografía sobre SEO, AEO y GEO](https://www.instagram.com/p/DewXWnroNJn/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/) · [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+Fuentes: [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI: rastreadores, incluido OAI-SearchBot](https://developers.openai.com/api/docs/bots) · [Perplexity: rastreadores PerplexityBot y Perplexity-User](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
 
 ### Encontrar dónde abandonan los usuarios con exploraciones de GA4
 
@@ -1699,26 +1655,9 @@ Las exploraciones de embudo y de rutas de Google Analytics 4 muestran en qué pa
 
 **Por qué ayuda:** Arreglar el paso donde se pierde la gente suele rendir más que comprar más tráfico.
 
-**Antes de usarla:** Requiere eventos bien configurados, y la exportación a BigQuery puede generar costos en Google Cloud.
+**Antes de usarla:** Requiere eventos bien configurados. La exportación a BigQuery tiene un sandbox sin coste con límites; si los superas o usas la exportación continua, Google Cloud cobra.
 
-Fuentes: [Reel con ocho funciones de GA4](https://www.instagram.com/reel/Demfapos2O1/)
-
-### Llevar una venta por prioridad, claridad e inversión
-
-*Técnica · nivel inicial*
-
-Avanza la conversación de venta en tres pasos: confirma que el problema es prioritario, muestra con claridad cómo se resuelve y solo entonces habla de precio.
-
-1. Pregunta qué problema necesita resolver ahora y confirma si de verdad es una prioridad.
-2. Muestra cómo lo resolverías y pregunta si ve que esa solución le sirve.
-3. Presenta la inversión comparada con lo que cuesta seguir con el problema.
-4. Si piden descuento, ofrece reducir el alcance antes que el precio, y usa preguntas que permitan decir que no con comodidad, como si es mal momento para hablar.
-
-**Por qué ayuda:** Evita perseguir prospectos que no están listos y defiende el valor sin regatear.
-
-**Antes de usarla:** Son técnicas de creadores de contenido sobre ventas; adáptalas a tu sector y no las uses para presionar a personas vulnerables.
-
-Fuentes: [Reel sobre la regla de las tres puertas](https://www.instagram.com/reel/DeiDZUrhxz-/) · [Reel sobre responder a pedidos de descuento](https://www.instagram.com/reel/De-M_RejlKj/) · [Reel sobre preguntas que dan el control](https://www.instagram.com/reel/DcUeOPOjBDH/)
+Fuentes: [Ayuda de Google Analytics: exploración de embudos de conversión](https://support.google.com/analytics/answer/9327974?hl=es) · [Ayuda de Google Analytics: exploración de rutas](https://support.google.com/analytics/answer/9317498?hl=es) · [Ayuda de Google Analytics: exportación a BigQuery](https://support.google.com/analytics/answer/9358801?hl=es)
 
 ### Prospectar con un agente que redacta pero no envía solo
 
@@ -1735,24 +1674,7 @@ Agentes de código abierto investigan negocios, redactan mensajes personalizados
 
 **Antes de usarla:** El correo en frío está regulado (por ejemplo, el RGPD en Europa y leyes antispam locales); revisa la normativa antes de enviar.
 
-Fuentes: [Repositorio del agente de ventas Harvey](https://github.com/ethanplusai/sellbird) · [Repositorio de skills para los primeros clientes](https://github.com/slavingia/skills) · [Reel sobre el coach de primeros clientes](https://www.instagram.com/reel/De7Lmvagio-/)
-
-### Vender un taller con un PDF corto en lugar de una web
-
-*Idea · nivel inicial*
-
-Un documento breve, legible en el celular y fácil de reenviar puede presentar un taller: para quién es, qué se lleva la persona, precio y fecha límite.
-
-1. Abre con lo que piensa tu cliente ideal antes de decidirse.
-2. Aclara para quién es y para quién no, y lista de cinco a siete entregables concretos.
-3. Describe el resultado esperado y compara el precio con el costo de no actuar.
-4. Cierra con un llamado a la acción y la razón real del límite de cupos.
-
-**Por qué ayuda:** Permite lanzar en una tarde sin esperar a terminar un sitio web.
-
-**Antes de usarla:** El caso de éxito citado no está verificado; no inventes escasez ni testimonios.
-
-Fuentes: [Carrusel sobre el PDF de ventas](https://www.instagram.com/p/DeSGtZiFg0b/)
+Fuentes: [Repositorio de Sellbird (antes Harvey)](https://github.com/ethanplusai/sellbird) · [Repositorio de skills para los primeros clientes](https://github.com/slavingia/skills) · [Reel sobre el coach de primeros clientes](https://www.instagram.com/reel/De7Lmvagio-/)
 
 ### Hacer tu sitio consultable por agentes con Search for Agents
 
@@ -1767,7 +1689,7 @@ Si tu dominio ya pasa por Cloudflare, un interruptor crea un buscador en /.well-
 
 **Por qué ayuda:** Los agentes leen tu contenido desde una fuente oficial y con menos peticiones que si recorren el sitio página por página.
 
-**Antes de usarla:** La función está en beta. El cobro de AI Search empieza el 1 de diciembre de 2026 y cada cuenta tiene un uso incluido limitado al mes. Indexa solo contenido que ya quieras publicar. El buscador devuelve tus textos, no respuestas generadas, y respeta los ajustes de bots y del WAF del dominio.
+**Antes de usarla:** La función está en beta. El cobro de AI Search está activo desde el 1 de diciembre de 2026 y cada cuenta tiene un uso incluido limitado al mes. Indexa solo contenido que ya quieras publicar. El buscador devuelve tus textos, no respuestas generadas, y respeta los ajustes de bots y del WAF del dominio.
 
 **Comando — Probar el buscador del sitio** (Terminal. Cambia example.com por tu dominio y la pregunta por una que responda tu sitio):
 
@@ -1818,23 +1740,6 @@ Fuentes: [Estructura de campañas de Meta Ads Manager](https://en-gb.facebook.co
 
 Decisiones, precios, análisis de propiedades e investigación financiera, sin promesas de ganancia.
 
-### Contenido inmobiliario que acompaña antes de la compra
-
-*Recomendación · nivel inicial*
-
-Además del inventario, publica sobre zonas, precios, errores y proceso de compra, y separa el contenido que atrae gente nueva del que la convence.
-
-1. Divide el calendario en tres objetivos: vender propiedades, captar propietarios y posicionarte en la zona.
-2. Para crecer, responde cómo: guías, preguntas frecuentes sobre crédito y comparaciones de zonas.
-3. Para vender, responde por qué: casos, testimonios reales y propiedades con precio claro.
-4. Mide cada pieza por su objetivo y da más peso a las vistas de gente de la zona que puede comprar.
-
-**Por qué ayuda:** La compra de una vivienda tarda meses, y quien acompaña ese proceso suele ser el primero al que se llama.
-
-**Antes de usarla:** Los resultados de ventas que citan las cuentas no están verificados.
-
-Fuentes: [Reel sobre estar presente antes de la intención de compra](https://www.instagram.com/reel/Db3jdmkIEC8/) · [Reel sobre vender, captar y posicionar](https://www.instagram.com/reel/Dd2AHNnPUWF/) · [Carrusel sobre contenido para crecer y para vender](https://www.instagram.com/p/DfiyI7kGmLT/)
-
 ### Anuncios inmobiliarios que filtran compradores desde el inicio
 
 *Técnica · nivel intermedio*
@@ -1848,26 +1753,9 @@ Pon ubicación, presupuesto y tipo de propiedad en los primeros segundos del anu
 
 **Por qué ayuda:** Un mensaje específico aleja a quien no puede comprar y ahorra tiempo al equipo de ventas.
 
-**Antes de usarla:** Si hablas de plusvalía o rentas, usa datos comprobables y no prometas rendimientos; la publicidad inmobiliaria puede estar regulada.
+**Antes de usarla:** Si hablas de plusvalía o rentas, usa datos comprobables y no prometas rendimientos. En EE. UU., Canadá y varios países de Europa los anuncios de vivienda son una categoría especial: no puedes segmentar por edad, género ni código postal y el radio mínimo es de 15 millas o 25 km (15 km en Europa).
 
-Fuentes: [Carrusel sobre anuncios que atraen compradores](https://www.instagram.com/p/De3AqlLGjNX/)
-
-### Grabar Reels de propiedades con solo un teléfono
-
-*Técnica · nivel inicial*
-
-Para mostrar una propiedad basta un teléfono: abre con la toma exterior o el dato más llamativo, muévete con calma y elige un formato antes de grabar.
-
-1. Elige un formato: recorrido narrado, recorrido acelerado, estilo de vida o tomas de apoyo con texto.
-2. Abre con la fachada, el precio o la característica más llamativa.
-3. Graba con movimientos lentos y sencillos y edita en CapCut o Instagram Edits.
-4. Alterna con comparaciones de lo que compra un mismo presupuesto en zonas distintas, de tres a cinco veces por semana.
-
-**Por qué ayuda:** Un sistema simple y constante suele rendir más que producciones complejas esporádicas.
-
-**Antes de usarla:** Las cifras de vistas y casas vendidas citadas no están verificadas; pide permiso antes de grabar propiedades de terceros.
-
-Fuentes: [Carrusel sobre Reels de propiedades con iPhone](https://www.instagram.com/p/Dd7RgzVEpK8/) · [Carrusel con cuatro formatos para vender casas](https://www.instagram.com/p/DfGYciLCTg9/)
+Fuentes: [Meta: categorías especiales de anuncios (vivienda)](https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/special-ad-category) · [Ayuda de Meta: qué es la Biblioteca de anuncios](https://www.facebook.com/help/259468828226154) · [Carrusel sobre anuncios que atraen compradores](https://www.instagram.com/p/De3AqlLGjNX/)
 
 ### Distinguir el precio pedido del valor de mercado de una vivienda
 
@@ -1884,24 +1772,7 @@ El precio de un anuncio es lo que pide el vendedor; el valor lo marca el mercado
 
 **Antes de usarla:** Una estimación automatizada no sustituye un avalúo formal cuando lo exige un banco, un notario o un juicio.
 
-Fuentes: [Reel sobre precio pedido y valor de mercado](https://www.instagram.com/reel/DeI4X01uhpQ/)
-
-### Prompts ordenados para visualizar proyectos de arquitectura
-
-*Técnica · nivel intermedio*
-
-Convierte croquis, capturas de SketchUp o planos en renders, animaciones o diagramas con un prompt que diga qué mostrar, cómo y qué debe entender el cliente.
-
-1. Parte de una entrada clara: croquis, captura del modelo, plano o render previo.
-2. Escribe el prompt en tres partes: qué mostrar, cómo mostrarlo (materiales, luz, cámara) y qué debe entender el cliente.
-3. Genera, ajusta materiales e iluminación y repite con el mismo esquema para mantener la coherencia.
-4. Para explicar el proyecto, pide también un diagrama isométrico explotado.
-
-**Por qué ayuda:** Un esquema fijo de prompt da resultados repetibles en lugar de pruebas desordenadas.
-
-**Antes de usarla:** Las imágenes generadas son ilustrativas: márcalas como tales y no las presentes como fotos del proyecto construido.
-
-Fuentes: [Carrusel con cuatro prompts para arquitectura](https://www.instagram.com/p/DfQFu8gIN8v/)
+Fuentes: [IVSC: glosario de las Normas Internacionales de Valuación](https://ivsc.org/standards-glossary/) · [CFPB: por qué varían las valuaciones de una vivienda](https://www.consumerfinance.gov/ask-cfpb/why-did-i-receive-different-valuations-during-the-mortgage-loan-application-process-en-1875/)
 
 ### Analizar un terreno con mapas web y fotogrametría abierta
 
@@ -1933,43 +1804,9 @@ Imagina que tu plan fracasó dentro de un año y escribe por qué. Así aparecen
 
 **Por qué ayuda:** Ponerse en el escenario del fracaso cambia la defensa del plan por la explicación de sus puntos débiles.
 
-**Antes de usarla:** La mejora de alrededor de 30% que suele citarse midió cuántas causas se generaban, no si eran acertadas.
+**Antes de usarla:** La mejora de alrededor de 30 % que suele citarse procede de un estudio de 1989 que no se pudo consultar; tómala como no verificada.
 
-Fuentes: [Reel sobre el ejercicio premortem](https://www.instagram.com/reel/DdHswWXDQ8H/)
-
-### Subir el precio de una suscripción sin perder la confianza
-
-*Técnica · nivel intermedio*
-
-Aplica el precio nuevo primero a clientes nuevos, avisa con tiempo a los actuales y ofrece alternativas antes de que decidan irse.
-
-1. Cobra el precio nuevo a quienes llegan y mantén por un tiempo el anterior a los clientes actuales.
-2. Envía un aviso claro con al menos 30 días de anticipación, con fecha y precio.
-3. Ofrece salidas: plan anual al precio anterior o un plan pequeño para quien usa poco el servicio.
-4. Contesta en persona cada baja preguntando el motivo y calcula el ingreso neto antes de dar marcha atrás.
-
-**Por qué ayuda:** Una subida transparente puede aumentar el ingreso aunque algunos clientes se vayan.
-
-**Antes de usarla:** El caso numérico de la publicación es ilustrativo; revisa tus contratos y las leyes de consumo sobre cambios de precio.
-
-Fuentes: [Reel sobre los cinco niveles para subir precios](https://www.instagram.com/reel/De97qfDiS3e/)
-
-### Siete indicadores financieros para revisar cada mes
-
-*Recomendación · nivel inicial*
-
-Retorno de inversión, costo de adquisición, ticket promedio, meses de caja, tasa de cancelación, ingreso recurrente y EBITDA resumen la salud de un negocio.
-
-1. Reúne ingresos, gastos, clientes nuevos y cancelaciones del mes.
-2. Calcula el costo de adquisición por cliente, la tasa de cancelación y el ingreso recurrente mensual.
-3. Estima cuántos meses de caja te quedan con el gasto actual.
-4. Compara con el mes anterior y anota una acción por cada indicador que empeore.
-
-**Por qué ayuda:** Ayuda a distinguir un negocio que crece de uno que solo gasta más.
-
-**Antes de usarla:** La fuente no detalla las fórmulas; confírmalas con tu contador y adáptalas a tu modelo de negocio.
-
-Fuentes: [Carrusel con siete fórmulas financieras](https://www.instagram.com/p/DezQYAPoCpS/)
+Fuentes: [Gary Klein: Performing a Project Premortem (Harvard Business Review, 2007)](https://hbr.org/2007/09/performing-a-project-premortem)
 
 ### Validar una estrategia con datos históricos antes de arriesgar dinero
 
@@ -2039,7 +1876,7 @@ En trabajos largos con agentes, quien construye no debe aprobar su propio result
 
 **Por qué ayuda:** Reduce la autocomplacencia del modelo y hace visibles los fallos antes de entregar.
 
-**Antes de usarla:** Más etapas y más esfuerzo consumen más tokens; los precios por proyecto que menciona la fuente no están verificados.
+**Antes de usarla:** Más etapas y más esfuerzo consumen más tokens. Un revisor al que se le pide encontrar problemas siempre encuentra algo: pídele que se limite a lo que afecta al resultado.
 
 **Comando — Subir el nivel de esfuerzo** (Dentro de una sesión de Claude Code):
 
@@ -2049,7 +1886,7 @@ En trabajos largos con agentes, quien construye no debe aprobar su propio result
 
 Aumenta el esfuerzo de razonamiento del modelo en la sesión; no instala nada, pero consume más tokens.
 
-Fuentes: [Publicación con prompt por secciones y bucle crítico](https://x.com/VisualconAI/status/2121591290790052030) · [Hilo con prompts de rol y prueba de realidad](https://x.com/MartinsJoa_/status/2119616901236085226)
+Fuentes: [Anthropic: flujo evaluador-optimizador](https://www.anthropic.com/research/building-effective-agents) · [Buenas prácticas de Claude Code: revisar contra la especificación](https://code.claude.com/docs/en/best-practices#review-against-your-spec)
 
 ### Documentar el proceso antes de automatizarlo
 
@@ -2065,9 +1902,9 @@ Antes de automatizar una empresa, diagnostica qué falla, dibuja el proceso actu
 
 **Por qué ayuda:** Sin diagnóstico ni plan de adopción, muchas automatizaciones dejan de usarse en pocos meses.
 
-**Antes de usarla:** Los nombres de los documentos provienen de contenido promocional de un curso; ajusta el nivel de detalle al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.
+**Antes de usarla:** Ajusta el nivel de detalle de los documentos al tamaño del proyecto. Antes de probar pasos que escriben o envían mensajes, conecta cuentas de prueba: la documentación de Activepieces no indica que la prueba use datos simulados.
 
-Fuentes: [Reel sobre seis documentos previos a automatizar](https://www.instagram.com/reel/DcUgnzEPm0l/) · [Reel sobre automatizaciones por industria](https://www.instagram.com/reel/Dbb34dLEvl0/) · [Activepieces: probar cada paso al construir un flujo](https://www.activepieces.com/docs/flows/passing-data) · [Activepieces: publicar un flujo](https://www.activepieces.com/docs/flows/publishing-flows)
+Fuentes: [Activepieces: probar cada paso al construir un flujo](https://www.activepieces.com/docs/flows/passing-data) · [Activepieces: publicar un flujo](https://www.activepieces.com/docs/flows/publishing-flows)
 
 ### Convertir una tarea repetitiva en una automatización reutilizable
 
@@ -2077,14 +1914,14 @@ Cuando repitas una tarea por tercera vez, muéstrasela al agente una vez, grabá
 
 1. Lista las tareas que haces varias veces por semana.
 2. Elige una corta y de bajo riesgo, como subir un archivo y llenar sus datos.
-3. Grábala o descríbela paso a paso para que el agente la convierta en una skill.
+3. Grábala una vez con Record & Replay de ChatGPT o Codex en un Mac, o descríbela paso a paso, para que el agente la convierta en una skill.
 4. Supervisa las primeras ejecuciones antes de dejarla correr sola.
 
 **Por qué ayuda:** Mostrar una tarea una vez es más rápido que escribir instrucciones detalladas cada vez.
 
-**Antes de usarla:** La función de grabación de Codex se describe según un video; confirma su disponibilidad y limita los permisos del agente sobre tus cuentas.
+**Antes de usarla:** Record & Replay solo funciona en macOS y requiere tener Computer Use activado. Limita los permisos del agente sobre tus cuentas y supervisa las primeras ejecuciones.
 
-Fuentes: [Reel sobre grabar y repetir tareas en Codex](https://www.instagram.com/reel/DZv8ndBFPo9/)
+Fuentes: [OpenAI: Record & Replay](https://learn.chatgpt.com/docs/extend/record-and-replay)
 
 ### Digitalizar documentos escaneados en tu propia computadora
 
@@ -2184,19 +2021,19 @@ Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [E
 ### 🎨 Diseño e inspiración
 
 - [Mobbin](https://mobbin.com): Biblioteca de pantallas reales de apps para inspirarte en flujos y patrones de interfaz.
-- [60fps.design](https://60fps.design): Colección de animaciones e interacciones de apps móviles para tomar ideas de movimiento.
-- [Godly](https://godly.website): Galería de sitios web con diseño destacado para buscar referencias visuales.
-- [Landdding](https://landdding.com): Galería de páginas de aterrizaje para comparar estructuras, textos y llamadas a la acción.
+- [60fps.design](https://60fps.design): Colección de animaciones de apps iOS analizadas cuadro a cuadro para tomar ideas de movimiento.
+- [Recent (antes Godly)](https://recent.design/): Feed de inspiración visual con webs, interfaces, branding, motion e iconos; sustituye a Godly.
+- [Landdding](https://landdding.com): Galería de diseños de webs y páginas de aterrizaje con filtros por categoría, plataforma y color.
 - [BeUI](https://beui.dev): Componentes de interfaz animados que puedes reutilizar en proyectos web.
-- [Ruixen UI](https://ruixen.com): Librería de componentes de interfaz pensada para trabajar junto a asistentes de IA.
+- [Ruixen UI](https://ruixen.com): Secciones de React para páginas de aterrizaje en proyectos con shadcn; incluye un servidor MCP para usarlas desde un agente.
 - [Impeccable](https://impeccable.style): Vocabulario y comandos de diseño para pedir a un agente que revise y pula interfaces.
-- [Font In Logo](https://fontinlogo.com): Muestra qué tipografías usan logotipos conocidos; ayuda a elegir fuentes con criterio.
+- [Font In Logo](https://fontinlogo.com): Muestra qué tipografías usan logotipos conocidos; muchas coincidencias son aproximadas y algunas tarjetas son promocionadas.
 
 ### 🛠️ Herramientas para agentes
 
 - [Hooks de Claude Code](https://code.claude.com/docs/en/hooks): Documentación oficial para ejecutar comprobaciones automáticas antes o después de cada acción del agente.
 - [Advisor de Claude Code](https://code.claude.com/docs/en/advisor): Documentación del modo que consulta a un modelo más potente solo en decisiones clave.
-- [Antigravity](https://antigravity.google): Entorno de desarrollo de Google con agentes que pueden programar y usar el navegador.
+- [Antigravity](https://antigravity.google): Plataforma de Google con app, CLI, IDE y SDK de agentes que programan y usan el navegador; desde el 18 de junio de 2026 incluye el acceso individual que antes tenía Gemini CLI.
 - [Browser Use](https://browser-use.com): Navegadores en la nube para que un agente complete tareas en sitios web.
 - [Breken](https://breken.ai): Simula usuarios sintéticos sobre tu app para encontrar fallos antes de lanzarla.
 - [Agent Skills](https://agentskills.io/): Especificación abierta del formato de skills que leen varios agentes: estructura de SKILL.md, metadatos y carga progresiva.
@@ -2205,18 +2042,18 @@ Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [E
 
 - [Guía de prompting de Claude](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2): Guía oficial de Anthropic con técnicas para dar instrucciones a los modelos Claude actuales.
 - [Componentes de la memoria de un agente](https://www.anthropic.com/research/components-of-agent-memory): Artículo de Anthropic sobre cómo se organiza y consolida la memoria de un agente.
-- [Agentes siempre activos](https://claude.com/resources/articles/building-always-on-agents): Guía sobre las piezas que necesita un agente que trabaja de forma continua.
+- [Agentes siempre activos](https://claude.com/resources/articles/building-always-on-agents): Guía de Anthropic con las cinco piezas de un agente que trabaja de forma continua: bandeja de eventos, temporizadores, memoria, permisos y bandeja de salida.
 - [Modern Web Guidance](https://developer.chrome.com/blog/modern-web-guidance-recap): Resumen de buenas prácticas web actuales de los navegadores principales, con skill para agentes.
-- [prompts.chat](https://prompts.chat): Biblioteca abierta de prompts aportados por la comunidad, útil como punto de partida para adaptar.
+- [prompts.chat](https://prompts.chat): Biblioteca comunitaria de prompts, skills y flujos que puedes adaptar; también se puede autoalojar.
 - [Vibe coding para ciencia de datos](https://www.leonpalafox.com/teaching/vibe-coding/): Material docente con reglas prácticas y un generador de prompts para programar con IA.
 - [Seguridad de agentes persistentes](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai): Artículo de OpenAI sobre cómo proteger agentes que funcionan de forma continua.
 - [Teachable Machine](https://teachablemachine.withgoogle.com/): Herramienta web de Google para entrenar sin programar un reconocedor sencillo de imágenes, sonidos o posturas con tus propios ejemplos.
-- [ByteByteGo Big Archive · Diseño de sistemas](https://blog.bytebytego.com/p/free-system-design-pdf-158-pages): Archivo de diagramas en inglés. Abre la edición 2025 desde la página del editor y elige un diagrama para dibujar cómo viaja una petición. La descarga gratuita ronda los 217 MB.
+- [ByteByteGo Big Archive · Diseño de sistemas](https://blog.bytebytego.com/p/free-system-design-pdf-158-pages): PDF gratuito en inglés (edición 2025) con diagramas de diseño de sistemas; sirve para dibujar cómo viaja una petición. Pesa más de 200 MB.
 - [LLM Visualization](https://bbycroft.net/llm): Recorrido interactivo en 3D por un modelo tipo GPT, capa por capa, desde el navegador y sin cuenta; el código es abierto (MIT).
 
 ### 🧪 Modelos y proveedores
 
-- [NVIDIA Build](https://build.nvidia.com): Catálogo para probar modelos abiertos desde el navegador o por API; revisa límites y condiciones.
+- [NVIDIA Build](https://build.nvidia.com): Catálogo de NVIDIA para probar por API o en el navegador modelos propios y de terceros; revisa límites y condiciones.
 - [Kimi](https://kimi.com): Asistente de IA con herramientas para presentaciones, hojas de cálculo, webs e investigación.
 
 ### 🎬 Contenido y medios
@@ -2225,5 +2062,5 @@ Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [E
 
 ### 📣 Marketing y redes
 
-- [Volume](https://tryvolume.app/library): Biblioteca de contenido viral por nicho para estudiar formatos con tu agente.
+- [Volume](https://tryvolume.app/): Servicio de pago que busca en TikTok e Instagram publicaciones que superan su promedio y las ofrece por MCP para estudiar formatos con tu agente.
 

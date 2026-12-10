@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, una de las herramientas de anotación de datos más usadas en visión por computador desde 2018. Es la base de CVAT Online y CVAT Enterprise (comerciales). Muy activa.
+Edición comunitaria, autoalojable y de código abierto (MIT) de CVAT, herramienta de anotación de datos para visión por computador. Es la base de CVAT Online y CVAT Enterprise (comerciales).
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Etiquetado de datos para visión**: CVAT Community ocupa la posición 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Label Studio](label-studio.md) ⭐ recomendado | 71 | Si buscas esto: herramienta de etiquetado de datos multi-tipo: imágenes, texto, audio y video. |
-| 2 | **CVAT Community** (esta ficha) | 68 | Si buscas esto: plataforma autoalojable para anotar imágenes, vídeo, audio y 3D con equipos, preanotación con modelos y exportación a más de 20 formatos de datasets. |
+| 1 | [Label Studio](label-studio.md) ⭐ recomendado | 71 | Si etiquetas imagen, texto, audio o series temporales y quieres empezar con un solo contenedor. |
+| 2 | **CVAT Community** (esta ficha) | 68 | Si tu equipo anota mucho video, imagen o 3D con preanotación por modelos y exporta a COCO o YOLO. |
 
 ## Acceso, coste y equipo
 

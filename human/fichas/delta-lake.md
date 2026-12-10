@@ -47,9 +47,9 @@ Grupo **Formatos de tabla para data lakes**: Delta Lake ocupa la posición 1 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Delta Lake** (esta ficha) ⭐ recomendado | 61 | Si buscas esto: capa de almacenamiento con transacciones ACID sobre Parquet para montar un lakehouse con Spark, Flink, Trino y otros motores. |
-| 2 | [Apache Iceberg](apache-iceberg.md) | 61 | Si buscas esto: formato abierto de tablas analíticas de la Apache Software Foundation; este repositorio es la implementación de referencia en Java. |
-| 3 | [hudi](hudi.md) | 50 | Si buscas esto: plataforma lakehouse de Apache para ingestión incremental y gestión de tablas sobre almacenamiento de datos. |
+| 1 | **Delta Lake** (esta ficha) ⭐ recomendado | 61 | Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema. |
+| 2 | [Apache Iceberg](apache-iceberg.md) | 61 | Si partes de cero y quieres un formato de tabla abierto que puedan leer y escribir varios motores a la vez. |
+| 3 | [hudi](hudi.md) | 50 | Si recibes altas, cambios y borrados frecuentes de registros y necesitas ingestión incremental sobre el lago. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Tiene ~12k estrellas; app web autoalojada con Docker y app de escritorio en beta.
+Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Se usa como app web autoalojada con Docker o como app de escritorio para Windows, macOS y Linux; en octubre de 2026 sus versiones aún llevaban la etiqueta beta (v0.9.12-beta).
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **Generación de presentaciones con IA**: Presenton ocupa la posición 2 d
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ppt-master](ppt-master.md) ⭐ recomendado | 69 | Si buscas esto: herramientas e instrucciones para que un agente cree presentaciones PowerPoint editables a partir de documentos. |
-| 2 | **Presenton** (esta ficha) | 60 | Si buscas esto: generador de presentaciones con IA, open source y con API, alternativa a Gamma o Beautiful.ai. |
+| 1 | [ppt-master](ppt-master.md) ⭐ recomendado | 69 | Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable. |
+| 2 | **Presenton** (esta ficha) | 60 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
 
 ## Acceso, coste y equipo
 

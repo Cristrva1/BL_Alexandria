@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `interactsh` | Servidor de callbacks OOB para detectar SSRF, XXE y vulnerabilidades ciegas con… | 2 Intermedio | 60 | MIT (OSI permisiva) | sin grupo |
 | `nmap` | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas… | 1 Básico | 60 | NPSL (no OSI) (OSI copyleft) | sin grupo |
 | `dnsx` | Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `rustscan` | Escaneo de puertos ultrarrápido en Rust que encadena automáticamente a Nmap… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `rustscan` | Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `masscan` | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### subfinder (`subfinder`)
 
 - **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 77/100
-- **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery. Muy activa y usada en reconocimiento y bug bounty.
+- **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery.
 - **Cuándo elegirlo:** Casos: inventariar los subdominios públicos de tu propia organización; preparar el alcance de un programa de bug bounty.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest` — fuente: https://github.com/projectdiscovery/subfinder/blob/dev/README.md

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Es maduro y muy activo (1.2.22), y lo usan en producción empresas como Klarna, Replit o Elastic, según el README.
+Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Según el README, lo usan en producción empresas como Klarna, Replit o Elastic.
 
 ## ¿Qué hace?
 

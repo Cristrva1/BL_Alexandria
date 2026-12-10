@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `cline` | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | recomendado |
 | `zed` | Editor de código de alto rendimiento y multijugador, de los creadores de Atom y… | 1 Básico | 64 | GPL-3.0 (Apache-2.0 en componentes marcados) (OSI permisiva) | sin grupo |
 | `openidea` | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `kilocode` | Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
+| `kilocode` | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `opencursor` | Extensión abierta de VS Code con chat de agente, búsqueda semántica… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Cline (`cline`)
 
 - **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Agentes de código en el editor»
-- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0. Es muy activo (~72k estrellas, v4.1.26).
+- **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explicar un error de código; Comparar una propuesta antes de editar.
 - **Requisitos:** nivel 1: preparación sencilla; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i -g cline` — fuente: https://github.com/cline/cline/blob/main/README.md
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Zed (`zed`)
 
 - **Repo:** https://github.com/zed-industries/zed · GPL-3.0 (Apache-2.0 en componentes marcados) · nivel 1 · 64/100
-- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.
+- **Qué es:** Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.
 - **Cuándo elegirlo:** Casos: editar código con un editor rápido y colaborar en tiempo real; usar Claude Code, Gemini CLI o Codex dentro del editor por ACP.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask zed` — fuente: https://github.com/zed-industries/zed/blob/main/docs/src/installation.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### openidea (`openidea`)
 
 - **Repo:** https://github.com/l0ng-ai/openidea · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026) y ya tiene ~9k estrellas.
+- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar código con atajos tipo IntelliJ; Probar un editor nativo con plugins.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador para tu sistema; proyecto pequeño; hardware prerequisites; API de IA: no; Instalador para tu sistema; proyecto pequeño.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/l0ng-ai/openidea/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kilo Code (`kilocode`)
 
 - **Repo:** https://github.com/Kilo-Org/kilocode · MIT · nivel 2 · 60/100 · alternativa en «Agentes de código en el editor»
-- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
+- **Qué es:** Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.
 - **Cuándo elegirlo:** Casos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, package.json; API de IA: sí.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @kilocode/cli` — fuente: https://github.com/Kilo-Org/kilocode/blob/main/README.md
@@ -77,7 +77,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenCursor (`opencursor`)
 
 - **Repo:** https://github.com/PawanOsman/OpenCursor · MIT · nivel 2 · 48/100
-- **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Tiene ~6k estrellas (0.2.1).
+- **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Última versión: 0.2.1 (26 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota.
 - **Requisitos:** nivel 2: preparación media; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba; hardware prerequisites; API de IA: opcional; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/PawanOsman/OpenCursor.git` — fuente: https://github.com/PawanOsman/OpenCursor/blob/main/README.md

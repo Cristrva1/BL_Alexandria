@@ -221,7 +221,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `composio`
 role=platform · exec=cloud · setup=easy · mcp=True · prov=openai,anthropic,mcp · tags=agents,mcp,automation,typescript
 
-**Qué es:** Plataforma con más de 1000 integraciones con autenticación gestionada para que tus agentes actúen en apps reales.
+**Qué es:** Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales.
 **Stack:** Cuenta Composio; CLI o SDK; cuenta externa de prueba
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La conexión no necesita un LLM propio en su ruta básica; Composio requiere autenticación y su servicio y apps externas tienen condiciones de uso
@@ -349,7 +349,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `e2b`
 role=platform · exec=cloud · setup=easy · mcp=False · prov=— · tags=agents,security,python
 
-**Qué es:** Sandboxes en la nube, seguros y rápidos, para que tus agentes ejecuten código y usen herramientas.
+**Qué es:** Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas.
 **Stack:** Node o Python; cuenta E2B y clave; presupuesto de sandbox
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. No necesita API de IA para crear el entorno pero sí clave del servicio E2B; cómputo y tiempo del sandbox se facturan según plan
@@ -741,7 +741,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `sandbox`
 role=platform · exec=hybrid · setup=medium · mcp=True · prov=— · tags=agents,automation,python,docker
 
-**Qué es:** Entorno sandbox all-in-one para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.
+**Qué es:** Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode, Jupyter y MCP en un mismo espacio aislado.
 **Stack:** Docker; recursos para navegador; clave de acceso propia; cliente MCP opcional
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. El contenedor básico no necesita LLM; equipo, hosting y modelos del agente se pagan o configuran aparte
@@ -927,7 +927,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `uptime-kuma`
 role=platform · exec=local · setup=easy · mcp=False · prov=— · tags=monitoring,self-hosted,javascript,docker
 
-**Qué es:** Monitor de disponibilidad autoalojado y fácil de usar: comprueba webs y servicios, envía alertas a más de 90 canales y publica páginas de estado.
+**Qué es:** Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.
 **Stack:** JavaScript, compose.yaml, package.json
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.
@@ -957,7 +957,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `wg-easy`
 role=platform · exec=local · setup=easy · mcp=False · prov=— · tags=network,self-hosted,docker,vpn
 
-**Qué es:** La forma más sencilla de ejecutar WireGuard VPN con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.
+**Qué es:** Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA.
 **Stack:** TypeScript, Dockerfile, docker-compose.yml, package.json
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. La función básica es software o material que no necesita llamar a un modelo de IA.

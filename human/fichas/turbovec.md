@@ -20,7 +20,7 @@
 
 ## ¿Qué hace?
 
-Guarda cada vector con 2 o 4 bits por dimensión y busca directamente sobre la forma comprimida; según el README, 10 millones de embeddings de 768 dimensiones pasan de 31 GB a 4 GB y la búsqueda es 4,4 veces más rápida que FAISS FastScan con la misma recuperación [DATO NO VERIFICADO: benchmark propio]. No necesita entrenamiento ni reconstrucciones, admite altas y bajas inmediatas, filtrado por listas de ids o máscaras y persistencia incremental segura ante fallos.
+Guarda cada vector con 2 o 4 bits por dimensión y busca directamente sobre la forma comprimida; según el README, 10 millones de embeddings de 768 dimensiones pasan de 31 GB a 4 GB y la búsqueda es 4,4 veces más rápida que FAISS FastScan con la misma recuperación; es una medición del propio proyecto. No necesita entrenamiento ni reconstrucciones, admite altas y bajas inmediatas, filtrado por listas de ids o máscaras y persistencia incremental segura ante fallos.
 
 ## ¿Cómo lo hace?
 

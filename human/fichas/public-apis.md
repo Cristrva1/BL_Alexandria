@@ -2,7 +2,7 @@
 
 # 🌍 public-apis
 
-> Directorio masivo y muy popular que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
+> Directorio que lista por categorías miles de APIs públicas gratuitas para usar en proyectos.
 
 ## Cuándo elegir esta ficha
 
@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/public-apis/p
 
 ## ¿Qué es?
 
-Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Es uno de los repos más populares de GitHub (~499k estrellas) y está patrocinado por APILayer, cuyo anuncio encabeza el README.
+Lista colectiva de APIs gratuitas para software y desarrollo web. Licencia MIT. Está patrocinado por APILayer, cuyo anuncio encabeza el README.
 
 ## ¿Qué hace?
 

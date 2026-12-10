@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Es madura (~29k estrellas) y sigue publicando versiones (v26.9.0).
+Redash, herramienta para consultar fuentes de datos con SQL, visualizar y compartir resultados. Licencia BSD-2-Clause. Su última versión publicada es de septiembre de 2026.
 
 ## ¿Qué hace?
 
@@ -46,9 +46,9 @@ Grupo **BI y dashboards**: Redash ocupa la posición 3 de 3 (alternativa). Orden
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Apache Superset](superset.md) ⭐ recomendado | 82 | Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau. |
-| 2 | [metabase](metabase.md) | 67 | Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL. |
-| 3 | **Redash** (esta ficha) | 58 | Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards. |
+| 1 | [Apache Superset](superset.md) ⭐ recomendado | 82 | Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo. |
+| 2 | [metabase](metabase.md) | 67 | Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles. |
+| 3 | **Redash** (esta ficha) | 58 | Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles. |
 
 ## Acceso, coste y equipo
 

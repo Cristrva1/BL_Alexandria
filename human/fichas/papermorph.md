@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Papermorph, skill para agentes que convierte libros de texto en lecciones web narradas e interactivas, historias en películas de títeres de papel y libros en documentales o cortos verticales, de @DozenTwelve. El código es MIT, con MathJax bajo Apache-2.0. Es reciente (octubre de 2026, ~1.7k estrellas).
+Papermorph, skill para agentes que convierte libros de texto en lecciones web narradas e interactivas, historias en películas de títeres de papel y libros en documentales o cortos verticales, de @DozenTwelve. El código es MIT, con MathJax bajo Apache-2.0. Se creó en octubre de 2026.
 
 ## ¿Qué hace?
 

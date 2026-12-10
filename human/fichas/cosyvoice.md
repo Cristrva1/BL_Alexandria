@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CosyVoice, modelo de voz multilingüe del equipo Qwen/FunAudioLLM de Alibaba, con inferencia, entrenamiento y despliegue. Licencia Apache-2.0. Tiene ~24k estrellas, la versión actual es Fun-CosyVoice 3.0 y el repo no cambia desde mayo de 2026.
+CosyVoice, modelo de voz multilingüe del equipo Qwen/FunAudioLLM de Alibaba, con inferencia, entrenamiento y despliegue. Licencia Apache-2.0. El repo no cambia desde mayo de 2026.
 
 ## ¿Qué hace?
 
@@ -140,7 +140,6 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 ## Enlaces
 
 - 🐙 GitHub: [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice)
-- 🌐 Web: <https://funaudiollm.github.io/cosyvoice3>
 
 ## Fuentes y alcance de revisión
 

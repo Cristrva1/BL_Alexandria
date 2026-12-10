@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Genesis World (`genesis-world`)
 
 - **Repo:** https://github.com/Genesis-Embodied-AI/genesis-world · Apache-2.0 · nivel 3 · 75/100
-- **Qué es:** Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI. Muy activa (Genesis World 1.0).
+- **Qué es:** Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI.
 - **Cuándo elegirlo:** Casos: entrenar políticas de robots con miles de entornos paralelos en GPU; generar datos sintéticos de manipulación con cuerpos rígidos y deformables.
 - **Requisitos:** nivel 3: pip install; simulación física con GPU; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install genesis-world` — fuente: https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/README.md
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MuJoCo (`mujoco`)
 
 - **Repo:** https://github.com/google-deepmind/mujoco · Apache-2.0 · nivel 2 · 75/100
-- **Qué es:** Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022. Referencia en investigación de robótica y aprendizaje por refuerzo. Muy activo.
+- **Qué es:** Motor de física de código abierto (Apache-2.0) mantenido por Google DeepMind, que lo adquirió en 2021 y lo liberó en 2022.
 - **Cuándo elegirlo:** Casos: simular un robot o un brazo para probar controladores antes del hardware; entrenar políticas de aprendizaje por refuerzo en entornos físicos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; C++, CMakeLists.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mujoco` — fuente: https://github.com/google-deepmind/mujoco/blob/main/README.md
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### warp (`warp`)
 
 - **Repo:** https://github.com/NVIDIA/warp · Apache-2.0 · nivel 3 · 70/100
-- **Qué es:** NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0. Es maduro (~7.3k estrellas, v1.19.0).
+- **Qué es:** NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar simulación física; Prototipar cómputo para robótica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python 3.11+; CPU o GPU soportada; ejemplo pequeño; hardware prerequisites; API de IA: no; Python 3.11+; CPU o GPU soportada; ejemplo pequeño.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install warp-lang` — fuente: https://github.com/NVIDIA/warp/blob/main/README.md
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### planck.js (`planck-js`)
 
 - **Repo:** https://github.com/piqnt/planck.js · MIT · nivel 2 · 58/100
-- **Qué es:** Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT. Es madura (~5.3k estrellas) y está activa.
+- **Qué es:** Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar física de un juego 2D; Explicar gravedad con una simulación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; escena 2D de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; escena 2D de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install planck` — fuente: https://github.com/piqnt/planck.js/blob/master/docs/pages/install.md
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### react-three-rapier (`react-three-rapier`)
 
 - **Repo:** https://github.com/pmndrs/react-three-rapier · MIT · nivel 2 · 49/100
-- **Qué es:** @react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Tiene ~1.7k estrellas (v2.2.0).
+- **Qué es:** @react-three/rapier, wrapper del motor de física Rapier (WASM) para react-three-fiber, de pmndrs. Licencia MIT. Su última versión, 2.2.0, es de noviembre de 2025.
 - **Cuándo elegirlo:** Casos: Crear una escena física React; Prototipar interacción con objetos 3D.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React y Fiber compatibles; escena 3D; Rapier; hardware prerequisites; API de IA: no; React y Fiber compatibles; escena 3D; Rapier.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/pmndrs/react-three-rapier/blob/main/readme.md

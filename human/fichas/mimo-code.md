@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT. Tiene ~14k estrellas (v0.1.17).
+MiMoCode, asistente de programación para terminal de Xiaomi MiMo, construido como fork de OpenCode. Licencia MIT.
 
 ## ¿Qué hace?
 

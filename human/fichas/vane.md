@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Es popular (~38k estrellas, v1.12.2) y su último cambio es de septiembre de 2026.
+Motor de respuestas con IA centrado en la privacidad que se ejecuta en tu propio equipo, de @ItzCrazyKns. Licencia MIT. Su última versión es la v1.12.2 (10 de abril de 2026) y su último commit, del 1 de diciembre de 2026.
 
 ## ¿Qué hace?
 

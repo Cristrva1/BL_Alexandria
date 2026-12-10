@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT. Es maduro y activo (~26k estrellas, v3.x).
+Stagehand, SDK para agentes de navegador de Browserbase. Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -47,7 +47,7 @@ Grupo **Agentes que navegan la web**: Stagehand ocupa la posición 2 de 4 (alter
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [browser-use](browser-use.md) ⭐ recomendado | 73 | Si quieres el framework Python más usado para que un LLM controle el navegador. |
+| 1 | [browser-use](browser-use.md) ⭐ recomendado | 73 | Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita. |
 | 2 | **Stagehand** (esta ficha) | 61 | Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural. |
 | 3 | [Skyvern](skyvern.md) | 60 | Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles. |
 | 4 | [Browser Harness](browser-harness.md) | 60 | Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión. |

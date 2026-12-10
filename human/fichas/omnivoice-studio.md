@@ -2,7 +2,7 @@
 
 # 🎚️ VoiceStudio
 
-> App local de voz con modelos descargables,edición AGPL y una oferta comercial separada.
+> App local de voz con modelos descargables, edición AGPL y una oferta comercial separada.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-VoiceStudio (antes OmniVoice Studio; repo debpalash/VoiceStudio), estudio de voz con IA que funciona en el dispositivo. La app es AGPL-3.0; los pesos, voces y salidas tienen licencias propias, y hay ediciones Pro y Cloud de pago con licencia comercial. Creado en abril de 2026, tiene ~111k estrellas, una cifra inusual.
+VoiceStudio (antes OmniVoice Studio; repo debpalash/VoiceStudio), estudio de voz con IA que funciona en el dispositivo. La app es AGPL-3.0; los pesos, voces y salidas tienen licencias propias, y hay ediciones Pro y Cloud de pago con licencia comercial. Se creó en abril de 2026.
 
 ## ¿Qué hace?
 

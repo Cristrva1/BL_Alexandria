@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Docling (`docling`)
 
 - **Repo:** https://github.com/docling-project/docling · MIT · nivel 2 · 78/100 · recomendado en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT. Es muy activa (~71k estrellas, v2.150.x).
+- **Qué es:** Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar documentos para RAG; Extraer tablas antes de un análisis.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10; modelos y dependencias del formato; documento de prueba; hardware prerequisites; API de IA: opcional; Python >=3.10; modelos y dependencias del formato; documento de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install docling` — fuente: https://github.com/docling-project/docling/blob/main/README.md
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### markitdown (`markitdown`)
 
 - **Repo:** https://github.com/microsoft/markitdown · MIT · nivel 2 · 69/100
-- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. Activa (v0.1.9); el repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
+- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. El repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
 - **Cuándo elegirlo:** Casos: Preparar documentos Office para consulta; Crear una copia textual de un informe.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; entorno virtual; extras del formato elegido; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; entorno virtual; extras del formato elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install 'markitdown[all]'` — fuente: https://github.com/microsoft/markitdown/blob/main/README.md
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### MinerU (`mineru`)
 
 - **Repo:** https://github.com/opendatalab/MinerU · Apache-2.0 con condiciones adicionales · nivel 2 · 68/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales; muy activa…
+- **Qué es:** Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales.
 - **Cuándo elegirlo:** Casos: Preparar PDFs complejos para un índice; Extraer tablas y fórmulas de un documento propio.
 - **Requisitos:** nivel 2: preparación media; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido; hardware prerequisites; API de IA: opcional; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install -U "mineru>=4.0,<5"` — fuente: https://github.com/opendatalab/MinerU/blob/master/README.md
@@ -85,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Xberg (antes Kreuzberg) (`xberg`)
 
 - **Repo:** https://github.com/xberg-io/xberg · MIT · nivel 2 · 63/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre. Muy activo.
+- **Qué es:** Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre.
 - **Cuándo elegirlo:** Casos: preparar documentos variados (PDF, Office, correos, archivos comprimidos) para un sistema RAG; extraer texto y tablas de escaneos con OCR en lote sin GPU.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Rust, Cargo.toml, composer.json, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install xberg` — fuente: https://github.com/xberg-io/xberg/blob/main/README.md
@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Unstructured (`unstructured`)
 
 - **Repo:** https://github.com/Unstructured-IO/unstructured · Apache-2.0 · nivel 2 · 58/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
-- **Qué es:** Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. Muy activa (0.27.x); la empresa ofrece modelos de mayor calidad en su API de pago Transform v2, y según su propia tabla la…
+- **Qué es:** Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. La empresa ofrece modelos de mayor calidad en su API de pago y, según su propia tabla, la versión abierta queda por debajo en…
 - **Cuándo elegirlo:** Casos: Preparar documentos para una base de conocimiento; Crear un pipeline ETL de archivos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extras por formato; herramientas del sistema para PDF o imágenes; hardware prerequisites; API de IA: opcional; Python; extras por formato; herramientas del sistema para PDF o imágenes.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "unstructured[all-docs]"` — fuente: https://github.com/Unstructured-IO/unstructured/blob/main/README.md
@@ -154,7 +154,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PDF Inspector (`pdf-inspector`)
 
 - **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 57/100
-- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Muy activa (v1.26.0) y disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
+- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
 - **Cuándo elegirlo:** Casos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba; hardware prerequisites; API de IA: no; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pdf-inspector` — fuente: https://github.com/firecrawl/pdf-inspector/blob/main/README.md
@@ -165,7 +165,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PaddleOCR (`paddleocr`)
 
 - **Repo:** https://github.com/PaddlePaddle/PaddleOCR · Apache-2.0 · nivel 2 · 72/100 · recomendado en «OCR de documentos»
-- **Qué es:** Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Muy usado (más de 6.000 repositorios dependientes según su insignia) y activo (v3.7.0, último push en septiembre de 2026).
+- **Qué es:** Kit de OCR y motor de IA documental de Baidu sobre PaddlePaddle, Apache 2.0. Según su insignia, más de 6.000 repositorios dependen de él.
 - **Cuándo elegirlo:** Casos: Digitalizar un formulario propio; Extraer texto y estructura de una página escaneada.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba; hardware prerequisites; API de IA: no; Python y PaddlePaddle compatibles; modelo y paquete de idioma; imagen de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install paddleocr` — fuente: https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version3.x/installation.md
@@ -211,7 +211,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Unlimited-OCR (`unlimited-ocr`)
 
 - **Repo:** https://github.com/baidu/Unlimited-OCR · MIT · nivel 3 · 62/100 · alternativa en «OCR de documentos»
-- **Qué es:** Proyecto de investigación de Baidu (MIT) sobre análisis de documentos ultralargos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay…
+- **Qué es:** Proyecto de investigación de Baidu (MIT) sobre análisis de documentos muy largos, con la serie de modelos Unlimited OCR. Unlimited OCR 2 se publicó el 27 de octubre de 2026 junto con un artículo y el benchmark MarathonDocBench; no hay…
 - **Cuándo elegirlo:** Casos: Estudiar parsing de documentos largos; Comparar un VLM OCR con otro motor.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python 3.10 y versiones fijadas; GPU grande; pesos y runtime del ejemplo; hardware prerequisites; API de IA: no; Python 3.10 y versiones fijadas; GPU grande; pesos y runtime del ejemplo.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/baidu/Unlimited-OCR/blob/main/README.md
@@ -228,7 +228,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pdf-craft (`pdf-craft`)
 
 - **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 59/100
-- **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Activa (v2.6.7), con servicio oficial en línea.
+- **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.
 - **Cuándo elegirlo:** Casos: Crear una versión editable de un escaneo propio; Preparar un EPUB desde material autorizado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota; hardware prerequisites; API de IA: depends; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install "pdf-craft[local]"` — fuente: https://github.com/oomol-lab/pdf-craft/blob/main/README.md
@@ -252,7 +252,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Stirling-PDF (`stirling-pdf`)
 
 - **Repo:** https://github.com/Stirling-Tools/Stirling-PDF · MIT + licencia propietaria (app/proprietary/, app/saas/) · nivel 1 · 76/100 · recomendado en «Suites de herramientas PDF»
-- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Muy activa (v3.3.0), con planes de servidor y Enterprise de pago.
+- **Qué es:** Plataforma de edición de PDF de código abierto con modelo «open core» de Stirling Tools (licencia mixta; ver LICENSE). Tiene planes de servidor y Enterprise de pago.
 - **Cuándo elegirlo:** Casos: Preparar un expediente de prueba; Separar y convertir documentos desde una interfaz.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor; hardware prerequisites; API de IA: no; Docker o app oficial; PDFs ficticios; almacenamiento persistente si usas servidor.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` — fuente: https://github.com/Stirling-Tools/Stirling-PDF/blob/main/README.md
@@ -264,7 +264,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PDFMathTranslate (`pdfmathtranslate`)
 
 - **Repo:** https://github.com/PDFMathTranslate/PDFMathTranslate · AGPL-3.0 · nivel 1 · 68/100
-- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Muy activa (v1.9.11) y con servicio público gratuito en línea.
+- **Qué es:** Herramienta de código abierto (AGPL-3.0) para traducir PDF científicos conservando el diseño, también conocida como pdf2zh. Tiene servicio público gratuito en línea.
 - **Cuándo elegirlo:** Casos: Leer un artículo en otro idioma; Crear una versión bilingüe de documentación propia.
 - **Requisitos:** nivel 1: preparación sencilla; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba; hardware prerequisites; API de IA: depends; Python 3.11–3.12; proveedor de traducción u Ollama; PDF de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md
@@ -316,7 +316,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### paperless-ngx (`paperless-ngx`)
 
 - **Repo:** https://github.com/paperless-ngx/paperless-ngx · GPL-3.0 · nivel 2 · 79/100
-- **Qué es:** Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Muy activo (v3.4.2), con demo pública.
+- **Qué es:** Sistema de gestión documental de código abierto (GPL-3.0), sucesor oficial de Paperless y Paperless-ng, mantenido por una comunidad. Tiene demo pública.
 - **Cuándo elegirlo:** Casos: Organizar recibos de prueba; Construir un archivo documental buscable.
 - **Requisitos:** nivel 2: Docker Compose con script de instalación; Docker o entorno de la guía; directorio persistente; idiomas OCR; documentos ficticios; hardware prerequisites; API de IA: no; Docker o entorno de la guía; directorio persistente; idiomas OCR; documentos ficticios.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/paperless-ngx/paperless-ngx/blob/dev/docs/setup.md
@@ -327,7 +327,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PdfDing (`pdfding`)
 
 - **Repo:** https://codeberg.org/mrmn/PdfDing · AGPL-3.0 · nivel 1 · 45/100
-- **Qué es:** Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde sigue activo con la v1.15.0 del 1 de noviembre de…
+- **Qué es:** Gestor, visor y editor de PDF autoalojado (AGPL-3.0), creado por mrmn y financiado por el NGI0 Commons Fund de NLnet. Su repositorio canónico es Codeberg (codeberg.org/mrmn/PdfDing), donde publicó la v1.15.1 el 1 de diciembre de 2026; el…
 - **Cuándo elegirlo:** Casos: Organizar una colección de PDFs; Consultar documentos desde varios dispositivos.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o entorno de la guía; volumen para documentos; cuenta de prueba; hardware prerequisites; API de IA: no; Docker o entorno de la guía; volumen para documentos; cuenta de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://docs.pdfding.com/getting_started/docker/

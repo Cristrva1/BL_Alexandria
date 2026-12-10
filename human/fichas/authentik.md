@@ -45,8 +45,8 @@ Grupo **Proveedores de identidad y SSO**: authentik ocupa la posición 2 de 2 (a
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Keycloak](keycloak.md) ⭐ recomendado | 68 | Si buscas esto: idP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java. |
-| 2 | **authentik** (esta ficha) | 68 | Si buscas esto: idP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales. |
+| 1 | [Keycloak](keycloak.md) ⭐ recomendado | 68 | Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa. |
+| 2 | **authentik** (esta ficha) | 68 | Si prefieres diseñar los flujos de acceso de forma visual desde su panel. |
 
 ## Acceso, coste y equipo
 

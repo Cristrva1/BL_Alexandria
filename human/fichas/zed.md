@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.
+Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.
 
 ## ¿Qué hace?
 

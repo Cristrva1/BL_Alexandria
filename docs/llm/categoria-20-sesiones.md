@@ -28,7 +28,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### T3 Code (`t3code`)
 
 - **Repo:** https://github.com/pingdotgg/t3code · MIT · nivel 1 · 72/100 · recomendado en «Gestores de sesiones de agentes de código»
-- **Qué es:** T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Es muy popular (~62k estrellas, v0.1.9).
+- **Qué es:** T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Casos: Controlar una sesión desde otro dispositivo; Comparar trabajo de Claude Code y Codex.
 - **Requisitos:** nivel 1: preparación sencilla; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba; hardware prerequisites; API de IA: opcional; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask t3-code` — fuente: https://github.com/pingdotgg/t3code/blob/main/README.md
@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### opencode-manager (`opencode-manager`)
 
 - **Repo:** https://github.com/chriswritescode-dev/opencode-manager · MIT · nivel 2 · 44/100 · alternativa en «Gestores de sesiones de agentes de código»
-- **Qué es:** OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Tiene ~1k estrellas y está activo.
+- **Qué es:** OpenCode Manager, centro de mando web autoalojado para OpenCode, de @chriswritescode-dev. Licencia MIT. Está activo (último commit: 3 de diciembre de 2026).
 - **Cuándo elegirlo:** Casos: Gestionar sesiones desde el navegador; Consultar un proyecto desde el móvil.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker Compose v2 o entorno de desarrollo; OpenCode; proveedor configurado; hardware prerequisites; API de IA: depends; Docker Compose v2 o entorno de desarrollo; OpenCode; proveedor configurado.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://opencodemanager.app/install | sh` — fuente: https://github.com/chriswritescode-dev/opencode-manager/blob/main/README.md

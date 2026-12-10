@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Arize Phoenix, plataforma de observabilidad de IA para experimentación, evaluación y depuración, de Arize. Licencia Elastic License 2.0 (código disponible, no OSI; GitHub muestra NOASSERTION). Es muy activa (~12k estrellas, arize-phoenix-v21.1.0).
+Arize Phoenix, plataforma de observabilidad de IA para experimentación, evaluación y depuración, de Arize. Licencia Elastic License 2.0 (código disponible, no OSI; GitHub muestra NOASSERTION).
 
 ## ¿Qué hace?
 
@@ -49,7 +49,7 @@ Grupo **Observabilidad y trazas de LLM**: Phoenix ocupa la posición 4 de 5 (alt
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [langfuse](langfuse.md) ⭐ recomendado | 79 | Si quieres trazas, prompts y evaluaciones de LLM auto-hospedables con la comunidad más grande. |
+| 1 | [langfuse](langfuse.md) ⭐ recomendado | 79 | Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable. |
 | 2 | [Opik](opik.md) | 75 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
 | 3 | [MLflow](mlflow.md) | 70 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
 | 4 | **Phoenix** (esta ficha) | 53 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |

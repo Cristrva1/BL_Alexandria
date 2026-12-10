@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### earshot (`earshot`)
 
 - **Repo:** https://github.com/Leonxlnx/earshot · MIT · nivel 2 · 55/100
-- **Qué es:** earshot, «oídos para agentes de código»: herramientas locales de análisis de audio, de @Leonxlnx. Licencia MIT. Es muy reciente (octubre de 2026, ~4.9k estrellas, v0.4.1).
+- **Qué es:** earshot, «oídos para agentes de código»: herramientas locales de análisis de audio, de @Leonxlnx. Licencia MIT. Se creó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Revisar una mezcla con un agente; Analizar un efecto sonoro.
 - **Requisitos:** nivel 2: preparación media; Python; uv; espacio para modelos CPU; audio propio; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Python; uv; espacio para modelos CPU; audio propio; cliente MCP opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Leonxlnx/earshot/blob/main/README.md
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rubberband (`rubberband`)
 
 - **Repo:** https://github.com/breakfastquay/rubberband · GPL-2.0 · nivel 2 · 42/100
-- **Qué es:** Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible.
+- **Qué es:** Rubber Band Library, biblioteca y utilidad para estirar el tiempo y cambiar el tono de audio, de Chris Cannam (Breakfast Quay). Licencia GPL-2.0+, con licencia comercial disponible. No cambia desde marzo de 2025.
 - **Cuándo elegirlo:** Casos: Ajustar duración de una narración; Explorar cambio de tono.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Biblioteca o utilidad compilada; libsndfile; audio de prueba; hardware prerequisites; API de IA: no; Biblioteca o utilidad compilada; libsndfile; audio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/breakfastquay/rubberband/blob/default/README.md
@@ -101,7 +101,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### rnnoise (`rnnoise`)
 
 - **Repo:** https://github.com/xiph/rnnoise · BSD-3-Clause · nivel 2 · 41/100
-- **Qué es:** RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es madura y estable (~6k estrellas, v0.2) y no cambia desde febrero de 2025.
+- **Qué es:** RNNoise, biblioteca de supresión de ruido basada en una red neuronal recurrente, de Xiph.Org (algoritmo de Jean-Marc Valin). Licencia BSD-3-Clause. Es una biblioteca estable (v0.2, abril de 2024) que no cambia desde febrero de 2025.
 - **Cuándo elegirlo:** Casos: Reducir ruido de una grabación; Estudiar una red de supresión de ruido.
 - **Requisitos:** nivel 2: preparación media; Compilador y autotools; modelo descargado; audio RAW mono 16-bit 48 kHz; hardware prerequisites; API de IA: no; Compilador y autotools; modelo descargado; audio RAW mono 16-bit 48 kHz.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/xiph/rnnoise/blob/main/README

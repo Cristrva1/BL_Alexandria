@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/excalidraw/ex
 
 ## ¿Qué es?
 
-Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Es muy madura y popular (~136k estrellas, v0.18.1). Tiene una versión comercial, Excalidraw+, con funciones para equipos.
+Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Tiene una versión comercial, Excalidraw+, con funciones para equipos.
 
 ## ¿Qué hace?
 
@@ -59,8 +59,8 @@ Grupo **Pizarras y diagramas a mano alzada**: Excalidraw ocupa la posición 1 de
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Excalidraw** (esta ficha) ⭐ recomendado | 70 | Si buscas esto: pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa. |
-| 2 | [tldraw](tldraw.md) | 54 | Si buscas esto: sDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas. |
+| 1 | **Excalidraw** (esta ficha) ⭐ recomendado | 70 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
+| 2 | [tldraw](tldraw.md) | 54 | Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción. |
 
 ## Acceso, coste y equipo
 

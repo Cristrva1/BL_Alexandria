@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Curso de código abierto (Apache-2.0) de Hugging Face. Muy popular; contenido estable con unidades extra añadidas con el tiempo.
+Curso de código abierto (Apache-2.0) de Hugging Face. Contenido estable con unidades extra añadidas con el tiempo.
 
 ## ¿Qué hace?
 

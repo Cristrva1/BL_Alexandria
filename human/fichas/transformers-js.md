@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Apache 2.0, madura y activa (v4.3.2); funcionalmente equivalente a la biblioteca `transformers` de Python.
+Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Es reciente (~18k estrellas, v0.2.11).
+Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Se creó en agosto de 2026.
 
 ## ¿Qué hace?
 

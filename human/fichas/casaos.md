@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Tiene ~38k estrellas, pero su última release es v0.4.15 (diciembre de 2024), aunque el repo sigue recibiendo cambios.
+CasaOS, sistema para nube personal sobre Docker, de IceWhaleTech (ZimaSpace). Licencia Apache-2.0. Su última versión estable es v0.4.15 (diciembre de 2024) y entre diciembre de 2025 y diciembre de 2026 la rama principal recibió un solo commit.
 
 ## ¿Qué hace?
 
@@ -47,9 +47,9 @@ Grupo **Paneles de auto-hospedaje y PaaS propios**: CasaOS ocupa la posición 3 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [coolify](coolify.md) ⭐ recomendado | 74 | Si buscas esto: plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y otros servicios en servidores propios. |
-| 2 | [Dokploy](dokploy.md) | 67 | Si buscas esto: plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku, para desplegar aplicaciones y bases de datos con Docker y Traefik. |
-| 3 | **CasaOS** (esta ficha) | 52 | Si buscas esto: entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos domésticos. |
+| 1 | [coolify](coolify.md) ⭐ recomendado | 74 | Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube. |
+| 2 | [Dokploy](dokploy.md) | 67 | Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos. |
+| 3 | **CasaOS** (esta ficha) | 52 | Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código. |
 
 ## Acceso, coste y equipo
 

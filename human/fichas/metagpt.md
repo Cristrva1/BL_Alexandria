@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene mucha repercusión (~71k estrellas), pero poca actividad: la última release es la v0.8.1 de abril de 2024 y el último push, de enero de 2026. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).
+Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última versión publicada es la v0.8.2 (9 de marzo de 2025), aunque GitHub sigue marcando la v0.8.1 como la más reciente. Sus autores se han centrado en el producto comercial MGX/Atoms y en investigación (AFlow, SPO, AOT).
 
 ## ¿Qué hace?
 
@@ -34,7 +34,7 @@ Python 3.9 a 3.11 (no admite 3.12+), instalable con `pip install --upgrade metag
 | [E2B](e2b.md) | Ejecutar el código generado en un sandbox aislado en lugar del equipo local. (combinación por arquitectura) | Genera el proyecto con MetaGPT y pruébalo dentro de un sandbox de E2B. |
 | [Claude Code](claude-code.md) | Revisar y completar el código que genera MetaGPT, que suele necesitar correcciones. (combinación por arquitectura) | MetaGPT genera el esqueleto; después itera sobre él con un agente de programación. |
 
-**Notas:** Alternativas (elige una): crewai. Mantenimiento bajo: sin releases desde 2024.
+**Notas:** Alternativas (elige una): crewai. Mantenimiento bajo: sin versiones desde marzo de 2025.
 
 Estado en GitHub: activo · último push 2026-01-21 · última versión publicada v0.8.1 (2024-04-22) · licencia declarada MIT (consultado el 2026-11-15).
 

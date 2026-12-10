@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0. Es muy madura (~35k estrellas, v0.43.0).
+Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 

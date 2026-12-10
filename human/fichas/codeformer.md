@@ -26,7 +26,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/sczhou/CodeFo
 
 ## ¿Qué es?
 
-CodeFormer, modelo de restauración ciega de rostros (NeurIPS 2022) de S-Lab, Nanyang Technological University. Licencia NTU S-Lab License 1.0, solo uso no comercial (GitHub muestra NOASSERTION). Tiene ~18k estrellas (v0.1.0) y su último cambio es de noviembre de 2025.
+CodeFormer, modelo de restauración ciega de rostros (NeurIPS 2022) de S-Lab, Nanyang Technological University. Licencia NTU S-Lab License 1.0, solo uso no comercial (GitHub muestra NOASSERTION). Su única release es v0.1.0 (agosto de 2022) y su último commit es de noviembre de 2025.
 
 ## ¿Qué hace?
 

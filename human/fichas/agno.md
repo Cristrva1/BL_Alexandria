@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de agentes «autogestionada» (Apache 2.0) de Agno. Muy activa (v3.2.0).
+Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.
 
 ## ¿Qué hace?
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Activo (v0.31.2); Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
+Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
 
 ## ¿Qué hace?
 

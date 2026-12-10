@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026, ya tiene ~114k estrellas; hay lista de espera para un servicio cloud.
+Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026; hay lista de espera para un servicio cloud.
 
 ## ¿Qué hace?
 
@@ -47,8 +47,8 @@ Grupo **Paneles para coordinar equipos de agentes**: paperclip ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **paperclip** (esta ficha) ⭐ recomendado | 67 | Si buscas esto: servidor y panel para organizar equipos de agentes con objetivos, tareas, presupuestos e historial de trabajo. |
-| 2 | [multica](multica.md) | 56 | Si buscas esto: workspace para asignar y revisar trabajo de agentes de código mediante sus CLI y cuentas propias. |
+| 1 | **paperclip** (esta ficha) ⭐ recomendado | 67 | Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio. |
+| 2 | [multica](multica.md) | 56 | Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso. |
 
 ## Acceso, coste y equipo
 
@@ -60,11 +60,11 @@ Grupo **Paneles para coordinar equipos de agentes**: paperclip ocupa la posició
 | Claude Code | Integración documentada por el proyecto |
 | Codex | Integración documentada por el proyecto |
 | Antigravity | Integración no documentada |
-| Modelos locales | Modelo local no documentado. El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas |
+| Modelos locales | Modelo local no documentado. El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf) |
 | Coste | El coste depende del proveedor o la ruta. Usa modelos y agentes propios; servidor, proveedores y servicios conectados tienen costes independientes |
 | Equipo | Preparación según la ruta elegida. Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba |
 
-El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas
+El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)
 
 ## Cómo empezar
 
@@ -115,7 +115,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas
+**Limitaciones:** El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)
 
 ## Stack y modelos
 

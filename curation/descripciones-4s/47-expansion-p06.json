@@ -40,7 +40,7 @@
    }
   },
   "kilocode": {
-   "que_es": "Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. Muy activo. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.",
+   "que_es": "Agente de código de código abierto (MIT) de Kilo Code, Inc., con servicio en la nube y pasarela de modelos de pago por uso. La extensión nació a partir de Roo Code y Cline; según el README, la CLI actual es un fork de OpenCode.",
    "que_hace": "Planifica, escribe y revisa código en VS Code, JetBrains o la terminal, con cambio de modelo a mitad de tarea, modos especializados, marketplace para instalar agentes, skills, servidores MCP y plugins, y ejecución en la nube desde app.kilo.ai.",
    "como_lo_hace": "Escrito en TypeScript; se instala como extensión del marketplace de VS Code, plugin de JetBrains o CLI. Requiere cuenta de Kilo o claves de proveedor; el coste depende del modelo.",
    "combina_con": [
@@ -76,7 +76,7 @@
    }
   },
   "qwen-code": {
-   "que_es": "Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI. Muy activo.",
+   "que_es": "Agente de código de código abierto (Apache-2.0) del equipo Qwen de Alibaba, derivado de Gemini CLI.",
    "que_hace": "Trabaja en el repositorio desde la terminal, la app de escritorio o el editor: lee y edita archivos, ejecuta comandos, usa memoria automática, skills, subagentes y MCP, y ofrece funciones experimentales como equipos de agentes y un daemon (`qwen serve`) sobre ACP.",
    "como_lo_hace": "Se instala con npm (Node.js) y se configura con el proveedor de modelos; cambia de proveedor en ejecución. Se integra con VS Code, Zed y JetBrains y con clientes de chat.",
    "combina_con": [
@@ -118,7 +118,7 @@
    }
   },
   "uptime-kuma": {
-   "que_es": "Herramienta de monitorización de código abierto (MIT) creada por Louis Lam. Uno de los proyectos autoalojados más populares; activa.",
+   "que_es": "Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.",
    "que_hace": "Monitoriza HTTP(S), palabras clave, JSON, TCP, ping, DNS, Docker, bases de datos y más, con intervalos de hasta 20 segundos, notificaciones por Telegram, Discord, Slack, correo y más de 90 servicios, páginas de estado con dominio propio, certificados y 2FA.",
    "como_lo_hace": "Escrito en JavaScript/Node.js; se despliega con `docker run` o Docker Compose, o en local con Node.js. Expone métricas Prometheus.",
    "combina_con": [
@@ -154,8 +154,8 @@
    }
   },
   "dokploy": {
-   "que_es": "PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Muy activo; ofrece Dokploy Cloud de pago.",
-   "que_hace": "Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, más de 600 plantillas, monitorización de recursos, notificaciones y API/CLI.",
+   "que_es": "PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.",
+   "que_hace": "Despliega aplicaciones (Nixpacks, Heroku Buildpacks, Dockerfile) y bases de datos (PostgreSQL, MySQL, MongoDB, MariaDB, Redis) con copias de seguridad, Docker Compose nativo, multinodo con Swarm, plantillas (más de 700, según su README), monitorización de recursos, notificaciones y API/CLI.",
    "como_lo_hace": "Se instala en un servidor Linux con un script que configura Docker, Swarm y Traefik; se gestiona desde la interfaz web. Escrito en TypeScript.",
    "combina_con": [
     {
@@ -191,7 +191,7 @@
    }
   },
   "frp": {
-   "que_es": "Proxy inverso de código abierto (Apache-2.0) creado por fatedier. Muy popular y maduro; el README anuncia una arquitectura v2 en desarrollo.",
+   "que_es": "Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.",
    "que_hace": "Expone servicios locales a internet a través de un servidor con IP pública: TCP, UDP, HTTP y HTTPS con dominios, modo P2P, multiplexación, cifrado y compresión, autenticación, panel del servidor, métricas Prometheus y plugins.",
    "como_lo_hace": "Escrito en Go; se descargan los binarios frps (servidor) y frpc (cliente) y se configuran con TOML, YAML o JSON. Requiere un servidor con IP pública para frps.",
    "combina_con": [
@@ -595,7 +595,7 @@
    }
   },
   "zed": {
-   "que_es": "Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Muy activo; ofrece planes de pago para su IA alojada.",
+   "que_es": "Editor de código abierto de Zed Industries. El código es principalmente GPL-3.0-or-later con componentes Apache-2.0 donde se indica. Ofrece planes de pago para su IA alojada.",
    "que_hace": "Edita código con alto rendimiento, colaboración multijugador, Tree-sitter, LSP, depuración, terminal integrada y control de versiones, y ofrece un panel de agente con modelos configurables y agentes externos compatibles con ACP.",
    "como_lo_hace": "Escrito en Rust; se descarga para macOS, Linux y Windows o se instala con gestores de paquetes. Los agentes externos se integran mediante Agent Client Protocol.",
    "combina_con": [
@@ -781,7 +781,7 @@
    }
   },
   "appwrite": {
-   "que_es": "Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada. Muy popular y activa.",
+   "que_es": "Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.",
    "que_hace": "Proporciona autenticación, bases de datos (propias o PostgreSQL/MySQL gestionados), almacenamiento, funciones serverless, mensajería, tiempo real, hosting de frontends (Sites) y un servidor MCP para que los agentes de código operen proyectos vivos.",
    "como_lo_hace": "Se autoaloja con Docker (un `docker run` que instala la pila de contenedores) o se usa en Appwrite Cloud. Ofrece SDK cliente y servidor para web, móvil y backend.",
    "combina_con": [
@@ -853,7 +853,7 @@
    }
   },
   "netbird": {
-   "que_es": "Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Muy activa, con nube de pago.",
+   "que_es": "Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.",
    "que_hace": "Conecta máquinas mediante túneles WireGuard cifrados sin abrir puertos, con descubrimiento automático de pares, SSO y MFA, grupos y reglas de acceso, rutas de red, DNS, comprobaciones de postura y panel de administración.",
    "como_lo_hace": "Escrito en Go; el cliente se instala en Linux, Windows, macOS, Android e iOS. El servidor se autoaloja con Docker Compose siguiendo la guía de inicio rápido (incluye proveedor de identidad y proxy).",
    "combina_con": [

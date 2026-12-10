@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0. Es maduro y activo (~24k estrellas, 0.25.2).
+marimo, notebook reactivo de Python que se guarda como script `.py`, de marimo-team. Licencia Apache-2.0.
 
 ## ¿Qué hace?
 
@@ -58,8 +58,8 @@ Grupo **Notebooks**: marimo ocupa la posición 1 de 2 (recomendado). Orden por p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **marimo** (esta ficha) ⭐ recomendado | 76 | Si buscas esto: notebook reactivo de Python que se guarda como script, se versiona en Git y se publica como app. |
-| 2 | [JupyterLab](jupyterlab.md) | 65 | Si buscas esto: entorno web de Project Jupyter con notebooks, terminal, editor de texto y explorador de archivos, ampliable mediante extensiones. |
+| 1 | **marimo** (esta ficha) ⭐ recomendado | 76 | Si quieres notebooks guardados como archivos .py, fáciles de versionar en Git, reactivos y publicables como app. |
+| 2 | [JupyterLab](jupyterlab.md) | 65 | Si necesitas el formato .ipynb estándar, sus extensiones o compatibilidad con cursos y servidores que usan Jupyter. |
 
 ## Acceso, coste y equipo
 

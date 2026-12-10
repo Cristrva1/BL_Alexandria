@@ -21,6 +21,8 @@ def test_handbook_is_separate_from_repository_inventory_and_keeps_verified_ident
     topics = {p['topic'] for p in h['prompts']}
     assert {'disenar', 'lanzar', 'contenido', 'negocio', 'aprender', 'diagnosticar'} <= topics
     assert all('docs.google.com' not in p.get('inspired_by', {}).get('url', '') for p in h['prompts'])
+    references = [p for p in h['prompts'] if p.get('reference')]
+    assert references and all(p.get('inspired_by') and p['reference']['url'] != p['inspired_by']['url'] for p in references)
     assert len(h['paths']) == 9
     assert catalog['counts']['repos'] == len(catalog['repos'])
     by_id = {r['id']: r for r in h['resources']}
@@ -35,7 +37,7 @@ def test_handbook_is_separate_from_repository_inventory_and_keeps_verified_ident
     assert all(p['authorship'] == 'Plantilla original de Alexandría' for p in h['prompts'])
 
 
-@pytest.mark.parametrize('breakage', ['duplicate', 'source', 'repository', 'path'])
+@pytest.mark.parametrize('breakage', ['duplicate', 'source', 'repository', 'path', 'reference'])
 def test_handbook_rejects_broken_provenance_or_references(tmp_path, breakage):
     data = copy.deepcopy(load_handbook(ROOT))
     if breakage == 'duplicate':
@@ -44,6 +46,8 @@ def test_handbook_rejects_broken_provenance_or_references(tmp_path, breakage):
         data['resources'][0]['sources'][0]['url'] = 'javascript:alert(1)'
     elif breakage == 'repository':
         data['resources'][0]['repo_ids'] = ['nonexistent-repo']
+    elif breakage == 'reference':
+        data['prompts'][0]['reference'] = {'title': 'x', 'url': 'javascript:alert(1)', 'checked_at': '2026-12-05'}
     else:
         data['paths'][0]['steps'][0]['resource'] = 'not-a-guide'
     (tmp_path/'data').mkdir()
@@ -62,6 +66,7 @@ def test_handbook_markdown_is_generated_from_the_same_content(tmp_path):
         assert r['sources'][0]['url'] in markdown
     assert 'docker compose config --quiet' in markdown
     assert 'Diseñar un atajo de iPhone' in markdown
+    assert 'Referencia oficial: [W3C: WCAG 2.2' in markdown
 
 
 def test_handbook_search_routes_and_rendering_escape_untrusted_queries():

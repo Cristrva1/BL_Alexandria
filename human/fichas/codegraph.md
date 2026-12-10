@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Es muy popular (~78k estrellas, v1.6.2) y prepara una plataforma alojada.
+CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Su autor prepara además una plataforma alojada.
 
 ## ¿Qué hace?
 

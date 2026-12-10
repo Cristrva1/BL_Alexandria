@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). Tiene ~24k estrellas y no cambia desde marzo de 2026.
+AudioCraft, librería PyTorch de Meta para investigación en generación de audio (MusicGen y AudioGen). El código es MIT y los pesos son CC-BY-NC 4.0 (no comercial). No recibe commits en la rama principal desde marzo de 2025.
 
 ## ¿Qué hace?
 
@@ -48,9 +48,9 @@ Grupo **Generación de música**: AudioCraft ocupa la posición 3 de 3 (alternat
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si buscas esto: modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
-| 2 | [YuE2](yue.md) | 67 | Si buscas esto: modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
-| 3 | **AudioCraft** (esta ficha) | 52 | Si buscas esto: librería PyTorch de Meta para generar música y efectos de sonido desde texto, con MusicGen, AudioGen y el códec EnCodec. |
+| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
+| 2 | [YuE2](yue.md) | 67 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
+| 3 | **AudioCraft** (esta ficha) | 52 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
 
 ## Acceso, coste y equipo
 
@@ -130,7 +130,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | Repo | ⭐ | Qué hace |
 |---|---:|---|
 | [YuE2](yue.md) | 13.5k | Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
-| [ACE-Step-1.5](ace-step-1-5.md) | 14.8k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
+| [ACE-Step-1.5](ace-step-1-5.md) | 15.5k | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
 
 ## Enlaces
 

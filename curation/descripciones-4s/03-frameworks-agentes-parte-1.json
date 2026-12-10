@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "langgraph": {
-   "que_es": "Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Es maduro y muy activo (1.2.22), y lo usan en producción empresas como Klarna, Replit o Elastic, según el README.",
+   "que_es": "Framework de orquestación de bajo nivel (MIT) de LangChain Inc. para construir, gestionar y desplegar agentes con estado y de larga duración. Según el README, lo usan en producción empresas como Klarna, Replit o Elastic.",
    "que_hace": "Modela agentes y flujos como grafos con estado y ofrece ejecución duradera (los agentes sobreviven a fallos y retoman donde se quedaron), human-in-the-loop (inspeccionar y modificar el estado en cualquier punto) y memoria a corto y largo plazo. No impone prompts ni arquitectura. Para empezar más rápido, el propio README remite a Deep Agents, construido encima.",
    "como_lo_hace": "Biblioteca Python (`pip install -U langgraph`), con equivalente en JS/TS (LangGraph.js). Funciona sola o con componentes de LangChain. Para depuración, evaluación y despliegue se integra con LangSmith y LangSmith Deployment, servicios comerciales de la misma empresa.",
    "combina_con": [
@@ -46,7 +46,7 @@
    }
   },
   "langchain": {
-   "que_es": "Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros. Es uno de los proyectos más populares del ecosistema y está en desarrollo activo (langchain-core 1.8.1).",
+   "que_es": "Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros.",
    "que_hace": "Ofrece una interfaz estándar para modelos, embeddings, almacenes vectoriales, cargadores y herramientas, de modo que se puede cambiar de proveedor sin reescribir la aplicación (por ejemplo, `init_chat_model(\"openai:...\")`). Incluye agentes con patrones habituales. Para orquestación avanzada remite a LangGraph y, para empezar rápido, a Deep Agents.",
    "como_lo_hace": "Paquete Python (`uv add langchain`) con paquetes de integración por proveedor y equivalente en JS (LangChain.js). La observabilidad y el despliegue se resuelven con LangSmith (comercial) o con herramientas de terceros.",
    "combina_con": [
@@ -89,7 +89,7 @@
    }
   },
   "crewai": {
-   "que_es": "Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial. Muy activo (1.15.41).",
+   "que_es": "Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial.",
    "que_hace": "Ofrece dos modelos: Crews, agentes con roles que colaboran de forma autónoma, y Flows, automatizaciones dirigidas por eventos con control preciso, llamadas únicas al LLM y Crews integradas. Soporta herramientas, memoria, conocimiento, checkpoints, ejecución asíncrona y MCP/A2A. AMP añade despliegue gestionado, trazas, gobernanza y soporte.",
    "como_lo_hace": "Requiere Python >=3.10 y <3.14. Se instala como herramienta (`uv tool install crewai`) y `crewai create crew <proyecto>` genera un proyecto con agentes y tareas en JSONC (o `--classic`), que se ejecuta con `crewai run`.",
    "combina_con": [
@@ -145,7 +145,7 @@
    }
   },
   "llama-index": {
-   "que_es": "Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. Activo (v0.14.26), pero el README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.",
+   "que_es": "Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a LiteParse; el framework sigue disponible como kit abierto.",
    "que_hace": "Conecta LLM con documentos y datos: ingesta, indexación, recuperación, motores de consulta y agentes. Tiene más de 300 paquetes de integración para LLM, embeddings y almacenes vectoriales.",
    "como_lo_hace": "Python. Se instala como `llama-index` (núcleo más una selección de integraciones) o como `llama-index-core` más integraciones sueltas (por ejemplo `llama-index-llms-ollama` o `llama-index-embeddings-huggingface`).",
    "combina_con": [
@@ -188,7 +188,7 @@
    }
   },
   "agno": {
-   "que_es": "Plataforma de agentes «autogestionada» (Apache 2.0) de Agno. Muy activa (v3.2.0).",
+   "que_es": "Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.",
    "que_hace": "Permite crear agentes con los SDK de Agno, Claude Agent o Codex, combinarlos en equipos y flujos, y ejecutarlos como servicios duraderos en AgentOS: autenticación, roles, reanudación y repetición, aprobaciones humanas, programación y ejecución duradera. Company OS asigna responsabilidades, proyectos y rutinas a agentes. Los agentes se exponen por API REST, como servidor MCP (Claude, ChatGPT) o en Slack.",
    "como_lo_hace": "Python. Usa PostgreSQL para conversaciones, memoria y actividad, y ofrece plantillas para desplegar en tu nube (Docker, Railway…). El README propone arrancar dando una plantilla a un agente de código. La interfaz AgentOS UI (os.agno.com) inspecciona trazas y conocimiento.",
    "combina_con": [
@@ -335,7 +335,7 @@
    }
   },
   "openai-agents-python": {
-   "que_es": "SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Muy activo (v0.24.0), con versión JS/TS.",
+   "que_es": "SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Tiene versión JS/TS.",
    "que_hace": "Ofrece agentes con instrucciones, herramientas, guardrails y handoffs; agentes en sandbox que trabajan en un contenedor durante horizontes largos; agentes de voz y en tiempo real; agentes como herramientas; herramientas de función, MCP y alojadas; sesiones con historial automático, y trazas integradas para ver y depurar ejecuciones. Soporta las API Responses y Chat Completions y más de 100 LLM.",
    "como_lo_hace": "Python 3.10+ (`pip install openai-agents`), con extras opcionales para voz (`[voice]`) y sesiones en Redis. Los modelos de otros proveedores se conectan, por ejemplo, mediante LiteLLM.",
    "combina_con": [
@@ -391,7 +391,7 @@
    }
   },
   "smolagents": {
-   "que_es": "Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas. Activa (v1.26.0).",
+   "que_es": "Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.",
    "que_hace": "Su `CodeAgent` escribe sus acciones como código Python en lugar de JSON. También hay agentes de tool calling. Permite compartir y descargar herramientas y agentes del Hub, admite texto, visión, vídeo y audio, y usa herramientas de cualquier servidor MCP o de LangChain.",
    "como_lo_hace": "Se instala con `pip install \"smolagents[toolkit]\"`. Es agnóstico de modelo: `transformers` u Ollama en local, proveedores del Hub, LiteLLM para más de 100 LLM, OpenAI o Anthropic. Como ejecuta código, recomienda sandboxes (E2B, Blaxel, Modal o Docker): su `LocalPythonExecutor` no es una frontera de seguridad.",
    "combina_con": [
@@ -439,7 +439,7 @@
    }
   },
   "haystack": {
-   "que_es": "Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Maduro y activo (v3.5.0); deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).",
+   "que_es": "Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).",
    "que_hace": "Permite diseñar pipelines modulares y flujos de agentes con control explícito sobre recuperación, enrutamiento, memoria y generación: RAG escalable, aplicaciones multimodales, búsqueda semántica, preguntas y respuestas. Los agentes tienen hooks de ciclo de vida para guardrails y métricas de pasos y tokens. Hayhooks despliega pipelines como API REST o servidores MCP.",
    "como_lo_hace": "Se instala con `pip install haystack-ai` (también hay imágenes Docker) y las integraciones van en `haystack-core-integrations`. Recoge telemetría anónima de uso de componentes por defecto; se puede desactivar.",
    "combina_con": [
@@ -489,7 +489,7 @@
    }
   },
   "adk-python": {
-   "que_es": "Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Muy activo (v2.14.1), con versiones en Java, Kotlin, Go y TypeScript.",
+   "que_es": "Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Tiene versiones en Java, Kotlin, Go y TypeScript.",
    "que_hace": "Tiene un runtime de flujos basado en grafos (enrutamiento, fan-out/fan-in, bucles, reintentos, estado, nodos dinámicos, human-in-the-loop), una Task API para delegar entre agentes, sistemas multiagente jerárquicos, herramientas prediseñadas, funciones, OpenAPI y MCP, agentes sin código (Agent Config) y confirmación de herramientas. Está optimizado para Gemini, pero es agnóstico de modelo y de despliegue.",
    "como_lo_hace": "Python 3.11+ (`pip install google-adk`). Incluye ADK Web para desarrollar y se despliega en contenedores, Cloud Run o Agent Runtime en Gemini Enterprise Agent Platform (antes Vertex AI Agent Engine). Otros modelos se conectan, por ejemplo, mediante LiteLLM.",
    "combina_con": [
@@ -544,7 +544,7 @@
    }
   },
   "pydantic-ai": {
-   "que_es": "SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Muy activo (v2.68.0). Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).",
+   "que_es": "SDK de IA para Python (MIT) del equipo de Pydantic: un bucle de agente tipado y extensible. Se apoya en productos comerciales de la misma empresa (Logfire, AI Gateway).",
    "que_hace": "Cubre agentes, voz en tiempo real, generación de imágenes y embeddings con cualquier modelo (OpenAI, Anthropic, Google, Bedrock, Groq, Mistral, xAI, Ollama y docenas más), cambiando solo una cadena. Pydantic AI Harness añade capacidades para trabajo largo (memoria, archivos, shell con lista blanca), Pydantic Evals evalúa salidas y trayectorias, y la ejecución duradera se hace con Temporal y otros.",
    "como_lo_hace": "Se instala con `uv add pydantic-ai` (extras como `[temporal]` o `[openai-realtime]`), con validación de tipos de extremo a extremo. Para observabilidad recomienda Pydantic Logfire, que es comercial, y soporta MCP.",
    "combina_con": [
@@ -671,7 +671,7 @@
    }
   },
   "mastra": {
-   "que_es": "Framework en TypeScript para aplicaciones y agentes de IA, de Mastra. Doble licencia: Apache 2.0 para el núcleo y Mastra Enterprise License (código visible pero no libre) en los directorios `ee/`; GitHub lo marca NOASSERTION. Muy activo (@mastra/core 1.83.0).",
+   "que_es": "Framework en TypeScript para aplicaciones y agentes de IA, de Mastra. Doble licencia: Apache 2.0 para el núcleo y Mastra Enterprise License (código visible pero no libre) en los directorios `ee/`; GitHub lo marca NOASSERTION.",
    "que_hace": "Ofrece enrutamiento de modelos a más de 40 proveedores, agentes autónomos con herramientas, un motor de flujos basado en grafos, human-in-the-loop con suspensión y reanudación, gestión de contexto (historial, memoria de trabajo y semántica, RAG), autoría de servidores MCP, evals y observabilidad integradas.",
    "como_lo_hace": "Node/TypeScript. Se crea con `npm create mastra@latest` y se integra en apps React, Next.js o Node o como endpoints independientes. Mastra Studio (`localhost:4111`) sirve para construir y probar agentes y flujos. Para interfaces se integra con AI SDK UI de Vercel y CopilotKit.",
    "combina_con": [

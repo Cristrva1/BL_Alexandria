@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Activa (v1.6.8) y con servicio gestionado Cognee Cloud.
+Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Tiene servicio gestionado Cognee Cloud.
 
 ## ¿Qué hace?
 

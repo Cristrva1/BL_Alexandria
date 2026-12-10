@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "humanizer": {
-   "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. Muy popular y activa (v4.0.0); el README lleva un patrocinio.",
+   "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.",
    "que_hace": "Reescribe borradores eliminando las marcas de escritura de IA descritas en la guía «Signs of AI writing» de Wikipedia: entusiasmo vacío, emojis, fórmulas y estructuras repetidas. Se invoca con `/humanizer`. Edita para lectores humanos, no para burlar detectores de IA; según su README, en una prueba ciega los jueces prefirieron su versión 16 de 16 veces [DATO NO VERIFICADO: prueba del propio proyecto].",
    "como_lo_hace": "Es un conjunto de instrucciones para agentes (formato skill). Se instala como plugin de Claude Code (`/plugin marketplace add blader/humanizer`, requiere Claude Code 2.1.142+) o con `npx skills add blader/humanizer --global --agent claude-code` o `--agent codex`.",
    "combina_con": [
@@ -77,7 +77,7 @@
    }
   },
   "marketingskills": {
-   "que_es": "Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados. Muy activa (v2.14.12).",
+   "que_es": "Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.",
    "que_hace": "Incluye decenas de skills para optimización de conversión, copywriting, SEO y SEO para IA, analítica, atribución, test A/B, anuncios en Google, Meta y LinkedIn, creatividades, ASO, prevención de bajas y más; cada una indica cuándo usarla. Incluye un flujo guiado para conectar herramientas de marketing con credenciales acotadas y una primera lectura de solo lectura.",
    "como_lo_hace": "Skills en formato estándar instalables con `npx skills` (todas o una a una) para Claude Code y otros agentes compatibles; el registro de herramientas documenta integraciones de terceros.",
    "combina_con": [
@@ -129,7 +129,7 @@
    }
   },
   "agency-agents": {
-   "que_es": "Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit; uno de los repos más populares del catálogo. Sin releases; tiene app de escritorio aparte para instalarla.",
+   "que_es": "Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.",
    "que_hace": "Ofrece agentes con experiencia, voz y procesos propios organizados por divisiones (ingeniería, diseño, marketing, seguridad y otras), desde especialistas en frontend hasta gestores de comunidad en Reddit o «verificadores de realidad». Cada agente define entregables y métricas.",
    "como_lo_hace": "Archivos Markdown de agentes que se copian a `~/.claude/agents/` o se instalan con `./scripts/install.sh --tool <herramienta> [--division ...]`; `convert.sh` adapta el formato a GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Codex, Hermes y otros. La app Agency Agents (macOS, Linux, Windows; también por Homebrew) instala el catálogo sin terminal.",
    "combina_con": [
@@ -276,7 +276,7 @@
    }
   },
   "claude-seo": {
-   "que_es": "Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Activo (v2.6.2), con 29 subskills y 20 agentes especialistas.",
+   "que_es": "Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.",
    "que_hace": "Ejecuta una auditoría SEO completa en 10–15 minutos y entrega un plan priorizado: SEO técnico (rastreo, indexación, sitemaps, redirecciones, Core Web Vitals), calidad de contenido (E-E-A-T, páginas pobres), datos estructurados Schema.org, visibilidad en buscadores con IA (GEO), SEO local y de comercio electrónico. Hasta 17 agentes trabajan en paralelo y cada recomendación explica por qué importa.",
    "como_lo_hace": "Plugin de Claude Code (marketplace e instalación del plugin) con unos 30 comandos `/seo` en seis grupos, más extensiones opcionales como datos en vivo, generación de imágenes y análisis con PostHog.",
    "combina_con": [
@@ -310,7 +310,7 @@
    }
   },
   "i-have-adhd": {
-   "que_es": "Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»). Popular y activo (v0.4.1).",
+   "que_es": "Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).",
    "que_hace": "Evita que el asistente entierre la respuesta: primero la acción, pasos numerados, referencias a archivo y línea, y sin relleno como «¡Espero que ayude!». Cambia el formato de las respuestas, no las capacidades del agente.",
    "como_lo_hace": "Instrucciones en formato skill/plugin; se instala pidiéndole al agente que siga el `AGENTS.md` del repositorio o con la guía `INSTALL.md` (incluye plugin de Claude Code).",
    "combina_con": [
@@ -411,7 +411,7 @@
    }
   },
   "scientific-agent-skills": {
-   "que_es": "Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. Muy activa (v2.72.0); K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.",
+   "que_es": "Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills. K-Dense ofrece además un «co-científico» de escritorio de código abierto basado en ellas.",
    "que_hace": "Cubre biología, química, medicina, física, ingeniería, ciencias de la Tierra, datos y finanzas: búsqueda en más de 100 bases de datos científicas y financieras, integraciones con Benchling, DNAnexus, LatchBio, OMERO, Protocols.io, Open Notebook, Ginkgo Cloud Lab, LabArchives y Opentrons, análisis y generación de documentos e imágenes.",
    "como_lo_hace": "Skills en Markdown con scripts de apoyo; incluye las skills de documentos docx, pdf, pptx y xlsx copiadas de anthropics/skills bajo su licencia, y la generación de imágenes usa la API de OpenRouter. Se instala en el agente compatible según el README.",
    "combina_con": [
@@ -518,7 +518,7 @@
    }
   },
   "genjutsu": {
-   "que_es": "Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar. Activo (v4.2.1).",
+   "que_es": "Skills para Claude Code de AThevon para animación y diseño de interfaces; el README declara MIT, aunque GitHub no reconoce la licencia como estándar.",
    "que_hace": "Tres skills: `cast` anima una interfaz, `paint` diseña el aspecto de un producto y `bunshin` construye un sitio completo con un equipo de agentes. Cubre web (React, Vue, Svelte, Astro, CSS, Three.js, Canvas) y otros entornos, y mantiene un catálogo de los «tics» por defecto de los modelos (como tres tarjetas iguales) con un comando que los localiza en un proyecto.",
    "como_lo_hace": "Se instala con `npx skills add https://genjutsu.athevon.dev -g` o como plugin de Claude Code (`/plugin marketplace add AThevon/genjutsu`), que añade `/genjutsu:cast`, `/genjutsu:paint` y `/genjutsu:bunshin`. Publica ejemplos con registros de ejecución, incluidos casos que salieron flojos.",
    "combina_con": [

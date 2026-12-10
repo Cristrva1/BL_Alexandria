@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### ClickHouse (`clickhouse`)
 
 - **Repo:** https://github.com/ClickHouse/ClickHouse · Apache-2.0 · nivel 2 · 79/100
-- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Muy activo, con versiones mensuales; en enero de 2026 la empresa adquirió Langfuse, que usa…
+- **Qué es:** Sistema de gestión de bases de datos columnar de código abierto (Apache-2.0) mantenido por ClickHouse Inc., que también vende ClickHouse Cloud. Publica versiones mensuales.
 - **Cuándo elegirlo:** Casos: guardar y consultar logs, métricas o eventos de producto con latencias de segundos; servir de motor para dashboards analíticos sobre grandes volúmenes.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `curl https://clickhouse.com/ | sh` — fuente: https://github.com/ClickHouse/ClickHouse/blob/master/README.md
@@ -51,7 +51,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pandas (`pandas`)
 
 - **Repo:** https://github.com/pandas-dev/pandas · BSD-3-Clause · nivel 2 · 77/100 · recomendado en «Procesamiento de datos tabulares»
-- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Es la referencia de facto para el análisis de datos tabulares en Python y la base sobre la que se apoyan muchas otras herramientas.
+- **Qué es:** Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.
 - **Cuándo elegirlo:** Casos: limpiar y cruzar varios CSV o Excel antes de un informe; preparar un conjunto de datos para entrenar un modelo de scikit-learn.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pandas` — fuente: https://github.com/pandas-dev/pandas/blob/main/README.md
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apache Spark (`spark`)
 
 - **Repo:** https://github.com/apache/spark · Apache-2.0 · nivel 3 · 74/100
-- **Qué es:** Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), estándar en big data desde hace más de una década y base de plataformas como Databricks. Muy activo.
+- **Qué es:** Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.
 - **Cuándo elegirlo:** Casos: procesar terabytes de logs o eventos en un clúster con SQL o PySpark; alimentar un lakehouse con Delta Lake o Iceberg mediante trabajos batch y streaming. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: motor distribuido; en local basta pip, en clúster es avanzado; Scala, pom.xml, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/apache/spark/blob/master/README.md
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### DuckDB (`duckdb`)
 
 - **Repo:** https://github.com/duckdb/duckdb · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT. Es muy madura (~43k estrellas, v2.0.0).
+- **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar ventas de muestra; Consultar Parquet sin desplegar un servidor.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; CLI o biblioteca para tu sistema; CSV pequeño; hardware prerequisites; API de IA: no; CLI o biblioteca para tu sistema; CSV pequeño.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://duckdb.org/docs/installation/
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Polars (`polars`)
 
 - **Repo:** https://github.com/pola-rs/polars · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
-- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT. Es muy madura (~40k estrellas, py-2.1.0).
+- **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transformar tablas; Preparar datos antes de un dashboard.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; CSV pequeño; memoria para los datos; hardware prerequisites; API de IA: no; Python; CSV pequeño; memoria para los datos.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install polars` — fuente: https://github.com/pola-rs/polars/blob/main/README.md
@@ -98,7 +98,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Apache Arrow (`arrow`)
 
 - **Repo:** https://github.com/apache/arrow · Apache-2.0 · nivel 2 · 66/100
-- **Qué es:** Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB, Spark y muchos otros. Muy activo.
+- **Qué es:** Proyecto de la Apache Software Foundation (Apache-2.0) que define un formato columnar estándar en memoria y lo implementa en muchos lenguajes. Es infraestructura compartida por pandas, Polars, DuckDB y Spark.
 - **Cuándo elegirlo:** Casos: mover datos entre pandas, Polars, DuckDB y Spark sin serializar; leer y escribir Parquet o datasets particionados desde Python.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; C++, compose.yaml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/apache/arrow/blob/main/README.md
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### hudi (`hudi`)
 
 - **Repo:** https://github.com/apache/hudi · Apache-2.0 · nivel 3 · 50/100 · alternativa en «Formatos de tabla para data lakes»
-- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0. Es madura (~6.4k estrellas, release-1.2.1).
+- **Qué es:** Apache Hudi, plataforma de data lakehouse abierta sobre un formato de tabla de alto rendimiento, de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar un lakehouse; Preparar ingestión incremental.
 - **Requisitos:** nivel 3: preparación pesada; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños; hardware prerequisites; API de IA: no; Java y Spark o Flink compatibles; almacenamiento de prueba; datos pequeños.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/apache/hudi.git && cd hudi` — fuente: https://github.com/apache/hudi/blob/master/README.md

@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `mempalace` | memoria | Memoria de IA local-first con almacenamiento verbatim y backend conectable… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
 | `engram` | memoria | Memoria persistente para agentes de código en un solo binario Go con SQLite… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `graphiti` | memoria | Librería de Zep para construir grafos de conocimiento temporales en tiempo real… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `supermemory` | memoria | Motor de memoria y contexto muy rápido, con API para apps de IA y app propia… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
+| `supermemory` | memoria | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `letta` | memoria | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | alternativa |
 | `agentmemory` | memoria | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | alternativa |
 | `dsh-noema` | memoria | Plugin de memoria persistente para DeepSeek Harness con herramientas de… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
@@ -35,13 +35,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `kotaemon` | rag | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pageindex` | rag | Índice de documentos para RAG sin vectores, basado en razonamiento sobre una… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `meilisearch` | rag | Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e… | 1 Básico | 58 | MIT (source-available) | sin grupo |
-| `txtai` | rag | Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `txtai` | rag | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `graphrag` | rag | Sistema de RAG de Microsoft que recupera información sobre un grafo de… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
 | `chonkie` | rag | Divide textos largos en fragmentos para indexarlos o recuperarlos, con… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `agentic-rag-for-dummies` | rag | Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `milvus` | vectores | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | recomendado |
 | `qdrant` | vectores | Base de datos vectorial de alto rendimiento escrita en Rust, con filtros y… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `chroma` | vectores | Base de datos de búsqueda para IA, la más sencilla para empezar con embeddings… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `chroma` | vectores | Base de datos de búsqueda para IA, pensada para empezar con embeddings en local. | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `lancedb` | vectores | Base de datos vectorial embebida sobre el formato columnar Lance: búsqueda… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `weaviate` | vectores | Base de datos vectorial nativa de la nube que guarda objetos y vectores, con… | 2 Intermedio | 59 | BSD-3-Clause (open-core) | alternativa |
 | `turbovec` | vectores | Librería de búsqueda vectorial rápida basada en la cuantización TurboQuant… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mem0 (`mem0`)
 
 - **Repo:** https://github.com/mem0ai/mem0 · Apache-2.0 · nivel 2 · 77/100 · recomendado en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. Muy activa; en abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con…
+- **Qué es:** Capa de memoria para asistentes y agentes de IA de Mem0 («mem-zero»), de código abierto (Apache 2.0) con plataforma gestionada de pago. En abril de 2026 publicó un nuevo algoritmo de memoria y su evaluación es reproducible con un marco…
 - **Cuándo elegirlo:** Casos: Recordar preferencias de atención; Mantener contexto de una app entre conversaciones.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; LLM; embeddings; almacén; identificador ficticio de usuario; hardware prerequisites; API de IA: depends; Python; LLM; embeddings; almacén; identificador ficticio de usuario.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mem0ai` — fuente: https://github.com/mem0ai/mem0/blob/main/README.md
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### claude-mem (`claude-mem`)
 
 - **Repo:** https://github.com/thedotmack/claude-mem · Apache-2.0 · nivel 1 · 74/100 · recomendado en «Memoria persistente para agentes de código»
-- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Muy activo (v15.19.0), con servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
+- **Qué es:** Sistema de memoria persistente de código abierto (Apache 2.0) para agentes de código, de thedotmack. Tiene servicio en la nube opcional (CMEM Pro / cmem.ai) para copias y memoria alojada.
 - **Cuándo elegirlo:** Casos: Conservar decisiones entre sesiones; Recuperar el motivo de un cambio de código.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador; hardware prerequisites; API de IA: opcional; Node 20.19+ o 22.12+; Bun y uv; agente admitido; proveedor del observador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx claude-mem install` — fuente: https://github.com/thedotmack/claude-mem/blob/main/README.md
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### OpenViking (`openviking`)
 
 - **Repo:** https://github.com/volcengine/OpenViking · AGPL-3.0 · nivel 3 · 69/100
-- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Activa (v0.5.5), con un servicio alojado por Volcengine y un Studio web.
+- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
 - **Cuándo elegirlo:** Casos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común.
 - **Requisitos:** nivel 3: preparación pesada; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins; hardware prerequisites; API de IA: depends; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv tool install openviking --upgrade && openviking-server init` — fuente: https://github.com/volcengine/OpenViking/blob/main/README.md
@@ -91,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### cognee (`cognee`)
 
 - **Repo:** https://github.com/topoteretes/cognee · Apache-2.0 · nivel 2 · 68/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Activa (v1.6.8) y con servicio gestionado Cognee Cloud.
+- **Qué es:** Plataforma de memoria de IA de código abierto (Apache 2.0) de topoteretes que da a los agentes memoria persistente a largo plazo, con artículo de investigación propio. Tiene servicio gestionado Cognee Cloud.
 - **Cuándo elegirlo:** Casos: Construir memoria de documentos; Recuperar contexto desde Claude Code o Codex.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; modelos locales iniciales; plugins opcionales; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; modelos locales iniciales; plugins opcionales.
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install "cognee[gliner]"` — fuente: https://github.com/topoteretes/cognee/blob/main/README.md
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mempalace (`mempalace`)
 
 - **Repo:** https://github.com/MemPalace/mempalace · MIT · nivel 2 · 67/100
-- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Muy activo (v3.12.0); avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
+- **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
 - **Cuándo elegirlo:** Casos: Recuperar decisiones antiguas; Consultar archivos de contexto sin resúmenes destructivos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python o Docker; modelo de embeddings descargado; directorio de prueba; hardware prerequisites; API de IA: opcional; Python o Docker; modelo de embeddings descargado; directorio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/MemPalace/mempalace/blob/develop/README.md
@@ -119,7 +119,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Engram (`engram`)
 
 - **Repo:** https://github.com/Gentleman-Programming/engram · MIT · nivel 1 · 63/100 · alternativa en «Memoria persistente para agentes de código»
-- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Muy activa (v3.7.2) y parte del ecosistema Gentle-AI.
+- **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.
 - **Cuándo elegirlo:** Casos: Recordar decisiones técnicas; Hacer una entrega de contexto entre sesiones.
 - **Requisitos:** nivel 1: preparación sencilla; Binario oficial o Go; cliente MCP; directorio de memoria de prueba; hardware prerequisites; API de IA: no; Binario oficial o Go; cliente MCP; directorio de memoria de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gentleman-programming/tap/engram` — fuente: https://github.com/Gentleman-Programming/engram/blob/main/README.md
@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Graphiti (`graphiti`)
 
 - **Repo:** https://github.com/getzep/graphiti · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Activo (v0.31.2); Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
+- **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
 - **Cuándo elegirlo:** Casos: Representar cambios de una relación comercial; Conservar hechos de conversaciones con fechas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Neo4j o FalkorDB; LLM y embeddings configurados; hardware prerequisites; API de IA: depends; Python; Neo4j o FalkorDB; LLM y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install graphiti-core` — fuente: https://github.com/getzep/graphiti/blob/main/README.md
@@ -190,7 +190,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### RAGFlow (`ragflow`)
 
 - **Repo:** https://github.com/infiniflow/ragflow · Apache-2.0 · nivel 3 · 82/100 · recomendado en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. Muy activo: la versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go…
+- **Qué es:** Motor RAG (generación aumentada por recuperación) de código abierto (Apache 2.0) de InfiniFlow, que fusiona RAG con capacidades de agente. La versión 1.0.0 salió el 6 de noviembre de 2026 y el código principal está ahora en Go; tiene…
 - **Cuándo elegirlo:** Casos: Consultar manuales de una organización; Combinar documentos en una base de conocimiento.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos; hardware prerequisites; API de IA: depends; Docker; configuración inicial orientativa 4 CPU,16 GB RAM,50 GB disco; modelos.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker compose -f docker-compose.yml up -d` — fuente: https://github.com/infiniflow/ragflow/blob/main/README.md
@@ -214,7 +214,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LightRAG (`lightrag`)
 
 - **Repo:** https://github.com/HKUDS/LightRAG · MIT · nivel 2 · 66/100 · alternativa en «RAG con grafos e índices de conocimiento»
-- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). MIT y muy activo; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal…
+- **Qué es:** Sistema RAG «simple y rápido» basado en grafos de conocimiento, del laboratorio HKUDS (Universidad de Hong Kong). Licencia MIT; la última etiqueta es una release candidate (v1.5.8rc1) y en 2026 absorbió el proyecto multimodal RAG-Anything.
 - **Cuándo elegirlo:** Casos: Consultar relaciones entre conceptos; Combinar búsqueda de grafos y vectores.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv; LLM; embeddings; almacenamiento; configuración .env; hardware prerequisites; API de IA: depends; Python y uv; LLM; embeddings; almacenamiento; configuración .env.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/LightRAG/blob/main/README.md
@@ -258,7 +258,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Meilisearch (`meilisearch`)
 
 - **Repo:** https://github.com/meilisearch/meilisearch · MIT · nivel 1 · 58/100
-- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Proyecto muy popular y maduro con nube gestionada.
+- **Qué es:** Motor de búsqueda de código abierto de Meili SAS. La Community Edition es MIT; la Enterprise Edition añade sharding y otras funciones bajo licencia comercial o Business Source License 1.1. Ofrece nube gestionada.
 - **Cuándo elegirlo:** Casos: añadir búsqueda instantánea con facetas a una web o aplicación; combinar búsqueda por palabras y semántica como capa de recuperación para RAG.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -it --rm -p 7700:7700 -v $(pwd)/meili_data:/meili_data getmeili/meilisearch:latest` — fuente: https://github.com/meilisearch/meilisearch/blob/main/README.md
@@ -302,7 +302,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### agentic-rag-for-dummies (`agentic-rag-for-dummies`)
 
 - **Repo:** https://github.com/GiovanniPasq/agentic-rag-for-dummies · MIT · nivel 2 · 47/100
-- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Activo (v2.3.1), con cuaderno interactivo y proyecto ejecutable.
+- **Qué es:** Proyecto educativo de código abierto (MIT) de Giovanni Pasqualino que enseña a construir un sistema de RAG agéntico modular con LangGraph. Incluye cuaderno interactivo y proyecto ejecutable.
 - **Cuándo elegirlo:** Casos: Aprender RAG por pasos; Comparar un pipeline local con otro proveedor.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook; hardware prerequisites; API de IA: depends; Python; checkout; Ollama local; PDFs propios; Jupyter para notebook.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -r requirements.txt` — fuente: https://github.com/GiovanniPasq/agentic-rag-for-dummies/blob/main/README.md
@@ -313,7 +313,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Milvus (`milvus`)
 
 - **Repo:** https://github.com/milvus-io/milvus · Apache-2.0 · nivel 3 · 78/100 · recomendado en «Bases y librerías vectoriales»
-- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Madura y muy activa (v3.0.6), con versión gestionada en Zilliz Cloud.
+- **Qué es:** Base de datos vectorial de alto rendimiento y escalable, escrita en Go y C++, proyecto de la LF AI & Data Foundation bajo Apache 2.0. Tiene versión gestionada en Zilliz Cloud.
 - **Cuándo elegirlo:** Casos: Buscar productos por similitud; Indexar embeddings a gran escala.
 - **Requisitos:** nivel 3: preparación pesada; Python para cliente; servidor o modo local según guía; vectores de prueba; hardware prerequisites; API de IA: no; Python para cliente; servidor o modo local según guía; vectores de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/milvus-io/milvus.git` — fuente: https://github.com/milvus-io/milvus/blob/master/README.md
@@ -325,7 +325,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Qdrant (`qdrant`)
 
 - **Repo:** https://github.com/qdrant/qdrant · Apache-2.0 · nivel 1 · 66/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. Es madura (~36k estrellas, v1.20.x). También existe como servicio gestionado (Qdrant Cloud, con nivel gratuito).
+- **Qué es:** Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. También existe como servicio gestionado (Qdrant Cloud), con planes y condiciones propios que conviene revisar en…
 - **Cuándo elegirlo:** Casos: Guardar embeddings de documentos; Combinar similitud y filtros de metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; vectores y metadatos de prueba; hardware prerequisites; API de IA: no; Docker; vectores y metadatos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -p 6333:6333 qdrant/qdrant` — fuente: https://github.com/qdrant/qdrant/blob/master/README.md
@@ -337,7 +337,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Chroma (`chroma`)
 
 - **Repo:** https://github.com/chroma-core/chroma · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Muy activa, publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
+- **Qué es:** Infraestructura de datos de código abierto para IA (base de datos vectorial) de Chroma, con núcleo en Rust bajo Apache 2.0. Publica versiones de PyPI y npm cada lunes; ofrece Chroma Cloud como servicio gestionado.
 - **Cuándo elegirlo:** Casos: Prototipar búsqueda semántica local; Filtrar fragmentos por metadatos.
 - **Requisitos:** nivel 1: preparación sencilla; Python; entorno virtual; dos documentos de prueba; hardware prerequisites; API de IA: no; Python; entorno virtual; dos documentos de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install chromadb # python client` — fuente: https://github.com/chroma-core/chroma/blob/main/README.md
@@ -384,7 +384,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Faiss (`faiss`)
 
 - **Repo:** https://github.com/facebookresearch/faiss · MIT · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. MIT, madura y activa (v1.16.0); es una biblioteca, no un servidor de base de datos.
+- **Qué es:** Biblioteca de Meta (Facebook Research) para búsqueda de similitud y agrupamiento de vectores densos, escrita en C++ con interfaz Python. Licencia MIT; es una biblioteca, no un servidor de base de datos.
 - **Cuándo elegirlo:** Casos: Comparar embeddings de imágenes; Experimentar con índices y compresión.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Paquete CPU o GPU compatible con tu sistema; vectores en memoria; hardware prerequisites; API de IA: no; Paquete CPU o GPU compatible con tu sistema; vectores en memoria.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
@@ -406,7 +406,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### pgvector (`pgvector`)
 
 - **Repo:** https://github.com/pgvector/pgvector · PostgreSQL · nivel 2 · 57/100 · alternativa en «Bases y librerías vectoriales»
-- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); madura y activa (v0.8.7), sin releases en GitHub.
+- **Qué es:** Extensión de código abierto de PostgreSQL para búsqueda de similitud vectorial, de Andrew Kane. Se distribuye con una licencia de estilo PostgreSQL (GitHub la marca como no estándar); no publica releases en GitHub.
 - **Cuándo elegirlo:** Casos: Buscar similitud junto a datos SQL; Filtrar resultados vectoriales por columnas del negocio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema; hardware prerequisites; API de IA: no; PostgreSQL; permisos de extensión; paquete o compilación adecuados al sistema.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install pgvector` — fuente: https://github.com/pgvector/pgvector/blob/master/README.md

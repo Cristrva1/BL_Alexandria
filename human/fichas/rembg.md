@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-rembg, herramienta para quitar el fondo de imágenes en local, de @danielgatis. Licencia MIT. Es madura (~26k estrellas, v2.0.87) y la patrocina PhotoRoom.
+rembg, herramienta para quitar el fondo de imágenes en local, de @danielgatis. Licencia MIT. Según su README, la patrocina PhotoRoom.
 
 ## ¿Qué hace?
 

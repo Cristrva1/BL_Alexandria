@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada. Activa (v1.4.0).
+Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.
 
 ## ¿Qué hace?
 

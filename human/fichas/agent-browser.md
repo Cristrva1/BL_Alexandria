@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026, tiene ~52k estrellas (v0.43.0).
+agent-browser, CLI nativa en Rust para que agentes controlen un navegador comando a comando, de Vercel Labs. Licencia Apache-2.0. Creado en enero de 2026.
 
 ## ¿Qué hace?
 
@@ -46,8 +46,8 @@ Grupo **CLIs de navegador para agentes**: agent-browser ocupa la posición 1 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **agent-browser** (esta ficha) ⭐ recomendado | 63 | Si buscas esto: cLI de navegador de Vercel que entrega árboles de accesibilidad y referencias de elementos para agentes. |
-| 2 | [playwright-cli](playwright-cli.md) | 57 | Si buscas esto: interfaz CLI de Playwright expuesta como SKILLs para agentes de código, que les deja automatizar el navegador con comandos en lugar de cargar esquemas masivos en el contexto. |
+| 1 | **agent-browser** (esta ficha) ⭐ recomendado | 63 | Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos. |
+| 2 | [playwright-cli](playwright-cli.md) | 57 | Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente. |
 
 ## Acceso, coste y equipo
 

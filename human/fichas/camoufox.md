@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. Muy activo; el propio README avisa de que está en desarrollo.
+Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. El propio README avisa de que está en desarrollo.
 
 ## ¿Qué hace?
 

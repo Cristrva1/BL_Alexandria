@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Letta Code es el harness de agentes con estado de Letta (los creadores de MemGPT y de «sleep-time compute»), con licencia Apache 2.0, escrito en TypeScript. Es el código activo del proyecto Letta: el repositorio `letta-ai/letta` ahora solo remite aquí y guarda el antiguo servidor de la API V1 en su rama `archive`. Muy activo, con releases casi diarias (v0.34.63 el 15/11/2026).
+Letta Code es el harness de agentes con estado de Letta (los creadores de MemGPT y de «sleep-time compute»), con licencia Apache 2.0, escrito en TypeScript. Es el código activo del proyecto Letta: el repositorio `letta-ai/letta` ahora solo remite aquí y guarda el antiguo servidor de la API V1 en su rama `archive`. Publica releases casi a diario (v0.34.63 el 15/11/2026).
 
 ## ¿Qué hace?
 

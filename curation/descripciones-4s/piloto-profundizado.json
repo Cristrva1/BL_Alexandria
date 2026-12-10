@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "evolution-api": {
-   "que_es": "Evolution API, API REST para WhatsApp y mensajería multicanal, mantenida por Evolution Foundation. Licencia Apache-2.0 con condiciones adicionales: conservar el logo y el copyright en los componentes frontend y avisar del uso, incluso en sistemas cerrados. No es una licencia OSI estándar, por eso GitHub muestra NOASSERTION. Es madura (~10k estrellas, v2.3.7) y nació de CodeChat.",
+   "que_es": "Evolution API, API REST para WhatsApp y mensajería multicanal, mantenida por Evolution Foundation. Licencia Apache-2.0 con condiciones adicionales: conservar el logo y el copyright en los componentes frontend y avisar del uso, incluso en sistemas cerrados. No es una licencia OSI estándar, por eso GitHub muestra NOASSERTION. Nació de CodeChat.",
    "que_hace": "Crea varias instancias de WhatsApp, envía y recibe mensajes y medios desde tus aplicaciones y reenvía eventos a chatbots, CRM o colas. Admite dos conexiones: Baileys, basada en WhatsApp Web, gratuita pero con limitaciones frente a la oficial, y la WhatsApp Cloud API de Meta, que exige cumplir sus políticas y puede cobrar por mensaje.",
    "como_lo_hace": "Servidor Node.js 20+ en TypeScript con Express y Prisma sobre PostgreSQL o MySQL, con Redis recomendado como caché. Autentica con un `apikey` en la cabecera y tokens por instancia, publica eventos por webhooks, WebSocket, RabbitMQ, Kafka, SQS, NATS o Pusher y guarda medios en disco o en S3/MinIO. Integra de forma nativa Typebot, Chatwoot, Dify, OpenAI (transcripción de audio), Flowise y n8n.",
    "combina_con": [
@@ -51,7 +51,7 @@
    }
   },
   "chatwoot": {
-   "que_es": "Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura (~40k estrellas, v4.19.1).",
+   "que_es": "Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.",
    "que_hace": "Reúne en una bandeja omnicanal las conversaciones de chat web, email, Facebook, Instagram, Twitter, WhatsApp, Telegram, Line y SMS. Incluye asignación automática, respuestas predefinidas, notas privadas, contactos, campañas, centro de ayuda y reportes con CSAT. Captain, su agente de IA, no está incluido en la Community Edition autoalojada: requiere los planes de pago Premium o Enterprise y una clave de OpenAI propia.",
    "como_lo_hace": "El backend está en Ruby y el frontend en Vue, según los lenguajes del repositorio. En Docker se despliega con PostgreSQL, Redis y workers Sidekiq, y necesita variables de entorno correctas para cada función; para producción, la web oficial recomienda al menos 4 GB de RAM y 2 CPU. Se integra con Slack, Dialogflow, Shopify, Linear y Google Translate, y permite incrustar herramientas internas como Dashboard Apps.",
    "combina_con": [
@@ -92,7 +92,7 @@
    }
   },
   "ollama": {
-   "que_es": "Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Es muy madura y popular (~187k estrellas, v0.40.x). Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.",
+   "que_es": "Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.",
    "que_hace": "Ejecuta modelos de su biblioteca, permite conversar con ellos (por ejemplo `ollama run gemma4`) y los sirve a otras aplicaciones. Con `ollama launch` conecta modelos a agentes como Claude Code, Codex, Copilot CLI, OpenCode u OpenClaw; así cambia el modelo del agente, pero no da acceso a modelos de Anthropic u OpenAI.",
    "como_lo_hace": "Está escrito en Go y declara llama.cpp como backend. Expone una API REST local en el puerto 11434 (por ejemplo `/api/chat`), es compatible con la API de OpenAI y tiene librerías oficiales para Python y JavaScript. Los modelos se importan y personalizan con un Modelfile. Los requisitos de RAM y GPU dependen del modelo.",
    "combina_con": [
@@ -135,7 +135,7 @@
    }
   },
   "open-webui": {
-   "que_es": "Open WebUI, plataforma de chat con IA autoalojada y extensible, diseñada para poder funcionar sin conexión, de Open WebUI Inc. (creada por Timothy Jaeryang Baek). Usa la «Open WebUI License», tipo BSD-3 con una cláusula que obliga a conservar la marca Open WebUI; las contribuciones anteriores siguen bajo sus licencias originales. No es una licencia OSI estándar, por eso GitHub muestra NOASSERTION. Es muy popular (~159k estrellas, v0.13.x) y tiene edición Enterprise.",
+   "que_es": "Open WebUI, plataforma de chat con IA autoalojada y extensible, diseñada para poder funcionar sin conexión, de Open WebUI Inc. (creada por Timothy Jaeryang Baek). Usa la «Open WebUI License», tipo BSD-3 con una cláusula que obliga a conservar la marca Open WebUI; las contribuciones anteriores siguen bajo sus licencias originales. No es una licencia OSI estándar, por eso GitHub muestra NOASSERTION. Tiene edición Enterprise.",
    "que_hace": "Ofrece una interfaz web tipo ChatGPT para modelos locales vía Ollama o para cualquier API compatible con OpenAI, local o en la nube. Su documentación incluye búsqueda web, bases de conocimiento y una app de escritorio para macOS, Windows y Linux.",
    "como_lo_hace": "Frontend en Svelte y backend en Python: se instala con `pip install open-webui` o `uvx` (Python 3.12) o como contenedor Docker. Las imágenes `:main` (con dependencias locales de IA), `:slim` (delega embeddings, extracción y voz a servicios externos), `:cuda` (GPU) y `:ollama` (Ollama incluido) cubren distintos equipos. Se configura con variables como `OLLAMA_BASE_URL` y `OPENAI_API_KEY`.",
    "combina_con": [
@@ -171,7 +171,7 @@
    }
   },
   "litellm": {
-   "que_es": "LiteLLM, gateway de IA y SDK de Python de BerriAI que unifica el acceso a más de 100 proveedores de LLM con el formato de OpenAI. El código es MIT, salvo `litellm/enterprise/`, que tiene licencia comercial (por eso GitHub muestra NOASSERTION). Es muy popular (~63k estrellas, v1.10x).",
+   "que_es": "LiteLLM, gateway de IA y SDK de Python de BerriAI que unifica el acceso a más de 100 proveedores de LLM con el formato de OpenAI. El código es MIT, salvo `litellm/enterprise/`, que tiene licencia comercial (por eso GitHub muestra NOASSERTION).",
    "que_hace": "Permite llamar a OpenAI, Anthropic, Gemini, Bedrock, Azure, Ollama y otros con una sola interfaz. Como proxy centralizado añade claves virtuales, control de gasto, guardrails, balanceo de carga, enrutamiento automático por complejidad, panel de administración y una pasarela MCP. Funciones como SSO o ciertos guardrails requieren la licencia Enterprise.",
    "como_lo_hace": "En el SDK, `completion()` traduce cada llamada al proveedor indicado en el prefijo del modelo (`openai/...`, `anthropic/...`) y `Router` reparte entre modelos. El proxy (`litellm[proxy]`, puerto 4000) expone endpoints compatibles con OpenAI como `/chat/completions`, `/embeddings`, `/responses` y `/messages`, de modo que un cliente de OpenAI solo cambia `base_url`. Los paquetes `litellm` y `litellm-core` no deben instalarse en el mismo entorno. Fija versiones: el 24 de marzo de 2026 se publicaron en PyPI las versiones maliciosas 1.82.7 y 1.82.8, con un ladrón de credenciales. La imagen Docker oficial no se vio afectada.",
    "combina_con": [
@@ -215,7 +215,7 @@
    }
   },
   "crawl4ai": {
-   "que_es": "Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Es muy popular (~87k estrellas, v0.9.5). Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.",
+   "que_es": "Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.",
    "que_hace": "Convierte páginas en Markdown limpio para RAG, extrae JSON estructurado y procesa muchas URLs. La versión Cloud añade búsqueda web (`/search`, `/serp`, `/answer`) y un servidor MCP alojado.",
    "como_lo_hace": "Controla navegadores reales con Playwright (`crawl4ai-setup` instala el navegador) desde `AsyncWebCrawler`. Quita menús y pies de página con filtros de poda, BM25 o un LLM, fragmenta páginas largas y puede ordenar fragmentos por similitud coseno. Extrae datos con esquemas CSS/XPath sin LLM o con `LLMExtractionStrategy`, que acepta cualquier proveedor soportado por LiteLLM, incluido Ollama. Se instala con `pip install -U crawl4ai` y después `crawl4ai-setup`.",
    "combina_con": [
@@ -257,7 +257,7 @@
    }
   },
   "docling": {
-   "que_es": "Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT. Es muy activa (~71k estrellas, v2.150.x).",
+   "que_es": "Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT.",
    "que_hace": "Lee PDF, DOCX, PPTX, XLSX, HTML, EPUB, imágenes, audio, video, correo y más. Entiende el diseño del PDF (orden de lectura, tablas, fórmulas y código) y exporta a Markdown, HTML, DocTags o JSON sin pérdidas, todo en local si los datos son sensibles.",
    "como_lo_hace": "`DocumentConverter` (o el comando `docling <archivo o URL>`) transforma cada fuente en una representación común, `DoclingDocument`, con modelos de diseño, OCR para escaneados, modelos de visión y lenguaje opcionales como GraniteDocling y reconocimiento de voz para audio. Puede ejecutarse como servicio (docling-serve) o conectarse a agentes con su servidor MCP. Requiere Python 3.10 o superior.",
    "combina_con": [
@@ -301,7 +301,7 @@
    }
   },
   "qdrant": {
-   "que_es": "Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. Es madura (~36k estrellas, v1.20.x). También existe como servicio gestionado (Qdrant Cloud, con nivel gratuito).",
+   "que_es": "Qdrant, motor de búsqueda vectorial y base de datos vectorial escrita en Rust, de Qdrant Solutions GmbH. Licencia Apache-2.0. También existe como servicio gestionado (Qdrant Cloud), con planes y condiciones propios que conviene revisar en su web.",
    "que_hace": "Guarda puntos (vectores con datos JSON asociados) y los busca por similitud aplicando filtros sobre esos datos. Admite vectores densos, dispersos y multivector, búsqueda híbrida con fusión RRF o DBSF, y sirve para RAG, búsqueda semántica, recomendaciones y clasificación.",
    "como_lo_hace": "Funciona como servidor (`docker run -p 6333:6333 qdrant/qdrant`) con API REST descrita en OpenAPI 3.0 y una interfaz gRPC, y tiene clientes oficiales en Python, JS/TS, Go, Rust, .NET y Java. Reduce memoria con cuantización y almacenamiento en disco, admite despliegue distribuido y existe Qdrant Edge para correr embebido. Por defecto arranca sin autenticación y abierto a todas las interfaces de red.",
    "combina_con": [

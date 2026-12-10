@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. Es activa (~10k estrellas, 0.19.6) y el propio README avisa de que sigue en desarrollo.
+Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.
 
 ## ¿Qué hace?
 

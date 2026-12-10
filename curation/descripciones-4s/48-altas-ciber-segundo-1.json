@@ -64,7 +64,7 @@
    }
   },
   "gobuster": {
-   "que_es": "Dirbuster/fuzzer en Go muy usado en pentest.",
+   "que_es": "Dirbuster/fuzzer en Go para pentest.",
    "que_hace": "Fuerza rutas, DNS y vhosts con diccionarios.",
    "como_lo_hace": "`go install` o Docker ghcr.io/oj/gobuster.",
    "combina_con": [

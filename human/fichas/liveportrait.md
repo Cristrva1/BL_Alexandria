@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-LivePortrait, sistema de animación de retratos con control de stitching y retargeting, del Kuaishou Visual Generation and Interaction Center (KlingAIResearch). El código es MIT (GitHub muestra NOASSERTION), pero depende de modelos de terceros con sus propias licencias, como InsightFace (no comercial). Tiene ~19k estrellas y no cambia desde junio de 2026.
+LivePortrait, sistema de animación de retratos con control de stitching y retargeting, del Kuaishou Visual Generation and Interaction Center (KlingAIResearch). El código es MIT (GitHub muestra NOASSERTION), pero depende de modelos de terceros con sus propias licencias, como InsightFace (no comercial). No cambia desde junio de 2026.
 
 ## ¿Qué hace?
 

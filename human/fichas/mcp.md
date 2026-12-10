@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Es pequeño (~5k estrellas) y su último cambio es de agosto de 2026.
+Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Su último cambio es del 17 de agosto de 2026.
 
 ## ¿Qué hace?
 

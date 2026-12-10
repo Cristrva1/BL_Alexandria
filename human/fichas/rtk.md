@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Es muy popular (~87k estrellas, v1.2.0) y tiene una versión comercial (RTK Pro).
+RTK (Rust Token Killer), filtro de salidas de terminal para agentes de programación, de rtk-ai. El binario por defecto combina Apache-2.0 y BUSL-1.1, y la edición `rtk-oss` es solo Apache-2.0. Tiene una versión comercial (RTK Pro).
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Compactar contexto y tokens**: rtk ocupa la posición 1 de 2 (recomendad
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **rtk** (esta ficha) ⭐ recomendado | 69 | Si buscas esto: proxy de terminal que compacta salidas de comandos para reducir el contexto que consumen los agentes de código. |
-| 2 | [headroom](headroom.md) | 61 | Si buscas esto: utilidad para compactar contexto y aprovechar mejor la ventana del modelo, condensando texto largo sin perder lo esencial. |
+| 1 | **rtk** (esta ficha) ⭐ recomendado | 69 | Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto. |
+| 2 | [headroom](headroom.md) | 61 | Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP. |
 
 ## Acceso, coste y equipo
 

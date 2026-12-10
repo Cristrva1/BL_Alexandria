@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026, ~282k estrellas, sin releases publicadas en GitHub.
+Harness de agentes de código abierto de DeepSeek AI (deepseek-ai/deepseek-harness, comando `dsh`), en TypeScript con licencia MIT. Está en «developer preview»: el README avisa de cambios incompatibles y SAFETY.md indica que no ha pasado auditoría de seguridad. Creado en agosto de 2026; publica versiones alfa como prerreleases en GitHub, sin versión estable.
 
 ## ¿Qué hace?
 
@@ -40,7 +40,7 @@ Se arranca con `npx @deepseek-ai/dsh web` (Node.js), que sirve la Web UI en `htt
 
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada sin releases en GitHub · licencia declarada MIT (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/deepseek-ai/deepseek-harness/blob/main/README.md) · [2](https://github.com/deepseek-ai/deepseek-harness/blob/main/SAFETY.md) · [3](https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/guide/providers.md) · [4](https://github.com/deepseek-ai/deepseek-harness/blob/main/docs/user/guide/mcp-memory.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/deepseek-ai/deepseek-harness/blob/master/README.md) · [2](https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md) · [3](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/providers.md) · [4](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/mcp-memory.md)</sub>
 
 ## Acceso, coste y equipo
 

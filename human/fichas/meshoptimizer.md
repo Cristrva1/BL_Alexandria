@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT. Es madura y muy usada en la industria (~8.9k estrellas, v1.3).
+meshoptimizer, biblioteca para optimizar mallas de triángulos para GPU, de @zeux. Licencia MIT.
 
 ## ¿Qué hace?
 

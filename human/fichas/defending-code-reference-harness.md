@@ -18,11 +18,11 @@
 
 ## ¿Qué es?
 
-Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview. El archivo LICENSE es Apache-2.0, aunque GitHub muestra NOASSERTION. Es una referencia para adaptar, no un producto (~8k estrellas, sin releases).
+Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview. El archivo LICENSE es Apache-2.0, aunque GitHub muestra NOASSERTION. Es una referencia para adaptar, no un producto, y el README indica que no se mantiene ni acepta contribuciones.
 
 ## ¿Qué hace?
 
-Sigue el ciclo reconocimiento → búsqueda → triaje → informe → parche, con verificación en varias etapas para reducir falsos positivos y gestión de hallazgos (triaje, validación de la corrección, generación rápida de parches). Incluye skills de Claude Code (`/quickstart`, `/threat-model`, `/vuln-scan`, entre otras) y un arnés con agentes en contenedores. Comprueba que la prueba de concepto deja de fallar y que los tests del objetivo siguen pasando.
+Sigue el ciclo reconocimiento → búsqueda → verificación → informe → parche. El arnés autónomo viene configurado para vulnerabilidades de memoria en C/C++ con Docker y ASAN, y se adapta a otros lenguajes con `/customize`. Incluye skills de Claude Code (`/quickstart`, `/threat-model`, `/vuln-scan`, entre otras) y un arnés con agentes en contenedores. Comprueba que la prueba de concepto deja de fallar y que los tests del objetivo siguen pasando.
 
 ## ¿Cómo lo hace?
 

@@ -26,7 +26,7 @@ Suite de herramientas PDF en el navegador de PDFCraftTool, AGPL-3.0, activa con 
 
 ## ¿Qué hace?
 
-Ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.
+Según el proyecto, ofrece más de 80 herramientas para unir, dividir, comprimir, convertir, rotar y editar PDF directamente en el navegador, sin subir archivos a servidores. Interfaz en ocho idiomas, entre ellos español.
 
 ## ¿Cómo lo hace?
 
@@ -52,8 +52,8 @@ Grupo **Suites de herramientas PDF**: pdfcraft ocupa la posición 2 de 2 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Stirling-PDF](stirling-pdf.md) ⭐ recomendado | 76 | Si buscas esto: aplicación web auto-hospedada para editar, unir, dividir, convertir y firmar PDFs. |
-| 2 | **pdfcraft** (esta ficha) | 54 | Si buscas esto: conjunto de herramientas PDF gratuitas, privadas y basadas en navegador para combinar, dividir, comprimir y convertir archivos sin instalar nada. |
+| 1 | [Stirling-PDF](stirling-pdf.md) ⭐ recomendado | 76 | Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API. |
+| 2 | **pdfcraft** (esta ficha) | 54 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto. Es muy maduro y popular (~128k estrellas), con una CLI muy activa (shadcn@4.23.0).
+shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
 
 ## ¿Qué hace?
 
@@ -56,7 +56,7 @@ Grupo **Bibliotecas de componentes React**: ui ocupa la posición 2 de 6 (altern
 |---:|---|---:|---|
 | 1 | [Ant Design](ant-design.md) ⭐ recomendado | 77 | Si construyes paneles empresariales densos en datos. |
 | 2 | **ui** (esta ficha) | 73 | Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui). |
-| 3 | [Material UI](mui.md) | 70 | Si quieres Material Design y la biblioteca de componentes React más usada. |
+| 3 | [Material UI](mui.md) | 70 | Si quieres componentes React que sigan Material Design de Google. |
 | 4 | [Chakra UI](chakra-ui.md) | 64 | Si priorizas accesibilidad y estilos por props. |
 | 5 | [heroui](heroui.md) | 62 | Si quieres componentes bonitos sobre Tailwind (antes NextUI). |
 | 6 | [Mantine](mantine.md) | 58 | Si quieres componentes y hooks completos con buena documentación y poca configuración. |
@@ -132,7 +132,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---:|---|
 | [Material UI](mui.md) | 99.3k | Librería de componentes React completa que implementa Material Design de Google. |
 | [Ant Design](ant-design.md) | 100k | Lenguaje de diseño empresarial y librería de componentes React de Ant Group. |
-| [daisyUI](daisyui.md) | 42.8k | La librería de componentes más popular para Tailwind CSS, con clases semánticas y temas. |
+| [daisyUI](daisyui.md) | 42.8k | Librería de componentes para Tailwind CSS con clases semánticas y temas listos para usar. |
 
 ## Enlaces
 

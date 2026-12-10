@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/storytold/cra
 
 ## ¿Qué es?
 
-Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0. Es muy reciente (creado en octubre de 2026) y crece muy rápido (~34k estrellas, v0.6.1).
+Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0. Creado en octubre de 2026.
 
 ## ¿Qué hace?
 

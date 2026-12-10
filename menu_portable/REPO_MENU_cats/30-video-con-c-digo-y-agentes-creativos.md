@@ -187,7 +187,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `lemo-opuscar`
 role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=programatico,skill,javascript
 
-**Qué es:** Biblioteca de estilos para video por código orientada a Claude,con licencias diferentes para código,guías y medios.
+**Qué es:** Biblioteca de estilos para video por código orientada a Claude, con licencias diferentes para código, guías y medios.
 **Stack:** Claude Code; dependencias del estilo; material propio; Kokoro según voz
 **Acceso y costes:**
 - API de IA: API de IA opcional. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia
@@ -437,7 +437,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `openmontage`
 role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=video,coding-agent,skills
 
-**Qué es:** Pipelines y herramientas para producir video con un agente,recursos propios,modelos locales o servicios opcionales.
+**Qué es:** Pipelines y herramientas para producir video con un agente, recursos propios, modelos locales o servicios opcionales.
 **Stack:** Python; Node; FFmpeg; dependencias de la ruta; material autorizado
 **Acceso y costes:**
 - API de IA: API de IA opcional. API keys opcionales amplían proveedores; el agente, render, Remotion y recursos tienen condiciones propias
@@ -714,7 +714,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `video-use`
 role=skill · exec=local · setup=easy · mcp=False · prov=— · tags=video,coding-agent,skills,python
 
-**Qué es:** Edición con agentes y FFmpeg,con transcripción documentada mediante ElevenLabs Scribe.
+**Qué es:** Edición con agentes y FFmpeg, con transcripción documentada mediante ElevenLabs Scribe.
 **Stack:** Agente con shell; Python y uv; FFmpeg; material propio; clave ElevenLabs
 **Acceso y costes:**
 - API de IA: API de IA necesaria. El flujo documentado usa ElevenLabs Scribe por fuente y el plan del agente; ejecutar FFmpeg local no elimina ese consumo

@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "prompt-engineering-guide": {
-   "que_es": "Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. Es una de las referencias más citadas del tema (~80k estrellas), pero el repositorio se actualiza poco: el último push es de marzo de 2026.",
+   "que_es": "Guía de referencia de DAIR.AI (MIT) sobre ingeniería de prompts, con versión web en promptingguide.ai. Es material educativo, no software para instalar. El repositorio se actualiza poco: el último commit es del 11 de marzo de 2026.",
    "que_hace": "Recopila técnicas de prompting (zero-shot, few-shot, chain-of-thought, etc.), aplicaciones, riesgos, artículos, lecturas y herramientas, y amplía su cobertura a RAG, agentes e ingeniería de contexto. Está traducida a varios idiomas. Sirve como mapa conceptual para equipos que empiezan con LLMs. DAIR.AI promociona en el README cursos de pago en su Academy.",
    "como_lo_hace": "El sitio está hecho con Next.js y Nextra; para verlo en local se instalan las dependencias con pnpm y se arranca con `pnpm dev`. El contenido está en archivos MDX dentro del repositorio. No requiere claves de API para leerlo.",
    "combina_con": [
@@ -50,7 +50,7 @@
    }
   },
   "fabric": {
-   "que_es": "Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Es muy activo (v1.4.576, publicaciones casi diarias) y maduro.",
+   "que_es": "Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.",
    "que_hace": "Ofrece cientos de patterns para tareas reales, como resumir, extraer ideas, analizar afirmaciones o escribir, que se aplican a texto desde la terminal con tuberías (`pbpaste | fabric -p summarize`). Puede extraer transcripciones de YouTube (vía yt-dlp) y procesar páginas web. Admite 'strategies' de prompting y sesiones. Incluye un servidor REST con documentación Swagger, un modo de compatibilidad con la API de Ollama y una interfaz web.",
    "como_lo_hace": "CLI en Go que se instala con binarios, Homebrew (como `fabric-ai`), paquetes de Arch, `go install` o Docker. `fabric --setup` configura proveedores y descarga los patterns. Admite OpenAI (incluido OAuth de suscripción ChatGPT/Codex vía un backend privado, según el README), Anthropic, Ollama, Azure OpenAI y otros. Los patterns son Markdown editables, y se pueden crear patterns propios.",
    "combina_con": [
@@ -85,7 +85,7 @@
    }
   },
   "prompts-chat": {
-   "que_es": "La biblioteca de prompts open source más grande, mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv, PROMPTS.md y los que envía la comunidad) son dominio público CC0 1.0. Por eso GitHub la marca como NOASSERTION. Es muy activa y popular (~178k estrellas).",
+   "que_es": "Biblioteca de prompts open source mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv, PROMPTS.md y los que envía la comunidad) son dominio público CC0 1.0. Por eso GitHub la marca como NOASSERTION.",
    "que_hace": "Ofrece una colección curada de prompts, sobre todo de rol y de tarea, utilizable con ChatGPT, Claude, Gemini, Llama y otros. Se puede consultar en prompts.chat, como CSV o Markdown, o como dataset de Hugging Face. Se puede usar como servidor MCP remoto o local, como plugin de Claude Code y desde la CLI `npx prompts.chat`. Permite montar una biblioteca de prompts propia y privada para equipos.",
    "como_lo_hace": "La aplicación es Next.js con Prisma y se puede autoalojar con `npx prompts.chat new <nombre>`, o clonar y ejecutar `npm install && npm run setup`. También tiene guía de Docker. El servidor MCP remoto está en `https://prompts.chat/api/mcp`. La calidad de los prompts es heterogénea, porque son contribuciones comunitarias.",
    "combina_con": [
@@ -153,7 +153,7 @@
    }
   },
   "generative-ai-for-beginners": {
-   "que_es": "Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Es muy popular (~124k estrellas), se mantiene activo y está traducido a más de 50 idiomas mediante Co-op Translator.",
+   "que_es": "Curso gratuito de Microsoft (MIT) para aprender a construir aplicaciones de IA generativa, ahora en su versión 3. Se mantiene activo y, según su README, está traducido a más de 50 idiomas mediante Co-op Translator.",
    "que_hace": "Ofrece 21 lecciones que combinan conceptos ('Learn') y código ('Build'): prompts, chat, búsqueda, generación de imágenes, RAG, agentes, fine-tuning, seguridad y más. Cada lección incluye vídeo, texto y ejercicios. Enlaza otros cursos de la serie, como agentes y MCP para principiantes.",
    "como_lo_hace": "Los ejemplos están en Python y TypeScript y funcionan con Azure OpenAI, Microsoft Foundry Models y la API de OpenAI. GitHub Models se retiró a finales de julio de 2026 (según el README), así que las lecciones etiquetadas «githubmodels» ya no funcionan tal cual. Una lección de configuración prepara el entorno, por ejemplo con Codespaces. El repositorio pesa mucho por las traducciones, así que el README recomienda un sparse checkout.",
    "combina_con": [
@@ -187,7 +187,7 @@
    }
   },
   "ai-agents-for-beginners": {
-   "que_es": "Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y está traducido a más de 50 idiomas. Es activo y muy popular (~80k estrellas).",
+   "que_es": "Curso gratuito de Microsoft (MIT) para empezar a construir agentes de IA. Tiene unas 18 lecciones con texto, vídeo y código Python, y, según su README, está traducido a más de 50 idiomas. Se mantiene activo.",
    "que_hace": "Cubre fundamentos de agentes, patrones de diseño (uso de herramientas, RAG agéntico, planificación, multiagente, metacognición), confianza y seguridad, protocolos agénticos (MCP, A2A, NLWeb), gestión de contexto y memoria, despliegue escalable y una lección sobre Microsoft Agent Framework.",
    "como_lo_hace": "Los ejemplos de código usan Microsoft Agent Framework con Microsoft Foundry Agent Service V2, que requiere cuenta de Azure. Por tanto está orientado al ecosistema de Microsoft. El README recomienda un sparse checkout para evitar descargar las traducciones.",
    "combina_con": [
@@ -222,7 +222,7 @@
    }
   },
   "awesome-llm-apps": {
-   "que_es": "Colección (Apache-2.0) de @Shubhamsaboo con más de 100 plantillas open source de agentes, skills de agente y apps RAG. Es muy popular (~145k estrellas) y se actualiza a diario. El README afirma que cada plantilla está probada de principio a fin [DATO NO VERIFICADO].",
+   "que_es": "Colección (Apache-2.0) de @Shubhamsaboo con plantillas open source de agentes, skills de agente y apps RAG (más de 100, según su README). Se actualiza con frecuencia. El README afirma que cada plantilla está probada de principio a fin; Alexandría no lo ha comprobado.",
    "que_hace": "Reúne ejemplos ejecutables organizados por tipo: agentes iniciales y avanzados, equipos multiagente, agentes de voz, agentes MCP, RAG, apps con memoria, interfaces generativas y fine-tuning. Funcionan con Claude, Gemini, GPT, DeepSeek, Llama, Qwen y modelos locales. Usan frameworks variados, entre ellos Agno, OpenAI Agents SDK, Google ADK, CrewAI y LangGraph.",
    "como_lo_hace": "Cada plantilla es independiente: se clona el repositorio, se entra en la carpeta, se ejecuta `pip install -r requirements.txt` y se lanza, muchas veces con Streamlit. Las skills de agente se instalan con `npx skills add <url>`. Cada ejemplo pide sus propias claves de API. La calidad y el mantenimiento varían entre plantillas, así que hay que revisarlas antes de producción.",
    "combina_con": [
@@ -377,7 +377,7 @@
    }
   },
   "agents-towards-production": {
-   "que_es": "Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. Es muy activa y el README promociona un libro del autor.",
+   "que_es": "Colección de tutoriales de @NirDiamant para llevar agentes de IA a producción. **Licencia no comercial personalizada** (GitHub la marca NOASSERTION): no es open source en sentido OSI. El README promociona un libro del autor.",
    "que_hace": "Reúne unos 28 tutoriales con código sobre flujos con estado (LangGraph), memoria (Redis, Mem0), datos web en tiempo real (Tavily), MCP, despliegue on-premise con Ollama, trazado (LangSmith), seguridad y guardrails, evaluación, contenedores, GPU y más. Muchos tutoriales están patrocinados por la empresa cuya herramienta enseñan.",
    "como_lo_hace": "Notebooks Python independientes, cada uno con sus `requirements.txt` y sus claves de servicio. Se clona el repositorio y se abre el tutorial elegido. La licencia impide el uso comercial del material sin permiso.",
    "combina_con": [
@@ -412,7 +412,7 @@
    }
   },
   "loop-engineering": {
-   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos. Es activa (v1.6.0) y reciente.",
+   "que_es": "Biblioteca de patrones (MIT) de Cobus Greyling para operar agentes de programación alrededor de un repositorio mediante 'bucles' en lugar de prompts sueltos.",
    "que_hace": "Ofrece patrones y plantillas: triaje diario de issues, CI y dependencias, vigilancia de PRs, refactorizaciones y otros. Cada patrón descubre trabajo, lo delega en agentes, verifica resultados con una puntuación y persiste el estado (`STATE.md`). La primera semana funciona en modo 'solo informe' para limitar riesgos. Incluye un selector de patrones y un starter mínimo como GitHub Action.",
    "como_lo_hace": "CLI npm (`npx @cobusgreyling/loop init . --pattern daily-triage --tool claude`) con comandos `doctor` y `cost` para estimar gasto. El agente por defecto es Claude Code, y también admite Grok, Codex y opencode. Requiere tener instalado y autenticado el agente elegido. Los bucles automatizados pueden generar costes recurrentes, así que conviene revisar `cost` antes de activarlos.",
    "combina_con": [
@@ -487,7 +487,7 @@
    }
   },
   "llm-course": {
-   "que_es": "Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. Es muy popular (~85k estrellas). El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.",
+   "que_es": "Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.",
    "que_hace": "Se divide en tres partes: 'LLM Fundamentals' (matemáticas, Python y redes neuronales; opcional), 'The LLM Scientist' (preentrenamiento, fine-tuning, alineación, evaluación, cuantización) y 'The LLM Engineer' (aplicaciones, RAG, agentes, despliegue y seguridad). Incluye notebooks de herramientas propias como LLM AutoEval, LazyMergekit, LazyAxolotl y AutoQuant.",
    "como_lo_hace": "Es una hoja de ruta en Markdown con enlaces a artículos y notebooks de Google Colab. Algunos notebooks requieren GPU (Colab gratuito o de pago, RunPod) y claves de Hugging Face. Hay ejemplos de fine-tuning con Unsloth, TRL (QLoRA) y Axolotl.",
    "combina_con": [

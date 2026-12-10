@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Ahora forma parte de OpenAI y sigue siendo open source con licencia MIT. Es muy activo (~27k estrellas, 0.125.1).
+Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
 
 ## ¿Qué hace?
 
@@ -52,9 +52,9 @@ Grupo **Evaluación y pruebas de LLM**: promptfoo ocupa la posición 1 de 3 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **promptfoo** (esta ficha) ⭐ recomendado | 79 | Si buscas esto: cLI para probar prompts, agentes y RAG, comparar modelos y hacer red teaming de seguridad. |
-| 2 | [DeepEval](deepeval.md) | 64 | Si buscas esto: framework de evaluación de LLM al estilo pytest, con decenas de métricas listas. |
-| 3 | [Ragas](ragas.md) | 52 | Si buscas esto: librería para evaluar aplicaciones de LLM y RAG con métricas objetivas y datos de prueba sintéticos. |
+| 1 | **promptfoo** (esta ficha) ⭐ recomendado | 79 | Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal. |
+| 2 | [DeepEval](deepeval.md) | 64 | Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest. |
+| 3 | [Ragas](ragas.md) | 52 | Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos. |
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Muy activo (v0.24.0), con versión JS/TS.
+SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Tiene versión JS/TS.
 
 ## ¿Qué hace?
 

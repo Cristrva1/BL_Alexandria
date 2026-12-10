@@ -26,7 +26,7 @@ Describe riesgos como inyección de prompts, divulgación de información sensib
 
 ## ¿Cómo lo hace?
 
-Repositorio del sitio y del contenido del proyecto; las ediciones se publican en genai.owasp.org con traducciones. Licencia CC BY-SA 4.0 (LICENSE.md).
+El contenido fuente está en GenAI-Security-Project/GenAI-LLM-Top10 y el repositorio de OWASP queda como archivo histórico. Las ediciones se publican en genai.owasp.org con traducciones; la vigente es la de 2026, publicada el 4 de agosto de 2026. Licencia CC BY-SA 4.0 (LICENSE.md).
 
 ## ¿Con qué otros repos se combina?
 

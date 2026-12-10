@@ -2,7 +2,7 @@
 
 # ⚙️ Miniflux
 
-> Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones.
+> Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo e integraciones con otros servicios.
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -46,8 +46,8 @@ Grupo **Lectores RSS auto-hospedados**: Miniflux ocupa la posición 2 de 2 (alte
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [FreshRSS](freshrss.md) ⭐ recomendado | 65 | Si buscas esto: agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps móviles, WebSub, extracción por XPath y extensiones. |
-| 2 | **Miniflux** (esta ficha) | 58 | Si buscas esto: lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad, búsqueda de texto completo y más de 25 integraciones. |
+| 1 | [FreshRSS](freshrss.md) ⭐ recomendado | 65 | Si quieres un lector RSS para varios usuarios, con extensiones y compatibilidad con apps móviles. |
+| 2 | **Miniflux** (esta ficha) | 58 | Si prefieres un lector minimalista sobre PostgreSQL con pocas funciones que mantener. |
 
 ## Acceso, coste y equipo
 

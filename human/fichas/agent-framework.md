@@ -6,11 +6,9 @@
 
 ## Cuándo elegir esta ficha
 
-Microsoft Learn documenta los runtimes. El repositorio no respondió en la consulta directa. Verifica su disponibilidad antes de intentar instalar.
+Microsoft reabrió el repositorio el 30 de noviembre de 2026. Su aviso de seguridad identifica dos versiones comprometidas del metapaquete Python (1.26.1 y 1.26.2) y recomienda fijar 1.26.0. Los paquetes .NET quedaron fuera del incidente.
 
-Referencia de consulta del catálogo.
-
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/microsoft/agent-framework/blob/main/README.md) · [Fuente 2](https://github.com/microsoft/agent-framework) · [Fuente 3](https://learn.microsoft.com/en-us/agent-framework/overview/)
+Revisión documental del 2026-12-10. [Fuente 1](https://github.com/microsoft/agent-framework/blob/main/README.md) · [Fuente 2](https://github.com/microsoft/agent-framework) · [Fuente 3](https://learn.microsoft.com/en-us/agent-framework/overview/) · [Fuente 4](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/) · [Fuente 5](https://pypi.org/project/agent-framework/1.26.0/)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -24,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/microsoft/age
 
 ## ¿Qué es?
 
-Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Es muy activo: el SDK de Python va por la 1.26.0, y hay implementaciones en .NET y un SDK de Go en otro repositorio.
+Framework open source (MIT) de Microsoft para construir, orquestar y desplegar agentes y workflows multiagente. Lo presentan como sucesor de AutoGen y Semantic Kernel, con guías oficiales de migración desde ambos. Tiene SDK de Python, implementaciones en.NET y un SDK de Go en otro repositorio.
 
 ## ¿Qué hace?
 
@@ -75,26 +73,25 @@ Requiere preparación técnica. [Entender los términos](../vocabulario.md).
 - Python o .NET
 - proveedor configurado
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. Elige el inicio rápido de Python o de .NET en Microsoft Learn.
+2. Para Python, crea un entorno virtual y usa el comando de abajo con la versión fijada por Microsoft. Para .NET, sigue las instrucciones de NuGet del inicio rápido.
+3. Configura el proveedor que usará tu ejemplo y comprueba su coste antes de ejecutarlo.
 
 **Entrada documentada (bash):**
 
 ```
-pip install agent-framework
-# This installs the standard package set; install `agent-framework-lab` separately for experimental modules.
-# It may take a minute on first install on Windows.
+python -m pip install agent-framework==1.26.0
 ```
 
-Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
+Microsoft recomienda fijar la versión 1.26.0 del metapaquete Python tras la retirada de las versiones 1.26.1 y 1.26.2. Alexandría verificó la documentación y la disponibilidad del paquete en PyPI el 10 de diciembre de 2026. La instalación queda por probar en el entorno elegido.
 
-[Instrucciones originales de instalación](https://github.com/microsoft/agent-framework/blob/main/README.md)
+[Instrucciones originales de instalación](https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/)
+
+[Abrir la web o descarga indicada por el autor](https://learn.microsoft.com/en-us/agent-framework/overview/)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar Microsoft Agent Framework para mi objetivo y necesito pasos guiados. Lee https://github.com/microsoft/agent-framework/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar Microsoft Agent Framework para mi objetivo y necesito pasos guiados. Lee https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 

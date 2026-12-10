@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Es activo (~16k estrellas, v10.3.0).
+MCP for Unity, puente entre asistentes de IA y el editor de Unity, de Coplay (patrocinado y mantenido por Aura). Licencia MIT. Última versión: v10.3.0 (4 de octubre de 2026).
 
 ## ¿Qué hace?
 

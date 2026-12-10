@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-free-for.dev, lista curada de servicios SaaS, PaaS e IaaS con niveles gratuitos para desarrolladores de infraestructura, iniciada por @ripienaar. GitHub no detecta licencia. Es muy popular (~143k estrellas) y tiene más de 1600 contribuidores.
+free-for.dev, lista curada de servicios SaaS, PaaS e IaaS con niveles gratuitos para desarrolladores de infraestructura, iniciada por @ripienaar. GitHub no detecta licencia.
 
 ## ¿Qué hace?
 

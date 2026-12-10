@@ -96,7 +96,7 @@ Comprender procesos y examinar cómo se comporta el software.
 
 Revisar tráfico, aplicaciones web, contraseñas, rendimiento y endurecimiento.
 
-`aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `thc-hydra`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
+`aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
 
 ### Pruebas de intrusión autorizadas
 
@@ -126,7 +126,7 @@ Gestionar contraseñas y proteger servicios personales.
 
 Directorios y material de referencia para orientar el análisis.
 
-`aisvs`, `asvs`, `awesome-ai-reverse-engineering`, `awesome-reverse-engineering`, `cheatsheetseries`, `cybersecurity-skills`, `hacktricks`, `mastg`, `masvs`, `owasp-ai-testing-guide`, `owasp-api-security`, `owasp-devguide`, `owasp-llm-top10`, `owasp-top10`, `payloadsallthethings`, `seclists`, `wstg`
+`aisvs`, `asvs`, `awesome-reverse-engineering`, `cheatsheetseries`, `cybersecurity-skills`, `hacktricks`, `mastg`, `masvs`, `owasp-ai-testing-guide`, `owasp-api-security`, `owasp-devguide`, `owasp-llm-top10`, `owasp-top10`, `payloadsallthethings`, `seclists`, `wstg`
 
 ### Respuesta a incidentes y forense
 
@@ -260,7 +260,7 @@ Analizar datos históricos y evaluar estrategias cuantitativas.
 
 Código y SDKs para conectar plataformas y automatizar operaciones.
 
-`binance-trader`, `ccxt`, `freqtrade`, `hummingbot`, `open-sol-bot`, `py-sdk`
+`ccxt`, `freqtrade`, `hummingbot`, `open-sol-bot`, `py-sdk`
 
 ### Aprendizaje y simulaciones
 
@@ -474,7 +474,7 @@ Modelos publicados por sus autores para evaluar e integrar.
 
 Bibliotecas para entrenar o adaptar modelos a tus datos.
 
-`accelerate`, `axolotl`, `bionemo-recipes`, `deepspeed`, `jax`, `keras`, `llama-factory`, `openrlhf`, `peft`, `pytorch`, `pytorch-lightning`, `scikit-learn`, `tensorflow`, `torchtune`, `transformers`, `trl`, `unsloth`, `verl`
+`accelerate`, `axolotl`, `bionemo-recipes`, `deepspeed`, `jax`, `keras`, `llama-factory`, `openrlhf`, `peft`, `pytorch`, `pytorch-lightning`, `scikit-learn`, `tensorflow`, `transformers`, `trl`, `unsloth`, `verl`
 
 ### Inferencia, servidores y gateways
 

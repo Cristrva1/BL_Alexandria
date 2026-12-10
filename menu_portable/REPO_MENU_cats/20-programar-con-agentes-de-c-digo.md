@@ -256,7 +256,7 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 ## `kilocode`
 role=app · exec=hybrid · setup=easy · mcp=False · prov=— · tags=coding,agent,typescript,vscode
 
-**Qué es:** Agente de código abierto para VS Code, JetBrains y la terminal, con más de 500 modelos, modos de trabajo y marketplace de agentes, skills y MCP.
+**Qué es:** Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP.
 **Stack:** TypeScript, package.json
 **Acceso y costes:**
 - API de IA: API de IA necesaria. La ruta descrita necesita credenciales o acceso a un proveedor de IA independiente del agente que ayude a instalarla.
@@ -387,7 +387,7 @@ role=runtime · exec=cloud · setup=medium · mcp=False · prov=anthropic,openai
 - Claude Code: Integración no documentada
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
-- Modelos locales: Modelo local no documentado. El proyecto se presenta actualmente como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
+- Modelos locales: Modelo local no documentado. El proyecto se presenta como Robin construido sobre Deep Agents; MIT cubre su código y no concede acceso a todos los servicios
 - Coste: Consumo de APIs o servicios. El despliegue tal como está requiere Managed Deep Agents y servicios asociados; adaptar a otro runtime requiere trabajo adicional
 - Equipo: Preparación según la ruta elegida. Managed Deep Agents para despliegue actual; repositorio y permisos de prueba; servicios integrados
 **Repo:** https://github.com/langchain-ai/open-swe

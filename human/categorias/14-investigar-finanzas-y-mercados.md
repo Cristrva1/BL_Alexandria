@@ -4,7 +4,7 @@
 
 Agentes de investigación, análisis cuantitativo, backtesting y bots de ejemplo. Distingue una explicación o simulación de una operación con fondos reales.
 
-25 repos · 4 secciones
+24 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -21,7 +21,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Agentes de investigación financiera](#agentes-de-investigación-financiera) — 9 repos
 - [Modelos y backtesting cuantitativo](#modelos-y-backtesting-cuantitativo) — 9 repos
-- [Bots y conexiones a exchanges](#bots-y-conexiones-a-exchanges) — 6 repos
+- [Bots y conexiones a exchanges](#bots-y-conexiones-a-exchanges) — 5 repos
 - [Ejemplos y aprendizaje](#ejemplos-y-aprendizaje) — 1 repos
 
 ## Agentes de investigación financiera
@@ -59,7 +59,6 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [freqtrade](../fichas/freqtrade.md) | Bot de trading de criptomonedas con herramientas para preparar estrategias, hacer backtesting y operar en simulación. | Tu objetivo encaja con estos ejemplos: Comparar una regla en datos históricos; Evaluar una estrategia en simulación | API de IA opcional |
 | [ccxt](../fichas/ccxt.md) | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar integraciones de trading. | Tu objetivo encaja con estos ejemplos: Unificar consultas de varios mercados; Construir una integración de datos de exchange | Sin clave propia de API de IA en la ruta básica |
 | [hummingbot](../fichas/hummingbot.md) | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante conectores y estrategias configurables. | Tu objetivo encaja con estos ejemplos: Estudiar un conector de exchange; Evaluar un bot en un entorno de práctica | Sin clave propia de API de IA en la ruta básica |
-| [binance-trader](../fichas/binance-trader.md) | Bot experimental de Python para estudiar estrategias y automatización con la API de Binance. | Tu objetivo encaja con estos ejemplos: Estudiar una estrategia de ejemplo; Analizar cómo se conecta un bot a un exchange | Sin clave propia de API de IA en la ruta básica |
 | [open-sol-bot](../fichas/open-sol-bot.md) | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de trading automatizado. | Tu objetivo encaja con estos ejemplos: Estudiar un bot de seguimiento on-chain; Revisar una integración de Telegram con blockchain | Sin clave propia de API de IA en la ruta básica |
 | [py-sdk](../fichas/py-sdk.md) | SDK Python de Polymarket para integrar funciones de su plataforma mediante las APIs y credenciales correspondientes. | Tu objetivo encaja con estos ejemplos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo | Sin clave propia de API de IA en la ruta básica |
 

@@ -4,7 +4,7 @@
 
 | | [llama.cpp](../fichas/llama-cpp.md) | [Ollama](../fichas/ollama.md) |
 |---|---|---|
-| Qué hace | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi cualquier equipo. | La forma más fácil de descargar y correr LLM en tu máquina, con API compatible con OpenAI. |
+| Qué hace | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi cualquier equipo. | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con OpenAI. |
 | ⭐ Estrellas | 135k | 187k |
 | Elígelo si… | Tu objetivo encaja con estos ejemplos: Servir un modelo en CPU; Comparar cuantizaciones de un mismo modelo | Tu objetivo encaja con estos ejemplos: Probar un LLM local; Conectar un modelo local a Codex CLI |
 | Evítalo si… | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |

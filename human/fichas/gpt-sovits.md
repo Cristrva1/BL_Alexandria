@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 65.1k | MIT | Python | 2026-11-10 |
+| 64.4k | MIT | Python | 2026-11-10 |
 
 **Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟡 medio
 
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, de @RVC-Boss. Licencia MIT. Es muy popular (~65k estrellas, release 20250606v2pro).
+GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, creada por @RVC-Boss y alojada desde noviembre de 2026 en la organización bilibili (bilibili/GPT-SoVITS). Licencia MIT.
 
 ## ¿Qué hace?
 
@@ -37,9 +37,9 @@ Hay combinaciones probadas de Python 3.9–3.12, PyTorch 2.5–2.8 y CUDA 11.8�
 
 **Notas:** Alternativas (elige una): fish-speech. Riesgo de suplantación de voz: usa voces con consentimiento.
 
-Estado en GitHub: activo · último push 2026-11-11 · última versión publicada 20250606v2pro (2025-06-06) · licencia declarada MIT (consultado el 2026-11-15).
+Estado en GitHub: activo · último push 2026-11-11 · última versión publicada 20250606v2pro (2025-06-06) · licencia declarada MIT (consultado el 2026-12-05).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/bilibili/GPT-SoVITS/blob/main/README.md)</sub>
 
 ## Ver similares
 
@@ -99,11 +99,11 @@ pip install -r requirements.txt
 
 Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
 
-[Instrucciones originales de instalación](https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/bilibili/GPT-SoVITS/blob/main/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar GPT-SoVITS para mi objetivo y necesito pasos guiados. Lee https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar GPT-SoVITS para mi objetivo y necesito pasos guiados. Lee https://github.com/bilibili/GPT-SoVITS/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -140,15 +140,15 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Enlaces
 
-- 🐙 GitHub: [RVC-Boss/GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)
+- 🐙 GitHub: [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-05. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/RVC-Boss/GPT-SoVITS/blob/main/README.md)
+- [Fuente 1](https://github.com/bilibili/GPT-SoVITS/blob/main/README.md)
 
 ---
 

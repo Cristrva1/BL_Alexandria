@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Es muy popular (~52k estrellas) y tiene una versión comercial, React Bits Pro.
+Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
 
 ## ¿Qué hace?
 
@@ -48,8 +48,8 @@ Grupo **Componentes animados para React**: React Bits ocupa la posición 1 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **React Bits** (esta ficha) ⭐ recomendado | 59 | Si buscas esto: efectos de texto, fondos gráficos y componentes interactivos para añadir animaciones puntuales a una interfaz React. |
-| 2 | [magicui](magicui.md) | 53 | Si buscas esto: componentes React para componer secciones de página con shadcn y Tailwind, como una cuadrícula Bento o un bloque de video. |
+| 1 | **React Bits** (esta ficha) ⭐ recomendado | 59 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
+| 2 | [magicui](magicui.md) | 53 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
 
 ## Acceso, coste y equipo
 

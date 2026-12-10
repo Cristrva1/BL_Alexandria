@@ -4,7 +4,7 @@
  "method": "Lectura del README upstream (API de GitHub, formato raw) y de la documentación o archivos oficiales enlazados; estado del repositorio consultado con la API GraphQL de GitHub autenticada. No se instaló ni ejecutó ningún proyecto. Las combinaciones marcadas 'por arquitectura' no tienen integración nativa documentada.",
  "repos": {
   "omniroute": {
-   "que_es": "OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Tiene un recuento de estrellas inusualmente alto (~88k) y publica versiones casi a diario (v3.8.53).",
+   "que_es": "OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.",
    "que_hace": "Expone un único endpoint compatible con OpenAI (`http://localhost:20128/v1`) que enruta hacia cientos de proveedores con fallback automático, circuit breakers y control de cuotas. Cataloga niveles gratuitos de terceros y estima tokens disponibles, pero exige tus propias cuentas y credenciales. Tiene modos de enrutado (p. ej. solo suscripción o «thrifty»), analítica de costes, MCP/A2A y modo remoto.",
    "como_lo_hace": "Se instala con `npm install -g omniroute`, con Docker (`diegosouzapw/omniroute`) o desde el código, y se conectan proveedores desde el panel web. Funciones avanzadas como el descifrado MITM transparente (TPROXY) instalan una CA local: úsalas con cuidado. Los proveedores marcados `tos: avoid` quedan fuera del enrutado automático por defecto.",
    "combina_con": [
@@ -39,7 +39,7 @@
    }
   },
   "claude-code-router": {
-   "que_es": "Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT. Es muy popular (~38k estrellas, v3.1.4).",
+   "que_es": "Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT.",
    "que_hace": "Conecta Claude Code, Codex, OpenCode, Kimi CLI, Kilo Code y otros clientes con los proveedores que elijas (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Moonshot, Mistral…), con enrutado, reintentos, rotación de claves y modelos de respaldo. Añade capacidades como visión, búsqueda web, herramientas MCP y ToolHub. Muestra registros de peticiones, rutas resueltas, latencia, tokens, coste estimado y cuotas por cliente.",
    "como_lo_hace": "Se usa como app de escritorio (Electron) o con `npm install -g @musistudio/claude-code-router` y `ccr ui` (Node.js 22+), y también con Docker en `127.0.0.1:3458`. Las claves de los proveedores se guardan en local.",
    "combina_con": [
@@ -80,7 +80,7 @@
    }
   },
   "claude-code-usage-monitor": {
-   "que_es": "Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Es popular (~9k estrellas, v4.0.0) y su último cambio es de julio de 2026.",
+   "que_es": "Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Su último cambio es de junio de 2026.",
    "que_hace": "Muestra en vivo el consumo de tokens, coste y mensajes por sesión, con previsiones de cuándo se alcanzará el límite y avisos. Captura los `rate_limits` oficiales mediante la statusline de Claude Code y, si no están disponibles, usa estimaciones locales etiquetadas. Ofrece planes predefinidos y un plan personalizado calculado con los últimos 8 días.",
    "como_lo_hace": "Se instala con `uv tool install claude-monitor` o `pip install claude-monitor` y se ejecuta con `claude-monitor`. Lee los registros locales de Claude Code con una interfaz Rich; no envía datos fuera.",
    "combina_con": [
@@ -121,7 +121,7 @@
    }
   },
   "repomix": {
-   "que_es": "Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT. Es madura y muy usada (~29k estrellas, v1.19.0) y tiene patrocinadores destacados en el README.",
+   "que_es": "Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT.",
    "que_hace": "Genera un archivo XML, Markdown o texto plano con la estructura y el contenido del repo, con recuento de tokens por archivo. Respeta `.gitignore`, detecta credenciales con Secretlint y puede comprimir el código con Tree-sitter para quedarse con firmas y estructura. Trabaja con repos remotos, puede actuar como servidor MCP y genera Agent Skills.",
    "como_lo_hace": "Se ejecuta con `npx repomix@latest`, `npm install -g repomix` o `brew install repomix`, o se usa en la web repomix.com. Está escrito en TypeScript y requiere Node.js. La carga de configuración de repos remotos está desactivada por defecto por seguridad.",
    "combina_con": [
@@ -169,7 +169,7 @@
    }
   },
   "graphify": {
-   "que_es": "Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Tiene un recuento de estrellas excepcionalmente alto (~149k), publica muy a menudo (v0.9.111) y ofrece un servicio de pago, Graphify Cloud.",
+   "que_es": "Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Publica versiones con mucha frecuencia y ofrece un servicio de pago, Graphify Cloud.",
    "que_hace": "Con `/graphify` en el asistente mapea el proyecto (código, docs, PDF, imágenes y vídeos) en un grafo que el agente consulta en lugar de usar grep. El código se analiza en local con Tree-sitter sin LLM; los documentos y medios usan el modelo de tu asistente. Puede funcionar como servidor MCP y usar Ollama para inferencia local.",
    "como_lo_hace": "Se instala con `pip install graphifyy` o `uv tool install graphifyy` (paquete oficial con doble «y»; otros `graphify*` de PyPI no están afiliados), con extras como `[mcp]` u `[ollama]`. Luego `graphify install` configura los agentes. Requiere Python 3.10+ y declara no tener telemetría.",
    "combina_con": [
@@ -215,7 +215,7 @@
    }
   },
   "codegraph": {
-   "que_es": "CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Es muy popular (~78k estrellas, v1.6.2) y prepara una plataforma alojada.",
+   "que_es": "CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Su autor prepara además una plataforma alojada.",
    "que_hace": "Construye un grafo del código (símbolos, llamadas, rutas de frameworks, puentes iOS/React Native) para que el agente obtenga contexto preciso con menos lecturas. Se sirve como MCP (`codegraph serve --mcp`) y mantiene el índice sincronizado mientras editas. El README incluye benchmarks propios con Claude.",
    "como_lo_hace": "Se instala con `npm i -g @colbymchenry/codegraph`; el instalador detecta y configura Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Copilot y otros. El núcleo está en Rust y el índice vive en `.codegraph/`. Recoge estadísticas de uso anónimas (sin código ni rutas), desactivables según la sección de telemetría.",
    "combina_con": [
@@ -257,7 +257,7 @@
    }
   },
   "codebase-memory-mcp": {
-   "que_es": "codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT. Es muy activo (~49k estrellas, v0.12.1).",
+   "que_es": "codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT.",
    "que_hace": "Conecta código, documentación, configuración e infraestructura en un grafo de conocimiento local persistente. Expone 17 herramientas MCP y ofrece resolución de tipos híbrida con LSP. Incluye un visor opcional (CBM Lens) y perfiles para agentes.",
    "como_lo_hace": "Es un binario nativo en C que se instala con un script (`install.sh` o `install.ps1`, que el README recomienda revisar antes), con Nix o compilando el código. `install` configura los clientes compatibles. Indexa y consulta en local sin telemetría.",
    "combina_con": [
@@ -292,7 +292,7 @@
    }
   },
   "gitnexus": {
-   "que_es": "GitNexus, indexador de código en grafo con herramientas MCP, CLI y explorador web, de @abhigyanpatwari. Licencia PolyForm Noncommercial 1.0.0, con licencia comercial aparte (GitHub muestra NOASSERTION). Es muy activo (~49k estrellas, v1.6.12).",
+   "que_es": "GitNexus, indexador de código en grafo con herramientas MCP, CLI y explorador web, de @abhigyanpatwari. Licencia PolyForm Noncommercial 1.0.0, con licencia comercial aparte (GitHub muestra NOASSERTION).",
    "que_hace": "Indexa dependencias, referencias y flujos de ejecución. Permite recorrer el grafo en el navegador y previsualizar renombrados semánticos.",
    "como_lo_hace": "Se ejecuta con `npx gitnexus analyze`, que además instala skills, registra hooks de Claude Code y escribe `AGENTS.md`/`CLAUDE.md`; `--index-only` evita esos cambios. `gitnexus setup` configura Claude Code, Cursor, Codex, OpenCode y otros. Requiere Node.js 22.18+ o 24.11+. El visor se conecta a gitnexus serve y reutiliza el índice existente.",
    "combina_con": [
@@ -335,7 +335,7 @@
    }
   },
   "tree-sitter": {
-   "que_es": "Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.",
+   "que_es": "Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Lo usan muchos editores y herramientas de programación.",
    "que_hace": "Construye un árbol sintáctico concreto de un archivo y lo actualiza eficientemente mientras se edita. Es lo bastante general para cualquier lenguaje, lo bastante rápido para cada pulsación y robusto ante errores de sintaxis. Es la base del resaltado, la navegación y el análisis estructural en editores y herramientas de IA.",
    "como_lo_hace": "El runtime está escrito en C puro sin dependencias, con bindings para Rust, Wasm y otros lenguajes. Las gramáticas se generan con la CLI (`tree-sitter generate`), que requiere Node.js para gramáticas en JavaScript.",
    "combina_con": [
@@ -377,7 +377,7 @@
    }
   },
   "ast-grep": {
-   "que_es": "ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT. Es activa (~17k estrellas, 0.51.2).",
+   "que_es": "ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT.",
    "que_hace": "Busca código con patrones escritos como código normal, usando `$VAR` como comodín para nodos del AST. Permite crear reglas de lint en YAML y aplicar reescrituras masivas. Soporta muchos lenguajes y tiene un playground online.",
    "como_lo_hace": "Se instala con `npm install --global @ast-grep/cli` (Node.js 20+), `pip install ast-grep-cli`, `brew` o `cargo install ast-grep --locked`. Está escrito en Rust sobre Tree-sitter.",
    "combina_con": [
@@ -413,7 +413,7 @@
    }
   },
   "swe-bench": {
-   "que_es": "SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT. Es estable (~6k estrellas, sin releases) y su último cambio es de septiembre de 2026.",
+   "que_es": "SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT. No publica releases y su último cambio es de septiembre de 2026.",
    "que_hace": "Ofrece datasets (SWE-bench, Verified, Lite, Multimodal) con issues y tests, y un arnés que aplica los parches generados y ejecuta los tests en contenedores. SWE-bench Multimodal v2 es open source con 480 tareas. sb-cli permite evaluar en la nube.",
    "como_lo_hace": "Se instala con `pip install -e .` y requiere Docker. El README recomienda una máquina x86_64 con al menos 120 GB libres, 16 GB de RAM y 8 núcleos; arm64 es experimental. Los resultados se guardan en `logs/evaluation/<run_id>/`.",
    "combina_con": [
@@ -448,7 +448,7 @@
    }
   },
   "floorplan": {
-   "que_es": "Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Es reciente (~5k estrellas, floorplan--v0.10.0).",
+   "que_es": "Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Se publicó en octubre de 2026.",
    "que_hace": "El agente lee el código y genera un mapa donde cada parte, archivo y petición web tiene un nombre en lenguaje llano y se ven sus conexiones, incluso entre varios repos. Muestra qué partes tocó cada cambio del agente y permite hacer preguntas desde el mapa.",
    "como_lo_hace": "Se instala como plugin con `claude plugin marketplace add haydenschmitty/floorplan` y `claude plugin install floorplan@floorplan`, o con `codex plugin add floorplan@floorplan`. Requiere Node.js 18+. Declara no usar hooks, servidores MCP ni dependencias y no descargar nada.",
    "combina_con": [
