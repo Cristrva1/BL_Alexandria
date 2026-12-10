@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "alexandria-docs",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["scripts/servir_vista_previa.py"],
+      "port": 8765,
+      "autoPort": true
+    }
+  ]
+}
