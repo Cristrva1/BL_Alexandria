@@ -38,6 +38,18 @@ def library(tmp_path, fichas, runs=None):
     return tmp_path
 
 
+def test_plantilla_traduce_el_prompt_y_conserva_los_literales(tmp_path):
+    protocolo = (ROOT / "curation/drive/PROTOCOLO.md").read_text(encoding="utf-8")
+    plantilla = protocolo.split("````markdown\n", 1)[1].split("\n````", 1)[0]
+    bloque = plantilla.split("**Prompt completo:**\n~~~~text\n", 1)[1].split("\n~~~~", 1)[0].casefold()
+    assert all(termino in bloque for termino in ("español", "literal", "comandos", "código", "configuración"))
+    assert "copiado sin cambios" not in bloque
+
+    informe = vb.validate(library(tmp_path, [plantilla]))
+    assert informe.errors == informe.warnings == []
+    assert informe.stats["fichas"] == 1
+
+
 def test_ids_from_urls():
     assert vb.id_from_url("https://x.com/a/status/123456789") == "X-123456789"
     assert vb.id_from_url("https://www.instagram.com/reel/DfLoqUWOuvy/?id=1") == "IG-DfLoqUWOuvy"
