@@ -46,7 +46,7 @@ Grupo **Fotogrametría con drones**: ODM ocupa la posición 2 de 2 (alternativa)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [WebODM](webodm.md) ⭐ recomendado | 60 | Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. |
+| 1 | [WebODM](webodm.md) ⭐ recomendado | 61 | Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. |
 | 2 | **ODM** (esta ficha) | 58 | Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. |
 
 ## Acceso, coste y equipo

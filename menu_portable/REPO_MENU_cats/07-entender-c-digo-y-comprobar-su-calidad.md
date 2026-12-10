@@ -91,7 +91,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala `@biomejs/biome` como dependencia de desarrollo y ejecuta `npx @biomejs/biome check --write`.
 **Qué comprobar:** Biome formatea y corrige los archivos y lista los problemas restantes.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `pre-commit`, `tailwindcss`, `claude-code`
+**Combina con:** `pre-commit`, `tailwindcss`, `claude-code`, `knip`
 
 ## `cli`
 role=app · exec=cloud · setup=easy · mcp=False · prov=— · tags=code,go
@@ -184,6 +184,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `codex`, `headroom`, `floorplan`
 **Alternativas (elige una):** `codebase-memory-mcp`, `serena`, `graphify`
+
+## `dependency-cruiser`
+role=app · exec=local · setup=medium · mcp=False · prov=— · tags=javascript,typescript,arquitectura,dependencias
+
+**Qué es:** Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.
+**Stack:** JavaScript, Makefile, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El ejercicio funciona sin clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La ruta básica funciona en el equipo sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Licencia MIT. El análisis de archivos se realiza en tu equipo sin pago obligatorio.
+- Equipo: Equipo normal; revisar dependencias. La versión 18.9.1 declara Node 22, Node 24 o desde Node 26. Primera prueba sin GPU.
+**Repo:** https://github.com/sverweij/dependency-cruiser
+
+**Instalación** [+]:
+
+```
+npm install --save-dev dependency-cruiser
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño.
+**Evita si:** Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.
+**Primera prueba propuesta:** Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar.
+**Qué comprobar:** El primer informe señala un ciclo y el segundo se queda sin infracciones.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `graphify`, `vitest`, `pre-commit`
 
 ## `floorplan`
 role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=codigo,skill,javascript
@@ -340,7 +370,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Indexa primero solo código y consulta qué funciones dependen de un módulo
 **Qué comprobar:** Cada relación se puede contrastar con un archivo o símbolo
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `tree-sitter`, `ollama`, `graphrag`
+**Combina con:** `claude-code`, `tree-sitter`, `ollama`, `graphrag`, `dependency-cruiser`
 **Alternativas (elige una):** `codegraph`, `serena`, `codebase-memory-mcp`
 
 ## `hishel`
@@ -371,6 +401,36 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.
 **Qué comprobar:** La segunda consulta se sirve de la caché cuando las reglas lo permiten.
 Revisión documental individual; instalación no ejecutada por Alexandría.
+
+## `knip`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=javascript,typescript,dependencias,código sin uso
+
+**Qué es:** Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El ejercicio funciona sin clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La ruta básica funciona en el equipo sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Licencia ISC. La revisión local funciona sin cuenta o servicio de pago.
+- Equipo: Equipo normal; revisar dependencias. Knip 6.55.0 declara Node ^20.19.0 o >=22.12.0. La primera prueba usa archivos pequeños.
+**Repo:** https://github.com/webpro-nl/knip
+
+**Instalación** [+]:
+
+```
+npm run knip
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba.
+**Evita si:** Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento.
+**Primera prueba propuesta:** Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada.
+**Qué comprobar:** Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `biome`, `vitest`, `pre-commit`
 
 ## `lazygit`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=cli,go,git,terminal
@@ -881,4 +941,4 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.
 **Qué comprobar:** Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `playwright`, `semgrep`, `sonarqube`
+**Combina con:** `playwright`, `semgrep`, `sonarqube`, `knip`, `dependency-cruiser`

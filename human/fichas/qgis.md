@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,6 +34,7 @@ Escrito en C++ con Qt; usa GDAL/OGR, PROJ y GEOS. Se instala desde qgis.org para
 | [MapLibre GL JS](maplibre.md) | QGIS puede generar teselas vectoriales que MapLibre muestra en la web (combinación por arquitectura). | Genera las teselas desde QGIS; después configura la fuente en MapLibre. |
 | [WebODM](webodm.md) | Las ortofotos y modelos de elevación generados con WebODM se analizan en QGIS (combinación por arquitectura). | Procesa las imágenes en WebODM; después descarga los GeoTIFF y ábrelos en QGIS. |
 | [DuckDB](duckdb.md) | DuckDB con su extensión espacial prepara GeoParquet o tablas espaciales que QGIS abre directamente (combinación por arquitectura). | Exporta desde DuckDB a GeoParquet o GeoPackage; después cárgalo en QGIS. |
+| [Natural Earth Vector](natural-earth-vector.md) | Combinación recíproca: Natural Earth Vector lo enlaza como «Abre la capa para filtrar y dar estilo a las entidades que necesitas». | Orden indicado desde Natural Earth Vector: Descarga el GeoJSON antes de cargarlo como capa vectorial. |
 
 **Notas:** Curva de aprendizaje alta para análisis avanzado; la documentación oficial y los tutoriales de la comunidad son amplios.
 

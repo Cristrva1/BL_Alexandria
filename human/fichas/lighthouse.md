@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 65/100 · métricas del 2026-12-08 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-08 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

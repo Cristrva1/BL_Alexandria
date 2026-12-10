@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender código y comprobar su calidad
 
-Categoría 7 completa (29 repos, 3 subcategorías). Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 completa (31 repos, 3 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,23 +18,25 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `graphify` | codigo | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | recomendado |
+| `graphify` | codigo | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `codegraph` | codigo | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 66 | MIT (OSI permisiva) | alternativa |
 | `codebase-memory-mcp` | codigo | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
-| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
-| `gitnexus` | codigo | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 56 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
+| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `gitnexus` | codigo | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 55 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
 | `floorplan` | codigo | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `repomix` | codigo | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 | `ruff` | calidad | Linter y formateador de Python extremadamente rápido escrito en Rust… | 1 Básico | 75 | MIT (OSI permisiva) | sin grupo |
-| `biome` | calidad | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `biome` | calidad | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `knip` | calidad | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o… | 1 Básico | 71 | ISC (OSI permisiva) | sin grupo |
 | `open-code-review` | calidad | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `vitest` | calidad | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 69 | MIT (OSI permisiva) | sin grupo |
-| `lighthouse` | calidad | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `vitest` | calidad | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
+| `lighthouse` | calidad | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gitleaks` | calidad | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 63 | MIT (OSI permisiva) | recomendado |
-| `ast-grep` | calidad | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
-| `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
+| `ast-grep` | calidad | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
 | `trufflehog` | calidad | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 61 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `sonarqube` | calidad | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 57 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `dependency-cruiser` | calidad | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
 | `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 51 | MIT (OSI permisiva) | sin grupo |
 | `openai-python` | herramientas | SDK oficial de OpenAI para Python, tipado, con chat, embeddings, imágenes… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cli` | herramientas | CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
@@ -54,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### graphify (`graphify`)
 
-- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 75/100 · recomendado en «Mapas e índices de código para agentes»
+- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Mapas e índices de código para agentes»
 - **Qué es:** Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Tiene un recuento de estrellas excepcionalmente alto (~149k), publica muy a menudo (v0.9.111) y ofrece…
 - **Cuándo elegirlo:** Casos: Explorar impacto de un cambio; Relacionar documentación y estructura de código.
 - **Requisitos:** nivel 2: preparación media; Python 3.10+; uv o pipx; carpeta de código; hardware prerequisites; API de IA: opcional; Python 3.10+; uv o pipx; carpeta de código.
@@ -65,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   graphify install               # detects your assistant and registers the skill
   ```
 - **Primera prueba propuesta (no ejecutada):** Indexa primero solo código y consulta qué funciones dependen de un módulo Éxito: Cada relación se puede contrastar con un archivo o símbolo
-- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag]
+- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag], `dependency-cruiser` [7/calidad]
 - **Alternativas:** `codegraph`, `codebase-memory-mcp`, `repomix`, `serena`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido. El paquete es graphifyy; el soporte Antigravity es explícito; la extracción semántica y la de código no tienen los mismos costes.
 
@@ -95,7 +97,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tree-sitter (`tree-sitter`)
 
-- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
 - **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
@@ -106,7 +108,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GitNexus (`gitnexus`)
 
-- **Repo:** https://github.com/abhigyanpatwari/GitNexus · PolyForm-Noncommercial-1.0.0 · nivel 1 · 56/100
+- **Repo:** https://github.com/abhigyanpatwari/GitNexus · PolyForm-Noncommercial-1.0.0 · nivel 1 · 55/100
 - **Qué es:** GitNexus, indexador de código en grafo con herramientas MCP, CLI y explorador web, de @abhigyanpatwari. Licencia PolyForm Noncommercial 1.0.0, con licencia comercial aparte (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Necesitas seguir un flujo de ejecución en el visor y revisar un renombrado semántico sobre el mismo índice.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22.18+ en 22.x o 24.11+; repositorio de prueba; hardware prerequisites; API de IA: no; Node 22.18+ en 22.x o 24.11+; repositorio de prueba.
@@ -164,14 +166,24 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Biome (`biome`)
 
-- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 72/100
+- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 73/100
 - **Qué es:** Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome. Muy activa y adoptada en proyectos web.
 - **Cuándo elegirlo:** Casos: sustituir ESLint y Prettier en un proyecto web por una sola herramienta; formatear y revisar el código que genera un agente antes de abrir un PR.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev --save-exact @biomejs/biome` — fuente: https://github.com/biomejs/biome/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala `@biomejs/biome` como dependencia de desarrollo y ejecuta `npx @biomejs/biome check --write`. Éxito: Biome formatea y corrige los archivos y lista los problemas restantes.
-- **Combina con:** `pre-commit`, `tailwindcss` [9/estilos], `claude-code` [20/terminal]
+- **Combina con:** `pre-commit`, `tailwindcss` [9/estilos], `claude-code` [20/terminal], `knip`
 - **Riesgos y avisos:** Algunos plugins de ESLint no tienen equivalente en Biome: revisa las reglas que necesitas antes de migrar.
+
+### Knip (`knip`)
+
+- **Repo:** https://github.com/webpro-nl/knip · ISC · nivel 1 · 71/100
+- **Qué es:** Herramienta de análisis de uso para código y dependencias de JavaScript y TypeScript.
+- **Cuándo elegirlo:** Casos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba. Evítalo si Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no; Node 24 para repetir el ejercicio y package.json en la carpeta de prueba..
+- **Instalación (documentada en la fuente; no ejecutada):** `npm run knip` — fuente: https://knip.dev/overview/getting-started
+- **Primera prueba propuesta (no ejecutada):** Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada. Éxito: Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.
+- **Combina con:** `biome`, `vitest`, `pre-commit`
 
 ### Open Code Review (`open-code-review`)
 
@@ -185,17 +197,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Vitest (`vitest`)
 
-- **Repo:** https://github.com/vitest-dev/vitest · MIT · nivel 3 · 69/100
+- **Repo:** https://github.com/vitest-dev/vitest · MIT · nivel 3 · 70/100
 - **Qué es:** Herramienta de pruebas para proyectos JavaScript y TypeScript.
 - **Cuándo elegirlo:** Casos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía. Evítalo si Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, necesita GPU; TypeScript, package.json; API de IA: no; Uso de npm y una versión compatible de Node.js..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -D vitest` — fuente: https://vitest.dev/guide/
 - **Primera prueba propuesta (no ejecutada):** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo. Éxito: Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
-- **Combina con:** `playwright` [32/bibliotecas], `semgrep` [16/defensa], `sonarqube`
+- **Combina con:** `playwright` [32/bibliotecas], `semgrep` [16/defensa], `sonarqube`, `knip`, `dependency-cruiser`
 
 ### Lighthouse (`lighthouse`)
 
-- **Repo:** https://github.com/GoogleChrome/lighthouse · Apache-2.0 · nivel 1 · 65/100
+- **Repo:** https://github.com/GoogleChrome/lighthouse · Apache-2.0 · nivel 1 · 64/100
 - **Qué es:** Auditor de páginas web incluido en Chrome DevTools y disponible como herramienta de automatización.
 - **Cuándo elegirlo:** Casos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio. Evítalo si Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript, package.json; API de IA: no; Chrome actualizado para la ruta DevTools. Node y Chromium compatibles para CLI..
@@ -217,7 +229,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ast-grep (`ast-grep`)
 
-- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 61/100
+- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 62/100
 - **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT. Es activa (~17k estrellas, 0.51.2).
 - **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
 - **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
@@ -229,7 +241,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pre-commit (`pre-commit`)
 
-- **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 61/100
+- **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 62/100
 - **Qué es:** Framework de hooks de git de código abierto (MIT) mantenido por Anthony Sottile y la comunidad pre-commit desde 2014. Muy maduro y ampliamente adoptado.
 - **Cuándo elegirlo:** Casos: obligar a pasar formato, lint y escaneo de secretos antes de cada commit; aplicar las mismas comprobaciones en local y en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, setup.py; API de IA: no.
@@ -261,6 +273,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ruff`, `claude-code` [20/terminal], `coolify` [22/infraestructura], `vitest`
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): semgrep.
+
+### dependency-cruiser (`dependency-cruiser`)
+
+- **Repo:** https://github.com/sverweij/dependency-cruiser · MIT · nivel 2 · 55/100
+- **Qué es:** Analizador de dependencias y reglas de arquitectura para módulos de JavaScript y TypeScript.
+- **Cuándo elegirlo:** Casos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño. Evítalo si Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.
+- **Requisitos:** nivel 2: preparación media; JavaScript, Makefile, package.json; API de IA: no; Node 22, Node 24 o desde Node 26 y un proyecto de prueba..
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev dependency-cruiser` — fuente: https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md
+- **Primera prueba propuesta (no ejecutada):** Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar. Éxito: El primer informe señala un ciclo y el segundo se queda sin infracciones.
+- **Combina con:** `graphify` [7/codigo], `vitest`, `pre-commit`
 
 ### SWE-bench (`swe-bench`)
 

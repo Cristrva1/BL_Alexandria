@@ -1,6 +1,6 @@
 # Alexandría para agentes · Recursos y casos de uso
 
-Categoría 10 «Dashboards, analítica y mapas» › subcategoría `recursos`. 3 repos. Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 «Dashboards, analítica y mapas» › subcategoría `recursos`. 3 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10&sub=recursos · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `awesome-dataviz` | Directorio curado de herramientas, librerías y recursos de visualización de… | 1 Básico | 57 | CC-BY-4.0 (OSI permisiva) | sin grupo |
-| `awesome-bigdata` | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
+| `awesome-bigdata` | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
 | `data-analyst-roadmap` | Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y… | 1 Básico | 37 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -39,7 +39,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-bigdata (`awesome-bigdata`)
 
-- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 55/100
+- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 56/100
 - **Qué es:** Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT. Tiene ~15k estrellas y recibe contribuciones activas.
 - **Cuándo elegirlo:** Casos: Explorar el ecosistema de datos; Comparar motores antes de montar infraestructura.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; problema de datos definido; hardware prerequisites; API de IA: no; Navegador; problema de datos definido.

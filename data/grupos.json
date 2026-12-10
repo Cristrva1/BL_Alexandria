@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -179,7 +179,7 @@
     {
      "id": "claude-code",
      "posicion": 6,
-     "puntuacion": 57.7,
+     "puntuacion": 57.6,
      "papel": "alternativa",
      "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes.",
      "cuando_origen": "curado",
@@ -1042,7 +1042,7 @@
     {
      "id": "graphify",
      "posicion": 1,
-     "puntuacion": 74.7,
+     "puntuacion": 74.5,
      "papel": "recomendado",
      "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable.",
      "cuando_origen": "curado",
@@ -1051,7 +1051,7 @@
     {
      "id": "codegraph",
      "posicion": 2,
-     "puntuacion": 66.0,
+     "puntuacion": 65.8,
      "papel": "alternativa",
      "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias.",
      "cuando_origen": "curado",
@@ -1060,7 +1060,7 @@
     {
      "id": "codebase-memory-mcp",
      "posicion": 3,
-     "puntuacion": 58.2,
+     "puntuacion": 58.3,
      "papel": "alternativa",
      "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens.",
      "cuando_origen": "curado",
@@ -1780,7 +1780,7 @@
     {
      "id": "echarts",
      "posicion": 1,
-     "puntuacion": 70.9,
+     "puntuacion": 71.1,
      "papel": "recomendado",
      "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas.",
      "cuando_origen": "curado",
@@ -1789,7 +1789,7 @@
     {
      "id": "d3",
      "posicion": 2,
-     "puntuacion": 70.0,
+     "puntuacion": 70.2,
      "papel": "alternativa",
      "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG.",
      "cuando_origen": "curado",
@@ -1798,7 +1798,7 @@
     {
      "id": "recharts",
      "posicion": 3,
-     "puntuacion": 69.4,
+     "puntuacion": 69.7,
      "papel": "alternativa",
      "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas.",
      "cuando_origen": "curado",
@@ -1807,7 +1807,7 @@
     {
      "id": "chart-js",
      "posicion": 4,
-     "puntuacion": 64.6,
+     "puntuacion": 64.9,
      "papel": "alternativa",
      "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración.",
      "cuando_origen": "curado",
@@ -2549,7 +2549,7 @@
     {
      "id": "plantuml",
      "posicion": 3,
-     "puntuacion": 54.9,
+     "puntuacion": 54.8,
      "papel": "alternativa",
      "cuando": "Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto.",
      "cuando_origen": "plantilla",
@@ -3330,7 +3330,7 @@
     {
      "id": "umami",
      "posicion": 1,
-     "puntuacion": 74.2,
+     "puntuacion": 74.4,
      "papel": "recomendado",
      "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics.",
      "cuando_origen": "plantilla",
@@ -3339,7 +3339,7 @@
     {
      "id": "plausible",
      "posicion": 2,
-     "puntuacion": 59.8,
+     "puntuacion": 60.1,
      "papel": "alternativa",
      "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada.",
      "cuando_origen": "plantilla",
@@ -3348,7 +3348,7 @@
     {
      "id": "matomo",
      "posicion": 3,
-     "puntuacion": 57.8,
+     "puntuacion": 58.2,
      "papel": "alternativa",
      "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos.",
      "cuando_origen": "plantilla",
@@ -3420,7 +3420,7 @@
     {
      "id": "superset",
      "posicion": 1,
-     "puntuacion": 82.4,
+     "puntuacion": 82.5,
      "papel": "recomendado",
      "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau.",
      "cuando_origen": "plantilla",
@@ -3429,7 +3429,7 @@
     {
      "id": "metabase",
      "posicion": 2,
-     "puntuacion": 67.0,
+     "puntuacion": 67.1,
      "papel": "alternativa",
      "cuando": "Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL.",
      "cuando_origen": "plantilla",
@@ -3438,7 +3438,7 @@
     {
      "id": "redash",
      "posicion": 3,
-     "puntuacion": 57.9,
+     "puntuacion": 58.4,
      "papel": "alternativa",
      "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards.",
      "cuando_origen": "plantilla",
@@ -4540,7 +4540,7 @@
     {
      "id": "gitleaks",
      "posicion": 1,
-     "puntuacion": 62.9,
+     "puntuacion": 63.3,
      "papel": "recomendado",
      "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI.",
      "cuando_origen": "plantilla",
@@ -4574,7 +4574,7 @@
     {
      "id": "gods-eye-view",
      "posicion": 1,
-     "puntuacion": 68.7,
+     "puntuacion": 68.9,
      "papel": "recomendado",
      "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador.",
      "cuando_origen": "plantilla",
@@ -4583,7 +4583,7 @@
     {
      "id": "osiris",
      "posicion": 2,
-     "puntuacion": 52.9,
+     "puntuacion": 53.2,
      "papel": "alternativa",
      "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales.",
      "cuando_origen": "plantilla",
@@ -5016,7 +5016,7 @@
     {
      "id": "leaflet",
      "posicion": 1,
-     "puntuacion": 70.6,
+     "puntuacion": 70.9,
      "papel": "recomendado",
      "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins.",
      "cuando_origen": "plantilla",
@@ -5025,7 +5025,7 @@
     {
      "id": "maplibre",
      "posicion": 2,
-     "puntuacion": 67.4,
+     "puntuacion": 67.7,
      "papel": "alternativa",
      "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia.",
      "cuando_origen": "plantilla",
@@ -5118,7 +5118,7 @@
     {
      "id": "sherlock",
      "posicion": 1,
-     "puntuacion": 66.9,
+     "puntuacion": 67.2,
      "papel": "recomendado",
      "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas.",
      "cuando_origen": "plantilla",
@@ -5127,7 +5127,7 @@
     {
      "id": "maigret",
      "posicion": 2,
-     "puntuacion": 63.2,
+     "puntuacion": 63.4,
      "papel": "alternativa",
      "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles.",
      "cuando_origen": "plantilla",
@@ -5356,7 +5356,7 @@
     {
      "id": "webodm",
      "posicion": 1,
-     "puntuacion": 60.2,
+     "puntuacion": 60.7,
      "papel": "recomendado",
      "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap.",
      "cuando_origen": "plantilla",
@@ -5365,7 +5365,7 @@
     {
      "id": "odm",
      "posicion": 2,
-     "puntuacion": 58.1,
+     "puntuacion": 58.5,
      "papel": "alternativa",
      "cuando": "Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación.",
      "cuando_origen": "plantilla",

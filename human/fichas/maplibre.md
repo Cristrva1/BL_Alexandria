@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -33,6 +33,7 @@ Escrito en TypeScript con WebGL2; se carga desde npm (`maplibre-gl`) o CDN. Nece
 | [deck.gl](deck-gl.md) | deck.gl se integra con MapLibre como mapa base para añadir capas de datos en GPU. | Crea el mapa MapLibre; después añade el overlay de deck.gl. |
 | [kepler.gl](kepler-gl.md) | kepler.gl usa MapLibre GL como motor de mapa base. | Instala kepler.gl junto a maplibre-gl según su guía. |
 | [QGIS](qgis.md) | QGIS genera teselas vectoriales y datos que MapLibre publica en la web (combinación por arquitectura). | Prepara y exporta desde QGIS; después configura las fuentes en MapLibre. |
+| [Natural Earth Vector](natural-earth-vector.md) | Combinación recíproca: Natural Earth Vector lo enlaza como «Muestra la colección como fuente vectorial de un mapa web con sus propios estilos». | Orden indicado desde Natural Earth Vector: Confirma el archivo y sus atributos antes de definir el estilo del mapa. |
 
 **Notas:** Alternativas (elige una): leaflet.
 
@@ -47,7 +48,7 @@ Grupo **Mapas web interactivos**: MapLibre GL JS ocupa la posición 2 de 2 (alte
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Leaflet](leaflet.md) ⭐ recomendado | 71 | Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins. |
-| 2 | **MapLibre GL JS** (esta ficha) | 67 | Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. |
+| 2 | **MapLibre GL JS** (esta ficha) | 68 | Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. |
 
 ## Acceso, coste y equipo
 

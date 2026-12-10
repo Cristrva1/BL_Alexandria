@@ -1,0 +1,122 @@
+{
+ "batch": "altas-drive-2026-12-10",
+ "checked_at": "2026-12-10",
+ "method": "Identidades, manifiestos, distribución y avisos. Pruebas sintéticas de dos herramientas y comprobación reproducible del archivo GeoJSON.",
+ "repos": {
+  "knip": {
+   "que_es": "Herramienta de análisis de uso para código y dependencias de JavaScript y TypeScript.",
+   "que_hace": "Enumera archivos, exportaciones y paquetes que parecen quedar fuera del recorrido que analizó.",
+   "como_lo_hace": "Sigue puntos de entrada, importaciones y configuraciones de frameworks y reúne los hallazgos en un informe.",
+   "combina_con": [
+    {
+     "id": "biome",
+     "motivo": "Aplica reglas de calidad y formato al código que conserves.",
+     "orden_instalacion": "Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante.",
+     "orden_instalacion": "Ejecuta las pruebas antes y después de cada retiro."
+    },
+    {
+     "id": "pre-commit",
+     "motivo": "Ejecuta verificaciones acordadas en el repositorio una vez que el informe tenga pocos falsos positivos.",
+     "orden_instalacion": "Ajusta el análisis de Knip con datos de prueba antes de añadirlo al flujo de Git."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/webpro-nl/knip/blob/main/README.md",
+    "https://knip.dev/overview/getting-started",
+    "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+    "https://www.npmjs.com/package/knip/v/6.55.0",
+    "https://github.com/webpro-nl/knip/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "webpro-nl/knip",
+    "archived": false,
+    "pushed_at": "2026-12-10",
+    "license": "ISC",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-10",
+    "latest_release": "knip@6.55.0 (2026-12-09)"
+   }
+  },
+  "dependency-cruiser": {
+   "que_es": "Analizador de dependencias y reglas de arquitectura para módulos de JavaScript y TypeScript.",
+   "que_hace": "Muestra relaciones de importación, valida reglas e identifica ciclos y dependencias entre capas.",
+   "como_lo_hace": "Recorre los archivos y sus importaciones, forma un grafo y compara sus enlaces con una configuración de reglas.",
+   "combina_con": [
+    {
+     "id": "graphify",
+     "motivo": "Consulta un mapa del proyecto antes de acordar qué dependencias se permiten.",
+     "orden_instalacion": "Prepara primero el mapa y después convierte una restricción acordada en regla comprobable."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Verifica que quitar un ciclo no cambie el resultado que espera la aplicación.",
+     "orden_instalacion": "Ejecuta pruebas de comportamiento antes y después de corregir las importaciones."
+    },
+    {
+     "id": "pre-commit",
+     "motivo": "Ejecuta una regla que el equipo ya haya verificado en su flujo local de Git.",
+     "orden_instalacion": "Prueba el informe y el código de salida antes de convertirlo en una comprobación del repositorio."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+    "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+    "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/rules-reference.md",
+    "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+    "https://www.npmjs.com/package/dependency-cruiser/v/18.9.1",
+    "https://github.com/sverweij/dependency-cruiser/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "sverweij/dependency-cruiser",
+    "archived": false,
+    "pushed_at": "2026-12-08",
+    "license": "MIT",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-10",
+    "latest_release": "v18.9.1 (2026-12-08)"
+   }
+  },
+  "natural-earth-vector": {
+   "que_es": "Colección de archivos cartográficos vectoriales para mapas generales.",
+   "que_hace": "Proporciona datos culturales y físicos en capas de diferentes escalas.",
+   "como_lo_hace": "Distribuye entidades geográficas con atributos en formatos compatibles con visores y herramientas de cartografía.",
+   "combina_con": [
+    {
+     "id": "qgis",
+     "motivo": "Abre la capa para filtrar y dar estilo a las entidades que necesitas.",
+     "orden_instalacion": "Descarga el GeoJSON antes de cargarlo como capa vectorial."
+    },
+    {
+     "id": "leaflet",
+     "motivo": "Dibuja la capa de países en una página de ejemplo con interacciones sencillas.",
+     "orden_instalacion": "Comprueba el GeoJSON y después añádelo a tu mapa Leaflet."
+    },
+    {
+     "id": "maplibre",
+     "motivo": "Muestra la colección como fuente vectorial de un mapa web con sus propios estilos.",
+     "orden_instalacion": "Confirma el archivo y sus atributos antes de definir el estilo del mapa."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+    "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+    "https://www.naturalearthdata.com/about/terms-of-use/",
+    "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2"
+   ],
+   "github": {
+    "name_with_owner": "nvkelso/natural-earth-vector",
+    "archived": false,
+    "pushed_at": "2024-04-22",
+    "license": "NOASSERTION",
+    "primary_language": "HTML",
+    "checked_at": "2026-12-10",
+    "latest_release": "v5.1.2 (2022-05-13)"
+   }
+  }
+ }
+}

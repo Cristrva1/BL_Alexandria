@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-09.
+Revisión: 2026-12-10.
 
 ## Diez reglas para empezar
 
@@ -1513,12 +1513,13 @@ Usa skills para escribir publicaciones, planificar la semana y auditar tu perfil
 2. Pasa cada borrador por una revisión que quite las muletillas típicas de la IA.
 3. Publica tú o programa con una herramienta como Postiz conectada por los canales oficiales.
 4. Evita automatizar comentarios en cuentas ajenas o respuestas sin revisión.
+5. Escribe primero un borrador corto. Abre otra sesión y pídele que lo lea como una persona que llega sin contexto. Pide que explique cuál entiende que es tu tesis y señale el primer punto confuso. Revisa el borrador por tu cuenta a partir de esas observaciones.
 
 **Por qué ayuda:** Ahorra tiempo de redacción sin arriesgar la cuenta por actividad automatizada.
 
 **Antes de usarla:** LinkedIn prohíbe los bots y otras redes limitan la automatización; las funciones que comentan o responden solas pueden provocar bloqueos.
 
-Fuentes: [Repositorio de LinkedIn Agent](https://github.com/Jakeschincariol/linkedin-agent-skill) · [Repositorio de instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) · [Repositorio de Postiz](https://github.com/gitroomhq/postiz-app)
+Fuentes: [Repositorio de LinkedIn Agent](https://github.com/Jakeschincariol/linkedin-agent-skill) · [Repositorio de instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) · [Repositorio de Postiz](https://github.com/gitroomhq/postiz-app) · [Felix Rieseberg: usar una sesión separada como primera lectora](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/)
 
 ### Revisar un video con un mosaico de fotogramas
 

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Dashboards, analítica y mapas
 
-Categoría 10 completa (34 repos, 6 subcategorías). Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 completa (35 repos, 6 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,23 +19,23 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `umami` | producto | Analítica web y de producto respetuosa con la privacidad, sin cookies… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
-| `posthog` | producto | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 71 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `posthog` | producto | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 72 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
 | `plausible` | producto | Analítica web ligera, sin cookies y centrada en la privacidad, en la nube o… | 2 Intermedio | 60 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `matomo` | producto | Alternativa open source a Google Analytics con control total de los datos. | 2 Intermedio | 58 | GPL-3.0 (OSI copyleft) | alternativa |
 | `superset` | bi | Plataforma de exploración y visualización de datos de Apache, alternativa… | 2 Intermedio | 82 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grafana` | bi | Plataforma de visualización y observabilidad para métricas, logs y trazas de… | 2 Intermedio | 80 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `auto-ontology` | bi | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `metabase` | bi | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 67 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
+| `evidence` | bi | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `redash` | bi | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | alternativa |
-| `evidence` | bi | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 57 | MIT (OSI permisiva) | sin grupo |
 | `wrenai` | bi | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica… | 2 Intermedio | 56 | Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0) (OSI copyleft) | sin grupo |
 | `echarts` | graficos | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `d3` | graficos | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y… | 2 Intermedio | 70 | ISC (OSI permisiva) | alternativa |
-| `recharts` | graficos | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
+| `recharts` | graficos | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
 | `chart-js` | graficos | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 65 | MIT (OSI permisiva) | alternativa |
-| `uplot` | graficos | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
+| `uplot` | graficos | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `awesome-dataviz` | recursos | Directorio curado de herramientas, librerías y recursos de visualización de… | 1 Básico | 57 | CC-BY-4.0 (OSI permisiva) | sin grupo |
-| `awesome-bigdata` | recursos | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
+| `awesome-bigdata` | recursos | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
 | `data-analyst-roadmap` | recursos | Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y… | 1 Básico | 37 | MIT (OSI permisiva) | sin grupo |
 | `gods-eye-view` | osint | Visualizador geoespacial en un globo 3D que reúne fuentes abiertas para… | 2 Intermedio | 69 | MIT (solo código) (OSI permisiva) | recomendado |
 | `sherlock` | osint | CLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios… | 1 Básico | 67 | MIT (OSI permisiva) | recomendado |
@@ -43,15 +43,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `maigret` | osint | Recopila un dossier sobre una persona a partir de un nombre de usuario… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `osiris` | osint | Panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
 | `pythia` | osint | Plataforma local que reúne fuentes de actualidad y genera escenarios con… | 3 Avanzado | 48 | MIT (OSI permisiva) | sin grupo |
-| `recon-ng` | osint | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 44 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `recon-ng` | osint | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 45 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `leaflet` | geoespacial | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de… | 2 Intermedio | 71 | BSD-2-Clause (OSI permisiva) | recomendado |
-| `kepler.gl` | geoespacial | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 69 | MIT (OSI permisiva) | sin grupo |
-| `deck.gl` | geoespacial | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 68 | MIT (OSI permisiva) | sin grupo |
-| `maplibre` | geoespacial | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | alternativa |
-| `qgis` | geoespacial | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 64 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `webodm` | geoespacial | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el… | 3 Avanzado | 60 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `deck.gl` | geoespacial | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
+| `kepler.gl` | geoespacial | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 70 | MIT (OSI permisiva) | sin grupo |
+| `maplibre` | geoespacial | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 68 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `qgis` | geoespacial | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 66 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `webodm` | geoespacial | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el… | 3 Avanzado | 61 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `odm` | geoespacial | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `globalbuildingatlas` | geoespacial | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 33 | MIT + Commons Clause (source-available) | sin grupo |
+| `globalbuildingatlas` | geoespacial | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 35 | MIT + Commons Clause (source-available) | sin grupo |
+| `natural-earth-vector` | geoespacial | Descarga capas vectoriales de dominio público para crear mapas de países… | 1 Básico | 31 | Dominio público (Natural Earth) (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -77,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### posthog (`posthog`)
 
-- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 71/100
+- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 72/100
 - **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION). Es muy activa (~41k estrellas).
 - **Cuándo elegirlo:** Casos: Entender abandono en un flujo de registro; Revisar errores y sesiones de una app.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta y región de datos; SDK o snippet; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Cuenta y región de datos; SDK o snippet; cliente MCP opcional.
@@ -157,6 +158,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `superset`, `redash`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): superset, redash. El repositorio contiene varias ediciones; revisa qué funciones de permisos y embedding incluye tu ruta.
 
+### Evidence (`evidence`)
+
+- **Repo:** https://github.com/evidence-dev/evidence · MIT · nivel 1 · 58/100
+- **Qué es:** Herramienta de BI de código abierto (MIT) de Evidence (evidence.dev), con plataforma de publicación comercial (Evidence Studio). Activa.
+- **Cuándo elegirlo:** Casos: publicar informes de negocio versionados en git; generar dashboards con SQL que un agente de código puede editar.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://evidence.studio/install.sh | sh` — fuente: https://github.com/evidence-dev/evidence/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Evidence con el script del README, crea un proyecto de ejemplo y abre el servidor local. Éxito: Ves un informe con gráficos generados a partir de las consultas SQL del Markdown.
+- **Combina con:** `duckdb` [25/datos], `claude-code` [20/terminal], `supabase` [22/infraestructura]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas cercanas en el catálogo: metabase, superset.
+
 ### Redash (`redash`)
 
 - **Repo:** https://github.com/getredash/redash · BSD-2-Clause · nivel 2 · 58/100 · alternativa en «BI y dashboards»
@@ -168,17 +180,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `duckdb` [25/datos], `supabase` [22/infraestructura], `activepieces` [1/motores]
 - **Alternativas:** `superset`, `metabase`
 - **Riesgos y avisos:** Alternativas (elige una): metabase, superset. La facilidad de consumir un dashboard no elimina la necesidad de preparar consultas y conexiones correctas.
-
-### Evidence (`evidence`)
-
-- **Repo:** https://github.com/evidence-dev/evidence · MIT · nivel 1 · 57/100
-- **Qué es:** Herramienta de BI de código abierto (MIT) de Evidence (evidence.dev), con plataforma de publicación comercial (Evidence Studio). Activa.
-- **Cuándo elegirlo:** Casos: publicar informes de negocio versionados en git; generar dashboards con SQL que un agente de código puede editar.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://evidence.studio/install.sh | sh` — fuente: https://github.com/evidence-dev/evidence/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Evidence con el script del README, crea un proyecto de ejemplo y abre el servidor local. Éxito: Ves un informe con gráficos generados a partir de las consultas SQL del Markdown.
-- **Combina con:** `duckdb` [25/datos], `claude-code` [20/terminal], `supabase` [22/infraestructura]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas cercanas en el catálogo: metabase, superset.
 
 ### WrenAI (`wrenai`)
 
@@ -224,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Recharts (`recharts`)
 
-- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 69/100 · alternativa en «Librerías de gráficos»
+- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
 - **Qué es:** Recharts, librería de gráficos para React construida con D3. Licencia MIT. Es madura (~28k estrellas, v3.10.1).
 - **Cuándo elegirlo:** Casos: Visualizar una serie de ventas; Comparar categorías en un dashboard React.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; react-is compatible; datos de prueba; hardware prerequisites; API de IA: no; React; Node; react-is compatible; datos de prueba.
@@ -253,7 +254,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### uPlot (`uplot`)
 
-- **Repo:** https://github.com/leeoniya/uPlot · MIT · nivel 2 · 56/100
+- **Repo:** https://github.com/leeoniya/uPlot · MIT · nivel 2 · 57/100
 - **Qué es:** μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT. Es madura (~11k estrellas, 1.6.32).
 - **Cuándo elegirlo:** Casos: Mostrar métricas temporales de un sensor; Comparar rendimiento de gráficas con tus propios datos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; datos temporales ordenados; estilos y build distribuidos; hardware prerequisites; API de IA: no; JavaScript; datos temporales ordenados; estilos y build distribuidos.
@@ -275,7 +276,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-bigdata (`awesome-bigdata`)
 
-- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 55/100
+- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 56/100
 - **Qué es:** Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT. Tiene ~15k estrellas y recibe contribuciones activas.
 - **Cuándo elegirlo:** Casos: Explorar el ecosistema de datos; Comparar motores antes de montar infraestructura.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; problema de datos definido; hardware prerequisites; API de IA: no; Navegador; problema de datos definido.
@@ -388,7 +389,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Recon-ng (`recon-ng`)
 
-- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 44/100
+- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 45/100
 - **Qué es:** Framework de reconocimiento de código abierto (GPL-3.0) creado por Tim Tomes (lanmaster53). Maduro, con ritmo de cambios bajo (último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: organizar un reconocimiento OSINT autorizado en espacios de trabajo reproducibles; automatizar consultas a varias fuentes con módulos y claves de API.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, docker-compose.yml; API de IA: no.
@@ -405,24 +406,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install leaflet@beta` — fuente: https://github.com/Leaflet/Leaflet/blob/main/docs/install.md
 - **Primera prueba propuesta (no ejecutada):** Crea una página HTML con Leaflet desde CDN, un mapa de OpenStreetMap y un marcador. Éxito: El mapa se desplaza y amplía y el marcador muestra su popup al hacer clic.
-- **Combina con:** `webodm`, `qgis`, `claude-code` [20/terminal], `nicegui` [25/apps]
+- **Combina con:** `webodm`, `qgis`, `claude-code` [20/terminal], `nicegui` [25/apps], `natural-earth-vector`
 - **Alternativas:** `maplibre`
 - **Riesgos y avisos:** Alternativas (elige una): maplibre (mapas vectoriales con WebGL).
 
-### kepler.gl (`kepler.gl`)
-
-- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 69/100
-- **Qué es:** Aplicación de análisis geoespacial de código abierto (MIT), creada en Uber y hoy proyecto de la OpenJS Foundation dentro del ecosistema vis.gl. Activa.
-- **Cuándo elegirlo:** Casos: explorar millones de viajes o eventos geolocalizados en el navegador; incrustar un explorador de mapas en una aplicación React o en un cuaderno.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save @kepler.gl/components maplibre-gl` — fuente: https://github.com/keplergl/kepler.gl/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre la demo de kepler.gl y carga un CSV con columnas de latitud y longitud. Éxito: El mapa crea capas automáticamente y permite filtrar por tiempo.
-- **Combina con:** `deck.gl`, `maplibre`, `jupyterlab` [25/datos], `claude-code` [20/terminal]
-- **Riesgos y avisos:** La demo procesa los datos en el navegador; revisa memoria con conjuntos muy grandes.
-
 ### deck.gl (`deck.gl`)
 
-- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 68/100
+- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 70/100
 - **Qué es:** Framework de visualización de código abierto (MIT) del grupo vis.gl de la OpenJS Foundation, creado originalmente en Uber. Maduro y activo.
 - **Cuándo elegirlo:** Casos: visualizar millones de puntos geográficos con interacción fluida; crear mapas 3D de densidad o rutas en una web o cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -431,32 +421,43 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `maplibre`, `kepler.gl`, `superset` [10/bi], `jupyterlab` [25/datos], `panel` [25/apps]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Para mapas base comerciales revisa las condiciones y claves del proveedor.
 
+### kepler.gl (`kepler.gl`)
+
+- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 70/100
+- **Qué es:** Aplicación de análisis geoespacial de código abierto (MIT), creada en Uber y hoy proyecto de la OpenJS Foundation dentro del ecosistema vis.gl. Activa.
+- **Cuándo elegirlo:** Casos: explorar millones de viajes o eventos geolocalizados en el navegador; incrustar un explorador de mapas en una aplicación React o en un cuaderno.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save @kepler.gl/components maplibre-gl` — fuente: https://github.com/keplergl/kepler.gl/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre la demo de kepler.gl y carga un CSV con columnas de latitud y longitud. Éxito: El mapa crea capas automáticamente y permite filtrar por tiempo.
+- **Combina con:** `deck.gl`, `maplibre`, `jupyterlab` [25/datos], `claude-code` [20/terminal]
+- **Riesgos y avisos:** La demo procesa los datos en el navegador; revisa memoria con conjuntos muy grandes.
+
 ### MapLibre GL JS (`maplibre`)
 
-- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 67/100 · alternativa en «Mapas web interactivos»
+- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 68/100 · alternativa en «Mapas web interactivos»
 - **Qué es:** Biblioteca de código abierto (BSD-3-Clause) de la organización MapLibre, creada como fork de mapbox-gl-js cuando este pasó a una licencia no libre en diciembre de 2020. Madura y con amplio respaldo.
 - **Cuándo elegirlo:** Casos: publicar mapas vectoriales con estilo propio sin depender de un proveedor; crear mapas 3D con edificios y terreno en una web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maplibre/maplibre-gl-js/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una página con MapLibre desde unpkg y el estilo de demostración de MapLibre. Éxito: El mapa vectorial se carga, rota e inclina con el ratón.
-- **Combina con:** `deck.gl`, `kepler.gl`, `qgis`
+- **Combina con:** `deck.gl`, `kepler.gl`, `qgis`, `natural-earth-vector`
 - **Alternativas:** `leaflet`
 - **Riesgos y avisos:** Alternativas (elige una): leaflet.
 
 ### QGIS (`qgis`)
 
-- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 64/100
+- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 66/100
 - **Qué es:** SIG de escritorio de código abierto (GPL-2.0 o posterior) desarrollado por la comunidad QGIS y miembro de OSGeo. Muy maduro, con versiones LTR y regulares.
 - **Cuándo elegirlo:** Casos: preparar y analizar capas geográficas para un estudio o mapa impreso; publicar servicios de mapas WMS/WFS con QGIS Server.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt, requirements.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/qgis/QGIS.git` — fuente: https://github.com/qgis/QGIS/blob/master/INSTALL.md
 - **Primera prueba propuesta (no ejecutada):** Instala QGIS, carga una capa GeoJSON y un mapa base, y exporta un mapa en PDF. Éxito: El PDF contiene el mapa con la capa estilizada, leyenda y escala.
-- **Combina con:** `leaflet`, `maplibre`, `webodm`, `duckdb` [25/datos]
+- **Combina con:** `leaflet`, `maplibre`, `webodm`, `duckdb` [25/datos], `natural-earth-vector`
 - **Riesgos y avisos:** Curva de aprendizaje alta para análisis avanzado; la documentación oficial y los tutoriales de la comunidad son amplios.
 
 ### WebODM (`webodm`)
 
-- **Repo:** https://github.com/WebODM/WebODM · AGPL-3.0 · nivel 3 · 60/100 · recomendado en «Fotogrametría con drones»
+- **Repo:** https://github.com/WebODM/WebODM · AGPL-3.0 · nivel 3 · 61/100 · recomendado en «Fotogrametría con drones»
 - **Qué es:** WebODM, software de procesamiento de imágenes de drones con interfaz web, liderado por @pierotofy. Licencia AGPL-3.0. Es maduro (~4.3k estrellas, v4.0.1) y desde abril de 2026 es independiente de OpenDroneMap.
 - **Cuándo elegirlo:** Casos: Procesar imágenes de dron desde una interfaz; Comparar resultados de dos vuelos de práctica.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial o Docker; RAM y disco según fotografías; dataset de prueba; hardware prerequisites; API de IA: no; Instalador oficial o Docker; RAM y disco según fotografías; dataset de prueba.
@@ -485,7 +486,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GlobalBuildingAtlas (`globalbuildingatlas`)
 
-- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 33/100
+- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 35/100
 - **Qué es:** GlobalBuildingAtlas, dataset global de edificios en nivel de detalle LoD1 (polígonos, alturas y modelos 3D) del grupo zhu-xlab (TUM). Tiene licencias mixtas: polígonos ODbL más polígonos, LoD1 y mapas de altura CC BY-NC 4.0 (GitHub muestra…
 - **Cuándo elegirlo:** Casos: Explorar edificios en un GIS; Preparar una escena urbana de prueba.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa; hardware prerequisites; API de IA: no; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa.
@@ -493,6 +494,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Selecciona una zona y distingue polígonos, alturas y LoD1 antes de descargar una capa Éxito: Puedes identificar formato, licencia y escala del dato
 - **Combina con:** `three.js` [26/animacion], `duckdb` [25/datos], `3dviz-pro-max` [27/skills]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Ojo con la parte CC BY-NC para usos comerciales. GBA.ODbLPolygon usa ODbL, mientras otras capas de polígonos, LoD1 y alturas usan CC BY-NC 4.0; no toda la colección permite el mismo uso comercial.
+
+### Natural Earth Vector (`natural-earth-vector`)
+
+- **Repo:** https://github.com/nvkelso/natural-earth-vector · Dominio público (Natural Earth) · nivel 1 · 31/100
+- **Qué es:** Colección de archivos cartográficos vectoriales para mapas generales.
+- **Cuándo elegirlo:** Casos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla. Evítalo si Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Dockerfile, Makefile; API de IA: no; Navegador y editor o visor de GeoJSON..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson
+- **Primera prueba propuesta (no ejecutada):** Descarga la capa GeoJSON de países y busca ADM0_A3 con valor MEX. Éxito: Encuentras una sola entidad con nombre Mexico y geometría vectorial.
+- **Combina con:** `qgis`, `leaflet`, `maplibre`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

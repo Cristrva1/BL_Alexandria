@@ -192,6 +192,12 @@
      "id": "graphrag",
      "motivo": "Llevar el análisis de grafos a corpus documentales grandes. (combinación por arquitectura)",
      "orden_instalacion": "Usa Graphify para el código y GraphRAG para la documentación."
+    },
+    {
+     "id": "dependency-cruiser",
+     "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten».",
+     "orden_instalacion": "Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable.",
+     "reciproca_de": "dependency-cruiser"
     }
    ],
    "notas": "Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido.",

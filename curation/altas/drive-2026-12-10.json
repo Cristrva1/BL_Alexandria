@@ -1,0 +1,198 @@
+{
+ "lote": "drive-2026-12-10",
+ "fecha": "2026-12-10",
+ "metodo": "Identidades, manifiestos, distribución y avisos. Pruebas sintéticas de dos herramientas y comprobación reproducible del archivo GeoJSON.",
+ "repos": [
+  {
+   "gh": "webpro-nl/knip",
+   "id": "knip",
+   "cat": 7,
+   "sub": "calidad",
+   "kind": "app",
+   "name": "Knip",
+   "license": "ISC",
+   "setup": "easy",
+   "one": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+   "how": "Parte de los archivos de entrada declarados, sigue sus importaciones y compara el resultado con los archivos y dependencias del proyecto.",
+   "tags": [
+    "javascript",
+    "typescript",
+    "dependencias",
+    "código sin uso"
+   ],
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "url": "https://knip.dev/overview/getting-started",
+   "cmd": "npm run knip",
+   "steps": [
+    "Prepara una carpeta de prueba con package.json y una versión compatible de Node. La prueba se hizo con Node 24 y Knip 6.55.0.",
+    "Instala Knip como dependencia de desarrollo siguiendo la guía oficial y añade el script que allí se muestra.",
+    "Configura un archivo de entrada y deja un segundo archivo sin importar. Ejecuta Knip y busca ese segundo archivo en el informe.",
+    "Importa y utiliza el segundo archivo desde la entrada. Repite la comprobación y revisa si ese hallazgo desaparece. Comprueba los puntos de entrada antes de retirar archivos de un proyecto real."
+   ],
+   "examples": [
+    "Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.",
+    "Revisar una dependencia tras sustituir la función que la utilizaba."
+   ],
+   "try": [
+    "Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada.",
+    "Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Ejercicio local inicial, sin cuentas de IA.",
+    "api_note": "El ejercicio funciona sin clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+    "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+    "cost_note": "Licencia ISC. La revisión local funciona sin cuenta o servicio de pago.",
+    "hardware_note": "Knip 6.55.0 declara Node ^20.19.0 o >=22.12.0. La primera prueba usa archivos pequeños.",
+    "sources": [
+     "https://github.com/webpro-nl/knip/blob/main/README.md",
+     "https://knip.dev/overview/getting-started",
+     "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+     "https://www.npmjs.com/package/knip/v/6.55.0",
+     "https://github.com/webpro-nl/knip/security/advisories"
+    ]
+   },
+   "caveat": "Las entradas dinámicas que falten en la configuración pueden producir hallazgos engañosos. Revisa el uso y las pruebas antes de retirar nada.",
+   "avoid": "Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento.",
+   "note": "Con 6.55.0 y Node 24, un archivo auxiliar apareció en el informe mientras estaba desconectado y desapareció al importarlo. La auditoría de npm para ese árbol informó cero avisos.",
+   "alt": []
+  },
+  {
+   "gh": "sverweij/dependency-cruiser",
+   "id": "dependency-cruiser",
+   "cat": 7,
+   "sub": "calidad",
+   "kind": "app",
+   "name": "dependency-cruiser",
+   "license": "MIT",
+   "setup": "medium",
+   "one": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+   "how": "Lee las relaciones de importación, construye un grafo y aplica las reglas que declares para señalar dependencias problemáticas.",
+   "tags": [
+    "javascript",
+    "typescript",
+    "arquitectura",
+    "dependencias"
+   ],
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "url": "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+   "cmd": "npm install --save-dev dependency-cruiser",
+   "steps": [
+    "Abre una terminal en una carpeta ficticia que tenga package.json. La versión 18.9.1 funciona con las ramas de Node declaradas en su paquete.",
+    "Instala la dependencia de desarrollo siguiendo el comando oficial y consulta el ejemplo de reglas de la documentación.",
+    "Crea dos archivos pequeños que se importen mutuamente y aplica una regla contra ciclos. Identifica los dos archivos señalados en el informe.",
+    "Retira una importación del ejemplo y repite. En una comprobación de CI elige un formato de salida que devuelva código de error cuando detecte infracciones."
+   ],
+   "examples": [
+    "Detectar un ciclo sencillo en un módulo JavaScript de prueba.",
+    "Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño."
+   ],
+   "try": [
+    "Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar.",
+    "El primer informe señala un ciclo y el segundo se queda sin infracciones."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Ejercicio local inicial, sin cuentas de IA.",
+    "api_note": "El ejercicio funciona sin clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+    "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+    "cost_note": "Licencia MIT. El análisis de archivos se realiza en tu equipo sin pago obligatorio.",
+    "hardware_note": "La versión 18.9.1 declara Node 22, Node 24 o desde Node 26. Primera prueba sin GPU.",
+    "sources": [
+     "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+     "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+     "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/rules-reference.md",
+     "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+     "https://www.npmjs.com/package/dependency-cruiser/v/18.9.1",
+     "https://github.com/sverweij/dependency-cruiser/security/advisories"
+    ]
+   },
+   "caveat": "El formato JSON se puede leer para contar infracciones. Si una automatización depende del código de salida, comprueba el formato concreto que configuras.",
+   "avoid": "Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.",
+   "note": "Con 18.9.1 se detectó un ciclo ficticio. El formato de errores devolvió código 1 con el ciclo y 0 tras quitarlo. La auditoría de npm no devolvió avisos para el árbol instalado.",
+   "alt": []
+  },
+  {
+   "gh": "nvkelso/natural-earth-vector",
+   "id": "natural-earth-vector",
+   "cat": 10,
+   "sub": "geoespacial",
+   "kind": "reference",
+   "name": "Natural Earth Vector",
+   "license": "Dominio público (Natural Earth)",
+   "setup": "easy",
+   "one": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+   "how": "Ofrece capas cartográficas preparadas en varias escalas. Cada entidad vectorial tiene geometría y atributos que un visor de mapas puede leer.",
+   "tags": [
+    "cartografía",
+    "geojson",
+    "mapas",
+    "datos abiertos"
+   ],
+   "goals": [
+    "datos",
+    "web"
+   ],
+   "url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+   "steps": [
+    "Abre la capa de países a escala 1:110 millones en los archivos publicados de Natural Earth y descarga el GeoJSON del ejemplo.",
+    "Cárgalo en un visor compatible o ábrelo como texto en un editor. Busca México por el código MEX en el campo ADM0_A3.",
+    "Comprueba que esa entidad tiene propiedades y una geometría. Usa la escala de mayor detalle que convenga a tu mapa si necesitas acercar más."
+   ],
+   "examples": [
+    "Preparar la capa de países de un mapa de referencia a escala mundial.",
+    "Crear una lámina educativa y resaltar México sin partir de una captura de pantalla."
+   ],
+   "try": [
+    "Descarga la capa GeoJSON de países y busca ADM0_A3 con valor MEX.",
+    "Encuentras una sola entidad con nombre Mexico y geometría vectorial."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Ejercicio local inicial, sin cuentas de IA.",
+    "api_note": "El ejercicio funciona sin clave de API.",
+    "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+    "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+    "cost_note": "Los datos de Natural Earth se publican en el dominio público. La descarga no requiere pago.",
+    "hardware_note": "Un navegador para descargar y un editor o visor compatible con GeoJSON.",
+    "sources": [
+     "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+     "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+     "https://www.naturalearthdata.com/about/terms-of-use/",
+     "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+     "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2"
+    ]
+   },
+   "caveat": "La capa está generalizada para mapas a esa escala. Para un trabajo local que requiera precisión, consulta la fuente apropiada para ese territorio.",
+   "avoid": "Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.",
+   "note": "En v5.1.2 se descargó la capa oficial, se cotejó el hash del archivo de GitHub y se verificaron 177 entidades y un único valor MEX en ADM0_A3.",
+   "alt": []
+  }
+ ]
+}

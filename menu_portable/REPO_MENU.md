@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-09 · 981 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-10 · 984 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **981 repos** de IA y
+proyecto concreto. Tienes un menú curado de **984 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -409,7 +409,7 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `txtai` [L|hyb|E|+] — Framework de IA todo en uno para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base d — tags: rag,python,library,mcp
 - `weaviate` [P|hyb|M|+] — Base de datos vectorial nativa de la nube que guarda objetos y vectores, con búsqueda híbrida, filtros, RAG y — tags: vector-db,rag,go,docker — alt: qdrant,milvus
 
-### 7. Entender código y comprobar su calidad (29)
+### 7. Entender código y comprobar su calidad (31)
 Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 
 - `apscheduler` [L|loc|M|?] — Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
@@ -418,12 +418,14 @@ Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 - `cli` [A|cld|E|+] — CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la terminal. — tags: code,go
 - `codebase-memory-mcp` [R|loc|E|+] — Motor local de inteligencia de código que conecta código, docs e infraestructura en un grafo persistente para — tags: code,mcp,memory — prov: mcp — alt: codegraph,serena,graphify
 - `codegraph` [R|loc|E|+] — CLI que indexa tu código en local para que los asistentes de IA entiendan estructura y flujo sin leer cada arc — tags: code,typescript — alt: codebase-memory-mcp,serena,graphify
+- `dependency-cruiser` [A|loc|M|+] — Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ci — tags: javascript,typescript,arquitectura,dependencias
 - `floorplan` [S|loc|M|+] — Herramienta para que Claude o Codex genere un mapa interactivo y explicado de las partes y relaciones de un pr — tags: codigo,skill,javascript
 - `fzf` [A|loc|E|+] — Buscador difuso de línea de comandos y kit de interfaces de terminal para seleccionar archivos, historial o cu — tags: cli,go,terminal
 - `gitleaks` [A|loc|E|+] — Detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como h — tags: security,go,cli,code — alt: trufflehog
 - `gitnexus` [A|hyb|E|+] — Explora flujos de ejecución y previsualiza renombrados semánticos con el índice de GitNexus. El visor web se c — tags: code,typescript
 - `graphify` [R|hyb|M|+] — CLI y skill que convierten código y documentos en un grafo consultable; el código se analiza localmente con AS — tags: code,python — alt: codegraph,serena,codebase-memory-mcp
 - `hishel` [L|loc|M|?] — Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizab
+- `knip` [A|loc|E|+] — Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se — tags: javascript,typescript,dependencias,código sin uso
 - `lazygit` [A|loc|E|+] — Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase interactivo, cherry-pick y gestió — tags: cli,go,git,terminal
 - `lighthouse` [A|loc|E|?] — Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para m — tags: rendimiento web,accesibilidad,chrome,seo técnico
 - `npkill` [A|loc|E|?] — Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de
@@ -516,7 +518,7 @@ Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 - `ui` [L|loc|E|?] — Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives dentro de tu repo en lugar de in — tags: ui,typescript — alt: mui,ant-design,daisyui
 - `ui-sdk` [L|loc|M|+] — Colección de comportamientos y recursos para que agentes construyan interfaces con patrones de interacción def — tags: ia-ui,library,typescript
 
-### 10. Dashboards, analítica y mapas (34)
+### 10. Dashboards, analítica y mapas (35)
 Detalle: `REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md`
 
 - `auto-ontology` [P|hyb|H|+] — Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para — tags: ontología,text-to-sql,capa semántica,mcp,postgres — alt: wrenai
@@ -537,6 +539,7 @@ Detalle: `REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md`
 - `maplibre` [L|loc|E|?] — Biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de — tags: dataviz,typescript,library,maps — alt: leaflet
 - `matomo` [P|loc|M|+] — Alternativa open source a Google Analytics con control total de los datos. — tags: analytics,php — alt: umami,plausible
 - `metabase` [P|hyb|M|+] — Herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos — tags: analytics,dataviz,docker — alt: superset,redash
+- `natural-earth-vector` [D|loc|E|?] — Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a esc — tags: cartografía,geojson,mapas,datos abiertos
 - `odm` [A|loc|M|+] — Herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. — tags: geoespacial,app,python
 - `osiris` [A|hyb|M|+] — Panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales. — tags: osint,typescript — alt: gods-eye-view
 - `plausible` [P|hyb|M|?] — Analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada. — tags: analytics,docker — alt: umami,matomo

@@ -1,0 +1,112 @@
+{
+  "lote": "drive-2026-12-10",
+  "checked_at": "2026-12-10",
+  "added": [
+    {
+      "id": "knip",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "webpro-nl/knip",
+      "github_id": 545508308,
+      "stars": 12818,
+      "license": "ISC",
+      "pushed_at": "2026-12-10",
+      "archived": false,
+      "topics": [
+        "deadcode",
+        "dependency-analysis",
+        "dependency-management",
+        "javascript",
+        "lint",
+        "linter",
+        "maintenance",
+        "typescript",
+        "unused-code",
+        "unused-exports"
+      ],
+      "homepage": "https://knip.dev",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!"
+    },
+    {
+      "id": "dependency-cruiser",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "sverweij/dependency-cruiser",
+      "github_id": 74299372,
+      "stars": 7516,
+      "license": "MIT",
+      "pushed_at": "2026-12-08",
+      "archived": false,
+      "topics": [
+        "architecture-diagram",
+        "circular-dependencies",
+        "dependencies",
+        "dependency-analysis",
+        "dependency-cruiser",
+        "dependency-graph",
+        "javascript",
+        "jsx",
+        "static-analysis",
+        "tsx",
+        "typescript",
+        "vue"
+      ],
+      "homepage": "https://npmjs.com/dependency-cruiser",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "description": "Validate and visualize dependencies. Your rules. JavaScript, TypeScript, CoffeeScript. ES6, CommonJS, AMD."
+    },
+    {
+      "id": "natural-earth-vector",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "nvkelso/natural-earth-vector",
+      "github_id": 3239619,
+      "stars": 2306,
+      "license": "NOASSERTION",
+      "pushed_at": "2024-04-22",
+      "archived": false,
+      "topics": [
+        "dataset",
+        "gis",
+        "map",
+        "naturalearthdata"
+      ],
+      "homepage": "https://www.naturalearthdata.com/",
+      "default_branch": "master",
+      "language": "HTML",
+      "description": "A global, public domain map dataset available at three scales and featuring tightly integrated vector and raster data."
+    }
+  ],
+  "skipped": [],
+  "warnings": [
+    "nvkelso/natural-earth-vector: sin push desde 2024-04-22 (962 días)"
+  ],
+  "reciprocal": {
+    "biome": [
+      "knip"
+    ],
+    "vitest": [
+      "knip",
+      "dependency-cruiser"
+    ],
+    "graphify": [
+      "dependency-cruiser"
+    ],
+    "qgis": [
+      "natural-earth-vector"
+    ],
+    "leaflet": [
+      "natural-earth-vector"
+    ],
+    "maplibre": [
+      "natural-earth-vector"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

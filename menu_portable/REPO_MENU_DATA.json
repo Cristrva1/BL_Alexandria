@@ -47,7 +47,7 @@
     {
       "num": 7,
       "title": "Entender código y comprobar su calidad",
-      "count": 29
+      "count": 31
     },
     {
       "num": 8,
@@ -62,7 +62,7 @@
     {
       "num": 10,
       "title": "Dashboards, analítica y mapas",
-      "count": 34
+      "count": 35
     },
     {
       "num": 11,
@@ -5906,12 +5906,14 @@
             "cli",
             "codebase-memory-mcp",
             "codegraph",
+            "dependency-cruiser",
             "floorplan",
             "fzf",
             "gitleaks",
             "gitnexus",
             "graphify",
             "hishel",
+            "knip",
             "lazygit",
             "lighthouse",
             "npkill",
@@ -5930,7 +5932,7 @@
             "trufflehog",
             "vitest"
           ],
-          "count": 29
+          "count": 31
         },
         {
           "id": "dev-infra",
@@ -6134,6 +6136,7 @@
         "dagger",
         "deepeval",
         "deepseek-harness",
+        "dependency-cruiser",
         "dokploy",
         "e2b",
         "floorplan",
@@ -6156,6 +6159,7 @@
         "hishel",
         "kilocode",
         "kiri",
+        "knip",
         "langfuse",
         "lazygit",
         "libretranslate",
@@ -6221,7 +6225,7 @@
         "xinference",
         "zed"
       ],
-      "count": 114
+      "count": 116
     },
     {
       "id": "vision",
@@ -6339,6 +6343,7 @@
             "leaflet",
             "maigret",
             "maplibre",
+            "natural-earth-vector",
             "odm",
             "osiris",
             "pythia",
@@ -6348,7 +6353,7 @@
             "theharvester",
             "webodm"
           ],
-          "count": 15
+          "count": 16
         }
       ],
       "repo_ids": [
@@ -6373,6 +6378,7 @@
         "maplibre",
         "mediapipe",
         "mmpose",
+        "natural-earth-vector",
         "odm",
         "opencv",
         "openpose",
@@ -6389,7 +6395,7 @@
         "webodm",
         "wham"
       ],
-      "count": 36
+      "count": 37
     },
     {
       "id": "aprender",
@@ -35019,7 +35025,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 61,
+      "puntuacion": 62,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35139,7 +35145,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 72,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35243,7 +35249,8 @@
       "combines_with": [
         "pre-commit",
         "tailwindcss",
-        "claude-code"
+        "claude-code",
+        "knip"
       ],
       "alt": []
     },
@@ -35626,6 +35633,128 @@
       ]
     },
     {
+      "id": "dependency-cruiser",
+      "name": "dependency-cruiser",
+      "cat": 7,
+      "role": "app",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 55,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "javascript",
+        "typescript",
+        "arquitectura",
+        "dependencias"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Licencia MIT. El análisis de archivos se realiza en tu equipo sin pago obligatorio.",
+        "hardware_note": "La versión 18.9.1 declara Node 22, Node 24 o desde Node 26. Primera prueba sin GPU.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+          "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+          "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/rules-reference.md",
+          "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+          "https://www.npmjs.com/package/dependency-cruiser/v/18.9.1",
+          "https://github.com/sverweij/dependency-cruiser/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "387ba947926078ca723d1c2eabacb5303305349d"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Node 22, Node 24 o desde Node 26 y un proyecto de prueba."
+        ],
+        "steps": [
+          "Abre una terminal en una carpeta ficticia que tenga package.json. La versión 18.9.1 funciona con las ramas de Node declaradas en su paquete.",
+          "Instala la dependencia de desarrollo siguiendo el comando oficial y consulta el ejemplo de reglas de la documentación.",
+          "Crea dos archivos pequeños que se importen mutuamente y aplica una regla contra ciclos. Identifica los dos archivos señalados en el informe.",
+          "Retira una importación del ejemplo y repite. En una comprobación de CI elige un formato de salida que devuelva código de error cuando detecte infracciones."
+        ],
+        "command": "npm install --save-dev dependency-cruiser",
+        "command_status": "documented",
+        "entry_url": "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+        "source": "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó 18.9.1 con un ciclo ficticio y se repitió tras corregir la importación."
+      },
+      "first_try": {
+        "action": "Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar.",
+        "success": "El primer informe señala un ciclo y el segundo se queda sin infracciones.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Detectar un ciclo sencillo en un módulo JavaScript de prueba.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+        "source_blob_sha": "387ba947926078ca723d1c2eabacb5303305349d",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Con 18.9.1 se detectó un ciclo ficticio. El formato de errores devolvió código 1 con el ciclo y 0 tras quitarlo. La auditoría de npm no devolvió avisos para el árbol instalado.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "desc": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "stack": "JavaScript, Makefile, package.json",
+      "repo": "https://github.com/sverweij/dependency-cruiser",
+      "install": "npm install --save-dev dependency-cruiser",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño.",
+      "avoid_if": "Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.",
+      "combines_with": [
+        "graphify",
+        "vitest",
+        "pre-commit"
+      ],
+      "alt": []
+    },
+    {
       "id": "floorplan",
       "name": "floorplan",
       "cat": 7,
@@ -35987,7 +36116,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 56,
+      "puntuacion": 55,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -36107,7 +36236,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 75,
+      "puntuacion": 74,
       "grupo": "g-mapas-e-indices-de-codigo-para-agentes",
       "mcp": false,
       "prov": [],
@@ -36220,7 +36349,8 @@
         "claude-code",
         "tree-sitter",
         "ollama",
-        "graphrag"
+        "graphrag",
+        "dependency-cruiser"
       ],
       "alt": [
         "codegraph",
@@ -36335,6 +36465,127 @@
       "choose_if": "Tu objetivo encaja con estos ejemplos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.",
       "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
       "combines_with": [],
+      "alt": []
+    },
+    {
+      "id": "knip",
+      "name": "Knip",
+      "cat": 7,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 71,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "javascript",
+        "typescript",
+        "dependencias",
+        "código sin uso"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Licencia ISC. La revisión local funciona sin cuenta o servicio de pago.",
+        "hardware_note": "Knip 6.55.0 declara Node ^20.19.0 o >=22.12.0. La primera prueba usa archivos pequeños.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/webpro-nl/knip/blob/main/README.md",
+          "https://knip.dev/overview/getting-started",
+          "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+          "https://www.npmjs.com/package/knip/v/6.55.0",
+          "https://github.com/webpro-nl/knip/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "f7669054845c5f6eae3be8c03be3590f5d57f68e"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Node 24 para repetir el ejercicio y package.json en la carpeta de prueba."
+        ],
+        "steps": [
+          "Prepara una carpeta de prueba con package.json y una versión compatible de Node. La prueba se hizo con Node 24 y Knip 6.55.0.",
+          "Instala Knip como dependencia de desarrollo siguiendo la guía oficial y añade el script que allí se muestra.",
+          "Configura un archivo de entrada y deja un segundo archivo sin importar. Ejecuta Knip y busca ese segundo archivo en el informe.",
+          "Importa y utiliza el segundo archivo desde la entrada. Repite la comprobación y revisa si ese hallazgo desaparece. Comprueba los puntos de entrada antes de retirar archivos de un proyecto real."
+        ],
+        "command": "npm run knip",
+        "command_status": "documented",
+        "entry_url": "https://knip.dev/overview/getting-started",
+        "source": "https://knip.dev/overview/getting-started",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó Knip 6.55.0 con un archivo auxiliar ficticio antes y después de importarlo."
+      },
+      "first_try": {
+        "action": "Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada.",
+        "success": "Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Revisar una dependencia tras sustituir la función que la utilizaba.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/webpro-nl/knip/blob/main/README.md",
+        "source_blob_sha": "f7669054845c5f6eae3be8c03be3590f5d57f68e",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Con 6.55.0 y Node 24, un archivo auxiliar apareció en el informe mientras estaba desconectado y desapareció al importarlo. La auditoría de npm para ese árbol informó cero avisos.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "desc": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/webpro-nl/knip",
+      "install": "npm run knip",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba.",
+      "avoid_if": "Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento.",
+      "combines_with": [
+        "biome",
+        "vitest",
+        "pre-commit"
+      ],
       "alt": []
     },
     {
@@ -36461,7 +36712,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 65,
+      "puntuacion": 64,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37063,7 +37314,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 61,
+      "puntuacion": 62,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37994,7 +38245,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -38229,7 +38480,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 3,
-      "puntuacion": 69,
+      "puntuacion": 70,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -38338,7 +38589,9 @@
       "combines_with": [
         "playwright",
         "semgrep",
-        "sonarqube"
+        "sonarqube",
+        "knip",
+        "dependency-cruiser"
       ],
       "alt": []
     },
@@ -46636,7 +46889,7 @@
       "exec": "cloud",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 55,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47235,7 +47488,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 68,
+      "puntuacion": 70,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47478,7 +47731,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47595,7 +47848,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 1,
-      "puntuacion": 33,
+      "puntuacion": 35,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -47960,7 +48213,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 69,
+      "puntuacion": 70,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -48184,7 +48437,8 @@
         "webodm",
         "qgis",
         "claude-code",
-        "nicegui"
+        "nicegui",
+        "natural-earth-vector"
       ],
       "alt": [
         "maplibre"
@@ -48316,7 +48570,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 67,
+      "puntuacion": 68,
       "grupo": "g-mapas-web-interactivos",
       "mcp": false,
       "prov": [],
@@ -48420,7 +48674,8 @@
       "combines_with": [
         "deck.gl",
         "kepler.gl",
-        "qgis"
+        "qgis",
+        "natural-earth-vector"
       ],
       "alt": [
         "leaflet"
@@ -48668,6 +48923,127 @@
         "superset",
         "redash"
       ]
+    },
+    {
+      "id": "natural-earth-vector",
+      "name": "Natural Earth Vector",
+      "cat": 10,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 31,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "cartografía",
+        "geojson",
+        "mapas",
+        "datos abiertos"
+      ],
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Los datos de Natural Earth se publican en el dominio público. La descarga no requiere pago.",
+        "hardware_note": "Un navegador para descargar y un editor o visor compatible con GeoJSON.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+          "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+          "https://www.naturalearthdata.com/about/terms-of-use/",
+          "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+          "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "ec4385adc81cd0320ba23f7f9f1f376fb1951d44"
+      },
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Navegador y editor o visor de GeoJSON."
+        ],
+        "steps": [
+          "Abre la capa de países a escala 1:110 millones en los archivos publicados de Natural Earth y descarga el GeoJSON del ejemplo.",
+          "Cárgalo en un visor compatible o ábrelo como texto en un editor. Busca México por el código MEX en el campo ADM0_A3.",
+          "Comprueba que esa entidad tiene propiedades y una geometría. Usa la escala de mayor detalle que convenga a tu mapa si necesitas acercar más."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó la descarga de v5.1.2, su hash y la entidad MEX. La capa está preparada para mapas de escala mundial."
+      },
+      "first_try": {
+        "action": "Descarga la capa GeoJSON de países y busca ADM0_A3 con valor MEX.",
+        "success": "Encuentras una sola entidad con nombre Mexico y geometría vectorial.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Preparar la capa de países de un mapa de referencia a escala mundial.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Crear una lámina educativa y resaltar México sin partir de una captura de pantalla.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+        "source_blob_sha": "ec4385adc81cd0320ba23f7f9f1f376fb1951d44",
+        "previous_category": [
+          10,
+          "geoespacial"
+        ],
+        "category_verdict": "confirmed",
+        "note": "En v5.1.2 se descargó la capa oficial, se cotejó el hash del archivo de GitHub y se verificaron 177 entidades y un único valor MEX en ADM0_A3.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "desc": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "stack": "HTML, Dockerfile, Makefile",
+      "repo": "https://github.com/nvkelso/natural-earth-vector",
+      "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
+      "install_conf": "clone",
+      "install_note": "Una referencia no se instala como un servicio único.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla.",
+      "avoid_if": "Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.",
+      "combines_with": [
+        "qgis",
+        "leaflet",
+        "maplibre"
+      ],
+      "alt": []
     },
     {
       "id": "odm",
@@ -49040,7 +49416,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 71,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -49293,7 +49669,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 64,
+      "puntuacion": 66,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -49399,7 +49775,8 @@
         "leaflet",
         "maplibre",
         "webodm",
-        "duckdb"
+        "duckdb",
+        "natural-earth-vector"
       ],
       "alt": []
     },
@@ -49411,7 +49788,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 69,
+      "puntuacion": 70,
       "grupo": "g-librerias-de-graficos",
       "mcp": false,
       "prov": [],
@@ -49536,7 +49913,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 44,
+      "puntuacion": 45,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -50260,7 +50637,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 56,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -50377,7 +50754,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 60,
+      "puntuacion": 61,
       "grupo": "g-fotogrametria-con-drones",
       "mcp": false,
       "prov": [],
@@ -54208,7 +54585,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 51,
+      "puntuacion": 50,
       "grupo": null,
       "mcp": false,
       "prov": [],

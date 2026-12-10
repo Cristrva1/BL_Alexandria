@@ -34,6 +34,7 @@ Pesa unos 40 kB de JS y 2,4 kB de CSS comprimidos; se carga desde CDN o npm. No 
 | [QGIS](qgis.md) | QGIS prepara y estiliza datos que se exportan como GeoJSON o teselas para mostrarlos con Leaflet (combinación por arquitectura). | Prepara las capas en QGIS; después exporta y cárgalas en Leaflet. |
 | [Claude Code](claude-code.md) | Un agente de código puede generar el HTML y JavaScript de un mapa Leaflet a partir de un GeoJSON (combinación por arquitectura). | Ten el GeoJSON listo; después pide al agente la página y revísala en el navegador. |
 | [NiceGUI](nicegui.md) | Combinación recíproca: NiceGUI lo enlaza como «El elemento `ui.leaflet` de NiceGUI muestra mapas interactivos con Leaflet». | Orden indicado desde NiceGUI: Instala NiceGUI; después añade `ui.leaflet(center=...)` a la página. |
+| [Natural Earth Vector](natural-earth-vector.md) | Combinación recíproca: Natural Earth Vector lo enlaza como «Dibuja la capa de países en una página de ejemplo con interacciones sencillas». | Orden indicado desde Natural Earth Vector: Comprueba el GeoJSON y después añádelo a tu mapa Leaflet. |
 
 **Notas:** Alternativas (elige una): maplibre (mapas vectoriales con WebGL).
 
@@ -48,7 +49,7 @@ Grupo **Mapas web interactivos**: Leaflet ocupa la posición 1 de 2 (recomendado
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Leaflet** (esta ficha) ⭐ recomendado | 71 | Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins. |
-| 2 | [MapLibre GL JS](maplibre.md) | 67 | Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. |
+| 2 | [MapLibre GL JS](maplibre.md) | 68 | Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. |
 
 ## Acceso, coste y equipo
 

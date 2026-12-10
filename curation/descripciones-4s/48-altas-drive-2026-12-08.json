@@ -22,6 +22,18 @@
      "id": "sonarqube",
      "motivo": "Combina pruebas de comportamiento con un informe sobre calidad del código.",
      "orden_instalacion": "Comprueba Vitest en local antes de configurar un análisis de calidad en CI."
+    },
+    {
+     "id": "knip",
+     "motivo": "Combinación recíproca: Knip lo enlaza como «Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante».",
+     "orden_instalacion": "Orden indicado desde Knip: Ejecuta las pruebas antes y después de cada retiro.",
+     "reciproca_de": "knip"
+    },
+    {
+     "id": "dependency-cruiser",
+     "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación».",
+     "orden_instalacion": "Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones.",
+     "reciproca_de": "dependency-cruiser"
     }
    ],
    "fuentes": [

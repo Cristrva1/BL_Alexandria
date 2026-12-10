@@ -76,6 +76,12 @@
      "motivo": "Combinación recíproca: NiceGUI lo enlaza como «El elemento `ui.leaflet` de NiceGUI muestra mapas interactivos con Leaflet».",
      "orden_instalacion": "Orden indicado desde NiceGUI: Instala NiceGUI; después añade `ui.leaflet(center=...)` a la página.",
      "reciproca_de": "nicegui"
+    },
+    {
+     "id": "natural-earth-vector",
+     "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Dibuja la capa de países en una página de ejemplo con interacciones sencillas».",
+     "orden_instalacion": "Orden indicado desde Natural Earth Vector: Comprueba el GeoJSON y después añádelo a tu mapa Leaflet.",
+     "reciproca_de": "natural-earth-vector"
     }
    ],
    "notas": "Alternativas (elige una): maplibre (mapas vectoriales con WebGL).",
@@ -447,6 +453,12 @@
      "id": "duckdb",
      "motivo": "DuckDB con su extensión espacial prepara GeoParquet o tablas espaciales que QGIS abre directamente (combinación por arquitectura).",
      "orden_instalacion": "Exporta desde DuckDB a GeoParquet o GeoPackage; después cárgalo en QGIS."
+    },
+    {
+     "id": "natural-earth-vector",
+     "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Abre la capa para filtrar y dar estilo a las entidades que necesitas».",
+     "orden_instalacion": "Orden indicado desde Natural Earth Vector: Descarga el GeoJSON antes de cargarlo como capa vectorial.",
+     "reciproca_de": "natural-earth-vector"
     }
    ],
    "notas": "Curva de aprendizaje alta para análisis avanzado; la documentación oficial y los tutoriales de la comunidad son amplios.",
@@ -531,6 +543,12 @@
      "id": "qgis",
      "motivo": "QGIS genera teselas vectoriales y datos que MapLibre publica en la web (combinación por arquitectura).",
      "orden_instalacion": "Prepara y exporta desde QGIS; después configura las fuentes en MapLibre."
+    },
+    {
+     "id": "natural-earth-vector",
+     "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Muestra la colección como fuente vectorial de un mapa web con sus propios estilos».",
+     "orden_instalacion": "Orden indicado desde Natural Earth Vector: Confirma el archivo y sus atributos antes de definir el estilo del mapa.",
+     "reciproca_de": "natural-earth-vector"
     }
    ],
    "notas": "Alternativas (elige una): leaflet.",

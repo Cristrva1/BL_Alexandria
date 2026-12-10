@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 72/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 73/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -33,6 +33,7 @@ Escrito en Rust; se instala con npm (`npm install --save-dev --save-exact @biome
 | [pre-commit](pre-commit.md) | Biome publica hooks oficiales para pre-commit que ejecutan check o format sobre los archivos cambiados. | Instala pre-commit; después añade el repositorio de hooks de Biome. |
 | [tailwindcss](tailwindcss.md) | Biome incluye una regla para ordenar clases de utilidad de Tailwind CSS (useSortedClasses, que la próxima versión reubica en opciones propias de Tailwind). | Proyecto con Tailwind; después activa la regla de clases ordenadas en biome.json. |
 | [Claude Code](claude-code.md) | Un agente de código puede ejecutar `biome check --write` tras cada cambio para dejar el código formateado y sin avisos (combinación por arquitectura). | Añade Biome al proyecto; después indícale al agente que lo ejecute antes de terminar. |
+| [Knip](knip.md) | Combinación recíproca: Knip lo enlaza como «Aplica reglas de calidad y formato al código que conserves». | Orden indicado desde Knip: Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño. |
 
 **Notas:** Algunos plugins de ESLint no tienen equivalente en Biome: revisa las reglas que necesitas antes de migrar.
 

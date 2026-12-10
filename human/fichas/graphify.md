@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,6 +34,7 @@ Se instala con `pip install graphifyy` o `uv tool install graphifyy` (paquete of
 | [tree-sitter](tree-sitter.md) | Analiza el código con Tree-sitter. | No requiere instalación aparte: viene en el paquete. |
 | [Ollama](ollama.md) | Extra `[ollama]` para inferencia local. | Instala `graphifyy[ollama]` y arranca Ollama. |
 | [graphrag](graphrag.md) | Llevar el análisis de grafos a corpus documentales grandes. (combinación por arquitectura) | Usa Graphify para el código y GraphRAG para la documentación. |
+| [dependency-cruiser](dependency-cruiser.md) | Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten». | Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable. |
 
 **Notas:** Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido.
 
@@ -47,7 +48,7 @@ Grupo **Mapas e índices de código para agentes**: graphify ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **graphify** (esta ficha) ⭐ recomendado | 75 | Si quieres convertir carpetas de código y documentos en un grafo navegable. |
+| 1 | **graphify** (esta ficha) ⭐ recomendado | 74 | Si quieres convertir carpetas de código y documentos en un grafo navegable. |
 | 2 | [codegraph](codegraph.md) | 66 | Si quieres un grafo de código local para que el agente navegue símbolos y dependencias. |
 | 3 | [codebase-memory-mcp](codebase-memory-mcp.md) | 58 | Si quieres un índice persistente del código servido por MCP con poco consumo de tokens. |
 | 4 | [Repomix](repomix.md) | 53 | Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo. |

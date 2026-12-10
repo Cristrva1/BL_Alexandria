@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-08. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-10. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -82,6 +82,7 @@ Revisión: 2026-12-08. Los precios, planes y versiones pueden cambiar.
 - [Cloudflare for Startups](#cloudflare-startups)
 - [DNSHE](#dnshe)
 - [WebMCP y MCP según Chrome](#chrome-webmcp)
+- [AWS Amplify Basic](#aws-amplify-basic)
 
 ### Datos, usuarios e integraciones
 
@@ -116,6 +117,7 @@ Revisión: 2026-12-08. Los precios, planes y versiones pueden cambiar.
 - [Neural Networks: Zero to Hero](#karpathy-zero-to-hero)
 - [Stanford CS336: entender modelos de lenguaje](#stanford-cs336)
 - [Copybook para consultar instrucciones de agentes](#copybook-lectura)
+- [Curso de LLM de Hugging Face](#huggingface-llm-course)
 
 ### Seguridad defensiva y análisis
 
@@ -3824,6 +3826,86 @@ Fichas del catálogo: [transformers](fichas/transformers.md) · [vllm](fichas/vl
 - [Ficha oficial de Nano y requisitos de instalación](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) · 2026-12-08
 - [Demo de Cohere Labs](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0) · 2026-12-08
 
+<a id="aws-amplify-basic"></a>
+
+## AWS Amplify Basic
+
+**Tipo:** Alojamiento de aplicaciones web
+
+Publica una app web de prueba y consulta en el mismo panel sus cuotas de compilación, entrega y backend.
+
+### Antes de empezar
+
+- Un proyecto web de ejemplo sin datos privados
+- Una cuenta admitida y acceso a plan Basic en una región disponible
+
+### Primera prueba
+
+1. Abre la guía de alta de AWS Amplify y verifica si te ofrece el plan Basic. AWS documenta el registro en regiones admitidas con cuenta social y sin tarjeta.
+2. En Amplify, confirma Basic y elige una página de prueba desde un repositorio de ejemplo que puedas publicar.
+3. Despliega la página, abre la URL en otra pestaña y revisa en el panel cuánto consumió la primera compilación.
+4. Si añades PostgreSQL o autenticación, confirma que pertenecen al backend de Amplify y revisa sus cuotas antes de activar otros servicios.
+
+**Qué comprobar:** La URL pública muestra el texto de tu página de ejemplo y el panel conserva Basic e identifica el consumo de la construcción.
+
+**Cuenta y compatibilidad:** La consola y el plan se administran con una cuenta de AWS. Claude Code, Codex o Antigravity pueden ayudarte a preparar el proyecto.
+
+**Costes:** AWS publica Basic a USD 0 al mes, hasta 25 aplicaciones y 2 backends. El recurso se pausa cuando agota su cuota mensual. Otros servicios de AWS que conectes pueden tener su propia factura.
+
+### Mejoras después de la primera prueba
+
+- Prueba un cambio en una vista previa y consulta la cuota disponible antes de usar un entorno público.
+
+### Límites
+
+- Comprueba regiones, cuotas y cuenta al leer la guía. El primer uso propuesto es una página ficticia sin servicios externos.
+
+### Fuentes
+
+- [AWS: planes y cuotas](https://aws.amazon.com/amplify/pricing/) · 2026-12-10
+- [AWS: inicio y registro](https://docs.aws.amazon.com/amplify/latest/userguide/getting-started.html) · 2026-12-10
+- [AWS: disponibilidad y alta del plan Basic](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/) · 2026-12-10
+
+<a id="huggingface-llm-course"></a>
+
+## Curso de LLM de Hugging Face
+
+**Tipo:** Curso público
+
+Aprende qué pasa entre una frase de entrada y el resultado de un modelo con las guías y ejemplos de Hugging Face.
+
+### Antes de empezar
+
+- Navegador para leer los capítulos públicos
+- Python básico para ejecutar los ejercicios opcionales
+
+### Primera prueba
+
+1. Abre la introducción y el apartado Behind the pipeline. Lee cómo se prepara la entrada, cómo interviene el modelo y cómo se presenta la salida.
+2. Con el ejemplo público, dibuja tres cajas y anota qué entra y qué sale de cada una.
+3. Cuando ejecutes el ejemplo, compara dos frases cortas inventadas y verifica cuáles son los tokens y cuál es la predicción en cada caso.
+
+**Qué comprobar:** Puedes distinguir el trabajo del tokenizador, el del modelo y el formato del resultado usando una frase de ejemplo.
+
+**Cuenta y compatibilidad:** La lectura de capítulos es pública. Seguir el código requiere un entorno Python compatible y acceso a los pesos que el ejemplo descarga.
+
+**Costes:** Hugging Face ofrece el curso gratuitamente. Una ejecución en un servicio de cómputo externo depende de ese servicio.
+
+### Mejoras después de la primera prueba
+
+- Anota el nombre del modelo y del tokenizador cuando cambies de ejemplo para que se pueda repetir.
+
+### Límites
+
+- Empieza por la lectura si todavía no manejas Python. Comprueba recursos y licencias antes de ejecutar un ejemplo.
+
+Fichas del catálogo: [transformers](fichas/transformers.md)
+
+### Fuentes
+
+- [Hugging Face: acceso y estructura del curso](https://huggingface.co/learn/llm-course/chapter1/1) · 2026-12-10
+- [Hugging Face: las etapas del pipeline](https://huggingface.co/learn/llm-course/chapter2/2) · 2026-12-10
+
 ## Prompts
 
 Sustituye los campos entre corchetes. Revisa la respuesta antes de ejecutar acciones.
@@ -4102,6 +4184,7 @@ Si encuentras Stripe, diseña una comprobación en un sandbox con una operación
 Si el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.
 Comprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.
 Enséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.
+Si una llamada que ya tiene reintentos recibe HTTP 429, comprueba en una prueba local si el programa respeta Retry-After cuando el servidor lo envía. Simula una espera mayor al tiempo disponible y verifica que el programa se detenga o reprograme la tarea sin seguir enviando peticiones. Usa la definición de HTTP 429 de https://www.rfc-editor.org/rfc/rfc6585.html#section-4.
 ```
 
 **Resultado esperado:** Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.

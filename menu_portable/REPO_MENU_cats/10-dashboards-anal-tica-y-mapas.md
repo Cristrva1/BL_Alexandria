@@ -430,7 +430,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Crea una página HTML con Leaflet desde CDN, un mapa de OpenStreetMap y un marcador.
 **Qué comprobar:** El mapa se desplaza y amplía y el marcador muestra su popup al hacer clic.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `webodm`, `qgis`, `claude-code`, `nicegui`
+**Combina con:** `webodm`, `qgis`, `claude-code`, `nicegui`, `natural-earth-vector`
 **Alternativas (elige una):** `maplibre`
 
 ## `maigret`
@@ -492,7 +492,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Crea una página con MapLibre desde unpkg y el estilo de demostración de MapLibre.
 **Qué comprobar:** El mapa vectorial se carga, rota e inclina con el ratón.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `deck.gl`, `kepler.gl`, `qgis`
+**Combina con:** `deck.gl`, `kepler.gl`, `qgis`, `natural-earth-vector`
 **Alternativas (elige una):** `leaflet`
 
 ## `matomo`
@@ -556,6 +556,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `duckdb`, `posthog`, `echarts`
 **Alternativas (elige una):** `superset`, `redash`
+
+## `natural-earth-vector`
+role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=cartografía,geojson,mapas,datos abiertos
+
+**Qué es:** Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.
+**Stack:** HTML, Dockerfile, Makefile
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El ejercicio funciona sin clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La ruta básica funciona en el equipo sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Los datos de Natural Earth se publican en el dominio público. La descarga no requiere pago.
+- Equipo: Equipo normal; revisar dependencias. Un navegador para descargar y un editor o visor compatible con GeoJSON.
+**Repo:** https://github.com/nvkelso/natural-earth-vector
+
+**Instalación** [?]:
+
+```
+Consultar el material original; elegir un ejemplo antes de instalar.
+```
+
+_Una referencia no se instala como un servicio único._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla.
+**Evita si:** Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.
+**Primera prueba propuesta:** Descarga la capa GeoJSON de países y busca ADM0_A3 con valor MEX.
+**Qué comprobar:** Encuentras una sola entidad con nombre Mexico y geometría vectorial.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `qgis`, `leaflet`, `maplibre`
 
 ## `odm`
 role=app · exec=local · setup=medium · mcp=False · prov=— · tags=geoespacial,app,python
@@ -743,7 +773,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala QGIS, carga una capa GeoJSON y un mapa base, y exporta un mapa en PDF.
 **Qué comprobar:** El PDF contiene el mapa con la capa estilizada, leyenda y escala.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `leaflet`, `maplibre`, `webodm`, `duckdb`
+**Combina con:** `leaflet`, `maplibre`, `webodm`, `duckdb`, `natural-earth-vector`
 
 ## `recharts`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=dataviz,react,typescript

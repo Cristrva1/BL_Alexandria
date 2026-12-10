@@ -4,7 +4,7 @@
 
 Detecta objetos o movimiento, interpreta imágenes y trabaja con información espacial y geográfica.
 
-36 repos únicos · 3 subcategorías. [Ver en el explorador](../../docs/index.html#/area/vision).
+37 repos únicos · 3 subcategorías. [Ver en el explorador](../../docs/index.html#/area/vision).
 
 ## Opciones para empezar
 
@@ -57,7 +57,7 @@ Herramientas especializadas en caras y retratos.
 
 Crear y explorar mapas con imágenes o fuentes abiertas.
 
-[Explorar 15 repos](../../docs/index.html#/explorar?area=vision&topic=vision-mapas)
+[Explorar 16 repos](../../docs/index.html#/explorar?area=vision&topic=vision-mapas)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -68,6 +68,7 @@ Crear y explorar mapas con imágenes o fuentes abiertas.
 | [Leaflet](../fichas/leaflet.md) | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins. | Sin clave propia de API de IA en la ruta básica |
 | [Maigret](../fichas/maigret.md) | Recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles. | Sin clave propia de API de IA en la ruta básica |
 | [MapLibre GL JS](../fichas/maplibre.md) | Biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia. | Sin clave propia de API de IA en la ruta básica |
+| [Natural Earth Vector](../fichas/natural-earth-vector.md) | Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial. | Sin clave propia de API de IA en la ruta básica |
 | [ODM](../fichas/odm.md) | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. | Sin clave propia de API de IA en la ruta básica |
 | [osiris](../fichas/osiris.md) | Panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales. | API de IA opcional |
 | [Pythia](../fichas/pythia.md) | Plataforma local que reúne fuentes de actualidad y genera escenarios con motores de inteligencia y predicción. | Sin clave propia de API de IA en la ruta básica |

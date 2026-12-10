@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación sencilla; requiere programar con él; necesita GPU
 
-**Puntuación de calidad** 69/100 · métricas del 2026-12-08 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-08 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -33,6 +33,8 @@ Ejecuta los módulos de prueba y compara el resultado observado con lo que afirm
 | [playwright](playwright.md) | Prueba una función con Vitest y recorre el flujo completo en el navegador con Playwright. | Empieza con la prueba de la función y luego agrega un recorrido de la aplicación. |
 | [Semgrep](semgrep.md) | Revisa patrones problemáticos en el código y cubre con pruebas el comportamiento corregido. | Ejecuta el análisis estático y luego añade o ejecuta las pruebas en la carpeta de prueba. |
 | [SonarQube Community Build](sonarqube.md) | Combina pruebas de comportamiento con un informe sobre calidad del código. | Comprueba Vitest en local antes de configurar un análisis de calidad en CI. |
+| [Knip](knip.md) | Combinación recíproca: Knip lo enlaza como «Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante». | Orden indicado desde Knip: Ejecuta las pruebas antes y después de cada retiro. |
+| [dependency-cruiser](dependency-cruiser.md) | Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación». | Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones. |
 
 Estado en GitHub: activo · último push 2026-12-08 · última versión publicada v5.1.2 (2026-11-25) · licencia declarada MIT (consultado el 2026-12-08).
 

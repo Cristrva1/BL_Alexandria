@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -39,9 +39,9 @@ Escrito en Python; se instala con pip o gestores de paquetes y se activa con `pr
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Bandit](bandit.md)
+[Bandit](bandit.md) · [dependency-cruiser](dependency-cruiser.md) · [Knip](knip.md)
 
 **Notas:** Los hooks se descargan de repositorios externos: fija revisiones y revisa su origen.
 
