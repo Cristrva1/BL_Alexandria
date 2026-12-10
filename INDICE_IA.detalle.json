@@ -203934,6 +203934,21 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "calidad": {
+    "puntuacion": 71.0,
+    "ejes": {
+     "adopcion": 8.9,
+     "mantenimiento": 20.6,
+     "madurez": 10.0,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 3.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [],
+    "fecha": "2026-12-10"
    }
   },
   "vitest": {

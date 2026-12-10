@@ -432,8 +432,8 @@
    "titulo": "Restauración, upscaling y edición",
    "repos": 7,
    "archivo": "categoria-11-edicion.md",
-   "caracteres": 13227,
-   "tokens_estimados": 3780
+   "caracteres": 13245,
+   "tokens_estimados": 3785
   },
   {
    "cat": 11,
@@ -441,8 +441,8 @@
    "titulo": "Generar y editar imágenes con IA",
    "repos": 12,
    "archivo": "categoria-11.md",
-   "caracteres": 21099,
-   "tokens_estimados": 6029
+   "caracteres": 21117,
+   "tokens_estimados": 6034
   },
   {
    "cat": 12,

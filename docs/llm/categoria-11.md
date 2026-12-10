@@ -23,13 +23,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `krita-ai-diffusion` | interfaces | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 55 | GPL-3.0 (OSI copyleft) | alternativa |
 | `diffusers` | modelos | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `flux2` | modelos | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest… | 3 Avanzado | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `pillow` | edicion | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 71 | MIT-CMU (OSI permisiva) | sin grupo |
 | `upscayl` | edicion | Aplicación de escritorio libre para ampliar y mejorar imágenes con IA… | 1 Básico | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `rembg` | edicion | Herramienta para quitar el fondo de imágenes en local, por CLI, librería o… | 2 Intermedio | 68 | MIT (OSI permisiva) | sin grupo |
 | `real-esrgan` | edicion | Modelo y herramientas de superresolución para ampliar y mejorar visualmente… | 2 Intermedio | 57 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `imagemagick` | edicion | Convierte, redimensiona y prepara imágenes desde la terminal. | 1 Básico | 55 | ImageMagick (sin licencia detectada) | sin grupo |
 | `chainner` | edicion | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `codeformer` | edicion | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 41 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
-| `pillow` | edicion | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | — | MIT-CMU | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -103,6 +103,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Genera una imagen pequeña con FLUX.2 [klein] 4B desde la CLI interactiva Éxito: Obtienes la imagen y sabes qué variante y qué licencia usaste
 - **Combina con:** `comfyui` [11/interfaces], `diffusers`, `real-esrgan` [11/edicion], `invokeai` [11/interfaces], `krita-ai-diffusion` [11/interfaces]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Revisa la licencia de cada peso: varios no permiten uso comercial. La licencia del código no cubre todos los pesos: revisa la de cada variante antes de un uso comercial.
+
+### Pillow (`pillow`)
+
+- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · 71/100
+- **Qué es:** Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.
+- **Cuándo elegirlo:** Casos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta. Evítalo si Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python 3.11 o posterior y pip en un entorno virtual..
+- **Instalación (documentada en la fuente; no ejecutada):** `python3 -m pip install --upgrade Pillow` — fuente: https://pillow.readthedocs.io/en/stable/installation/basic-installation.html
+- **Primera prueba propuesta (no ejecutada):** Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial. Éxito: El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.
+- **Combina con:** `opencv` [28/vision], `ffmpeg` [12/edicion], `remotion` [30/motores], `lighthouse` [7/calidad]
+- **Alternativas:** `imagemagick`
 
 ### Upscayl (`upscayl`)
 
@@ -182,17 +193,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Restaura una copia y compara dos ajustes de fidelidad con la foto original Éxito: Puedes observar el equilibrio entre parecido, limpieza y artefactos
 - **Combina con:** `real-esrgan`, `comfyui` [11/interfaces], `rembg`, `deep-live-cam` [28/rostros], `upscayl`, `chainner`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Licencia no comercial. No copies como comando la anotación entre paréntesis de dlib en el README; los rasgos generados no prueban el aspecto original.
-
-### Pillow (`pillow`)
-
-- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · —/100
-- **Qué es:** Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.
-- **Cuándo elegirlo:** Casos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta. Evítalo si Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python 3.11 o posterior y pip en un entorno virtual..
-- **Instalación (documentada en la fuente; no ejecutada):** `python3 -m pip install --upgrade Pillow` — fuente: https://pillow.readthedocs.io/en/stable/installation/basic-installation.html
-- **Primera prueba propuesta (no ejecutada):** Usa una imagen de prueba de 320 × 200 píxeles y una caja de 120 × 120 en el ejemplo de miniaturas del tutorial oficial. Éxito: El nuevo archivo de 120 × 75 píxeles conserva la proporción. La imagen de entrada sigue disponible.
-- **Combina con:** `opencv` [28/vision], `ffmpeg` [12/edicion], `remotion` [30/motores], `lighthouse` [7/calidad]
-- **Alternativas:** `imagemagick`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

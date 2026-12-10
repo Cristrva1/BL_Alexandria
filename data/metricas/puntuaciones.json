@@ -24612,6 +24612,40 @@
    "fecha_metricas": "2026-11-16",
    "fecha_puntuacion": "2026-12-10"
   },
+  "pillow": {
+   "puntuacion": 71.0,
+   "ejes": {
+    "adopcion": 8.9,
+    "mantenimiento": 20.6,
+    "madurez": 10.0,
+    "licencia": 15.0,
+    "respaldo": 8.0,
+    "seguridad": 3.5,
+    "encaje": 5.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.057,
+    "descargas_mes": 0.873,
+    "estrellas": 0.253,
+    "commits_90d": 0.902,
+    "releases_365d": 0.551,
+    "primera_respuesta_dias": 0.943,
+    "ratio_cerradas": 0.83,
+    "bus_factor": 0.86
+   },
+   "licencia": {
+    "clase": "osi_permisiva",
+    "detalle": "NOASSERTION: MIT/Apache/BSD/ISC/CC0 o equivalente según el texto"
+   },
+   "respaldo": "organizacion",
+   "encaje": [
+    "lenguaje Python",
+    "se ejecuta en local"
+   ],
+   "notas": [],
+   "fecha_metricas": "2026-12-10",
+   "fecha_puntuacion": "2026-12-10"
+  },
   "pipecat": {
    "puntuacion": 73.2,
    "ejes": {
