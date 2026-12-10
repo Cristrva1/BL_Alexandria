@@ -76,4 +76,4 @@ def test_readme_evidence_is_verified_against_blob_sha(tmp_path,monkeypatch):
     record=daily.collect_source(dict(id='app',github_id=1,gh='owner/app'),tmp_path,'2026-11-15')
     assert record['status']=='available' and record['blob_sha']==sha
     assert (tmp_path/'sources/app/readme.md').read_bytes()==raw
-    assert json.loads((tmp_path/'sources/app/source.json').read_text())['blob_sha']==sha
+    assert json.loads((tmp_path/'sources/app/source.json').read_text(encoding='utf-8'))['blob_sha']==sha

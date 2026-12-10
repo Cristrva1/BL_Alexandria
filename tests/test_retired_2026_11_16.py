@@ -13,12 +13,12 @@ KEPT = {"annas-mcp", "deep-live-cam", "facefusion", "browser-harness", "browser-
 
 
 def test_retired_repos_are_in_the_ledger_and_purged():
-    ledger = {r["id"]: r for r in json.loads((ROOT / "data" / "retired.json").read_text())["repos"]}
+    ledger = {r["id"]: r for r in json.loads((ROOT / "data" / "retired.json").read_text(encoding="utf-8"))["repos"]}
     assert RETIRED_NOW <= set(ledger)
     assert ledger["n8n"]["reason"] == "editorial"
     assert "n8n-io" in ledger["n8n"]["evidence"]
-    index = json.loads((ROOT / "INDICE_IA.json").read_text())
-    detail = json.loads((ROOT / "INDICE_IA.detalle.json").read_text())
+    index = json.loads((ROOT / "INDICE_IA.json").read_text(encoding="utf-8"))
+    detail = json.loads((ROOT / "INDICE_IA.detalle.json").read_text(encoding="utf-8"))
     ids = {r["id"] for r in index["repos"]}
     assert KEPT <= ids
     gone = RETIRED_NOW | {"n8n-io"}
