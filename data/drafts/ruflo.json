@@ -3,7 +3,6 @@
   "profile": {
     "id": "ruflo",
     "name": "ruflo",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ruflo",
     "repo_url": "https://github.com/ruvnet/ruflo.git",
     "manifests": [
       "package.json",

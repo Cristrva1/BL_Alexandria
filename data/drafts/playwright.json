@@ -3,7 +3,6 @@
   "profile": {
     "id": "playwright",
     "name": "playwright",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\playwright",
     "repo_url": "https://github.com/microsoft/playwright.git",
     "manifests": [
       "package.json",

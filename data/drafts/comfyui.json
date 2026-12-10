@@ -3,7 +3,6 @@
   "profile": {
     "id": "comfyui",
     "name": "ComfyUI",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ComfyUI",
     "repo_url": "https://github.com/Comfy-Org/ComfyUI.git",
     "manifests": [
       "pyproject.toml",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "defending-code-reference-harness",
     "name": "defending-code-reference-harness",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\defending-code-reference-harness",
     "repo_url": "https://github.com/anthropics/defending-code-reference-harness.git",
     "manifests": [
       "pyproject.toml"

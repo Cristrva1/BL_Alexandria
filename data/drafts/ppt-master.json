@@ -3,7 +3,6 @@
   "profile": {
     "id": "ppt-master",
     "name": "ppt-master",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ppt-master",
     "repo_url": "https://github.com/hugohe3/ppt-master.git",
     "manifests": [
       "requirements.txt"

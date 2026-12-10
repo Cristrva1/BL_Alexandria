@@ -3,7 +3,6 @@
   "profile": {
     "id": "plasmic",
     "name": "plasmic",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\plasmic",
     "repo_url": "https://github.com/plasmicapp/plasmic.git",
     "manifests": [
       "package.json",

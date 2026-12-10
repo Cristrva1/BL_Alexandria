@@ -3,7 +3,6 @@
   "profile": {
     "id": "crawl4ai",
     "name": "crawl4ai",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\crawl4ai",
     "repo_url": "https://github.com/unclecode/crawl4ai.git",
     "manifests": [
       "pyproject.toml",

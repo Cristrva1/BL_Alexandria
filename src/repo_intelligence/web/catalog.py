@@ -6,7 +6,7 @@ from repo_intelligence.analysis.combina_policy import combo_map, used_by
 
 import re
 from pathlib import Path
-from repo_intelligence.core.catalog import is_public_repo, read_indices
+from repo_intelligence.core.catalog import canonical_repo_url, is_public_repo, read_indices
 from repo_intelligence.core.io import read_json
 from repo_intelligence.core.taxonomy import attach_areas, build_areas, goal_memberships
 from repo_intelligence.core.access import access_facts, access_routes, API_LABELS, CLIENT_LABELS, LOCAL_LABELS, COST_LABELS, HARDWARE_LABELS, ROUTE_LABELS
@@ -171,7 +171,7 @@ def _add_pair(labs: list[dict[str, str]], seen: set[tuple[str, str]], left: str 
 def build_catalog(project_root: Path) -> dict:
     """Merge the compact index, the detail index and the teaching layer."""
     root = Path(project_root)
-    compact, detalle = read_indices(root)
+    compact, detalle = read_indices(root, for_publication=True)
     details = detalle["repos"]
     public_ids = {repo["id"] for repo in compact["repos"] if is_public_repo(repo)}
     editorial_groups = []
@@ -216,7 +216,7 @@ def build_catalog(project_root: Path) -> dict:
             "combines_with": [rid for rid in detail.get("combines_with") or [] if rid not in internal],
             "alt": list(alt),
             "stack": detail.get("stack") or "",
-            "repo_url": detail.get("repo") or "",
+            "repo_url": canonical_repo_url(source, detail),
             "doc": source.get("doc") or detail.get("doc") or "",
             "agent_tools": list(source.get("agent_tools") or []),
             "sub": source.get("sub") or "",

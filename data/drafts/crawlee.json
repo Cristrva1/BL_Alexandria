@@ -3,7 +3,6 @@
   "profile": {
     "id": "crawlee",
     "name": "crawlee",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\crawlee",
     "repo_url": "https://github.com/apify/crawlee.git",
     "manifests": [
       "package.json"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "stable-diffusion-webui",
     "name": "stable-diffusion-webui",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\stable-diffusion-webui",
     "repo_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui.git",
     "manifests": [
       "package.json",

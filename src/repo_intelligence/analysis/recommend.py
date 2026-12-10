@@ -1,10 +1,17 @@
 from __future__ import annotations
 
+import json
 import re
 from collections import Counter
+from contextlib import contextmanager
 from datetime import datetime, timezone
+from hashlib import sha256
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from typing import Any
+
+from filelock import FileLock
+
 from repo_intelligence.core.access import API_LABELS, COST_LABELS, ROUTE_LABELS, access_facts, access_routes
 
 from repo_intelligence.core.install_mode import install_mode as _install_mode
@@ -143,6 +150,21 @@ BUILD_TOOL_REPOS = {
         "prompt-master": 6,
     },
 }
+
+BUILD_TOOL_MENTIONS = {
+    "claude-code": r"claude(?:[\s-]+code)?",
+    "grok-build": r"grok[\s-]+build",
+    "open-code": r"open[\s-]*code",
+    "antigravity": r"antigravity",
+    "codex": r"codex",
+}
+_TOOL_MENTION = rf"\b(?:{'|'.join(BUILD_TOOL_MENTIONS.values())})\b"
+_NEGATED_TOOLS = re.compile(
+    r"\b(?:sin(?:\s+necesidad\s+de)?|no(?:\s+(?:quiero|necesito|voy\s+a|debo))?|"
+    r"evita(?:r|remos)?|exclui(?:r|mos)|without|not(?:\s+(?:using|use|to\s+use))?|avoid)\s+"
+    r"(?:(?:usar|uses|utilizar|utilices|emplear|instalar|recurrir\s+a|depender\s+de|using|use|install)\s+)?"
+    rf"{_TOOL_MENTION}(?:(?:\s*,\s*|\s+(?:ni|o|y|or|nor|and)\s+){_TOOL_MENTION})*"
+)
 
 INTENT_BOOSTS = {
     "agent_ide_optimization": {
@@ -358,11 +380,12 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
     detail_by_id = {item["id"]: item for item in detail.get("repos", [])}
     _merge_curated_index(project_root, scan, detail_by_id)
     discovery = read_json(project_root / "INDICE_IA.json", {}).get("discovery", {})
-    task_goals = _task_goals(project, discovery.get("goals", []))
-    effective_tool = _detect_effective_tool(project, build_tool)
-    intents = _detect_intents(project)
-    required_capabilities = _infer_required_capabilities(project)
-    web_project = _web_project_for(project) if task_goals <= {"web", "datos"} and not access_route else None
+    task_text = _without_negated_tools(project)
+    task_goals = _task_goals(task_text, discovery.get("goals", []))
+    effective_tool = _detect_effective_tool(task_text, build_tool)
+    intents = _detect_intents(task_text, effective_tool)
+    required_capabilities = _infer_required_capabilities(task_text)
+    web_project = _web_project_for(task_text) if task_goals <= {"web", "datos"} else None
 
     scored = []
     for repo in scan.get("repos", []):
@@ -378,43 +401,54 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
             continue
         if web_project is None and task_goals and "goals" in candidate and not task_goals.intersection(candidate["goals"]):
             continue
-        score, reasons = score_repo(project, repo, detail_by_id.get(repo["id"], {}), build_tool=effective_tool, intents=intents)
+        score, reasons = score_repo(
+            task_text, repo, detail_by_id.get(repo["id"], {}), build_tool=effective_tool,
+            intents=intents, project_root=project_root,
+        )
         if score <= 0 and web_project is None:
             continue
-        enriched = {**repo, **detail_by_id.get(repo["id"], {})}
-        enriched["score"] = score
-        enriched["reasons"] = reasons
-        enriched["install_mode"] = _install_mode(enriched)
-        enriched["install_hint"] = INSTALL_HINTS.get(enriched["install_mode"], "")
-        scored.append(enriched)
+        candidate["score"] = score
+        candidate["reasons"] = reasons
+        candidate["install_mode"] = _install_mode(candidate, project_root=project_root)
+        candidate["install_hint"] = INSTALL_HINTS.get(candidate["install_mode"], "")
+        scored.append(candidate)
 
     if web_project is None:
         scored.sort(key=lambda item: (item["score"], _mode_priority(item["install_mode"])), reverse=True)
         selected = _dedupe_alternatives(scored, max_repos)
         selected = _ensure_capability_coverage(required_capabilities, scored, selected, max_repos)
     else:
-        selected = sorted(scored, key=lambda item: web_project["repo_ids"].index(item["id"]))[:max_repos]
+        scored.sort(key=lambda item: web_project["repo_ids"].index(item["id"]))
+        if access_route:
+            web_project = {**web_project, "repo_ids": [item["id"] for item in scored]}
+        selected = scored[:max_repos]
     selected = [_enrich_recommendation(item, position=index + 1) for index, item in enumerate(selected)]
     capability_coverage = _capability_coverage(required_capabilities, selected)
 
-    global_tools = _global_tools_for_project(selected, winners) if web_project is None else []
+    abstained = web_project is None and not selected
+    global_tools = (
+        _global_tools_for_project(selected, winners, project_root)
+        if selected and web_project is None else []
+    )
     local_project = [item for item in selected if item["install_mode"] == "local_project"]
     docker_local = [item for item in selected if item["install_mode"] == "docker_local"]
     reference_only = [item for item in selected if item["install_mode"] == "reference_only"]
     deferred = [item for item in selected if item["install_mode"] == "deferred"]
 
-    safe_name = _slug(project)[:80] or "project"
+    requested_tool = _norm_tool(build_tool)
+    safe_name = _brief_file_stem(project, access_route, requested_tool)
     result = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "project": project,
         "access_route": access_route,
         "task_goals": sorted(task_goals),
-        "requested_tool": _norm_tool(build_tool),
+        "requested_tool": requested_tool,
         "build_tool": effective_tool,
         "detected_intents": sorted(intents),
         "detected_capabilities": [cap for cap, _ in required_capabilities.most_common()],
         "requested_max_repos": max_repos,
         "effective_max_repos": max_repos,
+        "abstained": abstained,
         "capability_coverage": capability_coverage,
         "superguide_file": f"ai_index/SUPERGUIAS/{safe_name}.md",
         "latest_superguide_file": "ai_index/CONTEXT_PACKS/latest.md",
@@ -429,8 +463,13 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
     if web_project is not None:
         result["web_project"] = web_project
 
-    write_json(project_root / "data" / "decisions" / f"{safe_name}.json", result)
-    write_superguide(project_root, result, safe_name=safe_name)
+    decision = project_root / "data" / "decisions" / f"{safe_name}.json"
+    latest = project_root / result["latest_superguide_file"]
+    latest.parent.mkdir(parents=True, exist_ok=True)
+    with FileLock(latest.with_suffix(".lock")):
+        with _staged_file(decision) as staged:
+            write_json(staged, result)
+        write_superguide(project_root, result)
     return result
 
 
@@ -485,23 +524,40 @@ def _merge_curated_index(project_root: Path, scan: dict[str, Any], detail_by_id:
         rid = entry["id"]
         entry = {**entry, "goals": memberships[rid]}
         extra = curated_by_id.get(rid, {})
+        # Los modos de los dos índices derivados reflejan la política del escaneo anterior.
+        detail_by_id.get(rid, {}).pop("install_mode", None)
         if extra:
             detail_by_id[rid] = {**detail_by_id.get(rid, {}), **extra, "goals": memberships[rid], "alt": entry.get("alt", [])}
         if rid in known:
+            known[rid].pop("install_mode", None)
             known[rid].update(entry)
             continue
         repos.append({**entry, "alternatives": list(entry.get("alt") or extra.get("alternatives") or [])})
 
 
+@contextmanager
+def _staged_file(target: Path):
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=target.parent, prefix=".recommend-", delete=False) as file:
+        staged = Path(file.name)
+    try:
+        yield staged
+        staged.replace(target)
+    finally:
+        staged.unlink(missing_ok=True)
+
+
 def write_superguide(project_root: Path, result: dict[str, Any], safe_name: str | None = None) -> Path:
-    safe_name = safe_name or _slug(result.get("project", ""))[:80] or "project"
+    saved_name = Path(result.get("superguide_file", "")).stem
+    safe_name = safe_name or saved_name or _brief_file_stem(
+        result.get("project", ""), result.get("access_route", ""), result.get("requested_tool", "auto"),
+    )
     text = _render_superguide(result)
     superguide = project_root / "ai_index" / "SUPERGUIAS" / f"{safe_name}.md"
     latest = project_root / "ai_index" / "CONTEXT_PACKS" / "latest.md"
-    superguide.parent.mkdir(parents=True, exist_ok=True)
-    latest.parent.mkdir(parents=True, exist_ok=True)
-    superguide.write_text(text, encoding="utf-8")
-    latest.write_text(text, encoding="utf-8")
+    for target in (superguide, latest):
+        with _staged_file(target) as staged:
+            staged.write_text(text, encoding="utf-8")
     return superguide
 
 
@@ -511,12 +567,19 @@ def write_context_pack(project_root: Path, result: dict[str, Any]) -> Path:
 
 def _render_superguide(result: dict[str, Any]) -> str:
     web_project = result.get("web_project")
+    route = ROUTE_LABELS.get(result.get("access_route", ""))
+    route_note = [f"Ruta de acceso para las fichas. {route}.", ""] if route else []
+    build_tool = result.get("build_tool", "auto")
+    requested_tool = result.get("requested_tool", build_tool)
+    tool_note = [f"Herramienta de construcción `{build_tool}` con la opción `--tool {requested_tool}`.", ""] if build_tool != "auto" else []
     if web_project:
         lines = [
             "# Super Guía Práctica del Proyecto",
             "",
             result["project"],
             "",
+            *route_note,
+            *tool_note,
             f'## {web_project["title"]}',
             "",
             f'{web_project["when"]} Empieza con **{web_project["stack"]}**.',
@@ -542,6 +605,14 @@ def _render_superguide(result: dict[str, Any]) -> str:
         lines.extend(["", f'[Ver las otras rutas web](../../human/{WEB_PROJECT_GUIDE["id"]}.md)', ""])
         return "\n".join(lines)
 
+    if result.get("abstained"):
+        return "\n".join([
+            "# Super Guia Practica Del Proyecto", "", result["project"], "",
+            *route_note, *tool_note,
+            "Sin recomendaciones para este proyecto con los criterios elegidos.", "",
+            "Describe la tarea, el resultado esperado o una herramienta que ya uses.", "",
+        ])
+
     lines = [
         "# Super Guia Practica Del Proyecto",
         "",
@@ -551,6 +622,7 @@ def _render_superguide(result: dict[str, Any]) -> str:
         "",
         result["project"],
         "",
+        *route_note,
         "## Herramienta con la que se construira",
         "",
         result.get("build_tool", "codex"),
@@ -562,7 +634,7 @@ def _render_superguide(result: dict[str, Any]) -> str:
         f"- Intenciones detectadas: {', '.join(result.get('detected_intents', [])) or 'general'}",
         f"- Capacidades detectadas del proyecto: {', '.join(result.get('detected_capabilities', [])) or 'general'}",
         f"- Máximo solicitado: {result['requested_max_repos']}. Finalistas seleccionados: {len(result['recommended_repos'])}.",
-        "- Regla aplicada: la herramienta con la que construyes no siempre es el proveedor LLM de la app; se prioriza la herramienta declarada en el proyecto.",
+        "- La herramienta de construcción sigue la opción `--tool` y, en modo `auto`, las menciones afirmativas del proyecto.",
         f"- Archivo estable de esta recomendacion: `{_public_label(result.get('superguide_file', ''))}`",
         f"- Alias siempre actualizado: `{_public_label(result.get('latest_superguide_file', 'latest.md'))}`",
     ]
@@ -710,9 +782,12 @@ def score_repo(
     detail: dict[str, Any],
     build_tool: str = "auto",
     intents: set[str] | None = None,
+    *,
+    project_root: Path | None = None,
 ) -> tuple[int, list[str]]:
-    text = _norm_text(project)
-    intents = intents or _detect_intents(project)
+    text = _without_negated_tools(project)
+    if intents is None:
+        intents = _detect_intents(text, _detect_effective_tool(text, build_tool))
     haystack = _norm_text(
         " ".join(
             [
@@ -730,6 +805,10 @@ def score_repo(
     score = 0
     reasons: list[str] = []
 
+    if _has_phrase(text, _norm_text(repo.get("id", ""))):
+        score += 20
+        reasons.append(f"repositorio mencionado: {repo['id']}")
+
     project_tokens = set(_tokens(text))
     repo_tokens = set(_tokens(haystack))
     overlap = project_tokens & repo_tokens
@@ -744,7 +823,9 @@ def score_repo(
             score += 8
             reasons.append(f"tag relevante: {tag}")
 
-    if repo.get("role") in {"skill", "directory"} and any(word in text for word in ["codex", "claude", "antigravity", "skill", "skills"]):
+    if repo.get("role") in {"skill", "directory"} and (
+        intents or any(_has_phrase(text, word) for word in ("skill", "skills"))
+    ):
         score += 5
         reasons.append("util para agente/IDE")
 
@@ -753,26 +834,31 @@ def score_repo(
             score += 8
             reasons.append("relacionado con MCP")
 
-    tool_boost = BUILD_TOOL_REPOS.get(_norm_tool(build_tool), {}).get(repo.get("id", ""), 0)
-    if tool_boost:
-        score += tool_boost
-        reasons.append(f"encaja con herramienta de construccion: {build_tool} (+{tool_boost})")
-
     domain_score = _domain_boost(text, repo.get("id", ""))
     if domain_score:
         score += domain_score
         reasons.append(f"encaja con receta de dominio (+{domain_score})")
 
     intent_score = _intent_boost(intents, text, repo)
-    if intent_score:
+    if intent_score > 0:
         score += intent_score
         reasons.append(f"encaja con intencion detectada (+{intent_score})")
 
+    # Las preferencias de cliente e instalación solo ordenan coincidencias con el brief.
+    if not score:
+        return 0, []
+
+    tool_boost = BUILD_TOOL_REPOS.get(_norm_tool(build_tool), {}).get(repo.get("id", ""), 0)
+    if tool_boost:
+        score += tool_boost
+        reasons.append(f"encaja con herramienta de construccion: {build_tool} (+{tool_boost})")
+
+    score += min(intent_score, 0)
     if _should_suppress_for_intent(intents, text, repo):
         score -= 18
         reasons.append("penalizado: coincide solo por ruido, no por funcion real")
 
-    install_mode = _install_mode(repo)
+    install_mode = _install_mode({**repo, **detail}, project_root=project_root)
     if install_mode == "deferred":
         score -= 4
     elif install_mode in {"local_project", "global"}:
@@ -800,7 +886,9 @@ def _dedupe_alternatives(scored: list[dict[str, Any]], max_repos: int) -> list[d
     return selected
 
 
-def _global_tools_for_project(selected: list[dict[str, Any]], winners: dict[str, Any]) -> list[dict[str, str]]:
+def _global_tools_for_project(
+    selected: list[dict[str, Any]], winners: dict[str, Any], project_root: Path,
+) -> list[dict[str, str]]:
     tools = [
         {"id": "git", "reason": "actualizar y versionar repos"},
         {"id": "gh", "reason": "metadata de GitHub cuando haga falta"},
@@ -810,13 +898,17 @@ def _global_tools_for_project(selected: list[dict[str, Any]], winners: dict[str,
     selected_ids = {item["id"] for item in selected}
     if {"repomix", "gitnexus"} & selected_ids or "repo_structure_analysis" in winners:
         tools.extend(
-            [
-                {"id": "repomix", "reason": "empaquetar contexto amplio de finalistas"},
-                {"id": "gitnexus", "reason": "analisis estructural de repos grandes"},
-            ]
+            {"id": repo_id, "reason": reason}
+            for repo_id, reason in (
+                ("repomix", "empaquetar contexto amplio de finalistas"),
+                ("gitnexus", "analisis estructural de repos grandes"),
+            )
+            if _install_mode({"id": repo_id}, project_root=project_root) == "global"
         )
-    if "markitdown" in selected_ids:
-        tools.append({"id": "markitdown", "reason": "conversion de documentos a Markdown"})
+    tools.extend(
+        {"id": item["id"], "reason": item["install_hint"]}
+        for item in selected if item["install_mode"] == "global"
+    )
     if any(item.get("setup") == "heavy" or item["install_mode"] == "docker_local" for item in selected):
         tools.append({"id": "docker", "reason": "servicios pesados aislados"})
     return _unique_tools(tools)
@@ -847,35 +939,22 @@ def _unique_tools(tools: list[dict[str, str]]) -> list[dict[str, str]]:
 
 
 def _detect_effective_tool(project: str, requested_tool: str) -> str:
-    text = _norm_text(project)
-    if _has_phrase(text, "claude code") or _has_phrase(text, "claude"):
-        return "claude-code"
-    if _has_phrase(text, "grok build"):
-        return "grok-build"
-    if _has_phrase(text, "open code") or _has_phrase(text, "opencode"):
-        return "open-code"
-    if _has_phrase(text, "antigravity"):
-        return "antigravity"
-    if _has_phrase(text, "codex"):
-        return "codex"
     tool = _norm_tool(requested_tool)
-    if tool == "claude":
-        return "claude-code"
-    if tool == "opencode":
-        return "open-code"
-    if tool == "auto":
-        return "auto"
-    return tool
+    if tool != "auto":
+        return {"claude": "claude-code", "opencode": "open-code"}.get(tool, tool)
+    text = _without_negated_tools(project)
+    return next((name for name, pattern in BUILD_TOOL_MENTIONS.items() if re.search(rf"\b{pattern}\b", text)), "auto")
 
 
-def _detect_intents(project: str) -> set[str]:
-    text = _norm_text(project)
+def _detect_intents(project: str, tool: str) -> set[str]:
+    text = _without_negated_tools(project)
     intents: set[str] = set()
-    has_tool_signal = any(_has_phrase(text, phrase) for phrase in ["claude code", "codex", "antigravity", "open code", "opencode"])
+    tool_pattern = BUILD_TOOL_MENTIONS.get(tool)
+    has_tool_signal = tool_pattern and re.search(rf"\b{tool_pattern}\b", text)
     has_optimization_signal = any(_has_phrase(text, phrase) for phrase in INTENT_TERMS["optimization"])
     if has_tool_signal and has_optimization_signal:
         intents.add("agent_ide_optimization")
-    if _has_phrase(text, "claude code") and has_optimization_signal:
+    if tool == "claude-code" and has_tool_signal and has_optimization_signal:
         intents.add("claude_code_daily")
     return intents
 
@@ -1041,7 +1120,7 @@ def _tokens(text: str) -> list[str]:
     return [
         token
         for token in re.findall(r"[a-z0-9áéíóúñü]+", text.lower())
-        if len(token) >= 4 and _norm_text(token) not in STOPWORDS
+        if (len(token) >= 4 or token == "sql") and _norm_text(token) not in STOPWORDS
     ]
 
 
@@ -1062,8 +1141,14 @@ def _norm_id(value: str) -> str:
     return value.lower().replace("_", "-").replace(".", "-")
 
 
-def _slug(value: str) -> str:
-    return re.sub(r"[^a-zA-Z0-9]+", "-", value.lower()).strip("-")
+def _brief_file_stem(project: str, access_route: str, requested_tool: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", _norm_text(project))[:63].strip("-") or "project"
+    identity = json.dumps([project, access_route, requested_tool], ensure_ascii=False).encode("utf-8")
+    return f"{slug}-{sha256(identity).hexdigest()[:16]}"
+
+
+def _without_negated_tools(project: str) -> str:
+    return _NEGATED_TOOLS.sub(" ", _norm_text(project))
 
 
 def _norm_tool(value: str) -> str:

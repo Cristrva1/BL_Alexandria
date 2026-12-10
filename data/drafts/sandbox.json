@@ -3,7 +3,6 @@
   "profile": {
     "id": "sandbox",
     "name": "sandbox",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\sandbox",
     "repo_url": "https://github.com/agent-infra/sandbox.git",
     "manifests": [
       "package.json",

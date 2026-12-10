@@ -3,7 +3,6 @@
   "profile": {
     "id": "loguru",
     "name": "loguru",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\loguru",
     "repo_url": "https://github.com/Delgan/loguru.git",
     "manifests": [
       "pyproject.toml"

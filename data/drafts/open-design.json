@@ -3,7 +3,6 @@
   "profile": {
     "id": "open-design",
     "name": "open-design",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\open-design",
     "repo_url": "https://github.com/nexu-io/open-design.git",
     "manifests": [
       "package.json",

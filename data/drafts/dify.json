@@ -3,7 +3,6 @@
   "profile": {
     "id": "dify",
     "name": "dify",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\dify",
     "repo_url": "https://github.com/langgenius/dify.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "budibase",
     "name": "budibase",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\budibase",
     "repo_url": "https://github.com/Budibase/budibase.git",
     "manifests": [
       "package.json"

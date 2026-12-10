@@ -3,7 +3,6 @@
   "profile": {
     "id": "magicui",
     "name": "magicui",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\magicui",
     "repo_url": "https://github.com/magicuidesign/magicui.git",
     "manifests": [
       "package.json",

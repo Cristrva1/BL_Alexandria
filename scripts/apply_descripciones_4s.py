@@ -19,7 +19,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from contextlib import nullcontext
 from pathlib import Path
+
+from repo_intelligence.core.io import catalog_update, write_catalog_batch
 
 ROOT = Path(__file__).resolve().parents[1]
 DETAIL = ROOT / "INDICE_IA.detalle.json"
@@ -99,16 +102,19 @@ def main() -> int:
     parser.add_argument("--min-combos", type=int, default=1, help="Mínimo de combinaciones por repo (los lotes completos usan 3).")
     args = parser.parse_args()
     batch = json.loads(args.batch.read_text(encoding="utf8"))
-    compact = json.loads(COMPACT.read_text(encoding="utf8"))
-    detail = json.loads(DETAIL.read_text(encoding="utf8"))
-    errors = validate(batch, compact, detail, args.min_combos)
-    if errors:
-        print("\n".join(errors))
-        return 1
-    changes = apply(batch, detail)
+    root = COMPACT.parent
+    with catalog_update(root) if args.apply else nullcontext():
+        compact = json.loads(COMPACT.read_text(encoding="utf8"))
+        detail = json.loads(DETAIL.read_text(encoding="utf8"))
+        errors = validate(batch, compact, detail, args.min_combos)
+        if errors:
+            print("\n".join(errors))
+            return 1
+        changes = apply(batch, detail)
+        if args.apply:
+            write_catalog_batch(root, {DETAIL: detail})
     print("\n".join(changes))
     if args.apply:
-        DETAIL.write_text(json.dumps(detail, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
         print(f"Escrito {DETAIL.name}: {len(changes)} repos.")
     else:
         print("Dry-run: usa --apply para escribir.")

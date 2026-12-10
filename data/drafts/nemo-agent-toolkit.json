@@ -3,7 +3,6 @@
   "profile": {
     "id": "nemo-agent-toolkit",
     "name": "NeMo-Agent-Toolkit",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\NeMo-Agent-Toolkit",
     "repo_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit.git",
     "manifests": [
       "pyproject.toml",

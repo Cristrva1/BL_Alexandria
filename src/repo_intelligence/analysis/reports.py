@@ -5,29 +5,25 @@ from typing import Any
 
 
 def build_conflicts(repos: list[dict[str, Any]]) -> dict[str, Any]:
-    seen: set[tuple[str, str]] = set()
-    conflicts: list[dict[str, str]] = []
+    pairs: set[tuple[str, str]] = set()
     for repo in repos:
-        repo_id = repo.get("id") or ""
-        alts = repo.get("alt") or []
-        if not repo_id or not alts:
+        if not (repo_id := repo.get("id")):
             continue
-        other = alts[0]
-        if not other:
-            continue
-        pair = tuple(sorted((repo_id, other)))
-        if pair in seen:
-            continue
-        seen.add(pair)
-        conflicts.append(
+        for other in repo.get("alt") or []:
+            if other and repo_id != other:
+                first, second = sorted((repo_id, other))
+                pairs.add((first, second))
+    return {
+        "conflicts": [
             {
-                "repo_a": repo_id,
-                "repo_b": other,
+                "repo_a": first,
+                "repo_b": second,
                 "type": "functional_overlap",
                 "recommendation": "elegir uno",
             }
-        )
-    return {"conflicts": conflicts}
+            for first, second in sorted(pairs)
+        ],
+    }
 
 
 def render_decision(project_type: str, decisions: dict[str, Any]) -> str:

@@ -3,7 +3,6 @@
   "profile": {
     "id": "stitch-sdk",
     "name": "stitch-sdk",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\stitch-sdk",
     "repo_url": "https://github.com/google-labs-code/stitch-sdk.git",
     "manifests": [
       "package.json"

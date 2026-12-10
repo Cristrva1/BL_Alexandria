@@ -3,7 +3,6 @@
   "profile": {
     "id": "last30days-skill",
     "name": "last30days-skill",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\last30days-skill",
     "repo_url": "https://github.com/mvanhorn/last30days-skill.git",
     "manifests": [
       "pyproject.toml",

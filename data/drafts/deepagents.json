@@ -3,7 +3,6 @@
   "profile": {
     "id": "deepagents",
     "name": "deepagents",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\deepagents",
     "repo_url": "https://github.com/langchain-ai/deepagents.git",
     "manifests": [],
     "intro": {

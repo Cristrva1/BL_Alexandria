@@ -3,7 +3,6 @@
   "profile": {
     "id": "design.md",
     "name": "design.md",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\design.md",
     "repo_url": "https://github.com/google-labs-code/design.md.git",
     "manifests": [
       "package.json"

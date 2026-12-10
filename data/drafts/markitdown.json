@@ -3,7 +3,6 @@
   "profile": {
     "id": "markitdown",
     "name": "markitdown",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\markitdown",
     "repo_url": "https://github.com/microsoft/markitdown.git",
     "manifests": [
       "Dockerfile"

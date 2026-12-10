@@ -3,7 +3,6 @@
   "profile": {
     "id": "open-swe",
     "name": "open-swe",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\open-swe",
     "repo_url": "https://github.com/langchain-ai/open-swe.git",
     "manifests": [
       "package.json",

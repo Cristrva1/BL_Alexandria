@@ -3,7 +3,6 @@
   "profile": {
     "id": "codegraph",
     "name": "codegraph",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\codegraph",
     "repo_url": "https://github.com/colbymchenry/codegraph.git",
     "manifests": [
       "package.json",

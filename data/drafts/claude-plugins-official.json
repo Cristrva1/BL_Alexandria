@@ -3,7 +3,6 @@
   "profile": {
     "id": "claude-plugins-official",
     "name": "claude-plugins-official",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\claude-plugins-official",
     "repo_url": "https://github.com/anthropics/claude-plugins-official.git",
     "manifests": [],
     "intro": {

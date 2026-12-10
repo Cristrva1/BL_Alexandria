@@ -3,7 +3,6 @@
   "profile": {
     "id": "pdfding",
     "name": "PdfDing",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\PdfDing",
     "repo_url": "https://github.com/mrmn2/PdfDing.git",
     "manifests": [
       "package.json",

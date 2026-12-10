@@ -3,7 +3,6 @@
   "profile": {
     "id": "ag2",
     "name": "ag2",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ag2",
     "repo_url": "https://github.com/ag2ai/ag2.git",
     "manifests": [
       "pyproject.toml"

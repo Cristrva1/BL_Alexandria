@@ -3,7 +3,6 @@
   "profile": {
     "id": "novu",
     "name": "novu",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\novu",
     "repo_url": "https://github.com/novuhq/novu.git",
     "manifests": [
       "package.json",

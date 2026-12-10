@@ -3,7 +3,6 @@
   "profile": {
     "id": "fooocus",
     "name": "Fooocus",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Fooocus",
     "repo_url": "https://github.com/lllyasviel/Fooocus.git",
     "manifests": [
       "docker-compose.yml",

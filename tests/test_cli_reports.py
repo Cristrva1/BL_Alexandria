@@ -15,10 +15,9 @@ def test_build_conflicts_dedups_undirected_pair() -> None:
         {"id": "activepieces", "alt": ["n8n"]},
     ]
     result = build_conflicts(repos)
-    assert result["conflicts"]
-    assert len(result["conflicts"]) == 1
-    pair = {result["conflicts"][0]["repo_a"], result["conflicts"][0]["repo_b"]}
-    assert pair == {"n8n", "activepieces"}
+    assert [(row["repo_a"], row["repo_b"]) for row in result["conflicts"]] == [
+        ("activepieces", "n8n"), ("huginn", "n8n"),
+    ]
     assert result["conflicts"][0]["type"] == "functional_overlap"
     assert result["conflicts"][0]["recommendation"] == "elegir uno"
 

@@ -3,7 +3,6 @@
   "profile": {
     "id": "t3code",
     "name": "t3code",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\t3code",
     "repo_url": "https://github.com/pingdotgg/t3code.git",
     "manifests": [
       "package.json",

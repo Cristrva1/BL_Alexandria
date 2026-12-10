@@ -3,7 +3,6 @@
   "profile": {
     "id": "browser-harness",
     "name": "browser-harness",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\browser-harness",
     "repo_url": "https://github.com/browser-use/browser-harness.git",
     "manifests": [
       "pyproject.toml"

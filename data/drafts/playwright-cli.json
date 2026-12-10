@@ -3,7 +3,6 @@
   "profile": {
     "id": "playwright-cli",
     "name": "playwright-cli",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\playwright-cli",
     "repo_url": "https://github.com/microsoft/playwright-cli.git",
     "manifests": [
       "package.json",

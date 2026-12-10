@@ -3,7 +3,6 @@
   "profile": {
     "id": "appsmith",
     "name": "appsmith",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\appsmith",
     "repo_url": "https://github.com/appsmithorg/appsmith.git",
     "manifests": [
       "Dockerfile"

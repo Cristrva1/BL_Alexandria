@@ -3,7 +3,6 @@
   "profile": {
     "id": "graphrag",
     "name": "graphrag",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\graphrag",
     "repo_url": "https://github.com/microsoft/graphrag.git",
     "manifests": [
       "pyproject.toml",

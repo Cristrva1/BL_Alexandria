@@ -68,7 +68,7 @@ FOOTER_SOURCE = "Generado por `uv run repo-intelligence guide build` desde `INDI
 
 def render_all(project_root: Path) -> dict[str, int]:
     project_root = Path(project_root)
-    cat = load_catalog(project_root)
+    cat = load_catalog(project_root, for_publication=True)
     registry = read_yaml(project_root / "registry" / "repos.yaml", {"repos": []})
     local_ids = _local_ids(registry.get("repos", []))
 

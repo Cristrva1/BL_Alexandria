@@ -3,7 +3,6 @@
   "profile": {
     "id": "odysseus",
     "name": "odysseus",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\odysseus",
     "repo_url": "https://github.com/pewdiepie-archdaemon/odysseus.git",
     "manifests": [
       "package.json",

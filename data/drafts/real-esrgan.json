@@ -3,7 +3,6 @@
   "profile": {
     "id": "real-esrgan",
     "name": "Real-ESRGAN",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Real-ESRGAN",
     "repo_url": "https://github.com/xinntao/Real-ESRGAN.git",
     "manifests": [
       "requirements.txt",

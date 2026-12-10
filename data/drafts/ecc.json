@@ -3,7 +3,6 @@
   "profile": {
     "id": "ecc",
     "name": "ECC",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ECC",
     "repo_url": "https://github.com/affaan-m/ECC.git",
     "manifests": [
       "package.json",

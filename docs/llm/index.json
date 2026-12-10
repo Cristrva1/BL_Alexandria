@@ -504,7 +504,7 @@
    "titulo": "Gestión y archivo de documentos",
    "repos": 2,
    "archivo": "categoria-13-gestion.md",
-   "caracteres": 6379,
+   "caracteres": 6380,
    "tokens_estimados": 1823
   },
   {
@@ -513,7 +513,7 @@
    "titulo": "PDF, OCR y procesamiento de documentos",
    "repos": 24,
    "archivo": "categoria-13.md",
-   "caracteres": 42890,
+   "caracteres": 42891,
    "tokens_estimados": 12255
   },
   {

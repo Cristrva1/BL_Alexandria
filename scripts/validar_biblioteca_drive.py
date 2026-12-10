@@ -75,6 +75,7 @@ class Ficha:
     line: int
     meta: dict
     body: str
+    fences_closed: bool = True
 
 
 @dataclass
@@ -136,32 +137,40 @@ def parse_file(path: Path, rel: str, rep: Report):
         rep.warn(rel, f"archivo de {size // 1000} KB: conviene dividirlo")
     lines = text.splitlines()
     marked, open_fence = split_outside_fences(lines)
+    heads = [(n, l) for n, l, inf in marked if not inf and l.startswith("## ")]
     if open_fence:
-        rep.err(rel, "bloque de código sin cerrar")
+        where = f"{rel}:{heads[-1][0]}" if heads else rel
+        rep.err(where, "bloque de código sin cerrar")
     if lines and not lines[0].startswith("# "):
         rep.warn(rel, "la primera línea debería ser el título '# …'")
-    heads = [(n, l) for n, l, inf in marked if not inf and l.startswith("## ")]
     fichas = []
+    headings = []
     for idx, (n, line) in enumerate(heads):
         m = HEAD_RE.match(line)
         if not m:
             rep.err(f"{rel}:{n}", f"encabezado de ficha inválido: {line[:80]!r}")
             continue
+        fid = m.group(1)
+        headings.append((fid, n))
         end = heads[idx + 1][0] - 1 if idx + 1 < len(heads) else len(lines)
         chunk = lines[n:end]
         j = 0
         while j < len(chunk) and not chunk[j].strip():
             j += 1
         if j >= len(chunk) or chunk[j].strip() != "```ficha":
-            rep.err(f"{rel}:{n}", f"{m.group(1)}: falta el bloque ```ficha tras el encabezado")
+            rep.err(f"{rel}:{n}", f"{fid}: falta el bloque ```ficha tras el encabezado")
             continue
         k = j + 1
         while k < len(chunk) and chunk[k].strip() != "```":
             k += 1
+        open_ficha_fence = open_fence and idx == len(heads) - 1
+        if k == len(chunk) and not open_ficha_fence:
+            rep.err(f"{rel}:{n} {fid}", "falta el cierre ``` del bloque ficha")
         meta = parse_meta(chunk[j + 1:k])
         body = "\n".join(chunk[k + 1:])
-        fichas.append(Ficha(m.group(1), m.group(2).strip(), rel, n, meta, body))
-    return fichas
+        fichas.append(Ficha(fid, m.group(2).strip(), rel, n, meta, body,
+                            fences_closed=k < len(chunk) and not open_ficha_fence))
+    return fichas, headings
 
 
 def check_ficha(f: Ficha, rep: Report, private_terms):
@@ -242,6 +251,19 @@ def parse_run(path: Path, rel: str, rep: Report):
     return rows
 
 
+def build_stats(fichas, per_cat, repo_owners, run_rows):
+    return {
+        "fichas": len(fichas),
+        "por_categoria": dict(sorted(per_cat.items())),
+        "responsable": dict(Counter(f.meta.get("responsable", "") for f in fichas)),
+        "contenido": dict(Counter(f.meta.get("contenido", "") for f in fichas)),
+        "riesgo": dict(Counter(r for f in fichas for r in f.meta.get("riesgo", "").split())),
+        "repos_unicos": len(repo_owners),
+        "repos_en_varias_fichas": sum(len(owners) > 1 for owners in repo_owners.values()),
+        "corridas": dict(Counter(r["decision"] for r in run_rows)),
+    }
+
+
 def validate(root: Path, since: str | None = None, private_terms=()):
     rep = Report()
     for name in ("00_LEEME_PROTOCOLO.md", "00_INDICE.md"):
@@ -253,6 +275,7 @@ def validate(root: Path, since: str | None = None, private_terms=()):
             rep.warn(f"90_Corridas/{agent}", "no existe la carpeta de corridas")
     fichas: list[Ficha] = []
     per_cat = Counter()
+    locations_by_id = defaultdict(list)
     for path in sorted(root.rglob("*.md")):
         rel = path.relative_to(root).as_posix()
         parts = rel.split("/")
@@ -260,17 +283,22 @@ def validate(root: Path, since: str | None = None, private_terms=()):
             continue
         if len(parts) != 3 or not re.match(r"^\d\d_", parts[2]):
             rep.warn(rel, "ruta fuera de la estructura <área>/<categoría>/<NN_subcategoría>.md")
-        found = parse_file(path, rel, rep)
+        found, headings = parse_file(path, rel, rep)
+        for fid, line in headings:
+            locations_by_id[fid].append(f"{rel}:{line}")
         fichas.extend(found)
         per_cat["/".join(parts[:2])] += len(found)
-    by_id = defaultdict(list)
+    valid_by_ref = {}
     for f in fichas:
-        by_id[f.id].append(f)
+        before = len(rep.errors)
         check_ficha(f, rep, private_terms)
-    for fid, group in by_id.items():
-        if len(group) > 1:
-            rep.err(fid, "ID repetido en " + ", ".join(f"{g.file}:{g.line}" for g in group))
-    ids = set(by_id)
+        valid_by_ref[f.id, f.file] = f.fences_closed and len(rep.errors) == before
+    duplicate_ids = set()
+    for fid, locations in locations_by_id.items():
+        if len(locations) > 1:
+            duplicate_ids.add(fid)
+            rep.err(fid, "ID repetido en " + ", ".join(locations))
+    ids = {f.id for f in fichas}
     for f in fichas:
         for u in f.meta.get("fuentes_extra", "").split():
             other = id_from_url(u)
@@ -280,7 +308,6 @@ def validate(root: Path, since: str | None = None, private_terms=()):
     for f in fichas:
         for r in f.meta.get("repos", "").split():
             repo_owners[r.lower()].add(f.id)
-    shared = {r: sorted(v) for r, v in repo_owners.items() if len(v) > 1}
     run_rows = []
     if runs_dir.is_dir():
         for path in sorted(runs_dir.rglob("*.md")):
@@ -292,33 +319,28 @@ def validate(root: Path, since: str | None = None, private_terms=()):
             for n, fid, decision, archivo, state in parse_run(path, rel, rep):
                 where = f"{rel}:{n}"
                 before = len(rep.errors)
+                valid_ficha = True
                 if decision not in DECISIONES:
                     rep.err(where, f"decisión {decision!r} no permitida")
                 if fid and not ID_RE.match(fid):
                     rep.err(where, f"ID {fid!r} con formato inválido")
                 if decision in ("nueva", "fusion"):
                     target = root / archivo if archivo else None
+                    ref = (fid, archivo)
                     if not target or not target.is_file():
                         rep.err(where, f"{fid}: el archivo {archivo!r} no existe")
-                    elif fid not in ids or all(f.file != archivo for f in by_id[fid]):
+                    elif ref not in valid_by_ref:
                         rep.err(where, f"{fid}: no aparece en {archivo}")
+                    else:
+                        valid_ficha = valid_by_ref[ref] and fid not in duplicate_ids
                 run_rows.append({"run": rel, "id": fid, "decision": decision, "archivo": archivo,
-                                 "estado": state, "valida": len(rep.errors) == before})
+                                 "estado": state, "valida": valid_ficha and len(rep.errors) == before})
     if since:
         rep.to_review = [r for r in run_rows if Path(r["run"]).name[:10] >= since
                          and r["decision"] in ("nueva", "fusion") and r["estado"] == "estado: terminada"
                          and r["valida"]]
     rep.fichas = fichas
-    rep.stats = {
-        "fichas": len(fichas),
-        "por_categoria": dict(sorted(per_cat.items())),
-        "responsable": dict(Counter(f.meta.get("responsable", "") for f in fichas)),
-        "contenido": dict(Counter(f.meta.get("contenido", "") for f in fichas)),
-        "riesgo": dict(Counter(r for f in fichas for r in f.meta.get("riesgo", "").split())),
-        "repos_unicos": len(repo_owners),
-        "repos_en_varias_fichas": len(shared),
-        "corridas": dict(Counter(r["decision"] for r in run_rows)),
-    }
+    rep.stats = build_stats(fichas, per_cat, repo_owners, run_rows)
     return rep
 
 
@@ -329,10 +351,15 @@ def main(argv=None):
     ap.add_argument("--terminos-privados", type=Path)
     ap.add_argument("--json", type=Path)
     args = ap.parse_args(argv)
-    terms = []
-    if args.terminos_privados and args.terminos_privados.is_file():
-        terms = [t.strip() for t in args.terminos_privados.read_text(encoding="utf-8").splitlines() if t.strip()]
-    rep = validate(args.root, args.since, terms)
+    terms_path = args.terminos_privados
+    try:
+        lines = terms_path.read_text(encoding="utf-8").splitlines() if terms_path else ()
+    except (OSError, UnicodeError):
+        rep = Report(stats=build_stats((), {}, {}, ()))
+        rep.err("--terminos-privados", "el archivo falta o no se puede leer como UTF-8")
+    else:
+        terms = [line.strip() for line in lines if line.strip()]
+        rep = validate(args.root, args.since, terms)
     print(json.dumps(rep.stats, ensure_ascii=False, indent=1))
     print(f"\nErrores: {len(rep.errors)} · Avisos: {len(rep.warnings)}")
     for e in rep.errors[:50]:

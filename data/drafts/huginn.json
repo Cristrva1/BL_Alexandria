@@ -3,7 +3,6 @@
   "profile": {
     "id": "huginn",
     "name": "huginn",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\huginn",
     "repo_url": "https://github.com/huginn/huginn.git",
     "manifests": [
       "package.json",

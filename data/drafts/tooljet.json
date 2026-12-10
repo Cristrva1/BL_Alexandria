@@ -3,7 +3,6 @@
   "profile": {
     "id": "tooljet",
     "name": "ToolJet",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ToolJet",
     "repo_url": "https://github.com/ToolJet/ToolJet.git",
     "manifests": [
       "package.json",

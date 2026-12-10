@@ -3,7 +3,6 @@
   "profile": {
     "id": "loop-engineering",
     "name": "loop-engineering",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\loop-engineering",
     "repo_url": "https://github.com/cobusgreyling/loop-engineering.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "streamlit",
     "name": "streamlit",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\streamlit",
     "repo_url": "https://github.com/streamlit/streamlit.git",
     "manifests": [
       "pyproject.toml"

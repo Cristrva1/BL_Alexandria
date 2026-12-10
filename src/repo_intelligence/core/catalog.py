@@ -169,17 +169,23 @@ def sort_key(repo: dict[str, Any]) -> tuple[Any, ...]:
     return (0 if repo.get("pick") else 1, -stars, (repo.get("name") or repo.get("id") or "").lower())
 
 
-def merge_repo(compact: dict[str, Any], detail: dict[str, Any]) -> dict[str, Any]:
+def canonical_repo_url(compact: dict, detail: dict) -> str:
+    gh = compact.get("gh")
+    return detail.get("repo") or detail.get("repo_url") or (f"https://github.com/{gh}" if gh else "")
+
+
+def merge_repo(
+    compact: dict[str, Any], detail: dict[str, Any], *, project_root: Path | None = None,
+) -> dict[str, Any]:
     merged: dict[str, Any] = {**detail, **compact}
     merged["name"] = compact.get("name") or detail.get("name") or compact.get("id")
     merged["cat"] = int(compact.get("cat") if compact.get("cat") is not None else detail.get("cat") or 0)
     merged["alternatives"] = list(compact.get("alt") or detail.get("alternatives") or [])
     merged["combines_with"] = list(detail.get("combines_with") or [])
     merged["cases"] = list(detail.get("cases") or [])
-    gh = compact.get("gh")
-    merged["repo_url"] = detail.get("repo") or (f"https://github.com/{gh}" if gh else "")
-    merged["install_mode"] = _install_mode(compact)
-    merged["decision"] = _decision(compact)
+    merged["repo_url"] = canonical_repo_url(compact, detail)
+    merged["install_mode"] = _install_mode(compact, project_root=project_root)
+    merged["decision"] = _decision(compact, project_root=project_root)
     merged["access"] = access_facts(merged)
     merged["routes"] = access_routes(merged)
     return merged
@@ -189,8 +195,27 @@ def is_public_repo(repo: dict) -> bool:
     return int(repo.get("cat") or 0) > 0 and not repo.get("alias_of")
 
 
-def read_indices(root: Path) -> tuple[dict, dict]:
-    """Validate both canonical inputs before replacing generated documents."""
+def _has_pending_text(value: Any) -> bool:
+    if isinstance(value, str):
+        return value.strip() == "PENDIENTE" or "PENDIENTE:" in value
+    if isinstance(value, dict):
+        return any(_has_pending_text(item) for item in value.values())
+    if isinstance(value, list):
+        return any(_has_pending_text(item) for item in value)
+    return False
+
+
+def _is_draft(entry: dict, card: dict) -> bool:
+    reviews = (card.get("editorial_review"), card.get("descripcion_revision"))
+    return bool(
+        entry.get("borrador") or card.get("borrador")
+        or any(isinstance(review, dict) and review.get("status") == "draft" for review in reviews)
+        or _has_pending_text(entry) or _has_pending_text(card)
+    )
+
+
+def read_indices(root: Path, *, for_publication: bool = False) -> tuple[dict, dict]:
+    """Validate the canonical inputs. Editorial readers may inspect drafts."""
     with catalog_update(root):
         compact = json.loads((root / "INDICE_IA.json").read_text(encoding="utf-8"))
         detail = json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf-8"))
@@ -212,13 +237,17 @@ def read_indices(root: Path) -> tuple[dict, dict]:
         ids.add(rid)
     if ids != cards.keys():
         raise ValueError("Los identificadores de ambos índices deben coincidir.")
+    if for_publication:
+        drafts = sorted(entry["id"] for entry in entries if _is_draft(entry, cards[entry["id"]]))
+        if drafts:
+            raise ValueError("Completa las fichas en borrador antes de publicar: " + ", ".join(drafts))
     return compact, detail
 
 
-def load_catalog(project_root: Path | str) -> Catalog:
+def load_catalog(project_root: Path | str, *, for_publication: bool = False) -> Catalog:
     root = Path(project_root)
-    compact, detail = read_indices(root)
-    repos = [merge_repo(entry, detail["repos"][entry["id"]]) for entry in compact["repos"]]
+    compact, detail = read_indices(root, for_publication=for_publication)
+    repos = [merge_repo(entry, detail["repos"][entry["id"]], project_root=root) for entry in compact["repos"]]
     by_id: dict[str, dict[str, Any]] = {}
     memberships = goal_memberships(compact)
     for repo in repos:

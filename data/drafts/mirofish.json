@@ -3,7 +3,6 @@
   "profile": {
     "id": "mirofish",
     "name": "MiroFish",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\MiroFish",
     "repo_url": "https://github.com/666ghj/MiroFish.git",
     "manifests": [
       "package.json",

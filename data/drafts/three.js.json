@@ -3,7 +3,6 @@
   "profile": {
     "id": "three.js",
     "name": "three.js",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\three.js",
     "repo_url": "https://github.com/mrdoob/three.js.git",
     "manifests": [
       "package.json",

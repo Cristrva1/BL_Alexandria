@@ -3,7 +3,6 @@
   "profile": {
     "id": "videofy-minimal",
     "name": "videofy_minimal",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\videofy_minimal",
     "repo_url": "https://github.com/schibsted/videofy_minimal.git",
     "manifests": [
       "package.json",

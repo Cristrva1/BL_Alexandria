@@ -3,7 +3,6 @@
   "profile": {
     "id": "antigravity-awesome-skills",
     "name": "antigravity-awesome-skills",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\antigravity-awesome-skills",
     "repo_url": "https://github.com/sickn33/antigravity-awesome-skills.git",
     "manifests": [
       "package.json",

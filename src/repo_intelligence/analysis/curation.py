@@ -14,13 +14,12 @@ Heuristics + extracted content are used to fill:
 This makes "add repo -> full technical + theoretical ficha" automatic and high quality.
 """
 
-import json
 import re
 from datetime import datetime, timezone
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 
-from repo_intelligence.core.io import read_json, read_yaml, write_json
+from repo_intelligence.core.io import catalog_update, read_json, read_yaml, write_catalog_batch, write_json
 from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.extract.manifests import detect_manifests, has_docker, infer_primary_language
 from repo_intelligence.extract.readme import (
@@ -83,6 +82,16 @@ def _load_existing_indices(project_root: Path) -> tuple[dict[str, Any], dict[str
     return compact, detalle
 
 
+def _curation_paths(project_root: Path | str) -> ProjectPaths:
+    root = Path(project_root).resolve()
+    # The CLI passes the configured root, which can differ from the directory
+    # containing the paths.yaml used by discover.
+    invocation_paths = ProjectPaths.load()
+    if invocation_paths.project_root.resolve() == root:
+        return invocation_paths
+    return ProjectPaths.load(root)
+
+
 def resolve_enrich_targets(
     registry_ids: list[str],
     curated_ids: set[str],
@@ -98,10 +107,10 @@ def resolve_enrich_targets(
 
 
 def get_new_repo_ids(project_root: Path | str) -> list[str]:
-    """Return ids present in registry/scan but missing from curated INDICE."""
-    root = Path(project_root)
-    registry = read_yaml(root / "registry" / "repos.yaml", {"repos": []})
-    compact = read_json(root / "INDICE_IA.json", {})
+    """Return ids present in the configured registry but missing from INDICE."""
+    paths = _curation_paths(project_root)
+    registry = read_yaml(paths.registry_file, {"repos": []})
+    compact = read_json(paths.project_root / "INDICE_IA.json", {})
     curated = {r["id"] for r in compact.get("repos", [])}
     all_ids = [r.get("id") or _norm(r.get("name", "")) for r in registry.get("repos", [])]
     all_ids = [iid for iid in all_ids if iid]
@@ -184,7 +193,7 @@ def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str,
     repo_path = Path(repo_record.get("path", ""))
 
     readme_path = Path(repo_record["readme"]) if repo_record.get("readme") else None
-    manifests = repo_record.get("manifests", []) or [str(p) for p in detect_manifests(repo_path)]
+    manifests = repo_record.get("manifests", []) or [str(p.relative_to(repo_path)) for p in detect_manifests(repo_path)]
 
     # Prefer the full extracted README from data/extracted/ (no truncation) over the raw one
     extracted_readme = paths.extracted_dir / rid / "readme.md"
@@ -217,7 +226,7 @@ def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str,
             pass
 
     # Basic remote url
-    remotes = repo_record.get("remotes", [])
+    remotes = [remote for remote in repo_record.get("remotes", []) if _is_network_remote(remote)]
     repo_url = next((r for r in remotes if "github.com" in r), remotes[0] if remotes else "")
 
     return {
@@ -393,13 +402,29 @@ def build_draft_entries(profile: dict[str, Any], existing_compact: dict[str, Any
     return compact, detalle
 
 
+def _is_network_remote(remote: str) -> bool:
+    if not remote or remote.lower().startswith("file:"):
+        return False
+    return bool(re.match(r"(?i)^(?:(?:https?|ssh|git|ftps?)://|(?:[^/@:\\\s]+@)?[^/:\\\s]{2,}:(?!:))", remote))
+
+
 def save_draft(project_root: Path, rid: str, compact: dict, detalle: dict, profile: dict) -> Path:
     drafts_dir = project_root / "data" / "drafts"
     drafts_dir.mkdir(parents=True, exist_ok=True)
     draft_path = drafts_dir / f"{rid}.json"
+    portable_profile = {k: v for k, v in profile.items() if k not in {"path", "raw_readme_head", "packed_snippet"}}
+    if "manifests" in portable_profile:
+        portable_profile["manifests"] = [
+            PureWindowsPath(manifest).name if PureWindowsPath(manifest).anchor else manifest
+            for manifest in profile["manifests"]
+        ]
+    if "repo_url" in portable_profile and not _is_network_remote(profile["repo_url"]):
+        portable_profile["repo_url"] = ""
+    if detalle.get("repo") and not _is_network_remote(detalle["repo"]):
+        detalle = {**detalle, "repo": ""}
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "profile": {k: v for k, v in profile.items() if k not in ("raw_readme_head", "packed_snippet")},
+        "profile": portable_profile,
         "compact": compact,
         "detalle": detalle,
     }
@@ -408,54 +433,42 @@ def save_draft(project_root: Path, rid: str, compact: dict, detalle: dict, profi
 
 
 def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], detalle: dict[str, Any]) -> None:
-    """Merge (or overwrite) the drafted entries into the canonical INDICE files.
-
-    Preserves existing non-empty values when the new draft has empty ones
-    (prevents regression on fields like 'one', 'desc', 'tags').
-    """
+    """Add a new draft or fill missing fields without replacing curated values."""
     idx_path = project_root / "INDICE_IA.json"
     det_path = project_root / "INDICE_IA.detalle.json"
 
-    idx = read_json(idx_path, {})
-    det = read_json(det_path, {})
+    with catalog_update(project_root):
+        idx, det = _load_existing_indices(project_root)
+        repos = idx.setdefault("repos", [])
+        det_repos = det.setdefault("repos", {})
+        position = next((i for i, record in enumerate(repos) if record.get("id") == rid), None)
+        existing_compact = repos[position] if position is not None else {}
+        existing_det = det_repos.get(rid, {})
+        merged_compact = existing_compact.copy()
+        merged_det = existing_det.copy()
 
-    # Find existing compact entry to preserve non-empty fields
-    repos = idx.setdefault("repos", [])
-    existing_compact = next((r for r in repos if r.get("id") == rid), {})
+        for field in ("name", "cat", "sub", "doc"):
+            if field in existing_compact:
+                merged_det.setdefault(field, existing_compact[field])
+            if field in existing_det:
+                merged_compact.setdefault(field, existing_det[field])
+        if "combines_with" not in merged_det and existing_det.get("combina_con") is not None:
+            merged_det["combines_with"] = [combo["id"] for combo in existing_det["combina_con"]]
+        for target, draft in ((merged_compact, compact), (merged_det, detalle)):
+            for field, value in draft.items():
+                if not field.startswith("_"):
+                    target.setdefault(field, value)
+        merged_compact["id"] = rid
+        if merged_compact == existing_compact and merged_det == existing_det:
+            return
 
-    clean_compact = {k: v for k, v in compact.items() if not k.startswith("_")}
-    # Preserve existing non-empty values for key fields when new draft is empty
-    for field in ("one", "tags", "alt", "prov"):
-        new_val = clean_compact.get(field)
-        old_val = existing_compact.get(field)
-        if (not new_val or (isinstance(new_val, list) and not new_val)) and old_val:
-            clean_compact[field] = old_val
-
-    idx["repos"] = [r for r in repos if r.get("id") != rid]
-    idx["repos"].append(clean_compact)
-
-    det_repos = det.setdefault("repos", {})
-    existing_det = det_repos.get(rid, {})
-    clean_det = {k: v for k, v in detalle.items() if not k.startswith("_")}
-    # Preserve existing non-empty values for key detail fields
-    for field in ("desc", "choose_if", "avoid_if", "combines_with", "stack"):
-        new_val = clean_det.get(field)
-        old_val = existing_det.get(field)
-        if (not new_val or (isinstance(new_val, list) and not new_val)) and old_val:
-            clean_det[field] = old_val
-    # The 4-section description is curated by hand (curation/descripciones-4s/); never drop it on re-enrich.
-    for field in ("que_es", "que_hace", "como_lo_hace", "combina_con", "descripcion_notas", "descripcion_fuentes", "descripcion_revision", "descripcion_github", "descripcion_origen"):
-        if field in existing_det and field not in clean_det:
-            clean_det[field] = existing_det[field]
-    if existing_det.get("combina_con"):
-        clean_det["combines_with"] = [c["id"] for c in existing_det["combina_con"]]
-    det_repos[rid] = clean_det
-
-    # keep sorted-ish
-    idx["repos"].sort(key=lambda r: (r.get("cat", 99), r.get("id", "")))
-
-    write_json(idx_path, idx)
-    write_json(det_path, det)
+        if position is None:
+            repos.append(merged_compact)
+            repos.sort(key=lambda record: (record.get("cat", 99), record.get("id", "")))
+        else:
+            repos[position] = merged_compact
+        det_repos[rid] = merged_det
+        write_catalog_batch(project_root, {idx_path: idx, det_path: det})
 
 
 def run_enrich_for_new(
@@ -466,7 +479,8 @@ def run_enrich_for_new(
     ids: list[str] | None = None,
 ) -> dict[str, Any]:
     """High level entry: analyze + draft + optional merge for new repos."""
-    paths = ProjectPaths.load(project_root)
+    paths = _curation_paths(project_root)
+    project_root = paths.project_root
     registry = read_yaml(paths.registry_file, {"repos": []})
     records = {r["id"]: r for r in registry.get("repos", [])}
 

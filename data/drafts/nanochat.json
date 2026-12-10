@@ -3,7 +3,6 @@
   "profile": {
     "id": "nanochat",
     "name": "nanochat",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\nanochat",
     "repo_url": "https://github.com/karpathy/nanochat.git",
     "manifests": [
       "pyproject.toml",

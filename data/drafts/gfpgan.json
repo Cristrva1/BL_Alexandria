@@ -3,7 +3,6 @@
   "profile": {
     "id": "gfpgan",
     "name": "GFPGAN",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\GFPGAN",
     "repo_url": "https://github.com/TencentARC/GFPGAN.git",
     "manifests": [
       "requirements.txt",

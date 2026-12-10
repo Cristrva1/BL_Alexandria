@@ -3,7 +3,6 @@
   "profile": {
     "id": "controlnet",
     "name": "ControlNet",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ControlNet",
     "repo_url": "https://github.com/lllyasviel/ControlNet.git",
     "manifests": [],
     "intro": {

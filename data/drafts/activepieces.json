@@ -3,7 +3,6 @@
   "profile": {
     "id": "activepieces",
     "name": "activepieces",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\activepieces",
     "repo_url": "https://github.com/activepieces/activepieces.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "motion",
     "name": "motion",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\motion",
     "repo_url": "https://github.com/motiondivision/motion.git",
     "manifests": [
       "package.json"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "langfuse",
     "name": "langfuse",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langfuse",
     "repo_url": "https://github.com/langfuse/langfuse.git",
     "manifests": [
       "package.json",

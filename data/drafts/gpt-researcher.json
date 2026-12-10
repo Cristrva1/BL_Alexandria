@@ -3,7 +3,6 @@
   "profile": {
     "id": "gpt-researcher",
     "name": "gpt-researcher",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\gpt-researcher",
     "repo_url": "https://github.com/assafelovic/gpt-researcher.git",
     "manifests": [
       "pyproject.toml",

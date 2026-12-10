@@ -3,7 +3,6 @@
   "profile": {
     "id": "llm-council",
     "name": "llm-council",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\llm-council",
     "repo_url": "https://github.com/karpathy/llm-council.git",
     "manifests": [
       "pyproject.toml",

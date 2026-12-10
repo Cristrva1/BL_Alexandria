@@ -3,7 +3,6 @@
   "profile": {
     "id": "moviepy",
     "name": "moviepy",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\moviepy",
     "repo_url": "https://github.com/Zulko/moviepy.git",
     "manifests": [
       "pyproject.toml",

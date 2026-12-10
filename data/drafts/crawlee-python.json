@@ -3,7 +3,6 @@
   "profile": {
     "id": "crawlee-python",
     "name": "crawlee-python",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\crawlee-python",
     "repo_url": "https://github.com/apify/crawlee-python.git",
     "manifests": [
       "pyproject.toml",

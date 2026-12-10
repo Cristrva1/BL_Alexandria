@@ -3,7 +3,6 @@
   "profile": {
     "id": "swr",
     "name": "swr",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\swr",
     "repo_url": "https://github.com/vercel/swr.git",
     "manifests": [
       "package.json",

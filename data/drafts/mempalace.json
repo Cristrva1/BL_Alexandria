@@ -3,7 +3,6 @@
   "profile": {
     "id": "mempalace",
     "name": "mempalace",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\mempalace",
     "repo_url": "https://github.com/MemPalace/mempalace.git",
     "manifests": [
       "pyproject.toml",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "langgraph-supervisor-py",
     "name": "langgraph-supervisor-py",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langgraph-supervisor-py",
     "repo_url": "https://github.com/langchain-ai/langgraph-supervisor-py.git",
     "manifests": [
       "pyproject.toml",

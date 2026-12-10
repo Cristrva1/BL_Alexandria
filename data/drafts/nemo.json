@@ -3,7 +3,6 @@
   "profile": {
     "id": "nemo",
     "name": "NeMo",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\NeMo",
     "repo_url": "https://github.com/NVIDIA-NeMo/NeMo.git",
     "manifests": [
       "pyproject.toml",

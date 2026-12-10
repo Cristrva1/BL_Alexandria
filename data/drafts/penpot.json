@@ -3,7 +3,6 @@
   "profile": {
     "id": "penpot",
     "name": "penpot",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\penpot",
     "repo_url": "https://github.com/penpot/penpot.git",
     "manifests": [
       "package.json",

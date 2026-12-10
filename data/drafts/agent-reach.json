@@ -3,7 +3,6 @@
   "profile": {
     "id": "agent-reach",
     "name": "Agent-Reach",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Agent-Reach",
     "repo_url": "https://github.com/Panniantong/Agent-Reach.git",
     "manifests": [
       "pyproject.toml"

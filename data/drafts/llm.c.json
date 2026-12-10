@@ -3,7 +3,6 @@
   "profile": {
     "id": "llm.c",
     "name": "llm.c",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\llm.c",
     "repo_url": "https://github.com/karpathy/llm.c.git",
     "manifests": [
       "requirements.txt"

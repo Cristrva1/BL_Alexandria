@@ -3,7 +3,6 @@
   "profile": {
     "id": "tailwindcss",
     "name": "tailwindcss",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\tailwindcss",
     "repo_url": "https://github.com/tailwindlabs/tailwindcss.git",
     "manifests": [
       "package.json",

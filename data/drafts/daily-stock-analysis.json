@@ -3,7 +3,6 @@
   "profile": {
     "id": "daily-stock-analysis",
     "name": "daily_stock_analysis",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\daily_stock_analysis",
     "repo_url": "https://github.com/ZhuLinsen/daily_stock_analysis.git",
     "manifests": [
       "pyproject.toml",

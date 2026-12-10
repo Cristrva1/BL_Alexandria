@@ -3,7 +3,6 @@
   "profile": {
     "id": "openhands",
     "name": "OpenHands",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\OpenHands",
     "repo_url": "https://github.com/OpenHands/OpenHands.git",
     "manifests": [
       "pyproject.toml",

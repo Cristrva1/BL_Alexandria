@@ -3,7 +3,6 @@
   "profile": {
     "id": "nemoclaw",
     "name": "NemoClaw",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\NemoClaw",
     "repo_url": "https://github.com/NVIDIA/NemoClaw.git",
     "manifests": [
       "package.json",

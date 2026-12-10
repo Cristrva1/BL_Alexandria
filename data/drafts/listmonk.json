@@ -3,7 +3,6 @@
   "profile": {
     "id": "listmonk",
     "name": "listmonk",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\listmonk",
     "repo_url": "https://github.com/knadh/listmonk.git",
     "manifests": [
       "docker-compose.yml",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "skills-remotion",
     "name": "skills_remotion",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\skills_remotion",
     "repo_url": "https://github.com/remotion-dev/skills.git",
     "manifests": [
       "package.json"

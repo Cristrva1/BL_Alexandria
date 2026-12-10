@@ -18,6 +18,7 @@ import json
 import re
 import statistics
 import subprocess
+import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -42,18 +43,36 @@ class MetricsError(RuntimeError):
 def _gh(args: list[str], body: dict | None = None, retries: int = 4) -> Any:
     """``gh api`` con reintentos y espera ante límites de tasa."""
     for attempt in range(retries):
-        proc = subprocess.run(["gh", "api", *args] + (["--input", "-"] if body is not None else []),
-                              input=json.dumps(body) if body is not None else None,
-                              capture_output=True, text=True, encoding="utf-8", timeout=120)
+        try:
+            proc = subprocess.run(["gh", "api", *args] + (["--input", "-"] if body is not None else []),
+                                  input=json.dumps(body) if body is not None else None,
+                                  capture_output=True, text=True, encoding="utf-8", timeout=120)
+        except subprocess.TimeoutExpired:
+            if attempt + 1 < retries:
+                time.sleep(5 * (attempt + 1))
+            continue
         out = proc.stdout.strip()
+        try:
+            payload = json.loads(out) if out else None
+        except json.JSONDecodeError as error:
+            if proc.returncode == 0:
+                raise MetricsError("GitHub devolvió JSON inválido") from error
+            payload = None
         if proc.returncode == 0:
-            return json.loads(out) if out else None
+            return payload
+        if args[0] == "graphql" and isinstance(payload, dict) and payload.get("errors"):
+            # gh sale con error aunque GraphQL haya devuelto datos de otros repos del lote.
+            nodes = payload.get("data")
+            if isinstance(nodes, dict) and any(key != "rateLimit" and value is not None for key, value in nodes.items()):
+                return payload
         err = (proc.stderr + out).lower()
         if "rate limit" in err or "secondary" in err or "abuse" in err:
-            _wait_for_rate_limit(attempt)
+            if attempt + 1 < retries:
+                _wait_for_rate_limit(attempt)
             continue
         if any(code in err for code in ("502", "503", "504", "timeout", "something went wrong")):
-            time.sleep(5 * (attempt + 1))
+            if attempt + 1 < retries:
+                time.sleep(5 * (attempt + 1))
             continue
         raise MetricsError(f"gh api {' '.join(args[:2])}: {proc.stderr.strip()[:300] or out[:300]}")
     raise MetricsError(f"gh api {' '.join(args[:2])}: reintentos agotados")
@@ -75,17 +94,23 @@ def _http_json(url: str, retries: int = 3) -> Any:
         try:
             resp = requests.get(url, headers=UA, timeout=30)
         except requests.RequestException:
-            time.sleep(3 * (attempt + 1))
+            if attempt + 1 < retries:
+                time.sleep(3 * (attempt + 1))
             continue
         if resp.status_code == 404:
             return None
-        if resp.status_code == 429:
-            time.sleep(int(resp.headers.get("Retry-After", "0") or 0) or 10 * (attempt + 1))
-            continue
         if resp.ok:
-            return resp.json()
-        time.sleep(3 * (attempt + 1))
-    return None
+            try:
+                return resp.json()
+            except ValueError:
+                pass
+        if attempt + 1 < retries:
+            if resp.status_code == 429:
+                wait = resp.headers.get("Retry-After", "")
+                time.sleep(min(int(wait), 60) if wait.isdecimal() else 10 * (attempt + 1))
+            else:
+                time.sleep(3 * (attempt + 1))
+    raise MetricsError("Reintentos agotados al consultar métricas complementarias")
 
 
 # --------------------------------------------------------------------------------------------
@@ -124,17 +149,25 @@ def graphql_batch(full_names: list[str], now: datetime, gh: Callable = _gh) -> d
     try:
         data = gh(["graphql"], {"query": query})
     except MetricsError as error:
-        if len(full_names) == 1:
-            return {full_names[0]: None}
-        # Un repo inexistente o renombrado invalida el lote: se reintenta uno a uno.
-        if "could not resolve" in str(error).lower() or "not_found" in str(error).lower():
-            out: dict[str, dict | None] = {}
-            for fn in full_names:
-                out.update(graphql_batch([fn], now, gh))
-            return out
-        raise
+        if not any(hint in str(error).lower() for hint in ("could not resolve", "not_found")):
+            raise
+        data = None
     nodes = (data or {}).get("data") or {}
-    return {fn: nodes.get(f"r{i}") for i, fn in enumerate(full_names)}
+    errors = (data or {}).get("errors") or []
+    failed_aliases = {error["path"][0] for error in errors if error.get("path")}
+    unscoped_error = any(not error.get("path") for error in errors)
+    results = {}
+    for i, fn in enumerate(full_names):
+        alias = f"r{i}"
+        node = nodes.get(alias) if not unscoped_error and alias not in failed_aliases else None
+        if not node and len(full_names) > 1:
+            # Una respuesta individual rescata el repo cuando el problema era del lote.
+            try:
+                node = graphql_batch([fn], now, gh)[fn]
+            except MetricsError:
+                node = None
+        results[fn] = node
+    return results
 
 
 def owner_history(full_name: str, owner_id: str, now: datetime, gh: Callable = _gh) -> dict[str, int]:
@@ -145,6 +178,8 @@ def owner_history(full_name: str, owner_id: str, now: datetime, gh: Callable = _
          " h365: history(since: \"%s\", author: {id: \"%s\"}) { totalCount } } } } } }") % (
         json.dumps(owner), json.dumps(name), _iso(now - timedelta(days=90)), owner_id, _iso(now - timedelta(days=365)), owner_id)
     data = gh(["graphql"], {"query": q})
+    if not data or data.get("errors"):
+        raise MetricsError("GitHub no devolvió el historial del propietario")
     target = ((((data or {}).get("data") or {}).get("repository") or {}).get("defaultBranchRef") or {}).get("target") or {}
     return {"commits_90d": (target.get("h90") or {}).get("totalCount"), "commits_365d": (target.get("h365") or {}).get("totalCount")}
 
@@ -324,8 +359,10 @@ def classify_licence_text(text: str | None) -> tuple[str, str]:
 def licence_text(full_name: str, gh: Callable = _gh) -> str | None:
     try:
         data = gh([f"repos/{full_name}/license"])
-    except MetricsError:
-        return None
+    except MetricsError as error:
+        if "http 404" in str(error).lower():
+            return None
+        raise
     import base64
     try:
         return base64.b64decode((data or {}).get("content") or "").decode("utf-8", "replace")
@@ -492,10 +529,36 @@ def load_cache(root: Path, rid: str) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
+def load_target_cache(root: Path, target: dict) -> dict | None:
+    """Lee la última captura válida para la fuente canónica del target."""
+    cached = load_cache(root, target["id"])
+    if not cached or not cached.get("fecha") or cached.get("error"):
+        return None
+    provider = target.get("provider")
+    if provider:
+        if cached.get("gh") or cached.get("proveedor_metricas", provider) != provider:
+            return None
+        if cached.get("full_name", target["source"]).casefold() != target["source"].casefold():
+            return None
+    elif cached.get("proveedor_metricas") not in (None, "github"):
+        return None
+    elif cached.get("gh", target["gh"]).casefold() != target["gh"].casefold():
+        return None
+    return cached
+
+
 def save_cache(root: Path, rid: str, data: dict) -> None:
     path = root / CACHE_DIR / f"{rid}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    staged = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False)
+    staged_path = Path(staged.name)
+    try:
+        with staged:
+            json.dump(data, staged, ensure_ascii=False, indent=1, sort_keys=True)
+            staged.write("\n")
+        staged_path.replace(path)
+    finally:
+        staged_path.unlink(missing_ok=True)
 
 
 def is_fresh(cached: dict | None, max_days: int, now: datetime) -> bool:
@@ -507,13 +570,14 @@ def is_fresh(cached: dict | None, max_days: int, now: datetime) -> bool:
 def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = False, now: datetime | None = None,
             gh: Callable = _gh, http: Callable = _http_json, batch: int = 6, workers: int = 4,
             log: Callable[[str], None] = lambda _m: None) -> dict[str, dict]:
-    """Obtiene (o reutiliza de caché) las métricas de ``targets``. Devuelve ``{id: métricas}``."""
+    """Obtiene métricas y retorna la última captura válida si falla la actualización."""
     now = now or datetime.now(timezone.utc)
+    today = now.date().isoformat()
     max_days = int(config.get("cache_dias", 25))
     out: dict[str, dict] = {}
     pending = []
     for t in targets:
-        cached = load_cache(root, t["id"])
+        cached = load_target_cache(root, t)
         if not refresh and is_fresh(cached, max_days, now):
             out[t["id"]] = cached
         else:
@@ -522,47 +586,60 @@ def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = Fa
     derived = config.get("derivados") or {}
     manual_pkgs = config.get("paquetes") or {}
 
-    def work(chunk: list[dict]) -> list[tuple[str, dict]]:
+    def incomplete(target: dict, reason: str) -> dict:
+        source = {"gh": target["gh"]} if "gh" in target else {"proveedor_metricas": target["provider"]}
+        return {"id": target["id"], **source, "fecha": today, "error": reason[:300]}
+
+    def record(target: dict, result: dict) -> None:
+        rid = target["id"]
+        if result.get("error"):
+            cached = load_target_cache(root, target)
+            if cached is not None:
+                log(f"{rid}: actualización fallida; se conserva la captura del {cached['fecha']}.")
+                result = cached
+        else:
+            save_cache(root, rid, result)
+        out[rid] = result
+
+    def github_metrics(t: dict, node: dict) -> dict:
+        fn = node["nameWithOwner"]
+        contribs = contributors(fn, gh)
+        m = summarize(node, contribs, now)
+        upstream = derived.get(t["id"])
+        if upstream:
+            m["derivado_de"] = upstream
+            m["commits_brutos_90d"], m["commits_brutos_365d"] = m["commits_90d"], m["commits_365d"]
+            m.update(owner_history(fn, m["propietario_id"], now, gh))
+            up = {c["login"] for c in (contributors(upstream, gh) or [])}
+            own = [c for c in (contribs or []) if not c["bot"] and c["login"] not in up]
+            tot = sum(c["n"] for c in own)
+            m["contribuidores_top100"] = len(own) if contribs is not None else None
+            m["cuota_principal"] = round(own[0]["n"] / tot, 3) if own and tot else None
+        if m.get("licencia_spdx") in (None, "NOASSERTION", "OTHER"):
+            m["licencia_clase_auto"], m["licencia_motivo_auto"] = classify_licence_text(licence_text(fn, gh))
+        pkgs = dict(manual_pkgs.get(t["id"]) or {}) or verify_guesses(t["id"], fn, detect_packages(t["id"], fn, t["texts"]), http)
+        m.update(downloads(pkgs, http))
+        m.update(scorecard(fn, http))
+        m.update({"id": t["id"], "gh": t["gh"], "fecha": today})
+        return m
+
+    def work(chunk: list[dict]) -> list[dict]:
         try:
             nodes = graphql_batch([t["gh"] for t in chunk], now, gh)
         except MetricsError as error:
-            return [(t["id"], {"id": t["id"], "gh": t["gh"], "fecha": now.date().isoformat(), "error": str(error)[:300]}) for t in chunk]
+            return [incomplete(t, str(error)) for t in chunk]
         results = []
         for t in chunk:
             node = nodes.get(t["gh"])
             if not node:
-                results.append((t["id"], {"id": t["id"], "gh": t["gh"], "fecha": now.date().isoformat(), "error": "no resuelto por la API de GitHub"}))
+                results.append(incomplete(t, "no resuelto por la API de GitHub"))
                 continue
-            fn = node["nameWithOwner"]
             try:
-                contribs = contributors(fn, gh)
+                results.append(github_metrics(t, node))
             except MetricsError as error:
-                contribs, cerr = None, str(error)[:200]
-            else:
-                cerr = None
-            m = summarize(node, contribs, now)
-            upstream = derived.get(t["id"]) or None
-            if upstream:
-                m["derivado_de"] = upstream
-                m["commits_brutos_90d"], m["commits_brutos_365d"] = m["commits_90d"], m["commits_365d"]
-                m.update(owner_history(fn, m["propietario_id"], now, gh))
-                try:
-                    up = {c["login"] for c in (contributors(upstream, gh) or [])}
-                except MetricsError:
-                    up = set()
-                own = [c for c in (contribs or []) if not c["bot"] and c["login"] not in up]
-                tot = sum(c["n"] for c in own)
-                m["contribuidores_top100"] = len(own)
-                m["cuota_principal"] = round(own[0]["n"] / tot, 3) if own and tot else None
-            if m.get("licencia_spdx") in (None, "NOASSERTION", "OTHER"):
-                m["licencia_clase_auto"], m["licencia_motivo_auto"] = classify_licence_text(licence_text(fn, gh))
-            pkgs = dict(manual_pkgs.get(t["id"]) or {}) or verify_guesses(t["id"], fn, detect_packages(t["id"], fn, t["texts"]), http)
-            m.update(downloads(pkgs, http))
-            m.update(scorecard(fn, http))
-            m.update({"id": t["id"], "gh": t["gh"], "fecha": now.date().isoformat()})
-            if cerr:
-                m["error_contribuidores"] = cerr
-            results.append((t["id"], m))
+                results.append(incomplete(t, str(error)))
+            except (AttributeError, KeyError, TypeError, ValueError):
+                results.append(incomplete(t, "respuesta de métricas de GitHub inválida"))
         return results
 
     from .forges import collect_native
@@ -570,19 +647,19 @@ def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = Fa
     for target in pending:
         if "provider" not in target:
             continue
-        # Una consulta incompleta deja intacta la última captura válida.
-        result = collect_native(target, now)
-        save_cache(root, target["id"], result)
-        out[target["id"]] = result
+        try:
+            result = collect_native(target, now)
+        except MetricsError as error:
+            result = incomplete(target, str(error))
+        record(target, result)
 
     github_targets = [t for t in pending if "provider" not in t]
     chunks = [github_targets[i:i + batch] for i in range(0, len(github_targets), batch)]
     done = 0
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for res in pool.map(work, chunks):
-            for rid, m in res:
-                save_cache(root, rid, m)
-                out[rid] = m
+        for chunk, results in zip(chunks, pool.map(work, chunks), strict=True):
+            for target, result in zip(chunk, results, strict=True):
+                record(target, result)
             done += 1
             if done % 10 == 0:
                 log(f"  lotes {done}/{len(chunks)}")

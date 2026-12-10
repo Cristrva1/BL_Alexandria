@@ -3,7 +3,6 @@
   "profile": {
     "id": "pdf-inspector",
     "name": "pdf-inspector",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\pdf-inspector",
     "repo_url": "https://github.com/firecrawl/pdf-inspector.git",
     "manifests": [
       "pyproject.toml"

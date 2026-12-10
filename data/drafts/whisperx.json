@@ -3,7 +3,6 @@
   "profile": {
     "id": "whisperx",
     "name": "whisperX",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\whisperX",
     "repo_url": "https://github.com/m-bain/whisperX.git",
     "manifests": [
       "pyproject.toml",

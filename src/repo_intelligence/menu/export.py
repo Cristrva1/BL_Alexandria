@@ -147,7 +147,7 @@ def _slugify(text: str) -> str:
 
 def export_menu(project_root: Path, output_dir: Path | None = None) -> dict:
     """Build the portable menu package. Returns stats dict."""
-    scan, detail = read_indices(project_root)
+    scan, detail = read_indices(project_root, for_publication=True)
     detail_repos = detail["repos"]
 
     categories = scan.get("categories", [])

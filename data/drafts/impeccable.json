@@ -3,7 +3,6 @@
   "profile": {
     "id": "impeccable",
     "name": "impeccable",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\impeccable",
     "repo_url": "https://github.com/pbakaus/impeccable.git",
     "manifests": [
       "package.json"

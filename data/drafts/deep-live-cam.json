@@ -3,7 +3,6 @@
   "profile": {
     "id": "deep-live-cam",
     "name": "Deep-Live-Cam",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Deep-Live-Cam",
     "repo_url": "https://github.com/hacksider/Deep-Live-Cam.git",
     "manifests": [
       "pyproject.toml",

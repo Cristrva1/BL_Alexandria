@@ -3,7 +3,6 @@
   "profile": {
     "id": "agent-protocol",
     "name": "agent-protocol",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\agent-protocol",
     "repo_url": "https://github.com/langchain-ai/agent-protocol.git",
     "manifests": [],
     "intro": {

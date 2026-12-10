@@ -3,7 +3,6 @@
   "profile": {
     "id": "posthog",
     "name": "posthog",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\posthog",
     "repo_url": "https://github.com/PostHog/posthog.git",
     "manifests": [
       "package.json",

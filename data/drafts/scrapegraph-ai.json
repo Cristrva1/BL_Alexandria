@@ -3,7 +3,6 @@
   "profile": {
     "id": "scrapegraph-ai",
     "name": "Scrapegraph-ai",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Scrapegraph-ai",
     "repo_url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai.git",
     "manifests": [
       "pyproject.toml",

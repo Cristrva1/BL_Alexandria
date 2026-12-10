@@ -3,7 +3,6 @@
   "profile": {
     "id": "faster-whisper",
     "name": "faster-whisper",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\faster-whisper",
     "repo_url": "https://github.com/SYSTRAN/faster-whisper.git",
     "manifests": [
       "requirements.txt",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "snscrape",
     "name": "snscrape",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\snscrape",
     "repo_url": "https://github.com/JustAnotherArchivist/snscrape.git",
     "manifests": [
       "pyproject.toml"

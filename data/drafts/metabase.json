@@ -3,7 +3,6 @@
   "profile": {
     "id": "metabase",
     "name": "metabase",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\metabase",
     "repo_url": "https://github.com/metabase/metabase.git",
     "manifests": [
       "package.json",

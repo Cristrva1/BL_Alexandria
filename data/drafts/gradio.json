@@ -3,7 +3,6 @@
   "profile": {
     "id": "gradio",
     "name": "gradio",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\gradio",
     "repo_url": "https://github.com/gradio-app/gradio.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "openai-python",
     "name": "openai-python",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\openai-python",
     "repo_url": "https://github.com/openai/openai-python.git",
     "manifests": [
       "pyproject.toml",

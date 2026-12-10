@@ -3,7 +3,6 @@
   "profile": {
     "id": "flowise",
     "name": "Flowise",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Flowise",
     "repo_url": "https://github.com/FlowiseAI/Flowise.git",
     "manifests": [
       "package.json",

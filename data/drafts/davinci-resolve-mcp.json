@@ -3,7 +3,6 @@
   "profile": {
     "id": "davinci-resolve-mcp",
     "name": "davinci-resolve-mcp",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\davinci-resolve-mcp",
     "repo_url": "https://github.com/samuelgursky/davinci-resolve-mcp.git",
     "manifests": [
       "package.json",

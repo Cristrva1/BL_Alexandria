@@ -40,17 +40,19 @@ def build_scan_index(project_root: Path, output: Path, records: list[RepoRecord]
     for record in records:
         key = _match_key(record, indexed)
         meta = indexed.get(key or "", {}) or drafts.get(record.id, {}) or {}
+        repo_id = meta.get("id") or record.id
+        install_meta = {**meta, "id": repo_id}
         one = meta.get("one") or short_summary(Path(record.readme) if record.readme else None)
         scan = ScanRepo(
-            id=meta.get("id") or record.id,
+            id=repo_id,
             name=meta.get("name") or record.name,
             role=meta.get("role"),
             exec=meta.get("exec"),
             setup=meta.get("setup"),
             tags=meta.get("tags", []),
             one=one,
-            install_mode=_install_mode(meta),
-            decision=_decision(meta),
+            install_mode=_install_mode(install_meta, project_root=project_root),
+            decision=_decision(install_meta, project_root=project_root),
             alt=meta.get("alt", []),
             path=record.path,
         )
