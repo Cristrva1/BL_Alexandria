@@ -23,7 +23,9 @@ anotar('inicio');
 if (modo === 'espera') {
   setTimeout(() => anotar('fin'), 4000);
 } else if (modo === 'largo') {
-  setTimeout(() => anotar('fin'), 9000);
+  const duracion = Number(process.argv[3]) * 1000;
+  fs.writeFileSync(process.env.REGISTRO_PRUEBA + '.fin', String(Date.now() + duracion));
+  setTimeout(() => anotar('fin'), duracion);
 } else if (modo === 'editar') {
   fs.writeFileSync('estado.txt', 'cambio durante la prueba');
 } else if (fs.readFileSync('estado.txt', 'utf8') !== 'ok') {
@@ -236,13 +238,16 @@ def test_git_ignora_la_configuracion_local_y_los_worktrees_de_claude(proyecto):
 def test_plazo_total_interrumpe_el_comando_antes_del_limite_del_host(proyecto):
     limite = int(next(arg.split("=")[1] for arg in REGISTRO["args"] if arg.startswith("--limite-stop=")))
     assert 0 < limite < REGISTRO["timeout"]
-    # Ambos comandos caben por separado en el plazo, pero no juntos.
-    configurar(proyecto, ["node control.cjs espera", "node control.cjs largo"], segundos=60)
-    inicio = time.monotonic()
-    motivo = bloqueo(invocar(proyecto, limite=12, timeout=35))
+    # Ambos comandos caben por separado en el plazo, pero no juntos. En Windows
+    # el fixture también da margen para iniciar Git, Python y el shell.
+    plazo = 40 if os.name == "nt" else 12
+    duracion = plazo - 1
+    configurar(proyecto, ["node control.cjs espera", f"node control.cjs largo {duracion}"], segundos=90)
+    motivo = bloqueo(invocar(proyecto, limite=plazo, timeout=plazo + 25))
     assert "tiempo total" in motivo and "comprobación 2" in motivo
-    assert time.monotonic() - inicio < 35
-    # La segunda tarea habría dejado su marca si se hubiera matado solo el shell.
-    time.sleep(9.1)
+    # Espera hasta que el nieto habría dejado su marca si hubiese sobrevivido.
+    marca = proyecto.parent / "ejecuciones.jsonl.fin"
+    fin_esperado = int(marca.read_text(encoding="utf8")) / 1000
+    time.sleep(max(0, fin_esperado - time.time()) + 1)
     pasos = [fila[1:] for fila in ejecuciones(proyecto)]
     assert pasos == [["espera", "inicio"], ["espera", "fin"], ["largo", "inicio"]]
