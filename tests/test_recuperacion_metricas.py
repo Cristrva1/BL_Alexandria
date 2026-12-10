@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 import requests
+from rich.text import Text
 from typer.testing import CliRunner
 
 from repo_intelligence.cli import app
@@ -315,7 +316,7 @@ def test_score_solo_ids_requires_valid_captures_without_writing_scores(tmp_path,
     ):
         result = runner.invoke(app, ["score", "--sin-red", "--solo-ids", *flags])
         assert result.exit_code == 2, result.exception or result.output
-        assert message in result.output
+        assert message in Text.from_ansi(result.output).plain
     assert not (tmp_path / score.SCORES_FILE).exists()
 
 
