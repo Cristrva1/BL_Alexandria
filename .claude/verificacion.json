@@ -1,0 +1,6 @@
+{
+  "comandos": [
+    "uv run --locked --offline --no-python-downloads python -X utf8 -m pytest -q"
+  ],
+  "timeoutSegundos": 900
+}
