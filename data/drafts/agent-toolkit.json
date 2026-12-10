@@ -3,7 +3,6 @@
   "profile": {
     "id": "agent-toolkit",
     "name": "agent-toolkit",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\agent-toolkit",
     "repo_url": "https://github.com/softaworks/agent-toolkit.git",
     "manifests": [],
     "intro": {

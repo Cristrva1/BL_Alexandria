@@ -3,7 +3,6 @@
   "profile": {
     "id": "github-mcp-server",
     "name": "github-mcp-server",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\github-mcp-server",
     "repo_url": "https://github.com/github/github-mcp-server.git",
     "manifests": [
       "Dockerfile"

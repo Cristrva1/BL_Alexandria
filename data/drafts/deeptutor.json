@@ -3,7 +3,6 @@
   "profile": {
     "id": "deeptutor",
     "name": "DeepTutor",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\DeepTutor",
     "repo_url": "https://github.com/HKUDS/DeepTutor.git",
     "manifests": [
       "pyproject.toml",

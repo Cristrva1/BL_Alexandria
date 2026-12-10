@@ -3,7 +3,6 @@
   "profile": {
     "id": "dash",
     "name": "dash",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\dash",
     "repo_url": "https://github.com/plotly/dash.git",
     "manifests": [
       "package.json",

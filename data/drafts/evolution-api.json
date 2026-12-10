@@ -3,7 +3,6 @@
   "profile": {
     "id": "evolution-api",
     "name": "evolution-api",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\evolution-api",
     "repo_url": "https://github.com/evolution-foundation/evolution-api.git",
     "manifests": [
       "package.json",

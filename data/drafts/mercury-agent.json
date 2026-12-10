@@ -3,7 +3,6 @@
   "profile": {
     "id": "mercury-agent",
     "name": "mercury-agent",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\mercury-agent",
     "repo_url": "https://github.com/cosmicstack-labs/mercury-agent.git",
     "manifests": [
       "package.json",

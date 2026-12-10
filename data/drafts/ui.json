@@ -3,7 +3,6 @@
   "profile": {
     "id": "ui",
     "name": "ui",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ui",
     "repo_url": "https://github.com/shadcn-ui/ui.git",
     "manifests": [
       "package.json",

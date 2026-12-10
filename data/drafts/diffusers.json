@@ -3,7 +3,6 @@
   "profile": {
     "id": "diffusers",
     "name": "diffusers",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\diffusers",
     "repo_url": "https://github.com/huggingface/diffusers.git",
     "manifests": [
       "pyproject.toml",

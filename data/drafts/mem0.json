@@ -3,7 +3,6 @@
   "profile": {
     "id": "mem0",
     "name": "mem0",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\mem0",
     "repo_url": "https://github.com/mem0ai/mem0.git",
     "manifests": [
       "pyproject.toml"

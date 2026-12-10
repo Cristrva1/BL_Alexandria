@@ -160,6 +160,15 @@
     return { parts, params: new URLSearchParams(query) };
   }
 
+  function decodeRepoId(segment = "") {
+    try {
+      return decodeURIComponent(segment);
+    } catch (error) {
+      if (error instanceof URIError) return "";
+      throw error;
+    }
+  }
+
   function exploreHref(params) {
     const search = params.toString();
     return `#/explorar${search ? `?${search}` : ""}`;
@@ -1043,7 +1052,7 @@ ${llmDownload(category,params.get("sub"))}
     if (head === "tecnica") return AlexandriaTechniques.lookup(catalog,decodeURIComponent(parts[1]||''))?.title || "Técnica";
     if (head === "explorar") return topicById[params.get("topic")]?.title || areaById[params.get("area")]?.title || "Buscar";
     if (head === "repo") {
-      const id=decodeURIComponent(parts[1]||"");
+      const id=decodeRepoId(parts[1]);
       return repo(id)?.name || (Object.hasOwn(catalog.historical_repos||{},id)&&catalog.historical_repos[id].name) || "Ficha";
     }
     if (head === "receta") {
@@ -1076,7 +1085,7 @@ ${llmDownload(category,params.get("sub"))}
     if (head === "salas" || head === "sala") return renderRooms(route.params);
     if (head === "area") return renderArea(second || "");
     if (head === "explorar") return renderExplore(route.params);
-    if (head === "repo") return renderRepo(decodeURIComponent(second || ""));
+    if (head === "repo") return renderRepo(decodeRepoId(second));
     if (head === "recetas") return renderRecipes(route.params);
     if (head === "receta") return renderRecipe(second || "",route.params);
     if (head === "laboratorio") return renderLab(route.params);

@@ -3,7 +3,6 @@
   "profile": {
     "id": "data-science-ipython-notebooks",
     "name": "data-science-ipython-notebooks",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\data-science-ipython-notebooks",
     "repo_url": "https://github.com/donnemartin/data-science-ipython-notebooks.git",
     "manifests": [],
     "intro": {

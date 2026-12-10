@@ -3,7 +3,6 @@
   "profile": {
     "id": "superpowers",
     "name": "superpowers",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\superpowers",
     "repo_url": "https://github.com/obra/superpowers.git",
     "manifests": [
       "package.json"

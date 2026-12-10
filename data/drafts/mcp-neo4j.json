@@ -3,7 +3,6 @@
   "profile": {
     "id": "mcp-neo4j",
     "name": "mcp-neo4j",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\mcp-neo4j",
     "repo_url": "https://github.com/neo4j-contrib/mcp-neo4j.git",
     "manifests": [],
     "intro": {

@@ -3,7 +3,6 @@
   "profile": {
     "id": "headroom",
     "name": "headroom",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\headroom",
     "repo_url": "https://github.com/headroomlabs-ai/headroom.git",
     "manifests": [
       "pyproject.toml",

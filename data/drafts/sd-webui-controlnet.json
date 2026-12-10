@@ -3,7 +3,6 @@
   "profile": {
     "id": "sd-webui-controlnet",
     "name": "sd-webui-controlnet",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\sd-webui-controlnet",
     "repo_url": "https://github.com/Mikubill/sd-webui-controlnet.git",
     "manifests": [
       "pyproject.toml",

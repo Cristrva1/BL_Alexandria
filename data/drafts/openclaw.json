@@ -3,7 +3,6 @@
   "profile": {
     "id": "openclaw",
     "name": "openclaw",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\openclaw",
     "repo_url": "https://github.com/openclaw/openclaw.git",
     "manifests": [
       "package.json",

@@ -6,16 +6,23 @@ uno documentado, lo dice y cita la fuente oficial. Los archivos grandes se divid
 from __future__ import annotations
 
 import json
+import os
 import re
 from collections import Counter
+from hashlib import sha256
 from pathlib import Path
+from shutil import copy2
+from tempfile import TemporaryDirectory, gettempdir
 from typing import Any
 
-from repo_intelligence.core.catalog import read_indices
+from filelock import FileLock
+
+from repo_intelligence.core.catalog import canonical_repo_url, is_public_repo, read_indices
 
 SITE = "https://cristrva1.github.io/BL_Alexandria/"
 MAX_TOKENS = 25_000
 CHARS_PER_TOKEN = 3.5  # estimación conservadora para español con tokenizadores o200k/cl100k
+_CATEGORY_FILE = re.compile(r"categoria-[1-9][0-9]*(?:-[\w-]+)?\.md")
 NIVEL = {1: "Básico", 2: "Intermedio", 3: "Avanzado", 4: "Experto"}
 DUAL_SUBS = {(16, s) for s in ("reconocimiento", "pruebas", "agentes", "skills")}
 OFFENSIVE_SUBS = {(16, "explotacion-c2"), (16, "ad-interno")}
@@ -81,9 +88,9 @@ def _clean_when(text: str) -> str:
 
 class _Ctx:
     def __init__(self, root: Path):
-        self.compact, detail = read_indices(root)
+        self.compact, detail = read_indices(root, for_publication=True)
         self.detail = detail["repos"]
-        self.repos = [r for r in self.compact["repos"] if not r.get("alias_of") and int(r.get("cat") or 0) > 0]
+        self.repos = [r for r in self.compact["repos"] if is_public_repo(r)]
         self.names = {r["id"]: r.get("name") or r["id"] for r in self.compact["repos"]}
         self.where = {r["id"]: (int(r["cat"]), r.get("sub")) for r in self.repos}
         freq = Counter(v for x in self.detail.values() for v in (x.get("avoid_if"), x.get("limits")) if isinstance(v, str))
@@ -96,8 +103,7 @@ class _Ctx:
         return str(r.get("license") or d.get("license") or "—")
 
     def repo_url(self, r: dict) -> str:
-        d = self.detail.get(r["id"], {})
-        return d.get("repo_url") or (f"https://github.com/{r['gh']}" if r.get("gh") else d.get("repo") or "")
+        return canonical_repo_url(r, self.detail[r["id"]])
 
 
 def _sorted(repos: list[dict]) -> list[dict]:
@@ -242,6 +248,8 @@ def _pack(blocks: list[list[str]], budget_chars: int) -> list[list[list[str]]]:
 def _write_doc(out: Path, name: str, title: str, scope: str, explore: str, ctx: _Ctx, repos: list[dict],
                fichas: list[list[str]], with_sub: bool, meta: dict) -> list[dict]:
     """Escribe ``name`` y, si supera MAX_TOKENS, lo divide en partes ``-parte-N``."""
+    if not _CATEGORY_FILE.fullmatch(name):
+        raise ValueError(f"Nombre de archivo de categoría LLM inválido: {name}")
     head = _header(title, scope, explore, ctx.date)
     table = ["## Tabla de decisión", "", *_table(ctx, repos, with_sub), "", SCORE_NOTE, ""]
     body = [line for block in fichas for line in block]
@@ -269,13 +277,7 @@ def _write_doc(out: Path, name: str, title: str, scope: str, explore: str, ctx: 
     return [{**meta, "archivo": name, "partes": names, "caracteres": len(itext), "tokens_estimados": estimate_tokens(itext)}] + files
 
 
-def export_llm(project_root: Path, output_dir: Path) -> dict[str, Any]:
-    """Genera ``categoria-N.md`` y ``categoria-N-<sub>.md`` (más partes si hace falta) e ``index.json``."""
-    ctx = _Ctx(Path(project_root))
-    out = Path(output_dir)
-    out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob("categoria-*.md"):
-        old.unlink()
+def _render_export(ctx: _Ctx, out: Path) -> dict:
     files: list[dict] = []
     for category in sorted(ctx.compact["categories"], key=lambda c: int(c["num"])):
         cat = int(category["num"])
@@ -305,6 +307,72 @@ def export_llm(project_root: Path, output_dir: Path) -> dict[str, Any]:
                             {"cat": cat, "sub": None, "titulo": category["title"], "repos": len(cat_repos)})
     manifest = {"fecha": ctx.date, "max_tokens": MAX_TOKENS, "estimacion": f"caracteres / {CHARS_PER_TOKEN}", "archivos": files}
     (out / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return manifest
+
+
+def _export_files(manifest: dict) -> set[str]:
+    names = set()
+    for entry in manifest["archivos"]:
+        name = entry["archivo"]
+        if not _CATEGORY_FILE.fullmatch(name) or name in names:
+            raise ValueError("Nombre de archivo inválido o repetido en el manifiesto LLM.")
+        names.add(name)
+    return names
+
+
+def _publish_export(stage: Path, out: Path, current: set[str]) -> None:
+    index = out / "index.json"
+    if index.is_symlink():
+        raise ValueError(f"El manifiesto LLM no admite enlaces simbólicos: {index}")
+    previous = _export_files(json.loads(index.read_text(encoding="utf-8"))) if index.exists() else set()
+    owned_files = []
+    for name in sorted(current | previous):
+        target = out / name
+        if target.is_symlink() or (target.exists() and (name not in previous or not target.is_file())):
+            raise FileExistsError(f"La exportación LLM no puede reemplazar {target}.")
+        if target.is_file():
+            owned_files.append(name)
+
+    # Keep a copy of the previous files until the new manifest is in place.
+    backup = stage / "previous"
+    backup.mkdir()
+    for name in owned_files:
+        copy2(out / name, backup / name)
+
+    out.mkdir(exist_ok=True)
+    changed = []
+    try:
+        for name in sorted(current):
+            (stage / name).replace(out / name)
+            changed.append(name)
+        for name in sorted(previous - current):
+            (out / name).unlink(missing_ok=True)
+            changed.append(name)
+        (stage / "index.json").replace(index)
+    except OSError:
+        for name in reversed(changed):
+            saved = backup / name
+            if saved.exists():
+                saved.replace(out / name)
+            else:
+                (out / name).unlink(missing_ok=True)
+        raise
+
+
+def export_llm(project_root: Path, output_dir: Path) -> dict[str, Any]:
+    """Genera Markdown para agentes y actualiza solo los archivos del manifiesto."""
+    ctx = _Ctx(Path(project_root))
+    out = Path(output_dir)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    key = sha256(os.path.normcase(str(out.resolve())).encode()).hexdigest()
+    lock = FileLock(Path(gettempdir()) / f"alexandria-llm-{key}.lock")
+    with TemporaryDirectory(prefix=".llm-", dir=out.parent) as temporary:
+        stage = Path(temporary)
+        manifest = _render_export(ctx, stage)
+        current = _export_files(manifest)
+        with lock:
+            _publish_export(stage, out, current)
+    files = manifest["archivos"]
     largest = sorted(files, key=lambda f: -f["tokens_estimados"])[:5]
     return {"output_dir": str(out), "files": len(files), "largest": largest, "manifest": manifest}
 

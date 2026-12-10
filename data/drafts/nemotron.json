@@ -3,7 +3,6 @@
   "profile": {
     "id": "nemotron",
     "name": "Nemotron",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Nemotron",
     "repo_url": "https://github.com/NVIDIA-NeMo/Nemotron.git",
     "manifests": [
       "pyproject.toml",

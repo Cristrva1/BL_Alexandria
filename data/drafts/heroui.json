@@ -3,7 +3,6 @@
   "profile": {
     "id": "heroui",
     "name": "heroui",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\heroui",
     "repo_url": "https://github.com/heroui-inc/heroui.git",
     "manifests": [
       "package.json",

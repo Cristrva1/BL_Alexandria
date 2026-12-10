@@ -3,7 +3,6 @@
   "profile": {
     "id": "comfyui-ipadapter-plus",
     "name": "ComfyUI_IPAdapter_plus",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ComfyUI_IPAdapter_plus",
     "repo_url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus.git",
     "manifests": [
       "pyproject.toml"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "open-generative-ai",
     "name": "Open-Generative-AI",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Open-Generative-AI",
     "repo_url": "https://github.com/Anil-matcha/Open-Generative-AI.git",
     "manifests": [
       "package.json",

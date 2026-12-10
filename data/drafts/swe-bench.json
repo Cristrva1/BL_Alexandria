@@ -3,7 +3,6 @@
   "profile": {
     "id": "swe-bench",
     "name": "SWE-bench",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\SWE-bench",
     "repo_url": "https://github.com/SWE-bench/SWE-bench.git",
     "manifests": [
       "pyproject.toml",

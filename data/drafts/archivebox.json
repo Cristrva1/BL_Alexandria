@@ -3,7 +3,6 @@
   "profile": {
     "id": "archivebox",
     "name": "ArchiveBox",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ArchiveBox",
     "repo_url": "https://github.com/ArchiveBox/ArchiveBox.git",
     "manifests": [
       "pyproject.toml",

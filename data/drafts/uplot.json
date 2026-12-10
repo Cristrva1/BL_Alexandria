@@ -3,7 +3,6 @@
   "profile": {
     "id": "uplot",
     "name": "uPlot",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\uPlot",
     "repo_url": "https://github.com/leeoniya/uPlot.git",
     "manifests": [
       "package.json"

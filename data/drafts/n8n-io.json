@@ -3,7 +3,6 @@
   "profile": {
     "id": "n8n-io",
     "name": "n8n_io",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\n8n_io",
     "repo_url": "https://github.com/n8n-io/n8n.git",
     "manifests": [
       "package.json",

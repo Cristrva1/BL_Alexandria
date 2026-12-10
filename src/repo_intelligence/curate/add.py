@@ -4,8 +4,8 @@ Reúne en un solo paso lo que antes hacían los scripts fechados de altas
 (``catalog_expansion_20261116.py`` + ``apply_descripciones_4s.py`` +
 ``reciprocar_combinaciones.py``):
 
-1. Lee la identidad del repo con la API de GitHub (``gh api``): id numérico, estrellas,
-   licencia, último push, archivado, temas, web, rama por defecto, README y árbol raíz.
+1. Lee y comprueba la visibilidad con la API de GitHub (``gh api``) antes de consultar
+   el README, el árbol raíz o la última release.
 2. Rechaza repos archivados, privados o ya catalogados (por id numérico, ``owner/repo``,
    URL o id del catálogo). Un repo de ``data/retired.json`` se rechaza salvo ``--force``.
 3. Escribe la entrada compacta (``INDICE_IA.json``) y la ficha (``INDICE_IA.detalle.json``)
@@ -34,9 +34,9 @@ from pathlib import Path
 from typing import Any, Callable
 
 from repo_intelligence.analysis.combina_policy import HUB_THRESHOLD, MAX_COMBOS, MIN_COMBOS, classify, combo_map, inbound
-from repo_intelligence.core.io import catalog_update, write_catalog_batch
+from repo_intelligence.core.io import catalog_update, read_json, write_catalog_batch
 from repo_intelligence.core.catalog import is_public_repo, read_indices, slug
-from repo_intelligence.core.taxonomy import goal_memberships
+from repo_intelligence.core.taxonomy import goal_memberships, topic_repo_ids
 from repo_intelligence.core.access import access_facts, access_routes
 
 PENDING = "PENDIENTE"
@@ -59,10 +59,18 @@ MANIFESTS = {"pyproject.toml", "package.json", "Cargo.toml", "go.mod", "CMakeLis
              "Gemfile", "requirements.txt", "Dockerfile", "docker-compose.yml", "compose.yaml", "mix.exs", "setup.py", "Makefile"}
 AI_GROUPS = ("local", "local_choice", "optional", "required", "depends")
 STALE_DAYS = 365
+GITHUB_REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
 
 
 class AddError(RuntimeError):
     """Error de alta que detiene el lote completo (no se escribe nada)."""
+
+
+class VisibilityError(AddError):
+    """Rechazo anónimo cuando la identidad pública no está confirmada."""
+
+    def __init__(self):
+        super().__init__("Se requiere un repositorio público en GitHub.")
 
 
 GhFn = Callable[[str], dict]
@@ -84,9 +92,34 @@ def today() -> str:
 # Lectura de GitHub
 # --------------------------------------------------------------------------------------------
 
+def _valid_repo_name(name: str) -> bool:
+    return isinstance(name, str) and bool(GITHUB_REPO.fullmatch(name)) and name.split("/")[1] not in {".", ".."}
+
+
+def _is_public_identity(meta: dict) -> bool:
+    return (isinstance(meta, dict) and _valid_repo_name(meta.get("full_name"))
+            and meta.get("private") is False and meta.get("visibility") in (None, "public"))
+
+
+def public_metadata(full_name: str, gh: GhFn) -> dict:
+    """Lee únicamente la identidad y descarta diagnósticos del proveedor que la identifiquen."""
+    if not _valid_repo_name(full_name):
+        raise VisibilityError()
+    try:
+        meta = gh(f"repos/{full_name}")
+    except (AddError, OSError, subprocess.SubprocessError, ValueError):
+        raise VisibilityError() from None
+    if not _is_public_identity(meta):
+        raise VisibilityError()
+    return meta
+
+
 def fetch_identity(full_name: str, gh: GhFn = gh_api) -> dict:
-    """Metadatos, README, árbol raíz, temas y última release de ``owner/repo``."""
-    meta = gh(f"repos/{full_name}")
+    """Metadatos y fuentes de un repositorio cuya visibilidad ya se comprobó."""
+    return _fetch_evidence(public_metadata(full_name, gh), gh)
+
+
+def _fetch_evidence(meta: dict, gh: GhFn) -> dict:
     out: dict[str, Any] = {"metadata": meta}
     try:
         out["readme"] = gh(f"repos/{meta['full_name']}/readme")
@@ -152,14 +185,19 @@ def _norm_url(value: str | None) -> str:
     return (value or "").lower().rstrip("/").removesuffix(".git").replace("http://", "https://").replace("://www.", "://")
 
 
+def _same_retired_repo(meta: dict, entry: dict) -> bool:
+    return (bool(meta.get("id")) and entry.get("github_id") == meta["id"]
+            or (entry.get("gh") or "").lower() == meta["full_name"].lower())
+
+
 def check_identity(meta: dict, rid: str, compact: dict, retired: dict, *, force: bool = False, now: str | None = None) -> tuple[list[str], list[str]]:
     """Devuelve (errores, avisos). Un error impide el alta."""
+    if not _is_public_identity(meta):
+        return [str(VisibilityError())], []
     errors: list[str] = []
     warnings: list[str] = []
     full = (meta.get("full_name") or "").lower()
     url = _norm_url(meta.get("html_url") or f"https://github.com/{full}")
-    if meta.get("private"):
-        errors.append(f"{full}: repositorio privado")
     if meta.get("archived"):
         errors.append(f"{full}: archivado en GitHub")
     for repo in compact.get("repos", []):
@@ -173,7 +211,7 @@ def check_identity(meta: dict, rid: str, compact: dict, retired: dict, *, force:
         elif repo.get("id") == rid:
             errors.append(f"{full}: el id «{rid}» ya lo usa {repo.get('gh')}")
     for gone in retired.get("repos", []):
-        if (meta.get("id") and gone.get("github_id") == meta.get("id")) or (gone.get("gh") or "").lower() == full:
+        if _same_retired_repo(meta, gone):
             text = f"{full}: retirado en data/retired.json (motivo «{gone.get('reason')}»)"
             (warnings if force else errors).append(text + (" — se añade por --force" if force else "; usa --force para reincorporarlo"))
     pushed = (meta.get("pushed_at") or "")[:10]
@@ -410,7 +448,7 @@ def suggest_combos(rid: str, compact: dict, detail: dict, limit: int = MAX_COMBO
     que solo cuentan si los combina una alternativa.
     Nunca propone alternativas, retirados, alias ni combinaciones ya presentes.
     """
-    repos = {r["id"]: r for r in compact.get("repos", []) if not r.get("alias_of") and int(r.get("cat") or 0) > 0}
+    repos = {r["id"]: r for r in compact.get("repos", []) if is_public_repo(r)}
     me = repos.get(rid)
     if not me:
         raise AddError(f"«{rid}» no está en el catálogo")
@@ -437,12 +475,10 @@ def suggest_combos(rid: str, compact: dict, detail: dict, limit: int = MAX_COMBO
             vote(cid, 1, f"hub de la categoría {me['cat']} ({n} repos lo combinan)")
     for area in (compact.get("discovery") or {}).get("areas", []):
         for topic in area.get("topics", []):
-            members = set(topic.get("repos") or [])
-            for sel in topic.get("selectors") or []:
-                members |= {r["id"] for r in repos.values() if r["cat"] == sel.get("cat") and r["sub"] in (sel.get("subs") or [])}
+            members = topic_repo_ids(topic, repos)
             if rid in members:
                 for cid in members:
-                    if repos.get(cid, {}).get("sub") != me["sub"]:
+                    if repos[cid]["sub"] != me["sub"]:
                         vote(cid, 2, f"misma área práctica ({area.get('title')} › {topic.get('title')})")
     for cid, r in repos.items():
         if r["cat"] == me["cat"] and r["sub"] != me["sub"]:
@@ -548,11 +584,11 @@ def recount(compact: dict, date: str) -> None:
     compact["meta"]["title"] = f"Índice IA — {total} repos curados de IA, automatización y herramientas"
 
 
-def run_add(root: Path, batch: dict, *, gh: GhFn = gh_api, force: bool = False, ligero: bool = False, simulate: bool = False,
+def run_add(root: Path, batch: dict, *, gh: GhFn | None = None, force: bool = False, ligero: bool = False, simulate: bool = False,
             date: str | None = None, fetched_cache: dict[str, dict] | None = None) -> AddResult:
     """Da de alta un lote. Si cualquier repo falla la validación, no escribe nada."""
     with catalog_update(root):
-        return _add(root, batch, gh, force, ligero, simulate, date, fetched_cache)
+        return _add(root, batch, gh or gh_api, force, ligero, simulate, date, fetched_cache)
 
 
 def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate: bool,
@@ -561,26 +597,29 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
     lote = batch.get("lote") or f"manual-{date}"
     compact, detail_doc = read_indices(root)
     detail = detail_doc["repos"]
-    retired = json.loads((root / "data/retired.json").read_text(encoding="utf8")) if (root / "data/retired.json").exists() else {"repos": []}
+    retired_path = root / "data/retired.json"
+    retired = read_json(retired_path, {})
+    active_retirements = retired.get("repos", [])
     result = AddResult()
-    _declare_subs(compact, batch.get("subcategorias_nuevas") or [], result)
     specs = [dict(s) for s in batch.get("repos") or []]
     for s in specs:
         if ligero:
             s.setdefault("ligero", True)
     skipped_ids: set[str] = set()
     errors: list[str] = []
-    built: list[tuple[dict, dict, dict, dict]] = []
+    built: list[tuple[dict, dict]] = []
     known = {"repos": list(compact["repos"])}
     for spec in specs:
         full = spec.get("gh") or ""
         try:
-            fetched = (fetched_cache or {}).get(full.lower()) or fetch_identity(full, gh)
-        except AddError as error:
-            result.skipped.append({"gh": full, "motivo": str(error)})
+            fetched = (fetched_cache or {}).get(full.lower())
+            meta = fetched.get("metadata") if fetched else public_metadata(full, gh)
+            if not _is_public_identity(meta):
+                raise VisibilityError()
+        except VisibilityError as error:
+            result.skipped.append({"motivo": str(error)})
             skipped_ids.add(spec.get("id"))
             continue
-        meta = fetched["metadata"]
         if meta.get("full_name", "").lower() != full.lower():
             result.warnings.append(f"{full}: el nombre canónico es {meta.get('full_name')}; se usa ese")
             spec["gh"] = meta["full_name"]
@@ -593,30 +632,39 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
         if not spec.get("id"):
             errors.append(f"{full}: falta el id editorial")
             continue
+        fetched = fetched or _fetch_evidence(meta, gh)
         evidence = revision_source(spec, fetched, gh)
         fetched = {**fetched, "revision_source": evidence}
         if not evidence[1]:
             spec["borrador"] = True
             result.warnings.append(f"{full}: pendiente de documentación con contenido y revisión identificable.")
         known["repos"].append({"id": spec["id"], "github_id": meta["id"], "gh": meta["full_name"]})
-        built.append((spec, fetched, meta, {}))
+        built.append((spec, fetched))
     # validación con los ids del lote que sí pasan
     kept_ids = {s["id"] for s, *_ in built}
     skipped_ids -= {r["id"] for r in known["repos"]}
+    if built:
+        _declare_subs(compact, batch.get("subcategorias_nuevas") or [], result)
     for spec, *_ in built:
-        dropped = [c["id"] for c in spec.get("combina_con") or [] if c.get("id") in skipped_ids]
-        if dropped:
-            result.warnings.append(f"{spec['id']}: se quitan combinaciones con repos omitidos del lote ({', '.join(dropped)})")
+        if any(c.get("id") in skipped_ids for c in spec.get("combina_con") or []):
+            result.warnings.append(f"{spec['id']}: se quitan combinaciones con repos omitidos del lote")
         spec["combina_con"] = [c for c in spec.get("combina_con") or [] if c.get("id") not in skipped_ids]
         spec["alt"] = [a for a in spec.get("alt") or [] if a not in skipped_ids]
         errors += validate_spec(spec, compact, batch_ids=kept_ids)
     if errors:
         raise AddError("Lote no válido:\n- " + "\n- ".join(errors))
-    four_doc = {"batch": f"altas-{lote}", "checked_at": date,
-                "method": batch.get("metodo") or ("Lectura del README y la documentación oficial enlazada; estado del repositorio leído con la "
-                                                 "API de GitHub autenticada. No se instaló ni ejecutó ningún proyecto."), "repos": {}}
+    four_path = root / f"curation/descripciones-4s/48-altas-{lote}.json"
+    four_doc = read_json(four_path, {}) if built else {}
+    four_doc.setdefault("batch", f"altas-{lote}")
+    four_doc.setdefault("checked_at", date)
+    four_doc.setdefault("method", batch.get("metodo") or (
+        "Lectura del README y la documentación oficial enlazada; estado del repositorio leído con la "
+        "API de GitHub autenticada. No se instaló ni ejecutó ningún proyecto."))
+    four_doc.setdefault("repos", {})
     by_id = {r["id"]: r for r in compact["repos"]}
-    for spec, fetched, meta, _ in built:
+    reinstated = {}
+    for spec, fetched in built:
+        meta = fetched["metadata"]
         repo, d = build_entries(spec, fetched, root, date, lote)
         for warning in d.pop("_avisos", []):
             result.warnings.append(f"{spec['id']}: {warning}")
@@ -626,8 +674,13 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
         four_doc["repos"][spec["id"]] = four_section_record(spec, fetched, date)
         result.added.append({"id": spec["id"], "nivel": LIGERO if spec.get("ligero") else "completo",
                              "borrador": bool(spec.get("borrador")), **summary(meta)})
+        if force:
+            for i, entry in enumerate(active_retirements):
+                if _same_retired_repo(meta, entry):
+                    reinstated[i] = {**entry, "reinstated_at": date, "reinstated_as": spec["id"], "reinstated_in": lote}
     # alternativas: grupos del lote + "alt" por repo (simétricas)
-    groups = [list(g) for g in batch.get("alt_groups") or []]
+    batch_groups = [[rid for rid in group if rid not in skipped_ids] for group in batch.get("alt_groups") or []]
+    groups = batch_groups.copy()
     for spec, *_ in built:
         for other in spec.get("alt") or []:
             groups.append([spec["id"], other])
@@ -655,18 +708,43 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
     result.compact, result.detail = compact, detail
     if simulate or not built:
         return result
-    four_path = root / f"curation/descripciones-4s/48-altas-{lote}.json"
     files = sync_four_files(root, adds, {str(four_path): four_doc})
     spec_path = root / f"curation/altas/{lote}.json"
-    stored = {k: v for k, v in batch.items() if k != "repos"}
-    stored.update(lote=lote, fecha=date, repos=[{k: v for k, v in s.items() if k not in {"que_es", "que_hace", "como_lo_hace", "combina_con",
-                                                                                         "notas", "fuentes"}} for s, *_ in built])
+    stored = read_json(spec_path, {})
+    saved_specs = {s["id"]: s for s in stored.get("repos", [])}
+    section_fields = {"que_es", "que_hace", "como_lo_hace", "combina_con", "notas", "fuentes"}
+    for spec, _ in built:
+        saved_specs[spec["id"]] = {k: v for k, v in spec.items() if k not in section_fields}
+    if "alt_groups" in batch or "alt_groups" in stored:
+        combined_groups = [*(stored.get("alt_groups") or []), *batch_groups]
+        public_groups = [tuple(rid for rid in group if rid not in skipped_ids) for group in combined_groups]
+        stored["alt_groups"] = [list(g) for g in dict.fromkeys(public_groups) if len(g) > 1]
+    if "subcategorias_nuevas" in batch:
+        declared = [*(stored.get("subcategorias_nuevas") or []), *(batch["subcategorias_nuevas"] or [])]
+        stored["subcategorias_nuevas"] = list({(s["cat"], s["key"]): s for s in declared}.values())
+    for k, v in batch.items():
+        if k not in {"repos", "alt_groups", "subcategorias_nuevas"}:
+            stored.setdefault(k, v)
+    stored.update(lote=lote, repos=list(saved_specs.values()))
+    stored.setdefault("fecha", date)
     report = root / "reports/altas" / f"{lote}.json"
-    audit = {"lote": lote, "checked_at": date, "added": result.added, "skipped": result.skipped,
-             "warnings": result.warnings, "reciprocal": result.reciprocal, "new_subs": result.new_subs,
-             "notes": ["Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."]}
+    audit = read_json(report, {})
+    receipts = {a["id"]: a for a in [*audit.get("added", []), *result.added]}
+    reciprocal = audit.get("reciprocal", {})
+    for rid, sources in result.reciprocal.items():
+        reciprocal[rid] = list(dict.fromkeys([*reciprocal.get(rid, []), *sources]))
+    new_subs = list(dict.fromkeys([*audit.get("new_subs", []), *result.new_subs]))
+    # Los recibos de altas son acumulativos; los rechazos y avisos describen esta ejecución.
+    audit.update(lote=lote, checked_at=date, added=list(receipts.values()), skipped=result.skipped,
+                 warnings=result.warnings, reciprocal=reciprocal, new_subs=new_subs)
+    audit.setdefault("notes", ["Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."])
     documents = {root / "INDICE_IA.json": compact, root / "INDICE_IA.detalle.json": detail_doc,
                  **{Path(f): doc for f, doc in files.items()}, spec_path: stored, report: audit}
+    if reinstated:
+        retired.setdefault("history", []).extend(reinstated.values())
+        retired["repos"] = [entry for i, entry in enumerate(active_retirements) if i not in reinstated]
+        retired["updated_at"] = date
+        documents[retired_path] = retired
     write_catalog_batch(root, documents)
     result.written = [str(path.relative_to(root)) for path in documents]
     return result

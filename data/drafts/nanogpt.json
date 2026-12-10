@@ -3,7 +3,6 @@
   "profile": {
     "id": "nanogpt",
     "name": "nanoGPT",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\nanoGPT",
     "repo_url": "https://github.com/karpathy/nanoGPT.git",
     "manifests": [],
     "intro": {

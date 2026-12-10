@@ -3,7 +3,6 @@
   "profile": {
     "id": "langgraphjs",
     "name": "langgraphjs",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langgraphjs",
     "repo_url": "https://github.com/langchain-ai/langgraphjs.git",
     "manifests": [
       "package.json",

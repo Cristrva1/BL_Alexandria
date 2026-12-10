@@ -29,13 +29,15 @@ def evaluate(root: Path, ids: list[str], compact: dict, detail: dict, *, simulat
     today = today or date.today().isoformat()
     collect_fn = collect_fn or mx.collect
     config = sx.load_config(root)
-    targets = [t for t in mx.catalog_targets(compact, detail) if t["id"] in ids]
-    metrics = {t["id"]: m for t in mx.catalog_targets(compact, detail) if (m := mx.load_cache(root, t["id"]))}
+    catalog_targets = mx.catalog_targets(compact, detail)
+    targets = [t for t in catalog_targets if t["id"] in ids]
+    metrics = {t["id"]: m for t in catalog_targets if (m := mx.load_target_cache(root, t))}
     notes: dict[str, list[str]] = {i: [] for i in ids}
     if fetch and targets:
         if simulate:
             with tempfile.TemporaryDirectory() as tmp:
-                metrics.update(collect_fn(Path(tmp), targets, config=config, refresh=True))
+                results = collect_fn(Path(tmp), targets, config=config, refresh=True)
+            metrics.update({rid: m for rid, m in results.items() if not m.get("error") or rid not in metrics})
         else:
             metrics.update(collect_fn(root, targets, config=config, refresh=True))
     elif not fetch:
@@ -76,8 +78,7 @@ def evaluate(root: Path, ids: list[str], compact: dict, detail: dict, *, simulat
                 "y ejecuta `repo-intelligence grupos`.")
         out[rid] = info
     if not simulate:
-        sx.write_scores(root, scores, config, today)
-        sx.sync_indices(root, scores)
+        sx.publish_scores(root, scores, config, today)
         cx.apply_all(root)
         if (root / "curation" / "grupos.yaml").exists():
             gx.rebuild(root, today)

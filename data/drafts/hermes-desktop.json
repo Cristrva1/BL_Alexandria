@@ -3,7 +3,6 @@
   "profile": {
     "id": "hermes-desktop",
     "name": "hermes-desktop",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\hermes-desktop",
     "repo_url": "https://github.com/fathah/hermes-desktop.git",
     "manifests": [
       "package.json",

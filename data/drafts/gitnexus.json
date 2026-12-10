@@ -3,7 +3,6 @@
   "profile": {
     "id": "gitnexus",
     "name": "GitNexus",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\GitNexus",
     "repo_url": "https://github.com/abhigyanpatwari/GitNexus.git",
     "manifests": [
       "package.json",

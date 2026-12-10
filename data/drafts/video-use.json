@@ -3,7 +3,6 @@
   "profile": {
     "id": "video-use",
     "name": "video-use",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\video-use",
     "repo_url": "https://github.com/browser-use/video-use.git",
     "manifests": [
       "pyproject.toml"

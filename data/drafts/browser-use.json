@@ -3,7 +3,6 @@
   "profile": {
     "id": "browser-use",
     "name": "browser-use",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\browser-use",
     "repo_url": "https://github.com/browser-use/browser-use.git",
     "manifests": [
       "pyproject.toml",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "scrapy",
     "name": "scrapy",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\scrapy",
     "repo_url": "https://github.com/scrapy/scrapy.git",
     "manifests": [
       "pyproject.toml"

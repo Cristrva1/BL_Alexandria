@@ -3,7 +3,6 @@
   "profile": {
     "id": "lossless-cut",
     "name": "lossless-cut",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\lossless-cut",
     "repo_url": "https://github.com/mifi/lossless-cut.git",
     "manifests": [
       "package.json"

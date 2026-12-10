@@ -3,7 +3,6 @@
   "profile": {
     "id": "ffmpeg",
     "name": "FFmpeg",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\FFmpeg",
     "repo_url": "https://github.com/FFmpeg/FFmpeg.git",
     "manifests": [],
     "intro": {

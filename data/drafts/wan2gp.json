@@ -3,7 +3,6 @@
   "profile": {
     "id": "wan2gp",
     "name": "Wan2GP",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Wan2GP",
     "repo_url": "https://github.com/deepbeepmeep/Wan2GP.git",
     "manifests": [
       "requirements.txt",

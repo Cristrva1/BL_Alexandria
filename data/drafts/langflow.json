@@ -3,7 +3,6 @@
   "profile": {
     "id": "langflow",
     "name": "langflow",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langflow",
     "repo_url": "https://github.com/langflow-ai/langflow.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "openevolve",
     "name": "openevolve",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\openevolve",
     "repo_url": "https://github.com/algorithmicsuperintelligence/openevolve.git",
     "manifests": [
       "pyproject.toml",

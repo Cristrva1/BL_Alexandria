@@ -3,7 +3,6 @@
   "profile": {
     "id": "graphify",
     "name": "graphify",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\graphify",
     "repo_url": "https://github.com/safishamsi/graphify.git",
     "manifests": [
       "pyproject.toml",

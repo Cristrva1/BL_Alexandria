@@ -3,7 +3,6 @@
   "profile": {
     "id": "hyperframes",
     "name": "hyperframes",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\hyperframes",
     "repo_url": "https://github.com/heygen-com/hyperframes.git",
     "manifests": [
       "package.json"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "gsap",
     "name": "GSAP",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\GSAP",
     "repo_url": "https://github.com/greensock/GSAP.git",
     "manifests": [
       "package.json"

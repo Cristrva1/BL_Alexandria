@@ -3,7 +3,6 @@
   "profile": {
     "id": "skillspector",
     "name": "SkillSpector",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\SkillSpector",
     "repo_url": "https://github.com/NVIDIA/SkillSpector.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "autoresearch",
     "name": "autoresearch",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\autoresearch",
     "repo_url": "https://github.com/karpathy/autoresearch.git",
     "manifests": [
       "pyproject.toml",

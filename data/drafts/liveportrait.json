@@ -3,7 +3,6 @@
   "profile": {
     "id": "liveportrait",
     "name": "LivePortrait",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\LivePortrait",
     "repo_url": "https://github.com/KlingAIResearch/LivePortrait.git",
     "manifests": [
       "requirements.txt"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "whisper",
     "name": "whisper",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\whisper",
     "repo_url": "https://github.com/openai/whisper.git",
     "manifests": [
       "pyproject.toml",

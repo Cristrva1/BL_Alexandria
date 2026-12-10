@@ -3,7 +3,6 @@
   "profile": {
     "id": "computer-use-preview",
     "name": "computer-use-preview",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\computer-use-preview",
     "repo_url": "https://github.com/google-gemini/computer-use-preview.git",
     "manifests": [
       "requirements.txt"

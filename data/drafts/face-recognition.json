@@ -3,7 +3,6 @@
   "profile": {
     "id": "face-recognition",
     "name": "face_recognition",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\face_recognition",
     "repo_url": "https://github.com/ageitgey/face_recognition.git",
     "manifests": [
       "pyproject.toml",

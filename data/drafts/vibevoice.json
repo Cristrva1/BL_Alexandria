@@ -3,7 +3,6 @@
   "profile": {
     "id": "vibevoice",
     "name": "VibeVoice",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\VibeVoice",
     "repo_url": "https://github.com/microsoft/VibeVoice.git",
     "manifests": [
       "pyproject.toml"

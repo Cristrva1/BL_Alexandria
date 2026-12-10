@@ -21,6 +21,9 @@ from typing import Iterable
 
 import yaml
 
+from repo_intelligence.core.catalog import is_public_repo
+from repo_intelligence.core.taxonomy import topic_repo_ids
+
 STOP = set("""de la el en y a los las un una que con para por del se su al lo como o es sus más sin desde entre sobre tu tus
 cada ya hasta muy este esta estos otro otra otros pero también mediante the and of to for with in on an is it or""".split())
 THRESHOLD = 0.30
@@ -33,27 +36,24 @@ def _tokens(text: str) -> list[str]:
     return [w for w in re.findall(r"[a-z0-9][a-z0-9\-\.]+", text) if w not in STOP and len(w) > 2]
 
 
-def topic_membership(compact: dict) -> dict[str, set[str]]:
-    repos = [r for r in compact["repos"] if not r.get("alias_of")]
+def topic_membership(compact: dict, repos: Iterable[dict] | None = None) -> dict[str, set[str]]:
+    public = {r["id"]: r for r in (compact["repos"] if repos is None else repos) if is_public_repo(r)}
     out: dict[str, set[str]] = defaultdict(set)
     for area in (compact.get("discovery") or {}).get("areas") or []:
         for topic in area.get("topics") or []:
-            members = set(topic.get("repos") or [])
-            for sel in topic.get("selectors") or []:
-                members |= {r["id"] for r in repos if r["cat"] == sel.get("cat") and r["sub"] in (sel.get("subs") or [])}
-            for m in members:
+            for m in topic_repo_ids(topic, public):
                 out[m].add(topic["id"])
     return out
 
 
 class SimilarityModel:
     def __init__(self, compact: dict, detail: dict, extra: Iterable[dict] = ()):  # extra: entradas nuevas aún no escritas
-        self.entries = {r["id"]: r for r in compact["repos"] if not r.get("alias_of") and int(r.get("cat") or 0) > 0}
+        self.entries = {r["id"]: r for r in compact["repos"] if is_public_repo(r)}
         self.detail = dict(detail)
         for e in extra:
             self.entries[e["id"]] = e["compact"]
             self.detail[e["id"]] = e.get("detail") or {}
-        self.topics = topic_membership(compact)
+        self.topics = topic_membership(compact, self.entries.values())
         self.alt = defaultdict(set)
         for r in self.entries.values():
             for a in r.get("alt") or []:

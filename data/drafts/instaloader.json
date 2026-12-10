@@ -3,7 +3,6 @@
   "profile": {
     "id": "instaloader",
     "name": "instaloader",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\instaloader",
     "repo_url": "https://github.com/instaloader/instaloader.git",
     "manifests": [
       "setup.py"

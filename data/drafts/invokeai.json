@@ -3,7 +3,6 @@
   "profile": {
     "id": "invokeai",
     "name": "InvokeAI",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\InvokeAI",
     "repo_url": "https://github.com/invoke-ai/InvokeAI.git",
     "manifests": [
       "pyproject.toml",

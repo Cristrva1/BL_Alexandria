@@ -3,7 +3,6 @@
   "profile": {
     "id": "agentmemory",
     "name": "agentmemory",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\agentmemory",
     "repo_url": "https://github.com/rohitg00/agentmemory.git",
     "manifests": [
       "package.json",

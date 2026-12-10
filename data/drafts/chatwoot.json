@@ -3,7 +3,6 @@
   "profile": {
     "id": "chatwoot",
     "name": "chatwoot",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\chatwoot",
     "repo_url": "https://github.com/chatwoot/chatwoot.git",
     "manifests": [
       "package.json",

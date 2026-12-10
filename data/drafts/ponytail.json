@@ -3,7 +3,6 @@
   "profile": {
     "id": "ponytail",
     "name": "ponytail",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\ponytail",
     "repo_url": "https://github.com/DietrichGebert/ponytail.git",
     "manifests": [
       "package.json"

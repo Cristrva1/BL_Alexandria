@@ -3,7 +3,6 @@
   "profile": {
     "id": "autogen",
     "name": "autogen",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\autogen",
     "repo_url": "https://github.com/microsoft/autogen.git",
     "manifests": [],
     "intro": {

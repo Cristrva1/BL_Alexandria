@@ -3,7 +3,6 @@
   "profile": {
     "id": "omnivoice-studio",
     "name": "OmniVoice-Studio",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\OmniVoice-Studio",
     "repo_url": "https://github.com/debpalash/OmniVoice-Studio.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "scrapely",
     "name": "scrapely",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\scrapely",
     "repo_url": "https://github.com/scrapy/scrapely.git",
     "manifests": [
       "requirements.txt",

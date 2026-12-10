@@ -3,7 +3,6 @@
   "profile": {
     "id": "deepseek-coder",
     "name": "DeepSeek-Coder",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\DeepSeek-Coder",
     "repo_url": "https://github.com/deepseek-ai/DeepSeek-Coder.git",
     "manifests": [
       "requirements.txt"

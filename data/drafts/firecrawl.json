@@ -3,7 +3,6 @@
   "profile": {
     "id": "firecrawl",
     "name": "firecrawl",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\firecrawl",
     "repo_url": "https://github.com/firecrawl/firecrawl.git",
     "manifests": [
       "docker-compose.yaml"

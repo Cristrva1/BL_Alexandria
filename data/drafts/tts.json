@@ -3,7 +3,6 @@
   "profile": {
     "id": "tts",
     "name": "TTS",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\TTS",
     "repo_url": "https://github.com/coqui-ai/TTS.git",
     "manifests": [
       "pyproject.toml",

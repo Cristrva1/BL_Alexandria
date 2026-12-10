@@ -3,7 +3,6 @@
   "profile": {
     "id": "repomix",
     "name": "repomix",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\repomix",
     "repo_url": "https://github.com/yamadashy/repomix.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "hermes-agent",
     "name": "hermes-agent",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\hermes-agent",
     "repo_url": "https://github.com/NousResearch/hermes-agent.git",
     "manifests": [
       "package.json",

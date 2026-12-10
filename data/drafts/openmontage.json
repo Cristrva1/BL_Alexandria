@@ -3,7 +3,6 @@
   "profile": {
     "id": "openmontage",
     "name": "OpenMontage",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\OpenMontage",
     "repo_url": "https://github.com/calesthio/OpenMontage.git",
     "manifests": [
       "requirements.txt",

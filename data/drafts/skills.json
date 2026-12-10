@@ -3,7 +3,6 @@
   "profile": {
     "id": "skills",
     "name": "skills",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\skills",
     "repo_url": "https://github.com/mattpocock/skills.git",
     "manifests": [
       "package.json",

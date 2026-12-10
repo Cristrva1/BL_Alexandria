@@ -3,7 +3,6 @@
   "profile": {
     "id": "crewai",
     "name": "crewAI",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\crewAI",
     "repo_url": "https://github.com/crewAIInc/crewAI.git",
     "manifests": [
       "pyproject.toml",

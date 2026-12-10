@@ -3,7 +3,6 @@
   "profile": {
     "id": "timesfm",
     "name": "timesfm",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\timesfm",
     "repo_url": "https://github.com/google-research/timesfm.git",
     "manifests": [
       "pyproject.toml",

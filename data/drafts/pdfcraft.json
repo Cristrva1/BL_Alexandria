@@ -3,7 +3,6 @@
   "profile": {
     "id": "pdfcraft",
     "name": "pdfcraft",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\pdfcraft",
     "repo_url": "https://github.com/PDFCraftTool/pdfcraft.git",
     "manifests": [
       "package.json",

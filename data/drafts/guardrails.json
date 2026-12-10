@@ -3,7 +3,6 @@
   "profile": {
     "id": "guardrails",
     "name": "Guardrails",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Guardrails",
     "repo_url": "https://github.com/NVIDIA-NeMo/Guardrails.git",
     "manifests": [
       "package.json",

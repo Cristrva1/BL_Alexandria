@@ -19,6 +19,10 @@ from typing import Any
 
 import yaml
 
+from repo_intelligence.core.io import catalog_update, read_json, write_catalog_batch
+
+SCORES_FILE = Path("data") / "metricas" / "puntuaciones.json"
+
 PERMISSIVE = {"MIT", "APACHE-2.0", "BSD-2-CLAUSE", "BSD-3-CLAUSE", "ISC", "UNLICENSE", "0BSD", "ZLIB", "CC0-1.0", "CC-BY-4.0",
               "BSL-1.0", "PSF-2.0", "PYTHON-2.0", "MIT-0", "WTFPL", "ARTISTIC-2.0", "UPL-1.0", "NCSA", "POSTGRESQL", "X11"}
 COPYLEFT = {"GPL-2.0", "GPL-3.0", "AGPL-3.0", "LGPL-2.1", "LGPL-3.0", "MPL-2.0", "EPL-1.0", "EPL-2.0", "GPL-2.0-ONLY",
@@ -242,32 +246,56 @@ def load_groups(root: Path) -> dict[str, str]:
     return {rid: g["id"] for g in data.get("grupos", []) for rid in g.get("miembros", [])}
 
 
-def write_scores(root: Path, scores: dict[str, dict], config: dict, today: str) -> Path:
-    out = root / "data" / "metricas" / "puntuaciones.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    payload = {"fecha": today, "rubrica": {"pesos": config["pesos"], "subpesos": config["subpesos"],
-                                          "normalizacion": config.get("normalizacion")},
-               "repos": dict(sorted(scores.items()))}
-    out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    return out
+def _scores_document(scores: dict[str, dict], config: dict, today: str) -> dict:
+    return {"fecha": today, "rubrica": {"pesos": config["pesos"], "subpesos": config["subpesos"],
+                                       "normalizacion": config.get("normalizacion")},
+            "repos": dict(sorted(scores.items()))}
 
 
-def sync_indices(root: Path, scores: dict[str, dict]) -> int:
-    """Escribe ``puntuacion`` en INDICE_IA.json y ``calidad`` en INDICE_IA.detalle.json."""
+def _index_documents(root: Path, scores: dict[str, dict], *, reconcile_all: bool = False) -> tuple[dict[Path, dict], int]:
     cpath, dpath = root / "INDICE_IA.json", root / "INDICE_IA.detalle.json"
     compact = json.loads(cpath.read_text(encoding="utf-8"))
     detail = json.loads(dpath.read_text(encoding="utf-8"))
     n = 0
     for r in compact["repos"]:
-        s = scores.get(r["id"])
-        if s is None or r.get("alias_of"):
+        s = None if r.get("alias_of") else scores.get(r["id"])
+        d = detail["repos"].get(r["id"])
+        if s is None:
+            if reconcile_all:
+                r.pop("puntuacion", None)
+                if d is not None:
+                    d.pop("calidad", None)
             continue
         r["puntuacion"] = round(s["puntuacion"])
-        d = detail["repos"].get(r["id"])
         if d is not None:
             d["calidad"] = {"puntuacion": s["puntuacion"], "ejes": s["ejes"], "licencia": s["licencia"]["clase"],
                             "notas": s["notas"], "fecha": s["fecha_metricas"]}
         n += 1
-    cpath.write_text(json.dumps(compact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    dpath.write_text(json.dumps(detail, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return {cpath: compact, dpath: detail}, n
+
+
+def write_scores(root: Path, scores: dict[str, dict], config: dict, today: str) -> Path:
+    out = root / SCORES_FILE
+    with catalog_update(root):
+        write_catalog_batch(root, {out: _scores_document(scores, config, today)})
+    return out
+
+
+def sync_indices(root: Path, scores: dict[str, dict]) -> int:
+    """Actualiza en ambos índices las fichas incluidas en ``scores``."""
+    with catalog_update(root):
+        documents, n = _index_documents(root, scores)
+        write_catalog_batch(root, documents)
     return n
+
+
+def publish_scores(root: Path, scores: dict[str, dict], config: dict, today: str, *,
+                   reconcile_all: bool = False) -> tuple[Path, int]:
+    """Persiste puntuaciones y proyecciones juntas. La conciliación completa requiere calcular bajo el bloqueo."""
+    out = root / SCORES_FILE
+    with catalog_update(root):
+        documents, n = _index_documents(root, scores, reconcile_all=reconcile_all)
+        published = scores if reconcile_all else {**read_json(out, {}).get("repos", {}), **scores}
+        documents[out] = _scores_document(published, config, today)
+        write_catalog_batch(root, documents)
+    return out, n

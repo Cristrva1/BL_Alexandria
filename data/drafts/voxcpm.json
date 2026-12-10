@@ -3,7 +3,6 @@
   "profile": {
     "id": "voxcpm",
     "name": "VoxCPM",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\VoxCPM",
     "repo_url": "https://github.com/OpenBMB/VoxCPM.git",
     "manifests": [
       "pyproject.toml",

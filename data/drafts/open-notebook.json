@@ -3,7 +3,6 @@
   "profile": {
     "id": "open-notebook",
     "name": "open-notebook",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\open-notebook",
     "repo_url": "https://github.com/lfnovo/open-notebook.git",
     "manifests": [
       "pyproject.toml",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "luxtts",
     "name": "LuxTTS",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\LuxTTS",
     "repo_url": "https://github.com/ysharma3501/LuxTTS.git",
     "manifests": [
       "pyproject.toml",

@@ -12,7 +12,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-from .metrics import RECENT_ISSUES, UA, response_stats, semver_major
+from .metrics import MetricsError, RECENT_ISSUES, UA, response_stats, semver_major
 
 
 def pages(session, url):
@@ -172,11 +172,17 @@ def huggingface(session, target, now):
 
 
 def collect_native(target, now):
+    provider = target["provider"]
+    fetch = {"codeberg": codeberg, "huggingface": huggingface}[provider]
     with requests.Session() as session:
         session.headers.update(UA)
         retries = Retry(total=2, backoff_factor=0.5, status_forcelist=(429, 500, 502, 503, 504))
         session.mount("https://", HTTPAdapter(max_retries=retries))
-        provider = target["provider"]
-        result = {"codeberg": codeberg, "huggingface": huggingface}[provider](session, target, now)
+        try:
+            result = fetch(session, target, now)
+        except requests.RequestException as error:
+            raise MetricsError(f"{provider}: no se pudo consultar la fuente canónica") from error
+        except (AttributeError, KeyError, TypeError, ValueError) as error:
+            raise MetricsError(f"{provider}: respuesta de métricas inválida") from error
     return {**result, "id": target["id"], "proveedor_metricas": provider, "fecha": now.date().isoformat(),
             "observado_en": now.isoformat(timespec="seconds")}

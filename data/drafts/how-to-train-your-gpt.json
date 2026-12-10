@@ -3,7 +3,6 @@
   "profile": {
     "id": "how-to-train-your-gpt",
     "name": "how-to-train-your-gpt",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\how-to-train-your-gpt",
     "repo_url": "https://github.com/raiyanyahya/how-to-train-your-gpt.git",
     "manifests": [
       "requirements.txt"

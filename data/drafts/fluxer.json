@@ -3,7 +3,6 @@
   "profile": {
     "id": "fluxer",
     "name": "fluxer",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\fluxer",
     "repo_url": "https://github.com/fluxerapp/fluxer.git",
     "manifests": [
       "package.json",

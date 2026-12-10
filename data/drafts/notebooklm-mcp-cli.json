@@ -3,7 +3,6 @@
   "profile": {
     "id": "notebooklm-mcp-cli",
     "name": "notebooklm-mcp-cli",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\notebooklm-mcp-cli",
     "repo_url": "https://github.com/jacob-bd/notebooklm-mcp-cli.git",
     "manifests": [
       "pyproject.toml",

@@ -170,16 +170,13 @@ def score_command(
     compact = _json.loads((root / "INDICE_IA.json").read_text(encoding="utf8"))
     detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
     targets = metrics_mod.catalog_targets(compact, detail)
-    if sin_red:
-        metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_cache(root, t["id"]))}
-    else:
+    metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_target_cache(root, t))}
+    if not sin_red:
         chosen = [t for t in targets if not ids or t["id"] in ids]
-        metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_cache(root, t["id"]))}
         metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(ids), log=console.print))
     today = _now()[:10]
     scores = score_mod.score_all(metrics, compact, detail, config, score_mod.load_groups(root), today=today)
-    out = score_mod.write_scores(root, scores, config, today)
-    n = score_mod.sync_indices(root, scores)
+    out, n = score_mod.publish_scores(root, scores, config, today, reconcile_all=True)
     errors = sorted(i for i, m in metrics.items() if m.get("error"))
     console.print(f"Puntuados {n} repos. Escrito {out}")
     if (root / "curation" / "grupos.yaml").exists():
@@ -303,6 +300,8 @@ def recommend_project(
         console.print(f'[bold]{web_project["title"]}[/bold]')
         console.print(f'Empieza con {web_project["stack"]}. {web_project["when"]}')
         console.print(f'Primera prueba. {web_project["trial"]}')
+    elif result["abstained"]:
+        console.print("Sin recomendaciones para este proyecto con los criterios elegidos.")
     else:
         table = Table(title="Recommended Repositories")
         table.add_column("Repo")
@@ -586,20 +585,26 @@ def add_command(
             console.print(add_mod.apply_suggested(root, target, picks))
         return
 
+    fetched_cache = None
     if desde is not None:
         batch = add_mod.load_batch(desde)
     elif repo:
         if categoria is None or not sub:
             raise typer.BadParameter("Indica --categoria y --sub (o usa --desde lote.json).")
-        meta = add_mod.gh_api(f"repos/{repo}")
-        spec = add_mod.default_spec(repo, meta, cat=categoria, sub=sub, kind=tipo, rid=rid, name=nombre, one=una)
+        try:
+            fetched = add_mod.fetch_identity(repo, add_mod.gh_api)
+        except add_mod.VisibilityError as error:
+            console.print(f"[yellow]Omitido[/yellow] {error}")
+            raise typer.Exit(1) from None
+        spec = add_mod.default_spec(repo, fetched["metadata"], cat=categoria, sub=sub, kind=tipo, rid=rid, name=nombre, one=una)
         spec["ligero"] = True if spec.get("borrador") else ligero
         batch = {"lote": f"manual-{add_mod.today()}-{spec['id']}", "repos": [spec]}
+        fetched_cache = {spec["gh"].lower(): fetched}
     else:
         raise typer.BadParameter("Indica owner/repo o --desde lote.json.")
 
     try:
-        result = add_mod.run_add(root, batch, force=force, ligero=ligero, simulate=simular)
+        result = add_mod.run_add(root, batch, force=force, ligero=ligero, simulate=simular, fetched_cache=fetched_cache)
     except add_mod.AddError as error:
         console.print(f"[red]{error}[/red]")
         raise typer.Exit(1)
@@ -611,7 +616,8 @@ def add_command(
                       a["nivel"] + (" · BORRADOR" if a["borrador"] else ""))
     console.print(table)
     for s in result.skipped:
-        console.print(f"[yellow]Omitido[/yellow] {s['gh']}: {s['motivo']}")
+        label = f"{s['gh']}: " if s.get("gh") else ""
+        console.print(f"[yellow]Omitido[/yellow] {label}{s['motivo']}")
     for w in result.warnings:
         console.print(f"[yellow]Aviso[/yellow] {w}")
     if result.new_subs:

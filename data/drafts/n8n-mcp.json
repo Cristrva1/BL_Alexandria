@@ -3,7 +3,6 @@
   "profile": {
     "id": "n8n-mcp",
     "name": "n8n-mcp",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\n8n-mcp",
     "repo_url": "https://github.com/czlonkowski/n8n-mcp.git",
     "manifests": [
       "package.json",

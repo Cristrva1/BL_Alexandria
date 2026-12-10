@@ -3,7 +3,6 @@
   "profile": {
     "id": "llm-scraper",
     "name": "llm-scraper",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\llm-scraper",
     "repo_url": "https://github.com/mishushakov/llm-scraper.git",
     "manifests": [
       "package.json",

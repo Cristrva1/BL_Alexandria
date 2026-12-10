@@ -3,7 +3,6 @@
   "profile": {
     "id": "echarts",
     "name": "echarts",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\echarts",
     "repo_url": "https://github.com/apache/echarts.git",
     "manifests": [
       "package.json",

@@ -3,7 +3,6 @@
   "profile": {
     "id": "langchain-mcp-adapters",
     "name": "langchain-mcp-adapters",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langchain-mcp-adapters",
     "repo_url": "https://github.com/langchain-ai/langchain-mcp-adapters.git",
     "manifests": [
       "pyproject.toml",

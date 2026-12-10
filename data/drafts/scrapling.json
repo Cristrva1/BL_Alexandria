@@ -3,7 +3,6 @@
   "profile": {
     "id": "scrapling",
     "name": "Scrapling",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\Scrapling",
     "repo_url": "https://github.com/D4Vinci/Scrapling.git",
     "manifests": [
       "pyproject.toml",

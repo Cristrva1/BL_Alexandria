@@ -3,7 +3,6 @@
   "profile": {
     "id": "context7",
     "name": "context7",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\context7",
     "repo_url": "https://github.com/upstash/context7.git",
     "manifests": [
       "package.json",

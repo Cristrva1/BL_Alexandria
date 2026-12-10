@@ -22,6 +22,16 @@ def goal_memberships(compact: dict) -> dict[str, list[str]]:
     return memberships
 
 
+def topic_repo_ids(topic: dict, repos: dict[str, dict]) -> set[str]:
+    """Resolve a practical topic against the supplied public repositories."""
+    selected = (set(topic.get("repos", [])) | set(topic.get("reference_repos", []))) & repos.keys()
+    for selector in topic.get("selectors", []):
+        subs = set(selector.get("subs", []))
+        selected.update(rid for rid, repo in repos.items()
+                        if repo["cat"] == selector["cat"] and (not subs or repo.get("sub") in subs))
+    return selected.difference(topic.get("exclude", []))
+
+
 def build_areas(compact: dict, repos: list[dict]) -> list[dict]:
     sources = compact.get("discovery", {}).get("areas", [])
     if not sources:
@@ -41,8 +51,8 @@ def build_areas(compact: dict, repos: list[dict]) -> list[dict]:
             if tid in topic_ids:
                 raise ValueError(f"Duplicate topic: {tid}")
             topic_ids.add(tid)
-            selected = set(topic.get("repos", [])) | set(topic.get("reference_repos", []))
-            unknown = selected - by_id.keys()
+            explicit = set(topic.get("repos", [])) | set(topic.get("reference_repos", []))
+            unknown = explicit - by_id.keys()
             if unknown:
                 raise ValueError(f"{tid}: unknown repositories {sorted(unknown)}")
             for selector in topic.get("selectors", []):
@@ -52,8 +62,7 @@ def build_areas(compact: dict, repos: list[dict]) -> list[dict]:
                 subs = selector.get("subs", [])
                 if set(subs) - {s["key"] for s in category.get("subs", [])}:
                     raise ValueError(f"{tid}: unknown sections {subs}")
-                selected.update(r["id"] for r in repos if r["cat"] == selector["cat"] and (not subs or r.get("sub") in subs))
-            selected.difference_update(topic.get("exclude", []))
+            selected = topic_repo_ids(topic, by_id)
             if not selected:
                 raise ValueError(f"Empty practical topic: {tid}")
             starters = topic.get("guided_starters", [])

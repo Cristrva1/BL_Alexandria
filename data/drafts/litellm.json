@@ -3,7 +3,6 @@
   "profile": {
     "id": "litellm",
     "name": "litellm",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\litellm",
     "repo_url": "https://github.com/BerriAI/litellm.git",
     "manifests": [
       "package.json",

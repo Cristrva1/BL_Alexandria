@@ -3,7 +3,6 @@
   "profile": {
     "id": "langchain",
     "name": "langchain",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\langchain",
     "repo_url": "https://github.com/langchain-ai/langchain.git",
     "manifests": [],
     "intro": {

@@ -3,7 +3,6 @@
   "profile": {
     "id": "multica",
     "name": "multica",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\multica",
     "repo_url": "https://github.com/multica-ai/multica.git",
     "manifests": [
       "package.json",

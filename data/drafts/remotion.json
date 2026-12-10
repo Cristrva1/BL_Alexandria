@@ -3,7 +3,6 @@
   "profile": {
     "id": "remotion",
     "name": "remotion",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\remotion",
     "repo_url": "https://github.com/remotion-dev/remotion.git",
     "manifests": [
       "package.json"

@@ -3,7 +3,6 @@
   "profile": {
     "id": "vllm",
     "name": "vllm",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\vllm",
     "repo_url": "https://github.com/vllm-project/vllm.git",
     "manifests": [
       "pyproject.toml",

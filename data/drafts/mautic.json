@@ -3,7 +3,6 @@
   "profile": {
     "id": "mautic",
     "name": "mautic",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\mautic",
     "repo_url": "https://github.com/mautic/mautic.git",
     "manifests": [
       "package.json",

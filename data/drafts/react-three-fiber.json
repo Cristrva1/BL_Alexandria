@@ -3,7 +3,6 @@
   "profile": {
     "id": "react-three-fiber",
     "name": "react-three-fiber",
-    "path": "C:\\Users\\criss\\Desktop\\Claude\\Repositorios_Prueba\\react-three-fiber",
     "repo_url": "https://github.com/pmndrs/react-three-fiber.git",
     "manifests": [
       "package.json"
