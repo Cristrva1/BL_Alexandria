@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09",
-  "title": "Índice IA — 981 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-10",
+  "title": "Índice IA — 984 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 981,
+    "repos": 984,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -4860,7 +4860,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-10",
     "groups": [
       {
         "id": "agentes",
@@ -8701,6 +8701,105 @@
           "audio a texto"
         ],
         "commands": []
+      },
+      {
+        "id": "aws-amplify-basic",
+        "name": "AWS Amplify Basic",
+        "group": "publicar",
+        "kind": "Alojamiento de aplicaciones web",
+        "summary": "Publica una app web de prueba y consulta en el mismo panel sus cuotas de compilación, entrega y backend.",
+        "prepare": [
+          "Un proyecto web de ejemplo sin datos privados",
+          "Una cuenta admitida y acceso a plan Basic en una región disponible"
+        ],
+        "steps": [
+          "Abre la guía de alta de AWS Amplify y verifica si te ofrece el plan Basic. AWS documenta el registro en regiones admitidas con cuenta social y sin tarjeta.",
+          "En Amplify, confirma Basic y elige una página de prueba desde un repositorio de ejemplo que puedas publicar.",
+          "Despliega la página, abre la URL en otra pestaña y revisa en el panel cuánto consumió la primera compilación.",
+          "Si añades PostgreSQL o autenticación, confirma que pertenecen al backend de Amplify y revisa sus cuotas antes de activar otros servicios."
+        ],
+        "verify": "La URL pública muestra el texto de tu página de ejemplo y el panel conserva Basic e identifica el consumo de la construcción.",
+        "access": "La consola y el plan se administran con una cuenta de AWS. Claude Code, Codex o Antigravity pueden ayudarte a preparar el proyecto.",
+        "cost": "AWS publica Basic a USD 0 al mes, hasta 25 aplicaciones y 2 backends. El recurso se pausa cuando agota su cuota mensual. Otros servicios de AWS que conectes pueden tener su propia factura.",
+        "improve": [
+          "Prueba un cambio en una vista previa y consulta la cuota disponible antes de usar un entorno público."
+        ],
+        "limits": [
+          "Comprueba regiones, cuotas y cuenta al leer la guía. El primer uso propuesto es una página ficticia sin servicios externos."
+        ],
+        "sources": [
+          {
+            "title": "AWS: planes y cuotas",
+            "url": "https://aws.amazon.com/amplify/pricing/",
+            "checked_at": "2026-12-10"
+          },
+          {
+            "title": "AWS: inicio y registro",
+            "url": "https://docs.aws.amazon.com/amplify/latest/userguide/getting-started.html",
+            "checked_at": "2026-12-10"
+          },
+          {
+            "title": "AWS: disponibilidad y alta del plan Basic",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+            "checked_at": "2026-12-10"
+          }
+        ],
+        "repo_ids": [],
+        "aliases": [
+          "aws",
+          "amplify",
+          "basic",
+          "hosting",
+          "postgresql"
+        ],
+        "commands": []
+      },
+      {
+        "id": "huggingface-llm-course",
+        "name": "Curso de LLM de Hugging Face",
+        "group": "aprendizaje",
+        "kind": "Curso público",
+        "summary": "Aprende qué pasa entre una frase de entrada y el resultado de un modelo con las guías y ejemplos de Hugging Face.",
+        "prepare": [
+          "Navegador para leer los capítulos públicos",
+          "Python básico para ejecutar los ejercicios opcionales"
+        ],
+        "steps": [
+          "Abre la introducción y el apartado Behind the pipeline. Lee cómo se prepara la entrada, cómo interviene el modelo y cómo se presenta la salida.",
+          "Con el ejemplo público, dibuja tres cajas y anota qué entra y qué sale de cada una.",
+          "Cuando ejecutes el ejemplo, compara dos frases cortas inventadas y verifica cuáles son los tokens y cuál es la predicción en cada caso."
+        ],
+        "verify": "Puedes distinguir el trabajo del tokenizador, el del modelo y el formato del resultado usando una frase de ejemplo.",
+        "access": "La lectura de capítulos es pública. Seguir el código requiere un entorno Python compatible y acceso a los pesos que el ejemplo descarga.",
+        "cost": "Hugging Face ofrece el curso gratuitamente. Una ejecución en un servicio de cómputo externo depende de ese servicio.",
+        "improve": [
+          "Anota el nombre del modelo y del tokenizador cuando cambies de ejemplo para que se pueda repetir."
+        ],
+        "limits": [
+          "Empieza por la lectura si todavía no manejas Python. Comprueba recursos y licencias antes de ejecutar un ejemplo."
+        ],
+        "sources": [
+          {
+            "title": "Hugging Face: acceso y estructura del curso",
+            "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+            "checked_at": "2026-12-10"
+          },
+          {
+            "title": "Hugging Face: las etapas del pipeline",
+            "url": "https://huggingface.co/learn/llm-course/chapter2/2",
+            "checked_at": "2026-12-10"
+          }
+        ],
+        "repo_ids": [
+          "transformers"
+        ],
+        "aliases": [
+          "hugging face",
+          "llm course",
+          "tokenizador",
+          "transformers"
+        ],
+        "commands": []
       }
     ],
     "prompts": [
@@ -9043,7 +9142,7 @@
           "Servicios externos que usa",
           "Comando de pruebas"
         ],
-        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nSi el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.",
+        "body": "Haz un inventario de todas las llamadas que [proyecto] hace hacia fuera: HTTP, base de datos, colas y proveedores de IA, con archivo y línea.\nMarca las que no tienen tiempo límite y propón uno razonable, explicando qué valor supones y por qué.\nDonde ya haya reintentos, cámbialos a espera exponencial con tope y una variación aleatoria. No añadas reintentos nuevos.\nRevisa cada escritura que pueda repetirse: si se ejecuta dos veces, ¿duplica registros o cobra de nuevo? Haz una lista aparte con esos riesgos y cómo volverlas idempotentes.\nSi encuentras Stripe, diseña una comprobación en un sandbox con una operación ficticia. Repite la misma petición con los mismos datos y la misma Idempotency-Key. Comprueba que devuelve el mismo identificador y que el panel solo muestra un objeto. Si el resultado original es incierto y la clave puede haber caducado, verifica primero el estado en Stripe. Trabaja con la documentación de https://docs.stripe.com/api/idempotent_requests y las claves de prueba.\nSi el proceso maneja lotes, prueba con diez documentos ficticios en un entorno local. Fuerza que falle uno después de guardar varios resultados y vuelve a ejecutar el lote. Comprueba que los documentos ya terminados se omiten, que el documento fallido se resuelve y que cada identificador tiene una sola salida. Fundamenta la reanudación en https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/.\nComprueba si los grupos de conexiones aguantan [usuarios simultáneos] en el pico; solo informa, no los cambies.\nEnséñame el plan antes de editar y no toques nada relacionado con pagos sin mi aprobación. Termina cuando [comando de pruebas] pase y me des la lista de cambios por archivo.\nSi una llamada que ya tiene reintentos recibe HTTP 429, comprueba en una prueba local si el programa respeta Retry-After cuando el servidor lo envía. Simula una espera mayor al tiempo disponible y verifica que el programa se detenga o reprograme la tarea sin seguir enviando peticiones. Usa la definición de HTTP 429 de https://www.rfc-editor.org/rfc/rfc6585.html#section-4.",
         "expect": "Llamadas con tiempos límite y reintentos seguros, una lista de escrituras con riesgo de duplicarse y pruebas en verde.",
         "works_with": [
           "Claude Code",
@@ -9054,7 +9153,7 @@
           "url": "https://x.com/Voxyz_ai/status/2118720058872701273"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-12-07"
+        "checked_at": "2026-12-10"
       },
       {
         "id": "reglas-de-gusto",
@@ -10302,7 +10401,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-10",
     "areas": [
       {
         "id": "agentes",
@@ -12920,7 +13019,8 @@
           "Instala un paquete de skills de redes y prueba primero la auditoría de perfil y el plan semanal.",
           "Pasa cada borrador por una revisión que quite las muletillas típicas de la IA.",
           "Publica tú o programa con una herramienta como Postiz conectada por los canales oficiales.",
-          "Evita automatizar comentarios en cuentas ajenas o respuestas sin revisión."
+          "Evita automatizar comentarios en cuentas ajenas o respuestas sin revisión.",
+          "Escribe primero un borrador corto. Abre otra sesión y pídele que lo lea como una persona que llega sin contexto. Pide que explique cuál entiende que es tu tesis y señale el primer punto confuso. Revisa el borrador por tu cuenta a partir de esas observaciones."
         ],
         "why": "Ahorra tiempo de redacción sin arriesgar la cuenta por actividad automatizada.",
         "caution": "LinkedIn prohíbe los bots y otras redes limitan la automatización; las funciones que comentan o responden solas pueden provocar bloqueos.",
@@ -12947,6 +13047,10 @@
           {
             "title": "Repositorio de Postiz",
             "url": "https://github.com/gitroomhq/postiz-app"
+          },
+          {
+            "title": "Felix Rieseberg: usar una sesión separada como primera lectora",
+            "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
           }
         ],
         "commands": [],
@@ -15171,6 +15275,7 @@
           3,
           7,
           9,
+          10,
           18,
           26,
           27,
@@ -20251,12 +20356,14 @@
               "cli",
               "codebase-memory-mcp",
               "codegraph",
+              "dependency-cruiser",
               "floorplan",
               "fzf",
               "gitleaks",
               "gitnexus",
               "graphify",
               "hishel",
+              "knip",
               "lazygit",
               "lighthouse",
               "npkill",
@@ -20275,7 +20382,7 @@
               "trufflehog",
               "vitest"
             ],
-            "count": 29
+            "count": 31
           },
           {
             "id": "dev-infra",
@@ -20479,6 +20586,7 @@
           "dagger",
           "deepeval",
           "deepseek-harness",
+          "dependency-cruiser",
           "dokploy",
           "e2b",
           "floorplan",
@@ -20501,6 +20609,7 @@
           "hishel",
           "kilocode",
           "kiri",
+          "knip",
           "langfuse",
           "lazygit",
           "libretranslate",
@@ -20566,7 +20675,7 @@
           "xinference",
           "zed"
         ],
-        "count": 114
+        "count": 116
       },
       {
         "id": "vision",
@@ -20684,6 +20793,7 @@
               "leaflet",
               "maigret",
               "maplibre",
+              "natural-earth-vector",
               "odm",
               "osiris",
               "pythia",
@@ -20693,7 +20803,7 @@
               "theharvester",
               "webodm"
             ],
-            "count": 15
+            "count": 16
           }
         ],
         "repo_ids": [
@@ -20718,6 +20828,7 @@
           "maplibre",
           "mediapipe",
           "mmpose",
+          "natural-earth-vector",
           "odm",
           "opencv",
           "openpose",
@@ -20734,7 +20845,7 @@
           "webodm",
           "wham"
         ],
-        "count": 36
+        "count": 37
       },
       {
         "id": "aprender",
@@ -28378,7 +28489,7 @@
           "title": "CLIs y SDKs de desarrollo"
         }
       ],
-      "count": 29,
+      "count": 31,
       "starters": [
         "codebase-memory-mcp",
         "codegraph",
@@ -28479,7 +28590,7 @@
           "title": "Datos geoespaciales, fotogrametría y mapas"
         }
       ],
-      "count": 34,
+      "count": 35,
       "starters": [
         "grafana",
         "umami",
@@ -76704,7 +76815,7 @@
       "homepage": "https://apscheduler.readthedocs.io/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 57.0,
+        "puntuacion": 56.8,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -76908,7 +77019,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.6,
+        "puntuacion": 61.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -76999,7 +77110,8 @@
       "combines_with": [
         "pre-commit",
         "tailwindcss",
-        "claude-code"
+        "claude-code",
+        "knip"
       ],
       "alt": [],
       "stack": "Rust, Cargo.toml, package.json",
@@ -77121,10 +77233,16 @@
           "id": "claude-code",
           "motivo": "Un agente de código puede ejecutar `biome check --write` tras cada cambio para dejar el código formateado y sin avisos (combinación por arquitectura).",
           "orden_instalacion": "Añade Biome al proyecto; después indícale al agente que lo ejecute antes de terminar."
+        },
+        {
+          "id": "knip",
+          "motivo": "Combinación recíproca: Knip lo enlaza como «Aplica reglas de calidad y formato al código que conserves».",
+          "orden_instalacion": "Orden indicado desde Knip: Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño.",
+          "reciproca_de": "knip"
         }
       ],
       "calidad": {
-        "puntuacion": 72.3,
+        "puntuacion": 73.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -77180,6 +77298,10 @@
         {
           "id": "claude-code",
           "label": "claude-code"
+        },
+        {
+          "id": "knip",
+          "label": "knip"
         }
       ],
       "areas": [
@@ -77353,7 +77475,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.2,
+        "puntuacion": 58.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -77375,21 +77497,21 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 74.7,
+            "puntuacion": 74.5,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 66.0,
+            "puntuacion": 65.8,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 58.2,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -77645,7 +77767,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.0,
+        "puntuacion": 65.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -77667,21 +77789,21 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 74.7,
+            "puntuacion": 74.5,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 66.0,
+            "puntuacion": 65.8,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 58.2,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -77776,6 +77898,227 @@
         "antigravity-integraciones"
       ],
       "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Comprender y revisar código Configuración de Claude Code configurar claude code configuracion claude code setup claude code Memoria y uso del contexto Integraciones,proveedores y paneles Configuración de Codex configurar codex configuracion codex setup codex optimizar codex Memoria, contexto y sesiones Integraciones,proveedores y paneles Configuración de Antigravity configurar antigravity configuracion antigravity setup antigravity Integraciones,proveedores y paneles"
+    },
+    {
+      "id": "dependency-cruiser",
+      "name": "dependency-cruiser",
+      "cat": 7,
+      "role": "app",
+      "exec": "local",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "javascript",
+        "typescript",
+        "arquitectura",
+        "dependencias"
+      ],
+      "one": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "desc": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño.",
+      "avoid_if": "Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.",
+      "combines_with": [
+        "graphify",
+        "vitest",
+        "pre-commit"
+      ],
+      "alt": [],
+      "stack": "JavaScript, Makefile, package.json",
+      "repo_url": "https://github.com/sverweij/dependency-cruiser",
+      "doc": "human/fichas/dependency-cruiser.md",
+      "agent_tools": [],
+      "sub": "calidad",
+      "how": "Lee las relaciones de importación, construye un grafo y aplica las reglas que declares para señalar dependencias problemáticas.",
+      "why": "Usos propuestos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño..",
+      "cases": [
+        "Detectar un ciclo sencillo en un módulo JavaScript de prueba.",
+        "Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño."
+      ],
+      "gh": "sverweij/dependency-cruiser",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El formato JSON se puede leer para contar infracciones. Si una automatización depende del código de salida, comprueba el formato concreto que configuras.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Node 22, Node 24 o desde Node 26 y un proyecto de prueba."
+        ],
+        "steps": [
+          "Abre una terminal en una carpeta ficticia que tenga package.json. La versión 18.9.1 funciona con las ramas de Node declaradas en su paquete.",
+          "Instala la dependencia de desarrollo siguiendo el comando oficial y consulta el ejemplo de reglas de la documentación.",
+          "Crea dos archivos pequeños que se importen mutuamente y aplica una regla contra ciclos. Identifica los dos archivos señalados en el informe.",
+          "Retira una importación del ejemplo y repite. En una comprobación de CI elige un formato de salida que devuelva código de error cuando detecte infracciones."
+        ],
+        "command": "npm install --save-dev dependency-cruiser",
+        "command_status": "documented",
+        "entry_url": "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+        "source": "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó 18.9.1 con un ciclo ficticio y se repitió tras corregir la importación."
+      },
+      "first_try": {
+        "action": "Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar.",
+        "success": "El primer informe señala un ciclo y el segundo se queda sin infracciones.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Detectar un ciclo sencillo en un módulo JavaScript de prueba.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+        "source_blob_sha": "387ba947926078ca723d1c2eabacb5303305349d",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Con 18.9.1 se detectó un ciclo ficticio. El formato de errores devolvió código 1 con el ciclo y 0 tras quitarlo. La auditoría de npm no devolvió avisos para el árbol instalado.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Licencia MIT. El análisis de archivos se realiza en tu equipo sin pago obligatorio.",
+        "hardware_note": "La versión 18.9.1 declara Node 22, Node 24 o desde Node 26. Primera prueba sin GPU.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+          "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+          "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/rules-reference.md",
+          "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+          "https://www.npmjs.com/package/dependency-cruiser/v/18.9.1",
+          "https://github.com/sverweij/dependency-cruiser/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "387ba947926078ca723d1c2eabacb5303305349d"
+      },
+      "routes": [
+        "no_api"
+      ],
+      "goals": [
+        "programar",
+        "web"
+      ],
+      "added_at": "2026-12-10",
+      "status": "",
+      "pick": false,
+      "stars": 7516,
+      "license": "MIT",
+      "homepage": "https://npmjs.com/dependency-cruiser",
+      "combina_con": [
+        {
+          "id": "graphify",
+          "motivo": "Consulta un mapa del proyecto antes de acordar qué dependencias se permiten.",
+          "orden_instalacion": "Prepara primero el mapa y después convierte una restricción acordada en regla comprobable."
+        },
+        {
+          "id": "vitest",
+          "motivo": "Verifica que quitar un ciclo no cambie el resultado que espera la aplicación.",
+          "orden_instalacion": "Ejecuta pruebas de comportamiento antes y después de corregir las importaciones."
+        },
+        {
+          "id": "pre-commit",
+          "motivo": "Ejecuta una regla que el equipo ya haya verificado en su flujo local de Git.",
+          "orden_instalacion": "Prueba el informe y el código de salida antes de convertirlo en una comprobación del repositorio."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 55.2,
+        "fecha": "2026-12-10"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Analizador de dependencias y reglas de arquitectura para módulos de JavaScript y TypeScript.",
+      "que_hace": "Muestra relaciones de importación, valida reglas e identifica ciclos y dependencias entre capas.",
+      "como_lo_hace": "Recorre los archivos y sus importaciones, forma un grafo y compara sus enlaces con una configuración de reglas.",
+      "descripcion_fuentes": [
+        "https://github.com/sverweij/dependency-cruiser/blob/main/README.md",
+        "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md",
+        "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/rules-reference.md",
+        "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+        "https://www.npmjs.com/package/dependency-cruiser/v/18.9.1",
+        "https://github.com/sverweij/dependency-cruiser/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-10",
+        "checked_at": "2026-12-10",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "sverweij/dependency-cruiser",
+        "archived": false,
+        "pushed_at": "2026-12-08",
+        "license": "MIT",
+        "primary_language": "JavaScript",
+        "checked_at": "2026-12-10",
+        "latest_release": "v18.9.1 (2026-12-08)"
+      },
+      "lead": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "body": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+      "install": {
+        "command": "npm install --save-dev dependency-cruiser",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "graphify",
+          "label": "graphify"
+        },
+        {
+          "id": "vitest",
+          "label": "vitest"
+        },
+        {
+          "id": "pre-commit",
+          "label": "pre-commit"
+        }
+      ],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-comprender"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Comprender y revisar código"
     },
     {
       "id": "floorplan",
@@ -78146,7 +78489,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.5,
+        "puntuacion": 67.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -78370,7 +78713,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.9,
+        "puntuacion": 74.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -78592,7 +78935,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.9,
+        "puntuacion": 63.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -78614,7 +78957,7 @@
           {
             "id": "gitleaks",
             "posicion": 1,
-            "puntuacion": 62.9,
+            "puntuacion": 63.3,
             "papel": "recomendado",
             "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI."
           },
@@ -78845,7 +79188,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.5,
+        "puntuacion": 55.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -78952,7 +79295,8 @@
         "claude-code",
         "tree-sitter",
         "ollama",
-        "graphrag"
+        "graphrag",
+        "dependency-cruiser"
       ],
       "alt": [
         "codegraph",
@@ -79093,10 +79437,16 @@
           "id": "graphrag",
           "motivo": "Llevar el análisis de grafos a corpus documentales grandes. (combinación por arquitectura)",
           "orden_instalacion": "Usa Graphify para el código y GraphRAG para la documentación."
+        },
+        {
+          "id": "dependency-cruiser",
+          "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten».",
+          "orden_instalacion": "Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable.",
+          "reciproca_de": "dependency-cruiser"
         }
       ],
       "calidad": {
-        "puntuacion": 74.7,
+        "puntuacion": 74.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -79118,21 +79468,21 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 74.7,
+            "puntuacion": 74.5,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 66.0,
+            "puntuacion": 65.8,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 58.2,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -79209,6 +79559,10 @@
         {
           "id": "graphrag",
           "label": "graphrag"
+        },
+        {
+          "id": "dependency-cruiser",
+          "label": "dependency-cruiser"
         }
       ],
       "areas": [
@@ -79349,7 +79703,7 @@
       "homepage": "https://hishel.com",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 52.5,
+        "puntuacion": 52.1,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -79393,6 +79747,225 @@
       },
       "alt_refs": [],
       "combine_refs": [],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-comprender"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Comprender y revisar código"
+    },
+    {
+      "id": "knip",
+      "name": "Knip",
+      "cat": 7,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "javascript",
+        "typescript",
+        "dependencias",
+        "código sin uso"
+      ],
+      "one": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "desc": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba.",
+      "avoid_if": "Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento.",
+      "combines_with": [
+        "biome",
+        "vitest",
+        "pre-commit"
+      ],
+      "alt": [],
+      "stack": "TypeScript, package.json",
+      "repo_url": "https://github.com/webpro-nl/knip",
+      "doc": "human/fichas/knip.md",
+      "agent_tools": [],
+      "sub": "calidad",
+      "how": "Parte de los archivos de entrada declarados, sigue sus importaciones y compara el resultado con los archivos y dependencias del proyecto.",
+      "why": "Usos propuestos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba..",
+      "cases": [
+        "Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.",
+        "Revisar una dependencia tras sustituir la función que la utilizaba."
+      ],
+      "gh": "webpro-nl/knip",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las entradas dinámicas que falten en la configuración pueden producir hallazgos engañosos. Revisa el uso y las pruebas antes de retirar nada.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Node 24 para repetir el ejercicio y package.json en la carpeta de prueba."
+        ],
+        "steps": [
+          "Prepara una carpeta de prueba con package.json y una versión compatible de Node. La prueba se hizo con Node 24 y Knip 6.55.0.",
+          "Instala Knip como dependencia de desarrollo siguiendo la guía oficial y añade el script que allí se muestra.",
+          "Configura un archivo de entrada y deja un segundo archivo sin importar. Ejecuta Knip y busca ese segundo archivo en el informe.",
+          "Importa y utiliza el segundo archivo desde la entrada. Repite la comprobación y revisa si ese hallazgo desaparece. Comprueba los puntos de entrada antes de retirar archivos de un proyecto real."
+        ],
+        "command": "npm run knip",
+        "command_status": "documented",
+        "entry_url": "https://knip.dev/overview/getting-started",
+        "source": "https://knip.dev/overview/getting-started",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó Knip 6.55.0 con un archivo auxiliar ficticio antes y después de importarlo."
+      },
+      "first_try": {
+        "action": "Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada.",
+        "success": "Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Revisar una dependencia tras sustituir la función que la utilizaba.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/webpro-nl/knip/blob/main/README.md",
+        "source_blob_sha": "f7669054845c5f6eae3be8c03be3590f5d57f68e",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Con 6.55.0 y Node 24, un archivo auxiliar apareció en el informe mientras estaba desconectado y desapareció al importarlo. La auditoría de npm para ese árbol informó cero avisos.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Licencia ISC. La revisión local funciona sin cuenta o servicio de pago.",
+        "hardware_note": "Knip 6.55.0 declara Node ^20.19.0 o >=22.12.0. La primera prueba usa archivos pequeños.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/webpro-nl/knip/blob/main/README.md",
+          "https://knip.dev/overview/getting-started",
+          "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+          "https://www.npmjs.com/package/knip/v/6.55.0",
+          "https://github.com/webpro-nl/knip/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "f7669054845c5f6eae3be8c03be3590f5d57f68e"
+      },
+      "routes": [
+        "no_api"
+      ],
+      "goals": [
+        "programar",
+        "web"
+      ],
+      "added_at": "2026-12-10",
+      "status": "",
+      "pick": false,
+      "stars": 12818,
+      "license": "ISC",
+      "homepage": "https://knip.dev",
+      "combina_con": [
+        {
+          "id": "biome",
+          "motivo": "Aplica reglas de calidad y formato al código que conserves.",
+          "orden_instalacion": "Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño."
+        },
+        {
+          "id": "vitest",
+          "motivo": "Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante.",
+          "orden_instalacion": "Ejecuta las pruebas antes y después de cada retiro."
+        },
+        {
+          "id": "pre-commit",
+          "motivo": "Ejecuta verificaciones acordadas en el repositorio una vez que el informe tenga pocos falsos positivos.",
+          "orden_instalacion": "Ajusta el análisis de Knip con datos de prueba antes de añadirlo al flujo de Git."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 71.4,
+        "fecha": "2026-12-10"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "preparación sencilla"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Herramienta de análisis de uso para código y dependencias de JavaScript y TypeScript.",
+      "que_hace": "Enumera archivos, exportaciones y paquetes que parecen quedar fuera del recorrido que analizó.",
+      "como_lo_hace": "Sigue puntos de entrada, importaciones y configuraciones de frameworks y reúne los hallazgos en un informe.",
+      "descripcion_fuentes": [
+        "https://github.com/webpro-nl/knip/blob/main/README.md",
+        "https://knip.dev/overview/getting-started",
+        "https://github.com/webpro-nl/knip/releases/tag/knip%406.55.0",
+        "https://www.npmjs.com/package/knip/v/6.55.0",
+        "https://github.com/webpro-nl/knip/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-10",
+        "checked_at": "2026-12-10",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "webpro-nl/knip",
+        "archived": false,
+        "pushed_at": "2026-12-10",
+        "license": "ISC",
+        "primary_language": "TypeScript",
+        "checked_at": "2026-12-10",
+        "latest_release": "knip@6.55.0 (2026-12-09)"
+      },
+      "lead": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "body": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+      "install": {
+        "command": "npm run knip",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "biome",
+          "label": "biome"
+        },
+        {
+          "id": "vitest",
+          "label": "vitest"
+        },
+        {
+          "id": "pre-commit",
+          "label": "pre-commit"
+        }
+      ],
       "areas": [
         "desarrollo"
       ],
@@ -79548,7 +80121,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.0,
+        "puntuacion": 71.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -79765,7 +80338,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.0,
+        "puntuacion": 64.5,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -79958,7 +80531,7 @@
       "homepage": "https://npkill.js.org",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 55.9,
+        "puntuacion": 56.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -80364,7 +80937,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.2,
+        "puntuacion": 75.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -80847,7 +81420,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.7,
+        "puntuacion": 62.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -80916,7 +81489,9 @@
         }
       ],
       "used_by": [
-        "bandit"
+        "bandit",
+        "dependency-cruiser",
+        "knip"
       ],
       "areas": [
         "desarrollo"
@@ -81049,7 +81624,7 @@
       "homepage": "",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 43.1,
+        "puntuacion": 42.8,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -81283,21 +81858,21 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 74.7,
+            "puntuacion": 74.5,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 66.0,
+            "puntuacion": 65.8,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 58.2,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -81502,7 +82077,7 @@
       "homepage": "https://requests-cache.readthedocs.io",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 58.4,
+        "puntuacion": 58.0,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -81913,7 +82488,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 74.6,
+        "puntuacion": 74.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -82135,7 +82710,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.2,
+        "puntuacion": 56.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -82362,7 +82937,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.6,
+        "puntuacion": 50.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -82579,7 +83154,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.4,
+        "puntuacion": 57.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -82820,7 +83395,7 @@
           {
             "id": "gitleaks",
             "posicion": 1,
-            "puntuacion": 62.9,
+            "puntuacion": 63.3,
             "papel": "recomendado",
             "cuando": "Si buscas esto: detector de secretos (contraseñas, claves de API, tokens) en repositorios git, archivos y stdin, usable como hook o acción de CI."
           },
@@ -82920,7 +83495,9 @@
       "combines_with": [
         "playwright",
         "semgrep",
-        "sonarqube"
+        "sonarqube",
+        "knip",
+        "dependency-cruiser"
       ],
       "alt": [],
       "stack": "TypeScript, package.json",
@@ -83048,10 +83625,22 @@
           "id": "sonarqube",
           "motivo": "Combina pruebas de comportamiento con un informe sobre calidad del código.",
           "orden_instalacion": "Comprueba Vitest en local antes de configurar un análisis de calidad en CI."
+        },
+        {
+          "id": "knip",
+          "motivo": "Combinación recíproca: Knip lo enlaza como «Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante».",
+          "orden_instalacion": "Orden indicado desde Knip: Ejecuta las pruebas antes y después de cada retiro.",
+          "reciproca_de": "knip"
+        },
+        {
+          "id": "dependency-cruiser",
+          "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación».",
+          "orden_instalacion": "Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones.",
+          "reciproca_de": "dependency-cruiser"
         }
       ],
       "calidad": {
-        "puntuacion": 68.8,
+        "puntuacion": 69.9,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -83109,6 +83698,14 @@
         {
           "id": "sonarqube",
           "label": "sonarqube"
+        },
+        {
+          "id": "knip",
+          "label": "knip"
+        },
+        {
+          "id": "dependency-cruiser",
+          "label": "dependency-cruiser"
         }
       ],
       "areas": [
@@ -100585,7 +101182,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 82.4,
+        "puntuacion": 82.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -100608,21 +101205,21 @@
           {
             "id": "superset",
             "posicion": 1,
-            "puntuacion": 82.4,
+            "puntuacion": 82.5,
             "papel": "recomendado",
             "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
           },
           {
             "id": "metabase",
             "posicion": 2,
-            "puntuacion": 67.0,
+            "puntuacion": 67.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL."
           },
           {
             "id": "redash",
             "posicion": 3,
-            "puntuacion": 57.9,
+            "puntuacion": 58.4,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
           }
@@ -100858,7 +101455,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.3,
+        "puntuacion": 55.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -101080,7 +101677,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.6,
+        "puntuacion": 57.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -101302,7 +101899,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.6,
+        "puntuacion": 64.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -101325,28 +101922,28 @@
           {
             "id": "echarts",
             "posicion": 1,
-            "puntuacion": 70.9,
+            "puntuacion": 71.1,
             "papel": "recomendado",
             "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas."
           },
           {
             "id": "d3",
             "posicion": 2,
-            "puntuacion": 70.0,
+            "puntuacion": 70.2,
             "papel": "alternativa",
             "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
           },
           {
             "id": "recharts",
             "posicion": 3,
-            "puntuacion": 69.4,
+            "puntuacion": 69.7,
             "papel": "alternativa",
             "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
           },
           {
             "id": "chart-js",
             "posicion": 4,
-            "puntuacion": 64.6,
+            "puntuacion": 64.9,
             "papel": "alternativa",
             "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
           }
@@ -101570,7 +102167,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.0,
+        "puntuacion": 70.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -101593,28 +102190,28 @@
           {
             "id": "echarts",
             "posicion": 1,
-            "puntuacion": 70.9,
+            "puntuacion": 71.1,
             "papel": "recomendado",
             "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas."
           },
           {
             "id": "d3",
             "posicion": 2,
-            "puntuacion": 70.0,
+            "puntuacion": 70.2,
             "papel": "alternativa",
             "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
           },
           {
             "id": "recharts",
             "posicion": 3,
-            "puntuacion": 69.4,
+            "puntuacion": 69.7,
             "papel": "alternativa",
             "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
           },
           {
             "id": "chart-js",
             "posicion": 4,
-            "puntuacion": 64.6,
+            "puntuacion": 64.9,
             "papel": "alternativa",
             "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
           }
@@ -101839,7 +102436,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 36.6,
+        "puntuacion": 36.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -102060,7 +102657,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.5,
+        "puntuacion": 70.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -102308,7 +102905,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.9,
+        "puntuacion": 71.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -102331,28 +102928,28 @@
           {
             "id": "echarts",
             "posicion": 1,
-            "puntuacion": 70.9,
+            "puntuacion": 71.1,
             "papel": "recomendado",
             "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas."
           },
           {
             "id": "d3",
             "posicion": 2,
-            "puntuacion": 70.0,
+            "puntuacion": 70.2,
             "papel": "alternativa",
             "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
           },
           {
             "id": "recharts",
             "posicion": 3,
-            "puntuacion": 69.4,
+            "puntuacion": 69.7,
             "papel": "alternativa",
             "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
           },
           {
             "id": "chart-js",
             "posicion": 4,
-            "puntuacion": 64.6,
+            "puntuacion": 64.9,
             "papel": "alternativa",
             "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
           }
@@ -102593,7 +103190,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.4,
+        "puntuacion": 57.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -102807,7 +103404,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 32.9,
+        "puntuacion": 35.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -103049,7 +103646,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.7,
+        "puntuacion": 68.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -103071,14 +103668,14 @@
           {
             "id": "gods-eye-view",
             "posicion": 1,
-            "puntuacion": 68.7,
+            "puntuacion": 68.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador."
           },
           {
             "id": "osiris",
             "posicion": 2,
-            "puntuacion": 52.9,
+            "puntuacion": 53.2,
             "papel": "alternativa",
             "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales."
           }
@@ -103311,7 +103908,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 80.1,
+        "puntuacion": 80.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -103552,7 +104149,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.7,
+        "puntuacion": 70.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -103643,7 +104240,8 @@
         "webodm",
         "qgis",
         "claude-code",
-        "nicegui"
+        "nicegui",
+        "natural-earth-vector"
       ],
       "alt": [
         "maplibre"
@@ -103774,10 +104372,16 @@
           "motivo": "Combinación recíproca: NiceGUI lo enlaza como «El elemento `ui.leaflet` de NiceGUI muestra mapas interactivos con Leaflet».",
           "orden_instalacion": "Orden indicado desde NiceGUI: Instala NiceGUI; después añade `ui.leaflet(center=...)` a la página.",
           "reciproca_de": "nicegui"
+        },
+        {
+          "id": "natural-earth-vector",
+          "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Dibuja la capa de países en una página de ejemplo con interacciones sencillas».",
+          "orden_instalacion": "Orden indicado desde Natural Earth Vector: Comprueba el GeoJSON y después añádelo a tu mapa Leaflet.",
+          "reciproca_de": "natural-earth-vector"
         }
       ],
       "calidad": {
-        "puntuacion": 70.6,
+        "puntuacion": 70.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -103800,14 +104404,14 @@
           {
             "id": "leaflet",
             "posicion": 1,
-            "puntuacion": 70.6,
+            "puntuacion": 70.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins."
           },
           {
             "id": "maplibre",
             "posicion": 2,
-            "puntuacion": 67.4,
+            "puntuacion": 67.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia."
           }
@@ -103870,6 +104474,10 @@
         {
           "id": "nicegui",
           "label": "nicegui"
+        },
+        {
+          "id": "natural-earth-vector",
+          "label": "natural-earth-vector"
         }
       ],
       "areas": [
@@ -104029,7 +104637,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.2,
+        "puntuacion": 63.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -104051,14 +104659,14 @@
           {
             "id": "sherlock",
             "posicion": 1,
-            "puntuacion": 66.9,
+            "puntuacion": 67.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas."
           },
           {
             "id": "maigret",
             "posicion": 2,
-            "puntuacion": 63.2,
+            "puntuacion": 63.4,
             "papel": "alternativa",
             "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles."
           }
@@ -104149,7 +104757,8 @@
       "combines_with": [
         "deck.gl",
         "kepler.gl",
-        "qgis"
+        "qgis",
+        "natural-earth-vector"
       ],
       "alt": [
         "leaflet"
@@ -104273,10 +104882,16 @@
           "id": "qgis",
           "motivo": "QGIS genera teselas vectoriales y datos que MapLibre publica en la web (combinación por arquitectura).",
           "orden_instalacion": "Prepara y exporta desde QGIS; después configura las fuentes en MapLibre."
+        },
+        {
+          "id": "natural-earth-vector",
+          "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Muestra la colección como fuente vectorial de un mapa web con sus propios estilos».",
+          "orden_instalacion": "Orden indicado desde Natural Earth Vector: Confirma el archivo y sus atributos antes de definir el estilo del mapa.",
+          "reciproca_de": "natural-earth-vector"
         }
       ],
       "calidad": {
-        "puntuacion": 67.4,
+        "puntuacion": 67.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -104299,14 +104914,14 @@
           {
             "id": "leaflet",
             "posicion": 1,
-            "puntuacion": 70.6,
+            "puntuacion": 70.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y un ecosistema enorme de plugins."
           },
           {
             "id": "maplibre",
             "posicion": 2,
-            "puntuacion": 67.4,
+            "puntuacion": 67.7,
             "papel": "alternativa",
             "cuando": "Si buscas esto: biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de Mapbox GL JS antes de su cambio de licencia."
           }
@@ -104365,6 +104980,10 @@
         {
           "id": "qgis",
           "label": "qgis"
+        },
+        {
+          "id": "natural-earth-vector",
+          "label": "natural-earth-vector"
         }
       ],
       "areas": [
@@ -104527,7 +105146,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.8,
+        "puntuacion": 58.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -104549,21 +105168,21 @@
           {
             "id": "umami",
             "posicion": 1,
-            "puntuacion": 74.2,
+            "puntuacion": 74.4,
             "papel": "recomendado",
             "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
           },
           {
             "id": "plausible",
             "posicion": 2,
-            "puntuacion": 59.8,
+            "puntuacion": 60.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
           },
           {
             "id": "matomo",
             "posicion": 3,
-            "puntuacion": 57.8,
+            "puntuacion": 58.2,
             "papel": "alternativa",
             "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
           }
@@ -104792,7 +105411,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.0,
+        "puntuacion": 67.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -104814,21 +105433,21 @@
           {
             "id": "superset",
             "posicion": 1,
-            "puntuacion": 82.4,
+            "puntuacion": 82.5,
             "papel": "recomendado",
             "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
           },
           {
             "id": "metabase",
             "posicion": 2,
-            "puntuacion": 67.0,
+            "puntuacion": 67.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL."
           },
           {
             "id": "redash",
             "posicion": 3,
-            "puntuacion": 57.9,
+            "puntuacion": 58.4,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
           }
@@ -104920,6 +105539,225 @@
         "datos-bi"
       ],
       "discovery_text": " Datos, dashboards y analítica datos analitica dashboards business intelligence Dashboards y BI"
+    },
+    {
+      "id": "natural-earth-vector",
+      "name": "Natural Earth Vector",
+      "cat": 10,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "cartografía",
+        "geojson",
+        "mapas",
+        "datos abiertos"
+      ],
+      "one": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "desc": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla.",
+      "avoid_if": "Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.",
+      "combines_with": [
+        "qgis",
+        "leaflet",
+        "maplibre"
+      ],
+      "alt": [],
+      "stack": "HTML, Dockerfile, Makefile",
+      "repo_url": "https://github.com/nvkelso/natural-earth-vector",
+      "doc": "human/fichas/natural-earth-vector.md",
+      "agent_tools": [],
+      "sub": "geoespacial",
+      "how": "Ofrece capas cartográficas preparadas en varias escalas. Cada entidad vectorial tiene geometría y atributos que un visor de mapas puede leer.",
+      "why": "Usos propuestos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla..",
+      "cases": [
+        "Preparar la capa de países de un mapa de referencia a escala mundial.",
+        "Crear una lámina educativa y resaltar México sin partir de una captura de pantalla."
+      ],
+      "gh": "nvkelso/natural-earth-vector",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. La capa está generalizada para mapas a esa escala. Para un trabajo local que requiera precisión, consulta la fuente apropiada para ese territorio.",
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Navegador y editor o visor de GeoJSON."
+        ],
+        "steps": [
+          "Abre la capa de países a escala 1:110 millones en los archivos publicados de Natural Earth y descarga el GeoJSON del ejemplo.",
+          "Cárgalo en un visor compatible o ábrelo como texto en un editor. Busca México por el código MEX en el campo ADM0_A3.",
+          "Comprueba que esa entidad tiene propiedades y una geometría. Usa la escala de mayor detalle que convenga a tu mapa si necesitas acercar más."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+        "checked_at": "2026-12-10",
+        "note": "Se comprobó la descarga de v5.1.2, su hash y la entidad MEX. La capa está preparada para mapas de escala mundial."
+      },
+      "first_try": {
+        "action": "Descarga la capa GeoJSON de países y busca ADM0_A3 con valor MEX.",
+        "success": "Encuentras una sola entidad con nombre Mexico y geometría vectorial.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Preparar la capa de países de un mapa de referencia a escala mundial.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Crear una lámina educativa y resaltar México sin partir de una captura de pantalla.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-10",
+        "source": "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+        "source_blob_sha": "ec4385adc81cd0320ba23f7f9f1f376fb1951d44",
+        "previous_category": [
+          10,
+          "geoespacial"
+        ],
+        "category_verdict": "confirmed",
+        "note": "En v5.1.2 se descargó la capa oficial, se cotejó el hash del archivo de GitHub y se verificaron 177 entidades y un único valor MEX en ADM0_A3.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Ejercicio local inicial, sin cuentas de IA.",
+        "api_note": "El ejercicio funciona sin clave de API.",
+        "subscription_note": "Claude Code, Codex o Antigravity pueden ayudar a preparar el ejercicio. Tu equipo ejecuta la comprobación.",
+        "local_note": "La ruta básica funciona en el equipo sin cargar un modelo de IA.",
+        "cost_note": "Los datos de Natural Earth se publican en el dominio público. La descarga no requiere pago.",
+        "hardware_note": "Un navegador para descargar y un editor o visor compatible con GeoJSON.",
+        "checked_at": "2026-12-10",
+        "review": "documented",
+        "sources": [
+          "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+          "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+          "https://www.naturalearthdata.com/about/terms-of-use/",
+          "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+          "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "ec4385adc81cd0320ba23f7f9f1f376fb1951d44"
+      },
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "goals": [
+        "datos",
+        "web"
+      ],
+      "added_at": "2026-12-10",
+      "status": "",
+      "pick": false,
+      "stars": 2306,
+      "license": "Dominio público (Natural Earth)",
+      "homepage": "https://www.naturalearthdata.com/",
+      "combina_con": [
+        {
+          "id": "qgis",
+          "motivo": "Abre la capa para filtrar y dar estilo a las entidades que necesitas.",
+          "orden_instalacion": "Descarga el GeoJSON antes de cargarlo como capa vectorial."
+        },
+        {
+          "id": "leaflet",
+          "motivo": "Dibuja la capa de países en una página de ejemplo con interacciones sencillas.",
+          "orden_instalacion": "Comprueba el GeoJSON y después añádelo a tu mapa Leaflet."
+        },
+        {
+          "id": "maplibre",
+          "motivo": "Muestra la colección como fuente vectorial de un mapa web con sus propios estilos.",
+          "orden_instalacion": "Confirma el archivo y sus atributos antes de definir el estilo del mapa."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 30.8,
+        "fecha": "2026-12-10"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "material de consulta: se lee, no se instala"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Colección de archivos cartográficos vectoriales para mapas generales.",
+      "que_hace": "Proporciona datos culturales y físicos en capas de diferentes escalas.",
+      "como_lo_hace": "Distribuye entidades geográficas con atributos en formatos compatibles con visores y herramientas de cartografía.",
+      "descripcion_fuentes": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md",
+        "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+        "https://www.naturalearthdata.com/about/terms-of-use/",
+        "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+        "https://github.com/nvkelso/natural-earth-vector/releases/tag/v5.1.2"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-10",
+        "checked_at": "2026-12-10",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "nvkelso/natural-earth-vector",
+        "archived": false,
+        "pushed_at": "2024-04-22",
+        "license": "NOASSERTION",
+        "primary_language": "HTML",
+        "checked_at": "2026-12-10",
+        "latest_release": "v5.1.2 (2022-05-13)"
+      },
+      "lead": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "body": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+      "install": {
+        "command": "Consultar el material original; elegir un ejemplo antes de instalar.",
+        "confidence": "clone",
+        "note": "Una referencia no se instala como un servicio único."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "qgis",
+          "label": "qgis"
+        },
+        {
+          "id": "leaflet",
+          "label": "leaflet"
+        },
+        {
+          "id": "maplibre",
+          "label": "maplibre"
+        }
+      ],
+      "areas": [
+        "vision"
+      ],
+      "topics": [
+        "vision-mapas"
+      ],
+      "discovery_text": " Visión artificial, mapas y percepción vision artificial computer vision mapas geoespacial percepcion Mapas, OSINT y fotogrametría"
     },
     {
       "id": "auto-ontology",
@@ -105091,7 +105929,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.1,
+        "puntuacion": 69.3,
         "fecha": "2026-12-05"
       },
       "complejidad": {
@@ -105319,7 +106157,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.1,
+        "puntuacion": 58.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -105341,14 +106179,14 @@
           {
             "id": "webodm",
             "posicion": 1,
-            "puntuacion": 60.2,
+            "puntuacion": 60.7,
             "papel": "recomendado",
             "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap."
           },
           {
             "id": "odm",
             "posicion": 2,
-            "puntuacion": 58.1,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación."
           }
@@ -105568,7 +106406,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 52.9,
+        "puntuacion": 53.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -105590,14 +106428,14 @@
           {
             "id": "gods-eye-view",
             "posicion": 1,
-            "puntuacion": 68.7,
+            "puntuacion": 68.9,
             "papel": "recomendado",
             "cuando": "Si buscas esto: visualizador geoespacial en un globo 3D que reúne fuentes abiertas para explorar información espacial en el navegador."
           },
           {
             "id": "osiris",
             "posicion": 2,
-            "puntuacion": 52.9,
+            "puntuacion": 53.2,
             "papel": "alternativa",
             "cuando": "Si buscas esto: panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes públicas de eventos globales."
           }
@@ -105821,7 +106659,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.8,
+        "puntuacion": 60.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -105843,21 +106681,21 @@
           {
             "id": "umami",
             "posicion": 1,
-            "puntuacion": 74.2,
+            "puntuacion": 74.4,
             "papel": "recomendado",
             "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
           },
           {
             "id": "plausible",
             "posicion": 2,
-            "puntuacion": 59.8,
+            "puntuacion": 60.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
           },
           {
             "id": "matomo",
             "posicion": 3,
-            "puntuacion": 57.8,
+            "puntuacion": 58.2,
             "papel": "alternativa",
             "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
           }
@@ -106109,7 +106947,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.3,
+        "puntuacion": 71.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -106372,7 +107210,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.5,
+        "puntuacion": 47.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -106471,7 +107309,8 @@
         "leaflet",
         "maplibre",
         "webodm",
-        "duckdb"
+        "duckdb",
+        "natural-earth-vector"
       ],
       "alt": [],
       "stack": "C++, CMakeLists.txt, requirements.txt",
@@ -106599,10 +107438,16 @@
           "id": "duckdb",
           "motivo": "DuckDB con su extensión espacial prepara GeoParquet o tablas espaciales que QGIS abre directamente (combinación por arquitectura).",
           "orden_instalacion": "Exporta desde DuckDB a GeoParquet o GeoPackage; después cárgalo en QGIS."
+        },
+        {
+          "id": "natural-earth-vector",
+          "motivo": "Combinación recíproca: Natural Earth Vector lo enlaza como «Abre la capa para filtrar y dar estilo a las entidades que necesitas».",
+          "orden_instalacion": "Orden indicado desde Natural Earth Vector: Descarga el GeoJSON antes de cargarlo como capa vectorial.",
+          "reciproca_de": "natural-earth-vector"
         }
       ],
       "calidad": {
-        "puntuacion": 64.3,
+        "puntuacion": 66.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -106661,6 +107506,10 @@
         {
           "id": "duckdb",
           "label": "duckdb"
+        },
+        {
+          "id": "natural-earth-vector",
+          "label": "natural-earth-vector"
         }
       ],
       "areas": [
@@ -106841,7 +107690,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.4,
+        "puntuacion": 69.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -106864,28 +107713,28 @@
           {
             "id": "echarts",
             "posicion": 1,
-            "puntuacion": 70.9,
+            "puntuacion": 71.1,
             "papel": "recomendado",
             "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas."
           },
           {
             "id": "d3",
             "posicion": 2,
-            "puntuacion": 70.0,
+            "puntuacion": 70.2,
             "papel": "alternativa",
             "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG."
           },
           {
             "id": "recharts",
             "posicion": 3,
-            "puntuacion": 69.4,
+            "puntuacion": 69.7,
             "papel": "alternativa",
             "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas."
           },
           {
             "id": "chart-js",
             "posicion": 4,
-            "puntuacion": 64.6,
+            "puntuacion": 64.9,
             "papel": "alternativa",
             "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración."
           }
@@ -107114,7 +107963,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 44.3,
+        "puntuacion": 44.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -107330,7 +108179,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.9,
+        "puntuacion": 58.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -107353,21 +108202,21 @@
           {
             "id": "superset",
             "posicion": 1,
-            "puntuacion": 82.4,
+            "puntuacion": 82.5,
             "papel": "recomendado",
             "cuando": "Si buscas esto: plataforma de exploración y visualización de datos de Apache, alternativa abierta a Tableau."
           },
           {
             "id": "metabase",
             "posicion": 2,
-            "puntuacion": 67.0,
+            "puntuacion": 67.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta de dashboards y BI para explorar métricas de negocio conectando directamente a tus bases de datos sin escribir SQL."
           },
           {
             "id": "redash",
             "posicion": 3,
-            "puntuacion": 57.9,
+            "puntuacion": 58.4,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta para consultar cualquier fuente de datos con SQL, visualizar y compartir dashboards."
           }
@@ -107589,7 +108438,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.9,
+        "puntuacion": 67.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -107611,14 +108460,14 @@
           {
             "id": "sherlock",
             "posicion": 1,
-            "puntuacion": 66.9,
+            "puntuacion": 67.2,
             "papel": "recomendado",
             "cuando": "Si buscas esto: cLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios para localizar cuentas asociadas."
           },
           {
             "id": "maigret",
             "posicion": 2,
-            "puntuacion": 63.2,
+            "puntuacion": 63.4,
             "papel": "alternativa",
             "cuando": "Si buscas esto: recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayendo datos públicos de los perfiles."
           }
@@ -107841,7 +108690,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.7,
+        "puntuacion": 66.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -108063,7 +108912,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 74.2,
+        "puntuacion": 74.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -108085,21 +108934,21 @@
           {
             "id": "umami",
             "posicion": 1,
-            "puntuacion": 74.2,
+            "puntuacion": 74.4,
             "papel": "recomendado",
             "cuando": "Si buscas esto: analítica web y de producto respetuosa con la privacidad, sin cookies, alternativa a Google Analytics."
           },
           {
             "id": "plausible",
             "posicion": 2,
-            "puntuacion": 59.8,
+            "puntuacion": 60.1,
             "papel": "alternativa",
             "cuando": "Si buscas esto: analítica web ligera, sin cookies y centrada en la privacidad, en la nube o auto-hospedada."
           },
           {
             "id": "matomo",
             "posicion": 3,
-            "puntuacion": 57.8,
+            "puntuacion": 58.2,
             "papel": "alternativa",
             "cuando": "Si buscas esto: alternativa open source a Google Analytics con control total de los datos."
           }
@@ -108324,7 +109173,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.4,
+        "puntuacion": 57.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -108552,7 +109401,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.2,
+        "puntuacion": 60.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -108574,14 +109423,14 @@
           {
             "id": "webodm",
             "posicion": 1,
-            "puntuacion": 60.2,
+            "puntuacion": 60.7,
             "papel": "recomendado",
             "cuando": "Si buscas esto: interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap."
           },
           {
             "id": "odm",
             "posicion": 2,
-            "puntuacion": 58.1,
+            "puntuacion": 58.5,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación."
           }
@@ -108822,7 +109671,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.2,
+        "puntuacion": 56.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -111433,7 +112282,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.0,
+        "puntuacion": 67.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -116074,7 +116923,7 @@
       "homepage": "http://pysubs2.readthedocs.io",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 50.6,
+        "puntuacion": 50.5,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -191673,7 +192522,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -192002,7 +192851,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -192280,7 +193129,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.7,
+        "puntuacion": 57.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -192337,7 +193186,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -193246,7 +194095,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -193896,7 +194745,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -194253,7 +195102,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -194816,7 +195665,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -195884,7 +196733,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -197246,7 +198095,7 @@
           {
             "id": "claude-code",
             "posicion": 6,
-            "puntuacion": 57.7,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes."
           },
@@ -266164,7 +267013,7 @@
           {
             "id": "plantuml",
             "posicion": 3,
-            "puntuacion": 54.9,
+            "puntuacion": 54.8,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto."
           }
@@ -267436,7 +268285,7 @@
           {
             "id": "plantuml",
             "posicion": 3,
-            "puntuacion": 54.9,
+            "puntuacion": 54.8,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto."
           }
@@ -267680,7 +268529,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.9,
+        "puntuacion": 54.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -267716,7 +268565,7 @@
           {
             "id": "plantuml",
             "posicion": 3,
-            "puntuacion": 54.9,
+            "puntuacion": 54.8,
             "papel": "alternativa",
             "cuando": "Si buscas esto: herramienta clásica que genera diagramas UML y técnicos (secuencia, clases, actividad, Gantt, mapas mentales) a partir de descripciones de texto."
           }
@@ -274292,12 +275141,12 @@
     },
     "7/codigo": {
       "file": "llm/categoria-7-codigo.md",
-      "tokens": 4138,
+      "tokens": 4147,
       "parts": []
     },
     "7/calidad": {
       "file": "llm/categoria-7-calidad.md",
-      "tokens": 5151,
+      "tokens": 5911,
       "parts": []
     },
     "7/herramientas": {
@@ -274307,7 +275156,7 @@
     },
     "7": {
       "file": "llm/categoria-7.md",
-      "tokens": 12601,
+      "tokens": 13377,
       "parts": []
     },
     "8/motores": {
@@ -274387,12 +275236,12 @@
     },
     "10/geoespacial": {
       "file": "llm/categoria-10-geoespacial.md",
-      "tokens": 4306,
+      "tokens": 4702,
       "parts": []
     },
     "10": {
       "file": "llm/categoria-10.md",
-      "tokens": 16000,
+      "tokens": 16399,
       "parts": []
     },
     "11/interfaces": {

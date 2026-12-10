@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender y empaquetar código para agentes
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 7 repos. Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 7 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=codigo · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,11 +18,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `graphify` | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | recomendado |
+| `graphify` | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `codegraph` | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 66 | MIT (OSI permisiva) | alternativa |
 | `codebase-memory-mcp` | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
-| `tree-sitter` | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
-| `gitnexus` | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 56 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
+| `tree-sitter` | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `gitnexus` | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 55 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
 | `floorplan` | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `repomix` | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### graphify (`graphify`)
 
-- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 75/100 · recomendado en «Mapas e índices de código para agentes»
+- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Mapas e índices de código para agentes»
 - **Qué es:** Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Tiene un recuento de estrellas excepcionalmente alto (~149k), publica muy a menudo (v0.9.111) y ofrece…
 - **Cuándo elegirlo:** Casos: Explorar impacto de un cambio; Relacionar documentación y estructura de código.
 - **Requisitos:** nivel 2: preparación media; Python 3.10+; uv o pipx; carpeta de código; hardware prerequisites; API de IA: opcional; Python 3.10+; uv o pipx; carpeta de código.
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   graphify install               # detects your assistant and registers the skill
   ```
 - **Primera prueba propuesta (no ejecutada):** Indexa primero solo código y consulta qué funciones dependen de un módulo Éxito: Cada relación se puede contrastar con un archivo o símbolo
-- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag]
+- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag], `dependency-cruiser` [7/calidad]
 - **Alternativas:** `codegraph`, `codebase-memory-mcp`, `repomix`, `serena`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido. El paquete es graphifyy; el soporte Antigravity es explícito; la extracción semántica y la de código no tienen los mismos costes.
 
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tree-sitter (`tree-sitter`)
 
-- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
 - **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Es infraestructura madura (~27k estrellas, v0.27.2) usada por muchos editores y herramientas.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
@@ -84,7 +84,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GitNexus (`gitnexus`)
 
-- **Repo:** https://github.com/abhigyanpatwari/GitNexus · PolyForm-Noncommercial-1.0.0 · nivel 1 · 56/100
+- **Repo:** https://github.com/abhigyanpatwari/GitNexus · PolyForm-Noncommercial-1.0.0 · nivel 1 · 55/100
 - **Qué es:** GitNexus, indexador de código en grafo con herramientas MCP, CLI y explorador web, de @abhigyanpatwari. Licencia PolyForm Noncommercial 1.0.0, con licencia comercial aparte (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Necesitas seguir un flujo de ejecución en el visor y revisar un renombrado semántico sobre el mismo índice.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22.18+ en 22.x o 24.11+; repositorio de prueba; hardware prerequisites; API de IA: no; Node 22.18+ en 22.x o 24.11+; repositorio de prueba.

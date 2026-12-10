@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**981 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**984 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -14,10 +14,10 @@
 4. [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) — 28
 5. [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) — 27
 6. [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) — 30
-7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 29
+7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 31
 8. [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) — 33
 9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 33
-10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 34
+10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 35
 11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 12
 12. [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) — 24
 13. [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) — 24
@@ -357,7 +357,9 @@ _Índices de código, análisis, calidad, benchmarks y herramientas de desarroll
 | [Biome](human/fichas/biome.md) | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por CLI y LSP. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [Vitest](human/fichas/vitest.md) | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [pre-commit](human/fichas/pre-commit.md) | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada commit: linters, formateadores y escáneres declarados en YAML. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
+| [Knip](human/fichas/knip.md) | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [SonarQube Community Build](human/fichas/sonarqube.md) | Plataforma de inspección continua de calidad y seguridad del código: análisis estático de bugs, vulnerabilidades y mantenibilidad en muchos lenguajes. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
+| [dependency-cruiser](human/fichas/dependency-cruiser.md) | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [SWE-bench](human/fichas/swe-bench.md) | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | API de IA opcional | 📚 librería/SDK | 🔴 pesado |
 
 ### CLIs y SDKs de desarrollo
@@ -556,6 +558,7 @@ _Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, cons
 | [kepler.gl](human/fichas/kepler-gl.md) | Herramienta web de exploración visual de grandes datos geográficos sin código, también usable como componente React y widget de Jupyter. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [ODM](human/fichas/odm.md) | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 | [WebODM](human/fichas/webodm.md) | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |
+| [Natural Earth Vector](human/fichas/natural-earth-vector.md) | Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🟢 fácil |
 | [GlobalBuildingAtlas](human/fichas/globalbuildingatlas.md) | Dataset global y código de procesamiento de edificios con polígonos, alturas y modelos tridimensionales LoD1. | Sin clave propia de API de IA en la ruta básica | 📂 catálogo/recurso | 🔴 pesado |
 
 ## 🖼️ 11. Generar y editar imágenes con IA

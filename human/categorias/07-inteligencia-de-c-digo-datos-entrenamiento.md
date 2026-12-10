@@ -4,7 +4,7 @@
 
 Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.
 
-29 repos · 3 secciones
+31 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Entender y empaquetar código para agentes](#entender-y-empaquetar-código-para-agentes) — 7 repos
-- [Calidad, seguridad y benchmarks de código](#calidad-seguridad-y-benchmarks-de-código) — 11 repos
+- [Calidad, seguridad y benchmarks de código](#calidad-seguridad-y-benchmarks-de-código) — 13 repos
 - [CLIs y SDKs de desarrollo](#clis-y-sdks-de-desarrollo) — 11 repos
 
 ## Entender y empaquetar código para agentes
@@ -47,7 +47,9 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Biome](../fichas/biome.md) | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por CLI y LSP. | Tu objetivo encaja con estos ejemplos: sustituir ESLint y Prettier en un proyecto web por una sola herramienta; formatear y revisar el código que genera un agente antes de abrir un PR | Sin clave propia de API de IA en la ruta básica |
 | [Vitest](../fichas/vitest.md) | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado. | Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía. | Sin clave propia de API de IA en la ruta básica |
 | [pre-commit](../fichas/pre-commit.md) | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada commit: linters, formateadores y escáneres declarados en YAML. | Tu objetivo encaja con estos ejemplos: obligar a pasar formato, lint y escaneo de secretos antes de cada commit; aplicar las mismas comprobaciones en local y en CI | Sin clave propia de API de IA en la ruta básica |
+| [Knip](../fichas/knip.md) | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar. | Tu objetivo encaja con estos ejemplos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba. | Sin clave propia de API de IA en la ruta básica |
 | [SonarQube Community Build](../fichas/sonarqube.md) | Plataforma de inspección continua de calidad y seguridad del código: análisis estático de bugs, vulnerabilidades y mantenibilidad en muchos lenguajes. | Tu objetivo encaja con estos ejemplos: vigilar la calidad y seguridad de un repositorio en cada PR; revisar el código generado por IA con reglas consistentes antes de fusionarlo | Sin clave propia de API de IA en la ruta básica |
+| [dependency-cruiser](../fichas/dependency-cruiser.md) | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos. | Tu objetivo encaja con estos ejemplos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño. | Sin clave propia de API de IA en la ruta básica |
 | [SWE-bench](../fichas/swe-bench.md) | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | Tu objetivo encaja con estos ejemplos: Comparar soluciones a issues reproducibles; Estudiar evaluación de agentes de programación | API de IA opcional |
 
 ## CLIs y SDKs de desarrollo

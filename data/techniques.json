@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "areas": [
     {
       "id": "agentes",
@@ -2487,7 +2487,8 @@
         "Instala un paquete de skills de redes y prueba primero la auditoría de perfil y el plan semanal.",
         "Pasa cada borrador por una revisión que quite las muletillas típicas de la IA.",
         "Publica tú o programa con una herramienta como Postiz conectada por los canales oficiales.",
-        "Evita automatizar comentarios en cuentas ajenas o respuestas sin revisión."
+        "Evita automatizar comentarios en cuentas ajenas o respuestas sin revisión.",
+        "Escribe primero un borrador corto. Abre otra sesión y pídele que lo lea como una persona que llega sin contexto. Pide que explique cuál entiende que es tu tesis y señale el primer punto confuso. Revisa el borrador por tu cuenta a partir de esas observaciones."
       ],
       "why": "Ahorra tiempo de redacción sin arriesgar la cuenta por actividad automatizada.",
       "caution": "LinkedIn prohíbe los bots y otras redes limitan la automatización; las funciones que comentan o responden solas pueden provocar bloqueos.",
@@ -2514,6 +2515,10 @@
         {
           "title": "Repositorio de Postiz",
           "url": "https://github.com/gitroomhq/postiz-app"
+        },
+        {
+          "title": "Felix Rieseberg: usar una sesión separada como primera lectora",
+          "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
         }
       ],
       "commands": []

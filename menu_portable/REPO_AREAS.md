@@ -664,7 +664,7 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tree-sitter`, `trufflehog`, `vitest`
+`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tree-sitter`, `trufflehog`, `vitest`
 
 ### Backend, alojamiento y despliegue
 
@@ -716,7 +716,7 @@ Herramientas especializadas en caras y retratos.
 
 Crear y explorar mapas con imágenes o fuentes abiertas.
 
-`deck.gl`, `globalbuildingatlas`, `gods-eye-view`, `kepler.gl`, `leaflet`, `maigret`, `maplibre`, `odm`, `osiris`, `pythia`, `qgis`, `recon-ng`, `sherlock`, `theharvester`, `webodm`
+`deck.gl`, `globalbuildingatlas`, `gods-eye-view`, `kepler.gl`, `leaflet`, `maigret`, `maplibre`, `natural-earth-vector`, `odm`, `osiris`, `pythia`, `qgis`, `recon-ng`, `sherlock`, `theharvester`, `webodm`
 
 ## Aprender IA, prompts y skills
 

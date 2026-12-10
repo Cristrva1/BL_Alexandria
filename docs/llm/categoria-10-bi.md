@@ -1,6 +1,6 @@
 # Alexandría para agentes · BI, dashboards y chat con datos
 
-Categoría 10 «Dashboards, analítica y mapas» › subcategoría `bi`. 7 repos. Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 «Dashboards, analítica y mapas» › subcategoría `bi`. 7 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10&sub=bi · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -22,8 +22,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `grafana` | Plataforma de visualización y observabilidad para métricas, logs y trazas de… | 2 Intermedio | 80 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `auto-ontology` | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `metabase` | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 67 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
+| `evidence` | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `redash` | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | alternativa |
-| `evidence` | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 57 | MIT (OSI permisiva) | sin grupo |
 | `wrenai` | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica… | 2 Intermedio | 56 | Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0) (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -77,6 +77,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `superset`, `redash`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): superset, redash. El repositorio contiene varias ediciones; revisa qué funciones de permisos y embedding incluye tu ruta.
 
+### Evidence (`evidence`)
+
+- **Repo:** https://github.com/evidence-dev/evidence · MIT · nivel 1 · 58/100
+- **Qué es:** Herramienta de BI de código abierto (MIT) de Evidence (evidence.dev), con plataforma de publicación comercial (Evidence Studio). Activa.
+- **Cuándo elegirlo:** Casos: publicar informes de negocio versionados en git; generar dashboards con SQL que un agente de código puede editar.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://evidence.studio/install.sh | sh` — fuente: https://github.com/evidence-dev/evidence/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Evidence con el script del README, crea un proyecto de ejemplo y abre el servidor local. Éxito: Ves un informe con gráficos generados a partir de las consultas SQL del Markdown.
+- **Combina con:** `duckdb` [25/datos], `claude-code` [20/terminal], `supabase` [22/infraestructura]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas cercanas en el catálogo: metabase, superset.
+
 ### Redash (`redash`)
 
 - **Repo:** https://github.com/getredash/redash · BSD-2-Clause · nivel 2 · 58/100 · alternativa en «BI y dashboards»
@@ -88,17 +99,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `duckdb` [25/datos], `supabase` [22/infraestructura], `activepieces` [1/motores]
 - **Alternativas:** `superset`, `metabase`
 - **Riesgos y avisos:** Alternativas (elige una): metabase, superset. La facilidad de consumir un dashboard no elimina la necesidad de preparar consultas y conexiones correctas.
-
-### Evidence (`evidence`)
-
-- **Repo:** https://github.com/evidence-dev/evidence · MIT · nivel 1 · 57/100
-- **Qué es:** Herramienta de BI de código abierto (MIT) de Evidence (evidence.dev), con plataforma de publicación comercial (Evidence Studio). Activa.
-- **Cuándo elegirlo:** Casos: publicar informes de negocio versionados en git; generar dashboards con SQL que un agente de código puede editar.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://evidence.studio/install.sh | sh` — fuente: https://github.com/evidence-dev/evidence/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Evidence con el script del README, crea un proyecto de ejemplo y abre el servidor local. Éxito: Ves un informe con gráficos generados a partir de las consultas SQL del Markdown.
-- **Combina con:** `duckdb` [25/datos], `claude-code` [20/terminal], `supabase` [22/infraestructura]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas cercanas en el catálogo: metabase, superset.
 
 ### WrenAI (`wrenai`)
 

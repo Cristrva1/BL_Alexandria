@@ -415,6 +415,12 @@
      "id": "claude-code",
      "motivo": "Un agente de código puede ejecutar `biome check --write` tras cada cambio para dejar el código formateado y sin avisos (combinación por arquitectura).",
      "orden_instalacion": "Añade Biome al proyecto; después indícale al agente que lo ejecute antes de terminar."
+    },
+    {
+     "id": "knip",
+     "motivo": "Combinación recíproca: Knip lo enlaza como «Aplica reglas de calidad y formato al código que conserves».",
+     "orden_instalacion": "Orden indicado desde Knip: Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño.",
+     "reciproca_de": "knip"
     }
    ],
    "notas": "Algunos plugins de ESLint no tienen equivalente en Biome: revisa las reglas que necesitas antes de migrar.",

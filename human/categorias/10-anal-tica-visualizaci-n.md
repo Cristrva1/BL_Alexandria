@@ -4,7 +4,7 @@
 
 Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes.
 
-34 repos · 6 secciones
+35 repos · 6 secciones
 
 ## Puntos de partida
 
@@ -24,7 +24,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Librerías de gráficos](#librerías-de-gráficos) — 5 repos
 - [Recursos y casos de uso](#recursos-y-casos-de-uso) — 3 repos
 - [Inteligencia de fuentes abiertas y mapas](#inteligencia-de-fuentes-abiertas-y-mapas) — 7 repos
-- [Datos geoespaciales, fotogrametría y mapas](#datos-geoespaciales-fotogrametría-y-mapas) — 8 repos
+- [Datos geoespaciales, fotogrametría y mapas](#datos-geoespaciales-fotogrametría-y-mapas) — 9 repos
 
 ## Analítica web y de producto
 
@@ -88,6 +88,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [kepler.gl](../fichas/kepler-gl.md) | Herramienta web de exploración visual de grandes datos geográficos sin código, también usable como componente React y widget de Jupyter. | Tu objetivo encaja con estos ejemplos: explorar millones de viajes o eventos geolocalizados en el navegador; incrustar un explorador de mapas en una aplicación React o en un cuaderno | Sin clave propia de API de IA en la ruta básica |
 | [ODM](../fichas/odm.md) | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos, modelos 3D y modelos de elevación. | Tu objetivo encaja con estos ejemplos: Crear un mapa a partir de fotos de dron; Producir una nube de puntos para inspección | Sin clave propia de API de IA en la ruta básica |
 | [WebODM](../fichas/webodm.md) | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. | Tu objetivo encaja con estos ejemplos: Procesar imágenes de dron desde una interfaz; Comparar resultados de dos vuelos de práctica | Sin clave propia de API de IA en la ruta básica |
+| [Natural Earth Vector](../fichas/natural-earth-vector.md) | Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial. | Tu objetivo encaja con estos ejemplos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla. | Sin clave propia de API de IA en la ruta básica |
 | [GlobalBuildingAtlas](../fichas/globalbuildingatlas.md) | Dataset global y código de procesamiento de edificios con polígonos, alturas y modelos tridimensionales LoD1. | Tu objetivo encaja con estos ejemplos: Explorar edificios en un GIS; Preparar una escena urbana de prueba | Sin clave propia de API de IA en la ruta básica |
 
 ## Recetas relacionadas

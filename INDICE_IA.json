@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 981 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 984 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -445,7 +445,7 @@
    "title": "Entender código y comprobar su calidad",
    "desc": "Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.",
    "file": "human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md",
-   "count": 29,
+   "count": 31,
    "subs": [
     {
      "key": "codigo",
@@ -522,7 +522,7 @@
    "title": "Dashboards, analítica y mapas",
    "desc": "Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes.",
    "file": "human/categorias/10-anal-tica-visualizaci-n.md",
-   "count": 34,
+   "count": 35,
    "subs": [
     {
      "key": "producto",
@@ -10301,7 +10301,7 @@
    ],
    "desc": "Permite consultar símbolos y relaciones de una base de código desde distintos agentes. El análisis de código es determinista y local; documentos, PDFs, imágenes y video requieren la ruta semántica y sus dependencias. Ofrece adaptadores documentados para Claude Code, Codex y Antigravity.",
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 74,
    "complejidad": 2,
    "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
   },
@@ -10434,7 +10434,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 55,
    "complejidad": 1
   },
   {
@@ -10468,7 +10468,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -10544,7 +10544,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 1
   },
   {
@@ -11395,7 +11395,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -13749,7 +13749,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 3
   },
   {
@@ -14063,7 +14063,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-librerias-de-graficos"
   },
@@ -14214,7 +14214,7 @@
    ],
    "desc": "Permite visualizar series temporales, líneas, áreas y otros formatos en una página. Su rendimiento depende del volumen, configuración, navegador y equipo; conviene medirlo con una muestra representativa.",
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -19184,7 +19184,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 33,
+   "puntuacion": 35,
    "complejidad": 1
   },
   {
@@ -26141,7 +26141,7 @@
     "datos"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 3,
    "grupo": "g-fotogrametria-con-drones"
   },
@@ -28323,7 +28323,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 1
   },
   {
@@ -28361,7 +28361,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 1
   },
   {
@@ -29152,7 +29152,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -29190,7 +29190,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -29228,7 +29228,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 70,
    "complejidad": 2
   },
   {
@@ -29268,7 +29268,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-mapas-web-interactivos"
   },
@@ -29307,7 +29307,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 1
   },
   {
@@ -29383,7 +29383,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 44,
+   "puntuacion": 45,
    "complejidad": 2
   },
   {
@@ -40584,7 +40584,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -41287,7 +41287,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 3
   },
   {
@@ -41326,7 +41326,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 1
   },
   {
@@ -41409,6 +41409,124 @@
    ],
    "puntuacion": 60,
    "complejidad": 2
+  },
+  {
+   "id": "knip",
+   "name": "Knip",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "javascript",
+    "typescript",
+    "dependencias",
+    "código sin uso"
+   ],
+   "stars": 12818,
+   "gh": "webpro-nl/knip",
+   "lib": false,
+   "pick": false,
+   "one": "Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.",
+   "alt": [],
+   "doc": "human/fichas/knip.md",
+   "github_id": 545508308,
+   "lang": "TypeScript",
+   "license": "ISC",
+   "added_at": "2026-12-10",
+   "github_checked": "2026-12-10",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 71,
+   "complejidad": 1
+  },
+  {
+   "id": "dependency-cruiser",
+   "name": "dependency-cruiser",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "app",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "javascript",
+    "typescript",
+    "arquitectura",
+    "dependencias"
+   ],
+   "stars": 7516,
+   "gh": "sverweij/dependency-cruiser",
+   "lib": false,
+   "pick": false,
+   "one": "Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.",
+   "alt": [],
+   "doc": "human/fichas/dependency-cruiser.md",
+   "github_id": 74299372,
+   "lang": "JavaScript",
+   "license": "MIT",
+   "added_at": "2026-12-10",
+   "github_checked": "2026-12-10",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 55,
+   "complejidad": 2
+  },
+  {
+   "id": "natural-earth-vector",
+   "name": "Natural Earth Vector",
+   "cat": 10,
+   "sub": "geoespacial",
+   "role": "directory",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "cartografía",
+    "geojson",
+    "mapas",
+    "datos abiertos"
+   ],
+   "stars": 2306,
+   "gh": "nvkelso/natural-earth-vector",
+   "lib": false,
+   "pick": false,
+   "one": "Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.",
+   "alt": [],
+   "doc": "human/fichas/natural-earth-vector.md",
+   "github_id": 3239619,
+   "lang": "HTML",
+   "license": "Dominio público (Natural Earth)",
+   "added_at": "2026-12-10",
+   "github_checked": "2026-12-10",
+   "goals": [
+    "datos",
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "reference"
+   ],
+   "puntuacion": 31,
+   "complejidad": 1
   }
  ],
  "discovery": {
@@ -41680,6 +41798,7 @@
      3,
      7,
      9,
+     10,
      18,
      26,
      27,

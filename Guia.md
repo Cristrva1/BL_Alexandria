@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **981 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **984 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -18,10 +18,10 @@ Las **981 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 4 | [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) | 28 | Buscadores, crawlers, extracción y seguimiento de páginas o redes. Para hacer clic y operar interfaces utiliza la sala de navegadores y automatización web. |
 | 5 | [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) | 27 | SDKs, servidores, clientes y directorios MCP. Un servidor aporta acciones o datos; el modelo y su acceso pertenecen al cliente que lo utiliza. |
 | 6 | [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) | 30 | Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda. |
-| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 29 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
+| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 31 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
 | 8 | [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) | 33 | Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza que el modelo sea local: comprueba su backend y los requisitos de cada ficha. |
 | 9 | [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) | 33 | Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas. |
-| 10 | [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) | 34 | Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes. |
+| 10 | [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) | 35 | Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes. |
 | 11 | [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) | 12 | Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen. |
 | 12 | [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) | 24 | Editores, grabadores, utilidades de medios y modelos de video generativo. La edición de material existente y la generación de nuevas escenas tienen requisitos distintos. |
 | 13 | [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) | 24 | Extracción de texto, OCR, conversión y gestión de PDF. Empieza por el formato de entrada y comprueba con una muestra si conserva el contenido que necesitas. |
@@ -1992,7 +1992,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 **Comando documentado:** `uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)
 graphify install               # detects your assistant and registers the skill` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Explorar impacto de un cambio; Relacionar documentación y estructura de código — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [Claude Code](human/fichas/claude-code.md) · [tree-sitter](human/fichas/tree-sitter.md) · [Ollama](human/fichas/ollama.md) · [graphrag](human/fichas/graphrag.md)<br>
+**Combina con:** [Claude Code](human/fichas/claude-code.md) · [tree-sitter](human/fichas/tree-sitter.md) · [Ollama](human/fichas/ollama.md) · [graphrag](human/fichas/graphrag.md) · [dependency-cruiser](human/fichas/dependency-cruiser.md)<br>
 **Más:** [ficha completa](human/fichas/graphify.md) · [GitHub](https://github.com/Graphify-Labs/graphify)
 
 #### 📊 codegraph
@@ -2106,7 +2106,7 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install --save-dev --save-exact @biomejs/biome` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: sustituir ESLint y Prettier en un proyecto web por una sola herramienta; formatear y revisar el código que genera un agente antes de abrir un PR — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
-**Combina con:** [pre-commit](human/fichas/pre-commit.md) · [tailwindcss](human/fichas/tailwindcss.md) · [Claude Code](human/fichas/claude-code.md)<br>
+**Combina con:** [pre-commit](human/fichas/pre-commit.md) · [tailwindcss](human/fichas/tailwindcss.md) · [Claude Code](human/fichas/claude-code.md) · [Knip](human/fichas/knip.md)<br>
 **Más:** [ficha completa](human/fichas/biome.md) · [GitHub](https://github.com/biomejs/biome)
 
 #### 📚 Vitest
@@ -2115,7 +2115,7 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install -D vitest` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía — **Evita si:** Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright<br>
-**Combina con:** [playwright](human/fichas/playwright.md) · [Semgrep](human/fichas/semgrep.md) · [SonarQube Community Build](human/fichas/sonarqube.md)<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [Semgrep](human/fichas/semgrep.md) · [SonarQube Community Build](human/fichas/sonarqube.md) · [Knip](human/fichas/knip.md) · [dependency-cruiser](human/fichas/dependency-cruiser.md)<br>
 **Más:** [ficha completa](human/fichas/vitest.md) · [GitHub](https://github.com/vitest-dev/vitest)
 
 #### 🖥️ pre-commit
@@ -2127,6 +2127,15 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Combina con:** [Ruff](human/fichas/ruff.md) · [Gitleaks](human/fichas/gitleaks.md) · [TruffleHog](human/fichas/trufflehog.md) · [Biome](human/fichas/biome.md) · [Semgrep](human/fichas/semgrep.md) · [Trivy](human/fichas/trivy.md)<br>
 **Más:** [ficha completa](human/fichas/pre-commit.md) · [GitHub](https://github.com/pre-commit/pre-commit)
 
+#### 🖥️ Knip
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟢 fácil · ⭐ 12.8k<br>
+**Qué es:** Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `npm run knip` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar un archivo auxiliar que quedó sin uso en una aplicación de ejemplo.; Revisar una dependencia tras sustituir la función que la utilizaba — **Evita si:** Si necesitas verificar si una función devuelve el valor correcto, usa una prueba de comportamiento<br>
+**Combina con:** [Biome](human/fichas/biome.md) · [Vitest](human/fichas/vitest.md) · [pre-commit](human/fichas/pre-commit.md)<br>
+**Más:** [ficha completa](human/fichas/knip.md) · [GitHub](https://github.com/webpro-nl/knip)
+
 #### ⚙️ SonarQube Community Build
 **Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟡 medio · ⭐ 11.2k<br>
 **Qué es:** Plataforma de inspección continua de calidad y seguridad del código: análisis estático de bugs, vulnerabilidades y mantenibilidad en muchos lenguajes.<br>
@@ -2135,6 +2144,15 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Elige si:** Tu objetivo encaja con estos ejemplos: vigilar la calidad y seguridad de un repositorio en cada PR; revisar el código generado por IA con reglas consistentes antes de fusionarlo — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
 **Combina con:** [Ruff](human/fichas/ruff.md) · [Claude Code](human/fichas/claude-code.md) · [coolify](human/fichas/coolify.md) · [Vitest](human/fichas/vitest.md)<br>
 **Más:** [ficha completa](human/fichas/sonarqube.md) · [GitHub](https://github.com/SonarSource/sonarqube)
+
+#### 🖥️ dependency-cruiser
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟡 medio · ⭐ 7.5k<br>
+**Qué es:** Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `npm install --save-dev dependency-cruiser` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño — **Evita si:** Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip<br>
+**Combina con:** [graphify](human/fichas/graphify.md) · [Vitest](human/fichas/vitest.md) · [pre-commit](human/fichas/pre-commit.md)<br>
+**Más:** [ficha completa](human/fichas/dependency-cruiser.md) · [GitHub](https://github.com/sverweij/dependency-cruiser)
 
 #### 🛡️ SWE-bench
 **Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🔴 pesado · ⭐ 6.2k<br>
@@ -3275,7 +3293,7 @@ cp .env.example .env          # sensible defaults — no keys needed
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install leaflet@beta` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: añadir un mapa con marcadores y popups a una web; publicar datos GeoJSON propios sobre un mapa base de OpenStreetMap — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
-**Combina con:** [WebODM](human/fichas/webodm.md) · [QGIS](human/fichas/qgis.md) · [Claude Code](human/fichas/claude-code.md) · [NiceGUI](human/fichas/nicegui.md)<br>
+**Combina con:** [WebODM](human/fichas/webodm.md) · [QGIS](human/fichas/qgis.md) · [Claude Code](human/fichas/claude-code.md) · [NiceGUI](human/fichas/nicegui.md) · [Natural Earth Vector](human/fichas/natural-earth-vector.md)<br>
 **Más:** [ficha completa](human/fichas/leaflet.md) · [GitHub](https://github.com/Leaflet/Leaflet)
 
 #### 🖥️ QGIS
@@ -3284,7 +3302,7 @@ cp .env.example .env          # sensible defaults — no keys needed
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/qgis/QGIS.git` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: preparar y analizar capas geográficas para un estudio o mapa impreso; publicar servicios de mapas WMS/WFS con QGIS Server — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
-**Combina con:** [Leaflet](human/fichas/leaflet.md) · [MapLibre GL JS](human/fichas/maplibre.md) · [WebODM](human/fichas/webodm.md) · [DuckDB](human/fichas/duckdb.md)<br>
+**Combina con:** [Leaflet](human/fichas/leaflet.md) · [MapLibre GL JS](human/fichas/maplibre.md) · [WebODM](human/fichas/webodm.md) · [DuckDB](human/fichas/duckdb.md) · [Natural Earth Vector](human/fichas/natural-earth-vector.md)<br>
 **Más:** [ficha completa](human/fichas/qgis.md) · [GitHub](https://github.com/qgis/QGIS)
 
 #### 📚 deck.gl
@@ -3302,7 +3320,7 @@ cp .env.example .env          # sensible defaults — no keys needed
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/maplibre/maplibre-gl-js/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: publicar mapas vectoriales con estilo propio sin depender de un proveedor; crear mapas 3D con edificios y terreno en una web — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
-**Combina con:** [deck.gl](human/fichas/deck-gl.md) · [kepler.gl](human/fichas/kepler-gl.md) · [QGIS](human/fichas/qgis.md)<br>
+**Combina con:** [deck.gl](human/fichas/deck-gl.md) · [kepler.gl](human/fichas/kepler-gl.md) · [QGIS](human/fichas/qgis.md) · [Natural Earth Vector](human/fichas/natural-earth-vector.md)<br>
 **Más:** [ficha completa](human/fichas/maplibre.md) · [GitHub](https://github.com/maplibre/maplibre-gl-js)
 
 #### 🖥️ kepler.gl
@@ -3332,6 +3350,15 @@ docker run -ti --rm -v c:/Users/youruser/datasets:/datasets opendronemap/odm --p
 **Elige si:** Tu objetivo encaja con estos ejemplos: Procesar imágenes de dron desde una interfaz; Comparar resultados de dos vuelos de práctica — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [blender](human/fichas/blender.md) · [three.js](human/fichas/three-js.md) · [marimo](human/fichas/marimo.md) · [Leaflet](human/fichas/leaflet.md) · [QGIS](human/fichas/qgis.md)<br>
 **Más:** [ficha completa](human/fichas/webodm.md) · [GitHub](https://github.com/WebODM/WebODM)
+
+#### 📂 Natural Earth Vector
+**Etiquetas:** Ejecución 🏠 local · Rol 📂 catálogo/recurso · Setup 🟢 fácil · ⭐ 2.3k<br>
+**Qué es:** Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Arranque:** [Instrucciones originales](https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson); no se deduce un paquete por el nombre.<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla — **Evita si:** Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica<br>
+**Combina con:** [QGIS](human/fichas/qgis.md) · [Leaflet](human/fichas/leaflet.md) · [MapLibre GL JS](human/fichas/maplibre.md)<br>
+**Más:** [ficha completa](human/fichas/natural-earth-vector.md) · [GitHub](https://github.com/nvkelso/natural-earth-vector)
 
 #### 🧑‍💻 GlobalBuildingAtlas
 **Etiquetas:** Ejecución 🏠 local · Rol 📂 catálogo/recurso · Setup 🔴 pesado · ⭐ 2.3k<br>

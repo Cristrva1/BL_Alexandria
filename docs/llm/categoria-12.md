@@ -1,6 +1,6 @@
 # Alexandría para agentes · Editar, grabar y generar video
 
-Categoría 12 completa (24 repos, 2 subcategorías). Generado el 2026-12-09 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 12 completa (24 repos, 2 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=12 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -31,7 +31,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `shotcut` | edicion | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de… | 1 Básico | 60 | GPL-3.0 (OSI copyleft) | alternativa |
 | `kdenlive` | edicion | Editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | alternativa |
 | `davinci-resolve-mcp` | edicion | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `pysubs2` | edicion | Convierte formatos de subtítulos y ajusta sus tiempos en lote desde Python o la… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
+| `pysubs2` | edicion | Convierte formatos de subtítulos y ajusta sus tiempos en lote desde Python o la… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
 | `openrv` | edicion | Reproductor de revisión de video y secuencias de imágenes para comparar tomas y… | 1 Básico | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `libass` | edicion | Dibuja subtítulos ASS y SSA con estilos, posiciones y tiempos en programas de… | 3 Avanzado | 46 | ISC (OSI permisiva) | sin grupo |
 | `moneyprinterturbo` | generativo | App que genera videos cortos a partir de un tema: guion con LLM, material de… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
@@ -201,7 +201,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pysubs2 (`pysubs2`)
 
-- **Repo:** https://github.com/tkarabela/pysubs2 · MIT · nivel 2 · 51/100
+- **Repo:** https://github.com/tkarabela/pysubs2 · MIT · nivel 2 · 50/100
 - **Qué es:** pysubs2 es una biblioteca Python y una utilidad de terminal para transformar archivos de subtítulos.
 - **Cuándo elegirlo:** Casos: Convertir un archivo ASS de edición a SRT para compartirlo con un reproductor.; Corregir un desfase constante de los subtítulos en varios clips propios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Python 3.12 o posterior y entorno virtual.; Un archivo de subtítulos de ejemplo..

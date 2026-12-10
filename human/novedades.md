@@ -6,6 +6,9 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-10 | [Natural Earth Vector](fichas/natural-earth-vector.md) | Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-10 | [Knip](fichas/knip.md) | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-10 | [dependency-cruiser](fichas/dependency-cruiser.md) | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-09 | [LangExtract](fichas/langextract.md) | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento original para que puedas comprobar cada dato. | API de IA opcional |
 | 2026-12-08 | [Vitest](fichas/vitest.md) | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu proyecto devuelve el resultado esperado. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-08 | [VHS](fichas/vhs.md) | Graba demostraciones reproducibles de terminal desde un guion de texto y las exporta como GIF, MP4 o WebM. | Sin clave propia de API de IA en la ruta básica |

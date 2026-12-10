@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -225,17 +225,17 @@
    "titulo": "Entender y empaquetar código para agentes",
    "repos": 7,
    "archivo": "categoria-7-codigo.md",
-   "caracteres": 14480,
-   "tokens_estimados": 4138
+   "caracteres": 14514,
+   "tokens_estimados": 4147
   },
   {
    "cat": 7,
    "sub": "calidad",
    "titulo": "Calidad, seguridad y benchmarks de código",
-   "repos": 11,
+   "repos": 13,
    "archivo": "categoria-7-calidad.md",
-   "caracteres": 18027,
-   "tokens_estimados": 5151
+   "caracteres": 20687,
+   "tokens_estimados": 5911
   },
   {
    "cat": 7,
@@ -250,10 +250,10 @@
    "cat": 7,
    "sub": null,
    "titulo": "Entender código y comprobar su calidad",
-   "repos": 29,
+   "repos": 31,
    "archivo": "categoria-7.md",
-   "caracteres": 44103,
-   "tokens_estimados": 12601
+   "caracteres": 46817,
+   "tokens_estimados": 13377
   },
   {
    "cat": 8,
@@ -394,19 +394,19 @@
    "cat": 10,
    "sub": "geoespacial",
    "titulo": "Datos geoespaciales, fotogrametría y mapas",
-   "repos": 8,
+   "repos": 9,
    "archivo": "categoria-10-geoespacial.md",
-   "caracteres": 15069,
-   "tokens_estimados": 4306
+   "caracteres": 16454,
+   "tokens_estimados": 4702
   },
   {
    "cat": 10,
    "sub": null,
    "titulo": "Dashboards, analítica y mapas",
-   "repos": 34,
+   "repos": 35,
    "archivo": "categoria-10.md",
-   "caracteres": 55997,
-   "tokens_estimados": 16000
+   "caracteres": 57396,
+   "tokens_estimados": 16399
   },
   {
    "cat": 11,
