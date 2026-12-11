@@ -39,9 +39,13 @@ packages = ["src/repo_intelligence"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+markers = [
+    "serie: sensible a la carga o a puertos compartidos; se ejecuta fuera de la fase en paralelo (ADR-0001)",
+]
 
 [dependency-groups]
 dev = [
     "playwright>=1.50",
     "pytest>=9.1.1",
+    "pytest-xdist>=3.8",
 ]

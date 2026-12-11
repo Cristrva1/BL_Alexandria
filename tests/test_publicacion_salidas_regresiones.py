@@ -153,6 +153,7 @@ def test_web_and_agent_docs_share_the_canonical_repo_url(catalog):
         assert "https://github.com/example/pdf-mirror" not in text
 
 
+@pytest.mark.serie  # navegador con esperas de Playwright (ADR-0001)
 def test_repo_deep_links_on_first_load_in_chromium(catalog):
     root, _, _ = catalog
     site = root / "web"

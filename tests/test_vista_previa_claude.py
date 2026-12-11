@@ -11,6 +11,8 @@ import subprocess
 import time
 from unittest.mock import patch
 
+import pytest
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / ".claude/launch.json").read_text(encoding="utf8"))["configurations"][0]
@@ -70,6 +72,7 @@ def puertos_disponibles(cantidad):
         return [puerto.getsockname()[1] for puerto in sockets]
 
 
+@pytest.mark.serie  # reserva puertos libres y los reabre (ADR-0001)
 def test_vistas_aisladas_sirven_sus_docs_en_dos_puertos(tmp_path):
     primero, segundo = tmp_path / "checkout uno", tmp_path / "checkout dos"
     preparar_checkout(primero, b"vista uno")
@@ -92,6 +95,7 @@ def enlazar_directorio(origen, destino):
         origen.symlink_to(destino, target_is_directory=True)
 
 
+@pytest.mark.serie  # reserva un puerto libre y lo reabre (ADR-0001)
 def test_vista_no_expone_archivos_privados_listados_o_enlaces_afuera(tmp_path):
     docs = preparar_checkout(tmp_path, b"indice publico")
     fuera = tmp_path / "fuera"

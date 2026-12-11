@@ -1,6 +1,7 @@
 {
   "comandos": [
-    "uv run --locked --offline --no-python-downloads python -X utf8 -m pytest -q"
+    "uv run --locked --offline --no-python-downloads python -X utf8 -m pytest -q -n auto --maxprocesses=8 --dist loadfile -m \"not serie\"",
+    "uv run --locked --offline --no-python-downloads python -X utf8 -m pytest -q -m serie"
   ],
   "timeoutSegundos": 900
 }
