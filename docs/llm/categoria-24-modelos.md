@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos abiertos y fundacionales
 
-Categoría 24 «Modelos abiertos y entrenamiento» › subcategoría `modelos`. 7 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 24 «Modelos abiertos y entrenamiento» › subcategoría `modelos`. 7 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=24&sub=modelos · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,9 +21,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `timesfm` | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `laya` | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `deepseek-v3` | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código… | 3 Avanzado | 67 | MIT (OSI permisiva) | sin grupo |
-| `cosmos` | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 61 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
+| `cosmos` | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 60 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
 | `gemma` | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nemotron` | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 46 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nemotron` | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 45 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kimi-k2-7-code` | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos… | 3 Avanzado | 34 | Modified MIT; revisar condiciones (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cosmos (`cosmos`)
 
-- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 61/100
+- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 60/100
 - **Qué es:** NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar datos sintéticos para robótica; Estudiar generación de escenas físicas.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura; hardware prerequisites; API de IA: opcional; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura.
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Nemotron (NVIDIA) (`nemotron`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 46/100
+- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 45/100
 - **Qué es:** Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias).
 - **Cuándo elegirlo:** Casos: Explorar modelos abiertos de NVIDIA; Preparar un pipeline guiado de adaptación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin; hardware prerequisites; API de IA: opcional; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin.

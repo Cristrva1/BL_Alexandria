@@ -33,6 +33,7 @@ El cliente está hecho con Flutter (Dart) y Rust, y tiene apps para escritorio y
 | [Ollama](ollama.md) | IA local en el escritorio de AppFlowy, documentada en su guía de IA local con Ollama. | Instala Ollama, descarga los modelos que pide la guía y actívalo en los ajustes de AppFlowy. |
 | [coolify](coolify.md) | Autoalojar el backend de AppFlowy como servicio de un clic (Coolify documenta el servicio AppFlowy). | Instala Coolify, añade el servicio y apunta los clientes a tu URL. |
 | [markitdown](markitdown.md) | Convertir documentos existentes a Markdown para importarlos. (combinación por arquitectura) | Convierte con MarkItDown e importa los archivos en AppFlowy. |
+| [OpenProject Community](openproject.md) | Combinación recíproca: OpenProject Community lo enlaza como «Prepara la wiki o notas de trabajo del equipo». | Orden indicado desde OpenProject Community: sin orden específico |
 
 **Notas:** Alternativas (elige una): anytype-ts.
 

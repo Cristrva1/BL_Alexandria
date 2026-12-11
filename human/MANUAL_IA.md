@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-10. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-11. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -3494,6 +3494,7 @@ Listas defensivas para revisar autenticación, consultas SQL, registros y manejo
 3. Añade una prueba pequeña con datos de ejemplo para evitar regresiones.
 4. Si tu aplicación consulta una base de datos, elige una búsqueda sencilla. Comprueba en el código que la consulta contiene marcadores y que los valores se pasan por separado al controlador de la base de datos.
 5. En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas.
+6. En una copia de prueba con una cuenta ficticia, verifica que la aplicación cambie el identificador de sesión al iniciar sesión. Guarda la evidencia del cambio con los valores ocultos y comprueba que la sesión anterior queda invalidada.
 
 **Qué comprobar:** La revisión identifica el control, su ubicación y una evidencia que otra persona puede comprobar.
 
@@ -3519,6 +3520,7 @@ Listas defensivas para revisar autenticación, consultas SQL, registros y manejo
 - [Guía de OWASP para prevenir la inyección SQL](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) · 2026-12-02
 - [Parámetros de consultas SQLite en la documentación de Python](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) · 2026-12-02
 - [Gestión defensiva de sesiones de OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) · 2026-12-03
+- [OWASP, renovación del identificador de sesión al cambiar privilegios](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#renew-the-session-id-after-any-privilege-level-change) · 2026-12-11
 
 <a id="virustotal-ai"></a>
 
@@ -4961,3 +4963,18 @@ No inventes cifras, precios ni experiencias. No modifiques el sitio ni publiques
 Idea de partida: [Reel sobre SEO con preguntas largas y Claude](https://www.instagram.com/reel/DgewYKvCTvY/). Texto reescrito por Alexandría.
 
 Referencia oficial: [Ayuda de Search Console: filtros Custom (regex) con sintaxis RE2](https://support.google.com/webmasters/answer/17011165?hl=en) · 2026-12-05.
+
+### Simplificar código conservando lo que hace
+
+Cuando una parte de un proyecto funciona pero cuesta entenderla o mantenerla.
+
+```text
+Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.
+Antes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.
+Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.
+Ejecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.
+```
+
+**Resultado esperado:** Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.
+
+Idea de partida: [Martin Fowler, refactorizar mediante cambios pequeños que conservan el comportamiento](https://refactoring.com/). Texto reescrito por Alexandría.

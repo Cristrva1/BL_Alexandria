@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; requiere programar con él; dominio especializado
 
-**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,8 +48,8 @@ Grupo **Frameworks de deep learning**: JAX ocupa la posición 3 de 3 (alternativ
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
-| 2 | [PyTorch](pytorch.md) | 78 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
-| 3 | **JAX** (esta ficha) | 65 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
+| 2 | [PyTorch](pytorch.md) | 77 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
+| 3 | **JAX** (esta ficha) | 64 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

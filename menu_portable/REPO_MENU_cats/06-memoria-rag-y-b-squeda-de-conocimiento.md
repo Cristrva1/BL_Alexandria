@@ -336,7 +336,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** El grafo conserva relaciones temporales y sus fuentes
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `langgraph`, `mcp-neo4j`, `mirofish`, `neo4j-mcp`
-**Alternativas (elige una):** `cognee`, `graphrag`
+**Alternativas (elige una):** `cognee`, `graphrag`, `hindsight`
 
 ## `graphrag`
 role=library · exec=hybrid · setup=medium · mcp=False · prov=— · tags=rag,python
@@ -368,6 +368,37 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `litellm`, `mcp-neo4j`, `docling`, `graphify`, `scrapegraph-ai`, `kotaemon`
 **Alternativas (elige una):** `graphiti`, `cognee`, `lightrag`
+
+## `hindsight`
+role=platform · exec=hybrid · setup=heavy · mcp=True · prov=— · tags=memoria persistente,postgresql,ollama
+
+**Qué es:** Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible.
+**Stack:** Python, package.json, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado.
+- Claude Code: Herramienta MCP para el agente
+- Codex: Compatibilidad por confirmar
+- Antigravity: Compatibilidad por confirmar
+- Modelos locales: Modelos locales documentados. La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas.
+- Coste: El coste depende del proveedor o la ruta. MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias.
+- Equipo: Memoria y GPU según el modelo. Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio.
+**Repo:** https://github.com/hindsightai/hindsight
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.; Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados.
+**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Primera prueba propuesta:** Guarda la frase «La aplicación de muestra usa el tema oscuro» y consulta sus preferencias visuales.
+**Qué comprobar:** La recuperación incluye el recuerdo sobre el tema oscuro.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `ollama`, `hermes-agent`, `llama-index`
+**Alternativas (elige una):** `mem0`, `graphiti`
 
 ## `kotaemon`
 role=app · exec=hybrid · setup=medium · mcp=False · prov=— · tags=rag,python,docs,local
@@ -552,7 +583,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** La búsqueda devuelve la preferencia del usuario correcto
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `langgraph`, `crewai`, `qdrant`, `hermes-desktop`, `agents-towards-production`, `agno`
-**Alternativas (elige una):** `letta`, `cognee`, `supermemory`
+**Alternativas (elige una):** `letta`, `cognee`, `supermemory`, `hindsight`
 
 ## `mempalace`
 role=library · exec=local · setup=easy · mcp=True · prov=— · tags=memory,python

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -187,10 +187,10 @@
    "cat": 6,
    "sub": "memoria",
    "titulo": "Memoria persistente para agentes",
-   "repos": 11,
+   "repos": 12,
    "archivo": "categoria-6-memoria.md",
-   "caracteres": 21506,
-   "tokens_estimados": 6145
+   "caracteres": 22838,
+   "tokens_estimados": 6526
   },
   {
    "cat": 6,
@@ -214,10 +214,10 @@
    "cat": 6,
    "sub": null,
    "titulo": "Memoria, RAG y búsqueda de conocimiento",
-   "repos": 30,
+   "repos": 31,
    "archivo": "categoria-6.md",
-   "caracteres": 52140,
-   "tokens_estimados": 14898
+   "caracteres": 53482,
+   "tokens_estimados": 15281
   },
   {
    "cat": 7,
@@ -324,8 +324,8 @@
    "titulo": "Diseño visual, canvas y builders",
    "repos": 6,
    "archivo": "categoria-9-diseno.md",
-   "caracteres": 13261,
-   "tokens_estimados": 3789
+   "caracteres": 13254,
+   "tokens_estimados": 3787
   },
   {
    "cat": 9,
@@ -342,8 +342,8 @@
    "titulo": "Diseñar y construir interfaces web",
    "repos": 33,
    "archivo": "categoria-9.md",
-   "caracteres": 54096,
-   "tokens_estimados": 15457
+   "caracteres": 54089,
+   "tokens_estimados": 15455
   },
   {
    "cat": 10,
@@ -367,10 +367,10 @@
    "cat": 10,
    "sub": "graficos",
    "titulo": "Librerías de gráficos",
-   "repos": 5,
+   "repos": 6,
    "archivo": "categoria-10-graficos.md",
-   "caracteres": 9773,
-   "tokens_estimados": 2793
+   "caracteres": 10972,
+   "tokens_estimados": 3135
   },
   {
    "cat": 10,
@@ -403,10 +403,10 @@
    "cat": 10,
    "sub": null,
    "titulo": "Dashboards, analítica y mapas",
-   "repos": 35,
+   "repos": 36,
    "archivo": "categoria-10.md",
-   "caracteres": 56713,
-   "tokens_estimados": 16204
+   "caracteres": 57923,
+   "tokens_estimados": 16550
   },
   {
    "cat": 11,
@@ -529,10 +529,10 @@
    "cat": 14,
    "sub": "cuant",
    "titulo": "Modelos y backtesting cuantitativo",
-   "repos": 9,
+   "repos": 11,
    "archivo": "categoria-14-cuant.md",
-   "caracteres": 16846,
-   "tokens_estimados": 4814
+   "caracteres": 19329,
+   "tokens_estimados": 5523
   },
   {
    "cat": 14,
@@ -556,10 +556,10 @@
    "cat": 14,
    "sub": null,
    "titulo": "Investigar finanzas y mercados",
-   "repos": 24,
+   "repos": 26,
    "archivo": "categoria-14.md",
-   "caracteres": 40531,
-   "tokens_estimados": 11581
+   "caracteres": 43029,
+   "tokens_estimados": 12295
   },
   {
    "cat": 15,
@@ -567,8 +567,8 @@
    "titulo": "Notas, bóvedas y conocimiento personal",
    "repos": 19,
    "archivo": "categoria-15-notas.md",
-   "caracteres": 32113,
-   "tokens_estimados": 9176
+   "caracteres": 32142,
+   "tokens_estimados": 9184
   },
   {
    "cat": 15,
@@ -610,10 +610,10 @@
    "cat": 15,
    "sub": "personal",
    "titulo": "Herramientas y organización personal",
-   "repos": 9,
+   "repos": 10,
    "archivo": "categoria-15-personal.md",
-   "caracteres": 16790,
-   "tokens_estimados": 4798
+   "caracteres": 17932,
+   "tokens_estimados": 5124
   },
   {
    "cat": 15,
@@ -628,10 +628,10 @@
    "cat": 15,
    "sub": null,
    "titulo": "Organizar notas, archivos y servicios personales",
-   "repos": 51,
+   "repos": 52,
    "archivo": "categoria-15.md",
-   "caracteres": 78557,
-   "tokens_estimados": 22445
+   "caracteres": 79738,
+   "tokens_estimados": 22783
   },
   {
    "cat": 16,
@@ -827,8 +827,8 @@
    "titulo": "Comunidades,chat y llamadas",
    "repos": 6,
    "archivo": "categoria-17-comunidades.md",
-   "caracteres": 10849,
-   "tokens_estimados": 3100
+   "caracteres": 10878,
+   "tokens_estimados": 3109
   },
   {
    "cat": 17,
@@ -836,8 +836,8 @@
    "titulo": "WhatsApp, mensajería y chatbots",
    "repos": 18,
    "archivo": "categoria-17.md",
-   "caracteres": 31468,
-   "tokens_estimados": 8991
+   "caracteres": 31497,
+   "tokens_estimados": 9000
   },
   {
    "cat": 18,
@@ -1230,10 +1230,10 @@
    "cat": 29,
    "sub": "stt",
    "titulo": "Transcripción (voz a texto)",
-   "repos": 7,
+   "repos": 8,
    "archivo": "categoria-29-stt.md",
-   "caracteres": 13769,
-   "tokens_estimados": 3935
+   "caracteres": 14773,
+   "tokens_estimados": 4221
   },
   {
    "cat": 29,
@@ -1268,17 +1268,17 @@
    "titulo": "Procesamiento y limpieza de audio",
    "repos": 7,
    "archivo": "categoria-29-audio.md",
-   "caracteres": 12954,
-   "tokens_estimados": 3702
+   "caracteres": 12977,
+   "tokens_estimados": 3708
   },
   {
    "cat": 29,
    "sub": null,
    "titulo": "Audio, transcripción, voz y música",
-   "repos": 34,
+   "repos": 35,
    "archivo": "categoria-29.md",
-   "caracteres": 58316,
-   "tokens_estimados": 16662
+   "caracteres": 59349,
+   "tokens_estimados": 16957
   },
   {
    "cat": 30,
@@ -1358,8 +1358,8 @@
    "titulo": "Herramientas de navegación para agentes",
    "repos": 8,
    "archivo": "categoria-32-agentes-web.md",
-   "caracteres": 16016,
-   "tokens_estimados": 4577
+   "caracteres": 16067,
+   "tokens_estimados": 4591
   },
   {
    "cat": 32,
@@ -1385,8 +1385,8 @@
    "titulo": "Navegadores y automatización web",
    "repos": 20,
    "archivo": "categoria-32.md",
-   "caracteres": 34510,
-   "tokens_estimados": 9861
+   "caracteres": 34561,
+   "tokens_estimados": 9875
   }
  ]
 }

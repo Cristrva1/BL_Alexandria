@@ -1,6 +1,6 @@
 # Alexandría para agentes · Procesamiento y limpieza de audio
 
-Categoría 29 «Audio, transcripción, voz y música» › subcategoría `audio`. 7 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 29 «Audio, transcripción, voz y música» › subcategoría `audio`. 7 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=29&sub=audio · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -38,7 +38,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/audacity/audacity/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Descarga Audacity desde su web, graba o importa un audio y aplica reducción de ruido y normalización. Éxito: Exportas un MP3 o WAV más limpio.
-- **Combina con:** `ffmpeg` [12/edicion], `demucs`, `whisper-cpp` [29/stt], `audiocraft` [29/musica], `yue` [29/musica]
+- **Combina con:** `ffmpeg` [12/edicion], `demucs`, `whisper-cpp` [29/stt], `audiocraft` [29/musica], `yue` [29/musica], `openwhispr` [29/stt]
 
 ### pyannote.audio (`pyannote-audio`)
 

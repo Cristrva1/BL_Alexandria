@@ -380,9 +380,9 @@ role=skill · exec=hybrid · setup=easy · mcp=False · prov=— · tags=browser
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Dentro del agente: skills o instrucciones
-- Modelos locales: La función básica no necesita un modelo. Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo
-- Coste: El coste depende del proveedor o la ruta. El CLI no necesita API de IA propia; el agente usa su modelo o plan
-- Equipo: Preparación según la ruta elegida. Node; navegador; agente con shell; aplicación de prueba
+- Modelos locales: La función básica no necesita un modelo. El CLI controla el navegador con comandos. En la prueba manual no interviene un modelo.
+- Coste: El coste depende del proveedor o la ruta. Puedes probar el CLI sobre la demo con Node.js y un navegador. El plan del asistente se consume solo si le pides que dirija la prueba.
+- Equipo: Preparación según la ruta elegida. Node.js 20 o posterior, una terminal y un navegador compatible.
 **Repo:** https://github.com/microsoft/playwright-cli
 
 **Instalación** [+]:
@@ -396,8 +396,8 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Probar un flujo con un agente; Registrar una secuencia de navegación
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Instala sus skills y abre una página de prueba para obtener snapshot antes de pulsar un control
-**Qué comprobar:** Puedes usar referencias del snapshot y comprobar el resultado
+**Primera prueba propuesta:** Abre la demo de TodoMVC y añade una tarea inventada siguiendo el ejemplo Manual walkthrough.
+**Qué comprobar:** La tarea aparece en el snapshot YAML y en la lista visible de la demo.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `playwright`, `claude-code`, `playwright-mcp`
 **Alternativas (elige una):** `agent-browser`

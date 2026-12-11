@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos y backtesting cuantitativo
 
-Categoría 14 «Investigar finanzas y mercados» › subcategoría `cuant`. 9 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 «Investigar finanzas y mercados» › subcategoría `cuant`. 11 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14&sub=cuant · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,15 +18,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `openbb` | Plataforma abierta de datos financieros (ODP): conecta fuentes públicas y con… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nautilus-trader` | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 71 | LGPL-3.0 (OSI copyleft) | sin grupo |
-| `yfinance` | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `qlib` | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 65 | MIT (OSI permisiva) | sin grupo |
+| `openbb` | Plataforma abierta de datos financieros (ODP): conecta fuentes públicas y con… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nautilus-trader` | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 72 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `yfinance` | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `qlib` | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 64 | MIT (OSI permisiva) | sin grupo |
+| `ta-lib-python` | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 61 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `lumibot` | Framework de Python para desarrollar estrategias, realizar backtesting y… | 2 Intermedio | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `vectorbt` | Biblioteca de análisis cuantitativo para explorar señales y comparar… | 2 Intermedio | 56 | Apache-2.0 + Commons Clause (source-available) | recomendado |
-| `finrl` | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 54 | MIT (OSI permisiva) | sin grupo |
-| `backtesting-py` | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `prediction-market-backtesting` | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 32 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
+| `finrl` | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
+| `backtesting-py` | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `quantstats` | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `prediction-market-backtesting` | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 33 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -34,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenBB Open Data Platform (`openbb`)
 
-- **Repo:** https://github.com/openbq-org/OpenBB · Apache-2.0 · nivel 2 · 74/100
+- **Repo:** https://github.com/openbq-org/OpenBB · Apache-2.0 · nivel 2 · 73/100
 - **Qué es:** Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio…
 - **Cuándo elegirlo:** Casos: descargar series de precios o datos macro en un DataFrame para análisis; dar a un agente acceso a datos financieros mediante el servidor MCP de OpenBB.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -45,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### nautilus_trader (`nautilus-trader`)
 
-- **Repo:** https://github.com/nautechsystems/nautilus_trader · LGPL-3.0 · nivel 2 · 71/100
+- **Repo:** https://github.com/nautechsystems/nautilus_trader · LGPL-3.0 · nivel 2 · 72/100
 - **Qué es:** NautilusTrader, motor de trading y backtesting de alto rendimiento nativo en Rust con API de Python, de Nautech Systems. Licencia LGPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar un motor orientado a eventos; Comparar simulaciones con datos registrados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba; hardware prerequisites; API de IA: no; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba.
@@ -56,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### yfinance (`yfinance`)
 
-- **Repo:** https://github.com/ranaroussi/yfinance · Apache-2.0 · nivel 2 · 70/100
+- **Repo:** https://github.com/ranaroussi/yfinance · Apache-2.0 · nivel 2 · 72/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, pensada para investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.
 - **Cuándo elegirlo:** Casos: descargar históricos de precios para un estudio o backtest; obtener fundamentales y dividendos de una cartera en un cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -67,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### qlib (`qlib`)
 
-- **Repo:** https://github.com/microsoft/qlib · MIT · nivel 3 · 65/100
+- **Repo:** https://github.com/microsoft/qlib · MIT · nivel 3 · 64/100
 - **Qué es:** Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar modelos sobre datos temporales; Investigar un pipeline cuantitativo reproducible.
 - **Requisitos:** nivel 3: preparación pesada; Python compatible con baseline; datos históricos; dependencias del modelo; hardware prerequisites; API de IA: opcional; Python compatible con baseline; datos históricos; dependencias del modelo.
@@ -75,6 +77,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Ejecuta una baseline pequeña sobre un periodo de prueba separado y revisa predicciones y evaluación Éxito: Puedes reproducir resultados sin mezclar datos futuros
 - **Combina con:** `mlflow` [23/observabilidad], `finrl`, `marimo` [25/apps], `finceptterminal` [14/agentes], `machine-learning-for-trading` [14/aprender]
 - **Riesgos y avisos:** Sin alternativas declaradas. Revisa la guía de migración de artefactos antes de actualizar desde el código. Los baselines no comparten siempre versiones de Python; los cambios recientes del recorder requieren revisar la migración.
+
+### TA-Lib para Python (`ta-lib-python`)
+
+- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 61/100
+- **Qué es:** Una librería de Python que expone las funciones de análisis técnico de TA-Lib.
+- **Cuándo elegirlo:** Casos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install TA-Lib` — fuente: https://ta-lib.github.io/ta-lib-python/install.html
+- **Primera prueba propuesta (no ejecutada):** Aplica una media de tres observaciones a la serie inventada del 1 al 5. Éxito: Obtienes dos valores ausentes y luego 2, 3 y 4.
+- **Combina con:** `pandas` [25/datos], `vectorbt`, `backtesting-py`
 
 ### lumibot (`lumibot`)
 
@@ -101,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FinRL (`finrl`)
 
-- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 54/100
+- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 55/100
 - **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
 - **Cuándo elegirlo:** Casos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python y dependencias de la guía; datos; entorno de entrenamiento; hardware prerequisites; API de IA: no; Python y dependencias de la guía; datos; entorno de entrenamiento.
@@ -119,19 +131,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Backtesting.py (`backtesting-py`)
 
-- **Repo:** https://github.com/kernc/backtesting.py · AGPL-3.0 · nivel 2 · 52/100 · alternativa en «Backtesting en Python»
+- **Repo:** https://github.com/kernc/backtesting.py · AGPL-3.0 · nivel 2 · 51/100 · alternativa en «Backtesting en Python»
 - **Qué es:** Biblioteca de backtesting de código abierto (AGPL-3.0) creada por kernc. Madura, con ritmo de cambios bajo (último push en agosto de 2026).
 - **Cuándo elegirlo:** Casos: probar una estrategia de cruce de medias sobre datos históricos; optimizar parámetros de una estrategia y ver el resultado en un gráfico interactivo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install backtesting` — fuente: https://github.com/kernc/backtesting.py/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install backtesting` y ejecuta el ejemplo SmaCross de la documentación. Éxito: Obtienes estadísticas del backtest y un gráfico interactivo con operaciones.
-- **Combina con:** `yfinance`, `jupyterlab` [25/datos], `claude-code` [20/terminal], `openbb`
+- **Combina con:** `yfinance`, `jupyterlab` [25/datos], `claude-code` [20/terminal], `openbb`, `ta-lib-python`, `quantstats`
 - **Alternativas:** `vectorbt`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): vectorbt. Los resultados de backtest no anticipan resultados reales.
 
+### QuantStats (`quantstats`)
+
+- **Repo:** https://github.com/ranaroussi/quantstats · Apache-2.0 · nivel 2 · 50/100
+- **Qué es:** Una biblioteca Python para resumir el comportamiento de una cartera o de una simulación.
+- **Cuándo elegirlo:** Casos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml, requirements.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install quantstats --upgrade --no-cache-dir` — fuente: https://github.com/ranaroussi/quantstats/tree/v0.0.86
+- **Primera prueba propuesta (no ejecutada):** Genera el informe HTML con dos series ficticias e introduce una caída visible en una de ellas. Éxito: El archivo abre y muestra la caída en el gráfico de drawdown.
+- **Combina con:** `pandas` [25/datos], `vectorbt`, `backtesting-py`
+
 ### Prediction Market Backtesting (`prediction-market-backtesting`)
 
-- **Repo:** https://github.com/evan-kolberg/prediction-market-backtesting · MIT y LGPL-3.0-or-later según archivo · nivel 2 · 32/100
+- **Repo:** https://github.com/evan-kolberg/prediction-market-backtesting · MIT y LGPL-3.0-or-later según archivo · nivel 2 · 33/100
 - **Qué es:** Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.
 - **Cuándo elegirlo:** Casos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Cargo.toml, Makefile; API de IA: no; Entorno compatible con NautilusTrader y datos históricos de una muestra..

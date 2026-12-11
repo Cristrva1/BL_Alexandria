@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,7 +49,7 @@ Grupo **Aplicaciones web vulnerables para practicar**: OWASP Juice Shop ocupa la
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OWASP Juice Shop** (esta ficha) ⭐ recomendado | 75 | Si quieres retos tipo CTF sobre una tienda moderna en JavaScript. |
+| 1 | **OWASP Juice Shop** (esta ficha) ⭐ recomendado | 74 | Si quieres retos tipo CTF sobre una tienda moderna en JavaScript. |
 | 2 | [WebGoat](webgoat.md) | 58 | Si prefieres lecciones guiadas paso a paso sobre una aplicación Java. |
 
 ## Acceso, coste y equipo

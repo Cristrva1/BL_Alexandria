@@ -61,7 +61,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala con `pip install backtesting` y ejecuta el ejemplo SmaCross de la documentación.
 **Qué comprobar:** Obtienes estadísticas del backtest y un gráfico interactivo con operaciones.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `yfinance`, `jupyterlab`, `claude-code`, `openbb`
+**Combina con:** `yfinance`, `jupyterlab`, `claude-code`, `openbb`, `ta-lib-python`, `quantstats`
 **Alternativas (elige una):** `vectorbt`
 
 ## `ccxt`
@@ -617,6 +617,66 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes separar datos del periodo, análisis visual y decisión generada
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `langgraph`, `langchain`, `langfuse`
+
+## `quantstats`
+role=library · exec=local · setup=medium · mcp=False · prov=— · tags=rendimientos,informes,python
+
+**Qué es:** Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia.
+**Stack:** Python, pyproject.toml, requirements.txt
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba prescinde de claves de API de IA.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El ejercicio básico funciona sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Biblioteca Apache-2.0. Usa series que construyas tú para que la prueba no dependa de un proveedor de datos.
+- Equipo: Equipo normal; revisar dependencias. Python 3.10 o posterior y sus dependencias en un equipo normal. Los ejercicios pequeños caben en un portátil.
+**Repo:** https://github.com/ranaroussi/quantstats
+
+**Instalación** [+]:
+
+```
+pip install quantstats --upgrade --no-cache-dir
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Genera el informe HTML con dos series ficticias e introduce una caída visible en una de ellas.
+**Qué comprobar:** El archivo abre y muestra la caída en el gráfico de drawdown.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `pandas`, `vectorbt`, `backtesting-py`
+
+## `ta-lib-python`
+role=library · exec=local · setup=medium · mcp=False · prov=— · tags=indicadores,python,series temporales
+
+**Qué es:** Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python.
+**Stack:** Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba prescinde de claves de API de IA.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El ejercicio básico funciona sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. La librería BSD-2-Clause y los datos ficticios permiten una prueba sin compra.
+- Equipo: Equipo normal; revisar dependencias. Python y NumPy en un equipo normal. El soporte de paquetes binarios depende de sistema, arquitectura y versión de Python.
+**Repo:** https://github.com/TA-Lib/ta-lib-python
+
+**Instalación** [+]:
+
+```
+pip install TA-Lib
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Aplica una media de tres observaciones a la serie inventada del 1 al 5.
+**Qué comprobar:** Obtienes dos valores ausentes y luego 2, 3 y 4.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `pandas`, `vectorbt`, `backtesting-py`
 
 ## `tradingagents`
 role=runtime · exec=cloud · setup=medium · mcp=False · prov=— · tags=finanzas,agent,finance,llm,multiagent,trading,python

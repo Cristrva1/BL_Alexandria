@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-10 · 980 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-11 · 986 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **980 repos** de IA y
+proyecto concreto. Tienes un menú curado de **986 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -375,7 +375,7 @@ Detalle: `REPO_MENU_cats/05-conectar-herramientas-con-mcp.md`
 - `servers` [D|hyb|M|?] — Colección oficial de implementaciones de referencia de servidores MCP mantenida por el steering group, con enl — tags: mcp,typescript
 - `unity-mcp` [R|loc|M|?] — Servidor MCP que permite a un asistente operar escenas, scripts y recursos dentro de un proyecto del editor Un — tags: servidores,mcp,c
 
-### 6. Memoria, RAG y búsqueda de conocimiento (30)
+### 6. Memoria, RAG y búsqueda de conocimiento (31)
 Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 
 - `agentic-rag-for-dummies` [L|hyb|M|+] — Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta local basada en Ollama. — tags: rag,template,jupyter-notebook — prov: local
@@ -388,14 +388,15 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `engram` [R|loc|E|+] — Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. — tags: memory,mcp,coding-agent,go — prov: mcp — alt: claude-mem,agentmemory
 - `faiss` [L|loc|M|?] — Librería de Meta para búsqueda de similitud y clustering de vectores densos, en CPU y GPU. — tags: vector-db,python,cpp — alt: qdrant,chroma
 - `flagembedding` [L|loc|M|?] — Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de
-- `graphiti` [L|hyb|M|+] — Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes. — tags: memory,rag,python — prov: openai,anthropic — alt: cognee,graphrag
+- `graphiti` [L|hyb|M|+] — Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes. — tags: memory,rag,python — prov: openai,anthropic — alt: cognee,graphrag,hindsight
 - `graphrag` [L|hyb|M|+] — Sistema de RAG de Microsoft que recupera información sobre un grafo de conocimiento extraído del corpus, en lu — tags: rag,python — alt: graphiti,cognee,lightrag
+- `hindsight` [P|hyb|H|?] — Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la informació — tags: memoria persistente,postgresql,ollama — alt: mem0,graphiti
 - `kotaemon` [A|hyb|M|+] — Interfaz RAG limpia y personalizable para chatear con documentos, con modelos locales o por API y soporte de G — tags: rag,python,docs,local
 - `lancedb` [L|loc|E|+] — Base de datos vectorial embebida sobre el formato columnar Lance: búsqueda vectorial, de texto completo y SQL — tags: vector-db,rag,rust,library — alt: chroma
 - `letta` [P|hyb|M|+] — Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente ree — tags: memory,agents,typescript — prov: openai,anthropic,local — alt: mem0,cognee
 - `lightrag` [L|hyb|M|+] — RAG simple y rápido que combina grafo de conocimiento y vectores, de la Universidad de Hong Kong. — tags: rag,python — prov: openai,local — alt: graphrag,ragflow,pageindex
 - `meilisearch` [P|hyb|E|+] — Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e híbrida, facetas, tolerancia a errat — tags: rag,search,rust,docker
-- `mem0` [L|hyb|E|+] — Capa de memoria persistente para agentes y apps de IA que guarda, recupera y actualiza recuerdos del usuario y — tags: memory,python — alt: letta,cognee,supermemory
+- `mem0` [L|hyb|E|+] — Capa de memoria persistente para agentes y apps de IA que guarda, recupera y actualiza recuerdos del usuario y — tags: memory,python — alt: letta,cognee,supermemory,hindsight
 - `mempalace` [L|loc|E|+] — Memoria de IA local-first con almacenamiento verbatim y backend conectable, pensada para alto recall sin envia — tags: memory,python
 - `milvus` [R|loc|H|+] — Base de datos vectorial nativa de la nube para búsqueda a escala de miles de millones de vectores. — tags: vector-db,rag,go,docker — alt: qdrant,chroma,pgvector,weaviate
 - `onyx` [A|hyb|M|+] — Plataforma de chat y búsqueda con IA sobre fuentes de una organización, con conectores y control de acceso. — tags: rag,agent,python — prov: local — alt: anything-llm
@@ -518,7 +519,7 @@ Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 - `ui` [L|loc|E|?] — Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives dentro de tu repo en lugar de in — tags: ui,typescript — alt: mui,ant-design,daisyui
 - `ui-sdk` [L|loc|M|+] — Colección de comportamientos y recursos para que agentes construyan interfaces con patrones de interacción def — tags: ia-ui,library,typescript
 
-### 10. Dashboards, analítica y mapas (35)
+### 10. Dashboards, analítica y mapas (36)
 Detalle: `REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md`
 
 - `auto-ontology` [P|hyb|H|+] — Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a agentes por MCP, CLI y API para — tags: ontología,text-to-sql,capa semántica,mcp,postgres — alt: wrenai
@@ -535,6 +536,7 @@ Detalle: `REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md`
 - `grafana` [P|loc|E|?] — Plataforma de visualización y observabilidad para métricas, logs y trazas de múltiples fuentes. — tags: observability,dataviz,typescript,docker
 - `kepler.gl` [A|loc|E|+] — Herramienta web de exploración visual de grandes datos geográficos sin código, también usable como componente — tags: dataviz,typescript,app,maps
 - `leaflet` [L|loc|E|+] — Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de teselas, marcadores, GeoJSON y — tags: dataviz,javascript,library,maps — alt: maplibre
+- `lightweight-charts` [L|loc|M|?] — Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas par — tags: gráficos financieros,javascript,series temporales
 - `maigret` [A|loc|E|+] — Recopila un dossier sobre una persona a partir de un nombre de usuario comprobando miles de sitios y extrayend — tags: osint,python,cli,security — alt: sherlock
 - `maplibre` [L|loc|E|?] — Biblioteca abierta de mapas vectoriales interactivos en el navegador con renderizado GPU, nacida como fork de — tags: dataviz,typescript,library,maps — alt: leaflet
 - `matomo` [P|loc|M|+] — Alternativa open source a Google Analytics con control total de los datos. — tags: analytics,php — alt: umami,plausible
@@ -629,7 +631,7 @@ Detalle: `REPO_MENU_cats/13-pdf-ocr-y-procesamiento-de-documentos.md`
 - `unstructured` [L|hyb|M|+] — ETL open source que transforma documentos complejos en datos estructurados para LLM. — tags: docs,data,python — alt: docling,xberg,tika
 - `xberg` [L|hyb|E|+] — Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de 100 formatos, con OCR, transcri — tags: docs,rust,pdf,mcp — alt: tika,unstructured
 
-### 14. Investigar finanzas y mercados (24)
+### 14. Investigar finanzas y mercados (26)
 Detalle: `REPO_MENU_cats/14-investigar-finanzas-y-mercados.md`
 
 - `autohedge` [R|cld|H|+] — Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de trading automatizado. — tags: finanzas,ai,blackrock,finance,goldmansachs,hedgefund,jpmorgan,ml
@@ -652,12 +654,14 @@ Detalle: `REPO_MENU_cats/14-investigar-finanzas-y-mercados.md`
 - `py-sdk` [L|loc|M|+] — SDK Python de Polymarket para integrar funciones de su plataforma mediante las APIs y credenciales correspondi — tags: bots,library,python
 - `qlib` [P|loc|H|+] — Plataforma de Microsoft para investigación cuantitativa con datos, modelos y evaluación de estrategias. — tags: finanzas,algorithmic-trading,auto-quant,deep-learning,finance,fintech,investment,machine-learning
 - `quantharness` [R|cld|M|+] — Sistema experimental de agentes LLM que combina indicadores técnicos, patrones y tendencias para análisis de t — tags: finanzas,agentic-ai,large-language-models,html
+- `quantstats` [L|loc|M|+] — Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación — tags: rendimientos,informes,python
+- `ta-lib-python` [L|loc|M|+] — Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financi — tags: indicadores,python,series temporales
 - `tradingagents` [R|cld|M|+] — Framework experimental que organiza agentes de análisis financiero, debate y evaluación de decisiones de tradi — tags: finanzas,agent,finance,llm,multiagent,trading,python
 - `vectorbt` [L|loc|M|+] — Biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado. — tags: cuant,framework,python — alt: backtesting-py
 - `vibe-trading` [A|hyb|M|+] — Agente de investigación y trabajo con estrategias de trading que utiliza modelos y componentes configurables. — tags: agentes,agent,python — prov: local
 - `yfinance` [L|loc|E|+] — Biblioteca Python no oficial para descargar datos de mercado y fundamentales de Yahoo! Finance en DataFrames d — tags: finanzas,python,library,data
 
-### 15. Organizar notas, archivos y servicios personales (51)
+### 15. Organizar notas, archivos y servicios personales (52)
 Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 
 - `40-questions` [D|loc|E|?] — Colección de preguntas para revisar un año o una década y reflexionar sobre objetivos, hábitos y decisiones pe — tags: personal,reference
@@ -700,6 +704,7 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `obsidian-second-brain` [S|loc|M|+] — Sistema de memoria y notas en Markdown para compartir contexto de trabajo entre agentes y una bóveda de Obsidi — tags: notas,skill,python — alt: claude-obsidian
 - `obsidian-skills` [S|loc|M|+] — Skills para que un agente trabaje con Obsidian y sus formatos de notas, bases de datos y lienzos. — tags: notas,skill,shell
 - `openmaic` [A|hyb|M|+] — Aplicación educativa con varios agentes que prepara clases y actividades mediante modelos y recursos configura — tags: aprendizaje,agent,typescript — prov: local
+- `openproject` [A|loc|H|?] — Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt a — tags: proyectos,gantt,autoalojado
 - `optimizerduck` [A|loc|E|?] — Aplicación para revisar y ajustar opciones de rendimiento, privacidad y configuración de un equipo con Windows — tags: personal,app,c
 - `photoprism` [P|loc|M|?] — App de fotos con IA y privacidad primero para explorar, organizar y compartir fotos y vídeos, autoalojada o en — tags: self-hosted,go,docker,image — alt: immich
 - `pi-hole` [P|loc|E|+] — Sumidero DNS para bloquear anuncios y rastreadores en toda la red sin instalar nada en los dispositivos, con p — tags: privacy,self-hosted,shell,server — alt: adguardhome
@@ -1212,7 +1217,7 @@ Detalle: `REPO_MENU_cats/28-visi-n-artificial-rostros-y-percepci-n.md`
 - `ultralytics` [L|loc|E|+] — Modelos YOLO para detección, segmentación, clasificación y pose, fáciles de entrenar y desplegar. — tags: vision,training,python
 - `wham` [R|loc|H|+] — Implementación de investigación para reconstruir movimiento humano tridimensional a partir de secuencias de vi — tags: vision,model,python — prov: local
 
-### 29. Audio, transcripción, voz y música (34)
+### 29. Audio, transcripción, voz y música (35)
 Detalle: `REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md`
 
 - `ace-step-1.5` [P|loc|H|+] — Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tam — tags: musica,text2music,python — alt: yue,audiocraft
@@ -1235,6 +1240,7 @@ Detalle: `REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md`
 - `luxtts` [L|loc|E|+] — Modelo de texto a voz con herramientas para sintetizar y adaptar voces en una instalación local. — tags: tts,audio,python — prov: local — alt: kokoro
 - `nemo` [L|loc|H|+] — Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenam — tags: stt,tts,audio,python — alt: whisperx
 - `omnivoice-studio` [A|loc|M|+] — App local de voz con modelos descargables, edición AGPL y una oferta comercial separada. — tags: tts,audio,python — alt: videolingo
+- `openwhispr` [A|hyb|E|?] — Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un — tags: dictado,transcripción,voz local
 - `pipecat` [R|hyb|M|+] — Framework open source para agentes de voz y apps multimodales en tiempo real. — tags: audio,agents,stt,tts,python — prov: openai,anthropic,google — alt: livekit-agents,dograh,ten-framework
 - `pyannote-audio` [L|hyb|M|+] — Kit de PyTorch para diarización de hablantes (quién habla y cuándo) con modelos preentrenados y un servicio pr — tags: audio,diarization,pytorch,python — prov: local
 - `rnnoise` [R|loc|M|?] — Biblioteca de reducción de ruido de audio que utiliza una red neuronal para mejorar señales de voz localmente. — tags: edicion,model,c — prov: local

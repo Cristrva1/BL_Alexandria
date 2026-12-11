@@ -334,6 +334,18 @@
      "motivo": "Combinación recíproca: OpenBB Open Data Platform lo enlaza como «Los precios OHLC de OpenBB sirven como entrada para estrategias en Backtesting.py (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde OpenBB Open Data Platform: Convierte la salida a DataFrame OHLC; después ejecuta el backtest.",
      "reciproca_de": "openbb"
+    },
+    {
+     "id": "ta-lib-python",
+     "motivo": "Combinación recíproca: TA-Lib para Python lo enlaza como «Evalúa una sola regla sobre una serie de ejemplo que ya incluye el indicador».",
+     "orden_instalacion": "Orden indicado desde TA-Lib para Python: sin orden específico",
+     "reciproca_de": "ta-lib-python"
+    },
+    {
+     "id": "quantstats",
+     "motivo": "Combinación recíproca: QuantStats lo enlaza como «Exporta el resultado de una estrategia sencilla para inspeccionar sus caídas».",
+     "orden_instalacion": "Orden indicado desde QuantStats: sin orden específico",
+     "reciproca_de": "quantstats"
     }
    ],
    "notas": "Alternativas (elige una): vectorbt. Los resultados de backtest no anticipan resultados reales.",

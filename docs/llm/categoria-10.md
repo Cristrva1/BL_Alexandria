@@ -1,6 +1,6 @@
 # Alexandría para agentes · Dashboards, analítica y mapas
 
-Categoría 10 completa (35 repos, 6 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 completa (36 repos, 6 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -29,11 +29,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `evidence` | bi | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `redash` | bi | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | alternativa |
 | `wrenai` | bi | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica… | 2 Intermedio | 56 | Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0) (OSI copyleft) | sin grupo |
+| `lightweight-charts` | graficos | Dibuja series de precios, velas y volúmenes interactivos en un navegador a… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `echarts` | graficos | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `d3` | graficos | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y… | 2 Intermedio | 70 | ISC (OSI permisiva) | alternativa |
 | `recharts` | graficos | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
 | `chart-js` | graficos | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 65 | MIT (OSI permisiva) | alternativa |
-| `uplot` | graficos | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `uplot` | graficos | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `awesome-dataviz` | recursos | Directorio curado de herramientas, librerías y recursos de visualización de… | 1 Básico | 57 | CC-BY-4.0 (OSI permisiva) | sin grupo |
 | `awesome-bigdata` | recursos | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
 | `data-analyst-roadmap` | recursos | Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y… | 1 Básico | 37 | MIT (OSI permisiva) | sin grupo |
@@ -199,6 +200,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `auto-ontology`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Funciones de seguridad a nivel de fila/columna solo en ediciones de pago. La capa semántica no garantiza SQL correcto sin definiciones y revisión; la guía actual usa CLI más skills, no solo una app de chat.
 
+### Lightweight Charts (`lightweight-charts`)
+
+- **Repo:** https://github.com/tradingview/lightweight-charts · Apache-2.0 · nivel 2 · 74/100
+- **Qué es:** Una biblioteca JavaScript de TradingView especializada en series temporales financieras.
+- **Cuándo elegirlo:** Casos: Mostrar tres cierres ficticios en un panel educativo.; Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://tradingview.github.io/lightweight-charts/docs
+- **Primera prueba propuesta (no ejecutada):** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas. Éxito: El cursor muestra un valor diferente al recorrer los puntos del gráfico.
+- **Combina con:** `duckdb` [25/datos], `pandas` [25/datos], `playwright` [32/bibliotecas]
+
 ### echarts (`echarts`)
 
 - **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Librerías de gráficos»
@@ -254,7 +265,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### uPlot (`uplot`)
 
-- **Repo:** https://github.com/leeoniya/uPlot · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/leeoniya/uPlot · MIT · nivel 2 · 53/100
 - **Qué es:** μPlot, librería compacta de gráficos de series temporales sobre Canvas 2D, de @leeoniya. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Mostrar métricas temporales de un sensor; Comparar rendimiento de gráficas con tus propios datos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; datos temporales ordenados; estilos y build distribuidos; hardware prerequisites; API de IA: no; JavaScript; datos temporales ordenados; estilos y build distribuidos.

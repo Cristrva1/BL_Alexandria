@@ -4,7 +4,7 @@
 
 Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes.
 
-35 repos · 6 secciones
+36 repos · 6 secciones
 
 ## Puntos de partida
 
@@ -21,7 +21,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Analítica web y de producto](#analítica-web-y-de-producto) — 4 repos
 - [BI, dashboards y chat con datos](#bi-dashboards-y-chat-con-datos) — 7 repos
-- [Librerías de gráficos](#librerías-de-gráficos) — 5 repos
+- [Librerías de gráficos](#librerías-de-gráficos) — 6 repos
 - [Recursos y casos de uso](#recursos-y-casos-de-uso) — 3 repos
 - [Inteligencia de fuentes abiertas y mapas](#inteligencia-de-fuentes-abiertas-y-mapas) — 7 repos
 - [Datos geoespaciales, fotogrametría y mapas](#datos-geoespaciales-fotogrametría-y-mapas) — 9 repos
@@ -55,6 +55,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [D3.js](../fichas/d3.md) | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y HTML. | Tu objetivo encaja con estos ejemplos: Diseñar una visualización a medida; Explorar relaciones entre datos con interacción | Sin clave propia de API de IA en la ruta básica |
 | [Chart.js](../fichas/chart-js.md) | Librería JavaScript para dibujar gráficos en canvas dentro de una página o aplicación web. | Tu objetivo encaja con estos ejemplos: Añadir gráficos a una página sencilla; Comparar resultados por periodo | Sin clave propia de API de IA en la ruta básica |
 | [echarts](../fichas/echarts.md) | Librería de visualización potente para gráficos y dashboards web (proyecto Apache), con decenas de tipos de gráfico y soporte de grandes volúmenes de datos. | Tu objetivo encaja con estos ejemplos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web | Sin clave propia de API de IA en la ruta básica |
+| [Lightweight Charts](../fichas/lightweight-charts.md) | Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico. | Tu objetivo encaja con estos ejemplos: Mostrar tres cierres ficticios en un panel educativo.; Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato. | Sin clave propia de API de IA en la ruta básica |
 | [uPlot](../fichas/uplot.md) | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a renderizar datos con Canvas y controles programables. | Tu objetivo encaja con estos ejemplos: Mostrar métricas temporales de un sensor; Comparar rendimiento de gráficas con tus propios datos | Sin clave propia de API de IA en la ruta básica |
 
 ## Recursos y casos de uso

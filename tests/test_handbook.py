@@ -14,10 +14,10 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_handbook_is_separate_from_repository_inventory_and_keeps_verified_identities():
     catalog = build_catalog(ROOT)
     h = catalog['handbook']
-    sources = load_handbook(ROOT)['resources']
-    assert len(h['resources']) == len(sources)
-    assert {r['id'] for r in h['resources']} == {r['id'] for r in sources}
-    assert len(h['prompts']) == 64
+    sources = load_handbook(ROOT)
+    for section in ('resources', 'prompts'):
+        assert len(h[section]) == len(sources[section])
+        assert {item['id'] for item in h[section]} == {item['id'] for item in sources[section]}
     topics = {p['topic'] for p in h['prompts']}
     assert {'disenar', 'lanzar', 'contenido', 'negocio', 'aprender', 'diagnosticar'} <= topics
     assert all('docs.google.com' not in p.get('inspired_by', {}).get('url', '') for p in h['prompts'])

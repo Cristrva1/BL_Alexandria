@@ -1,6 +1,6 @@
 # Alexandría para agentes · Automatización del hogar
 
-Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `domotica`. 4 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `domotica`. 4 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=15&sub=domotica · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `home-assistant` | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 83 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `home-assistant` | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 84 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `frigate` | Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `esphome` | Sistema para crear firmware de ESP32, ESP8266, RP2040 y otros… | 2 Intermedio | 61 | MIT + GPL-3.0 (OSI copyleft) | sin grupo |
 | `zigbee2mqtt` | Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin… | 2 Intermedio | 60 | GPL-3.0 (OSI copyleft) | sin grupo |
@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Home Assistant (`home-assistant`)
 
-- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 83/100
+- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 84/100
 - **Qué es:** Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation junto a una comunidad amplia.
 - **Cuándo elegirlo:** Casos: Controlar una luz de práctica por horario; Visualizar sensores de una vivienda.
 - **Requisitos:** nivel 2: imagen Home Assistant OS o contenedor; la dificultad crece con las integraciones; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local; hardware prerequisites; API de IA: opcional; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local.

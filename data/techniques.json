@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "areas": [
     {
       "id": "agentes",
@@ -3944,6 +3944,7 @@
       "summary": "Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y si la respuesta lo cita sin inventar información ausente.",
       "steps": [
         "Prepara dos documentos de prueba. En uno escribe «La sala Olmo cierra a las 18:00». En el otro escribe «La sala Cedro cierra a las 20:00».",
+        "Dibuja dos recorridos. En el primero, carga los documentos de prueba, sepáralos en fragmentos y registra qué texto quedó indexado. En el segundo, sigue una pregunta desde el buscador hasta los fragmentos y la respuesta.",
         "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
         "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
         "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones."
@@ -3964,6 +3965,10 @@
         {
           "title": "Microsoft: evaluar la respuesta usando su contexto",
           "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase"
+        },
+        {
+          "title": "Microsoft Learn, diseño de las fases de un sistema RAG",
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide"
         }
       ],
       "commands": []
@@ -3990,6 +3995,34 @@
         {
           "title": "arch: modelo GJR-GARCH y término asimétrico",
           "url": "https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_modeling.html#gjr-garch"
+        }
+      ],
+      "commands": []
+    },
+    {
+      "id": "probar-limite-de-solicitudes-de-api",
+      "title": "Probar qué ocurre cuando una API recibe demasiadas peticiones",
+      "area": "lanzar",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Dibuja dónde se limita una API y prueba con un servicio ficticio que su respuesta 429 sea comprensible y que el cliente no insista sin límite.",
+      "steps": [
+        "Dibuja tres cajas para cliente, puerta de entrada y servicio. Marca en la entrada el lugar donde se comprueba la cantidad de peticiones.",
+        "En una copia local con datos ficticios, prepara una ruta de consulta que devuelva 200 normalmente y que pueda responder 429 al alcanzar el límite de prueba.",
+        "Envía tres consultas en la prueba con un límite de dos. Registra cuáles llegaron al servicio y confirma que la tercera obtuvo 429.",
+        "Comprueba en la aplicación cliente el mensaje que ve la persona. Si hay reintentos para la consulta, ponles un máximo y verifica que la aplicación se recupera cuando vuelve a haber capacidad."
+      ],
+      "why": "Separa verificar que se aplicó el límite de verificar que alguien puede seguir usando la aplicación después.",
+      "caution": "El ejercicio funciona con un servicio local de prueba. Los límites de Amazon API Gateway son objetivos de mejor esfuerzo y el servicio alojado tiene precios propios.",
+      "tools": [
+        "API Gateway",
+        "Servicio local de prueba"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "AWS, cómo se limita la tasa y se responde con 429",
+          "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html"
         }
       ],
       "commands": []

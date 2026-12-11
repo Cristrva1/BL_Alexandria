@@ -1,6 +1,6 @@
 # Alexandría para agentes · Protección y verificación de software
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `defensa`. 18 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `defensa`. 18 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=defensa · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -30,8 +30,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `bandit` | Revisa código Python en busca de fallos de seguridad habituales, como comandos… | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `dependency-check` | Análisis de composición de software (SCA) de OWASP: detecta dependencias con… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `noir` | Descubre endpoints y parámetros en el código fuente (y API ocultas) para mapear… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `dep-scan` | Auditoría OWASP de riesgo en dependencias: vulnerabilidades, avisos, licencias… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
 | `pytm` | Modelado de amenazas como código en Python: describe el sistema y obtén… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
+| `dep-scan` | Auditoría OWASP de riesgo en dependencias: vulnerabilidades, avisos, licencias… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `java-html-sanitizer` | Biblioteca Java de OWASP que limpia HTML de terceros con políticas… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lynis` | Herramienta de auditoría de seguridad y endurecimiento para Linux, macOS y… | 1 Básico | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `owasp-java-encoder` | Codificación contextual de salida para Java (HTML, JavaScript, CSS, XML, URI)… | 2 Intermedio | 54 | BSD-3-Clause (OSI permisiva) | sin grupo |
@@ -174,17 +174,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala con Homebrew como indica el README y analiza el directorio de una aplicación propia. Éxito: Obtienes la lista de endpoints, métodos y parámetros detectados.
 - **Combina con:** `zaproxy` [16/pruebas], `caido` [16/pruebas]
 
-### OWASP dep-scan (`dep-scan`)
-
-- **Repo:** https://github.com/owasp-dep-scan/dep-scan · MIT · nivel 1 · 58/100 · alternativa en «Análisis de dependencias vulnerables (SCA)»
-- **Qué es:** Proyecto OWASP de auditoría de seguridad y riesgo de dependencias.
-- **Cuándo elegirlo:** Casos: auditar las dependencias de un repositorio en CI; priorizar CVE alcanzables en un proyecto Java o JavaScript.
-- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install owasp-depscan` — fuente: https://github.com/owasp-dep-scan/dep-scan/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con pip como indica el README y ejecuta depscan sobre un proyecto propio. Éxito: Obtienes un informe de vulnerabilidades y riesgos de dependencias.
-- **Combina con:** `cdxgen`, `dependency-track`
-- **Alternativas:** `osv-scanner`, `dependency-check`
-
 ### OWASP pytm (`pytm`)
 
 - **Repo:** https://github.com/OWASP/pytm · MIT · nivel 2 · 58/100 · alternativa en «Modelado de amenazas»
@@ -196,6 +185,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `asvs` [16/referencias]
 - **Alternativas:** `threat-dragon`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
+### OWASP dep-scan (`dep-scan`)
+
+- **Repo:** https://github.com/owasp-dep-scan/dep-scan · MIT · nivel 1 · 57/100 · alternativa en «Análisis de dependencias vulnerables (SCA)»
+- **Qué es:** Proyecto OWASP de auditoría de seguridad y riesgo de dependencias.
+- **Cuándo elegirlo:** Casos: auditar las dependencias de un repositorio en CI; priorizar CVE alcanzables en un proyecto Java o JavaScript.
+- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install owasp-depscan` — fuente: https://github.com/owasp-dep-scan/dep-scan/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con pip como indica el README y ejecuta depscan sobre un proyecto propio. Éxito: Obtienes un informe de vulnerabilidades y riesgos de dependencias.
+- **Combina con:** `cdxgen`, `dependency-track`
+- **Alternativas:** `osv-scanner`, `dependency-check`
 
 ### OWASP Java HTML Sanitizer (`java-html-sanitizer`)
 

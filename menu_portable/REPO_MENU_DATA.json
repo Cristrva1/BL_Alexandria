@@ -42,7 +42,7 @@
     {
       "num": 6,
       "title": "Memoria, RAG y búsqueda de conocimiento",
-      "count": 30
+      "count": 31
     },
     {
       "num": 7,
@@ -62,7 +62,7 @@
     {
       "num": 10,
       "title": "Dashboards, analítica y mapas",
-      "count": 35
+      "count": 36
     },
     {
       "num": 11,
@@ -82,12 +82,12 @@
     {
       "num": 14,
       "title": "Investigar finanzas y mercados",
-      "count": 24
+      "count": 26
     },
     {
       "num": 15,
       "title": "Organizar notas, archivos y servicios personales",
-      "count": 51
+      "count": 52
     },
     {
       "num": 16,
@@ -157,7 +157,7 @@
     {
       "num": 29,
       "title": "Audio, transcripción, voz y música",
-      "count": 34
+      "count": 35
     },
     {
       "num": 30,
@@ -2733,13 +2733,14 @@
             "buzz",
             "faster-whisper",
             "nemo",
+            "openwhispr",
             "sherpa-onnx",
             "vibevoice",
             "whisper",
             "whisper-cpp",
             "whisperx"
           ],
-          "count": 8
+          "count": 9
         },
         {
           "id": "av-audio",
@@ -3100,6 +3101,7 @@
         "openreality",
         "openrv",
         "openscad",
+        "openwhispr",
         "ozz-animation",
         "papermorph",
         "pencil",
@@ -3143,7 +3145,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 125
+      "count": 126
     },
     {
       "id": "trading",
@@ -3229,11 +3231,13 @@
             "openbb",
             "prediction-market-backtesting",
             "qlib",
+            "quantstats",
+            "ta-lib-python",
             "timesfm",
             "vectorbt",
             "yfinance"
           ],
-          "count": 10
+          "count": 12
         },
         {
           "id": "trading-bots",
@@ -3310,13 +3314,15 @@
         "py-sdk",
         "qlib",
         "quantharness",
+        "quantstats",
+        "ta-lib-python",
         "timesfm",
         "tradingagents",
         "vectorbt",
         "vibe-trading",
         "yfinance"
       ],
-      "count": 26
+      "count": 28
     },
     {
       "id": "automatizacion",
@@ -5085,13 +5091,14 @@
             "dsh-noema",
             "engram",
             "graphiti",
+            "hindsight",
             "letta",
             "mem0",
             "mempalace",
             "openviking",
             "supermemory"
           ],
-          "count": 11
+          "count": 12
         },
         {
           "id": "docs-lectura",
@@ -5187,6 +5194,7 @@
         "flagembedding",
         "graphiti",
         "graphrag",
+        "hindsight",
         "jsoncanvas",
         "kotaemon",
         "kroki",
@@ -5237,7 +5245,7 @@
         "weaviate",
         "xberg"
       ],
-      "count": 69
+      "count": 70
     },
     {
       "id": "datos",
@@ -5367,10 +5375,11 @@
             "chart-js",
             "d3",
             "echarts",
+            "lightweight-charts",
             "recharts",
             "uplot"
           ],
-          "count": 5
+          "count": 6
         },
         {
           "id": "datos-producto",
@@ -5483,6 +5492,7 @@
         "ibis",
         "jupyterlab",
         "laya",
+        "lightweight-charts",
         "marimo",
         "matomo",
         "metabase",
@@ -5504,7 +5514,7 @@
         "uplot",
         "wrenai"
       ],
-      "count": 43
+      "count": 44
     },
     {
       "id": "productividad",
@@ -5669,11 +5679,12 @@
             "ha-mcp",
             "home-assistant",
             "isponsorblocktv",
+            "openproject",
             "optimizerduck",
             "universal-android-debloater-next-generation",
             "zigbee2mqtt"
           ],
-          "count": 14
+          "count": 15
         },
         {
           "id": "personal-aprender",
@@ -5799,6 +5810,7 @@
         "obsidian-second-brain",
         "obsidian-skills",
         "openmaic",
+        "openproject",
         "optimizerduck",
         "photoprism",
         "pi-hole",
@@ -5812,7 +5824,7 @@
         "vaultwarden",
         "zigbee2mqtt"
       ],
-      "count": 55
+      "count": 56
     },
     {
       "id": "desarrollo",
@@ -8662,8 +8674,8 @@
         {
           "repo_id": "playwright-cli",
           "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-          "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-          "checked_at": "2026-11-15",
+          "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+          "checked_at": "2026-12-11",
           "usage": "documented_integration"
         },
         {
@@ -11011,8 +11023,8 @@
         {
           "repo_id": "playwright-cli",
           "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-          "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-          "checked_at": "2026-11-15",
+          "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+          "checked_at": "2026-12-11",
           "usage": "documented_integration"
         },
         {
@@ -12831,8 +12843,8 @@
         {
           "repo_id": "playwright-cli",
           "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-          "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-          "checked_at": "2026-11-15",
+          "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+          "checked_at": "2026-12-11",
           "usage": "documented_integration"
         },
         {
@@ -31278,7 +31290,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 53,
+      "puntuacion": 52,
       "grupo": "g-memoria-persistente-para-agentes-de-codigo",
       "mcp": true,
       "prov": [],
@@ -31913,7 +31925,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 48,
+      "puntuacion": 47,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -32032,7 +32044,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 63,
+      "puntuacion": 62,
       "grupo": "g-memoria-persistente-para-agentes-de-codigo",
       "mcp": true,
       "prov": [
@@ -32391,7 +32403,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 62,
+      "puntuacion": 61,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": true,
       "prov": [
@@ -32514,7 +32526,8 @@
       ],
       "alt": [
         "cognee",
-        "graphrag"
+        "graphrag",
+        "hindsight"
       ]
     },
     {
@@ -32645,6 +32658,134 @@
       ]
     },
     {
+      "id": "hindsight",
+      "name": "Hindsight",
+      "cat": 6,
+      "role": "platform",
+      "exec": "hybrid",
+      "setup": "heavy",
+      "complejidad": 3,
+      "puntuacion": 76,
+      "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "memoria persistente",
+        "postgresql",
+        "ollama"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "local_model",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "connector",
+        "codex": "unconfirmed",
+        "antigravity": "unconfirmed",
+        "cost": "choice",
+        "hardware": "model_dependent",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado.",
+        "subscription_note": "El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity.",
+        "local_note": "La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas.",
+        "cost_note": "MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias.",
+        "hardware_note": "Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/hindsightai/hindsight/blob/main/README.md",
+          "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+          "https://hindsight.ai/oss/developer/installation",
+          "https://hindsight.ai/oss/sdks/integrations/local-mcp",
+          "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
+          "https://github.com/hindsightai/hindsight/blob/v1.3.2/pyproject.toml",
+          "https://github.com/hindsightai/hindsight/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "2f7a33856ca20af2883c34090ba591b0c9169352"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Abre la guía local de Hindsight y prepara Ollama con un modelo adecuado a la memoria disponible de tu equipo.",
+          "Instala Hindsight con la ruta local documentada. Conserva su servicio en el equipo y selecciona Ollama como proveedor antes de iniciarlo.",
+          "Crea un banco de memoria de prueba, guarda una preferencia inventada y recupera recuerdos con una pregunta relacionada.",
+          "Compara la respuesta con la frase original. Prueba la síntesis solo si tu modelo admite herramientas y conserva en el banco datos exclusivamente ficticios durante esta prueba."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+        "source": "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Guarda la frase «La aplicación de muestra usa el tema oscuro» y consulta sus preferencias visuales.",
+        "success": "La recuperación incluye el recuerdo sobre el tema oscuro.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/hindsightai/hindsight/blob/main/README.md",
+        "source_blob_sha": "2f7a33856ca20af2883c34090ba591b0c9169352",
+        "previous_category": [
+          6,
+          "memoria"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se cotejaron la publicación 1.3.2, la guía del proveedor local y el servidor MCP local. Se trata de una prueba propuesta basada en el ejemplo del mantenedor.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible.",
+      "desc": "Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible.",
+      "stack": "Python, package.json, pyproject.toml",
+      "repo": "https://github.com/hindsightai/hindsight",
+      "install": "Seguir la instalación original: https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.; Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados.",
+      "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+      "combines_with": [
+        "ollama",
+        "hermes-agent",
+        "llama-index"
+      ],
+      "alt": [
+        "mem0",
+        "graphiti"
+      ]
+    },
+    {
       "id": "kotaemon",
       "name": "kotaemon",
       "cat": 6,
@@ -32652,7 +32793,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 61,
+      "puntuacion": 60,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -33394,7 +33535,8 @@
       "alt": [
         "letta",
         "cognee",
-        "supermemory"
+        "supermemory",
+        "hindsight"
       ]
     },
     {
@@ -33405,7 +33547,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 67,
+      "puntuacion": 66,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -33785,7 +33927,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 69,
+      "puntuacion": 66,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -34417,7 +34559,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 62,
+      "puntuacion": 61,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": true,
       "prov": [],
@@ -44771,8 +44913,8 @@
       "role": "app",
       "exec": "local",
       "setup": "easy",
-      "complejidad": 2,
-      "puntuacion": 56,
+      "complejidad": 1,
+      "puntuacion": 53,
       "grupo": "g-editores-visuales-de-diseno-con-ia",
       "mcp": true,
       "prov": [
@@ -48439,6 +48581,127 @@
       ]
     },
     {
+      "id": "lightweight-charts",
+      "name": "Lightweight Charts",
+      "cat": 10,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 74,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "gráficos financieros",
+        "javascript",
+        "series temporales"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "reference",
+        "codex": "reference",
+        "antigravity": "reference",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "La primera prueba prescinde de claves de API de IA.",
+        "subscription_note": "La sección Build with AI documenta una skill y referencias para asistentes de código. El gráfico en sí se ejecuta en el navegador.",
+        "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+        "cost_note": "Apache-2.0 con atribución. La demo y la librería son gratuitas. Las fuentes externas de datos tienen sus propias condiciones.",
+        "hardware_note": "Un navegador moderno basta para la demo. Para integrar usa un proyecto JavaScript y npm.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/tradingview/lightweight-charts/blob/master/README.md",
+          "https://tradingview.github.io/lightweight-charts/docs",
+          "https://tradingview.github.io/lightweight-charts/docs/ai",
+          "https://github.com/tradingview/lightweight-charts/releases/tag/v5.4.0",
+          "https://github.com/tradingview/lightweight-charts/blob/v5.4.0/package.json",
+          "https://github.com/tradingview/lightweight-charts/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "f9d02d99f4b44bb339e8d646f84e02175eedfe95"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre la guía oficial y observa el ejemplo interactivo con datos de muestra.",
+          "Para usarlo en tu web, abre la terminal de un proyecto JavaScript con npm e instala el paquete oficial.",
+          "Crea un gráfico de línea y pasa tres puntos ficticios con fechas distintas en orden creciente siguiendo el ejemplo de la guía.",
+          "Mueve el cursor entre los puntos y confirma el valor de cada fecha. Si publicas el gráfico, añade la atribución del archivo NOTICE y el enlace a TradingView conforme a la guía."
+        ],
+        "command": "",
+        "command_status": "documented",
+        "entry_url": "https://tradingview.github.io/lightweight-charts/docs",
+        "source": "https://tradingview.github.io/lightweight-charts/docs",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre el ejemplo de línea y pasa el cursor por tres fechas distintas.",
+        "success": "El cursor muestra un valor diferente al recorrer los puntos del gráfico.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Mostrar tres cierres ficticios en un panel educativo.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/tradingview/lightweight-charts/blob/master/README.md",
+        "source_blob_sha": "f9d02d99f4b44bb339e8d646f84e02175eedfe95",
+        "previous_category": [
+          10,
+          "graficos"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificaron la publicación v5.4.0, el manifiesto y la demo oficial. Esta revisión no instaló el paquete.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico.",
+      "desc": "Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/tradingview/lightweight-charts",
+      "install": "Seguir la instalación original: https://tradingview.github.io/lightweight-charts/docs",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Mostrar tres cierres ficticios en un panel educativo.; Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "duckdb",
+        "pandas",
+        "playwright"
+      ],
+      "alt": []
+    },
+    {
       "id": "maigret",
       "name": "Maigret",
       "cat": 10,
@@ -50631,7 +50894,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 53,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -51117,7 +51380,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 41,
+      "puntuacion": 42,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -51243,7 +51506,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 81,
+      "puntuacion": 80,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -51367,7 +51630,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 78,
+      "puntuacion": 77,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -52227,7 +52490,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 68,
+      "puntuacion": 66,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -52350,7 +52613,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 70,
+      "puntuacion": 69,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -58549,7 +58812,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 52,
+      "puntuacion": 51,
       "grupo": "g-backtesting-en-python",
       "mcp": false,
       "prov": [],
@@ -58653,7 +58916,9 @@
         "yfinance",
         "jupyterlab",
         "claude-code",
-        "openbb"
+        "openbb",
+        "ta-lib-python",
+        "quantstats"
       ],
       "alt": [
         "vectorbt"
@@ -58914,7 +59179,7 @@
       "exec": "cloud",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 49,
+      "puntuacion": 48,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -59034,7 +59299,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 64,
+      "puntuacion": 65,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -59279,7 +59544,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 54,
+      "puntuacion": 55,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -59402,7 +59667,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 79,
+      "puntuacion": 78,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -59525,7 +59790,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 69,
+      "puntuacion": 68,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -59769,7 +60034,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 1,
-      "puntuacion": 63,
+      "puntuacion": 64,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -59897,7 +60162,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 71,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -60017,7 +60282,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 43,
+      "puntuacion": 42,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -60141,7 +60406,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 74,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -60366,7 +60631,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 32,
+      "puntuacion": 33,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -60475,7 +60740,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 54,
+      "puntuacion": 53,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -60594,7 +60859,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 65,
+      "puntuacion": 64,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -60834,6 +61099,249 @@
         "langgraph",
         "langchain",
         "langfuse"
+      ],
+      "alt": []
+    },
+    {
+      "id": "quantstats",
+      "name": "QuantStats",
+      "cat": 14,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 50,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "rendimientos",
+        "informes",
+        "python"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "La primera prueba prescinde de claves de API de IA.",
+        "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+        "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+        "cost_note": "Biblioteca Apache-2.0. Usa series que construyas tú para que la prueba no dependa de un proveedor de datos.",
+        "hardware_note": "Python 3.10 o posterior y sus dependencias en un equipo normal. Los ejercicios pequeños caben en un portátil.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ranaroussi/quantstats/blob/main/README.md",
+          "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+          "https://pypi.org/project/quantstats/0.0.86/",
+          "https://github.com/ranaroussi/quantstats/blob/v0.0.86/pyproject.toml",
+          "https://github.com/ranaroussi/quantstats/releases/tag/v0.0.86",
+          "https://github.com/ranaroussi/quantstats/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "fa7a47c223b0b8ee5069c4ba633b54e6b0d1db80"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Crea un entorno virtual con Python 3.10 o posterior y usa el comando de instalación del README.",
+          "En un cuaderno de ejemplo construye dos series pandas con varios meses de fechas hábiles y rendimientos decimales ficticios. Incluye una caída en una de ellas.",
+          "Adapta el ejemplo de informe HTML usando las dos series como entradas y el parámetro de salida para guardar el informe local.",
+          "Abre el archivo y busca el tramo de caída en el gráfico de drawdown. Revisa que ambas series usen el mismo calendario."
+        ],
+        "command": "pip install quantstats --upgrade --no-cache-dir",
+        "command_status": "documented",
+        "entry_url": "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+        "source": "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Genera el informe HTML con dos series ficticias e introduce una caída visible en una de ellas.",
+        "success": "El archivo abre y muestra la caída en el gráfico de drawdown.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comparar dos series ficticias de igual duración con perfiles de caídas distintos.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/ranaroussi/quantstats/blob/main/README.md",
+        "source_blob_sha": "fa7a47c223b0b8ee5069c4ba633b54e6b0d1db80",
+        "previous_category": [
+          14,
+          "cuant"
+        ],
+        "category_verdict": "confirmed",
+        "note": "El README publica un informe de ejemplo y el release v0.0.86 detalla cambios de métricas. No se ejecutó la librería en esta revisión.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia.",
+      "desc": "Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia.",
+      "stack": "Python, pyproject.toml, requirements.txt",
+      "repo": "https://github.com/ranaroussi/quantstats",
+      "install": "pip install quantstats --upgrade --no-cache-dir",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "pandas",
+        "vectorbt",
+        "backtesting-py"
+      ],
+      "alt": []
+    },
+    {
+      "id": "ta-lib-python",
+      "name": "TA-Lib para Python",
+      "cat": 14,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 61,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "indicadores",
+        "python",
+        "series temporales"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "La primera prueba prescinde de claves de API de IA.",
+        "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+        "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+        "cost_note": "La librería BSD-2-Clause y los datos ficticios permiten una prueba sin compra.",
+        "hardware_note": "Python y NumPy en un equipo normal. El soporte de paquetes binarios depende de sistema, arquitectura y versión de Python.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/TA-Lib/ta-lib-python/blob/master/README.md",
+          "https://ta-lib.github.io/ta-lib-python/install.html",
+          "https://ta-lib.github.io/ta-lib-python/",
+          "https://pypi.org/project/TA-Lib/0.8.4/",
+          "https://github.com/TA-Lib/ta-lib-python/blob/v0.8.4/pyproject.toml",
+          "https://github.com/TA-Lib/ta-lib-python/actions/runs/48089857065",
+          "https://github.com/TA-Lib/ta-lib-python/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "edbe1d1c166c13f3f2e63a7431d5b4d12968d4fb"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Prepara un entorno virtual de Python para datos ficticios y abre la guía oficial de instalación.",
+          "Instala TA-Lib desde PyPI. Si hay un paquete binario para tu combinación, ya incluye la librería de C.",
+          "Abre el ejemplo de media móvil simple. Usa cinco números de punto flotante con valores del 1 al 5 y establece un periodo de tres.",
+          "Confirma que los primeros dos resultados carecen de valor y que los siguientes son 2, 3 y 4."
+        ],
+        "command": "pip install TA-Lib",
+        "command_status": "documented",
+        "entry_url": "https://ta-lib.github.io/ta-lib-python/install.html",
+        "source": "https://ta-lib.github.io/ta-lib-python/install.html",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Aplica una media de tres observaciones a la serie inventada del 1 al 5.",
+        "success": "Obtienes dos valores ausentes y luego 2, 3 y 4.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Comprobar a mano una media móvil antes de usarla en un cuaderno.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/TA-Lib/ta-lib-python/blob/master/README.md",
+        "source_blob_sha": "edbe1d1c166c13f3f2e63a7431d5b4d12968d4fb",
+        "previous_category": [
+          14,
+          "cuant"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se contrastaron la distribución v0.8.4 y una ejecución pública de su flujo Tests. El resultado de la media se comprobó por cálculo manual.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python.",
+      "desc": "Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python.",
+      "stack": "Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py",
+      "repo": "https://github.com/TA-Lib/ta-lib-python",
+      "install": "pip install TA-Lib",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "pandas",
+        "vectorbt",
+        "backtesting-py"
       ],
       "alt": []
     },
@@ -61220,7 +61728,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 70,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -61809,7 +62317,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 73,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -62160,7 +62668,8 @@
       "combines_with": [
         "ollama",
         "coolify",
-        "markitdown"
+        "markitdown",
+        "openproject"
       ],
       "alt": [
         "anytype-ts"
@@ -63373,7 +63882,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 2,
-      "puntuacion": 83,
+      "puntuacion": 84,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -65032,7 +65541,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -65156,7 +65665,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 43,
+      "puntuacion": 42,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -66119,6 +66628,127 @@
         "openclaw",
         "ollama",
         "codex"
+      ],
+      "alt": []
+    },
+    {
+      "id": "openproject",
+      "name": "OpenProject Community",
+      "cat": 15,
+      "role": "app",
+      "exec": "local",
+      "setup": "heavy",
+      "complejidad": 3,
+      "puntuacion": 65,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "proyectos",
+        "gantt",
+        "autoalojado"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "prerequisites",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "La primera prueba prescinde de claves de API de IA.",
+        "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+        "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+        "cost_note": "Community puede autogestionarse sin compra. El equipo, el hosting y las funciones Enterprise pueden tener coste.",
+        "hardware_note": "Docker en Linux o en un equipo con Docker Desktop compatible, arquitectura AMD64 o ARM64 según la guía. Necesita recursos para la base de datos y la aplicación.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/opf/openproject/blob/dev/README.md",
+          "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+          "https://www.openproject.org/docs/user-guide/gantt-chart/",
+          "https://www.openproject.org/pricing/",
+          "https://github.com/opf/openproject/releases/tag/v18.0.2",
+          "https://github.com/opf/openproject/security/advisories/GHSA-2292-2q7f-ghgj"
+        ],
+        "mode": "software",
+        "source_blob_sha": "f077258f783efe3cb64272eb3bb526f240a49f15"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Prepara Docker en un equipo compatible. Abre la guía oficial de la imagen todo en uno para la primera prueba.",
+          "Elige una imagen con OpenProject 18.0.2 o posterior corregida. Usa una clave de sesión propia, limita el puerto a la interfaz local y deja el entorno sin acceso desde Internet durante la prueba.",
+          "Abre la instancia en el navegador y cambia la contraseña inicial al configurar la cuenta. Crea un proyecto de ejemplo y dos paquetes de trabajo con fechas consecutivas.",
+          "Une los dos paquetes con una relación de precedencia y abre el Gantt para comprobar que enlaza sus barras."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+        "source": "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Crea dos paquetes de trabajo con fechas y una dependencia en un proyecto de muestra.",
+        "success": "El Gantt muestra las dos barras y la conexión de precedencia.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Ver el orden de dos entregas de un proyecto ficticio.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/opf/openproject/blob/dev/README.md",
+        "source_blob_sha": "f077258f783efe3cb64272eb3bb526f240a49f15",
+        "previous_category": [
+          15,
+          "personal"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificaron la imagen Community documentada, la publicación y el aviso que identifica 18.0.2 y 17.9.11 como corregidas. No se levantó el servicio.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado.",
+      "desc": "Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado.",
+      "stack": "Ruby, Gemfile, docker-compose.yml, package.json",
+      "repo": "https://github.com/opf/openproject",
+      "install": "Seguir la instalación original: https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Ver el orden de dos entregas de un proyecto ficticio.; Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "appflowy",
+        "mattermost",
+        "documenso"
       ],
       "alt": []
     },
@@ -67548,7 +68178,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 51,
+      "puntuacion": 52,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -67896,7 +68526,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 74,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -68248,7 +68878,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 52,
+      "puntuacion": 53,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -68597,7 +69227,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 57,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -71321,7 +71951,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 58,
+      "puntuacion": 57,
       "grupo": "g-analisis-de-dependencias-vulnerables",
       "mcp": false,
       "prov": [],
@@ -74955,7 +75585,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 75,
+      "puntuacion": 74,
       "grupo": "g-aplicaciones-web-vulnerables-para-practicar",
       "mcp": false,
       "prov": [],
@@ -75417,7 +76047,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 78,
+      "puntuacion": 77,
       "grupo": "g-pruebas-de-carga",
       "mcp": false,
       "prov": [],
@@ -75767,7 +76397,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 69,
+      "puntuacion": 68,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -76347,7 +76977,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 79,
+      "puntuacion": 78,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -77532,7 +78162,7 @@
       "exec": "local",
       "setup": "hard",
       "complejidad": 3,
-      "puntuacion": 76,
+      "puntuacion": 75,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -77878,7 +78508,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 39,
+      "puntuacion": 38,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -80912,7 +81542,7 @@
       "exec": "local",
       "setup": "hard",
       "complejidad": 4,
-      "puntuacion": 52,
+      "puntuacion": 51,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -83407,7 +84037,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 72,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -85173,7 +85803,8 @@
       "combines_with": [
         "activepieces",
         "ollama",
-        "coolify"
+        "coolify",
+        "openproject"
       ],
       "alt": [
         "rocket-chat",
@@ -104961,7 +105592,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 3,
-      "puntuacion": 64,
+      "puntuacion": 63,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -105076,7 +105707,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 65,
+      "puntuacion": 62,
       "grupo": "g-fine-tuning-de-llm",
       "mcp": false,
       "prov": [],
@@ -105322,7 +105953,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 61,
+      "puntuacion": 60,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -105797,7 +106428,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 65,
+      "puntuacion": 64,
       "grupo": "g-frameworks-de-deep-learning",
       "mcp": false,
       "prov": [],
@@ -106285,7 +106916,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 60,
+      "puntuacion": 58,
       "grupo": "g-fine-tuning-de-llm",
       "mcp": false,
       "prov": [
@@ -106412,7 +107043,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 1,
-      "puntuacion": 46,
+      "puntuacion": 45,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -106783,7 +107414,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 78,
+      "puntuacion": 77,
       "grupo": "g-frameworks-de-deep-learning",
       "mcp": false,
       "prov": [],
@@ -107640,7 +108271,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 82,
+      "puntuacion": 81,
       "grupo": "g-fine-tuning-de-llm",
       "mcp": false,
       "prov": [
@@ -107772,7 +108403,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 4,
-      "puntuacion": 68,
+      "puntuacion": 67,
       "grupo": "g-aprendizaje-por-refuerzo-para-llm",
       "mcp": false,
       "prov": [],
@@ -121711,7 +122342,8 @@
         "demucs",
         "whisper-cpp",
         "audiocraft",
-        "yue"
+        "yue",
+        "openwhispr"
       ],
       "alt": []
     },
@@ -121723,7 +122355,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 52,
+      "puntuacion": 53,
       "grupo": "g-generacion-de-musica",
       "mcp": false,
       "prov": [
@@ -121853,7 +122485,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 64,
+      "puntuacion": 63,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -121976,7 +122608,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 61,
+      "puntuacion": 62,
       "grupo": "g-clonacion-de-voz-y-tts-multilingue",
       "mcp": false,
       "prov": [
@@ -122844,7 +123476,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 66,
+      "puntuacion": 67,
       "grupo": "g-transcripcion-con-whisper",
       "mcp": false,
       "prov": [],
@@ -122971,7 +123603,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 61,
+      "puntuacion": 63,
       "grupo": "g-clonacion-de-voz-y-tts-multilingue",
       "mcp": false,
       "prov": [
@@ -123228,7 +123860,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 53,
+      "puntuacion": 56,
       "grupo": "g-clonacion-de-voz-y-tts-multilingue",
       "mcp": false,
       "prov": [
@@ -123355,7 +123987,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 48,
+      "puntuacion": 49,
       "grupo": "g-tts-ligero-y-rapido",
       "mcp": false,
       "prov": [
@@ -123619,7 +124251,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 52,
+      "puntuacion": 53,
       "grupo": "g-tts-ligero-y-rapido",
       "mcp": false,
       "prov": [
@@ -123746,7 +124378,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 66,
+      "puntuacion": 65,
       "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion",
       "mcp": false,
       "prov": [],
@@ -123987,6 +124619,130 @@
       "alt": [
         "videolingo"
       ]
+    },
+    {
+      "id": "openwhispr",
+      "name": "OpenWhispr",
+      "cat": 29,
+      "role": "app",
+      "exec": "hybrid",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 71,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "dictado",
+        "transcripción",
+        "voz local"
+      ],
+      "routes": [
+        "no_api",
+        "local_model",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "model_dependent",
+        "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+        "api_note": "El dictado local no necesita clave. Los proveedores externos configurados por el usuario se autorizan por separado.",
+        "subscription_note": "El dictado escribe en campos de texto. Para conectar las notas a un cliente de IA, consulta las otras funciones y sus permisos antes de usarlas.",
+        "local_note": "La guía documenta modelos de reconocimiento de voz descargables, como Whisper y Parakeet, según el sistema.",
+        "cost_note": "El proyecto documenta dictado local gratuito e ilimitado. Las funciones alojadas tienen cuotas y planes propios.",
+        "hardware_note": "Micrófono y sistema compatible con la edición de escritorio. La disponibilidad y el tamaño del modelo cambian según la plataforma.",
+        "checked_at": "2026-12-11",
+        "review": "documented",
+        "sources": [
+          "https://github.com/OpenWhispr/openwhispr/blob/main/README.md",
+          "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+          "https://docs.openwhispr.com/guides/dictation",
+          "https://docs.openwhispr.com/guides/local-models",
+          "https://openwhispr.com/pricing",
+          "https://github.com/OpenWhispr/openwhispr/security",
+          "https://docs.openwhispr.com/quickstart"
+        ],
+        "mode": "software",
+        "source_blob_sha": "6266819849cbba33ceadffdc6c2112fdaaed3000"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Descarga el instalador de escritorio para tu sistema desde la publicación oficial y abre la aplicación.",
+          "Selecciona el procesamiento local para dictado. Escoge y descarga un modelo que admita español siguiendo la guía de modelos.",
+          "Autoriza el micrófono. Consulta el permiso de accesibilidad de macOS o los requisitos de pegado de tu sistema solo si necesitas escribir en otras aplicaciones.",
+          "Abre un editor de texto vacío, usa el atajo configurado y dicta una frase inventada. Comprueba el texto antes de pegarlo o enviarlo a otra persona."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://docs.openwhispr.com/guides/local-models",
+        "source": "https://docs.openwhispr.com/guides/local-models",
+        "checked_at": "2026-12-11",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Con el modelo local descargado, dicta una frase en un editor en blanco.",
+        "success": "Aparece la frase en texto y puedes corregirla antes de usarla.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Dictar y corregir en español el borrador de una nota con contenido inventado.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-11",
+        "source": "https://github.com/OpenWhispr/openwhispr/blob/main/README.md",
+        "source_blob_sha": "6266819849cbba33ceadffdc6c2112fdaaed3000",
+        "previous_category": [
+          29,
+          "stt"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificaron la distribución publicada por el proyecto, los modelos y precios documentados y el modelo de permisos. No se ejecutó el instalador.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo.",
+      "desc": "Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo.",
+      "stack": "JavaScript, package.json",
+      "repo": "https://github.com/OpenWhispr/openwhispr",
+      "install": "Seguir la instalación original: https://docs.openwhispr.com/guides/local-models",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.; Dictar y corregir en español el borrador de una nota con contenido inventado.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "buzz",
+        "whisper-cpp",
+        "audacity"
+      ],
+      "alt": []
     },
     {
       "id": "pipecat",
@@ -124620,7 +125376,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 65,
+      "puntuacion": 64,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -125606,7 +126362,7 @@
       "exec": "local",
       "setup": "hard",
       "complejidad": 4,
-      "puntuacion": 67,
+      "puntuacion": 70,
       "grupo": "g-generacion-de-musica",
       "mcp": false,
       "prov": [],
@@ -131787,67 +132543,68 @@
         "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
         "api_note": "El CLI no necesita API de IA propia; el agente usa su modelo o plan",
         "subscription_note": "Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo",
-        "local_note": "Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo",
-        "cost_note": "El CLI no necesita API de IA propia; el agente usa su modelo o plan",
-        "hardware_note": "Node; navegador; agente con shell; aplicación de prueba",
-        "checked_at": "2026-11-15",
+        "local_note": "El CLI controla el navegador con comandos. En la prueba manual no interviene un modelo.",
+        "cost_note": "Puedes probar el CLI sobre la demo con Node.js y un navegador. El plan del asistente se consume solo si le pides que dirija la prueba.",
+        "hardware_note": "Node.js 20 o posterior, una terminal y un navegador compatible.",
+        "checked_at": "2026-12-11",
         "review": "documented",
         "sources": [
-          "https://github.com/microsoft/playwright-cli/blob/main/README.md"
+          "https://github.com/microsoft/playwright-cli/blob/main/README.md",
+          "https://playwright.dev/docs/getting-started-cli",
+          "https://playwright.dev/agent-cli/skills"
         ],
-        "source_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
+        "source_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
         "antigravity": "host"
       },
       "getting_started": {
         "kind": "source",
         "audience": "agent",
-        "entry_url": "",
+        "entry_url": "https://playwright.dev/docs/getting-started-cli",
         "prerequisites": [
-          "Node",
-          "navegador",
-          "agente con shell",
-          "aplicación de prueba"
+          "Node.js 20 o posterior",
+          "Una terminal en una carpeta de pruebas",
+          "Conexión para descargar el navegador y abrir la demo"
         ],
         "steps": [
-          "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-          "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-          "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-          "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+          "Abre la documentación oficial e instala @playwright/cli. Comprueba que aparece la ayuda.",
+          "Desde una carpeta de pruebas, abre la demo de TodoMVC con el comando oficial de la sección Manual walkthrough.",
+          "Escribe una tarea ficticia y pulsa Enter siguiendo el ejemplo de la documentación. Comprueba la nueva tarea en el archivo YAML del snapshot o en el navegador.",
+          "Si trabajas con un agente de código, instala la skill solo si necesitas que el agente lea las instrucciones dentro de tu proyecto. También puede consultar la ayuda del CLI."
         ],
         "command": "npm install -g @playwright/cli@latest\nplaywright-cli --help",
         "command_language": "bash",
         "command_status": "documented",
-        "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-        "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-        "checked_at": "2026-11-15"
+        "source": "https://playwright.dev/docs/getting-started-cli",
+        "note": "Ejemplo manual documentado. La ruta del navegador funciona sin una cuenta de IA. Usa una demo con datos ficticios.",
+        "checked_at": "2026-12-11"
       },
       "first_try": {
-        "action": "Instala sus skills y abre una página de prueba para obtener snapshot antes de pulsar un control",
-        "success": "Puedes usar referencias del snapshot y comprobar el resultado",
+        "action": "Abre la demo de TodoMVC y añade una tarea inventada siguiendo el ejemplo Manual walkthrough.",
+        "success": "La tarea aparece en el snapshot YAML y en la lista visible de la demo.",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
         {
-          "scenario": "Probar un flujo con un agente",
+          "scenario": "Comprobar que una tarea se incorpora a una lista web de demostración.",
           "status": "illustrative"
         },
         {
-          "scenario": "Registrar una secuencia de navegación",
+          "scenario": "Revisar un fallo observado en una aplicación propia guardando el snapshot de la pantalla.",
           "status": "illustrative"
         }
       ],
       "editorial_review": {
         "status": "source_reviewed",
-        "checked_at": "2026-11-15",
+        "checked_at": "2026-12-11",
         "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-        "source_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
+        "source_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
         "previous_source_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
         "previous_category": [
           32,
           "agentes-web"
         ],
         "category_verdict": "confirmed",
-        "note": "Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo",
+        "note": "Se revisaron la guía CLI y la instalación de skills en el ámbito del proyecto. El alcance del cliente y las cifras de tokens citadas por terceros requieren evaluación separada.",
         "checks": [
           "identity",
           "category",

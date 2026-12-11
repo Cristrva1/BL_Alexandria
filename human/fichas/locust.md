@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 78/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Pruebas de carga**: Locust ocupa la posición 1 de 2 (recomendado). Orde
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Locust** (esta ficha) ⭐ recomendado | 78 | Si tu equipo programa en Python y quiere escribir los escenarios de usuario como código Python, con una interfaz web para seguir la prueba. |
+| 1 | **Locust** (esta ficha) ⭐ recomendado | 77 | Si tu equipo programa en Python y quiere escribir los escenarios de usuario como código Python, con una interfaz web para seguir la prueba. |
 | 2 | [k6](k6.md) | 70 | Si prefieres escribir los escenarios en JavaScript, fijar umbrales para CI o enviar resultados a Grafana. |
 
 ## Acceso, coste y equipo

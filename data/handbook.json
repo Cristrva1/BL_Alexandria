@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "groups": [
     {
       "id": "agentes",
@@ -3515,7 +3515,8 @@
         "Toma un control relevante y compáralo con tu diseño. Documenta quién lo aplica y qué evidencia lo demostraría.",
         "Añade una prueba pequeña con datos de ejemplo para evitar regresiones.",
         "Si tu aplicación consulta una base de datos, elige una búsqueda sencilla. Comprueba en el código que la consulta contiene marcadores y que los valores se pasan por separado al controlador de la base de datos.",
-        "En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas."
+        "En una base de prueba, guarda el apellido ficticio O'Neil y búscalo con la consulta parametrizada. Comprueba que devuelve ese registro y que otro apellido que no exista devuelve cero filas.",
+        "En una copia de prueba con una cuenta ficticia, verifica que la aplicación cambie el identificador de sesión al iniciar sesión. Guarda la evidencia del cambio con los valores ocultos y comprueba que la sesión anterior queda invalidada."
       ],
       "verify": "La revisión identifica el control, su ubicación y una evidencia que otra persona puede comprobar.",
       "access": "Documentación pública aplicable a distintos lenguajes y marcos. Puedes usarla en el navegador o como referencia al revisar código.",
@@ -3554,6 +3555,11 @@
           "title": "Gestión defensiva de sesiones de OWASP",
           "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
           "checked_at": "2026-12-03"
+        },
+        {
+          "title": "OWASP, renovación del identificador de sesión al cambiar privilegios",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#renew-the-session-id-after-any-privilege-level-change",
+          "checked_at": "2026-12-11"
         }
       ],
       "repo_ids": [],
@@ -5576,6 +5582,32 @@
         "checked_at": "2026-12-05"
       },
       "checked_at": "2026-12-05"
+    },
+    {
+      "id": "simplificar-codigo-con-prueba-de-comportamiento",
+      "title": "Simplificar código conservando lo que hace",
+      "topic": "programar",
+      "level": "inicial",
+      "technique": "Refactorización con una prueba antes y después",
+      "when": "Cuando una parte de un proyecto funciona pero cuesta entenderla o mantenerla.",
+      "inputs": [
+        "Ruta o fragmento a simplificar",
+        "Comportamiento visible que debe conservarse",
+        "Dato ficticio para la prueba"
+      ],
+      "body": "Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.\nAntes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.\nIdentifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.\nEjecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.",
+      "expect": "Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.",
+      "works_with": [
+        "Claude Code",
+        "Codex",
+        "Antigravity"
+      ],
+      "inspired_by": {
+        "title": "Martin Fowler, refactorizar mediante cambios pequeños que conservan el comportamiento",
+        "url": "https://refactoring.com/"
+      },
+      "authorship": "Plantilla original de Alexandría",
+      "checked_at": "2026-12-11"
     }
   ],
   "paths": [

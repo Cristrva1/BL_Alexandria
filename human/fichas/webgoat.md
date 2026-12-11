@@ -46,7 +46,7 @@ Grupo **Aplicaciones web vulnerables para practicar**: WebGoat ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [OWASP Juice Shop](juice-shop.md) ⭐ recomendado | 75 | Si quieres retos tipo CTF sobre una tienda moderna en JavaScript. |
+| 1 | [OWASP Juice Shop](juice-shop.md) ⭐ recomendado | 74 | Si quieres retos tipo CTF sobre una tienda moderna en JavaScript. |
 | 2 | **WebGoat** (esta ficha) | 58 | Si prefieres lecciones guiadas paso a paso sobre una aplicación Java. |
 
 ## Acceso, coste y equipo

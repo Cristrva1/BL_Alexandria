@@ -4,7 +4,7 @@
 
 Lee y transforma archivos, crea explicaciones visuales y construye búsquedas sobre tus documentos.
 
-69 repos únicos · 9 subcategorías. [Ver en el explorador](../../docs/index.html#/area/documentos).
+70 repos únicos · 9 subcategorías. [Ver en el explorador](../../docs/index.html#/area/documentos).
 
 ## Opciones para empezar
 
@@ -119,7 +119,7 @@ Recuperar fuentes con RAG y búsqueda semántica.
 
 Conservar hechos y decisiones entre sesiones.
 
-[Explorar 11 repos](../../docs/index.html#/explorar?area=documentos&topic=docs-memoria)
+[Explorar 12 repos](../../docs/index.html#/explorar?area=documentos&topic=docs-memoria)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -129,6 +129,7 @@ Conservar hechos y decisiones entre sesiones.
 | [dsh-noema](../fichas/dsh-noema.md) | Plugin de memoria persistente para DeepSeek Harness con herramientas de consulta y opciones de configuración. | Sin clave propia de API de IA en la ruta básica |
 | [Engram](../fichas/engram.md) | Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. | Sin clave propia de API de IA en la ruta básica |
 | [Graphiti](../fichas/graphiti.md) | Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes. | Depende de la ruta elegida |
+| [Hindsight](../fichas/hindsight.md) | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible. | API de IA opcional |
 | [Letta](../fichas/letta.md) | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente reescribe con el tiempo. | Depende de la ruta elegida |
 | [mem0](../fichas/mem0.md) | Capa de memoria persistente para agentes y apps de IA que guarda, recupera y actualiza recuerdos del usuario y de la sesión de forma incremental. | Depende de la ruta elegida |
 | [mempalace](../fichas/mempalace.md) | Memoria de IA local-first con almacenamiento verbatim y backend conectable, pensada para alto recall sin enviar datos a servicios externos. | API de IA opcional |

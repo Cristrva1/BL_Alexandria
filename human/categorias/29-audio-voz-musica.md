@@ -4,7 +4,7 @@
 
 Transcripción, síntesis, clonación de voz, agentes de audio y música. Compara idioma, latencia, procesamiento local y servicios externos según la tarea concreta.
 
-34 repos · 5 secciones
+35 repos · 5 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Transcripción (voz a texto)](#transcripción-voz-a-texto) — 7 repos
+- [Transcripción (voz a texto)](#transcripción-voz-a-texto) — 8 repos
 - [Síntesis y clonación de voz](#síntesis-y-clonación-de-voz) — 13 repos
 - [Agentes de voz en tiempo real](#agentes-de-voz-en-tiempo-real) — 4 repos
 - [Música y audio generativo](#música-y-audio-generativo) — 3 repos
@@ -36,6 +36,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Buzz](../fichas/buzz.md) | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que puede usar Whisper en tu propio equipo. | Tu objetivo encaja con estos ejemplos: Convertir una nota de voz propia en texto editable.; Crear subtítulos en SRT para una demostración grabada. | API de IA opcional |
 | [NeMo Speech](../fichas/nemo.md) | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento. | Tu objetivo encaja con estos ejemplos: Estudiar modelos de voz de NVIDIA; Preparar un experimento ASR | Sin clave propia de API de IA en la ruta básica |
 | [sherpa-onnx](../fichas/sherpa-onnx.md) | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD, diarización e identificación de hablante en móvil, embebido, escritorio y servidor. | Tu objetivo encaja con estos ejemplos: añadir dictado o transcripción sin conexión a una app Android o iOS; poner reconocimiento y síntesis de voz en una Raspberry Pi sin nube | Sin clave propia de API de IA en la ruta básica |
+| [OpenWhispr](../fichas/openwhispr.md) | Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo. | Tu objetivo encaja con estos ejemplos: Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.; Dictar y corregir en español el borrador de una nota con contenido inventado. | API de IA opcional |
 
 ## Síntesis y clonación de voz
 

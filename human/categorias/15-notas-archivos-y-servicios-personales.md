@@ -4,7 +4,7 @@
 
 Notas, sincronización, privacidad, aprendizaje y servidores personales. Distingue una aplicación lista, un plugin y la infraestructura que debes administrar.
 
-51 repos · 7 secciones
+52 repos · 7 secciones
 
 ## Puntos de partida
 
@@ -21,7 +21,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Credenciales y privacidad](#credenciales-y-privacidad) — 10 repos
 - [Libros, podcasts y bibliotecas personales](#libros-podcasts-y-bibliotecas-personales) — 4 repos
 - [Automatización del hogar](#automatización-del-hogar) — 4 repos
-- [Herramientas y organización personal](#herramientas-y-organización-personal) — 9 repos
+- [Herramientas y organización personal](#herramientas-y-organización-personal) — 10 repos
 - [Aprendizaje asistido](#aprendizaje-asistido) — 1 repos
 
 ## Notas, bóvedas y conocimiento personal
@@ -98,6 +98,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [cleanyourtv](../fichas/cleanyourtv.md) | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos Android TV o Google TV mediante ADB. | Tu objetivo encaja con estos ejemplos: Revisar apps preinstaladas de una TV propia; Planificar un launcher sin perder funciones necesarias | Sin clave propia de API de IA en la ruta básica |
 | [Actual Budget](../fichas/actual.md) | App de finanzas personales local-first basada en presupuesto por sobres, con sincronización entre dispositivos y servidor autoalojable. | Tu objetivo encaja con estos ejemplos: llevar un presupuesto por sobres sin ceder tus datos a un servicio; importar movimientos bancarios y categorizar gastos en casa | Sin clave propia de API de IA en la ruta básica |
 | [Firefly III](../fichas/firefly-iii.md) | Gestor autoalojado de finanzas personales con contabilidad de doble entrada, presupuestos, reglas, informes y API, sin IA ni nube. | Tu objetivo encaja con estos ejemplos: registrar y categorizar gastos e ingresos con reglas automáticas; obtener informes de flujo de caja de varias cuentas en tu servidor | Sin clave propia de API de IA en la ruta básica |
+| [OpenProject Community](../fichas/openproject.md) | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado. | Tu objetivo encaja con estos ejemplos: Ver el orden de dos entregas de un proyecto ficticio.; Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma. | Sin clave propia de API de IA en la ruta básica |
 | [optimizerDuck](../fichas/optimizerduck.md) | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y configuración de un equipo con Windows. | Tu objetivo encaja con estos ejemplos: Estudiar opciones de privacidad de Windows; Revisar un ajuste concreto de rendimiento | Sin clave propia de API de IA en la ruta básica |
 | [universal-android-debloater-next-generation](../fichas/universal-android-debloater-next-generation.md) | Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android mediante ADB y listas de aplicaciones. | Tu objetivo encaja con estos ejemplos: Estudiar software preinstalado de un dispositivo; Preparar una selección revisada por modelo | Sin clave propia de API de IA en la ruta básica |
 | [Ghostfolio](../fichas/ghostfolio.md) | Software abierto de gestión de patrimonio para seguir acciones, ETF y criptomonedas con métricas de rendimiento, autoalojado o en la nube. | Tu objetivo encaja con estos ejemplos: seguir el rendimiento de una cartera de inversión diversificada; analizar asignación, dividendos y riesgo sin entregar datos a un broker | Sin clave propia de API de IA en la ruta básica |

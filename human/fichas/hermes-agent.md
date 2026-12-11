@@ -36,9 +36,9 @@ Se instala con `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | ba
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (13). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (14). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[agentmemory](agentmemory.md) · [awesome-agents](awesome-agents.md) · [book-to-skill](book-to-skill.md) · [dsh-noema](dsh-noema.md) · [gods-eye-view](gods-eye-view.md) · [Hermes Desktop](hermes-desktop.md) · [hermes-agent-self-evolution](hermes-agent-self-evolution.md) · [Letta](letta.md) · [magnitude](magnitude.md) · [osiris](osiris.md) · [paperclip](paperclip.md) · [superpowers](superpowers.md) · [video-use](video-use.md)
+[agentmemory](agentmemory.md) · [awesome-agents](awesome-agents.md) · [book-to-skill](book-to-skill.md) · [dsh-noema](dsh-noema.md) · [gods-eye-view](gods-eye-view.md) · [Hermes Desktop](hermes-desktop.md) · [hermes-agent-self-evolution](hermes-agent-self-evolution.md) · [Hindsight](hindsight.md) · [Letta](letta.md) · [magnitude](magnitude.md) · [osiris](osiris.md) · [paperclip](paperclip.md) · [superpowers](superpowers.md) · [video-use](video-use.md)
 
 **Notas:** Alternativas (elige una): openclaw, mercury-agent.
 

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Ingeniería inversa y formatos binarios
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `reversing`. 11 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `reversing`. 11 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=reversing · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `angr` | Plataforma en Python para analizar programas binarios mediante técnicas como… | 3 Avanzado | 74 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `angr` | Plataforma en Python para analizar programas binarios mediante técnicas como… | 3 Avanzado | 73 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ghidra` | Conjunto de herramientas para desensamblar, descompilar y analizar programas y… | 3 Avanzado | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `ilspy` | Descompilador de .NET para explorar ensamblados y estudiar el código y… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
 | `radare2` | Conjunto de herramientas de consola para inspeccionar, desensamblar y depurar… | 3 Avanzado | 69 | LGPL-3.0 (partes GPL) (OSI copyleft) | alternativa |
@@ -36,7 +36,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### angr (`angr`)
 
-- **Repo:** https://github.com/angr/angr · BSD-2-Clause · nivel 3 · 74/100
+- **Repo:** https://github.com/angr/angr · BSD-2-Clause · nivel 3 · 73/100
 - **Qué es:** Framework de análisis binario en Python, independiente de la plataforma, del Computer Security Lab de UC Santa Barbara, SEFCOM de Arizona State University y el equipo CTF Shellphish. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Estudiar ejecución simbólica; Analizar rutas de un binario de práctica.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python y entorno compatible; binario de laboratorio; hardware prerequisites; API de IA: no; Python y entorno compatible; binario de laboratorio.

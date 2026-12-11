@@ -53,7 +53,7 @@ Grupo **Transcripción con modelos NVIDIA y alineación**: whisperX ocupa la pos
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [NeMo Speech](nemo.md) ⭐ recomendado | 66 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
+| 1 | [NeMo Speech](nemo.md) ⭐ recomendado | 65 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
 | 2 | **whisperX** (esta ficha) | 64 | Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face). |
 
 ## Acceso, coste y equipo

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 2 de 3)
 
-Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -341,7 +341,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Security Onion (`securityonion`)
 
-- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 52/100
+- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 51/100
 - **Qué es:** Distro SOC (Elastic License 2.0 en componentes; API NOASSERTION).
 - **Cuándo elegirlo:** Casos: levantar un SOC de lab; entrenar analistas con telemetría realista.
 - **Requisitos:** nivel 4: preparación difícil; Shell; API de IA: no.

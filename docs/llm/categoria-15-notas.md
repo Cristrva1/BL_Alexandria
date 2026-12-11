@@ -1,6 +1,6 @@
 # Alexandría para agentes · Notas, bóvedas y conocimiento personal
 
-Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `notas`. 19 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `notas`. 19 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=15&sub=notas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -29,14 +29,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `obsidian-releases` | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | — (sin licencia detectada) | sin grupo |
 | `logseq` | Plataforma de gestión del conocimiento local-first en forma de esquema, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `joplin` | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `obsidian-clipper` | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-importer` | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-clipper` | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 57 | MIT (OSI permisiva) | sin grupo |
 | `kepano-obsidian` | Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
 | `jsoncanvas` | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-sample-plugin` | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 50 | 0BSD (OSI permisiva) | sin grupo |
 | `anytype-ts` | Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en… | 1 Básico | 48 | Any Source Available License 1.0 (no OSI) (source-available) | alternativa |
 | `obsidian-minimal` | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-help` | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 43 | — (sin licencia detectada) | sin grupo |
+| `obsidian-help` | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -100,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
 - **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
-- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion]
+- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
 - **Alternativas:** `anytype-ts`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
 
@@ -189,6 +189,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `siyuan`, `trilium`, `logseq`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
 
+### obsidian-clipper (`obsidian-clipper`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 58/100
+- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
+- **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
+- **Primera prueba propuesta (no ejecutada):** Guarda un artículo público de prueba con título, URL y fragmento y comprueba el Markdown Éxito: La nota conserva el contenido y la referencia de origen
+- **Combina con:** `defuddle` [4/crawlers], `claude-obsidian`, `kepano-obsidian`, `obsidian-help`, `obsidian-minimal`
+- **Riesgos y avisos:** Sin alternativas declaradas. El Interpreter envía el contenido de la página al proveedor de modelos que configures. Guardar notas localmente no hace local una petición Interpreter a un proveedor remoto; Ollama necesita permisos de origen para la extensión.
+
 ### obsidian-importer (`obsidian-importer`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
@@ -199,17 +210,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Importa dos notas ficticias a una bóveda nueva y revisa enlaces y adjuntos Éxito: Puedes comparar las notas de origen y destino sin mezclar toda tu colección
 - **Combina con:** `obsidian-help`, `obsidian-releases`, `markitdown` [13/conversion]
 - **Riesgos y avisos:** Sin alternativas declaradas. Los comandos npm son para desarrollar el plugin; usa el flujo de instalación de Obsidian para importaciones normales.
-
-### obsidian-clipper (`obsidian-clipper`)
-
-- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 57/100
-- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
-- **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
-- **Primera prueba propuesta (no ejecutada):** Guarda un artículo público de prueba con título, URL y fragmento y comprueba el Markdown Éxito: La nota conserva el contenido y la referencia de origen
-- **Combina con:** `defuddle` [4/crawlers], `claude-obsidian`, `kepano-obsidian`, `obsidian-help`, `obsidian-minimal`
-- **Riesgos y avisos:** Sin alternativas declaradas. El Interpreter envía el contenido de la página al proveedor de modelos que configures. Guardar notas localmente no hace local una petición Interpreter a un proveedor remoto; Ollama necesita permisos de origen para la extensión.
 
 ### kepano-obsidian (`kepano-obsidian`)
 
@@ -269,7 +269,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-help (`obsidian-help`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 43/100
+- **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 42/100
 - **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo.
 - **Cuándo elegirlo:** Casos: Aprender funciones básicas de Obsidian; Consultar cómo configurar una bóveda.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Obsidian solo para practicar; hardware prerequisites; API de IA: no; Navegador; Obsidian solo para practicar.

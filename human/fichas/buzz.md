@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -31,6 +31,12 @@ Importa un audio o video, ejecuta el modelo elegido y permite revisar el texto j
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
 | [FFmpeg](ffmpeg.md) | Prepara audio en un formato que la aplicación pueda importar. | — |
+
+## Usado por
+
+Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+
+[OpenWhispr](openwhispr.md)
 
 Estado en GitHub: activo · último push 2026-11-20 · última versión publicada v1.4.5 (2026-08-23) · licencia declarada MIT (consultado el 2026-11-22).
 

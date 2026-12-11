@@ -48,7 +48,7 @@ Grupo **Editores visuales de diseño con IA**: open-design ocupa la posición 1 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **open-design** (esta ficha) ⭐ recomendado | 78 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
-| 2 | [Onlook](onlook.md) | 56 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
+| 2 | [Onlook](onlook.md) | 53 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
 
 ## Acceso, coste y equipo
 

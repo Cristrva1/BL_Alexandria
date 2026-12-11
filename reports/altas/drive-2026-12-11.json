@@ -1,0 +1,196 @@
+{
+  "lote": "drive-2026-12-11",
+  "checked_at": "2026-12-11",
+  "added": [
+    {
+      "id": "lightweight-charts",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "tradingview/lightweight-charts",
+      "github_id": 188438191,
+      "stars": 18254,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11",
+      "archived": false,
+      "topics": [
+        "canvas",
+        "charting",
+        "charting-library",
+        "charts",
+        "finance",
+        "financial-charting-library",
+        "html5-charts",
+        "javascript",
+        "typescript"
+      ],
+      "homepage": "https://www.tradingview.com/lightweight-charts/",
+      "default_branch": "master",
+      "language": "TypeScript",
+      "description": "Performant financial charts built with HTML5 canvas"
+    },
+    {
+      "id": "ta-lib-python",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "TA-Lib/ta-lib-python",
+      "github_id": 3810626,
+      "stars": 12514,
+      "license": "BSD-2-Clause",
+      "pushed_at": "2026-12-05",
+      "archived": false,
+      "topics": [
+        "finance",
+        "pattern-recognition",
+        "python",
+        "quantitative-finance",
+        "ta-lib",
+        "technical-analysis"
+      ],
+      "homepage": "http://ta-lib.github.io/ta-lib-python",
+      "default_branch": "master",
+      "language": "Cython",
+      "description": "Python wrapper for TA-Lib (http://ta-lib.org/)."
+    },
+    {
+      "id": "quantstats",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "ranaroussi/quantstats",
+      "github_id": 184420323,
+      "stars": 8003,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-02",
+      "archived": false,
+      "topics": [
+        "algo-trading",
+        "algorithmic-trading",
+        "algotrading",
+        "finance",
+        "plotting",
+        "python",
+        "quant",
+        "quantitative-analysis",
+        "quantitative-finance",
+        "quantitative-trading",
+        "visualization"
+      ],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Portfolio analytics for quants, written in Python"
+    },
+    {
+      "id": "openwhispr",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "OpenWhispr/openwhispr",
+      "github_id": 1004647857,
+      "stars": 13060,
+      "license": "MIT",
+      "pushed_at": "2026-12-11",
+      "archived": false,
+      "topics": [
+        "ai",
+        "anthropic",
+        "cross-platform",
+        "gemini",
+        "groq",
+        "linux",
+        "macos",
+        "nvidia",
+        "open-source",
+        "openai",
+        "parakeet",
+        "speech-to-text",
+        "transcribe",
+        "whisper",
+        "windows"
+      ],
+      "homepage": "https://openwhispr.com",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform."
+    },
+    {
+      "id": "openproject",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "opf/openproject",
+      "github_id": 6899875,
+      "stars": 18183,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-11",
+      "archived": false,
+      "topics": [
+        "agile-development",
+        "angular",
+        "bcf",
+        "boards",
+        "bug-tracker",
+        "gantt",
+        "gantt-chart",
+        "ifc",
+        "issue-tracker",
+        "jira-alternative",
+        "kanban",
+        "openproject",
+        "product-management",
+        "project-management",
+        "project-planning",
+        "roadmap",
+        "ruby",
+        "scrum",
+        "timeline",
+        "workflows"
+      ],
+      "homepage": "https://www.openproject.org",
+      "default_branch": "dev",
+      "language": "Ruby",
+      "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub"
+    },
+    {
+      "id": "hindsight",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "hindsightai/hindsight",
+      "github_id": 1086419061,
+      "stars": 70384,
+      "license": "MIT",
+      "pushed_at": "2026-12-11",
+      "archived": false,
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "homepage": "https://hindsight.ai/oss",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns"
+    }
+  ],
+  "skipped": [],
+  "warnings": [
+    "lightweight-charts: el comando de entrada «npm install --save lightweight-charts» no aparece en el README"
+  ],
+  "reciprocal": {
+    "backtesting-py": [
+      "ta-lib-python",
+      "quantstats"
+    ],
+    "audacity": [
+      "openwhispr"
+    ],
+    "appflowy": [
+      "openproject"
+    ],
+    "mattermost": [
+      "openproject"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

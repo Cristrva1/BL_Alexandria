@@ -38,7 +38,7 @@ Requiere Node.js 20+ y se instala con `npm install -g @playwright/cli@latest`. F
 
 Estado en GitHub: activo · último push 2026-11-11 · última versión publicada v0.1.24 (2026-11-10) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/microsoft/playwright-cli/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/microsoft/playwright-cli/blob/main/README.md) · [2](https://playwright.dev/docs/getting-started-cli) · [3](https://playwright.dev/agent-cli/skills)</sub>
 
 ## Ver similares
 
@@ -59,9 +59,9 @@ Grupo **CLIs de navegador para agentes**: playwright-cli ocupa la posición 2 de
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
 | Antigravity | Dentro del agente: skills o instrucciones |
-| Modelos locales | La función básica no necesita un modelo. Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo |
-| Coste | El coste depende del proveedor o la ruta. El CLI no necesita API de IA propia; el agente usa su modelo o plan |
-| Equipo | Preparación según la ruta elegida. Node; navegador; agente con shell; aplicación de prueba |
+| Modelos locales | La función básica no necesita un modelo. El CLI controla el navegador con comandos. En la prueba manual no interviene un modelo. |
+| Coste | El coste depende del proveedor o la ruta. Puedes probar el CLI sobre la demo con Node.js y un navegador. El plan del asistente se consume solo si le pides que dirija la prueba. |
+| Equipo | Preparación según la ruta elegida. Node.js 20 o posterior, una terminal y un navegador compatible. |
 
 Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo
 
@@ -71,15 +71,14 @@ Se configura en tu agente. [Entender los términos](../vocabulario.md).
 
 **Antes de empezar:**
 
-- Node
-- navegador
-- agente con shell
-- aplicación de prueba
+- Node.js 20 o posterior
+- Una terminal en una carpeta de pruebas
+- Conexión para descargar el navegador y abrir la demo
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. Abre la documentación oficial e instala @playwright/cli. Comprueba que aparece la ayuda.
+2. Desde una carpeta de pruebas, abre la demo de TodoMVC con el comando oficial de la sección Manual walkthrough.
+3. Escribe una tarea ficticia y pulsa Enter siguiendo el ejemplo de la documentación. Comprueba la nueva tarea en el archivo YAML del snapshot o en el navegador.
+4. Si trabajas con un agente de código, instala la skill solo si necesitas que el agente lea las instrucciones dentro de tu proyecto. También puede consultar la ayuda del CLI.
 
 **Entrada documentada (bash):**
 
@@ -88,19 +87,21 @@ npm install -g @playwright/cli@latest
 playwright-cli --help
 ```
 
-Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
+Ejemplo manual documentado. La ruta del navegador funciona sin una cuenta de IA. Usa una demo con datos ficticios.
 
-[Instrucciones originales de instalación](https://github.com/microsoft/playwright-cli/blob/main/README.md)
+[Instrucciones originales de instalación](https://playwright.dev/docs/getting-started-cli)
+
+[Abrir la web o descarga indicada por el autor](https://playwright.dev/docs/getting-started-cli)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar playwright-cli para mi objetivo y necesito pasos guiados. Lee https://github.com/microsoft/playwright-cli/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar playwright-cli para mi objetivo y necesito pasos guiados. Lee https://playwright.dev/docs/getting-started-cli. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
-Instala sus skills y abre una página de prueba para obtener snapshot antes de pulsar un control.
+Abre la demo de TodoMVC y añade una tarea inventada siguiendo el ejemplo Manual walkthrough..
 
-**Qué comprobar:** Puedes usar referencias del snapshot y comprobar el resultado.
+**Qué comprobar:** La tarea aparece en el snapshot YAML y en la lista visible de la demo..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -136,11 +137,13 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-11. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/microsoft/playwright-cli/blob/main/README.md)
+- [Fuente 2](https://playwright.dev/docs/getting-started-cli)
+- [Fuente 3](https://playwright.dev/agent-cli/skills)
 
 ---
 

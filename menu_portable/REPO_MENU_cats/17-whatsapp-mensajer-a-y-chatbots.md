@@ -213,7 +213,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Despliega Mattermost con Docker siguiendo la guía oficial, crea un equipo y un canal y añade un webhook entrante.
 **Qué comprobar:** Los mensajes enviados al webhook aparecen en el canal.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `activepieces`, `ollama`, `coolify`
+**Combina con:** `activepieces`, `ollama`, `coolify`, `openproject`
 **Alternativas (elige una):** `rocket-chat`, `zulip`
 
 ## `openwa`

@@ -12,7 +12,7 @@
 
 **Nivel:** 4 Experto — preparación difícil; necesita GPU
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -42,13 +42,13 @@ Estado en GitHub: activo · último push 2026-11-01 · última versión publicad
 
 ## Ver similares
 
-Grupo **Generación de música**: YuE2 ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Generación de música**: YuE2 ocupa la posición 1 de 3 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
-| 2 | **YuE2** (esta ficha) | 67 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
-| 3 | [AudioCraft](audiocraft.md) | 52 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
+| 1 | **YuE2** (esta ficha) ⭐ recomendado | 70 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
+| 2 | [ACE-Step-1.5](ace-step-1-5.md) | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
+| 3 | [AudioCraft](audiocraft.md) | 53 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
 
 ## Acceso, coste y equipo
 

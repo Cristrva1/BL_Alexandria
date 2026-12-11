@@ -464,7 +464,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [penpot](https://github.com/penpot/penpot/blob/develop/README.md), revisado el 2026-11-15.
 - [Phoenix](https://github.com/Arize-ai/phoenix/blob/main/README.md), revisado el 2026-11-15.
 - [playwright](https://github.com/microsoft/playwright/blob/main/README.md), revisado el 2026-11-15.
-- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/README.md), revisado el 2026-11-15.
+- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/README.md), revisado el 2026-12-11.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp/blob/main/README.md), revisado el 2026-11-15.
 - [Ponytail](https://github.com/DietrichGebert/ponytail/blob/main/README.md), revisado el 2026-11-15.
 - [posthog](https://github.com/PostHog/posthog/blob/master/README.md), revisado el 2026-11-15.

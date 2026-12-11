@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; requiere programar con él; necesita GPU; dominio especializado
 
-**Puntuación de calidad** 78/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** BSD-3-Clause. Fuente: [LICENSE](https://github.com/pytorch/pytorch/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -55,8 +55,8 @@ Grupo **Frameworks de deep learning**: PyTorch ocupa la posición 2 de 3 (altern
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [tensorflow](tensorflow.md) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
-| 2 | **PyTorch** (esta ficha) | 78 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
-| 3 | [JAX](jax.md) | 65 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
+| 2 | **PyTorch** (esta ficha) | 77 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
+| 3 | [JAX](jax.md) | 64 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

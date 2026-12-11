@@ -39,9 +39,9 @@ Se compila con CMake o make y se descargan modelos ggml (por ejemplo `make -j la
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (4). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Audacity](audacity.md) · [rnnoise](rnnoise.md) · [Shotcut](shotcut.md)
+[Audacity](audacity.md) · [OpenWhispr](openwhispr.md) · [rnnoise](rnnoise.md) · [Shotcut](shotcut.md)
 
 **Notas:** Alternativas (elige una): faster-whisper, whisper.
 
@@ -56,7 +56,7 @@ Grupo **Transcripción con Whisper**: whisper.cpp ocupa la posición 1 de 3 (rec
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **whisper.cpp** (esta ficha) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
-| 2 | [faster-whisper](faster-whisper.md) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 2 | [faster-whisper](faster-whisper.md) | 67 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
 | 3 | [whisper](whisper.md) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo

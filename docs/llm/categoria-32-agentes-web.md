@@ -1,6 +1,6 @@
 # Alexandría para agentes · Herramientas de navegación para agentes
 
-Categoría 32 «Navegadores y automatización web» › subcategoría `agentes-web`. 8 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 32 «Navegadores y automatización web» › subcategoría `agentes-web`. 8 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=32&sub=agentes-web · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -112,14 +112,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Repo:** https://github.com/microsoft/playwright-cli · Apache-2.0 · nivel 1 · 57/100 · alternativa en «CLIs de navegador para agentes»
 - **Qué es:** Playwright CLI, CLI de Playwright con skills para agentes de código, de Microsoft. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Probar un flujo con un agente; Registrar una secuencia de navegación.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; navegador; agente con shell; aplicación de prueba; hardware prerequisites; API de IA: no; Node; navegador; agente con shell; aplicación de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/microsoft/playwright-cli/blob/main/README.md
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; navegador; agente con shell; aplicación de prueba; hardware prerequisites; API de IA: no; Node.js 20 o posterior; Una terminal en una carpeta de pruebas; Conexión para descargar el navegador y abrir la demo.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://playwright.dev/docs/getting-started-cli
 
   ```bash
   npm install -g @playwright/cli@latest
   playwright-cli --help
   ```
-- **Primera prueba propuesta (no ejecutada):** Instala sus skills y abre una página de prueba para obtener snapshot antes de pulsar un control Éxito: Puedes usar referencias del snapshot y comprobar el resultado
+- **Primera prueba propuesta (no ejecutada):** Abre la demo de TodoMVC y añade una tarea inventada siguiendo el ejemplo Manual walkthrough. Éxito: La tarea aparece en el snapshot YAML y en la lista visible de la demo.
 - **Combina con:** `playwright` [32/bibliotecas], `claude-code` [20/terminal], `playwright-mcp` [5/servidores]
 - **Alternativas:** `agent-browser`
 - **Riesgos y avisos:** Alternativas (elige una): agent-browser. Los hosts compatibles pueden leer las skills instaladas; control por CLI y MCP son superficies distintas y las sesiones deben separarse al trabajar en paralelo.

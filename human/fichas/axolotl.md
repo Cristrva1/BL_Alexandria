@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — fine-tuning por YAML; necesita GPU · corregido a mano
 
-**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **Fine-tuning de LLM**: Axolotl ocupa la posición 2 de 3 (alternativa). O
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Unsloth](unsloth.md) ⭐ recomendado | 82 | Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU. |
-| 2 | **Axolotl** (esta ficha) | 65 | Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU. |
-| 3 | [LLaMA-Factory](llama-factory.md) | 60 | Si quieres una interfaz web para afinar modelos sin programar. |
+| 1 | [Unsloth](unsloth.md) ⭐ recomendado | 81 | Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU. |
+| 2 | **Axolotl** (esta ficha) | 62 | Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU. |
+| 3 | [LLaMA-Factory](llama-factory.md) | 58 | Si quieres una interfaz web para afinar modelos sin programar. |
 
 ## Acceso, coste y equipo
 
