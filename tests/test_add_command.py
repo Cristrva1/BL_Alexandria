@@ -53,12 +53,12 @@ def fake_gh(metas: dict[str, dict]):
 
 
 @pytest.fixture()
-def project(tmp_path: Path) -> Path:
+def project(tmp_path: Path, enlazar_carpeta) -> Path:
     for name in ("INDICE_IA.json", "INDICE_IA.detalle.json"):
         shutil.copy(ROOT / name, tmp_path / name)
     (tmp_path / "data").mkdir()
     shutil.copy(ROOT / "data/retired.json", tmp_path / "data/retired.json")
-    shutil.copytree(ROOT / "curation/descripciones-4s", tmp_path / "curation/descripciones-4s")
+    enlazar_carpeta("curation/descripciones-4s", tmp_path / "curation/descripciones-4s")
     (tmp_path / "scripts").mkdir()
     shutil.copy(ROOT / "scripts/document_curation_20261114.py", tmp_path / "scripts/document_curation_20261114.py")
     return tmp_path
