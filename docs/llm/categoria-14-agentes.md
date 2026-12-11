@@ -1,6 +1,6 @@
 # Alexandría para agentes · Agentes de investigación financiera
 
-Categoría 14 «Investigar finanzas y mercados» › subcategoría `agentes`. 9 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 «Investigar finanzas y mercados» › subcategoría `agentes`. 9 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14&sub=agentes · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,9 +21,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `daily-stock-analysis` | Sistema que analiza acciones de varios mercados con LLM y envía un tablero de… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
 | `tradingagents` | Framework experimental que organiza agentes de análisis financiero, debate y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `vibe-trading` | Agente de investigación y trabajo con estrategias de trading que utiliza… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `finceptterminal` | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `finceptterminal` | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `fingpt` | Proyecto de LLM financieros abiertos de AI4Finance: modelos ajustados con LoRA… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
-| `dexter` | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 49 | — (sin licencia detectada) | sin grupo |
+| `dexter` | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 48 | — (sin licencia detectada) | sin grupo |
 | `autohedge` | Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de… | 3 Avanzado | 46 | MIT (OSI permisiva) | sin grupo |
 | `polyweather` | Reúne datos meteorológicos y de mercados de predicción para explorar cómo las… | 2 Intermedio | 44 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `quantharness` | Sistema experimental de agentes LLM que combina indicadores técnicos, patrones… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FinceptTerminal (`finceptterminal`)
 
-- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 64/100
+- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 65/100
 - **Qué es:** Fincept Terminal, terminal nativo de escritorio para investigación financiera, de Fincept Corporation. Licencia AGPL-3.0 o posterior, con una edición Enterprise propietaria de pago.
 - **Cuándo elegirlo:** Casos: Explorar indicadores de varios mercados; Comparar información económica de fuentes distintas.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba.
@@ -110,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dexter (`dexter`)
 
-- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 49/100
+- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 48/100
 - **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Preparar investigación de una empresa; Comparar explicaciones con documentos fuente.
 - **Requisitos:** nivel 2: preparación media; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros; hardware prerequisites; API de IA: depends; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros.

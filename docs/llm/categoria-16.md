@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad
 
-Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `angr` | reversing | Plataforma en Python para analizar programas binarios mediante técnicas como… | 3 Avanzado | 74 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `angr` | reversing | Plataforma en Python para analizar programas binarios mediante técnicas como… | 3 Avanzado | 73 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ghidra` | reversing | Conjunto de herramientas para desensamblar, descompilar y analizar programas y… | 3 Avanzado | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `ilspy` | reversing | Descompilador de .NET para explorar ensamblados y estudiar el código y… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
 | `radare2` | reversing | Conjunto de herramientas de consola para inspeccionar, desensamblar y depurar… | 3 Avanzado | 69 | LGPL-3.0 (partes GPL) (OSI copyleft) | alternativa |
@@ -34,12 +34,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `raddebugger` | depuracion | Depurador gráfico nativo para inspeccionar procesos, código y memoria durante… | 3 Avanzado | 61 | MIT (OSI permisiva) | sin grupo |
 | `dnspy` | depuracion | Depurador y editor de ensamblados .NET para inspeccionar y analizar… | 3 Avanzado | 51 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `nuclei` | pruebas | Escáner de vulnerabilidades rápido basado en plantillas YAML de la comunidad… | 1 Básico | 85 | MIT (OSI permisiva) | sin grupo |
-| `mitmproxy` | pruebas | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
-| `locust` | pruebas | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
-| `juice-shop` | pruebas | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 75 | MIT (OSI permisiva) | recomendado |
+| `mitmproxy` | pruebas | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
+| `locust` | pruebas | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 77 | MIT (OSI permisiva) | recomendado |
+| `juice-shop` | pruebas | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
 | `zaproxy` | pruebas | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sqlmap` | pruebas | Herramienta de pruebas de penetración que detecta y explota automáticamente… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `wireshark` | pruebas | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 72 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `wireshark` | pruebas | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `k6` | pruebas | Herramienta de pruebas de carga para medir cómo responden aplicaciones y… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `pwntools` | pruebas | Framework Python para CTF y desarrollo de exploits: tubos, packing, ROP y… | 2 Intermedio | 68 | MIT (partes GPL-2.0 y BSD) (OSI permisiva) | sin grupo |
 | `ffuf` | pruebas | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
@@ -56,8 +56,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `owtf` | pruebas | Offensive Web Testing Framework de OWASP: orquesta herramientas de pentest web… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `syzkaller` | pruebas | Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran… | 4 Experto | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `john` | pruebas | Crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo… | 2 Intermedio | 54 | GPL-2.0 (con partes bajo otras licencias) (OSI copyleft) | alternativa |
+| `aircrack-ng` | pruebas | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 52 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `wpscan` | pruebas | Escáner de WordPress: usuarios, temas, plugins y vulns vía API (25 req/día… | 2 Intermedio | 52 | WPScan Public Source License (no OSI) (source-available) | sin grupo |
-| `aircrack-ng` | pruebas | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 51 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `crapi` | pruebas | API deliberadamente vulnerable de OWASP (completely ridiculous API) para… | 2 Intermedio | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `caido` | pruebas | Proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic)… | 1 Básico | 39 | — (propietaria) | alternativa |
 | `httpx` | reconocimiento | Sondea URLs y hosts HTTP/HTTPS a gran velocidad: códigos, títulos, tecnologías… | 1 Básico | 77 | MIT (OSI permisiva) | sin grupo |
@@ -99,7 +99,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `coraza` | deteccion | WAF en Go compatible con ModSecurity SecLang y el OWASP Core Rule Set… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `sigma` | deteccion | Formato y reglas de detección SIEM multi-vendor: escribe una vez, convierte a… | 1 Básico | 57 | DRL-1.1 (reglas); especificación de dominio público (sin licencia detectada) | sin grupo |
 | `shuffle` | deteccion | SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de… | 3 Avanzado | 55 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `securityonion` | deteccion | Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y… | 4 Experto | 52 | Elastic-2.0 (source-available) | sin grupo |
+| `securityonion` | deteccion | Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y… | 4 Experto | 51 | Elastic-2.0 (source-available) | sin grupo |
 | `detection-rules` | deteccion | Reglas de detección de Elastic Security (ELv2): punto de partida para SIEM… | 1 Básico | 48 | Elastic-2.0 (source-available) | sin grupo |
 | `pi-alert-leiweibau` | deteccion | Lleva un inventario de dispositivos de una red propia y avisa cuando aparece… | 3 Avanzado | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `osv-scanner` | nube-contenedores | Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de… | 1 Básico | 79 | Apache-2.0 (OSI permisiva) | recomendado |
@@ -130,27 +130,27 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `bandit` | defensa | Revisa código Python en busca de fallos de seguridad habituales, como comandos… | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `dependency-check` | defensa | Análisis de composición de software (SCA) de OWASP: detecta dependencias con… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `noir` | defensa | Descubre endpoints y parámetros en el código fuente (y API ocultas) para mapear… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `dep-scan` | defensa | Auditoría OWASP de riesgo en dependencias: vulnerabilidades, avisos, licencias… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
 | `pytm` | defensa | Modelado de amenazas como código en Python: describe el sistema y obtén… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
+| `dep-scan` | defensa | Auditoría OWASP de riesgo en dependencias: vulnerabilidades, avisos, licencias… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `java-html-sanitizer` | defensa | Biblioteca Java de OWASP que limpia HTML de terceros con políticas… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lynis` | defensa | Herramienta de auditoría de seguridad y endurecimiento para Linux, macOS y… | 1 Básico | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `owasp-java-encoder` | defensa | Codificación contextual de salida para Java (HTML, JavaScript, CSS, XML, URI)… | 2 Intermedio | 54 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `brakeman` | defensa | Revisa el código de aplicaciones Ruby on Rails sin ponerlas en marcha y avisa… | 1 Básico | 44 | Brakeman Public Use License (sin licencia detectada) | sin grupo |
 | `cheatsheetseries` | referencias | Cheatsheets OWASP de desarrollo seguro: ASVS, auth, XSS, secrets… orientadas a… | 1 Básico | 80 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `wstg` | referencias | Guía OWASP de referencia para probar la seguridad de aplicaciones web… | 1 Básico | 71 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `mastg` | referencias | Guía OWASP de pruebas de seguridad de apps móviles (Android e iOS): técnicas… | 1 Básico | 69 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
+| `mastg` | referencias | Guía OWASP de pruebas de seguridad de apps móviles (Android e iOS): técnicas… | 1 Básico | 68 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `seclists` | referencias | Colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
 | `payloadsallthethings` | referencias | Enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `hacktricks` | referencias | Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con… | 1 Básico | 61 | — (sin licencia detectada) | sin grupo |
-| `awesome-reverse-engineering` | referencias | Directorio de herramientas y recursos para aprender análisis de binarios… | 1 Básico | 57 | CC0-1.0 (OSI permisiva) | sin grupo |
+| `awesome-reverse-engineering` | referencias | Directorio de herramientas y recursos para aprender análisis de binarios… | 1 Básico | 56 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `masvs` | referencias | Estándar OWASP de verificación de seguridad de aplicaciones móviles: controles… | 1 Básico | 56 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
+| `asvs` | referencias | Estándar OWASP de verificación de seguridad de aplicaciones: requisitos… | 1 Básico | 53 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-top10` | referencias | Documento de concienciación de OWASP con los diez riesgos más críticos en… | 1 Básico | 53 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `asvs` | referencias | Estándar OWASP de verificación de seguridad de aplicaciones: requisitos… | 1 Básico | 52 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-llm-top10` | referencias | Top 10 de riesgos de seguridad en aplicaciones con LLM y GenAI (inyección de… | 1 Básico | 52 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `aisvs` | referencias | Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos… | 1 Básico | 51 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-devguide` | referencias | Guía OWASP para desarrolladores: principios de seguridad, requisitos, diseño… | 1 Básico | 50 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-api-security` | referencias | Top 10 de OWASP sobre riesgos de seguridad en API: autorización a nivel de… | 1 Básico | 47 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `owasp-ai-testing-guide` | referencias | Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA… | 1 Básico | 39 | CC-BY-SA-4.0 (sin licencia detectada) | sin grupo |
+| `owasp-ai-testing-guide` | referencias | Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA… | 1 Básico | 38 | CC-BY-SA-4.0 (sin licencia detectada) | sin grupo |
 | `skillspector` | skills | Herramienta que audita skills de agentes y detecta comandos peligrosos… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cybersecurity-skills` | skills | Biblioteca comunitaria de skills para análisis de seguridad, defensa y pruebas… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `security-audit-skill` | skills | Skill de Cloudflare que organiza auditorías de código con búsqueda, validación… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
@@ -160,7 +160,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `volatility3` | ir-forense | Framework forense de memoria RAM (v3): analiza dumps Windows/Linux/macOS para… | 3 Avanzado | 53 | Volatility Software License 1.0 (no OSI) (source-available) | sin grupo |
 | `autopsy` | ir-forense | GUI forense sobre The Sleuth Kit: casos, timelines e ingest modules para… | 3 Avanzado | 38 | — (sin licencia detectada) | sin grupo |
 | `sleuthkit` | ir-forense | Toolkit forense de sistemas de archivos: recupera y analiza particiones… | 3 Avanzado | 38 | — (sin licencia detectada) | sin grupo |
-| `opencti` | inteligencia-amenazas | Plataforma de threat intel orientada a grafos (Filigran): Community Edition… | 3 Avanzado | 76 | Apache-2.0 (Community) + licencia Enterprise (open-core) | sin grupo |
+| `opencti` | inteligencia-amenazas | Plataforma de threat intel orientada a grafos (Filigran): Community Edition… | 3 Avanzado | 75 | Apache-2.0 (Community) + licencia Enterprise (open-core) | sin grupo |
 | `misp` | inteligencia-amenazas | Plataforma de intercambio de threat intelligence: eventos, IOCs, taxonomías y… | 3 Avanzado | 51 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -169,9 +169,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 Este tema supera ~25k tokens, así que las fichas están en partes. Carga solo la parte que contiene los repos de la tabla que te interesan:
 
-- `categoria-16-parte-1.md`: `angr`, `ghidra`, `ilspy`, `radare2`, `apktool`, `imhex`, `jadx`, `capa`, `frida`, `yara`, `rizin`, `x64dbg`, `pwndbg`, `raddebugger`, `dnspy`, `nuclei`, `mitmproxy`, `locust`, `juice-shop`, `zaproxy`, `sqlmap`, `wireshark`, `k6`, `pwntools`, `ffuf`, `aflplusplus`, `bettercap`, `hashcat`, `wrongsecrets`, `nettacker`, `dirsearch`, `feroxbuster`, `securecodebox`, `webgoat`, `gobuster`, `owtf`, `syzkaller`, `john`, `wpscan`, `aircrack-ng`, `crapi`, `caido`, `httpx`, `subfinder`, `naabu`, `amass`, `interactsh`, `nmap`, `dnsx`, `rustscan`, `masscan`, `metasploit`
+- `categoria-16-parte-1.md`: `angr`, `ghidra`, `ilspy`, `radare2`, `apktool`, `imhex`, `jadx`, `capa`, `frida`, `yara`, `rizin`, `x64dbg`, `pwndbg`, `raddebugger`, `dnspy`, `nuclei`, `mitmproxy`, `locust`, `juice-shop`, `zaproxy`, `sqlmap`, `wireshark`, `k6`, `pwntools`, `ffuf`, `aflplusplus`, `bettercap`, `hashcat`, `wrongsecrets`, `nettacker`, `dirsearch`, `feroxbuster`, `securecodebox`, `webgoat`, `gobuster`, `owtf`, `syzkaller`, `john`, `aircrack-ng`, `wpscan`, `crapi`, `caido`, `httpx`, `subfinder`, `naabu`, `amass`, `interactsh`, `nmap`, `dnsx`, `rustscan`, `masscan`, `metasploit`
 - `categoria-16-parte-2.md`: `peass-ng`, `sliver`, `caldera`, `empire`, `atomic-red-team`, `evilginx2`, `ligolo-ng`, `mythic`, `social-engineer-toolkit`, `netexec`, `bloodhound`, `impacket`, `goad`, `certipy`, `mimikatz`, `responder`, `rubeus`, `crowdsec`, `wazuh`, `osquery`, `zeek`, `modsecurity`, `coreruleset`, `arkime`, `fail2ban`, `suricata`, `coraza`, `sigma`, `shuffle`, `securityonion`, `detection-rules`, `pi-alert-leiweibau`, `osv-scanner`, `trivy`, `falco`, `checkov`, `prowler`, `syft`, `cosign`, `grype`, `kube-bench`, `scubagear`, `pacu`, `rea`, `strix`, `shannon`, `garak`, `craft-anything`, `mobsf`, `semgrep`, `gosec`, `defectdojo`, `threat-dragon`, `bla`
-- `categoria-16-parte-3.md`: `codeql`, `dependency-track`, `cdxgen`, `bandit`, `dependency-check`, `noir`, `dep-scan`, `pytm`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `owasp-top10`, `asvs`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `cybersecurity-skills`, `security-audit-skill`, `defending-code-reference-harness`, `hayabusa`, `velociraptor`, `volatility3`, `autopsy`, `sleuthkit`, `opencti`, `misp`
+- `categoria-16-parte-3.md`: `codeql`, `dependency-track`, `cdxgen`, `bandit`, `dependency-check`, `noir`, `pytm`, `dep-scan`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `asvs`, `owasp-top10`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `cybersecurity-skills`, `security-audit-skill`, `defending-code-reference-harness`, `hayabusa`, `velociraptor`, `volatility3`, `autopsy`, `sleuthkit`, `opencti`, `misp`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

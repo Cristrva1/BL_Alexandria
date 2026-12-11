@@ -33,6 +33,7 @@ Servidor en Go con frontend React y PostgreSQL; se despliega con Docker, paquete
 | [activepieces](activepieces.md) | Los webhooks entrantes de Mattermost permiten enviar avisos desde flujos de Activepieces (combinación por arquitectura). | Crea un webhook entrante en Mattermost; después úsalo en Activepieces. |
 | [Ollama](ollama.md) | Las funciones de IA de Mattermost o un bot propio pueden apuntar a un modelo local servido por Ollama (combinación por arquitectura). | Ollama en marcha; después configura el endpoint en la integración de IA. |
 | [coolify](coolify.md) | Mattermost se puede desplegar en contenedor desde Coolify (combinación por arquitectura). | Coolify primero; después crea el servicio con volúmenes persistentes. |
+| [OpenProject Community](openproject.md) | Combinación recíproca: OpenProject Community lo enlaza como «Vincula el cronograma que revisa el equipo con sus conversaciones». | Orden indicado desde OpenProject Community: sin orden específico |
 
 ## Usado por
 

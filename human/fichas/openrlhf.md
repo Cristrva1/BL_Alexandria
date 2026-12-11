@@ -46,7 +46,7 @@ Grupo **Aprendizaje por refuerzo para LLM**: OpenRLHF ocupa la posición 2 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [verl](verl.md) ⭐ recomendado | 68 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
+| 1 | [verl](verl.md) ⭐ recomendado | 67 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
 | 2 | **OpenRLHF** (esta ficha) | 58 | Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono. |
 
 ## Acceso, coste y equipo

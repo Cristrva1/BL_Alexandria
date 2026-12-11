@@ -1,6 +1,6 @@
 # Alexandría para agentes · Memoria, RAG y búsqueda de conocimiento
 
-Categoría 6 completa (30 repos, 3 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 6 completa (31 repos, 3 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,20 +19,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `mem0` | memoria | Capa de memoria persistente para agentes y apps de IA que guarda, recupera y… | 2 Intermedio | 77 | Apache-2.0 (OSI permisiva) | recomendado |
+| `hindsight` | memoria | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar… | 3 Avanzado | 76 | MIT (OSI permisiva) | alternativa |
 | `claude-mem` | memoria | Plugin que da memoria persistente entre sesiones a Claude Code y otros agentes… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | recomendado |
-| `openviking` | memoria | Base de contexto para agentes que organiza memoria, documentos y skills y… | 3 Avanzado | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `cognee` | memoria | Plataforma de memoria para agentes que combina grafos de conocimiento y… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `mempalace` | memoria | Memoria de IA local-first con almacenamiento verbatim y backend conectable… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `engram` | memoria | Memoria persistente para agentes de código en un solo binario Go con SQLite… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
-| `graphiti` | memoria | Librería de Zep para construir grafos de conocimiento temporales en tiempo real… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `supermemory` | memoria | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
+| `mempalace` | memoria | Memoria de IA local-first con almacenamiento verbatim y backend conectable… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
+| `openviking` | memoria | Base de contexto para agentes que organiza memoria, documentos y skills y… | 3 Avanzado | 66 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `engram` | memoria | Memoria persistente para agentes de código en un solo binario Go con SQLite… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
+| `graphiti` | memoria | Librería de Zep para construir grafos de conocimiento temporales en tiempo real… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | alternativa |
+| `supermemory` | memoria | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en… | 1 Básico | 61 | MIT (OSI permisiva) | alternativa |
 | `letta` | memoria | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | alternativa |
-| `agentmemory` | memoria | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | alternativa |
-| `dsh-noema` | memoria | Plugin de memoria persistente para DeepSeek Harness con herramientas de… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
+| `agentmemory` | memoria | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
+| `dsh-noema` | memoria | Plugin de memoria persistente para DeepSeek Harness con herramientas de… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `ragflow` | rag | Motor de RAG con comprensión profunda de documentos, citas y agentes… | 3 Avanzado | 82 | Apache-2.0 (OSI permisiva) | recomendado |
 | `onyx` | rag | Plataforma de chat y búsqueda con IA sobre fuentes de una organización, con… | 2 Intermedio | 70 | MIT + Onyx Enterprise License (ee/) (open-core) | sin grupo |
 | `lightrag` | rag | RAG simple y rápido que combina grafo de conocimiento y vectores, de la… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
-| `kotaemon` | rag | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `kotaemon` | rag | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pageindex` | rag | Índice de documentos para RAG sin vectores, basado en razonamiento sobre una… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `meilisearch` | rag | Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e… | 1 Básico | 58 | MIT (source-available) | sin grupo |
 | `txtai` | rag | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -62,8 +63,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install mem0ai` — fuente: https://github.com/mem0ai/mem0/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Guarda dos preferencias de un usuario ficticio y consulta una de ellas por su identificador Éxito: La búsqueda devuelve la preferencia del usuario correcto
 - **Combina con:** `langgraph` [3/py], `crewai` [3/py], `qdrant` [6/vectores], `hermes-desktop` [8/workspaces], `agents-towards-production` [19/guias], `agno` [3/py]
-- **Alternativas:** `cognee`, `graphiti`, `supermemory`, `letta`
+- **Alternativas:** `hindsight`, `cognee`, `graphiti`, `supermemory`, `letta`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): letta, cognee, supermemory. La migración de la v2 a la v3 de código abierto tiene guía propia. Las skills enseñan a integrar Mem0; no incluyen el servicio ni ejecutan gratis la memoria de tu aplicación.
+
+### Hindsight (`hindsight`)
+
+- **Repo:** https://github.com/hindsightai/hindsight · MIT · nivel 3 · 76/100 · alternativa en «Capas de memoria para apps y agentes de IA»
+- **Qué es:** Un motor de memoria autogestionable para aplicaciones con agentes de IA.
+- **Cuándo elegirlo:** Casos: Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.; Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados.
+- **Requisitos:** nivel 3: preparación pesada; Python, package.json, pyproject.toml; hardware model_dependent; API de IA: opcional.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama
+- **Primera prueba propuesta (no ejecutada):** Guarda la frase «La aplicación de muestra usa el tema oscuro» y consulta sus preferencias visuales. Éxito: La recuperación incluye el recuerdo sobre el tema oscuro.
+- **Combina con:** `ollama` [8/motores], `hermes-agent` [21/asistentes], `llama-index` [3/py]
+- **Alternativas:** `mem0`, `cognee`, `graphiti`, `supermemory`, `letta`
 
 ### claude-mem (`claude-mem`)
 
@@ -77,17 +89,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `engram`, `agentmemory`
 - **Riesgos y avisos:** Alternativas (elige una): engram, agentmemory. Las observaciones pueden contener código o secretos: revisa qué se sincroniza con la nube. Antigravity documentado es la variante CLI; algunos agentes solo buscan memoria y no capturan sesiones; no todos tienen las mismas funciones.
 
-### OpenViking (`openviking`)
-
-- **Repo:** https://github.com/volcengine/OpenViking · AGPL-3.0 · nivel 3 · 69/100
-- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
-- **Cuándo elegirlo:** Casos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común.
-- **Requisitos:** nivel 3: preparación pesada; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins; hardware prerequisites; API de IA: depends; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins.
-- **Instalación (documentada en la fuente; no ejecutada):** `uv tool install openviking --upgrade && openviking-server init` — fuente: https://github.com/volcengine/OpenViking/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Guarda una nota de contexto ficticia y consulta cómo se recupera en otra sesión Éxito: Puedes inspeccionar el documento y la memoria que usa el agente
-- **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `ollama` [8/motores]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPLv3 obliga a publicar cambios si ofreces el servicio modificado a terceros. El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks.
-
 ### cognee (`cognee`)
 
 - **Repo:** https://github.com/topoteretes/cognee · Apache-2.0 · nivel 2 · 68/100 · alternativa en «Capas de memoria para apps y agentes de IA»
@@ -97,12 +98,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `uv pip install "cognee[gliner]"` — fuente: https://github.com/topoteretes/cognee/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Guarda un hecho ficticio con remember y recupéralo con recall sin configurar una clave LLM Éxito: Se devuelve el texto de origen y no una respuesta inventada
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `openclaw` [21/asistentes], `neo4j-mcp` [5/servidores]
-- **Alternativas:** `mem0`, `graphiti`, `supermemory`, `letta`, `graphrag`
+- **Alternativas:** `mem0`, `hindsight`, `graphiti`, `supermemory`, `letta`, `graphrag`
 - **Riesgos y avisos:** Alternativas (elige una): graphiti, mem0, graphrag, letta. En la API, `ENABLE_BACKEND_ACCESS_CONTROL=false` solo para uso local de un usuario. Los plugins de los dos agentes están documentados; MCP usa stdio o HTTP; no asumas que sampling permite usar cualquier plan del cliente.
 
 ### mempalace (`mempalace`)
 
-- **Repo:** https://github.com/MemPalace/mempalace · MIT · nivel 2 · 67/100
+- **Repo:** https://github.com/MemPalace/mempalace · MIT · nivel 2 · 66/100
 - **Qué es:** Sistema de memoria de IA «local primero» de código abierto (MIT) del proyecto MemPalace, distribuido en PyPI. Avisa de sitios web impostores: solo el repositorio, el paquete de PyPI y su web oficial son legítimos.
 - **Cuándo elegirlo:** Casos: Recuperar decisiones antiguas; Consultar archivos de contexto sin resúmenes destructivos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python o Docker; modelo de embeddings descargado; directorio de prueba; hardware prerequisites; API de IA: opcional; Python o Docker; modelo de embeddings descargado; directorio de prueba.
@@ -116,9 +117,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `chroma` [6/vectores], `codex` [20/terminal]
 - **Riesgos y avisos:** El primer uso descarga el modelo; montar archivos en Docker es necesario para que pueda leerlos; los porcentajes de benchmark son del autor.
 
+### OpenViking (`openviking`)
+
+- **Repo:** https://github.com/volcengine/OpenViking · AGPL-3.0 · nivel 3 · 66/100
+- **Qué es:** Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.
+- **Cuándo elegirlo:** Casos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común.
+- **Requisitos:** nivel 3: preparación pesada; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins; hardware prerequisites; API de IA: depends; uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins.
+- **Instalación (documentada en la fuente; no ejecutada):** `uv tool install openviking --upgrade && openviking-server init` — fuente: https://github.com/volcengine/OpenViking/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Guarda una nota de contexto ficticia y consulta cómo se recupera en otra sesión Éxito: Puedes inspeccionar el documento y la memoria que usa el agente
+- **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `ollama` [8/motores]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPLv3 obliga a publicar cambios si ofreces el servicio modificado a terceros. El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks.
+
 ### Engram (`engram`)
 
-- **Repo:** https://github.com/Gentleman-Programming/engram · MIT · nivel 1 · 63/100 · alternativa en «Memoria persistente para agentes de código»
+- **Repo:** https://github.com/Gentleman-Programming/engram · MIT · nivel 1 · 62/100 · alternativa en «Memoria persistente para agentes de código»
 - **Qué es:** Memoria persistente para agentes de código de Gentleman-Programming, de código abierto (MIT) y financiada por donaciones, sin funciones de pago. Forma parte del ecosistema Gentle-AI.
 - **Cuándo elegirlo:** Casos: Recordar decisiones técnicas; Hacer una entrega de contexto entre sesiones.
 - **Requisitos:** nivel 1: preparación sencilla; Binario oficial o Go; cliente MCP; directorio de memoria de prueba; hardware prerequisites; API de IA: no; Binario oficial o Go; cliente MCP; directorio de memoria de prueba.
@@ -130,26 +142,26 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Graphiti (`graphiti`)
 
-- **Repo:** https://github.com/getzep/graphiti · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Capas de memoria para apps y agentes de IA»
+- **Repo:** https://github.com/getzep/graphiti · Apache-2.0 · nivel 2 · 61/100 · alternativa en «Capas de memoria para apps y agentes de IA»
 - **Qué es:** Framework de código abierto (Apache 2.0) de Zep para construir y consultar grafos de contexto temporales para agentes de IA. Zep ofrece una plataforma empresarial gestionada sobre el mismo concepto.
 - **Cuándo elegirlo:** Casos: Representar cambios de una relación comercial; Conservar hechos de conversaciones con fechas.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; Neo4j o FalkorDB; LLM y embeddings configurados; hardware prerequisites; API de IA: depends; Python; Neo4j o FalkorDB; LLM y embeddings configurados.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install graphiti-core` — fuente: https://github.com/getzep/graphiti/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Añade dos hechos con fechas distintas y consulta cuál era válido en cada momento Éxito: El grafo conserva relaciones temporales y sus fuentes
 - **Combina con:** `claude-code` [20/terminal], `langgraph` [3/py], `mcp-neo4j` [5/servidores], `mirofish` [3/experimentos], `neo4j-mcp` [5/servidores]
-- **Alternativas:** `mem0`, `cognee`, `supermemory`, `letta`, `graphrag`
+- **Alternativas:** `mem0`, `hindsight`, `cognee`, `supermemory`, `letta`, `graphrag`
 - **Riesgos y avisos:** Alternativas (elige una): cognee, graphrag. Su MCP es una referencia experimental sin autenticación ni autorización: úsalo aislado para pruebas, no como despliegue público de producción.
 
 ### supermemory (`supermemory`)
 
-- **Repo:** https://github.com/supermemoryai/supermemory · MIT · nivel 1 · 62/100 · alternativa en «Capas de memoria para apps y agentes de IA»
+- **Repo:** https://github.com/supermemoryai/supermemory · MIT · nivel 1 · 61/100 · alternativa en «Capas de memoria para apps y agentes de IA»
 - **Qué es:** Motor de memoria y contexto para IA de Supermemory, que se define como laboratorio de investigación. El repositorio es MIT (servidor en versión 0.0.x) y el servicio principal es una API alojada; afirma ser el n.º 1 en LongMemEval, LoCoMo y…
 - **Cuándo elegirlo:** Casos: Conservar contexto entre agentes; Buscar documentos y recuerdos de un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js para ruta local; modelo elegido; cuenta para Cloud; hardware prerequisites; API de IA: depends; Node.js para ruta local; modelo elegido; cuenta para Cloud.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx supermemory local` — fuente: https://github.com/supermemoryai/supermemory/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Guarda una nota de prueba y consulta su contenido desde una segunda sesión Éxito: Puedes verificar qué se almacenó y en qué instancia
 - **Combina con:** `claude-code` [20/terminal], `opencode` [20/terminal], `ollama` [8/motores]
-- **Alternativas:** `mem0`, `cognee`, `graphiti`, `letta`, `agentmemory`
+- **Alternativas:** `mem0`, `hindsight`, `cognee`, `graphiti`, `letta`, `agentmemory`
 - **Riesgos y avisos:** Alternativas (elige una): mem0, agentmemory. Con el MCP alojado los datos se procesan en sus servidores. Los plugins y MCP son vías de conexión; confirma que apuntan a la instancia local si buscas mantener el procesamiento en tu equipo.
 
 ### Letta (`letta`)
@@ -161,12 +173,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g @letta-ai/letta-code` — fuente: https://github.com/letta-ai/letta-code/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Sigue el enlace al código actual y crea un agente con una nota de memoria ficticia Éxito: Puedes recuperar esa nota en una conversación posterior
 - **Combina con:** `ollama` [8/motores], `vllm` [23/serving], `openclaw` [21/asistentes], `hermes-agent` [21/asistentes]
-- **Alternativas:** `mem0`, `cognee`, `graphiti`, `supermemory`
+- **Alternativas:** `mem0`, `hindsight`, `cognee`, `graphiti`, `supermemory`
 - **Riesgos y avisos:** Alternativas (elige una): mem0, cognee. La ficha apuntaba a letta-ai/letta; se cambió a letta-ai/letta-code por decisión del propietario. Letta Cloud es el backend por defecto; equipos remotos y secretos requieren cuenta de Letta. AgentFile (.af) se eliminó.
 
 ### agentmemory (`agentmemory`)
 
-- **Repo:** https://github.com/rohitg00/agentmemory · Apache-2.0 · nivel 2 · 53/100 · alternativa en «Memoria persistente para agentes de código»
+- **Repo:** https://github.com/rohitg00/agentmemory · Apache-2.0 · nivel 2 · 52/100 · alternativa en «Memoria persistente para agentes de código»
 - **Qué es:** Memoria persistente de código abierto (Apache 2.0) para sesiones de programación y agentes, de rohitg00, que se presenta como implementación del patrón «LLM Wiki» de Karpathy con puntuación de confianza, ciclo de vida, grafos y búsqueda…
 - **Cuándo elegirlo:** Casos: Compartir contexto entre Claude Code y Codex; Consultar decisiones por proyecto.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js >=20; servidor local; hooks revisados en el cliente; hardware prerequisites; API de IA: opcional; Node.js >=20; servidor local; hooks revisados en el cliente.
@@ -178,7 +190,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dsh-noema (`dsh-noema`)
 
-- **Repo:** https://github.com/ZSeven-W/dsh-noema · MIT · nivel 2 · 48/100
+- **Repo:** https://github.com/ZSeven-W/dsh-noema · MIT · nivel 2 · 47/100
 - **Qué es:** Plugin de código abierto (MIT) de ZSeven-W que añade memoria a largo plazo a DeepSeek Harness usando Noema, un sistema de memoria local sin vectores.
 - **Cuándo elegirlo:** Casos: Dar memoria a DeepSeek Harness; Importar una nota propia de otro agente.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; DeepSeek Harness compatible; plugin Noema; directorio de prueba; hardware prerequisites; API de IA: no; DeepSeek Harness compatible; plugin Noema; directorio de prueba.
@@ -230,7 +242,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### kotaemon (`kotaemon`)
 
-- **Repo:** https://github.com/Cinnamon/kotaemon · Apache-2.0 · nivel 2 · 61/100
+- **Repo:** https://github.com/Cinnamon/kotaemon · Apache-2.0 · nivel 2 · 60/100
 - **Qué es:** Herramienta RAG de código abierto (Apache-2.0) de Cinnamon AI, pensada tanto para usuarios finales como para desarrolladores. Popular, aunque el ritmo de cambios se ha reducido (último push en julio de 2026).
 - **Cuándo elegirlo:** Casos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: opcional.

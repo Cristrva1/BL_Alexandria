@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — pip install; funciona en CPU, la GPU acelera · corregido a mano
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -56,7 +56,7 @@ Grupo **Transcripción con Whisper**: faster-whisper ocupa la posición 2 de 3 (
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [whisper.cpp](whisper-cpp.md) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
-| 2 | **faster-whisper** (esta ficha) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 2 | **faster-whisper** (esta ficha) | 67 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
 | 3 | [whisper](whisper.md) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo

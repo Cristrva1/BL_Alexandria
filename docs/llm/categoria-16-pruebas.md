@@ -1,6 +1,6 @@
 # Alexandría para agentes · Tráfico, rendimiento y pruebas
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `pruebas`. 27 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `pruebas`. 27 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=pruebas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,12 +19,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `nuclei` | Escáner de vulnerabilidades rápido basado en plantillas YAML de la comunidad… | 1 Básico | 85 | MIT (OSI permisiva) | sin grupo |
-| `mitmproxy` | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
-| `locust` | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
-| `juice-shop` | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 75 | MIT (OSI permisiva) | recomendado |
+| `mitmproxy` | Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
+| `locust` | Herramienta de pruebas de carga y rendimiento donde los escenarios de usuario… | 1 Básico | 77 | MIT (OSI permisiva) | recomendado |
+| `juice-shop` | Aplicación web vulnerable oficial de OWASP para entrenar AppSec: cientos de… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
 | `zaproxy` | Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
 | `sqlmap` | Herramienta de pruebas de penetración que detecta y explota automáticamente… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `wireshark` | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 72 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `wireshark` | Analizador de protocolos de red de referencia: captura y decodifica paquetes de… | 1 Básico | 73 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `k6` | Herramienta de pruebas de carga para medir cómo responden aplicaciones y… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `pwntools` | Framework Python para CTF y desarrollo de exploits: tubos, packing, ROP y… | 2 Intermedio | 68 | MIT (partes GPL-2.0 y BSD) (OSI permisiva) | sin grupo |
 | `ffuf` | Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
@@ -41,8 +41,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `owtf` | Offensive Web Testing Framework de OWASP: orquesta herramientas de pentest web… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `syzkaller` | Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran… | 4 Experto | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `john` | Crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo… | 2 Intermedio | 54 | GPL-2.0 (con partes bajo otras licencias) (OSI copyleft) | alternativa |
+| `aircrack-ng` | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 52 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `wpscan` | Escáner de WordPress: usuarios, temas, plugins y vulns vía API (25 req/día… | 2 Intermedio | 52 | WPScan Public Source License (no OSI) (source-available) | sin grupo |
-| `aircrack-ng` | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 51 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `crapi` | API deliberadamente vulnerable de OWASP (completely ridiculous API) para… | 2 Intermedio | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `caido` | Proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic)… | 1 Básico | 39 | — (propietaria) | alternativa |
 
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### mitmproxy (`mitmproxy`)
 
-- **Repo:** https://github.com/mitmproxy/mitmproxy · MIT · nivel 2 · 79/100
+- **Repo:** https://github.com/mitmproxy/mitmproxy · MIT · nivel 2 · 78/100
 - **Qué es:** Proxy interceptor interactivo con soporte SSL/TLS para HTTP/1, HTTP/2 y WebSockets. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Depurar llamadas HTTP de una app propia; Comprender un error de integración de desarrollo.
 - **Requisitos:** nivel 2: preparación media; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo; hardware prerequisites; API de IA: no; Distribución compatible; cliente y servicio propios de prueba; certificado solo en el entorno de ensayo.
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Locust (`locust`)
 
-- **Repo:** https://github.com/locustio/locust · MIT · nivel 1 · 78/100 · recomendado en «Pruebas de carga»
+- **Repo:** https://github.com/locustio/locust · MIT · nivel 1 · 77/100 · recomendado en «Pruebas de carga»
 - **Qué es:** Herramienta de pruebas de carga de código abierto (MIT) mantenida por la comunidad locustio; ofrece Locust Cloud como servicio.
 - **Cuándo elegirlo:** Casos: medir cuántos usuarios concurrentes aguanta tu API; reproducir un flujo de usuario realista con login y varias peticiones.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, package.json, pyproject.toml; API de IA: no.
@@ -86,7 +86,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OWASP Juice Shop (`juice-shop`)
 
-- **Repo:** https://github.com/juice-shop/juice-shop · MIT · nivel 1 · 75/100 · recomendado en «Aplicaciones web vulnerables para practicar»
+- **Repo:** https://github.com/juice-shop/juice-shop · MIT · nivel 1 · 74/100 · recomendado en «Aplicaciones web vulnerables para practicar»
 - **Qué es:** Lab web vulnerable OWASP (MIT).
 - **Cuándo elegirlo:** Casos: practicar OWASP Top 10 en local; validar un scanner contra retos conocidos.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; API de IA: no.
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Wireshark (`wireshark`)
 
-- **Repo:** https://github.com/wireshark/wireshark · GPL-2.0 · nivel 1 · 72/100
+- **Repo:** https://github.com/wireshark/wireshark · GPL-2.0 · nivel 1 · 73/100
 - **Qué es:** Analizador de tráfico de código abierto (GPL-2.0 o posterior en su mayor parte) de la Wireshark Foundation; GitHub es un espejo de solo lectura del repositorio de GitLab. Estándar del sector desde 1998.
 - **Cuándo elegirlo:** Casos: depurar por qué una aplicación no se conecta a un servidor; aprender cómo funcionan protocolos como DNS, TLS o HTTP observando el tráfico.
 - **Requisitos:** nivel 1: preparación sencilla; C, CMakeLists.txt; API de IA: no.
@@ -320,6 +320,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `hashcat`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Alternativas (elige una): hashcat.
 
+### Aircrack-ng (`aircrack-ng`)
+
+- **Repo:** https://github.com/aircrack-ng/aircrack-ng · GPL-2.0 · nivel 2 · 52/100
+- **Qué es:** Suite Wi-Fi auditing (GPL-2).
+- **Cuándo elegirlo:** Casos: auditar la Wi-Fi corporativa de lab; comprobar fortaleza de un PSK de prueba.
+- **Requisitos:** nivel 2: preparación media; C, Dockerfile; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `sudo docker run --rm -it aircrackng/git` — fuente: https://github.com/aircrack-ng/aircrack-ng/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala el paquete o compila según aircrack-ng.org y captura en un AP de laboratorio. Éxito: Handshake/PSK según el ejercicio.
+- **Combina con:** `hashcat`, `wireshark`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+
 ### WPScan (`wpscan`)
 
 - **Repo:** https://github.com/wpscanteam/wpscan · WPScan Public Source License (no OSI) · nivel 2 · 52/100
@@ -330,17 +341,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala con `gem install wpscan` o Docker y escanea un WP de lab con `--api-token` si tienes. Éxito: Informe de usuarios/plugins/vulns según cuota API.
 - **Combina con:** `nuclei`, `ffuf`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
-
-### Aircrack-ng (`aircrack-ng`)
-
-- **Repo:** https://github.com/aircrack-ng/aircrack-ng · GPL-2.0 · nivel 2 · 51/100
-- **Qué es:** Suite Wi-Fi auditing (GPL-2).
-- **Cuándo elegirlo:** Casos: auditar la Wi-Fi corporativa de lab; comprobar fortaleza de un PSK de prueba.
-- **Requisitos:** nivel 2: preparación media; C, Dockerfile; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `sudo docker run --rm -it aircrackng/git` — fuente: https://github.com/aircrack-ng/aircrack-ng/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala el paquete o compila según aircrack-ng.org y captura en un AP de laboratorio. Éxito: Handshake/PSK según el ejercicio.
-- **Combina con:** `hashcat`, `wireshark`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
 
 ### OWASP crAPI (`crapi`)
 

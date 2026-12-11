@@ -444,6 +444,12 @@
      "id": "markitdown",
      "motivo": "Convertir documentos existentes a Markdown para importarlos. (combinación por arquitectura)",
      "orden_instalacion": "Convierte con MarkItDown e importa los archivos en AppFlowy."
+    },
+    {
+     "id": "openproject",
+     "motivo": "Combinación recíproca: OpenProject Community lo enlaza como «Prepara la wiki o notas de trabajo del equipo».",
+     "orden_instalacion": "Orden indicado desde OpenProject Community: sin orden específico",
+     "reciproca_de": "openproject"
     }
    ],
    "notas": "Alternativas (elige una): anytype-ts.",

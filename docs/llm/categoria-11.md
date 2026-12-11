@@ -1,6 +1,6 @@
 # Alexandría para agentes · Generar y editar imágenes con IA
 
-Categoría 11 completa (12 repos, 3 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 11 completa (12 repos, 3 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=11 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,18 +18,18 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `comfyui` | interfaces | Motor local para crear pipelines de generación de imagen y video con IA… | 3 Avanzado | 81 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `comfyui` | interfaces | Motor local para crear pipelines de generación de imagen y video con IA… | 3 Avanzado | 80 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `invokeai` | interfaces | Suite profesional y unificada para Stable Diffusion que combina una UI web… | 3 Avanzado | 73 | Apache-2.0 (OSI permisiva) | recomendado |
 | `krita-ai-diffusion` | interfaces | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 55 | GPL-3.0 (OSI copyleft) | alternativa |
-| `diffusers` | modelos | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `diffusers` | modelos | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `flux2` | modelos | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest… | 3 Avanzado | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pillow` | edicion | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 71 | MIT-CMU (OSI permisiva) | sin grupo |
-| `upscayl` | edicion | Aplicación de escritorio libre para ampliar y mejorar imágenes con IA… | 1 Básico | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `rembg` | edicion | Herramienta para quitar el fondo de imágenes en local, por CLI, librería o… | 2 Intermedio | 68 | MIT (OSI permisiva) | sin grupo |
+| `upscayl` | edicion | Aplicación de escritorio libre para ampliar y mejorar imágenes con IA… | 1 Básico | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `rembg` | edicion | Herramienta para quitar el fondo de imágenes en local, por CLI, librería o… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
 | `real-esrgan` | edicion | Modelo y herramientas de superresolución para ampliar y mejorar visualmente… | 2 Intermedio | 57 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `imagemagick` | edicion | Convierte, redimensiona y prepara imágenes desde la terminal. | 1 Básico | 55 | ImageMagick (sin licencia detectada) | sin grupo |
 | `chainner` | edicion | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `codeformer` | edicion | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 41 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
+| `codeformer` | edicion | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 42 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ComfyUI (`comfyui`)
 
-- **Repo:** https://github.com/Comfy-Org/ComfyUI · GPL-3.0 · nivel 3 · 81/100
+- **Repo:** https://github.com/Comfy-Org/ComfyUI · GPL-3.0 · nivel 3 · 80/100
 - **Qué es:** ComfyUI, motor modular de creación con IA basado en grafos de nodos, mantenido por Comfy Org. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un pipeline reproducible de imagen; Comparar dos ajustes del mismo modelo.
 - **Requisitos:** nivel 3: preparación pesada; Python o distribución elegida; modelo; RAM y GPU según workflow; hardware prerequisites; API de IA: opcional; Python o distribución elegida; modelo; RAM y GPU según workflow.
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### diffusers (`diffusers`)
 
-- **Repo:** https://github.com/huggingface/diffusers · Apache-2.0 · nivel 3 · 78/100
+- **Repo:** https://github.com/huggingface/diffusers · Apache-2.0 · nivel 3 · 77/100
 - **Qué es:** Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Integrar generación de imágenes en Python; Experimentar con modelos de video o audio compatibles.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes; hardware prerequisites; API de IA: no; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes.
@@ -117,7 +117,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Upscayl (`upscayl`)
 
-- **Repo:** https://github.com/upscayl/upscayl · AGPL-3.0 · nivel 1 · 70/100
+- **Repo:** https://github.com/upscayl/upscayl · AGPL-3.0 · nivel 1 · 69/100
 - **Qué es:** Aplicación de código abierto (AGPL-3.0) del proyecto Upscayl.
 - **Cuándo elegirlo:** Casos: ampliar fotos antiguas o de baja resolución para imprimirlas; escalar en lote una carpeta de imágenes para una web.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -128,7 +128,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### rembg (`rembg`)
 
-- **Repo:** https://github.com/danielgatis/rembg · MIT · nivel 2 · 68/100
+- **Repo:** https://github.com/danielgatis/rembg · MIT · nivel 2 · 66/100
 - **Qué es:** rembg, herramienta para quitar el fondo de imágenes en local, de @danielgatis. Licencia MIT. Según su README, la patrocina PhotoRoom.
 - **Cuándo elegirlo:** Casos: Preparar una foto de producto; Crear un recorte para una composición.
 - **Requisitos:** nivel 2: pip o CLI; GPU opcional; Python compatible; CPU o backend GPU elegido; imagen propia; descarga inicial de modelo; hardware prerequisites; API de IA: opcional; Python compatible; CPU o backend GPU elegido; imagen propia; descarga inicial de modelo.
@@ -185,7 +185,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### CodeFormer (`codeformer`)
 
-- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 41/100
+- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 42/100
 - **Qué es:** CodeFormer, modelo de restauración ciega de rostros (NeurIPS 2022) de S-Lab, Nanyang Technological University. Licencia NTU S-Lab License 1.0, solo uso no comercial (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Experimentar con restauración de una fotografía; Comparar restauradores sobre material propio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba; hardware prerequisites; API de IA: no; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba.

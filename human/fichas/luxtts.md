@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **TTS ligero y rápido**: LuxTTS ocupa la posición 2 de 3 (alternativa). 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [edge-tts](edge-tts.md) ⭐ recomendado | 60 | Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse. |
-| 2 | **LuxTTS** (esta ficha) | 52 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
-| 3 | [Kokoro](kokoro.md) | 48 | Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera. |
+| 2 | **LuxTTS** (esta ficha) | 53 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
+| 3 | [Kokoro](kokoro.md) | 49 | Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera. |
 
 ## Acceso, coste y equipo
 

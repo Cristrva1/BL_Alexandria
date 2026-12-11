@@ -4,7 +4,7 @@
 
 Agentes de investigación, análisis cuantitativo, backtesting y bots de ejemplo. Distingue una explicación o simulación de una operación con fondos reales.
 
-24 repos · 4 secciones
+26 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -20,7 +20,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Agentes de investigación financiera](#agentes-de-investigación-financiera) — 9 repos
-- [Modelos y backtesting cuantitativo](#modelos-y-backtesting-cuantitativo) — 9 repos
+- [Modelos y backtesting cuantitativo](#modelos-y-backtesting-cuantitativo) — 11 repos
 - [Bots y conexiones a exchanges](#bots-y-conexiones-a-exchanges) — 5 repos
 - [Ejemplos y aprendizaje](#ejemplos-y-aprendizaje) — 1 repos
 
@@ -47,8 +47,10 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [nautilus_trader](../fichas/nautilus-trader.md) | Motor de trading y backtesting con arquitectura orientada a eventos para investigar y desarrollar estrategias. | Tu objetivo encaja con estos ejemplos: Estudiar un motor orientado a eventos; Comparar simulaciones con datos registrados | Sin clave propia de API de IA en la ruta básica |
 | [yfinance](../fichas/yfinance.md) | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de Yahoo! Finance en DataFrames de pandas. | Tu objetivo encaja con estos ejemplos: descargar históricos de precios para un estudio o backtest; obtener fundamentales y dividendos de una cartera en un cuaderno | Sin clave propia de API de IA en la ruta básica |
 | [FinRL](../fichas/finrl.md) | Biblioteca y ejemplos para investigar estrategias de trading mediante aprendizaje por refuerzo y simulaciones. | Tu objetivo encaja con estos ejemplos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica | Sin clave propia de API de IA en la ruta básica |
+| [TA-Lib para Python](../fichas/ta-lib-python.md) | Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python. | Tu objetivo encaja con estos ejemplos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana. | Sin clave propia de API de IA en la ruta básica |
 | [vectorbt](../fichas/vectorbt.md) | Biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado. | Tu objetivo encaja con estos ejemplos: Comparar indicadores en una serie; Explorar sensibilidad de una regla histórica | Sin clave propia de API de IA en la ruta básica |
 | [Backtesting.py](../fichas/backtesting-py.md) | Framework ligero de Python para hacer backtesting de estrategias de trading sobre datos OHLC, con optimización y gráficos interactivos. | Tu objetivo encaja con estos ejemplos: probar una estrategia de cruce de medias sobre datos históricos; optimizar parámetros de una estrategia y ver el resultado en un gráfico interactivo | Sin clave propia de API de IA en la ruta básica |
+| [QuantStats](../fichas/quantstats.md) | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia. | Tu objetivo encaja con estos ejemplos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos. | Sin clave propia de API de IA en la ruta básica |
 | [lumibot](../fichas/lumibot.md) | Framework de Python para desarrollar estrategias, realizar backtesting y conectar simulación u operación con brokers. | Tu objetivo encaja con estos ejemplos: Comparar una estrategia de reglas; Estudiar decisiones de una estrategia AI en backtest | API de IA opcional |
 | [Prediction Market Backtesting](../fichas/prediction-market-backtesting.md) | Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas. | Tu objetivo encaja con estos ejemplos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba. | Sin clave propia de API de IA en la ruta básica |
 

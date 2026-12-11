@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; requiere programar con él; necesita GPU
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Transcripción con modelos NVIDIA y alineación**: NeMo Speech ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **NeMo Speech** (esta ficha) ⭐ recomendado | 66 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
+| 1 | **NeMo Speech** (esta ficha) ⭐ recomendado | 65 | Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA. |
 | 2 | [whisperX](whisperx.md) | 64 | Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face). |
 
 ## Acceso, coste y equipo

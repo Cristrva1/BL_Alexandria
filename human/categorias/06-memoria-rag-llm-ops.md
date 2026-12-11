@@ -4,7 +4,7 @@
 
 Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda.
 
-30 repos · 3 secciones
+31 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Memoria persistente para agentes](#memoria-persistente-para-agentes) — 11 repos
+- [Memoria persistente para agentes](#memoria-persistente-para-agentes) — 12 repos
 - [RAG y motores de conocimiento](#rag-y-motores-de-conocimiento) — 10 repos
 - [Bases vectoriales y búsqueda semántica](#bases-vectoriales-y-búsqueda-semántica) — 9 repos
 
@@ -27,6 +27,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | Repo | Para qué sirve | Elígelo si… | API de IA |
 |---|---|---|---|
 | [claude-mem](../fichas/claude-mem.md) | Plugin que da memoria persistente entre sesiones a Claude Code y otros agentes, comprimida con IA. | Tu objetivo encaja con estos ejemplos: Conservar decisiones entre sesiones; Recuperar el motivo de un cambio de código | API de IA opcional |
+| [Hindsight](../fichas/hindsight.md) | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible. | Tu objetivo encaja con estos ejemplos: Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.; Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados. | API de IA opcional |
 | [mem0](../fichas/mem0.md) | Capa de memoria persistente para agentes y apps de IA que guarda, recupera y actualiza recuerdos del usuario y de la sesión de forma incremental. | Tu objetivo encaja con estos ejemplos: Recordar preferencias de atención; Mantener contexto de una app entre conversaciones | Depende de la ruta elegida |
 | [mempalace](../fichas/mempalace.md) | Memoria de IA local-first con almacenamiento verbatim y backend conectable, pensada para alto recall sin enviar datos a servicios externos. | Tu objetivo encaja con estos ejemplos: Recuperar decisiones antiguas; Consultar archivos de contexto sin resúmenes destructivos | API de IA opcional |
 | [OpenViking](../fichas/openviking.md) | Base de contexto para agentes que organiza memoria, documentos y skills y permite consultar esa información. | Tu objetivo encaja con estos ejemplos: Conservar contexto de un proyecto; Consultar conocimientos y skills desde un almacén común | Depende de la ruta elegida |

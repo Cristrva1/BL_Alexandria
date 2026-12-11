@@ -1,6 +1,6 @@
 # Alexandría para agentes · WhatsApp, mensajería y chatbots
 
-Categoría 17 completa (18 repos, 3 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 17 completa (18 repos, 3 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=17 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -216,7 +216,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media; TypeScript; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mattermost/mattermost/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Despliega Mattermost con Docker siguiendo la guía oficial, crea un equipo y un canal y añade un webhook entrante. Éxito: Los mensajes enviados al webhook aparecen en el canal.
-- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura]
+- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura], `openproject` [15/personal]
 - **Alternativas:** `rocket-chat`, `zulip`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): rocket-chat.
 

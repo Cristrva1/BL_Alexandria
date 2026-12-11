@@ -1,6 +1,6 @@
 # Alexandría para agentes · Transcripción (voz a texto)
 
-Categoría 29 «Audio, transcripción, voz y música» › subcategoría `stt`. 7 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 29 «Audio, transcripción, voz y música» › subcategoría `stt`. 8 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=29&sub=stt · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,17 +18,28 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
+| `openwhispr` | Dicta texto por micrófono y pégalo en el editor que uses. | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
 | `whisper-cpp` | Port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
-| `faster-whisper` | Runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
-| `nemo` | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | recomendado |
-| `sherpa-onnx` | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `buzz` | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `faster-whisper` | Runtime de transcripción que ejecuta Whisper con CTranslate2 y opciones de CPU… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
+| `nemo` | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | recomendado |
+| `sherpa-onnx` | Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `whisper` | Modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
 | `whisperx` | Pipeline de transcripción que añade alineación temporal de palabras y funciones… | 2 Intermedio | 64 | BSD-2-Clause (OSI permisiva) | alternativa |
+| `buzz` | Transcribe grabaciones y exporta subtítulos en una aplicación de escritorio que… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
+
+### OpenWhispr (`openwhispr`)
+
+- **Repo:** https://github.com/OpenWhispr/openwhispr · MIT · nivel 1 · 71/100
+- **Qué es:** Una aplicación de escritorio para dictar texto en otras aplicaciones.
+- **Cuándo elegirlo:** Casos: Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.; Dictar y corregir en español el borrador de una nota con contenido inventado.
+- **Requisitos:** nivel 1: preparación sencilla; JavaScript, package.json; hardware model_dependent; API de IA: opcional.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.openwhispr.com/guides/local-models
+- **Primera prueba propuesta (no ejecutada):** Con el modelo local descargado, dicta una frase en un editor en blanco. Éxito: Aparece la frase en texto y puedes corregirla antes de usarla.
+- **Combina con:** `buzz`, `whisper-cpp`, `audacity` [29/audio]
 
 ### whisper.cpp (`whisper-cpp`)
 
@@ -44,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### faster-whisper (`faster-whisper`)
 
-- **Repo:** https://github.com/SYSTRAN/faster-whisper · MIT · nivel 2 · 66/100 · alternativa en «Transcripción con Whisper»
+- **Repo:** https://github.com/SYSTRAN/faster-whisper · MIT · nivel 2 · 67/100 · alternativa en «Transcripción con Whisper»
 - **Qué es:** faster-whisper, reimplementación de Whisper sobre CTranslate2, de SYSTRAN. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transcribir lotes pequeños; Comparar CPU con GPU.
 - **Requisitos:** nivel 2: pip install; funciona en CPU, la GPU acelera; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio; hardware prerequisites; API de IA: no; Python; CTranslate2; CPU o CUDA/cuDNN compatibles; modelo y audio.
@@ -56,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### NeMo Speech (`nemo`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Speech · Apache-2.0 · nivel 3 · 66/100 · recomendado en «Transcripción con modelos NVIDIA y alineación»
+- **Repo:** https://github.com/NVIDIA-NeMo/Speech · Apache-2.0 · nivel 3 · 65/100 · recomendado en «Transcripción con modelos NVIDIA y alineación»
 - **Qué es:** NVIDIA NeMo Speech (antes parte de NeMo), framework actual de NVIDIA para reconocimiento de voz, síntesis y modelos conversacionales. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar modelos de voz de NVIDIA; Preparar un experimento ASR.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba; hardware prerequisites; API de IA: no; uv; entorno CUDA compatible; modelo de voz elegido; audio de prueba.
@@ -74,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### sherpa-onnx (`sherpa-onnx`)
 
-- **Repo:** https://github.com/k2-fsa/sherpa-onnx · Apache-2.0 · nivel 3 · 65/100
+- **Repo:** https://github.com/k2-fsa/sherpa-onnx · Apache-2.0 · nivel 3 · 64/100
 - **Qué es:** Motor de voz de código abierto (Apache-2.0) del proyecto k2-fsa (Next-gen Kaldi). Funciona en móviles y dispositivos embebidos.
 - **Cuándo elegirlo:** Casos: añadir dictado o transcripción sin conexión a una app Android o iOS; poner reconocimiento y síntesis de voz en una Raspberry Pi sin nube. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; C++, CMakeLists.txt, pom.xml, setup.py; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -82,17 +93,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala el paquete de Python, descarga un modelo de reconocimiento preentrenado de la documentación y transcribe un WAV de prueba. Éxito: Obtienes el texto reconocido sin conexión a internet.
 - **Combina con:** `whisper`, `nemo`, `kokoro` [29/tts], `pyannote-audio` [29/audio]
 - **Riesgos y avisos:** Alternativa ligera y multiplataforma a whisper.cpp o faster-whisper cuando necesitas varias tareas de voz en dispositivos.
-
-### Buzz (`buzz`)
-
-- **Repo:** https://github.com/chidiwilliams/buzz · MIT · nivel 1 · 64/100
-- **Qué es:** Una aplicación con interfaz para convertir voz grabada en texto, basada en Whisper y otros backends compatibles.
-- **Cuándo elegirlo:** Casos: Convertir una nota de voz propia en texto editable.; Crear subtítulos en SRT para una demostración grabada.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Python, Makefile, pyproject.toml; hardware model_dependent; API de IA: opcional; Distribución para tu sistema. En versiones recientes de macOS consulta la distinción entre Apple Silicon e Intel.; Espacio para el modelo y un audio de prueba; CPU o GPU según el backend..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install buzz-captions` — fuente: https://github.com/chidiwilliams/buzz/blob/ac3d9da57dd155c8f8fba5f40644392e38423e6f/README.md
-- **Primera prueba propuesta (no ejecutada):** Importa diez segundos de audio propio y elige un modelo Whisper local pequeño. Éxito: Aparece una transcripción que puedes revisar y exportar como SRT.
-- **Combina con:** `ffmpeg` [12/edicion]
-- **Riesgos y avisos:** Instalador Windows sin firma según el autor; GitHub publica digests para los archivos del release revisado.
 
 ### whisper (`whisper`)
 
@@ -117,6 +117,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `faster-whisper`, `whisper`, `moviepy` [30/motores], `pyannote-audio` [29/audio]
 - **Alternativas:** `nemo`
 - **Riesgos y avisos:** Alternativas (elige una): nemo. Un token de descarga no equivale a facturación de API; etiquetas de hablante no identifican personas y los tiempos necesitan comprobación.
+
+### Buzz (`buzz`)
+
+- **Repo:** https://github.com/chidiwilliams/buzz · MIT · nivel 1 · 63/100
+- **Qué es:** Una aplicación con interfaz para convertir voz grabada en texto, basada en Whisper y otros backends compatibles.
+- **Cuándo elegirlo:** Casos: Convertir una nota de voz propia en texto editable.; Crear subtítulos en SRT para una demostración grabada.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Python, Makefile, pyproject.toml; hardware model_dependent; API de IA: opcional; Distribución para tu sistema. En versiones recientes de macOS consulta la distinción entre Apple Silicon e Intel.; Espacio para el modelo y un audio de prueba; CPU o GPU según el backend..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install buzz-captions` — fuente: https://github.com/chidiwilliams/buzz/blob/ac3d9da57dd155c8f8fba5f40644392e38423e6f/README.md
+- **Primera prueba propuesta (no ejecutada):** Importa diez segundos de audio propio y elige un modelo Whisper local pequeño. Éxito: Aparece una transcripción que puedes revisar y exportar como SRT.
+- **Combina con:** `ffmpeg` [12/edicion]
+- **Riesgos y avisos:** Instalador Windows sin firma según el autor; GitHub publica digests para los archivos del release revisado.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

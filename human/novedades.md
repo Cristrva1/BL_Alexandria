@@ -6,6 +6,12 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-11 | [TA-Lib para Python](fichas/ta-lib-python.md) | Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-11 | [QuantStats](fichas/quantstats.md) | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-11 | [OpenWhispr](fichas/openwhispr.md) | Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo. | API de IA opcional |
+| 2026-12-11 | [OpenProject Community](fichas/openproject.md) | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-11 | [Lightweight Charts](fichas/lightweight-charts.md) | Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-11 | [Hindsight](fichas/hindsight.md) | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible. | API de IA opcional |
 | 2026-12-10 | [Natural Earth Vector](fichas/natural-earth-vector.md) | Descarga capas vectoriales de dominio público para crear mapas de países, fronteras y rasgos geográficos a escala mundial. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-10 | [Knip](fichas/knip.md) | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o TypeScript para revisar qué se puede retirar. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-10 | [dependency-cruiser](fichas/dependency-cruiser.md) | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos. | Sin clave propia de API de IA en la ruta básica |

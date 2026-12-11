@@ -1,6 +1,6 @@
 # Alexandría para agentes · Bots y conexiones a exchanges
 
-Categoría 14 «Investigar finanzas y mercados» › subcategoría `bots`. 5 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 «Investigar finanzas y mercados» › subcategoría `bots`. 5 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14&sub=bots · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,10 +19,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `ccxt` | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 81 | MIT (OSI permisiva) | sin grupo |
-| `freqtrade` | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 79 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `hummingbot` | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `py-sdk` | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
-| `open-sol-bot` | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `freqtrade` | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 78 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `hummingbot` | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `py-sdk` | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `open-sol-bot` | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### freqtrade (`freqtrade`)
 
-- **Repo:** https://github.com/freqtrade/freqtrade · GPL-3.0 · nivel 2 · 79/100
+- **Repo:** https://github.com/freqtrade/freqtrade · GPL-3.0 · nivel 2 · 78/100
 - **Qué es:** Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Comparar una regla en datos históricos; Evaluar una estrategia en simulación.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run; hardware prerequisites; API de IA: opcional; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run.
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### hummingbot (`hummingbot`)
 
-- **Repo:** https://github.com/hummingbot/hummingbot · Apache-2.0 · nivel 2 · 69/100
+- **Repo:** https://github.com/hummingbot/hummingbot · Apache-2.0 · nivel 2 · 68/100
 - **Qué es:** Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Recibe patrocinio de exchanges mediante acuerdos de broker.
 - **Cuándo elegirlo:** Casos: Estudiar un conector de exchange; Evaluar un bot en un entorno de práctica.
 - **Requisitos:** nivel 2: preparación media; Conda o Docker; dependencias de compilación; conector y estrategia de prueba; hardware prerequisites; API de IA: no; Conda o Docker; dependencias de compilación; conector y estrategia de prueba.
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### py-sdk (`py-sdk`)
 
-- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 53/100
 - **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv o pip; API y permisos según función; consulta de datos públicos; hardware prerequisites; API de IA: no; Python y uv o pip; API y permisos según función; consulta de datos públicos.
@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### open-sol-bot (`open-sol-bot`)
 
-- **Repo:** https://github.com/ChainBuff/open-sol-bot · Apache-2.0 · nivel 3 · 43/100
+- **Repo:** https://github.com/ChainBuff/open-sol-bot · Apache-2.0 · nivel 3 · 42/100
 - **Qué es:** OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Su último cambio es de diciembre de 2025 y su README está en chino.
 - **Cuándo elegirlo:** Casos: Estudiar un bot de seguimiento on-chain; Revisar una integración de Telegram con blockchain.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones; hardware prerequisites; API de IA: no; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones.

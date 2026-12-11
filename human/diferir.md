@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**103 repos.**
+**105 repos.**
 
 ## ⏳ Diferir
 
@@ -17,6 +17,7 @@ _Pesado: solo si llega a finalista._
 | [MiroFish](fichas/mirofish.md) | 🕸️ Construir agentes y coordinar equipos de IA | Motor de inteligencia colectiva/predicción que construye mundos digitales con miles de agentes para anticipar escenarios. |
 | [openevolve](fichas/openevolve.md) | 🕸️ Construir agentes y coordinar equipos de IA | Agente de codificación evolutivo que optimiza algoritmos por simulación genética. |
 | [RAGFlow](fichas/ragflow.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Motor de RAG con comprensión profunda de documentos, citas y agentes, auto-hospedable. |
+| [Hindsight](fichas/hindsight.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible. |
 | [Milvus](fichas/milvus.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de millones de vectores. |
 | [OpenViking](fichas/openviking.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Base de contexto para agentes que organiza memoria, documentos y skills y permite consultar esa información. |
 | [SWE-bench](fichas/swe-bench.md) | 🧑‍💻 Entender código y comprobar su calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. |
@@ -57,6 +58,7 @@ _Pesado: solo si llega a finalista._
 | [server](fichas/nextcloud-server.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor de Nextcloud para almacenar y compartir archivos, contactos y calendarios en infraestructura propia. |
 | [Frigate NVR](fichas/frigate.md) | 🗂️ Organizar notas, archivos y servicios personales | Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo real para cámaras IP, integrado con Home Assistant. |
 | [karakeep](fichas/karakeep.md) | 🗂️ Organizar notas, archivos y servicios personales | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones opcionales de clasificación mediante IA. |
+| [OpenProject Community](fichas/openproject.md) | 🗂️ Organizar notas, archivos y servicios personales | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado. |
 | [audiobookshelf](fichas/audiobookshelf.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor personal para organizar audiolibros y podcasts, escuchar contenido y conservar el progreso de reproducción. |
 | [Wazuh](fichas/wazuh.md) | 🔍 Analizar software y comprobar su seguridad | Plataforma de seguridad abierta con SIEM y XDR: agentes en los equipos, detección de intrusiones, integridad de archivos, vulnerabilidades y cumplimiento. |
 | [Pi.Alert](fichas/pi-alert-leiweibau.md) | 🔍 Analizar software y comprobar su seguridad | Lleva un inventario de dispositivos de una red propia y avisa cuando aparece uno nuevo o deja de responder uno conocido. |

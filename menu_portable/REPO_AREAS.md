@@ -184,7 +184,7 @@ Convertir texto en voz y preparar locuciones en los idiomas compatibles.
 
 Transcribir, alinear y aprovechar grabaciones de voz.
 
-`buzz`, `faster-whisper`, `nemo`, `sherpa-onnx`, `vibevoice`, `whisper`, `whisper-cpp`, `whisperx`
+`buzz`, `faster-whisper`, `nemo`, `openwhispr`, `sherpa-onnx`, `vibevoice`, `whisper`, `whisper-cpp`, `whisperx`
 
 ### Audio: limpieza, música y sonido
 
@@ -254,7 +254,7 @@ Agentes que reúnen y analizan información financiera.
 
 Analizar datos históricos y evaluar estrategias cuantitativas.
 
-`backtesting-py`, `finrl`, `lumibot`, `nautilus-trader`, `openbb`, `prediction-market-backtesting`, `qlib`, `timesfm`, `vectorbt`, `yfinance`
+`backtesting-py`, `finrl`, `lumibot`, `nautilus-trader`, `openbb`, `prediction-market-backtesting`, `qlib`, `quantstats`, `ta-lib-python`, `timesfm`, `vectorbt`, `yfinance`
 
 ### Bots, exchanges y conexiones
 
@@ -532,7 +532,7 @@ Recuperar fuentes con RAG y búsqueda semántica.
 
 Conservar hechos y decisiones entre sesiones.
 
-`agentmemory`, `claude-mem`, `cognee`, `dsh-noema`, `engram`, `graphiti`, `letta`, `mem0`, `mempalace`, `openviking`, `supermemory`
+`agentmemory`, `claude-mem`, `cognee`, `dsh-noema`, `engram`, `graphiti`, `hindsight`, `letta`, `mem0`, `mempalace`, `openviking`, `supermemory`
 
 ### Lectura y archivo de PDF
 
@@ -578,7 +578,7 @@ Consultar indicadores y explorar información de negocio.
 
 Bibliotecas para construir gráficos dentro de una aplicación.
 
-`chart-js`, `d3`, `echarts`, `recharts`, `uplot`
+`chart-js`, `d3`, `echarts`, `lightweight-charts`, `recharts`, `uplot`
 
 ### Analítica web y de producto
 
@@ -630,7 +630,7 @@ Herramientas personales para gestionar credenciales y proteger datos.
 
 Automatización doméstica y herramientas para tus equipos.
 
-`40-questions`, `actual`, `ai-job-search`, `cleanyourtv`, `esphome`, `firefly-iii`, `frigate`, `ghostfolio`, `ha-mcp`, `home-assistant`, `isponsorblocktv`, `optimizerduck`, `universal-android-debloater-next-generation`, `zigbee2mqtt`
+`40-questions`, `actual`, `ai-job-search`, `cleanyourtv`, `esphome`, `firefly-iii`, `frigate`, `ghostfolio`, `ha-mcp`, `home-assistant`, `isponsorblocktv`, `openproject`, `optimizerduck`, `universal-android-debloater-next-generation`, `zigbee2mqtt`
 
 ### Aprendizaje asistido
 

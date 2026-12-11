@@ -1,0 +1,386 @@
+{
+ "lote": "drive-2026-12-11",
+ "fecha": "2026-12-11",
+ "metodo": "Identidad, distribución oficial, manifiestos, permisos, avisos y evidencia pública de funcionamiento. Ejercicios propuestos con datos ficticios.",
+ "repos": [
+  {
+   "gh": "tradingview/lightweight-charts",
+   "id": "lightweight-charts",
+   "name": "Lightweight Charts",
+   "cat": 10,
+   "sub": "graficos",
+   "kind": "library",
+   "license": "Apache-2.0",
+   "setup": "medium",
+   "one": "Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico.",
+   "how": "Usa Canvas para dibujar series temporales y agrega escalas y un cursor interactivo sobre el gráfico.",
+   "tags": [
+    "gráficos financieros",
+    "javascript",
+    "series temporales"
+   ],
+   "goals": [
+    "web",
+    "datos"
+   ],
+   "url": "https://tradingview.github.io/lightweight-charts/docs",
+   "cmd": "npm install --save lightweight-charts",
+   "steps": [
+    "Abre la guía oficial y observa el ejemplo interactivo con datos de muestra.",
+    "Para usarlo en tu web, abre la terminal de un proyecto JavaScript con npm e instala el paquete oficial.",
+    "Crea un gráfico de línea y pasa tres puntos ficticios con fechas distintas en orden creciente siguiendo el ejemplo de la guía.",
+    "Mueve el cursor entre los puntos y confirma el valor de cada fecha. Si publicas el gráfico, añade la atribución del archivo NOTICE y el enlace a TradingView conforme a la guía."
+   ],
+   "examples": [
+    "Mostrar tres cierres ficticios en un panel educativo.",
+    "Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato."
+   ],
+   "try": [
+    "Abre el ejemplo de línea y pasa el cursor por tres fechas distintas.",
+    "El cursor muestra un valor diferente al recorrer los puntos del gráfico."
+   ],
+   "caveat": "Trae el motor del gráfico. Prepara tú los datos, su licencia y la validación de fechas antes de usarlos.",
+   "note": "Se verificaron la publicación v5.4.0, el manifiesto y la demo oficial. Esta revisión no instaló el paquete.",
+   "access": {
+    "api": "not_required",
+    "claude_code": "reference",
+    "codex": "reference",
+    "antigravity": "reference",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "La primera prueba prescinde de claves de API de IA.",
+    "subscription_note": "La sección Build with AI documenta una skill y referencias para asistentes de código. El gráfico en sí se ejecuta en el navegador.",
+    "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+    "cost_note": "Apache-2.0 con atribución. La demo y la librería son gratuitas. Las fuentes externas de datos tienen sus propias condiciones.",
+    "hardware_note": "Un navegador moderno basta para la demo. Para integrar usa un proyecto JavaScript y npm.",
+    "sources": [
+     "https://github.com/tradingview/lightweight-charts/blob/master/README.md",
+     "https://tradingview.github.io/lightweight-charts/docs",
+     "https://tradingview.github.io/lightweight-charts/docs/ai",
+     "https://github.com/tradingview/lightweight-charts/releases/tag/v5.4.0",
+     "https://github.com/tradingview/lightweight-charts/blob/v5.4.0/package.json",
+     "https://github.com/tradingview/lightweight-charts/security/advisories"
+    ]
+   },
+   "alt": []
+  },
+  {
+   "gh": "TA-Lib/ta-lib-python",
+   "id": "ta-lib-python",
+   "name": "TA-Lib para Python",
+   "cat": 14,
+   "sub": "cuant",
+   "kind": "library",
+   "license": "BSD-2-Clause",
+   "setup": "medium",
+   "one": "Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python.",
+   "how": "Conecta arreglos de NumPy con la biblioteca TA-Lib en C, que calcula cada indicador por periodos.",
+   "tags": [
+    "indicadores",
+    "python",
+    "series temporales"
+   ],
+   "goals": [
+    "datos"
+   ],
+   "url": "https://ta-lib.github.io/ta-lib-python/install.html",
+   "cmd": "pip install TA-Lib",
+   "steps": [
+    "Prepara un entorno virtual de Python para datos ficticios y abre la guía oficial de instalación.",
+    "Instala TA-Lib desde PyPI. Si hay un paquete binario para tu combinación, ya incluye la librería de C.",
+    "Abre el ejemplo de media móvil simple. Usa cinco números de punto flotante con valores del 1 al 5 y establece un periodo de tres.",
+    "Confirma que los primeros dos resultados carecen de valor y que los siguientes son 2, 3 y 4."
+   ],
+   "examples": [
+    "Comprobar a mano una media móvil antes de usarla en un cuaderno.",
+    "Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana."
+   ],
+   "try": [
+    "Aplica una media de tres observaciones a la serie inventada del 1 al 5.",
+    "Obtienes dos valores ausentes y luego 2, 3 y 4."
+   ],
+   "caveat": "Los periodos iniciales dependen del indicador. Usa el resultado como cálculo descriptivo sobre esos datos.",
+   "note": "Se contrastaron la distribución v0.8.4 y una ejecución pública de su flujo Tests. El resultado de la media se comprobó por cálculo manual.",
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "La primera prueba prescinde de claves de API de IA.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+    "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+    "cost_note": "La librería BSD-2-Clause y los datos ficticios permiten una prueba sin compra.",
+    "hardware_note": "Python y NumPy en un equipo normal. El soporte de paquetes binarios depende de sistema, arquitectura y versión de Python.",
+    "sources": [
+     "https://github.com/TA-Lib/ta-lib-python/blob/master/README.md",
+     "https://ta-lib.github.io/ta-lib-python/install.html",
+     "https://ta-lib.github.io/ta-lib-python/",
+     "https://pypi.org/project/TA-Lib/0.8.4/",
+     "https://github.com/TA-Lib/ta-lib-python/blob/v0.8.4/pyproject.toml",
+     "https://github.com/TA-Lib/ta-lib-python/actions/runs/48089857065",
+     "https://github.com/TA-Lib/ta-lib-python/security/advisories"
+    ]
+   },
+   "alt": []
+  },
+  {
+   "gh": "ranaroussi/quantstats",
+   "id": "quantstats",
+   "name": "QuantStats",
+   "cat": 14,
+   "sub": "cuant",
+   "kind": "library",
+   "license": "Apache-2.0",
+   "setup": "medium",
+   "one": "Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia.",
+   "how": "Toma series de rendimientos con índice de fechas, calcula estadísticas y crea gráficos que se pueden guardar en un informe HTML.",
+   "tags": [
+    "rendimientos",
+    "informes",
+    "python"
+   ],
+   "goals": [
+    "datos"
+   ],
+   "url": "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+   "cmd": "pip install quantstats --upgrade --no-cache-dir",
+   "steps": [
+    "Crea un entorno virtual con Python 3.10 o posterior y usa el comando de instalación del README.",
+    "En un cuaderno de ejemplo construye dos series pandas con varios meses de fechas hábiles y rendimientos decimales ficticios. Incluye una caída en una de ellas.",
+    "Adapta el ejemplo de informe HTML usando las dos series como entradas y el parámetro de salida para guardar el informe local.",
+    "Abre el archivo y busca el tramo de caída en el gráfico de drawdown. Revisa que ambas series usen el mismo calendario."
+   ],
+   "examples": [
+    "Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.",
+    "Comparar dos series ficticias de igual duración con perfiles de caídas distintos."
+   ],
+   "try": [
+    "Genera el informe HTML con dos series ficticias e introduce una caída visible en una de ellas.",
+    "El archivo abre y muestra la caída en el gráfico de drawdown."
+   ],
+   "caveat": "La escala decimal, la frecuencia y la alineación de fechas cambian el resultado. Las métricas resumen datos pasados o simulados.",
+   "note": "El README publica un informe de ejemplo y el release v0.0.86 detalla cambios de métricas. No se ejecutó la librería en esta revisión.",
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "La primera prueba prescinde de claves de API de IA.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+    "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+    "cost_note": "Biblioteca Apache-2.0. Usa series que construyas tú para que la prueba no dependa de un proveedor de datos.",
+    "hardware_note": "Python 3.10 o posterior y sus dependencias en un equipo normal. Los ejercicios pequeños caben en un portátil.",
+    "sources": [
+     "https://github.com/ranaroussi/quantstats/blob/main/README.md",
+     "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+     "https://pypi.org/project/quantstats/0.0.86/",
+     "https://github.com/ranaroussi/quantstats/blob/v0.0.86/pyproject.toml",
+     "https://github.com/ranaroussi/quantstats/releases/tag/v0.0.86",
+     "https://github.com/ranaroussi/quantstats/security/advisories"
+    ]
+   },
+   "alt": []
+  },
+  {
+   "gh": "OpenWhispr/openwhispr",
+   "id": "openwhispr",
+   "name": "OpenWhispr",
+   "cat": 29,
+   "sub": "stt",
+   "kind": "app",
+   "license": "MIT",
+   "setup": "easy",
+   "one": "Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo.",
+   "how": "Captura voz con un atajo, la procesa con el motor seleccionado y coloca el texto en el campo activo.",
+   "tags": [
+    "dictado",
+    "transcripción",
+    "voz local"
+   ],
+   "goals": [
+    "voz",
+    "local"
+   ],
+   "url": "https://docs.openwhispr.com/guides/local-models",
+   "steps": [
+    "Descarga el instalador de escritorio para tu sistema desde la publicación oficial y abre la aplicación.",
+    "Selecciona el procesamiento local para dictado. Escoge y descarga un modelo que admita español siguiendo la guía de modelos.",
+    "Autoriza el micrófono. Consulta el permiso de accesibilidad de macOS o los requisitos de pegado de tu sistema solo si necesitas escribir en otras aplicaciones.",
+    "Abre un editor de texto vacío, usa el atajo configurado y dicta una frase inventada. Comprueba el texto antes de pegarlo o enviarlo a otra persona."
+   ],
+   "examples": [
+    "Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.",
+    "Dictar y corregir en español el borrador de una nota con contenido inventado."
+   ],
+   "try": [
+    "Con el modelo local descargado, dicta una frase en un editor en blanco.",
+    "Aparece la frase en texto y puedes corregirla antes de usarla."
+   ],
+   "caveat": "Revisa qué modo procesa el audio y en qué campo queda el cursor. El permiso de accesibilidad y la grabación de reuniones tienen alcances distintos.",
+   "note": "Se verificaron la distribución publicada por el proyecto, los modelos y precios documentados y el modelo de permisos. No se ejecutó el instalador.",
+   "access": {
+    "api": "optional",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "supported",
+    "cost": "choice",
+    "hardware": "model_dependent",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "El dictado local no necesita clave. Los proveedores externos configurados por el usuario se autorizan por separado.",
+    "subscription_note": "El dictado escribe en campos de texto. Para conectar las notas a un cliente de IA, consulta las otras funciones y sus permisos antes de usarlas.",
+    "local_note": "La guía documenta modelos de reconocimiento de voz descargables, como Whisper y Parakeet, según el sistema.",
+    "cost_note": "El proyecto documenta dictado local gratuito e ilimitado. Las funciones alojadas tienen cuotas y planes propios.",
+    "hardware_note": "Micrófono y sistema compatible con la edición de escritorio. La disponibilidad y el tamaño del modelo cambian según la plataforma.",
+    "sources": [
+     "https://github.com/OpenWhispr/openwhispr/blob/main/README.md",
+     "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+     "https://docs.openwhispr.com/guides/dictation",
+     "https://docs.openwhispr.com/guides/local-models",
+     "https://openwhispr.com/pricing",
+     "https://github.com/OpenWhispr/openwhispr/security",
+     "https://docs.openwhispr.com/quickstart"
+    ]
+   },
+   "alt": []
+  },
+  {
+   "gh": "opf/openproject",
+   "id": "openproject",
+   "name": "OpenProject Community",
+   "cat": 15,
+   "sub": "personal",
+   "kind": "app",
+   "license": "GPL-3.0",
+   "setup": "heavy",
+   "one": "Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado.",
+   "how": "Guarda cada tarea como paquete de trabajo con estado y fechas. Las relaciones y dependencias aparecen en las vistas de planificación.",
+   "tags": [
+    "proyectos",
+    "gantt",
+    "autoalojado"
+   ],
+   "goals": [
+    "automatizar"
+   ],
+   "url": "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+   "steps": [
+    "Prepara Docker en un equipo compatible. Abre la guía oficial de la imagen todo en uno para la primera prueba.",
+    "Elige una imagen con OpenProject 18.0.2 o posterior corregida. Usa una clave de sesión propia, limita el puerto a la interfaz local y deja el entorno sin acceso desde Internet durante la prueba.",
+    "Abre la instancia en el navegador y cambia la contraseña inicial al configurar la cuenta. Crea un proyecto de ejemplo y dos paquetes de trabajo con fechas consecutivas.",
+    "Une los dos paquetes con una relación de precedencia y abre el Gantt para comprobar que enlaza sus barras."
+   ],
+   "examples": [
+    "Ver el orden de dos entregas de un proyecto ficticio.",
+    "Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma."
+   ],
+   "try": [
+    "Crea dos paquetes de trabajo con fechas y una dependencia en un proyecto de muestra.",
+    "El Gantt muestra las dos barras y la conexión de precedencia."
+   ],
+   "caveat": "Aplica las correcciones de seguridad antes de usar datos de trabajo. La guía todo en uno es una entrada para probar con datos ficticios.",
+   "note": "Se verificaron la imagen Community documentada, la publicación y el aviso que identifica 18.0.2 y 17.9.11 como corregidas. No se levantó el servicio.",
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "prerequisites",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "La primera prueba prescinde de claves de API de IA.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar la prueba. La herramienta corre con su propio entorno.",
+    "local_note": "El ejercicio básico funciona sin cargar un modelo de IA.",
+    "cost_note": "Community puede autogestionarse sin compra. El equipo, el hosting y las funciones Enterprise pueden tener coste.",
+    "hardware_note": "Docker en Linux o en un equipo con Docker Desktop compatible, arquitectura AMD64 o ARM64 según la guía. Necesita recursos para la base de datos y la aplicación.",
+    "sources": [
+     "https://github.com/opf/openproject/blob/dev/README.md",
+     "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+     "https://www.openproject.org/docs/user-guide/gantt-chart/",
+     "https://www.openproject.org/pricing/",
+     "https://github.com/opf/openproject/releases/tag/v18.0.2",
+     "https://github.com/opf/openproject/security/advisories/GHSA-2292-2q7f-ghgj"
+    ]
+   },
+   "alt": []
+  },
+  {
+   "gh": "hindsightai/hindsight",
+   "id": "hindsight",
+   "name": "Hindsight",
+   "cat": 6,
+   "sub": "memoria",
+   "kind": "server",
+   "license": "MIT",
+   "setup": "heavy",
+   "one": "Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible.",
+   "how": "Extrae hechos del texto, los indexa en una base de datos y los busca en un banco de memoria al recibir una consulta.",
+   "alt": [
+    "mem0",
+    "graphiti"
+   ],
+   "tags": [
+    "memoria persistente",
+    "postgresql",
+    "ollama"
+   ],
+   "goals": [
+    "local",
+    "mcp"
+   ],
+   "url": "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+   "steps": [
+    "Abre la guía local de Hindsight y prepara Ollama con un modelo adecuado a la memoria disponible de tu equipo.",
+    "Instala Hindsight con la ruta local documentada. Conserva su servicio en el equipo y selecciona Ollama como proveedor antes de iniciarlo.",
+    "Crea un banco de memoria de prueba, guarda una preferencia inventada y recupera recuerdos con una pregunta relacionada.",
+    "Compara la respuesta con la frase original. Prueba la síntesis solo si tu modelo admite herramientas y conserva en el banco datos exclusivamente ficticios durante esta prueba."
+   ],
+   "examples": [
+    "Recordar el tema visual de un proyecto ficticio entre dos sesiones de prueba.",
+    "Comprobar si una aplicación recupera la preferencia correcta cuando tiene dos bancos separados."
+   ],
+   "try": [
+    "Guarda la frase «La aplicación de muestra usa el tema oscuro» y consulta sus preferencias visuales.",
+    "La recuperación incluye el recuerdo sobre el tema oscuro."
+   ],
+   "caveat": "Las memorias persisten. Define quién puede leerlas o borrarlas y separa los bancos antes de incorporar datos de clientes.",
+   "mcp": true,
+   "note": "Se cotejaron la publicación 1.3.2, la guía del proveedor local y el servidor MCP local. Se trata de una prueba propuesta basada en el ejemplo del mantenedor.",
+   "access": {
+    "api": "optional",
+    "claude_code": "connector",
+    "codex": "unconfirmed",
+    "antigravity": "unconfirmed",
+    "local_model": "supported",
+    "cost": "choice",
+    "hardware": "model_dependent",
+    "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
+    "api_note": "La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado.",
+    "subscription_note": "El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity.",
+    "local_note": "La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas.",
+    "cost_note": "MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias.",
+    "hardware_note": "Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio.",
+    "sources": [
+     "https://github.com/hindsightai/hindsight/blob/main/README.md",
+     "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+     "https://hindsight.ai/oss/developer/installation",
+     "https://hindsight.ai/oss/sdks/integrations/local-mcp",
+     "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
+     "https://github.com/hindsightai/hindsight/blob/v1.3.2/pyproject.toml",
+     "https://github.com/hindsightai/hindsight/security/advisories"
+    ]
+   }
+  }
+ ]
+}

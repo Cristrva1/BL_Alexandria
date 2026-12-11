@@ -1,0 +1,220 @@
+{
+ "batch": "altas-drive-2026-12-11",
+ "checked_at": "2026-12-11",
+ "method": "Identidad, distribución oficial, manifiestos, permisos, avisos y evidencia pública de funcionamiento. Ejercicios propuestos con datos ficticios.",
+ "repos": {
+  "lightweight-charts": {
+   "que_es": "Una biblioteca JavaScript de TradingView especializada en series temporales financieras.",
+   "que_hace": "Dibuja líneas, velas de precios y volúmenes a partir de arrays con fechas y valores.",
+   "como_lo_hace": "Recibe tu serie ordenada cronológicamente y vincula las coordenadas de Canvas con el tiempo y los valores de cada punto.",
+   "combina_con": [
+    {
+     "id": "duckdb",
+     "motivo": "Prepara datos resumidos en SQL para alimentar el gráfico."
+    },
+    {
+     "id": "pandas",
+     "motivo": "Construye y valida la serie cronológica en Python."
+    },
+    {
+     "id": "playwright",
+     "motivo": "Comprueba en el navegador si el gráfico responde al cursor."
+    }
+   ],
+   "fuentes": [
+    "https://tradingview.github.io/lightweight-charts/docs",
+    "https://tradingview.github.io/lightweight-charts/docs/ai",
+    "https://github.com/tradingview/lightweight-charts/releases/tag/v5.4.0",
+    "https://github.com/tradingview/lightweight-charts/blob/v5.4.0/package.json",
+    "https://github.com/tradingview/lightweight-charts/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "tradingview/lightweight-charts",
+    "archived": false,
+    "pushed_at": "2026-12-11",
+    "license": "Apache-2.0",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-11",
+    "latest_release": "v5.4.0 (2026-12-09)"
+   }
+  },
+  "ta-lib-python": {
+   "que_es": "Una librería de Python que expone las funciones de análisis técnico de TA-Lib.",
+   "que_hace": "Transforma una serie de valores en indicadores y conserva su alineación con las observaciones de entrada.",
+   "como_lo_hace": "La interfaz en Cython pasa los vectores numéricos a la biblioteca de C y deja como valores ausentes los primeros periodos sin información suficiente.",
+   "combina_con": [
+    {
+     "id": "pandas",
+     "motivo": "Prepara fechas y precios ficticios antes de calcular indicadores."
+    },
+    {
+     "id": "vectorbt",
+     "motivo": "Usa los indicadores ya calculados en una comparación de reglas simuladas."
+    },
+    {
+     "id": "backtesting-py",
+     "motivo": "Evalúa una sola regla sobre una serie de ejemplo que ya incluye el indicador."
+    }
+   ],
+   "fuentes": [
+    "https://ta-lib.github.io/ta-lib-python/install.html",
+    "https://ta-lib.github.io/ta-lib-python/",
+    "https://pypi.org/project/TA-Lib/0.8.4/",
+    "https://github.com/TA-Lib/ta-lib-python/blob/v0.8.4/pyproject.toml",
+    "https://github.com/TA-Lib/ta-lib-python/actions/runs/48089857065",
+    "https://github.com/TA-Lib/ta-lib-python/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "TA-Lib/ta-lib-python",
+    "archived": false,
+    "pushed_at": "2026-12-05",
+    "license": "BSD-2-Clause",
+    "primary_language": "Cython",
+    "checked_at": "2026-12-11",
+    "latest_release": "v0.8.4 (2026-12-05)"
+   }
+  },
+  "quantstats": {
+   "que_es": "Una biblioteca Python para resumir el comportamiento de una cartera o de una simulación.",
+   "que_hace": "Calcula pérdidas desde un máximo previo y otras métricas. Genera un informe que puedes abrir en un navegador.",
+   "como_lo_hace": "Alínea las series por fechas, agrega los rendimientos según cada métrica y representa la evolución y las caídas con gráficos.",
+   "combina_con": [
+    {
+     "id": "pandas",
+     "motivo": "Prepara las series de rendimientos y alinea sus fechas."
+    },
+    {
+     "id": "vectorbt",
+     "motivo": "Produce rendimientos simulados para el informe."
+    },
+    {
+     "id": "backtesting-py",
+     "motivo": "Exporta el resultado de una estrategia sencilla para inspeccionar sus caídas."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/ranaroussi/quantstats/tree/v0.0.86",
+    "https://pypi.org/project/quantstats/0.0.86/",
+    "https://github.com/ranaroussi/quantstats/blob/v0.0.86/pyproject.toml",
+    "https://github.com/ranaroussi/quantstats/releases/tag/v0.0.86",
+    "https://github.com/ranaroussi/quantstats/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "ranaroussi/quantstats",
+    "archived": false,
+    "pushed_at": "2026-11-02",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-11",
+    "latest_release": "v0.0.86 (2026-09-27)"
+   }
+  },
+  "openwhispr": {
+   "que_es": "Una aplicación de escritorio para dictar texto en otras aplicaciones.",
+   "que_hace": "Transcribe al dejar de pulsar el atajo y puede pegar el resultado en el lugar donde escribes.",
+   "como_lo_hace": "La ruta local descarga un modelo de reconocimiento de voz para tu sistema. La app usa el permiso de micrófono y, según el sistema, permisos para insertar texto o registrar atajos.",
+   "combina_con": [
+    {
+     "id": "buzz",
+     "motivo": "Transcribe archivos de audio por separado si la grabación ya existe."
+    },
+    {
+     "id": "whisper-cpp",
+     "motivo": "Consulta el motor local de reconocimiento y compáralo con el dictado."
+    },
+    {
+     "id": "audacity",
+     "motivo": "Recorta o limpia un audio de prueba antes de volver a transcribirlo."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/OpenWhispr/openwhispr/releases/tag/v1.12.6",
+    "https://docs.openwhispr.com/guides/dictation",
+    "https://docs.openwhispr.com/guides/local-models",
+    "https://openwhispr.com/pricing",
+    "https://github.com/OpenWhispr/openwhispr/security",
+    "https://docs.openwhispr.com/quickstart"
+   ],
+   "github": {
+    "name_with_owner": "OpenWhispr/openwhispr",
+    "archived": false,
+    "pushed_at": "2026-12-11",
+    "license": "MIT",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-11",
+    "latest_release": "v1.12.6 (2026-12-11)"
+   }
+  },
+  "openproject": {
+   "que_es": "Una aplicación web para gestionar proyectos con tareas, cronograma y seguimiento de avances.",
+   "que_hace": "Agrupa paquetes de trabajo, muestra dependencias en un Gantt y permite asignar estados y responsables.",
+   "como_lo_hace": "La edición Community corre en un servidor propio. Un contenedor oficial puede agrupar la aplicación y su base de datos para una prueba local.",
+   "combina_con": [
+    {
+     "id": "appflowy",
+     "motivo": "Prepara la wiki o notas de trabajo del equipo."
+    },
+    {
+     "id": "mattermost",
+     "motivo": "Vincula el cronograma que revisa el equipo con sus conversaciones."
+    },
+    {
+     "id": "documenso",
+     "motivo": "Gestiona un documento que requiera firma al cierre de una tarea."
+    }
+   ],
+   "fuentes": [
+    "https://www.openproject.org/docs/installation-and-operations/installation/docker/",
+    "https://www.openproject.org/docs/user-guide/gantt-chart/",
+    "https://www.openproject.org/pricing/",
+    "https://github.com/opf/openproject/releases/tag/v18.0.2",
+    "https://github.com/opf/openproject/security/advisories/GHSA-2292-2q7f-ghgj"
+   ],
+   "github": {
+    "name_with_owner": "opf/openproject",
+    "archived": false,
+    "pushed_at": "2026-12-11",
+    "license": "GPL-3.0",
+    "primary_language": "Ruby",
+    "checked_at": "2026-12-11",
+    "latest_release": "v18.0.2 (2026-12-09)"
+   }
+  },
+  "hindsight": {
+   "que_es": "Un motor de memoria autogestionable para aplicaciones con agentes de IA.",
+   "que_hace": "Guarda relaciones y hechos que una aplicación aporta, recupera recuerdos y puede sintetizarlos con un modelo.",
+   "como_lo_hace": "Combina recuperación por texto, vectores y relaciones. Usa PostgreSQL y separa la extracción de hechos, su recuperación y la síntesis.",
+   "combina_con": [
+    {
+     "id": "ollama",
+     "motivo": "Ejecuta el modelo que extrae hechos sin una API externa."
+    },
+    {
+     "id": "hermes-agent",
+     "motivo": "Consulta una integración de agente personal documentada en Hindsight."
+    },
+    {
+     "id": "llama-index",
+     "motivo": "Usa un índice separado para los documentos que consulta la aplicación."
+    }
+   ],
+   "fuentes": [
+    "https://hindsight.ai/oss/blog/2026/03/10/run-hindsight-with-ollama",
+    "https://hindsight.ai/oss/developer/installation",
+    "https://hindsight.ai/oss/sdks/integrations/local-mcp",
+    "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
+    "https://github.com/hindsightai/hindsight/blob/v1.3.2/pyproject.toml",
+    "https://github.com/hindsightai/hindsight/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "hindsightai/hindsight",
+    "archived": false,
+    "pushed_at": "2026-12-11",
+    "license": "MIT",
+    "primary_language": "Python",
+    "checked_at": "2026-12-11",
+    "latest_release": "v1.3.2 (2026-12-10)"
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos abiertos y entrenamiento
 
-Categoría 24 completa (24 repos, 2 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 24 completa (24 repos, 2 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=24 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,28 +19,28 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `transformers` | entrenamiento | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y… | 3 Avanzado | 86 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `unsloth` | entrenamiento | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a… | 3 Avanzado | 82 | Apache-2.0 (OSI permisiva) | recomendado |
+| `unsloth` | entrenamiento | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a… | 3 Avanzado | 81 | Apache-2.0 (OSI permisiva) | recomendado |
 | `tensorflow` | entrenamiento | Framework de aprendizaje automático para construir, entrenar y desplegar… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
-| `pytorch` | entrenamiento | Framework de deep learning con tensores y redes neuronales dinámicas acelerados… | 3 Avanzado | 78 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `pytorch` | entrenamiento | Framework de deep learning con tensores y redes neuronales dinámicas acelerados… | 3 Avanzado | 77 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `keras` | entrenamiento | API de deep learning multibackend: el mismo código de modelo se ejecuta sobre… | 3 Avanzado | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `scikit-learn` | entrenamiento | La biblioteca de machine learning clásico en Python: clasificación, regresión… | 3 Avanzado | 74 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `trl` | entrenamiento | Librería de Hugging Face para entrenar LLM con aprendizaje por refuerzo: SFT… | 3 Avanzado | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `deepspeed` | entrenamiento | Biblioteca de optimización de entrenamiento e inferencia distribuidos de… | 4 Experto | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `peft` | entrenamiento | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `verl` | entrenamiento | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 68 | Apache-2.0 (OSI permisiva) | recomendado |
-| `axolotl` | entrenamiento | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | alternativa |
-| `jax` | entrenamiento | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | alternativa |
-| `accelerate` | entrenamiento | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `llama-factory` | entrenamiento | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | alternativa |
+| `verl` | entrenamiento | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `jax` | entrenamiento | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `accelerate` | entrenamiento | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `axolotl` | entrenamiento | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pytorch-lightning` | entrenamiento | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `llama-factory` | entrenamiento | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | alternativa |
 | `openrlhf` | entrenamiento | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 58 | Apache-2.0 (OSI permisiva) | alternativa |
 | `bionemo-recipes` | entrenamiento | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 37 | — (sin licencia detectada) | sin grupo |
 | `timesfm` | modelos | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `laya` | modelos | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `deepseek-v3` | modelos | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código… | 3 Avanzado | 67 | MIT (OSI permisiva) | sin grupo |
-| `cosmos` | modelos | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 61 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
+| `cosmos` | modelos | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 60 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
 | `gemma` | modelos | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nemotron` | modelos | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 46 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nemotron` | modelos | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 45 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kimi-k2-7-code` | modelos | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos… | 3 Avanzado | 34 | Modified MIT; revisar condiciones (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Unsloth (`unsloth`)
 
-- **Repo:** https://github.com/unslothai/unsloth · Apache-2.0 · nivel 3 · 82/100 · recomendado en «Fine-tuning de LLM»
+- **Repo:** https://github.com/unslothai/unsloth · Apache-2.0 · nivel 3 · 81/100 · recomendado en «Fine-tuning de LLM»
 - **Qué es:** Unsloth, app de escritorio y librería para ejecutar y entrenar modelos en local, de unslothai. Tiene licencia dual: el núcleo es Apache-2.0 y componentes opcionales como la UI de Unsloth Studio son AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Probar inferencia local; Preparar un ajuste fino pequeño.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; App para tu sistema; modelo que quepa en memoria; GPU según tarea; hardware prerequisites; API de IA: opcional; App para tu sistema; modelo que quepa en memoria; GPU según tarea.
@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PyTorch (`pytorch`)
 
-- **Repo:** https://github.com/pytorch/pytorch · BSD-3-Clause · nivel 3 · 78/100 · alternativa en «Frameworks de deep learning»
+- **Repo:** https://github.com/pytorch/pytorch · BSD-3-Clause · nivel 3 · 77/100 · alternativa en «Frameworks de deep learning»
 - **Qué es:** PyTorch, framework de deep learning con tensores acelerados por GPU y autograd dinámico, gobernado por la PyTorch Foundation (Linux Foundation). Licencia de estilo BSD (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender tensores; Entrenar una red educativa.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU, dominio especializado; Python compatible; paquete para CPU o tu GPU; entorno aislado; hardware prerequisites; API de IA: no; Python compatible; paquete para CPU o tu GPU; entorno aislado.
@@ -156,7 +156,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### verl (`verl`)
 
-- **Repo:** https://github.com/verl-project/verl · Apache-2.0 · nivel 4 · 68/100 · recomendado en «Aprendizaje por refuerzo para LLM»
+- **Repo:** https://github.com/verl-project/verl · Apache-2.0 · nivel 4 · 67/100 · recomendado en «Aprendizaje por refuerzo para LLM»
 - **Qué es:** Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow.
 - **Cuándo elegirlo:** Casos: entrenar un modelo de razonamiento con GRPO sobre problemas verificables; investigar nuevos algoritmos de RL para LLM a escala.
 - **Requisitos:** nivel 4: preparación pesada, requiere programar con él, necesita GPU, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -166,21 +166,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `openrlhf`
 - **Riesgos y avisos:** Alternativas (elige una): openrlhf. La rama principal cambia rápido; fija versiones.
 
-### Axolotl (`axolotl`)
-
-- **Repo:** https://github.com/axolotl-ai-cloud/axolotl · Apache-2.0 · nivel 3 · 65/100 · alternativa en «Fine-tuning de LLM»
-- **Qué es:** Framework de código abierto (Apache-2.0) de Axolotl AI.
-- **Cuándo elegirlo:** Casos: ajustar un modelo abierto con QLoRA a partir de un archivo YAML; entrenar con GRPO o DPO en varias GPU.
-- **Requisitos:** nivel 3: fine-tuning por YAML; necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `uv pip install axolotl[deepspeed]` — fuente: https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue la instalación con uv del README en una máquina con GPU y lanza uno de los ejemplos de configuración QLoRA pequeños. Éxito: El entrenamiento arranca y guarda el adaptador al final.
-- **Combina con:** `deepspeed`, `peft`, `transformers`, `vllm` [23/serving]
-- **Alternativas:** `unsloth`, `llama-factory`
-- **Riesgos y avisos:** Alternativas (elige una): llama-factory, unsloth.
-
 ### JAX (`jax`)
 
-- **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 65/100 · alternativa en «Frameworks de deep learning»
+- **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Frameworks de deep learning»
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de Google. Muy madura y base de gran parte de la investigación de Google DeepMind.
 - **Cuándo elegirlo:** Casos: entrenar modelos o simulaciones científicas en GPU o TPU; calcular derivadas de funciones numéricas complejas.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -192,7 +180,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Accelerate (`accelerate`)
 
-- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 64/100
+- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 63/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de Hugging Face. Muy madura; base del Trainer de Transformers.
 - **Cuándo elegirlo:** Casos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -201,9 +189,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `deepspeed`, `transformers`, `pytorch`
 - **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
 
+### Axolotl (`axolotl`)
+
+- **Repo:** https://github.com/axolotl-ai-cloud/axolotl · Apache-2.0 · nivel 3 · 62/100 · alternativa en «Fine-tuning de LLM»
+- **Qué es:** Framework de código abierto (Apache-2.0) de Axolotl AI.
+- **Cuándo elegirlo:** Casos: ajustar un modelo abierto con QLoRA a partir de un archivo YAML; entrenar con GRPO o DPO en varias GPU.
+- **Requisitos:** nivel 3: fine-tuning por YAML; necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `uv pip install axolotl[deepspeed]` — fuente: https://github.com/axolotl-ai-cloud/axolotl/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Sigue la instalación con uv del README en una máquina con GPU y lanza uno de los ejemplos de configuración QLoRA pequeños. Éxito: El entrenamiento arranca y guarda el adaptador al final.
+- **Combina con:** `deepspeed`, `peft`, `transformers`, `vllm` [23/serving]
+- **Alternativas:** `unsloth`, `llama-factory`
+- **Riesgos y avisos:** Alternativas (elige una): llama-factory, unsloth.
+
+### PyTorch Lightning (`pytorch-lightning`)
+
+- **Repo:** https://github.com/Lightning-AI/pytorch-lightning · Apache-2.0 · nivel 3 · 60/100
+- **Qué es:** Framework de código abierto (Apache-2.0) de Lightning AI, empresa que ofrece una plataforma en la nube. Muy maduro.
+- **Cuándo elegirlo:** Casos: organizar un proyecto de entrenamiento en PyTorch sin código repetitivo; pasar de una GPU a varias con DDP, FSDP o DeepSpeed.
+- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install lightning` — fuente: https://github.com/Lightning-AI/pytorch-lightning/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install lightning` y ejecuta el ejemplo de autoencoder del README. Éxito: El Trainer entrena y muestra métricas por época.
+- **Combina con:** `pytorch`, `deepspeed`, `mlflow` [23/observabilidad]
+- **Riesgos y avisos:** Añade una capa de abstracción; para scripts sencillos puede bastar accelerate.
+
 ### LLaMA-Factory (`llama-factory`)
 
-- **Repo:** https://github.com/hiyouga/LlamaFactory · Apache-2.0 · nivel 3 · 60/100 · alternativa en «Fine-tuning de LLM»
+- **Repo:** https://github.com/hiyouga/LlamaFactory · Apache-2.0 · nivel 3 · 58/100 · alternativa en «Fine-tuning de LLM»
 - **Qué es:** LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Según su README, lo usan Amazon, NVIDIA y Aliyun, entre otros.
 - **Cuándo elegirlo:** Casos: Ajustar un modelo con ejemplos propios; Comparar un adaptador antes de exportarlo.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python; modelo y dataset autorizados; GPU y memoria según configuración; hardware prerequisites; API de IA: no; Python; modelo y dataset autorizados; GPU y memoria según configuración.
@@ -219,17 +230,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `peft`, `transformers`, `vllm` [23/serving], `sglang` [23/serving], `gradio` [25/apps]
 - **Alternativas:** `unsloth`, `axolotl`
 - **Riesgos y avisos:** Alternativas (elige una): unsloth. La interfaz reduce programación pero no elimina requisitos de memoria, licencia o evaluación de datos; no todas las configuraciones caben en un portátil.
-
-### PyTorch Lightning (`pytorch-lightning`)
-
-- **Repo:** https://github.com/Lightning-AI/pytorch-lightning · Apache-2.0 · nivel 3 · 60/100
-- **Qué es:** Framework de código abierto (Apache-2.0) de Lightning AI, empresa que ofrece una plataforma en la nube. Muy maduro.
-- **Cuándo elegirlo:** Casos: organizar un proyecto de entrenamiento en PyTorch sin código repetitivo; pasar de una GPU a varias con DDP, FSDP o DeepSpeed.
-- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install lightning` — fuente: https://github.com/Lightning-AI/pytorch-lightning/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install lightning` y ejecuta el ejemplo de autoencoder del README. Éxito: El Trainer entrena y muestra métricas por época.
-- **Combina con:** `pytorch`, `deepspeed`, `mlflow` [23/observabilidad]
-- **Riesgos y avisos:** Añade una capa de abstracción; para scripts sencillos puede bastar accelerate.
 
 ### OpenRLHF (`openrlhf`)
 
@@ -294,7 +294,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cosmos (`cosmos`)
 
-- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 61/100
+- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 60/100
 - **Qué es:** NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar datos sintéticos para robótica; Estudiar generación de escenas físicas.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura; hardware prerequisites; API de IA: opcional; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura.
@@ -316,7 +316,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Nemotron (NVIDIA) (`nemotron`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 46/100
+- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 45/100
 - **Qué es:** Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias).
 - **Cuándo elegirlo:** Casos: Explorar modelos abiertos de NVIDIA; Preparar un pipeline guiado de adaptación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin; hardware prerequisites; API de IA: opcional; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin.

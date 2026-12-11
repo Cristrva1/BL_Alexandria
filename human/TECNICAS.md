@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-10.
+Revisión: 2026-12-11.
 
 ## Diez reglas para empezar
 
@@ -794,15 +794,16 @@ Fuentes: [Tool Retrieval en Gemini](https://blog.google/innovation-and-ai/techno
 Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y si la respuesta lo cita sin inventar información ausente.
 
 1. Prepara dos documentos de prueba. En uno escribe «La sala Olmo cierra a las 18:00». En el otro escribe «La sala Cedro cierra a las 20:00».
-2. Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.
-3. Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.
-4. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
+2. Dibuja dos recorridos. En el primero, carga los documentos de prueba, sepáralos en fragmentos y registra qué texto quedó indexado. En el segundo, sigue una pregunta desde el buscador hasta los fragmentos y la respuesta.
+3. Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.
+4. Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.
+5. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
 
 **Por qué ayuda:** Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.
 
 **Antes de usarla:** Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.
 
-Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase)
+Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide)
 
 
 ## 🎨 Diseño e interfaces
@@ -1244,6 +1245,23 @@ Simula respuestas de una API en el navegador para comprobar qué ve la persona c
 **Antes de usarla:** La simulación verifica la reacción de tu app. Si la API cambia de contrato, actualiza la respuesta de prueba y comprueba la integración.
 
 Fuentes: [Simular respuestas HTTP con Playwright](https://playwright.dev/python/docs/mock)
+
+### Probar qué ocurre cuando una API recibe demasiadas peticiones
+
+*Técnica · nivel intermedio*
+
+Dibuja dónde se limita una API y prueba con un servicio ficticio que su respuesta 429 sea comprensible y que el cliente no insista sin límite.
+
+1. Dibuja tres cajas para cliente, puerta de entrada y servicio. Marca en la entrada el lugar donde se comprueba la cantidad de peticiones.
+2. En una copia local con datos ficticios, prepara una ruta de consulta que devuelva 200 normalmente y que pueda responder 429 al alcanzar el límite de prueba.
+3. Envía tres consultas en la prueba con un límite de dos. Registra cuáles llegaron al servicio y confirma que la tercera obtuvo 429.
+4. Comprueba en la aplicación cliente el mensaje que ve la persona. Si hay reintentos para la consulta, ponles un máximo y verifica que la aplicación se recupera cuando vuelve a haber capacidad.
+
+**Por qué ayuda:** Separa verificar que se aplicó el límite de verificar que alguien puede seguir usando la aplicación después.
+
+**Antes de usarla:** El ejercicio funciona con un servicio local de prueba. Los límites de Amazon API Gateway son objetivos de mejor esfuerzo y el servicio alojado tiene precios propios.
+
+Fuentes: [AWS, cómo se limita la tasa y se responde con 429](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
 
 
 ## 🏠 Modelos locales y APIs

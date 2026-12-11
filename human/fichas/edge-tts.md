@@ -50,8 +50,8 @@ Grupo **TTS ligero y rápido**: edge-tts ocupa la posición 1 de 3 (recomendado)
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **edge-tts** (esta ficha) ⭐ recomendado | 60 | Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse. |
-| 2 | [LuxTTS](luxtts.md) | 52 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
-| 3 | [Kokoro](kokoro.md) | 48 | Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera. |
+| 2 | [LuxTTS](luxtts.md) | 53 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
+| 3 | [Kokoro](kokoro.md) | 49 | Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera. |
 
 ## Acceso, coste y equipo
 

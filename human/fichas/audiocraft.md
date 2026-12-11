@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,9 +48,9 @@ Grupo **Generación de música**: AudioCraft ocupa la posición 3 de 3 (alternat
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ACE-Step-1.5](ace-step-1-5.md) ⭐ recomendado | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
-| 2 | [YuE2](yue.md) | 67 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
-| 3 | **AudioCraft** (esta ficha) | 52 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
+| 1 | [YuE2](yue.md) ⭐ recomendado | 70 | Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB. |
+| 2 | [ACE-Step-1.5](ace-step-1-5.md) | 70 | Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM. |
+| 3 | **AudioCraft** (esta ficha) | 53 | Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales). |
 
 ## Acceso, coste y equipo
 

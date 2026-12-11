@@ -1,6 +1,6 @@
 # Alexandría para agentes · Investigar finanzas y mercados
 
-Categoría 14 completa (24 repos, 4 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 completa (26 repos, 4 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,27 +21,29 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `daily-stock-analysis` | agentes | Sistema que analiza acciones de varios mercados con LLM y envía un tablero de… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
 | `tradingagents` | agentes | Framework experimental que organiza agentes de análisis financiero, debate y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `vibe-trading` | agentes | Agente de investigación y trabajo con estrategias de trading que utiliza… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `finceptterminal` | agentes | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `finceptterminal` | agentes | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `fingpt` | agentes | Proyecto de LLM financieros abiertos de AI4Finance: modelos ajustados con LoRA… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
-| `dexter` | agentes | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 49 | — (sin licencia detectada) | sin grupo |
+| `dexter` | agentes | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 48 | — (sin licencia detectada) | sin grupo |
 | `autohedge` | agentes | Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de… | 3 Avanzado | 46 | MIT (OSI permisiva) | sin grupo |
 | `polyweather` | agentes | Reúne datos meteorológicos y de mercados de predicción para explorar cómo las… | 2 Intermedio | 44 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `quantharness` | agentes | Sistema experimental de agentes LLM que combina indicadores técnicos, patrones… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
-| `openbb` | cuant | Plataforma abierta de datos financieros (ODP): conecta fuentes públicas y con… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nautilus-trader` | cuant | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 71 | LGPL-3.0 (OSI copyleft) | sin grupo |
-| `yfinance` | cuant | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `qlib` | cuant | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 65 | MIT (OSI permisiva) | sin grupo |
+| `openbb` | cuant | Plataforma abierta de datos financieros (ODP): conecta fuentes públicas y con… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nautilus-trader` | cuant | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 72 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `yfinance` | cuant | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `qlib` | cuant | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 64 | MIT (OSI permisiva) | sin grupo |
+| `ta-lib-python` | cuant | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 61 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `lumibot` | cuant | Framework de Python para desarrollar estrategias, realizar backtesting y… | 2 Intermedio | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `vectorbt` | cuant | Biblioteca de análisis cuantitativo para explorar señales y comparar… | 2 Intermedio | 56 | Apache-2.0 + Commons Clause (source-available) | recomendado |
-| `finrl` | cuant | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 54 | MIT (OSI permisiva) | sin grupo |
-| `backtesting-py` | cuant | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `prediction-market-backtesting` | cuant | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 32 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
+| `finrl` | cuant | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
+| `backtesting-py` | cuant | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `quantstats` | cuant | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `prediction-market-backtesting` | cuant | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 33 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
 | `ccxt` | bots | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 81 | MIT (OSI permisiva) | sin grupo |
-| `freqtrade` | bots | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 79 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `hummingbot` | bots | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `py-sdk` | bots | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
-| `open-sol-bot` | bots | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `machine-learning-for-trading` | aprender | Material y código de Machine Learning for Trading para estudiar datos, modelos… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
+| `freqtrade` | bots | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 78 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `hummingbot` | bots | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `py-sdk` | bots | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `open-sol-bot` | bots | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `machine-learning-for-trading` | aprender | Material y código de Machine Learning for Trading para estudiar datos, modelos… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -103,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FinceptTerminal (`finceptterminal`)
 
-- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 64/100
+- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 65/100
 - **Qué es:** Fincept Terminal, terminal nativo de escritorio para investigación financiera, de Fincept Corporation. Licencia AGPL-3.0 o posterior, con una edición Enterprise propietaria de pago.
 - **Cuándo elegirlo:** Casos: Explorar indicadores de varios mercados; Comparar información económica de fuentes distintas.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba.
@@ -125,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dexter (`dexter`)
 
-- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 49/100
+- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 48/100
 - **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Preparar investigación de una empresa; Comparar explicaciones con documentos fuente.
 - **Requisitos:** nivel 2: preparación media; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros; hardware prerequisites; API de IA: depends; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros.
@@ -168,7 +170,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenBB Open Data Platform (`openbb`)
 
-- **Repo:** https://github.com/openbq-org/OpenBB · Apache-2.0 · nivel 2 · 74/100
+- **Repo:** https://github.com/openbq-org/OpenBB · Apache-2.0 · nivel 2 · 73/100
 - **Qué es:** Conjunto de herramientas de datos de código abierto (Apache-2.0) creado por OpenBB. Desde octubre de 2026 lo custodia OpenBQ, una organización sin ánimo de lucro anunciada por OpenBB y liderada desde BrightQuery; por eso el repositorio…
 - **Cuándo elegirlo:** Casos: descargar series de precios o datos macro en un DataFrame para análisis; dar a un agente acceso a datos financieros mediante el servidor MCP de OpenBB.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -179,7 +181,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### nautilus_trader (`nautilus-trader`)
 
-- **Repo:** https://github.com/nautechsystems/nautilus_trader · LGPL-3.0 · nivel 2 · 71/100
+- **Repo:** https://github.com/nautechsystems/nautilus_trader · LGPL-3.0 · nivel 2 · 72/100
 - **Qué es:** NautilusTrader, motor de trading y backtesting de alto rendimiento nativo en Rust con API de Python, de Nautech Systems. Licencia LGPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar un motor orientado a eventos; Comparar simulaciones con datos registrados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba; hardware prerequisites; API de IA: no; CPython 3.13–3.15 para wheels v2 revisadas; entorno virtual; datos de prueba.
@@ -190,7 +192,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### yfinance (`yfinance`)
 
-- **Repo:** https://github.com/ranaroussi/yfinance · Apache-2.0 · nivel 2 · 70/100
+- **Repo:** https://github.com/ranaroussi/yfinance · Apache-2.0 · nivel 2 · 72/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Ran Aroussi, pensada para investigación y educación. No está afiliada ni respaldada por Yahoo, Inc.
 - **Cuándo elegirlo:** Casos: descargar históricos de precios para un estudio o backtest; obtener fundamentales y dividendos de una cartera en un cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -201,7 +203,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### qlib (`qlib`)
 
-- **Repo:** https://github.com/microsoft/qlib · MIT · nivel 3 · 65/100
+- **Repo:** https://github.com/microsoft/qlib · MIT · nivel 3 · 64/100
 - **Qué es:** Qlib, plataforma de investigación cuantitativa orientada a IA de Microsoft. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar modelos sobre datos temporales; Investigar un pipeline cuantitativo reproducible.
 - **Requisitos:** nivel 3: preparación pesada; Python compatible con baseline; datos históricos; dependencias del modelo; hardware prerequisites; API de IA: opcional; Python compatible con baseline; datos históricos; dependencias del modelo.
@@ -209,6 +211,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Ejecuta una baseline pequeña sobre un periodo de prueba separado y revisa predicciones y evaluación Éxito: Puedes reproducir resultados sin mezclar datos futuros
 - **Combina con:** `mlflow` [23/observabilidad], `finrl`, `marimo` [25/apps], `finceptterminal` [14/agentes], `machine-learning-for-trading` [14/aprender]
 - **Riesgos y avisos:** Sin alternativas declaradas. Revisa la guía de migración de artefactos antes de actualizar desde el código. Los baselines no comparten siempre versiones de Python; los cambios recientes del recorder requieren revisar la migración.
+
+### TA-Lib para Python (`ta-lib-python`)
+
+- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 61/100
+- **Qué es:** Una librería de Python que expone las funciones de análisis técnico de TA-Lib.
+- **Cuándo elegirlo:** Casos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install TA-Lib` — fuente: https://ta-lib.github.io/ta-lib-python/install.html
+- **Primera prueba propuesta (no ejecutada):** Aplica una media de tres observaciones a la serie inventada del 1 al 5. Éxito: Obtienes dos valores ausentes y luego 2, 3 y 4.
+- **Combina con:** `pandas` [25/datos], `vectorbt`, `backtesting-py`
 
 ### lumibot (`lumibot`)
 
@@ -235,7 +247,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FinRL (`finrl`)
 
-- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 54/100
+- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 55/100
 - **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
 - **Cuándo elegirlo:** Casos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python y dependencias de la guía; datos; entorno de entrenamiento; hardware prerequisites; API de IA: no; Python y dependencias de la guía; datos; entorno de entrenamiento.
@@ -253,19 +265,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Backtesting.py (`backtesting-py`)
 
-- **Repo:** https://github.com/kernc/backtesting.py · AGPL-3.0 · nivel 2 · 52/100 · alternativa en «Backtesting en Python»
+- **Repo:** https://github.com/kernc/backtesting.py · AGPL-3.0 · nivel 2 · 51/100 · alternativa en «Backtesting en Python»
 - **Qué es:** Biblioteca de backtesting de código abierto (AGPL-3.0) creada por kernc. Madura, con ritmo de cambios bajo (último push en agosto de 2026).
 - **Cuándo elegirlo:** Casos: probar una estrategia de cruce de medias sobre datos históricos; optimizar parámetros de una estrategia y ver el resultado en un gráfico interactivo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install backtesting` — fuente: https://github.com/kernc/backtesting.py/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install backtesting` y ejecuta el ejemplo SmaCross de la documentación. Éxito: Obtienes estadísticas del backtest y un gráfico interactivo con operaciones.
-- **Combina con:** `yfinance`, `jupyterlab` [25/datos], `claude-code` [20/terminal], `openbb`
+- **Combina con:** `yfinance`, `jupyterlab` [25/datos], `claude-code` [20/terminal], `openbb`, `ta-lib-python`, `quantstats`
 - **Alternativas:** `vectorbt`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): vectorbt. Los resultados de backtest no anticipan resultados reales.
 
+### QuantStats (`quantstats`)
+
+- **Repo:** https://github.com/ranaroussi/quantstats · Apache-2.0 · nivel 2 · 50/100
+- **Qué es:** Una biblioteca Python para resumir el comportamiento de una cartera o de una simulación.
+- **Cuándo elegirlo:** Casos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml, requirements.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install quantstats --upgrade --no-cache-dir` — fuente: https://github.com/ranaroussi/quantstats/tree/v0.0.86
+- **Primera prueba propuesta (no ejecutada):** Genera el informe HTML con dos series ficticias e introduce una caída visible en una de ellas. Éxito: El archivo abre y muestra la caída en el gráfico de drawdown.
+- **Combina con:** `pandas` [25/datos], `vectorbt`, `backtesting-py`
+
 ### Prediction Market Backtesting (`prediction-market-backtesting`)
 
-- **Repo:** https://github.com/evan-kolberg/prediction-market-backtesting · MIT y LGPL-3.0-or-later según archivo · nivel 2 · 32/100
+- **Repo:** https://github.com/evan-kolberg/prediction-market-backtesting · MIT y LGPL-3.0-or-later según archivo · nivel 2 · 33/100
 - **Qué es:** Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.
 - **Cuándo elegirlo:** Casos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Cargo.toml, Makefile; API de IA: no; Entorno compatible con NautilusTrader y datos históricos de una muestra..
@@ -286,7 +308,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### freqtrade (`freqtrade`)
 
-- **Repo:** https://github.com/freqtrade/freqtrade · GPL-3.0 · nivel 2 · 79/100
+- **Repo:** https://github.com/freqtrade/freqtrade · GPL-3.0 · nivel 2 · 78/100
 - **Qué es:** Freqtrade, bot de trading de criptomonedas en Python. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Comparar una regla en datos históricos; Evaluar una estrategia en simulación.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run; hardware prerequisites; API de IA: opcional; Docker o entorno de la guía; datos; estrategia de ejemplo; modo dry-run.
@@ -297,7 +319,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### hummingbot (`hummingbot`)
 
-- **Repo:** https://github.com/hummingbot/hummingbot · Apache-2.0 · nivel 2 · 69/100
+- **Repo:** https://github.com/hummingbot/hummingbot · Apache-2.0 · nivel 2 · 68/100
 - **Qué es:** Hummingbot, framework open source para diseñar y ejecutar bots de trading en exchanges centralizados y descentralizados. Licencia Apache-2.0. Recibe patrocinio de exchanges mediante acuerdos de broker.
 - **Cuándo elegirlo:** Casos: Estudiar un conector de exchange; Evaluar un bot en un entorno de práctica.
 - **Requisitos:** nivel 2: preparación media; Conda o Docker; dependencias de compilación; conector y estrategia de prueba; hardware prerequisites; API de IA: no; Conda o Docker; dependencias de compilación; conector y estrategia de prueba.
@@ -321,7 +343,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### py-sdk (`py-sdk`)
 
-- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 53/100
 - **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv o pip; API y permisos según función; consulta de datos públicos; hardware prerequisites; API de IA: no; Python y uv o pip; API y permisos según función; consulta de datos públicos.
@@ -332,7 +354,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### open-sol-bot (`open-sol-bot`)
 
-- **Repo:** https://github.com/ChainBuff/open-sol-bot · Apache-2.0 · nivel 3 · 43/100
+- **Repo:** https://github.com/ChainBuff/open-sol-bot · Apache-2.0 · nivel 3 · 42/100
 - **Qué es:** OpenSolBot, bot de trading en la cadena Solana, de ChainBuff. Licencia Apache-2.0. Su último cambio es de diciembre de 2025 y su README está en chino.
 - **Cuándo elegirlo:** Casos: Estudiar un bot de seguimiento on-chain; Revisar una integración de Telegram con blockchain.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones; hardware prerequisites; API de IA: no; Dependencias y Docker según guía; RPC Solana; configuración Telegram; wallet solo para operaciones.
@@ -343,7 +365,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### machine-learning-for-trading (`machine-learning-for-trading`)
 
-- **Repo:** https://github.com/stefan-jansen/machine-learning-for-trading · MIT · nivel 1 · 63/100
+- **Repo:** https://github.com/stefan-jansen/machine-learning-for-trading · MIT · nivel 1 · 64/100
 - **Qué es:** Código de *Machine Learning for Trading* (3.ª edición) de Stefan Jansen: 27 capítulos y nueve casos de estudio. El código es MIT; el contenido del libro está protegido.
 - **Cuándo elegirlo:** Casos: Aprender investigación cuantitativa; Estudiar costes y sesgos de un backtest.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Docker o entorno del capítulo; datasets; cuaderno elegido; hardware prerequisites; API de IA: opcional; Docker o entorno del capítulo; datasets; cuaderno elegido.

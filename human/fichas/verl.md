@@ -12,7 +12,7 @@
 
 **Nivel:** 4 Experto — preparación pesada; requiere programar con él; necesita GPU; dominio especializado
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Aprendizaje por refuerzo para LLM**: verl ocupa la posición 1 de 2 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **verl** (esta ficha) ⭐ recomendado | 68 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
+| 1 | **verl** (esta ficha) ⭐ recomendado | 67 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
 | 2 | [OpenRLHF](openrlhf.md) | 58 | Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono. |
 
 ## Acceso, coste y equipo

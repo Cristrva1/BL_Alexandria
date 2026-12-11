@@ -549,7 +549,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [Pipecat](https://github.com/pipecat-ai/pipecat/blob/main/README.md), revisado el 2026-11-15.
 - [pixelfx](https://github.com/patch-gg/pixelfx/blob/main/README.md), revisado el 2026-11-15.
 - [playwright](https://github.com/microsoft/playwright/blob/main/README.md), revisado el 2026-11-15.
-- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/README.md), revisado el 2026-11-15.
+- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/README.md), revisado el 2026-12-11.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp/blob/main/README.md), revisado el 2026-11-15.
 - [Ponytail](https://github.com/DietrichGebert/ponytail/blob/main/README.md), revisado el 2026-11-15.
 - [posthog](https://github.com/PostHog/posthog/blob/master/README.md), revisado el 2026-11-15.

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Detección, SIEM e IDS
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `deteccion`. 15 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `deteccion`. 15 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=deteccion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -30,7 +30,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `coraza` | WAF en Go compatible con ModSecurity SecLang y el OWASP Core Rule Set… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `sigma` | Formato y reglas de detección SIEM multi-vendor: escribe una vez, convierte a… | 1 Básico | 57 | DRL-1.1 (reglas); especificación de dominio público (sin licencia detectada) | sin grupo |
 | `shuffle` | SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de… | 3 Avanzado | 55 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `securityonion` | Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y… | 4 Experto | 52 | Elastic-2.0 (source-available) | sin grupo |
+| `securityonion` | Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y… | 4 Experto | 51 | Elastic-2.0 (source-available) | sin grupo |
 | `detection-rules` | Reglas de detección de Elastic Security (ELv2): punto de partida para SIEM… | 1 Básico | 48 | Elastic-2.0 (source-available) | sin grupo |
 | `pi-alert-leiweibau` | Lleva un inventario de dispositivos de una red propia y avisa cuando aparece… | 3 Avanzado | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
 
@@ -171,7 +171,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Security Onion (`securityonion`)
 
-- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 52/100
+- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 51/100
 - **Qué es:** Distro SOC (Elastic License 2.0 en componentes; API NOASSERTION).
 - **Cuándo elegirlo:** Casos: levantar un SOC de lab; entrenar analistas con telemetría realista.
 - **Requisitos:** nivel 4: preparación difícil; Shell; API de IA: no.

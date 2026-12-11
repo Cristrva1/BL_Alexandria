@@ -51,15 +51,16 @@ Estado en GitHub: activo · último push 2026-11-06 · última versión publicad
 
 ## Ver similares
 
-Grupo **Capas de memoria para apps y agentes de IA**: mem0 ocupa la posición 1 de 5 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Capas de memoria para apps y agentes de IA**: mem0 ocupa la posición 1 de 6 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **mem0** (esta ficha) ⭐ recomendado | 77 | Si tu app necesita memoria de usuario a largo plazo con una API sencilla. |
-| 2 | [cognee](cognee.md) | 68 | Si quieres convertir documentos en un grafo de conocimiento consultable por agentes. |
-| 3 | [Graphiti](graphiti.md) | 62 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
-| 4 | [supermemory](supermemory.md) | 62 | Si buscas una API de memoria y contexto rápida orientada a productos. |
-| 5 | [Letta](letta.md) | 57 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
+| 2 | [Hindsight](hindsight.md) | 76 | Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama. |
+| 3 | [cognee](cognee.md) | 68 | Si quieres convertir documentos en un grafo de conocimiento consultable por agentes. |
+| 4 | [Graphiti](graphiti.md) | 61 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
+| 5 | [supermemory](supermemory.md) | 61 | Si buscas una API de memoria y contexto rápida orientada a productos. |
+| 6 | [Letta](letta.md) | 57 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
 
 ## Acceso, coste y equipo
 
@@ -142,6 +143,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | [Letta](letta.md) | 3.8k | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente reescribe con el tiempo. |
 | [cognee](cognee.md) | 33.3k | Plataforma de memoria para agentes que combina grafos de conocimiento y vectores, usable con modelos pequeños. |
 | [supermemory](supermemory.md) | 31.6k | Motor de memoria y contexto con API para apps de IA y app propia, ejecutable en local. |
+| [Hindsight](hindsight.md) | 70.4k | Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible. |
 
 ## Enlaces
 

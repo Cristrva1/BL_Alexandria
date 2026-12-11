@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; requiere programar con él; necesita GPU
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Fish Audio Community License 1.0 (no OSI). Licencia comunitaria: el uso comercial está limitado según los ingresos anuales del licenciatario. Fuente: [LICENSE](https://github.com/fishaudio/fish-speech/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -44,15 +44,15 @@ Estado en GitHub: activo · último push 2026-11-14 · última versión publicad
 
 ## Ver similares
 
-Grupo **Clonación de voz y TTS multilingüe**: Fish Speech ocupa la posición 4 de 5 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Clonación de voz y TTS multilingüe**: Fish Speech ocupa la posición 3 de 5 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [GPT-SoVITS](gpt-sovits.md) ⭐ recomendado | 69 | Si quieres entrenar una voz propia con pocos minutos de audio y una interfaz web. |
 | 2 | [F5-TTS](f5-tts.md) | 64 | Si quieres clonación de voz zero-shot con pocos segundos de audio. |
-| 3 | [CosyVoice](cosyvoice.md) | 61 | Si necesitas clonación de voz multilingüe de calidad, con soporte fuerte de chino. |
-| 4 | **Fish Speech** (esta ficha) | 61 | Si buscas TTS multilingüe con clonación y buena latencia. |
-| 5 | [IndexTTS](index-tts.md) | 53 | Si necesitas controlar duración y emoción de la voz sintetizada. |
+| 3 | **Fish Speech** (esta ficha) | 63 | Si buscas TTS multilingüe con clonación y buena latencia. |
+| 4 | [CosyVoice](cosyvoice.md) | 62 | Si necesitas clonación de voz multilingüe de calidad, con soporte fuerte de chino. |
+| 5 | [IndexTTS](index-tts.md) | 56 | Si necesitas controlar duración y emoción de la voz sintetizada. |
 
 ## Acceso, coste y equipo
 

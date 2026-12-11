@@ -354,6 +354,12 @@
      "id": "coolify",
      "motivo": "Mattermost se puede desplegar en contenedor desde Coolify (combinación por arquitectura).",
      "orden_instalacion": "Coolify primero; después crea el servicio con volúmenes persistentes."
+    },
+    {
+     "id": "openproject",
+     "motivo": "Combinación recíproca: OpenProject Community lo enlaza como «Vincula el cronograma que revisa el equipo con sus conversaciones».",
+     "orden_instalacion": "Orden indicado desde OpenProject Community: sin orden específico",
+     "reciproca_de": "openproject"
     }
    ],
    "notas": "Alternativas (elige una): rocket-chat.",

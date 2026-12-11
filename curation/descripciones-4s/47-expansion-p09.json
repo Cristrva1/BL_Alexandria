@@ -297,6 +297,12 @@
      "motivo": "Combinación recíproca: YuE2 lo enlaza como «Las canciones generadas por YuE2 se pueden recortar, mezclar y masterizar en Audacity (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde YuE2: Genera el audio con YuE2; después ábrelo en Audacity para editarlo.",
      "reciproca_de": "yue"
+    },
+    {
+     "id": "openwhispr",
+     "motivo": "Combinación recíproca: OpenWhispr lo enlaza como «Recorta o limpia un audio de prueba antes de volver a transcribirlo».",
+     "orden_instalacion": "Orden indicado desde OpenWhispr: sin orden específico",
+     "reciproca_de": "openwhispr"
     }
    ],
    "fuentes": [

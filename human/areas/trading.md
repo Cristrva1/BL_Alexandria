@@ -4,7 +4,7 @@
 
 Investiga mercados, compara estrategias y conecta herramientas financieras. Las demos y el backtesting se distinguen de la operación real.
 
-26 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
+28 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
 
 ## Opciones para empezar
 
@@ -37,7 +37,7 @@ Agentes que reúnen y analizan información financiera.
 
 Analizar datos históricos y evaluar estrategias cuantitativas.
 
-[Explorar 10 repos](../../docs/index.html#/explorar?area=trading&topic=trading-backtesting)
+[Explorar 12 repos](../../docs/index.html#/explorar?area=trading&topic=trading-backtesting)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -48,6 +48,8 @@ Analizar datos históricos y evaluar estrategias cuantitativas.
 | [OpenBB Open Data Platform](../fichas/openbb.md) | Plataforma abierta de datos financieros (ODP): conecta fuentes públicas y con licencia una vez y las expone a Python, Excel, APIs REST y servidores MCP. | Sin clave propia de API de IA en la ruta básica |
 | [Prediction Market Backtesting](../fichas/prediction-market-backtesting.md) | Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas. | Sin clave propia de API de IA en la ruta básica |
 | [qlib](../fichas/qlib.md) | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y evaluación de estrategias. | API de IA opcional |
+| [QuantStats](../fichas/quantstats.md) | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia. | Sin clave propia de API de IA en la ruta básica |
+| [TA-Lib para Python](../fichas/ta-lib-python.md) | Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python. | Sin clave propia de API de IA en la ruta básica |
 | [TimesFM](../fichas/timesfm.md) | Modelos preentrenados de Google para pronóstico de series temporales; las licencias de los pesos cambian por versión. | API de IA opcional |
 | [vectorbt](../fichas/vectorbt.md) | Biblioteca de análisis cuantitativo para explorar señales y comparar estrategias sobre datos de mercado. | Sin clave propia de API de IA en la ruta básica |
 | [yfinance](../fichas/yfinance.md) | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de Yahoo! Finance en DataFrames de pandas. | Sin clave propia de API de IA en la ruta básica |

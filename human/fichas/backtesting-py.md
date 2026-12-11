@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 51/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,6 +34,8 @@ Se instala con `pip install backtesting`; funciona con DataFrames OHLC de pandas
 | [JupyterLab](jupyterlab.md) | Los gráficos interactivos de Backtesting.py se muestran en cuadernos Jupyter. | Instala backtesting en el entorno de JupyterLab; después ejecuta y grafica el backtest. |
 | [Claude Code](claude-code.md) | Un agente de código puede escribir clases Strategy y pruebas de parámetros para Backtesting.py (combinación por arquitectura). | Proyecto con datos de prueba; después pide al agente la estrategia y revisa los resultados. |
 | [OpenBB Open Data Platform](openbb.md) | Combinación recíproca: OpenBB Open Data Platform lo enlaza como «Los precios OHLC de OpenBB sirven como entrada para estrategias en Backtesting.py (combinación por arquitectura)». | Orden indicado desde OpenBB Open Data Platform: Convierte la salida a DataFrame OHLC; después ejecuta el backtest. |
+| [TA-Lib para Python](ta-lib-python.md) | Combinación recíproca: TA-Lib para Python lo enlaza como «Evalúa una sola regla sobre una serie de ejemplo que ya incluye el indicador». | Orden indicado desde TA-Lib para Python: sin orden específico |
+| [QuantStats](quantstats.md) | Combinación recíproca: QuantStats lo enlaza como «Exporta el resultado de una estrategia sencilla para inspeccionar sus caídas». | Orden indicado desde QuantStats: sin orden específico |
 
 **Notas:** Alternativas (elige una): vectorbt. Los resultados de backtest no anticipan resultados reales.
 
@@ -48,7 +50,7 @@ Grupo **Backtesting en Python**: Backtesting.py ocupa la posición 2 de 2 (alter
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [vectorbt](vectorbt.md) ⭐ recomendado | 56 | Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados. |
-| 2 | **Backtesting.py** (esta ficha) | 52 | Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos. |
+| 2 | **Backtesting.py** (esta ficha) | 51 | Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos. |
 
 ## Acceso, coste y equipo
 

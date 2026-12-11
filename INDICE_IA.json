@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 980 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 986 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -422,7 +422,7 @@
    "title": "Memoria, RAG y búsqueda de conocimiento",
    "desc": "Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda.",
    "file": "human/categorias/06-memoria-rag-llm-ops.md",
-   "count": 30,
+   "count": 31,
    "subs": [
     {
      "key": "memoria",
@@ -522,7 +522,7 @@
    "title": "Dashboards, analítica y mapas",
    "desc": "Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes.",
    "file": "human/categorias/10-anal-tica-visualizaci-n.md",
-   "count": 35,
+   "count": 36,
    "subs": [
     {
      "key": "producto",
@@ -644,7 +644,7 @@
      "title": "Ejemplos y aprendizaje"
     }
    ],
-   "count": 24,
+   "count": 26,
    "question": "¿Quieres investigar mercados, probar una estrategia o conectar un exchange?"
   },
   {
@@ -683,7 +683,7 @@
      "title": "Aprendizaje asistido"
     }
    ],
-   "count": 51,
+   "count": 52,
    "question": "¿Quieres organizar tus notas, archivos o servicios personales?"
   },
   {
@@ -1054,7 +1054,7 @@
      "title": "Procesamiento y limpieza de audio"
     }
    ],
-   "count": 34
+   "count": 35
   },
   {
    "num": 30,
@@ -8961,7 +8961,8 @@
    "alt": [
     "letta",
     "cognee",
-    "supermemory"
+    "supermemory",
+    "hindsight"
    ],
    "doc": "human/fichas/mem0.md",
    "github_id": 656099147,
@@ -9015,7 +9016,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -9091,7 +9092,8 @@
    "one": "Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes.",
    "alt": [
     "cognee",
-    "graphrag"
+    "graphrag",
+    "hindsight"
    ],
    "doc": "human/fichas/graphiti.md",
    "github_id": 840056306,
@@ -9105,7 +9107,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9146,7 +9148,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9192,7 +9194,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 2,
    "grupo": "g-memoria-persistente-para-agentes-de-codigo"
   },
@@ -9280,7 +9282,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-memoria-persistente-para-agentes-de-codigo"
   },
@@ -10664,7 +10666,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 82,
+   "puntuacion": 81,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -10735,7 +10737,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 77,
    "complejidad": 3,
    "grupo": "g-frameworks-de-deep-learning"
   },
@@ -10774,7 +10776,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -11134,7 +11136,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 3
   },
   {
@@ -11173,7 +11175,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 46,
+   "puntuacion": 45,
    "complejidad": 1
   },
   {
@@ -13174,8 +13176,8 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 56,
-   "complejidad": 2,
+   "puntuacion": 53,
+   "complejidad": 1,
    "grupo": "g-editores-visuales-de-diseno-con-ia"
   },
   {
@@ -14214,7 +14216,7 @@
    ],
    "desc": "Permite visualizar series temporales, líneas, áreas y otros formatos en una página. Su rendimiento depende del volumen, configuración, navegador y equipo; conviene medirlo con una muestra representativa.",
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -14456,7 +14458,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 81,
+   "puntuacion": 80,
    "complejidad": 3
   },
   {
@@ -14611,7 +14613,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 77,
    "complejidad": 3
   },
   {
@@ -14647,7 +14649,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -14718,7 +14720,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 41,
+   "puntuacion": 42,
    "complejidad": 2
   },
   {
@@ -15176,7 +15178,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-transcripcion-con-whisper"
   },
@@ -15256,7 +15258,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 3,
    "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion"
   },
@@ -15301,7 +15303,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 49,
    "complejidad": 2,
    "grupo": "g-tts-ligero-y-rapido"
   },
@@ -15538,7 +15540,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 63,
    "complejidad": 3,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15579,7 +15581,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15622,7 +15624,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15664,7 +15666,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 2,
    "grupo": "g-tts-ligero-y-rapido"
   },
@@ -16612,7 +16614,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 2,
    "grupo": "g-generacion-de-musica"
   },
@@ -19649,7 +19651,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 48,
    "complejidad": 2
   },
   {
@@ -19692,7 +19694,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 3
   },
   {
@@ -19736,7 +19738,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 1
   },
   {
@@ -19776,7 +19778,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 43,
+   "puntuacion": 42,
    "complejidad": 3
   },
   {
@@ -19900,7 +19902,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 3
   },
   {
@@ -20625,7 +20627,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -20664,7 +20666,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 55,
    "complejidad": 3
   },
   {
@@ -20739,7 +20741,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 73,
    "complejidad": 3
   },
   {
@@ -22068,7 +22070,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 78,
    "complejidad": 2
   },
   {
@@ -22729,7 +22731,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 83,
+   "puntuacion": 84,
    "complejidad": 2
   },
   {
@@ -22765,7 +22767,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -24026,7 +24028,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 78,
    "complejidad": 2
   },
   {
@@ -24102,7 +24104,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -24334,7 +24336,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -24489,7 +24491,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -24527,7 +24529,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 43,
+   "puntuacion": 42,
    "complejidad": 1
   },
   {
@@ -25172,7 +25174,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -26064,7 +26066,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 66,
    "complejidad": 3
   },
   {
@@ -26442,7 +26444,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 2
   },
   {
@@ -28006,7 +28008,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 2
   },
   {
@@ -28837,7 +28839,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 1
   },
   {
@@ -29551,7 +29553,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -29827,7 +29829,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -29866,7 +29868,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 2,
    "grupo": "g-backtesting-en-python"
   },
@@ -30827,7 +30829,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 78,
+   "puntuacion": 77,
    "complejidad": 1,
    "grupo": "g-pruebas-de-carga"
   },
@@ -31070,7 +31072,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 1
   },
   {
@@ -32237,7 +32239,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 65,
+   "puntuacion": 62,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -32590,7 +32592,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 3,
    "grupo": "g-frameworks-de-deep-learning"
   },
@@ -32669,7 +32671,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 4,
    "grupo": "g-aprendizaje-por-refuerzo-para-llm"
   },
@@ -32749,7 +32751,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 3
   },
   {
@@ -33840,7 +33842,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 3
   },
   {
@@ -34003,7 +34005,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 67,
+   "puntuacion": 70,
    "complejidad": 4,
    "grupo": "g-generacion-de-musica"
   },
@@ -35270,7 +35272,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 76,
+   "puntuacion": 75,
    "complejidad": 3
   },
   {
@@ -35913,7 +35915,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 74,
    "complejidad": 1,
    "grupo": "g-aplicaciones-web-vulnerables-para-practicar"
   },
@@ -36394,7 +36396,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 4
   },
   {
@@ -36754,7 +36756,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -37989,7 +37991,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -38028,7 +38030,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 1
   },
   {
@@ -38151,7 +38153,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 39,
+   "puntuacion": 38,
    "complejidad": 1
   },
   {
@@ -38429,7 +38431,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 1,
    "grupo": "g-analisis-de-dependencias-vulnerables"
   },
@@ -38756,7 +38758,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 1
   },
   {
@@ -39297,7 +39299,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 32,
+   "puntuacion": 33,
    "complejidad": 2
   },
   {
@@ -41003,8 +41005,8 @@
    "routes": [
     "no_api"
    ],
-   "complejidad": 2,
-   "puntuacion": 71
+   "puntuacion": 71,
+   "complejidad": 2
   },
   {
    "id": "auto-ontology",
@@ -41369,6 +41371,240 @@
    ],
    "puntuacion": 31,
    "complejidad": 1
+  },
+  {
+   "id": "lightweight-charts",
+   "name": "Lightweight Charts",
+   "cat": 10,
+   "sub": "graficos",
+   "role": "library",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "gráficos financieros",
+    "javascript",
+    "series temporales"
+   ],
+   "stars": 18254,
+   "gh": "tradingview/lightweight-charts",
+   "lib": false,
+   "pick": false,
+   "one": "Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico.",
+   "alt": [],
+   "doc": "human/fichas/lightweight-charts.md",
+   "github_id": 188438191,
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "web",
+    "datos"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 74,
+   "complejidad": 2
+  },
+  {
+   "id": "ta-lib-python",
+   "name": "TA-Lib para Python",
+   "cat": 14,
+   "sub": "cuant",
+   "role": "library",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "indicadores",
+    "python",
+    "series temporales"
+   ],
+   "stars": 12514,
+   "gh": "TA-Lib/ta-lib-python",
+   "lib": false,
+   "pick": false,
+   "one": "Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python.",
+   "alt": [],
+   "doc": "human/fichas/ta-lib-python.md",
+   "github_id": 3810626,
+   "lang": "Cython",
+   "license": "BSD-2-Clause",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "datos"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 61,
+   "complejidad": 2
+  },
+  {
+   "id": "quantstats",
+   "name": "QuantStats",
+   "cat": 14,
+   "sub": "cuant",
+   "role": "library",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "rendimientos",
+    "informes",
+    "python"
+   ],
+   "stars": 8003,
+   "gh": "ranaroussi/quantstats",
+   "lib": false,
+   "pick": false,
+   "one": "Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia.",
+   "alt": [],
+   "doc": "human/fichas/quantstats.md",
+   "github_id": 184420323,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "datos"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 50,
+   "complejidad": 2
+  },
+  {
+   "id": "openwhispr",
+   "name": "OpenWhispr",
+   "cat": 29,
+   "sub": "stt",
+   "role": "app",
+   "exec": "hybrid",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "dictado",
+    "transcripción",
+    "voz local"
+   ],
+   "stars": 13060,
+   "gh": "OpenWhispr/openwhispr",
+   "lib": false,
+   "pick": false,
+   "one": "Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo.",
+   "alt": [],
+   "doc": "human/fichas/openwhispr.md",
+   "github_id": 1004647857,
+   "lang": "JavaScript",
+   "license": "MIT",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "voz",
+    "local"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "local_model",
+    "api"
+   ],
+   "puntuacion": 71,
+   "complejidad": 1
+  },
+  {
+   "id": "openproject",
+   "name": "OpenProject Community",
+   "cat": 15,
+   "sub": "personal",
+   "role": "app",
+   "exec": "local",
+   "setup": "heavy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "proyectos",
+    "gantt",
+    "autoalojado"
+   ],
+   "stars": 18183,
+   "gh": "opf/openproject",
+   "lib": false,
+   "pick": false,
+   "one": "Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado.",
+   "alt": [],
+   "doc": "human/fichas/openproject.md",
+   "github_id": 6899875,
+   "lang": "Ruby",
+   "license": "GPL-3.0",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "automatizar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 65,
+   "complejidad": 3
+  },
+  {
+   "id": "hindsight",
+   "name": "Hindsight",
+   "cat": 6,
+   "sub": "memoria",
+   "role": "platform",
+   "exec": "hybrid",
+   "setup": "heavy",
+   "mcp": true,
+   "prov": [],
+   "tags": [
+    "memoria persistente",
+    "postgresql",
+    "ollama"
+   ],
+   "stars": 70384,
+   "gh": "hindsightai/hindsight",
+   "lib": false,
+   "pick": false,
+   "one": "Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la información disponible.",
+   "alt": [
+    "mem0",
+    "graphiti"
+   ],
+   "doc": "human/fichas/hindsight.md",
+   "github_id": 1086419061,
+   "lang": "Python",
+   "license": "MIT",
+   "added_at": "2026-12-11",
+   "github_checked": "2026-12-11",
+   "goals": [
+    "local",
+    "mcp"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "local_model",
+    "api"
+   ],
+   "puntuacion": 76,
+   "complejidad": 3,
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   }
  ],
  "discovery": {
@@ -41443,6 +41679,7 @@
      1,
      2,
      3,
+     15,
      17,
      18,
      25,
@@ -41593,6 +41830,7 @@
      "librechat"
     ],
     "categories": [
+     6,
      8,
      11,
      13,
@@ -41899,6 +42137,7 @@
     "categories": [
      10,
      13,
+     14,
      24,
      25,
      28
@@ -46565,8 +46804,8 @@
      {
       "repo_id": "playwright-cli",
       "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-      "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+      "checked_at": "2026-12-11",
       "usage": "documented_integration"
      },
      {
@@ -48409,8 +48648,8 @@
      {
       "repo_id": "playwright-cli",
       "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-      "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+      "checked_at": "2026-12-11",
       "usage": "documented_integration"
      },
      {
@@ -49835,8 +50074,8 @@
      {
       "repo_id": "playwright-cli",
       "source": "https://github.com/microsoft/playwright-cli/blob/main/README.md",
-      "readme_blob_sha": "04b674f08c24689838377d6240a378feb459028a",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "9671f532ef96fec39e17a7d578ec5daa7c93937c",
+      "checked_at": "2026-12-11",
       "usage": "documented_integration"
      },
      {

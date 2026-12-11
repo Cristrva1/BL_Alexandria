@@ -21,12 +21,14 @@ grupos:
   miembros:
   - cognee
   - graphiti
+  - hindsight
   - letta
   - mem0
   - supermemory
   cuando:
     cognee: Si quieres convertir documentos en un grafo de conocimiento consultable por agentes.
     graphiti: Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo.
+    hindsight: Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama.
     letta: Si quieres agentes con estado gestionados por un servidor (antes MemGPT).
     mem0: Si tu app necesita memoria de usuario a largo plazo con una API sencilla.
     supermemory: Si buscas una API de memoria y contexto rápida orientada a productos.

@@ -1,6 +1,6 @@
 # Alexandría para agentes · RAG y motores de conocimiento
 
-Categoría 6 «Memoria, RAG y búsqueda de conocimiento» › subcategoría `rag`. 10 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 6 «Memoria, RAG y búsqueda de conocimiento» › subcategoría `rag`. 10 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6&sub=rag · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `ragflow` | Motor de RAG con comprensión profunda de documentos, citas y agentes… | 3 Avanzado | 82 | Apache-2.0 (OSI permisiva) | recomendado |
 | `onyx` | Plataforma de chat y búsqueda con IA sobre fuentes de una organización, con… | 2 Intermedio | 70 | MIT + Onyx Enterprise License (ee/) (open-core) | sin grupo |
 | `lightrag` | RAG simple y rápido que combina grafo de conocimiento y vectores, de la… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
-| `kotaemon` | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `kotaemon` | Interfaz RAG limpia y personalizable para chatear con documentos, con modelos… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `pageindex` | Índice de documentos para RAG sin vectores, basado en razonamiento sobre una… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `meilisearch` | Motor de búsqueda rápido en Rust con texto completo, búsqueda semántica e… | 1 Básico | 58 | MIT (source-available) | sin grupo |
 | `txtai` | Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### kotaemon (`kotaemon`)
 
-- **Repo:** https://github.com/Cinnamon/kotaemon · Apache-2.0 · nivel 2 · 61/100
+- **Repo:** https://github.com/Cinnamon/kotaemon · Apache-2.0 · nivel 2 · 60/100
 - **Qué es:** Herramienta RAG de código abierto (Apache-2.0) de Cinnamon AI, pensada tanto para usuarios finales como para desarrolladores. Popular, aunque el ritmo de cambios se ha reducido (último push en julio de 2026).
 - **Cuándo elegirlo:** Casos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: opcional.

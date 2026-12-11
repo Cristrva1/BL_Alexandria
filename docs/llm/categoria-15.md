@@ -1,6 +1,6 @@
 # Alexandría para agentes · Organizar notas, archivos y servicios personales
 
-Categoría 15 completa (51 repos, 7 subcategorías). Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 15 completa (52 repos, 7 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=15 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -29,14 +29,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `obsidian-releases` | notas | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | — (sin licencia detectada) | sin grupo |
 | `logseq` | notas | Plataforma de gestión del conocimiento local-first en forma de esquema, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `joplin` | notas | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `obsidian-clipper` | notas | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-importer` | notas | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-clipper` | notas | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 57 | MIT (OSI permisiva) | sin grupo |
 | `kepano-obsidian` | notas | Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
 | `jsoncanvas` | notas | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-sample-plugin` | notas | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 50 | 0BSD (OSI permisiva) | sin grupo |
 | `anytype-ts` | notas | Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en… | 1 Básico | 48 | Any Source Available License 1.0 (no OSI) (source-available) | alternativa |
 | `obsidian-minimal` | notas | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-help` | notas | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 43 | — (sin licencia detectada) | sin grupo |
+| `obsidian-help` | notas | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | — (sin licencia detectada) | sin grupo |
 | `immich` | archivos | Gestión autoalojada de fotos y vídeos de alto rendimiento, alternativa a Google… | 2 Intermedio | 81 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `syncthing` | archivos | Aplicación para sincronizar archivos entre dispositivos directamente y… | 1 Básico | 72 | MPL-2.0 (OSI copyleft) | sin grupo |
 | `photoprism` | archivos | App de fotos con IA y privacidad primero para explorar, organizar y compartir… | 2 Intermedio | 66 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -55,14 +55,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `kavita` | lectura | Servidor de lectura rápido y multiplataforma para manga, cómics y libros, con… | 1 Básico | 57 | GPL-3.0 (OSI copyleft) | recomendado |
 | `audiobookshelf` | lectura | Servidor personal para organizar audiolibros y podcasts, escuchar contenido y… | 3 Avanzado | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `calibre-web` | lectura | Aplicación web para explorar, leer y descargar libros electrónicos de una base… | 1 Básico | 42 | GPL-3.0 (OSI copyleft) | alternativa |
-| `home-assistant` | domotica | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 83 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `home-assistant` | domotica | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 84 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `frigate` | domotica | Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `esphome` | domotica | Sistema para crear firmware de ESP32, ESP8266, RP2040 y otros… | 2 Intermedio | 61 | MIT + GPL-3.0 (OSI copyleft) | sin grupo |
 | `zigbee2mqtt` | domotica | Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin… | 2 Intermedio | 60 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `actual` | personal | App de finanzas personales local-first basada en presupuesto por sobres, con… | 2 Intermedio | 73 | MIT (OSI permisiva) | recomendado |
-| `ai-job-search` | personal | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `ai-job-search` | personal | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `cleanyourtv` | personal | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
 | `ghostfolio` | personal | Software abierto de gestión de patrimonio para seguir acciones, ETF y… | 2 Intermedio | 67 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `openproject` | personal | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su… | 3 Avanzado | 65 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `firefly-iii` | personal | Gestor autoalojado de finanzas personales con contabilidad de doble entrada… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `optimizerduck` | personal | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `universal-android-debloater-next-generation` | personal | Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android… | 2 Intermedio | 49 | GPL-3.0 (OSI copyleft) | sin grupo |
@@ -132,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
 - **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
-- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion]
+- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
 - **Alternativas:** `anytype-ts`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
 
@@ -221,6 +222,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `siyuan`, `trilium`, `logseq`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
 
+### obsidian-clipper (`obsidian-clipper`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 58/100
+- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
+- **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
+- **Primera prueba propuesta (no ejecutada):** Guarda un artículo público de prueba con título, URL y fragmento y comprueba el Markdown Éxito: La nota conserva el contenido y la referencia de origen
+- **Combina con:** `defuddle` [4/crawlers], `claude-obsidian`, `kepano-obsidian`, `obsidian-help`, `obsidian-minimal`
+- **Riesgos y avisos:** Sin alternativas declaradas. El Interpreter envía el contenido de la página al proveedor de modelos que configures. Guardar notas localmente no hace local una petición Interpreter a un proveedor remoto; Ollama necesita permisos de origen para la extensión.
+
 ### obsidian-importer (`obsidian-importer`)
 
 - **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
@@ -231,17 +243,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Importa dos notas ficticias a una bóveda nueva y revisa enlaces y adjuntos Éxito: Puedes comparar las notas de origen y destino sin mezclar toda tu colección
 - **Combina con:** `obsidian-help`, `obsidian-releases`, `markitdown` [13/conversion]
 - **Riesgos y avisos:** Sin alternativas declaradas. Los comandos npm son para desarrollar el plugin; usa el flujo de instalación de Obsidian para importaciones normales.
-
-### obsidian-clipper (`obsidian-clipper`)
-
-- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 57/100
-- **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
-- **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://help.obsidian.md/web-clipper
-- **Primera prueba propuesta (no ejecutada):** Guarda un artículo público de prueba con título, URL y fragmento y comprueba el Markdown Éxito: La nota conserva el contenido y la referencia de origen
-- **Combina con:** `defuddle` [4/crawlers], `claude-obsidian`, `kepano-obsidian`, `obsidian-help`, `obsidian-minimal`
-- **Riesgos y avisos:** Sin alternativas declaradas. El Interpreter envía el contenido de la página al proveedor de modelos que configures. Guardar notas localmente no hace local una petición Interpreter a un proveedor remoto; Ollama necesita permisos de origen para la extensión.
 
 ### kepano-obsidian (`kepano-obsidian`)
 
@@ -301,7 +302,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-help (`obsidian-help`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 43/100
+- **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 42/100
 - **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo.
 - **Cuándo elegirlo:** Casos: Aprender funciones básicas de Obsidian; Consultar cómo configurar una bóveda.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Obsidian solo para practicar; hardware prerequisites; API de IA: no; Navegador; Obsidian solo para practicar.
@@ -517,7 +518,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Home Assistant (`home-assistant`)
 
-- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 83/100
+- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 84/100
 - **Qué es:** Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation junto a una comunidad amplia.
 - **Cuándo elegirlo:** Casos: Controlar una luz de práctica por horario; Visualizar sensores de una vivienda.
 - **Requisitos:** nivel 2: imagen Home Assistant OS o contenedor; la dificultad crece con las integraciones; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local; hardware prerequisites; API de IA: opcional; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local.
@@ -573,7 +574,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ai-job-search (`ai-job-search`)
 
-- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
+- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 72/100
 - **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
@@ -603,6 +604,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Despliega Ghostfolio con el Docker Compose del README, registra unas operaciones y revisa el panel. Éxito: El panel muestra la cartera con su valor, rendimiento y asignación.
 - **Combina con:** `actual`, `firefly-iii`, `coolify` [22/infraestructura]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Las cotizaciones dependen del proveedor de datos elegido; revisa sus límites.
+
+### OpenProject Community (`openproject`)
+
+- **Repo:** https://github.com/opf/openproject · GPL-3.0 · nivel 3 · 65/100
+- **Qué es:** Una aplicación web para gestionar proyectos con tareas, cronograma y seguimiento de avances.
+- **Cuándo elegirlo:** Casos: Ver el orden de dos entregas de un proyecto ficticio.; Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma.
+- **Requisitos:** nivel 3: preparación pesada; Ruby, Gemfile, docker-compose.yml, package.json; hardware prerequisites; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.openproject.org/docs/installation-and-operations/installation/docker/
+- **Primera prueba propuesta (no ejecutada):** Crea dos paquetes de trabajo con fechas y una dependencia en un proyecto de muestra. Éxito: El Gantt muestra las dos barras y la conexión de precedencia.
+- **Combina con:** `appflowy` [15/notas], `mattermost` [17/comunidades], `documenso` [13/pdf]
 
 ### Firefly III (`firefly-iii`)
 

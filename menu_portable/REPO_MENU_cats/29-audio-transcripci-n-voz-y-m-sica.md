@@ -68,7 +68,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Descarga Audacity desde su web, graba o importa un audio y aplica reducción de ruido y normalización.
 **Qué comprobar:** Exportas un MP3 o WAV más limpio.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ffmpeg`, `demucs`, `whisper-cpp`, `audiocraft`, `yue`
+**Combina con:** `ffmpeg`, `demucs`, `whisper-cpp`, `audiocraft`, `yue`, `openwhispr`
 
 ## `audiocraft`
 role=library · exec=local · setup=medium · mcp=False · prov=local · tags=audio,inference,training,python
@@ -637,6 +637,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `whisperx`, `ffmpeg`, `kokoro`
 **Alternativas (elige una):** `videolingo`
+
+## `openwhispr`
+role=app · exec=hybrid · setup=easy · mcp=False · prov=— · tags=dictado,transcripción,voz local
+
+**Qué es:** Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo.
+**Stack:** JavaScript, package.json
+**Acceso y costes:**
+- API de IA: API de IA opcional. El dictado local no necesita clave. Los proveedores externos configurados por el usuario se autorizan por separado.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. La guía documenta modelos de reconocimiento de voz descargables, como Whisper y Parakeet, según el sistema.
+- Coste: El coste depende del proveedor o la ruta. El proyecto documenta dictado local gratuito e ilimitado. Las funciones alojadas tienen cuotas y planes propios.
+- Equipo: Memoria y GPU según el modelo. Micrófono y sistema compatible con la edición de escritorio. La disponibilidad y el tamaño del modelo cambian según la plataforma.
+**Repo:** https://github.com/OpenWhispr/openwhispr
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://docs.openwhispr.com/guides/local-models
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Apuntar una idea sin teclear mientras mantienes abierto un editor de texto.; Dictar y corregir en español el borrador de una nota con contenido inventado.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Con el modelo local descargado, dicta una frase en un editor en blanco.
+**Qué comprobar:** Aparece la frase en texto y puedes corregirla antes de usarla.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `buzz`, `whisper-cpp`, `audacity`
 
 ## `pipecat`
 role=runtime · exec=hybrid · setup=medium · mcp=False · prov=openai,anthropic,google · tags=audio,agents,stt,tts,python

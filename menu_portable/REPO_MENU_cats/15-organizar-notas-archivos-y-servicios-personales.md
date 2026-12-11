@@ -214,7 +214,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Crea una página y una tabla de proyecto antes de activar funciones de IA
 **Qué comprobar:** Puedes editar y recuperar los datos de la página y la tabla
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `ollama`, `coolify`, `markitdown`
+**Combina con:** `ollama`, `coolify`, `markitdown`, `openproject`
 **Alternativas (elige una):** `anytype-ts`
 
 ## `audiobookshelf`
@@ -1221,6 +1221,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes corregir la clase antes de usarla y distinguir contenido generado de fuente
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `openclaw`, `ollama`, `codex`
+
+## `openproject`
+role=app · exec=local · setup=heavy · mcp=False · prov=— · tags=proyectos,gantt,autoalojado
+
+**Qué es:** Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado.
+**Stack:** Ruby, Gemfile, docker-compose.yml, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba prescinde de claves de API de IA.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El ejercicio básico funciona sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Community puede autogestionarse sin compra. El equipo, el hosting y las funciones Enterprise pueden tener coste.
+- Equipo: Preparación según la ruta elegida. Docker en Linux o en un equipo con Docker Desktop compatible, arquitectura AMD64 o ARM64 según la guía. Necesita recursos para la base de datos y la aplicación.
+**Repo:** https://github.com/opf/openproject
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://www.openproject.org/docs/installation-and-operations/installation/docker/
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Ver el orden de dos entregas de un proyecto ficticio.; Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Crea dos paquetes de trabajo con fechas y una dependencia en un proyecto de muestra.
+**Qué comprobar:** El Gantt muestra las dos barras y la conexión de precedencia.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `appflowy`, `mattermost`, `documenso`
 
 ## `optimizerduck`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=personal,app,c

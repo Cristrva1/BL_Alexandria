@@ -433,6 +433,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `webodm`, `qgis`, `claude-code`, `nicegui`, `natural-earth-vector`
 **Alternativas (elige una):** `maplibre`
 
+## `lightweight-charts`
+role=library · exec=local · setup=medium · mcp=False · prov=— · tags=gráficos financieros,javascript,series temporales
+
+**Qué es:** Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba prescinde de claves de API de IA.
+- Claude Code: Referencia para la herramienta; no es una integración
+- Codex: Referencia para la herramienta; no es una integración
+- Antigravity: Referencia para la herramienta; no es una integración
+- Modelos locales: La función básica no necesita un modelo. El ejercicio básico funciona sin cargar un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Apache-2.0 con atribución. La demo y la librería son gratuitas. Las fuentes externas de datos tienen sus propias condiciones.
+- Equipo: Equipo normal; revisar dependencias. Un navegador moderno basta para la demo. Para integrar usa un proyecto JavaScript y npm.
+**Repo:** https://github.com/tradingview/lightweight-charts
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://tradingview.github.io/lightweight-charts/docs
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Mostrar tres cierres ficticios en un panel educativo.; Dibujar velas inventadas junto a una serie de volumen para enseñar qué representa cada dato.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas.
+**Qué comprobar:** El cursor muestra un valor diferente al recorrer los puntos del gráfico.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `duckdb`, `pandas`, `playwright`
+
 ## `maigret`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=osint,python,cli,security
 

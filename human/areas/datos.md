@@ -4,7 +4,7 @@
 
 Consulta y transforma datos, crea gráficos y mide lo que ocurre en una aplicación o negocio.
 
-43 repos únicos · 8 subcategorías. [Ver en el explorador](../../docs/index.html#/area/datos).
+44 repos únicos · 8 subcategorías. [Ver en el explorador](../../docs/index.html#/area/datos).
 
 ## Opciones para empezar
 
@@ -73,13 +73,14 @@ Consultar indicadores y explorar información de negocio.
 
 Bibliotecas para construir gráficos dentro de una aplicación.
 
-[Explorar 5 repos](../../docs/index.html#/explorar?area=datos&topic=datos-graficos)
+[Explorar 6 repos](../../docs/index.html#/explorar?area=datos&topic=datos-graficos)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [Chart.js](../fichas/chart-js.md) | Librería JavaScript para dibujar gráficos en canvas dentro de una página o aplicación web. | Sin clave propia de API de IA en la ruta básica |
 | [D3.js](../fichas/d3.md) | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y HTML. | Sin clave propia de API de IA en la ruta básica |
 | [echarts](../fichas/echarts.md) | Librería de visualización potente para gráficos y dashboards web (proyecto Apache), con decenas de tipos de gráfico y soporte de grandes volúmenes de datos. | Sin clave propia de API de IA en la ruta básica |
+| [Lightweight Charts](../fichas/lightweight-charts.md) | Dibuja series de precios, velas y volúmenes interactivos en un navegador a partir de datos que tú preparas para tu gráfico. | Sin clave propia de API de IA en la ruta básica |
 | [Recharts](../fichas/recharts.md) | Librería de gráficos para React construida con D3, declarativa y componible. | Sin clave propia de API de IA en la ruta básica |
 | [uPlot](../fichas/uplot.md) | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a renderizar datos con Canvas y controles programables. | Sin clave propia de API de IA en la ruta básica |
 

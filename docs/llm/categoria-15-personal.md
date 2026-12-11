@@ -1,6 +1,6 @@
 # Alexandría para agentes · Herramientas y organización personal
 
-Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `personal`. 9 repos. Generado el 2026-12-10 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `personal`. 10 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=15&sub=personal · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,9 +19,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `actual` | App de finanzas personales local-first basada en presupuesto por sobres, con… | 2 Intermedio | 73 | MIT (OSI permisiva) | recomendado |
-| `ai-job-search` | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `ai-job-search` | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `cleanyourtv` | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
 | `ghostfolio` | Software abierto de gestión de patrimonio para seguir acciones, ETF y… | 2 Intermedio | 67 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `openproject` | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su… | 3 Avanzado | 65 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `firefly-iii` | Gestor autoalojado de finanzas personales con contabilidad de doble entrada… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `optimizerduck` | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `universal-android-debloater-next-generation` | Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android… | 2 Intermedio | 49 | GPL-3.0 (OSI copyleft) | sin grupo |
@@ -46,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ai-job-search (`ai-job-search`)
 
-- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
+- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 72/100
 - **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
@@ -76,6 +77,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Despliega Ghostfolio con el Docker Compose del README, registra unas operaciones y revisa el panel. Éxito: El panel muestra la cartera con su valor, rendimiento y asignación.
 - **Combina con:** `actual`, `firefly-iii`, `coolify` [22/infraestructura]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Las cotizaciones dependen del proveedor de datos elegido; revisa sus límites.
+
+### OpenProject Community (`openproject`)
+
+- **Repo:** https://github.com/opf/openproject · GPL-3.0 · nivel 3 · 65/100
+- **Qué es:** Una aplicación web para gestionar proyectos con tareas, cronograma y seguimiento de avances.
+- **Cuándo elegirlo:** Casos: Ver el orden de dos entregas de un proyecto ficticio.; Asignar fechas a una revisión y a su entrega para mostrar la dependencia en un cronograma.
+- **Requisitos:** nivel 3: preparación pesada; Ruby, Gemfile, docker-compose.yml, package.json; hardware prerequisites; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.openproject.org/docs/installation-and-operations/installation/docker/
+- **Primera prueba propuesta (no ejecutada):** Crea dos paquetes de trabajo con fechas y una dependencia en un proyecto de muestra. Éxito: El Gantt muestra las dos barras y la conexión de precedencia.
+- **Combina con:** `appflowy` [15/notas], `mattermost` [17/comunidades], `documenso` [13/pdf]
 
 ### Firefly III (`firefly-iii`)
 

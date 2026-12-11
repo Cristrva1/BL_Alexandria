@@ -50,8 +50,8 @@ Grupo **Frameworks de deep learning**: tensorflow ocupa la posición 1 de 3 (rec
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **tensorflow** (esta ficha) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
-| 2 | [PyTorch](pytorch.md) | 78 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
-| 3 | [JAX](jax.md) | 65 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
+| 2 | [PyTorch](pytorch.md) | 77 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
+| 3 | [JAX](jax.md) | 64 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

@@ -78,12 +78,13 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [cognee](fichas/cognee.md) | [Graphiti](fichas/graphiti.md), [mem0](fichas/mem0.md), [graphrag](fichas/graphrag.md), [Letta](fichas/letta.md) |
 | [Engram](fichas/engram.md) | [claude-mem](fichas/claude-mem.md), [agentmemory](fichas/agentmemory.md) |
 | [Faiss](fichas/faiss.md) | [Qdrant](fichas/qdrant.md), [Chroma](fichas/chroma.md) |
-| [Graphiti](fichas/graphiti.md) | [cognee](fichas/cognee.md), [graphrag](fichas/graphrag.md) |
+| [Graphiti](fichas/graphiti.md) | [cognee](fichas/cognee.md), [graphrag](fichas/graphrag.md), [Hindsight](fichas/hindsight.md) |
 | [graphrag](fichas/graphrag.md) | [Graphiti](fichas/graphiti.md), [cognee](fichas/cognee.md), [LightRAG](fichas/lightrag.md) |
+| [Hindsight](fichas/hindsight.md) | [mem0](fichas/mem0.md), [Graphiti](fichas/graphiti.md) |
 | [LanceDB](fichas/lancedb.md) | [Chroma](fichas/chroma.md) |
 | [Letta](fichas/letta.md) | [mem0](fichas/mem0.md), [cognee](fichas/cognee.md) |
 | [LightRAG](fichas/lightrag.md) | [graphrag](fichas/graphrag.md), [RAGFlow](fichas/ragflow.md), [PageIndex](fichas/pageindex.md) |
-| [mem0](fichas/mem0.md) | [Letta](fichas/letta.md), [cognee](fichas/cognee.md), [supermemory](fichas/supermemory.md) |
+| [mem0](fichas/mem0.md) | [Letta](fichas/letta.md), [cognee](fichas/cognee.md), [supermemory](fichas/supermemory.md), [Hindsight](fichas/hindsight.md) |
 | [Milvus](fichas/milvus.md) | [Qdrant](fichas/qdrant.md), [Chroma](fichas/chroma.md), [pgvector](fichas/pgvector.md), [Weaviate](fichas/weaviate.md) |
 | [onyx](fichas/onyx.md) | [AnythingLLM](fichas/anything-llm.md) |
 | [PageIndex](fichas/pageindex.md) | [LightRAG](fichas/lightrag.md) |
