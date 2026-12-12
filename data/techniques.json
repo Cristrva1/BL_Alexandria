@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "areas": [
     {
       "id": "agentes",
@@ -200,7 +200,8 @@
         "Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.",
         "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
         "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
-        "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md."
+        "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.",
+        "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada."
       ],
       "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
       "caution": "Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.",
@@ -502,7 +503,8 @@
         "Escribe la verificación antes del código y comprueba que falla una vez.",
         "Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.",
         "Pide aprobación humana solo en los pasos que no se pueden deshacer.",
-        "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración."
+        "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.",
+        "En una carpeta de ejemplo, compara una sola sesión con un reparto en varios agentes. Usa el mismo modelo y la misma prueba final. Registra la calidad del resultado y el tiempo empleado en reunir las respuestas antes de añadir una división permanente."
       ],
       "why": "Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.",
       "caution": "El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.",
@@ -531,6 +533,10 @@
         {
           "title": "Anthropic: enrutamiento y cuándo conviene usarlo",
           "url": "https://www.anthropic.com/research/building-effective-agents#workflow-routing"
+        },
+        {
+          "title": "Anthropic, elegir patrones simples antes de añadir coordinación",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
         }
       ],
       "commands": []
@@ -2784,10 +2790,12 @@
         "Reescribe el primer párrafo de tus páginas principales para que responda la pregunta de forma directa.",
         "Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.",
         "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.",
-        "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos."
+        "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.",
+        "Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.",
+        "Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla."
       ],
       "why": "Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.",
-      "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento.",
+      "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Un envío a IndexNow comunica un cambio a motores participantes. El acuse no garantiza indexación ni aparición en una respuesta de IA.",
       "tools": [
         "Perplexity",
         "ChatGPT",
@@ -2807,6 +2815,10 @@
         {
           "title": "Perplexity: rastreadores PerplexityBot y Perplexity-User",
           "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+        },
+        {
+          "title": "IndexNow, documentación de envío de una URL propia",
+          "url": "https://www.indexnow.org/documentation"
         }
       ],
       "commands": []

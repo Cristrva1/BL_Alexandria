@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 76/100 · métricas del 2026-12-11 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-12-11 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -40,16 +40,16 @@ Estado en GitHub: activo · último push 2026-12-11 · última versión publicad
 
 ## Ver similares
 
-Grupo **Capas de memoria para apps y agentes de IA**: Hindsight ocupa la posición 2 de 6 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Capas de memoria para apps y agentes de IA**: Hindsight ocupa la posición 1 de 6 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [mem0](mem0.md) ⭐ recomendado | 77 | Si tu app necesita memoria de usuario a largo plazo con una API sencilla. |
-| 2 | **Hindsight** (esta ficha) | 76 | Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama. |
+| 1 | **Hindsight** (esta ficha) ⭐ recomendado | 77 | Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama. |
+| 2 | [mem0](mem0.md) | 75 | Si tu app necesita memoria de usuario a largo plazo con una API sencilla. |
 | 3 | [cognee](cognee.md) | 68 | Si quieres convertir documentos en un grafo de conocimiento consultable por agentes. |
-| 4 | [Graphiti](graphiti.md) | 61 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
-| 5 | [supermemory](supermemory.md) | 61 | Si buscas una API de memoria y contexto rápida orientada a productos. |
-| 6 | [Letta](letta.md) | 57 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
+| 4 | [supermemory](supermemory.md) | 60 | Si buscas una API de memoria y contexto rápida orientada a productos. |
+| 5 | [Graphiti](graphiti.md) | 60 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
+| 6 | [Letta](letta.md) | 56 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
 
 ## Acceso, coste y equipo
 

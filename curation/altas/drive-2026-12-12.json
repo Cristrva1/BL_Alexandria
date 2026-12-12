@@ -1,0 +1,71 @@
+{
+ "lote": "drive-2026-12-12",
+ "fecha": "2026-12-12",
+ "metodo": "Identidad oficial, manifiesto de dependencias, ejemplo sintético y fuentes de integración. Cifras de rendimiento sin verificación independiente.",
+ "repos": [
+  {
+   "gh": "microsoft/HarnessMinusMinus",
+   "id": "harnessminusminus",
+   "cat": 23,
+   "sub": "tokens",
+   "kind": "library",
+   "name": "HarnessMinusMinus",
+   "license": "Apache-2.0",
+   "setup": "medium",
+   "one": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+   "how": "Guarda acciones con condiciones, revisa los resultados de cada paso y vuelve a ceder el control al modelo al agotar el plan o cuando la condición no se cumple.",
+   "tags": [
+    "uso de herramientas",
+    "tokens",
+    "ejemplo sintético"
+   ],
+   "goals": [
+    "aprender",
+    "programar"
+   ],
+   "url": "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+   "cmd": "node examples/guarded_reuse.mjs",
+   "steps": [
+    "Abre el repositorio oficial y descarga una copia del código correspondiente al commit enlazado en las fuentes. Instala Node.js 22 o posterior.",
+    "Abre una terminal en la raíz de esa copia y ejecuta el ejemplo JavaScript indicado. Usa un entorno de pruebas sin datos de trabajo.",
+    "Lee el JSON que imprime. Cuenta las tres sustituciones certificadas y busca la devolución del control al agotarse el plan.",
+    "Si después quieres evaluar una integración real, sigue sus instrucciones específicas y registra los costes y el porcentaje de tareas correctas de tu propia muestra."
+   ],
+   "examples": [
+    "Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.",
+    "Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar."
+   ],
+   "try": [
+    "Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior.",
+    "El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción."
+   ],
+   "caveat": "El ejercicio usa herramientas y resultados simulados. Las cifras de ahorro publicadas por sus autores dependen de sus pruebas y quedan sin verificación independiente.",
+   "access": {
+    "api": "optional",
+    "claude_code": "not_documented",
+    "codex": "project_integration",
+    "antigravity": "not_documented",
+    "local_model": "unconfirmed",
+    "cost": "choice",
+    "hardware": "ordinary",
+    "scope": "Ejemplo local offline. Las integraciones de investigación son una ruta aparte.",
+    "api_note": "El ejemplo local usa datos sintéticos sin una clave. Los experimentos con un proveedor real pueden requerir credenciales.",
+    "subscription_note": "El proyecto documenta un adaptador para el CLI de Codex. Esto acredita una integración de investigación. Verifica la cuenta y sus límites antes de probar con un modelo real. Claude Code y Antigravity quedan por confirmar.",
+    "local_note": "La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.",
+    "cost_note": "Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.",
+    "hardware_note": "Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.",
+    "sources": [
+     "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+     "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+     "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/examples/guarded_reuse.mjs",
+     "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
+     "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
+     "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
+     "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+    ]
+   },
+   "note": "Se cotejaron el manifiesto, el ejemplo sintético al commit indicado y la ejecución de pruebas públicas del proyecto. Ejercicio propuesto sin ejecución local.",
+   "alt": []
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11",
-  "title": "Índice IA — 986 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-12",
+  "title": "Índice IA — 987 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 986,
+    "repos": 987,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -4879,7 +4879,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "groups": [
       {
         "id": "agentes",
@@ -5442,6 +5442,7 @@
         "steps": [
           "Descarga T3 Code desde su enlace oficial para tu sistema.",
           "Conecta un agente instalado, por ejemplo Codex o Claude Code, siguiendo Provider setup.",
+          "Si tienes abierta la aplicación de escritorio e instalaste su CLI, abre la carpeta ficticia con t3 app. Comprueba que el proyecto aparece en la barra lateral antes de iniciar un agente.",
           "Abre una tarea pequeña y revisa diff y prueba antes de commit o push."
         ],
         "verify": "El agente conectado completa una tarea y puedes ver los archivos afectados.",
@@ -5450,7 +5451,8 @@
         "improve": [
           "Usa un worktree por cambio cuando ese flujo esté configurado.",
           "Configura acceso remoto siguiendo su guía y prueba primero en tu red.",
-          "Identifica qué equipo debe permanecer encendido."
+          "Identifica qué equipo debe permanecer encendido.",
+          "En un entorno enlazado, confirma que el proveedor esté autenticado antes de lanzar un flujo. La versión 0.1.16 corrige la comprobación de proveedores con sesión cerrada."
         ],
         "limits": [
           "Controlar una sesión desde el móvil no equivale a automatizar las aplicaciones del teléfono."
@@ -5460,6 +5462,16 @@
             "title": "Repositorio oficial de T3 Code",
             "url": "https://github.com/pingdotgg/t3code",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "T3 Code, instalación y terminal de escritorio",
+            "url": "https://t3.codes/docs/install",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "title": "T3 Code, notas de la versión 0.1.16",
+            "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16",
+            "checked_at": "2026-12-12"
           }
         ],
         "repo_ids": [
@@ -5475,6 +5487,13 @@
             "where": "PowerShell en Windows con WinGet disponible",
             "effect": "Instala T3 Code; el agente se instala y autentica por separado.",
             "source": "https://github.com/pingdotgg/t3code"
+          },
+          {
+            "title": "Abrir la carpeta en el escritorio",
+            "text": "t3 app",
+            "where": "Terminal en la carpeta del proyecto con el CLI disponible",
+            "effect": "Abre la carpeta actual en la aplicación de escritorio de T3 Code.",
+            "source": "https://t3.codes/docs/install"
           }
         ]
       },
@@ -7045,9 +7064,11 @@
         "steps": [
           "Lee cada servicio y distingue sus datos persistentes de su imagen.",
           "Valida la configuración sin imprimir secretos.",
-          "Arranca un stack de prueba y verifica cada servicio y su persistencia."
+          "Arranca un stack de prueba y verifica cada servicio y su persistencia.",
+          "En el entorno de prueba, comprueba que la aplicación espere a que su base de datos responda. Si dependes de su disponibilidad, agrega una comprobación de salud en la base y usa la condición service_healthy según la guía.",
+          "Revisa qué puertos aparecen en ports. Si la base solo recibe conexiones de la aplicación dentro de Compose, conserva esa conexión en la red interna. Si necesitas probar una interfaz web desde este equipo, limita su puerto publicado a la dirección local."
         ],
-        "verify": "El servicio responde y conserva los datos que deben sobrevivir a recreaciones.",
+        "verify": "La aplicación arranca cuando su dependencia está lista. Solo las interfaces previstas son accesibles desde fuera de la red interna y los datos de ejemplo persisten al recrear su contenedor.",
         "access": "Compose coordina procesos; no incluye las cuentas de sus aplicaciones.",
         "cost": "Software, imágenes, licencias y servidor tienen condiciones separadas.",
         "improve": [
@@ -7063,6 +7084,16 @@
             "title": "Documentación oficial del proyecto o servicio",
             "url": "https://docs.docker.com/compose/",
             "checked_at": "2026-11-15"
+          },
+          {
+            "title": "Docker, orden de arranque y comprobaciones de salud",
+            "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+            "checked_at": "2026-12-12"
+          },
+          {
+            "title": "Docker, publicación de puertos y dirección del host",
+            "url": "https://docs.docker.com/engine/network/port-publishing/",
+            "checked_at": "2026-12-12"
           }
         ],
         "repo_ids": [],
@@ -10664,7 +10695,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "areas": [
       {
         "id": "agentes",
@@ -10865,7 +10896,8 @@
           "Pide al agente que cite cada regla, diga si se cumple, se contradice o no se puede verificar, y aporte evidencia.",
           "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
           "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
-          "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md."
+          "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.",
+          "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada."
         ],
         "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
         "caution": "Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.",
@@ -11178,7 +11210,8 @@
           "Escribe la verificación antes del código y comprueba que falla una vez.",
           "Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.",
           "Pide aprobación humana solo en los pasos que no se pueden deshacer.",
-          "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración."
+          "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.",
+          "En una carpeta de ejemplo, compara una sola sesión con un reparto en varios agentes. Usa el mismo modelo y la misma prueba final. Registra la calidad del resultado y el tiempo empleado en reunir las respuestas antes de añadir una división permanente."
         ],
         "why": "Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.",
         "caution": "El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.",
@@ -11207,6 +11240,10 @@
           {
             "title": "Anthropic: enrutamiento y cuándo conviene usarlo",
             "url": "https://www.anthropic.com/research/building-effective-agents#workflow-routing"
+          },
+          {
+            "title": "Anthropic, elegir patrones simples antes de añadir coordinación",
+            "url": "https://www.anthropic.com/research/building-effective-agents"
           }
         ],
         "commands": [],
@@ -13587,10 +13624,12 @@
           "Reescribe el primer párrafo de tus páginas principales para que responda la pregunta de forma directa.",
           "Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.",
           "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.",
-          "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos."
+          "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.",
+          "Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.",
+          "Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla."
         ],
         "why": "Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.",
-        "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento.",
+        "caution": "Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Un envío a IndexNow comunica un cambio a motores participantes. El acuse no garantiza indexación ni aparición en una respuesta de IA.",
         "tools": [
           "Perplexity",
           "ChatGPT",
@@ -13610,6 +13649,10 @@
           {
             "title": "Perplexity: rastreadores PerplexityBot y Perplexity-User",
             "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+          },
+          {
+            "title": "IndexNow, documentación de envío de una URL propia",
+            "url": "https://www.indexnow.org/documentation"
           }
         ],
         "commands": [],
@@ -15746,6 +15789,7 @@
           16,
           19,
           22,
+          23,
           24,
           26,
           27,
@@ -20582,6 +20626,7 @@
               "claude-code-router",
               "gptcache",
               "gpustack",
+              "harnessminusminus",
               "headroom",
               "litellm",
               "llmlingua",
@@ -20595,7 +20640,7 @@
               "vllm",
               "xinference"
             ],
-            "count": 16
+            "count": 17
           },
           {
             "id": "dev-movil",
@@ -20682,6 +20727,7 @@
           "gpustack",
           "graphify",
           "guardrails",
+          "harnessminusminus",
           "headroom",
           "headscale",
           "helicone",
@@ -20754,7 +20800,7 @@
           "xinference",
           "zed"
         ],
-        "count": 116
+        "count": 117
       },
       {
         "id": "vision",
@@ -29092,7 +29138,7 @@
           "title": "Observabilidad, evaluación y guardrails"
         }
       ],
-      "count": 30,
+      "count": 31,
       "starters": [
         "mlflow",
         "phoenix",
@@ -70053,7 +70099,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.4,
+        "puntuacion": 67.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -70074,44 +70120,44 @@
         "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes.",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -70356,7 +70402,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 46.9,
+        "puntuacion": 47.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -71377,7 +71423,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.4,
+        "puntuacion": 60.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -71392,50 +71438,50 @@
       "similares": {
         "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
         "titulo": "Capas de memoria para apps y agentes de IA",
-        "posicion": 4,
+        "posicion": 5,
         "total": 6,
         "papel": "alternativa",
         "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo.",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -71994,7 +72040,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.5,
+        "puntuacion": 77.1,
         "fecha": "2026-12-11"
       },
       "complejidad": {
@@ -72008,50 +72054,50 @@
       "similares": {
         "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
         "titulo": "Capas de memoria para apps y agentes de IA",
-        "posicion": 2,
+        "posicion": 1,
         "total": 6,
-        "papel": "alternativa",
+        "papel": "recomendado",
         "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama.",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -72803,7 +72849,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.9,
+        "puntuacion": 56.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -72823,44 +72869,44 @@
         "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT).",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -73659,7 +73705,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.6,
+        "puntuacion": 75.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -73674,50 +73720,50 @@
       "similares": {
         "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
         "titulo": "Capas de memoria para apps y agentes de IA",
-        "posicion": 1,
+        "posicion": 2,
         "total": 6,
-        "papel": "recomendado",
+        "papel": "alternativa",
         "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla.",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -73975,7 +74021,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.2,
+        "puntuacion": 67.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -74763,7 +74809,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.2,
+        "puntuacion": 68.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -76212,7 +76258,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.4,
+        "puntuacion": 60.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -76226,50 +76272,50 @@
       "similares": {
         "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
         "titulo": "Capas de memoria para apps y agentes de IA",
-        "posicion": 5,
+        "posicion": 4,
         "total": 6,
         "papel": "alternativa",
         "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos.",
         "ranking": [
           {
-            "id": "mem0",
+            "id": "hindsight",
             "posicion": 1,
-            "puntuacion": 76.6,
+            "puntuacion": 77.1,
             "papel": "recomendado",
-            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
+            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
           },
           {
-            "id": "hindsight",
+            "id": "mem0",
             "posicion": 2,
-            "puntuacion": 75.5,
+            "puntuacion": 75.2,
             "papel": "alternativa",
-            "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama."
+            "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla."
           },
           {
             "id": "cognee",
             "posicion": 3,
-            "puntuacion": 68.4,
+            "puntuacion": 67.8,
             "papel": "alternativa",
             "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes."
           },
           {
-            "id": "graphiti",
-            "posicion": 4,
-            "puntuacion": 61.4,
-            "papel": "alternativa",
-            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
-          },
-          {
             "id": "supermemory",
-            "posicion": 5,
-            "puntuacion": 61.4,
+            "posicion": 4,
+            "puntuacion": 60.5,
             "papel": "alternativa",
             "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos."
           },
           {
+            "id": "graphiti",
+            "posicion": 5,
+            "puntuacion": 60.2,
+            "papel": "alternativa",
+            "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo."
+          },
+          {
             "id": "letta",
             "posicion": 6,
-            "puntuacion": 56.9,
+            "puntuacion": 56.1,
             "papel": "alternativa",
             "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT)."
           }
@@ -194904,6 +194950,7 @@
         "grok-plugin-claude-code",
         "gstack",
         "hallmark",
+        "harnessminusminus",
         "humanizer",
         "i-have-adhd",
         "impeccable",
@@ -194990,7 +195037,8 @@
         "engram",
         "agentmemory",
         "litellm",
-        "ollama"
+        "ollama",
+        "harnessminusminus"
       ],
       "alt": [],
       "stack": "TypeScript, package.json",
@@ -195124,6 +195172,12 @@
           "id": "ollama",
           "motivo": "Un servidor local compatible con OpenAI puede registrarse como proveedor personalizado; la guía cita servidores autoalojados. (combinación por arquitectura)",
           "orden_instalacion": "Arranca Ollama, comprueba su endpoint OpenAI y añádelo en Settings → Models."
+        },
+        {
+          "id": "harnessminusminus",
+          "motivo": "Combinación recíproca: HarnessMinusMinus lo enlaza como «Usa su integración de referencia para entender el registro de acciones y resultados».",
+          "orden_instalacion": "Orden indicado desde HarnessMinusMinus: sin orden específico",
+          "reciproca_de": "harnessminusminus"
         }
       ],
       "calidad": {
@@ -195191,6 +195245,10 @@
         {
           "id": "ollama",
           "label": "ollama"
+        },
+        {
+          "id": "harnessminusminus",
+          "label": "harnessminusminus"
         }
       ],
       "areas": [
@@ -211326,7 +211384,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.9,
+        "puntuacion": 59.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -211760,7 +211818,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.8,
+        "puntuacion": 55.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -211789,14 +211847,14 @@
           {
             "id": "omniroute",
             "posicion": 2,
-            "puntuacion": 74.5,
+            "puntuacion": 74.6,
             "papel": "alternativa",
             "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores."
           },
           {
             "id": "claude-code-router",
             "posicion": 3,
-            "puntuacion": 54.8,
+            "puntuacion": 55.1,
             "papel": "alternativa",
             "cuando": "Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea."
           }
@@ -212033,7 +212091,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.8,
+        "puntuacion": 51.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -212266,7 +212324,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.7,
+        "puntuacion": 64.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -212289,21 +212347,21 @@
           {
             "id": "promptfoo",
             "posicion": 1,
-            "puntuacion": 79.0,
+            "puntuacion": 79.2,
             "papel": "recomendado",
             "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal."
           },
           {
             "id": "deepeval",
             "posicion": 2,
-            "puntuacion": 63.7,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest."
           },
           {
             "id": "ragas",
             "posicion": 3,
-            "puntuacion": 52.1,
+            "puntuacion": 52.3,
             "papel": "alternativa",
             "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos."
           }
@@ -212507,7 +212565,7 @@
       "homepage": "https://gptcache.readthedocs.io",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 57.7,
+        "puntuacion": 58.6,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -212708,7 +212766,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.9,
+        "puntuacion": 64.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -212774,6 +212832,227 @@
         "dev-contexto"
       ],
       "discovery_text": " IA local, modelos y entrenamiento ia local modelos locales offline modelos abiertos Inferencia, servidores y gateways Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Contexto, consumo y enrutamiento"
+    },
+    {
+      "id": "harnessminusminus",
+      "name": "HarnessMinusMinus",
+      "cat": 23,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "uso de herramientas",
+        "tokens",
+        "ejemplo sintético"
+      ],
+      "one": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "desc": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "codex",
+        "deepseek-harness",
+        "rtk"
+      ],
+      "alt": [],
+      "stack": "Python, package.json, pyproject.toml",
+      "repo_url": "https://github.com/microsoft/HarnessMinusMinus",
+      "doc": "human/fichas/harnessminusminus.md",
+      "agent_tools": [],
+      "sub": "tokens",
+      "how": "Guarda acciones con condiciones, revisa los resultados de cada paso y vuelve a ceder el control al modelo al agotar el plan o cuando la condición no se cumple.",
+      "why": "Usos propuestos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar..",
+      "cases": [
+        "Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.",
+        "Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar."
+      ],
+      "gh": "microsoft/HarnessMinusMinus",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El ejercicio usa herramientas y resultados simulados. Las cifras de ahorro publicadas por sus autores dependen de sus pruebas y quedan sin verificación independiente.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre el repositorio oficial y descarga una copia del código correspondiente al commit enlazado en las fuentes. Instala Node.js 22 o posterior.",
+          "Abre una terminal en la raíz de esa copia y ejecuta el ejemplo JavaScript indicado. Usa un entorno de pruebas sin datos de trabajo.",
+          "Lee el JSON que imprime. Cuenta las tres sustituciones certificadas y busca la devolución del control al agotarse el plan.",
+          "Si después quieres evaluar una integración real, sigue sus instrucciones específicas y registra los costes y el porcentaje de tareas correctas de tu propia muestra."
+        ],
+        "command": "node examples/guarded_reuse.mjs",
+        "command_status": "documented",
+        "entry_url": "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+        "source": "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+        "checked_at": "2026-12-12",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior.",
+        "success": "El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-12",
+        "source": "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+        "source_blob_sha": "d449947c1d8cbd1b5f1bfe37d1cc37bf13a430f3",
+        "previous_category": [
+          23,
+          "tokens"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se cotejaron el manifiesto, el ejemplo sintético al commit indicado y la ejecución de pruebas públicas del proyecto. Ejercicio propuesto sin ejecución local.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "unconfirmed",
+        "claude_code": "not_documented",
+        "codex": "project_integration",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Ejemplo local offline. Las integraciones de investigación son una ruta aparte.",
+        "api_note": "El ejemplo local usa datos sintéticos sin una clave. Los experimentos con un proveedor real pueden requerir credenciales.",
+        "subscription_note": "El proyecto documenta un adaptador para el CLI de Codex. Esto acredita una integración de investigación. Verifica la cuenta y sus límites antes de probar con un modelo real. Claude Code y Antigravity quedan por confirmar.",
+        "local_note": "La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.",
+        "cost_note": "Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.",
+        "hardware_note": "Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.",
+        "checked_at": "2026-12-12",
+        "review": "documented",
+        "sources": [
+          "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/examples/guarded_reuse.mjs",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
+          "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
+          "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
+          "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "d449947c1d8cbd1b5f1bfe37d1cc37bf13a430f3"
+      },
+      "routes": [
+        "no_api",
+        "codex",
+        "api"
+      ],
+      "goals": [
+        "aprender",
+        "programar"
+      ],
+      "added_at": "2026-12-12",
+      "status": "",
+      "pick": false,
+      "stars": 115,
+      "license": "Apache-2.0",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "codex",
+          "motivo": "Consulta el adaptador de evaluación para comparar su separación entre la herramienta y el modelo."
+        },
+        {
+          "id": "deepseek-harness",
+          "motivo": "Usa su integración de referencia para entender el registro de acciones y resultados."
+        },
+        {
+          "id": "rtk",
+          "motivo": "Compara con el ahorro que se obtiene al acortar la salida de herramientas dentro de otro flujo."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 42.5,
+        "fecha": "2026-12-12"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Código de investigación para reutilizar decisiones dentro del entorno que coordina un agente de IA.",
+      "que_hace": "Prueba si una acción que ya estaba prevista puede reutilizarse al recibir un resultado compatible de una herramienta.",
+      "como_lo_hace": "Representa decisiones y dependencias en un grafo. Comprueba los resultados observados y registra qué acción reutilizó antes de devolver el control.",
+      "descripcion_fuentes": [
+        "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+        "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+        "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/examples/guarded_reuse.mjs",
+        "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
+        "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
+        "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
+        "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-12",
+        "checked_at": "2026-12-12",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "microsoft/HarnessMinusMinus",
+        "archived": false,
+        "pushed_at": "2026-12-10",
+        "license": "Apache-2.0",
+        "primary_language": "Python",
+        "checked_at": "2026-12-12"
+      },
+      "lead": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "body": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "install": {
+        "command": "node examples/guarded_reuse.mjs",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "codex",
+          "label": "codex"
+        },
+        {
+          "id": "deepseek-harness",
+          "label": "deepseek-harness"
+        },
+        {
+          "id": "rtk",
+          "label": "rtk"
+        }
+      ],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-contexto"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Contexto, consumo y enrutamiento"
     },
     {
       "id": "headroom",
@@ -212950,7 +213229,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.8,
+        "puntuacion": 60.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -212973,14 +213252,14 @@
           {
             "id": "rtk",
             "posicion": 1,
-            "puntuacion": 69.3,
+            "puntuacion": 69.4,
             "papel": "recomendado",
             "cuando": "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto."
           },
           {
             "id": "headroom",
             "posicion": 2,
-            "puntuacion": 60.8,
+            "puntuacion": 60.9,
             "papel": "alternativa",
             "cuando": "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP."
           }
@@ -213219,7 +213498,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.8,
+        "puntuacion": 50.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -213241,35 +213520,35 @@
           {
             "id": "langfuse",
             "posicion": 1,
-            "puntuacion": 79.2,
+            "puntuacion": 79.3,
             "papel": "recomendado",
             "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
           },
           {
             "id": "opik",
             "posicion": 2,
-            "puntuacion": 74.9,
+            "puntuacion": 75.1,
             "papel": "alternativa",
             "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas."
           },
           {
             "id": "mlflow",
             "posicion": 3,
-            "puntuacion": 70.3,
+            "puntuacion": 70.5,
             "papel": "alternativa",
             "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM."
           },
           {
             "id": "phoenix",
             "posicion": 4,
-            "puntuacion": 53.1,
+            "puntuacion": 53.4,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks."
           },
           {
             "id": "helicone",
             "posicion": 5,
-            "puntuacion": 49.8,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base."
           }
@@ -213505,7 +213784,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 79.2,
+        "puntuacion": 79.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -213528,35 +213807,35 @@
           {
             "id": "langfuse",
             "posicion": 1,
-            "puntuacion": 79.2,
+            "puntuacion": 79.3,
             "papel": "recomendado",
             "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
           },
           {
             "id": "opik",
             "posicion": 2,
-            "puntuacion": 74.9,
+            "puntuacion": 75.1,
             "papel": "alternativa",
             "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas."
           },
           {
             "id": "mlflow",
             "posicion": 3,
-            "puntuacion": 70.3,
+            "puntuacion": 70.5,
             "papel": "alternativa",
             "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM."
           },
           {
             "id": "phoenix",
             "posicion": 4,
-            "puntuacion": 53.1,
+            "puntuacion": 53.4,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks."
           },
           {
             "id": "helicone",
             "posicion": 5,
-            "puntuacion": 49.8,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base."
           }
@@ -213883,14 +214162,14 @@
           {
             "id": "omniroute",
             "posicion": 2,
-            "puntuacion": 74.5,
+            "puntuacion": 74.6,
             "papel": "alternativa",
             "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores."
           },
           {
             "id": "claude-code-router",
             "posicion": 3,
-            "puntuacion": 54.8,
+            "puntuacion": 55.1,
             "papel": "alternativa",
             "cuando": "Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea."
           }
@@ -214159,7 +214438,7 @@
       "homepage": "https://llmlingua.com/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 48.2,
+        "puntuacion": 50.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -214368,7 +214647,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.3,
+        "puntuacion": 57.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -214583,7 +214862,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.8,
+        "puntuacion": 62.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -214834,7 +215113,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.3,
+        "puntuacion": 70.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -214856,35 +215135,35 @@
           {
             "id": "langfuse",
             "posicion": 1,
-            "puntuacion": 79.2,
+            "puntuacion": 79.3,
             "papel": "recomendado",
             "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
           },
           {
             "id": "opik",
             "posicion": 2,
-            "puntuacion": 74.9,
+            "puntuacion": 75.1,
             "papel": "alternativa",
             "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas."
           },
           {
             "id": "mlflow",
             "posicion": 3,
-            "puntuacion": 70.3,
+            "puntuacion": 70.5,
             "papel": "alternativa",
             "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM."
           },
           {
             "id": "phoenix",
             "posicion": 4,
-            "puntuacion": 53.1,
+            "puntuacion": 53.4,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks."
           },
           {
             "id": "helicone",
             "posicion": 5,
-            "puntuacion": 49.8,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base."
           }
@@ -215128,7 +215407,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.9,
+        "puntuacion": 52.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -215359,7 +215638,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 74.5,
+        "puntuacion": 74.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -215388,14 +215667,14 @@
           {
             "id": "omniroute",
             "posicion": 2,
-            "puntuacion": 74.5,
+            "puntuacion": 74.6,
             "papel": "alternativa",
             "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores."
           },
           {
             "id": "claude-code-router",
             "posicion": 3,
-            "puntuacion": 54.8,
+            "puntuacion": 55.1,
             "papel": "alternativa",
             "cuando": "Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea."
           }
@@ -215628,7 +215907,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.0,
+        "puntuacion": 62.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -215862,7 +216141,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 74.9,
+        "puntuacion": 75.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -215884,35 +216163,35 @@
           {
             "id": "langfuse",
             "posicion": 1,
-            "puntuacion": 79.2,
+            "puntuacion": 79.3,
             "papel": "recomendado",
             "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
           },
           {
             "id": "opik",
             "posicion": 2,
-            "puntuacion": 74.9,
+            "puntuacion": 75.1,
             "papel": "alternativa",
             "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas."
           },
           {
             "id": "mlflow",
             "posicion": 3,
-            "puntuacion": 70.3,
+            "puntuacion": 70.5,
             "papel": "alternativa",
             "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM."
           },
           {
             "id": "phoenix",
             "posicion": 4,
-            "puntuacion": 53.1,
+            "puntuacion": 53.4,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks."
           },
           {
             "id": "helicone",
             "posicion": 5,
-            "puntuacion": 49.8,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base."
           }
@@ -216161,7 +216440,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.1,
+        "puntuacion": 53.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -216183,35 +216462,35 @@
           {
             "id": "langfuse",
             "posicion": 1,
-            "puntuacion": 79.2,
+            "puntuacion": 79.3,
             "papel": "recomendado",
             "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable."
           },
           {
             "id": "opik",
             "posicion": 2,
-            "puntuacion": 74.9,
+            "puntuacion": 75.1,
             "papel": "alternativa",
             "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas."
           },
           {
             "id": "mlflow",
             "posicion": 3,
-            "puntuacion": 70.3,
+            "puntuacion": 70.5,
             "papel": "alternativa",
             "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM."
           },
           {
             "id": "phoenix",
             "posicion": 4,
-            "puntuacion": 53.1,
+            "puntuacion": 53.4,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks."
           },
           {
             "id": "helicone",
             "posicion": 5,
-            "puntuacion": 49.8,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base."
           }
@@ -216429,7 +216708,7 @@
       "homepage": "https://portkey.ai/features/ai-gateway",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 50.3,
+        "puntuacion": 50.5,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -216644,7 +216923,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 79.0,
+        "puntuacion": 79.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -216666,21 +216945,21 @@
           {
             "id": "promptfoo",
             "posicion": 1,
-            "puntuacion": 79.0,
+            "puntuacion": 79.2,
             "papel": "recomendado",
             "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal."
           },
           {
             "id": "deepeval",
             "posicion": 2,
-            "puntuacion": 63.7,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest."
           },
           {
             "id": "ragas",
             "posicion": 3,
-            "puntuacion": 52.1,
+            "puntuacion": 52.3,
             "papel": "alternativa",
             "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos."
           }
@@ -216935,7 +217214,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 52.1,
+        "puntuacion": 52.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -216958,21 +217237,21 @@
           {
             "id": "promptfoo",
             "posicion": 1,
-            "puntuacion": 79.0,
+            "puntuacion": 79.2,
             "papel": "recomendado",
             "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal."
           },
           {
             "id": "deepeval",
             "posicion": 2,
-            "puntuacion": 63.7,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest."
           },
           {
             "id": "ragas",
             "posicion": 3,
-            "puntuacion": 52.1,
+            "puntuacion": 52.3,
             "papel": "alternativa",
             "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos."
           }
@@ -217212,7 +217491,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.3,
+        "puntuacion": 75.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -217312,7 +217591,8 @@
         "codex",
         "gemini-cli",
         "claude-code-usage-monitor",
-        "mimo-code"
+        "mimo-code",
+        "harnessminusminus"
       ],
       "alt": [
         "headroom"
@@ -217455,10 +217735,16 @@
           "motivo": "Combinación recíproca: MiMo-Code lo enlaza como «Reducir la salida de comandos. (combinación por arquitectura)».",
           "orden_instalacion": "Orden indicado desde MiMo-Code: Configura los hooks de rtk si son compatibles.",
           "reciproca_de": "mimo-code"
+        },
+        {
+          "id": "harnessminusminus",
+          "motivo": "Combinación recíproca: HarnessMinusMinus lo enlaza como «Compara con el ahorro que se obtiene al acortar la salida de herramientas dentro de otro flujo».",
+          "orden_instalacion": "Orden indicado desde HarnessMinusMinus: sin orden específico",
+          "reciproca_de": "harnessminusminus"
         }
       ],
       "calidad": {
-        "puntuacion": 69.3,
+        "puntuacion": 69.4,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -217480,14 +217766,14 @@
           {
             "id": "rtk",
             "posicion": 1,
-            "puntuacion": 69.3,
+            "puntuacion": 69.4,
             "papel": "recomendado",
             "cuando": "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto."
           },
           {
             "id": "headroom",
             "posicion": 2,
-            "puntuacion": 60.8,
+            "puntuacion": 60.9,
             "papel": "alternativa",
             "cuando": "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP."
           }
@@ -217554,6 +217840,10 @@
         {
           "id": "mimo-code",
           "label": "mimo-code"
+        },
+        {
+          "id": "harnessminusminus",
+          "label": "harnessminusminus"
         }
       ],
       "areas": [
@@ -217745,7 +218035,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.6,
+        "puntuacion": 67.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -217767,14 +218057,14 @@
           {
             "id": "vllm",
             "posicion": 1,
-            "puntuacion": 78.6,
+            "puntuacion": 78.7,
             "papel": "recomendado",
             "cuando": "Si necesitas un servidor general de inferencia de LLM en GPU."
           },
           {
             "id": "sglang",
             "posicion": 2,
-            "puntuacion": 67.6,
+            "puntuacion": 67.7,
             "papel": "alternativa",
             "cuando": "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime."
           }
@@ -218031,7 +218321,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.7,
+        "puntuacion": 76.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -218246,7 +218536,7 @@
       "homepage": "https://toonformat.dev",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 72.1,
+        "puntuacion": 73.1,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -218452,7 +218742,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 78.6,
+        "puntuacion": 78.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -218474,14 +218764,14 @@
           {
             "id": "vllm",
             "posicion": 1,
-            "puntuacion": 78.6,
+            "puntuacion": 78.7,
             "papel": "recomendado",
             "cuando": "Si necesitas un servidor general de inferencia de LLM en GPU."
           },
           {
             "id": "sglang",
             "posicion": 2,
-            "puntuacion": 67.6,
+            "puntuacion": 67.7,
             "papel": "alternativa",
             "cuando": "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime."
           }
@@ -218753,7 +219043,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.9,
+        "puntuacion": 67.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -276103,7 +276393,7 @@
     },
     "20/terminal": {
       "file": "llm/categoria-20-terminal.md",
-      "tokens": 6187,
+      "tokens": 6197,
       "parts": []
     },
     "20/editor": {
@@ -276123,7 +276413,7 @@
     },
     "20": {
       "file": "llm/categoria-20.md",
-      "tokens": 10724,
+      "tokens": 10733,
       "parts": []
     },
     "21/asistentes": {
@@ -276173,7 +276463,7 @@
     },
     "23/tokens": {
       "file": "llm/categoria-23-tokens.md",
-      "tokens": 2945,
+      "tokens": 3345,
       "parts": []
     },
     "23/observabilidad": {
@@ -276183,7 +276473,7 @@
     },
     "23": {
       "file": "llm/categoria-23.md",
-      "tokens": 14248,
+      "tokens": 14651,
       "parts": []
     },
     "24/entrenamiento": {

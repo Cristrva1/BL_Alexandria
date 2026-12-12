@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -926,8 +926,8 @@
    "titulo": "Agentes de terminal",
    "repos": 11,
    "archivo": "categoria-20-terminal.md",
-   "caracteres": 21653,
-   "tokens_estimados": 6187
+   "caracteres": 21686,
+   "tokens_estimados": 6197
   },
   {
    "cat": 20,
@@ -962,8 +962,8 @@
    "titulo": "Programar con agentes de código",
    "repos": 21,
    "archivo": "categoria-20.md",
-   "caracteres": 37532,
-   "tokens_estimados": 10724
+   "caracteres": 37565,
+   "tokens_estimados": 10733
   },
   {
    "cat": 21,
@@ -1050,10 +1050,10 @@
    "cat": 23,
    "sub": "tokens",
    "titulo": "Ahorro de contexto y tokens",
-   "repos": 5,
+   "repos": 6,
    "archivo": "categoria-23-tokens.md",
-   "caracteres": 10305,
-   "tokens_estimados": 2945
+   "caracteres": 11705,
+   "tokens_estimados": 3345
   },
   {
    "cat": 23,
@@ -1068,10 +1068,10 @@
    "cat": 23,
    "sub": null,
    "titulo": "Operar, evaluar y medir modelos de IA",
-   "repos": 30,
+   "repos": 31,
    "archivo": "categoria-23.md",
-   "caracteres": 49867,
-   "tokens_estimados": 14248
+   "caracteres": 51276,
+   "tokens_estimados": 14651
   },
   {
    "cat": 24,

@@ -48,7 +48,7 @@ Grupo **Pasarelas y routers de proveedores LLM**: claude-code-router ocupa la po
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [litellm](litellm.md) ⭐ recomendado | 75 | Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves. |
-| 2 | [OmniRoute](omniroute.md) | 74 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
+| 2 | [OmniRoute](omniroute.md) | 75 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
 | 3 | **claude-code-router** (esta ficha) | 55 | Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea. |
 
 ## Acceso, coste y equipo

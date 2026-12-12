@@ -1,0 +1,43 @@
+{
+ "batch": "altas-drive-2026-12-12",
+ "checked_at": "2026-12-12",
+ "method": "Identidad oficial, manifiesto de dependencias, ejemplo sintético y fuentes de integración. Cifras de rendimiento sin verificación independiente.",
+ "repos": {
+  "harnessminusminus": {
+   "que_es": "Código de investigación para reutilizar decisiones dentro del entorno que coordina un agente de IA.",
+   "que_hace": "Prueba si una acción que ya estaba prevista puede reutilizarse al recibir un resultado compatible de una herramienta.",
+   "como_lo_hace": "Representa decisiones y dependencias en un grafo. Comprueba los resultados observados y registra qué acción reutilizó antes de devolver el control.",
+   "combina_con": [
+    {
+     "id": "codex",
+     "motivo": "Consulta el adaptador de evaluación para comparar su separación entre la herramienta y el modelo."
+    },
+    {
+     "id": "deepseek-harness",
+     "motivo": "Usa su integración de referencia para entender el registro de acciones y resultados."
+    },
+    {
+     "id": "rtk",
+     "motivo": "Compara con el ahorro que se obtiene al acortar la salida de herramientas dentro de otro flujo."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+    "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+    "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/examples/guarded_reuse.mjs",
+    "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
+    "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
+    "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
+    "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "microsoft/HarnessMinusMinus",
+    "archived": false,
+    "pushed_at": "2026-12-10",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-12"
+   }
+  }
+ }
+}

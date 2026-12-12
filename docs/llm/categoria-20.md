@@ -1,6 +1,6 @@
 # Alexandría para agentes · Programar con agentes de código
 
-Categoría 20 completa (21 repos, 4 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 20 completa (21 repos, 4 subcategorías). Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=20 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media; TypeScript, package.json; API de IA: depends.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx @deepseek-ai/dsh web` — fuente: https://github.com/deepseek-ai/deepseek-harness/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre la Web UI en una VM o contenedor, configura un proveedor y pide un resumen de un archivo ficticio Éxito: El resumen aparece y el registro de la sesión muestra el proveedor elegido
-- **Combina con:** `dsh-noema` [6/memoria], `engram` [6/memoria], `agentmemory` [6/memoria], `litellm` [23/serving], `ollama` [8/motores]
+- **Combina con:** `dsh-noema` [6/memoria], `engram` [6/memoria], `agentmemory` [6/memoria], `litellm` [23/serving], `ollama` [8/motores], `harnessminusminus` [23/tokens]
 - **Riesgos y avisos:** Es distinto de los modelos DeepSeek: el harness no incluye modelo y puede usar otros proveedores. Vista previa sin auditoría: no lo uses como único control de….
 
 ### Codex CLI (`codex`)

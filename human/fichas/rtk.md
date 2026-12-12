@@ -35,6 +35,7 @@ Se instala con `brew install rtk`, `winget` o un script `curl … | sh`, y se re
 | [Gemini CLI](gemini-cli.md) | Hook nativo con `rtk init -g --gemini`. | Registra el hook para Gemini CLI. |
 | [Claude-Code-Usage-Monitor](claude-code-usage-monitor.md) | Combinación recíproca: Claude-Code-Usage-Monitor lo enlaza como «Medir el efecto de reducir salidas de terminal. (combinación por arquitectura)». | Orden indicado desde Claude-Code-Usage-Monitor: Compara el consumo antes y después de activar rtk. |
 | [MiMo-Code](mimo-code.md) | Combinación recíproca: MiMo-Code lo enlaza como «Reducir la salida de comandos. (combinación por arquitectura)». | Orden indicado desde MiMo-Code: Configura los hooks de rtk si son compatibles. |
+| [HarnessMinusMinus](harnessminusminus.md) | Combinación recíproca: HarnessMinusMinus lo enlaza como «Compara con el ahorro que se obtiene al acortar la salida de herramientas dentro de otro flujo». | Orden indicado desde HarnessMinusMinus: sin orden específico |
 
 **Notas:** Alternativas (elige una): headroom. Si quieres solo código Apache-2.0, instala `rtk-oss`.
 

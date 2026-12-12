@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **986 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **987 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -34,7 +34,7 @@ Las **986 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 20 | [🕸️ Programar con agentes de código](#️-20-programar-con-agentes-de-código) | 21 | Agentes de terminal, extensiones de editor y entornos para programar con IA. Revisa qué cliente utilizas, cómo inicia sesión y si el modelo usa un plan, una API o un servidor local. |
 | 21 | [🕸️ Asistentes e investigación con agentes](#️-21-asistentes-e-investigación-con-agentes) | 17 | Asistentes personales, equipos de agentes e investigación con fuentes. Compara la tarea que completan, las herramientas que pueden usar y la revisión que necesitas hacer del resultado. |
 | 22 | [🕸️ Infraestructura, despliegue y herramientas para agentes](#️-22-infraestructura-despliegue-y-herramientas-para-agentes) | 32 | Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de infraestructura: separa el coste del servidor, los servicios conectados y las llamadas al modelo. |
-| 23 | [🧬 Operar, evaluar y medir modelos de IA](#-23-operar-evaluar-y-medir-modelos-de-ia) | 30 | Servidores de inferencia, gateways, evaluación, trazas y control de contexto. Cada pieza cubre una etapa: ejecutar el modelo, observarlo o comprobar la calidad de sus respuestas. |
+| 23 | [🧬 Operar, evaluar y medir modelos de IA](#-23-operar-evaluar-y-medir-modelos-de-ia) | 31 | Servidores de inferencia, gateways, evaluación, trazas y control de contexto. Cada pieza cubre una etapa: ejecutar el modelo, observarlo o comprobar la calidad de sus respuestas. |
 | 24 | [🧑‍💻 Modelos abiertos y entrenamiento](#-24-modelos-abiertos-y-entrenamiento) | 24 | Modelos, bibliotecas de entrenamiento y ajuste fino. Revisa la licencia de los pesos, la memoria necesaria y la opción de inferencia antes de descargar o entrenar. |
 | 25 | [🧑‍💻 Procesar datos y trabajar con notebooks](#-25-procesar-datos-y-trabajar-con-notebooks) | 21 | Motores de consulta, tablas, notebooks y aplicaciones de datos. Empieza por un archivo pequeño y distingue una herramienta de análisis de un catálogo o conjunto de datos de referencia. |
 | 26 | [🎨 Animación, gráficos y creación 3D](#-26-animación-gráficos-y-creación-3d) | 32 | Animación web, motores gráficos, modelado y renderizado 3D. Una librería se integra en una aplicación; un editor se utiliza directamente. Consulta el formato de entrada y el equipo necesario. |
@@ -7158,7 +7158,7 @@ Agentes de terminal, extensiones de editor y entornos para programar con IA. Rev
 **Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `npx @deepseek-ai/dsh web` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Probar un harness de agentes extensible por plugins; Comparar proveedores de modelos desde una misma Web UI — **Evita si:** necesitas una herramienta estable y auditada para datos sensibles<br>
-**Combina con:** [dsh-noema](human/fichas/dsh-noema.md) · [Engram](human/fichas/engram.md) · [agentmemory](human/fichas/agentmemory.md) · [litellm](human/fichas/litellm.md) · [Ollama](human/fichas/ollama.md)<br>
+**Combina con:** [dsh-noema](human/fichas/dsh-noema.md) · [Engram](human/fichas/engram.md) · [agentmemory](human/fichas/agentmemory.md) · [litellm](human/fichas/litellm.md) · [Ollama](human/fichas/ollama.md) · [HarnessMinusMinus](human/fichas/harnessminusminus.md)<br>
 **Más:** [ficha completa](human/fichas/deepseek-harness.md) · [GitHub](https://github.com/deepseek-ai/deepseek-harness)
 
 #### 👨‍💻 Codex CLI
@@ -8041,7 +8041,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `winget install rtk-ai.rtk` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Reducir salida repetitiva de comandos; Estudiar consumo de contexto por tarea — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [Gemini CLI](human/fichas/gemini-cli.md) · [Claude-Code-Usage-Monitor](human/fichas/claude-code-usage-monitor.md) · [MiMo-Code](human/fichas/mimo-code.md)<br>
+**Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [Gemini CLI](human/fichas/gemini-cli.md) · [Claude-Code-Usage-Monitor](human/fichas/claude-code-usage-monitor.md) · [MiMo-Code](human/fichas/mimo-code.md) · [HarnessMinusMinus](human/fichas/harnessminusminus.md)<br>
 **Más:** [ficha completa](human/fichas/rtk.md) · [GitHub](https://github.com/rtk-ai/rtk)
 
 #### 📚 TOON
@@ -8067,6 +8067,15 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 **Arranque:** [Instrucciones originales](https://llmlingua.com/); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
 **Más:** [ficha completa](human/fichas/llmlingua.md) · [GitHub](https://github.com/microsoft/LLMLingua)
+
+#### 📚 HarnessMinusMinus
+**Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 115<br>
+**Qué es:** Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
+**Comando documentado:** `node examples/guarded_reuse.mjs` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Combina con:** [Codex CLI](human/fichas/codex.md) · [DeepSeek Harness (DSH)](human/fichas/deepseek-harness.md) · [rtk](human/fichas/rtk.md)<br>
+**Más:** [ficha completa](human/fichas/harnessminusminus.md) · [GitHub](https://github.com/microsoft/HarnessMinusMinus)
 
 ### Observabilidad, evaluación y guardrails
 

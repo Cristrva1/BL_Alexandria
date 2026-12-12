@@ -56,7 +56,7 @@ Grupo **Pasarelas y routers de proveedores LLM**: litellm ocupa la posición 1 d
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **litellm** (esta ficha) ⭐ recomendado | 75 | Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves. |
-| 2 | [OmniRoute](omniroute.md) | 74 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
+| 2 | [OmniRoute](omniroute.md) | 75 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
 | 3 | [claude-code-router](claude-code-router.md) | 55 | Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea. |
 
 ## Acceso, coste y equipo

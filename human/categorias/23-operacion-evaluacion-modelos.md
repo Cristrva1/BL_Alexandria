@@ -4,7 +4,7 @@
 
 Servidores de inferencia, gateways, evaluación, trazas y control de contexto. Cada pieza cubre una etapa: ejecutar el modelo, observarlo o comprobar la calidad de sus respuestas.
 
-30 repos · 3 secciones
+31 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Serving y gateways de LLM](#serving-y-gateways-de-llm) — 11 repos
-- [Ahorro de contexto y tokens](#ahorro-de-contexto-y-tokens) — 5 repos
+- [Ahorro de contexto y tokens](#ahorro-de-contexto-y-tokens) — 6 repos
 - [Observabilidad, evaluación y guardrails](#observabilidad-evaluación-y-guardrails) — 14 repos
 
 ## Serving y gateways de LLM
@@ -47,6 +47,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [TOON](../fichas/toon-format.md) | Convierte listas de objetos JSON a un texto con encabezado y filas para experimentar con entradas más compactas para modelos. | Tu objetivo encaja con estos ejemplos: Representar un inventario ficticio de productos con los mismos tres campos en cada fila.; Preparar una tabla de registros con idéntica estructura para comparar el tamaño con JSON compacto. | Sin clave propia de API de IA en la ruta básica |
 | [GPTCache](../fichas/gptcache.md) | Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables. | Tu objetivo encaja con estos ejemplos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales. | API de IA opcional |
 | [LLMLingua](../fichas/llmlingua.md) | Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt. | Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante. | Sin clave propia de API de IA en la ruta básica |
+| [HarnessMinusMinus](../fichas/harnessminusminus.md) | Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible. | Tu objetivo encaja con estos ejemplos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar. | API de IA opcional |
 
 ## Observabilidad, evaluación y guardrails
 

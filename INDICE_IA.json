@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 986 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 987 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -920,7 +920,7 @@
      "title": "Observabilidad, evaluación y guardrails"
     }
    ],
-   "count": 30
+   "count": 31
   },
   {
    "num": 24,
@@ -8977,7 +8977,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 77,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9016,7 +9016,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -9107,7 +9107,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9148,7 +9148,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9236,7 +9236,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -21282,7 +21282,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 3,
    "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
   },
@@ -26066,7 +26066,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 69,
    "complejidad": 3
   },
   {
@@ -26444,7 +26444,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 48,
    "complejidad": 2
   },
   {
@@ -32157,7 +32157,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -32358,7 +32358,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 76,
    "complejidad": 2
   },
   {
@@ -39652,7 +39652,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 48,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -40110,7 +40110,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -40466,7 +40466,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -41602,9 +41602,49 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 76,
+   "puntuacion": 77,
    "complejidad": 3,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+  },
+  {
+   "id": "harnessminusminus",
+   "name": "HarnessMinusMinus",
+   "cat": 23,
+   "sub": "tokens",
+   "role": "library",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "uso de herramientas",
+    "tokens",
+    "ejemplo sintético"
+   ],
+   "stars": 115,
+   "gh": "microsoft/HarnessMinusMinus",
+   "lib": false,
+   "pick": false,
+   "one": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+   "alt": [],
+   "doc": "human/fichas/harnessminusminus.md",
+   "github_id": 1421828796,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-12",
+   "github_checked": "2026-12-12",
+   "goals": [
+    "aprender",
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "codex",
+    "api"
+   ],
+   "puntuacion": 42,
+   "complejidad": 2
   }
  ],
  "discovery": {
@@ -42275,6 +42315,7 @@
      16,
      19,
      22,
+     23,
      24,
      26,
      27,

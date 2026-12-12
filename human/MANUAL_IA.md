@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-11. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-12. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -701,7 +701,8 @@ Una interfaz para manejar agentes y proyectos desde ordenador o teléfono; no su
 
 1. Descarga T3 Code desde su enlace oficial para tu sistema.
 2. Conecta un agente instalado, por ejemplo Codex o Claude Code, siguiendo Provider setup.
-3. Abre una tarea pequeña y revisa diff y prueba antes de commit o push.
+3. Si tienes abierta la aplicación de escritorio e instalaste su CLI, abre la carpeta ficticia con t3 app. Comprueba que el proyecto aparece en la barra lateral antes de iniciar un agente.
+4. Abre una tarea pequeña y revisa diff y prueba antes de commit o push.
 
 **Qué comprobar:** El agente conectado completa una tarea y puedes ver los archivos afectados.
 
@@ -714,6 +715,7 @@ Una interfaz para manejar agentes y proyectos desde ordenador o teléfono; no su
 - Usa un worktree por cambio cuando ese flujo esté configurado.
 - Configura acceso remoto siguiendo su guía y prueba primero en tu red.
 - Identifica qué equipo debe permanecer encendido.
+- En un entorno enlazado, confirma que el proveedor esté autenticado antes de lanzar un flujo. La versión 0.1.16 corrige la comprobación de proveedores con sesión cerrada.
 
 ### Límites
 
@@ -731,11 +733,25 @@ Instala T3 Code; el agente se instala y autentica por separado.
 
 [Fuente del comando](https://github.com/pingdotgg/t3code)
 
+### Comando: Abrir la carpeta en el escritorio
+
+Dónde: Terminal en la carpeta del proyecto con el CLI disponible
+
+```text
+t3 app
+```
+
+Abre la carpeta actual en la aplicación de escritorio de T3 Code.
+
+[Fuente del comando](https://t3.codes/docs/install)
+
 Fichas del catálogo: [t3code](fichas/t3code.md)
 
 ### Fuentes
 
 - [Repositorio oficial de T3 Code](https://github.com/pingdotgg/t3code) · 2026-12-05
+- [T3 Code, instalación y terminal de escritorio](https://t3.codes/docs/install) · 2026-12-12
+- [T3 Code, notas de la versión 0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) · 2026-12-12
 
 <a id="aider"></a>
 
@@ -2288,8 +2304,10 @@ Describe servicios, redes y volúmenes de una aplicación en un archivo de confi
 1. Lee cada servicio y distingue sus datos persistentes de su imagen.
 2. Valida la configuración sin imprimir secretos.
 3. Arranca un stack de prueba y verifica cada servicio y su persistencia.
+4. En el entorno de prueba, comprueba que la aplicación espere a que su base de datos responda. Si dependes de su disponibilidad, agrega una comprobación de salud en la base y usa la condición service_healthy según la guía.
+5. Revisa qué puertos aparecen en ports. Si la base solo recibe conexiones de la aplicación dentro de Compose, conserva esa conexión en la red interna. Si necesitas probar una interfaz web desde este equipo, limita su puerto publicado a la dirección local.
 
-**Qué comprobar:** El servicio responde y conserva los datos que deben sobrevivir a recreaciones.
+**Qué comprobar:** La aplicación arranca cuando su dependencia está lista. Solo las interfaces previstas son accesibles desde fuera de la red interna y los datos de ejemplo persisten al recrear su contenedor.
 
 **Cuenta y compatibilidad:** Compose coordina procesos; no incluye las cuentas de sus aplicaciones.
 
@@ -2320,6 +2338,8 @@ Valida la configuración sin arrancar el stack ni volcar variables.
 ### Fuentes
 
 - [Documentación oficial del proyecto o servicio](https://docs.docker.com/compose/) · 2026-11-15
+- [Docker, orden de arranque y comprobaciones de salud](https://docs.docker.com/compose/how-tos/startup-order/) · 2026-12-12
+- [Docker, publicación de puertos y dirección del host](https://docs.docker.com/engine/network/port-publishing/) · 2026-12-12
 
 <a id="tailscale"></a>
 

@@ -74,6 +74,12 @@
      "id": "ollama",
      "motivo": "Un servidor local compatible con OpenAI puede registrarse como proveedor personalizado; la guía cita servidores autoalojados. (combinación por arquitectura)",
      "orden_instalacion": "Arranca Ollama, comprueba su endpoint OpenAI y añádelo en Settings → Models."
+    },
+    {
+     "id": "harnessminusminus",
+     "motivo": "Combinación recíproca: HarnessMinusMinus lo enlaza como «Usa su integración de referencia para entender el registro de acciones y resultados».",
+     "orden_instalacion": "Orden indicado desde HarnessMinusMinus: sin orden específico",
+     "reciproca_de": "harnessminusminus"
     }
    ],
    "notas": "Es distinto de los modelos DeepSeek: el harness no incluye modelo y puede usar otros proveedores. Vista previa sin auditoría: no lo uses como único control de seguridad ni con credenciales sensibles. Los plugins dsh-android, dsh-ios, dsh-qa y dsh-game-studio se retiraron del catálogo; dsh-noema sigue.",
