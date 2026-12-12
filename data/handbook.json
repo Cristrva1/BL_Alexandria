@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "groups": [
     {
       "id": "agentes",
@@ -563,6 +563,7 @@
       "steps": [
         "Descarga T3 Code desde su enlace oficial para tu sistema.",
         "Conecta un agente instalado, por ejemplo Codex o Claude Code, siguiendo Provider setup.",
+        "Si tienes abierta la aplicación de escritorio e instalaste su CLI, abre la carpeta ficticia con t3 app. Comprueba que el proyecto aparece en la barra lateral antes de iniciar un agente.",
         "Abre una tarea pequeña y revisa diff y prueba antes de commit o push."
       ],
       "verify": "El agente conectado completa una tarea y puedes ver los archivos afectados.",
@@ -571,7 +572,8 @@
       "improve": [
         "Usa un worktree por cambio cuando ese flujo esté configurado.",
         "Configura acceso remoto siguiendo su guía y prueba primero en tu red.",
-        "Identifica qué equipo debe permanecer encendido."
+        "Identifica qué equipo debe permanecer encendido.",
+        "En un entorno enlazado, confirma que el proveedor esté autenticado antes de lanzar un flujo. La versión 0.1.16 corrige la comprobación de proveedores con sesión cerrada."
       ],
       "limits": [
         "Controlar una sesión desde el móvil no equivale a automatizar las aplicaciones del teléfono."
@@ -581,6 +583,16 @@
           "title": "Repositorio oficial de T3 Code",
           "url": "https://github.com/pingdotgg/t3code",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "T3 Code, instalación y terminal de escritorio",
+          "url": "https://t3.codes/docs/install",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "title": "T3 Code, notas de la versión 0.1.16",
+          "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.16",
+          "checked_at": "2026-12-12"
         }
       ],
       "repo_ids": [
@@ -596,6 +608,13 @@
           "where": "PowerShell en Windows con WinGet disponible",
           "effect": "Instala T3 Code; el agente se instala y autentica por separado.",
           "source": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "title": "Abrir la carpeta en el escritorio",
+          "text": "t3 app",
+          "where": "Terminal en la carpeta del proyecto con el CLI disponible",
+          "effect": "Abre la carpeta actual en la aplicación de escritorio de T3 Code.",
+          "source": "https://t3.codes/docs/install"
         }
       ]
     },
@@ -2166,9 +2185,11 @@
       "steps": [
         "Lee cada servicio y distingue sus datos persistentes de su imagen.",
         "Valida la configuración sin imprimir secretos.",
-        "Arranca un stack de prueba y verifica cada servicio y su persistencia."
+        "Arranca un stack de prueba y verifica cada servicio y su persistencia.",
+        "En el entorno de prueba, comprueba que la aplicación espere a que su base de datos responda. Si dependes de su disponibilidad, agrega una comprobación de salud en la base y usa la condición service_healthy según la guía.",
+        "Revisa qué puertos aparecen en ports. Si la base solo recibe conexiones de la aplicación dentro de Compose, conserva esa conexión en la red interna. Si necesitas probar una interfaz web desde este equipo, limita su puerto publicado a la dirección local."
       ],
-      "verify": "El servicio responde y conserva los datos que deben sobrevivir a recreaciones.",
+      "verify": "La aplicación arranca cuando su dependencia está lista. Solo las interfaces previstas son accesibles desde fuera de la red interna y los datos de ejemplo persisten al recrear su contenedor.",
       "access": "Compose coordina procesos; no incluye las cuentas de sus aplicaciones.",
       "cost": "Software, imágenes, licencias y servidor tienen condiciones separadas.",
       "improve": [
@@ -2184,6 +2205,16 @@
           "title": "Documentación oficial del proyecto o servicio",
           "url": "https://docs.docker.com/compose/",
           "checked_at": "2026-11-15"
+        },
+        {
+          "title": "Docker, orden de arranque y comprobaciones de salud",
+          "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "title": "Docker, publicación de puertos y dirección del host",
+          "url": "https://docs.docker.com/engine/network/port-publishing/",
+          "checked_at": "2026-12-12"
         }
       ],
       "repo_ids": [],

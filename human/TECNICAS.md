@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-11.
+Revisión: 2026-12-12.
 
 ## Diez reglas para empezar
 
@@ -59,6 +59,7 @@ Las reglas escritas para corregir modelos anteriores pueden contradecirse o fren
 3. Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.
 4. Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.
 5. Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.
+6. Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada.
 
 **Por qué ayuda:** Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.
 
@@ -206,12 +207,13 @@ Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites,
 3. Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.
 4. Pide aprobación humana solo en los pasos que no se pueden deshacer.
 5. Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.
+6. En una carpeta de ejemplo, compara una sola sesión con un reparto en varios agentes. Usa el mismo modelo y la misma prueba final. Registra la calidad del resultado y el tiempo empleado en reunir las respuestas antes de añadir una división permanente.
 
 **Por qué ayuda:** Evita construir orquestación compleja cuando un bucle con verificación ya resuelve la mayoría de tareas.
 
 **Antes de usarla:** El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.
 
-Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https://arxiv.org/abs/2605.23950) · [Anthropic: escribir herramientas eficaces para agentes](https://www.anthropic.com/research/writing-tools-for-agents) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing)
+Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https://arxiv.org/abs/2605.23950) · [Anthropic: escribir herramientas eficaces para agentes](https://www.anthropic.com/research/writing-tools-for-agents) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing) · [Anthropic, elegir patrones simples antes de añadir coordinación](https://www.anthropic.com/research/building-effective-agents)
 
 ### Contrato de tarea, worktrees y revisor escéptico para agentes
 
@@ -1653,12 +1655,14 @@ Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo 
 3. Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.
 4. Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.
 5. En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.
+6. Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.
+7. Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla.
 
 **Por qué ayuda:** Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.
 
-**Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento.
+**Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Un envío a IndexNow comunica un cambio a motores participantes. El acuse no garantiza indexación ni aparición en una respuesta de IA.
 
-Fuentes: [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI: rastreadores, incluido OAI-SearchBot](https://developers.openai.com/api/docs/bots) · [Perplexity: rastreadores PerplexityBot y Perplexity-User](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)
+Fuentes: [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI: rastreadores, incluido OAI-SearchBot](https://developers.openai.com/api/docs/bots) · [Perplexity: rastreadores PerplexityBot y Perplexity-User](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) · [IndexNow, documentación de envío de una URL propia](https://www.indexnow.org/documentation)
 
 ### Encontrar dónde abandonan los usuarios con exploraciones de GA4
 

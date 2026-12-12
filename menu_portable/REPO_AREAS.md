@@ -682,7 +682,7 @@ Medir resultados y revisar lo que hace una aplicación de IA.
 
 Reducir contexto innecesario y organizar el acceso a modelos.
 
-`bentoml`, `claude-code-router`, `gptcache`, `gpustack`, `headroom`, `litellm`, `llmlingua`, `omniroute`, `portkey-gateway`, `ray`, `rtk`, `sglang`, `tensorrt-llm`, `toon-format`, `vllm`, `xinference`
+`bentoml`, `claude-code-router`, `gptcache`, `gpustack`, `harnessminusminus`, `headroom`, `litellm`, `llmlingua`, `omniroute`, `portkey-gateway`, `ray`, `rtk`, `sglang`, `tensorrt-llm`, `toon-format`, `vllm`, `xinference`
 
 ### Desarrollo móvil
 

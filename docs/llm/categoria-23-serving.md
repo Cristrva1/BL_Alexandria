@@ -1,6 +1,6 @@
 # Alexandría para agentes · Serving y gateways de LLM
 
-Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `serving`. 11 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `serving`. 11 repos. Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23&sub=serving · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,9 +20,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---:|---|---|
 | `vllm` | Motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `tensorrt-llm` | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ray` | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `litellm` | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola… | 2 Intermedio | 75 | MIT + licencia Enterprise (litellm/enterprise/) (open-core) | recomendado |
-| `ray` | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `omniroute` | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 74 | MIT (OSI permisiva) | alternativa |
+| `omniroute` | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 75 | MIT (OSI permisiva) | alternativa |
 | `sglang` | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `xinference` | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gpustack` | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -66,6 +66,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA. Es infraestructura especializada y no una instalación universal para cualquier portátil o GPU.
 
+### Ray (`ray`)
+
+- **Repo:** https://github.com/ray-project/ray · Apache-2.0 · nivel 2 · 76/100
+- **Qué es:** Framework de código abierto (Apache-2.0) creado en UC Berkeley y mantenido por Anyscale, que ofrece una plataforma gestionada. Muy maduro y usado a gran escala.
+- **Cuándo elegirlo:** Casos: paralelizar un procesamiento de datos o entrenamiento en varias máquinas; servir modelos con autoescalado mediante Ray Serve.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install ray` — fuente: https://github.com/ray-project/ray/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install ray` y paraleliza una función con `@ray.remote` en tu equipo. Éxito: Las tareas se ejecutan en paralelo y el panel de Ray muestra su progreso.
+- **Combina con:** `vllm`, `pytorch` [24/entrenamiento], `verl` [24/entrenamiento], `openrlhf` [24/entrenamiento]
+- **Riesgos y avisos:** Para un solo equipo, la complejidad de Ray puede no compensar.
+
 ### litellm (`litellm`)
 
 - **Repo:** https://github.com/BerriAI/litellm · MIT + licencia Enterprise (litellm/enterprise/) · nivel 2 · 75/100 · recomendado en «Pasarelas y routers de proveedores LLM»
@@ -78,20 +89,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `omniroute`, `claude-code-router`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): omniroute, claude-code-router. Incidente de cadena de suministro de marzo de 2026 (PYSEC-2026-2): si instalaste 1.82.7 o 1.82.8, rota…. Documenta harnesses de Claude Code y Codex en el SDK; pasar por el gateway no incorpora suscripciones ni elimina diferencias entre protocolos.
 
-### Ray (`ray`)
-
-- **Repo:** https://github.com/ray-project/ray · Apache-2.0 · nivel 2 · 75/100
-- **Qué es:** Framework de código abierto (Apache-2.0) creado en UC Berkeley y mantenido por Anyscale, que ofrece una plataforma gestionada. Muy maduro y usado a gran escala.
-- **Cuándo elegirlo:** Casos: paralelizar un procesamiento de datos o entrenamiento en varias máquinas; servir modelos con autoescalado mediante Ray Serve.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install ray` — fuente: https://github.com/ray-project/ray/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install ray` y paraleliza una función con `@ray.remote` en tu equipo. Éxito: Las tareas se ejecutan en paralelo y el panel de Ray muestra su progreso.
-- **Combina con:** `vllm`, `pytorch` [24/entrenamiento], `verl` [24/entrenamiento], `openrlhf` [24/entrenamiento]
-- **Riesgos y avisos:** Para un solo equipo, la complejidad de Ray puede no compensar.
-
 ### OmniRoute (`omniroute`)
 
-- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 74/100 · alternativa en «Pasarelas y routers de proveedores LLM»
+- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 75/100 · alternativa en «Pasarelas y routers de proveedores LLM»
 - **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Centralizar proveedores de un agente; Comparar rutas y límites de consumo.
 - **Requisitos:** nivel 3: preparación pesada; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional; hardware prerequisites; API de IA: opcional; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional.

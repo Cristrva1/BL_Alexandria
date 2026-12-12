@@ -249,6 +249,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `langchain`, `promptfoo`, `vllm`
 
+## `harnessminusminus`
+role=library · exec=hybrid · setup=medium · mcp=False · prov=— · tags=uso de herramientas,tokens,ejemplo sintético
+
+**Qué es:** Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.
+**Stack:** Python, package.json, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. El ejemplo local usa datos sintéticos sin una clave. Los experimentos con un proveedor real pueden requerir credenciales.
+- Claude Code: Integración no documentada
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración no documentada
+- Modelos locales: Ejecución con modelos locales por confirmar. La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.
+- Coste: El coste depende del proveedor o la ruta. Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.
+- Equipo: Equipo normal; revisar dependencias. Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.
+**Repo:** https://github.com/microsoft/HarnessMinusMinus
+
+**Instalación** [+]:
+
+```
+node examples/guarded_reuse.mjs
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior.
+**Qué comprobar:** El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `codex`, `deepseek-harness`, `rtk`
+
 ## `headroom`
 role=library · exec=hybrid · setup=easy · mcp=True · prov=— · tags=automation,llmops,python
 
@@ -773,7 +803,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Prueba un comando RTK y compara su salida con la versión sin comprimir antes de activar hooks
 **Qué comprobar:** Puedes comprobar datos omitidos y contadores de ahorro
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `codex`, `gemini-cli`, `claude-code-usage-monitor`, `mimo-code`
+**Combina con:** `claude-code`, `codex`, `gemini-cli`, `claude-code-usage-monitor`, `mimo-code`, `harnessminusminus`
 **Alternativas (elige una):** `headroom`
 
 ## `sglang`

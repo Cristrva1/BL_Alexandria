@@ -188,7 +188,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Abre la Web UI en una VM o contenedor, configura un proveedor y pide un resumen de un archivo ficticio
 **Qué comprobar:** El resumen aparece y el registro de la sesión muestra el proveedor elegido
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `dsh-noema`, `engram`, `agentmemory`, `litellm`, `ollama`
+**Combina con:** `dsh-noema`, `engram`, `agentmemory`, `litellm`, `ollama`, `harnessminusminus`
 
 ## `gemini-cli`
 role=runtime · exec=cloud · setup=easy · mcp=True · prov=google,mcp · tags=coding-agent,agents,typescript

@@ -1,0 +1,36 @@
+{
+  "lote": "drive-2026-12-12",
+  "checked_at": "2026-12-12",
+  "added": [
+    {
+      "id": "harnessminusminus",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "microsoft/HarnessMinusMinus",
+      "github_id": 1421828796,
+      "stars": 115,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10",
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Official implementation of “HarnessMinusMinus: Recursive Self-Improvement for Harness Token Efficiency.” HarnessMinusMinus optimizes agent execution graphs to reduce end-to-end token usage without changing the underlying model."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "deepseek-harness": [
+      "harnessminusminus"
+    ],
+    "rtk": [
+      "harnessminusminus"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

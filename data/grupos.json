@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -62,66 +62,66 @@
    ],
    "ranking": [
     {
-     "id": "mem0",
+     "id": "hindsight",
      "posicion": 1,
-     "puntuacion": 76.6,
+     "puntuacion": 77.1,
      "papel": "recomendado",
-     "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla.",
+     "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "hindsight",
+     "id": "mem0",
      "posicion": 2,
-     "puntuacion": 75.5,
+     "puntuacion": 75.2,
      "papel": "alternativa",
-     "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama.",
+     "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "cognee",
      "posicion": 3,
-     "puntuacion": 68.4,
+     "puntuacion": 67.8,
      "papel": "alternativa",
      "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "graphiti",
-     "posicion": 4,
-     "puntuacion": 61.4,
-     "papel": "alternativa",
-     "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "supermemory",
-     "posicion": 5,
-     "puntuacion": 61.4,
+     "posicion": 4,
+     "puntuacion": 60.5,
      "papel": "alternativa",
      "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "graphiti",
+     "posicion": 5,
+     "puntuacion": 60.2,
+     "papel": "alternativa",
+     "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "letta",
      "posicion": 6,
-     "puntuacion": 56.9,
+     "puntuacion": 56.1,
      "papel": "alternativa",
      "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT).",
      "cuando_origen": "curado",
      "caso_unico": true
     }
    ],
-   "recomendado": "mem0",
+   "recomendado": "hindsight",
    "alternativas": [
-    "hindsight",
+    "mem0",
     "cognee",
-    "graphiti",
     "supermemory",
+    "graphiti",
     "letta"
    ]
   },
@@ -1378,7 +1378,7 @@
     {
      "id": "langfuse",
      "posicion": 1,
-     "puntuacion": 79.2,
+     "puntuacion": 79.3,
      "papel": "recomendado",
      "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable.",
      "cuando_origen": "curado",
@@ -1387,7 +1387,7 @@
     {
      "id": "opik",
      "posicion": 2,
-     "puntuacion": 74.9,
+     "puntuacion": 75.1,
      "papel": "alternativa",
      "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas.",
      "cuando_origen": "curado",
@@ -1396,7 +1396,7 @@
     {
      "id": "mlflow",
      "posicion": 3,
-     "puntuacion": 70.3,
+     "puntuacion": 70.5,
      "papel": "alternativa",
      "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM.",
      "cuando_origen": "curado",
@@ -1405,7 +1405,7 @@
     {
      "id": "phoenix",
      "posicion": 4,
-     "puntuacion": 53.1,
+     "puntuacion": 53.4,
      "papel": "alternativa",
      "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks.",
      "cuando_origen": "curado",
@@ -1414,7 +1414,7 @@
     {
      "id": "helicone",
      "posicion": 5,
-     "puntuacion": 49.8,
+     "puntuacion": 50.1,
      "papel": "alternativa",
      "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base.",
      "cuando_origen": "curado",
@@ -1687,7 +1687,7 @@
     {
      "id": "omniroute",
      "posicion": 2,
-     "puntuacion": 74.5,
+     "puntuacion": 74.6,
      "papel": "alternativa",
      "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores.",
      "cuando_origen": "curado",
@@ -1696,7 +1696,7 @@
     {
      "id": "claude-code-router",
      "posicion": 3,
-     "puntuacion": 54.8,
+     "puntuacion": 55.1,
      "papel": "alternativa",
      "cuando": "Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea.",
      "cuando_origen": "curado",
@@ -2576,7 +2576,7 @@
     {
      "id": "promptfoo",
      "posicion": 1,
-     "puntuacion": 79.0,
+     "puntuacion": 79.2,
      "papel": "recomendado",
      "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal.",
      "cuando_origen": "curado",
@@ -2585,7 +2585,7 @@
     {
      "id": "deepeval",
      "posicion": 2,
-     "puntuacion": 63.7,
+     "puntuacion": 64.0,
      "papel": "alternativa",
      "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest.",
      "cuando_origen": "curado",
@@ -2594,7 +2594,7 @@
     {
      "id": "ragas",
      "posicion": 3,
-     "puntuacion": 52.1,
+     "puntuacion": 52.3,
      "papel": "alternativa",
      "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos.",
      "cuando_origen": "curado",
@@ -4676,7 +4676,7 @@
     {
      "id": "rtk",
      "posicion": 1,
-     "puntuacion": 69.3,
+     "puntuacion": 69.4,
      "papel": "recomendado",
      "cuando": "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto.",
      "cuando_origen": "curado",
@@ -4685,7 +4685,7 @@
     {
      "id": "headroom",
      "posicion": 2,
-     "puntuacion": 60.8,
+     "puntuacion": 60.9,
      "papel": "alternativa",
      "cuando": "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP.",
      "cuando_origen": "curado",
@@ -5662,7 +5662,7 @@
     {
      "id": "vllm",
      "posicion": 1,
-     "puntuacion": 78.6,
+     "puntuacion": 78.7,
      "papel": "recomendado",
      "cuando": "Si necesitas un servidor general de inferencia de LLM en GPU.",
      "cuando_origen": "curado",
@@ -5671,7 +5671,7 @@
     {
      "id": "sglang",
      "posicion": 2,
-     "puntuacion": 67.6,
+     "puntuacion": 67.7,
      "papel": "alternativa",
      "cuando": "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime.",
      "cuando_origen": "curado",

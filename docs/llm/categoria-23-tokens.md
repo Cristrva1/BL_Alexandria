@@ -1,6 +1,6 @@
 # Alexandría para agentes · Ahorro de contexto y tokens
 
-Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `tokens`. 5 repos. Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `tokens`. 6 repos. Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23&sub=tokens · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,11 +18,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `toon-format` | Convierte listas de objetos JSON a un texto con encabezado y filas para… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
+| `toon-format` | Convierte listas de objetos JSON a un texto con encabezado y filas para… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
 | `rtk` | Proxy de terminal que compacta salidas de comandos para reducir el contexto que… | 1 Básico | 69 | Apache-2.0 (OSI permisiva) | recomendado |
 | `headroom` | Utilidad para compactar contexto y aprovechar mejor la ventana del modelo… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | alternativa |
-| `gptcache` | Reutiliza respuestas de consultas parecidas a un modelo mediante una caché… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `llmlingua` | Acorta texto de entrada para modelos de lenguaje y permite medir cuánto… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
+| `gptcache` | Reutiliza respuestas de consultas parecidas a un modelo mediante una caché… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `llmlingua` | Acorta texto de entrada para modelos de lenguaje y permite medir cuánto… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
+| `harnessminusminus` | Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -30,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TOON (`toon-format`)
 
-- **Repo:** https://github.com/toon-format/toon · MIT · nivel 2 · 72/100
+- **Repo:** https://github.com/toon-format/toon · MIT · nivel 2 · 73/100
 - **Qué es:** TOON es un formato de texto y una biblioteca JavaScript de referencia para codificar datos JSON.
 - **Cuándo elegirlo:** Casos: Representar un inventario ficticio de productos con los mismos tres campos en cada fila.; Preparar una tabla de registros con idéntica estructura para comparar el tamaño con JSON compacto.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Node.js con npm y un proyecto con módulos ES.; Dos registros JSON ficticios con los mismos campos..
@@ -45,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; agente y proyecto de prueba; configuración por agente; hardware prerequisites; API de IA: opcional; Binario para tu sistema; agente y proyecto de prueba; configuración por agente.
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install rtk-ai.rtk` — fuente: https://github.com/rtk-ai/rtk/blob/develop/README.md
 - **Primera prueba propuesta (no ejecutada):** Prueba un comando RTK y compara su salida con la versión sin comprimir antes de activar hooks Éxito: Puedes comprobar datos omitidos y contadores de ahorro
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `claude-code-usage-monitor` [23/observabilidad], `mimo-code` [20/terminal]
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `claude-code-usage-monitor` [23/observabilidad], `mimo-code` [20/terminal], `harnessminusminus`
 - **Alternativas:** `headroom`
 - **Riesgos y avisos:** BSL (source-available): no es OSI; revisa usos comerciales y la fecha de cambio de licencia. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): headroom. Si quieres solo código Apache-2.0, instala `rtk-oss`. Claude y Codex tienen hooks documentados; Antigravity usa un archivo de reglas y no la misma automatización; las cifras de ahorro dependen de la tarea.
 
@@ -63,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GPTCache (`gptcache`)
 
-- **Repo:** https://github.com/zilliztech/GPTCache · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/zilliztech/GPTCache · MIT · nivel 2 · 59/100
 - **Qué es:** Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.
 - **Cuándo elegirlo:** Casos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, requirements.txt, setup.py; API de IA: opcional; Python y un componente de embeddings y almacenamiento compatible; entorno de prueba con consultas ficticias..
@@ -73,13 +74,23 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LLMLingua (`llmlingua`)
 
-- **Repo:** https://github.com/microsoft/LLMLingua · MIT · nivel 2 · 48/100
+- **Repo:** https://github.com/microsoft/LLMLingua · MIT · nivel 2 · 50/100
 - **Qué es:** Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.
 - **Cuándo elegirlo:** Casos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; hardware model_dependent; API de IA: no; Python, PyTorch y un modelo de compresión compatible con el hardware..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://llmlingua.com/
 - **Primera prueba propuesta (no ejecutada):** Comprime un texto público breve con un modelo local pequeño del proyecto. Éxito: Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas.
 - **Riesgos y avisos:** Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente.
+
+### HarnessMinusMinus (`harnessminusminus`)
+
+- **Repo:** https://github.com/microsoft/HarnessMinusMinus · Apache-2.0 · nivel 2 · 42/100
+- **Qué es:** Código de investigación para reutilizar decisiones dentro del entorno que coordina un agente de IA.
+- **Cuándo elegirlo:** Casos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante….
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `node examples/guarded_reuse.mjs` — fuente: https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start
+- **Primera prueba propuesta (no ejecutada):** Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior. Éxito: El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción.
+- **Combina con:** `codex` [20/terminal], `deepseek-harness` [20/terminal], `rtk`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

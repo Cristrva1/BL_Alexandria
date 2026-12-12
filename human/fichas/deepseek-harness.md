@@ -35,6 +35,7 @@ Se arranca con `npx @deepseek-ai/dsh web` (Node.js), que sirve la Web UI en `htt
 | [agentmemory](agentmemory.md) | agentmemory declara capturar sesiones de DeepSeek Harness para que otro agente retome historial y lecciones. | Instala agentmemory y conéctalo a DSH según su guía. |
 | [litellm](litellm.md) | DSH admite una «Custom model API» con URL base y protocolo OpenAI; LiteLLM ofrece esa interfaz delante de muchos proveedores. (combinación por arquitectura) | Levanta LiteLLM y regístralo como proveedor personalizado en DSH. |
 | [Ollama](ollama.md) | Un servidor local compatible con OpenAI puede registrarse como proveedor personalizado; la guía cita servidores autoalojados. (combinación por arquitectura) | Arranca Ollama, comprueba su endpoint OpenAI y añádelo en Settings → Models. |
+| [HarnessMinusMinus](harnessminusminus.md) | Combinación recíproca: HarnessMinusMinus lo enlaza como «Usa su integración de referencia para entender el registro de acciones y resultados». | Orden indicado desde HarnessMinusMinus: sin orden específico |
 
 **Notas:** Es distinto de los modelos DeepSeek: el harness no incluye modelo y puede usar otros proveedores. Vista previa sin auditoría: no lo uses como único control de seguridad ni con credenciales sensibles. Los plugins dsh-android, dsh-ios, dsh-qa y dsh-game-studio se retiraron del catálogo; dsh-noema sigue.
 

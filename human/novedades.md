@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-12 | [HarnessMinusMinus](fichas/harnessminusminus.md) | Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible. | API de IA opcional |
 | 2026-12-11 | [TA-Lib para Python](fichas/ta-lib-python.md) | Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-11 | [QuantStats](fichas/quantstats.md) | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación con una referencia. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-11 | [OpenWhispr](fichas/openwhispr.md) | Dicta texto por micrófono y pégalo en el editor que uses. La aplicación de escritorio puede transcribir con un modelo en el equipo. | API de IA opcional |

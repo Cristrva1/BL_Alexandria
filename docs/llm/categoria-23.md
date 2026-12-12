@@ -1,6 +1,6 @@
 # Alexandría para agentes · Operar, evaluar y medir modelos de IA
 
-Categoría 23 completa (30 repos, 3 subcategorías). Generado el 2026-12-11 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 completa (31 repos, 3 subcategorías). Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,20 +20,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---|---:|---|---|
 | `vllm` | serving | Motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `tensorrt-llm` | serving | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ray` | serving | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `litellm` | serving | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola… | 2 Intermedio | 75 | MIT + licencia Enterprise (litellm/enterprise/) (open-core) | recomendado |
-| `ray` | serving | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `omniroute` | serving | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 74 | MIT (OSI permisiva) | alternativa |
+| `omniroute` | serving | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 75 | MIT (OSI permisiva) | alternativa |
 | `sglang` | serving | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `xinference` | serving | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gpustack` | serving | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bentoml` | serving | Framework Python para convertir modelos y pipelines de IA en APIs de… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `claude-code-router` | serving | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes… | 3 Avanzado | 55 | MIT (OSI permisiva) | alternativa |
 | `portkey-gateway` | serving | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela… | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
-| `toon-format` | tokens | Convierte listas de objetos JSON a un texto con encabezado y filas para… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
+| `toon-format` | tokens | Convierte listas de objetos JSON a un texto con encabezado y filas para… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
 | `rtk` | tokens | Proxy de terminal que compacta salidas de comandos para reducir el contexto que… | 1 Básico | 69 | Apache-2.0 (OSI permisiva) | recomendado |
 | `headroom` | tokens | Utilidad para compactar contexto y aprovechar mejor la ventana del modelo… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | alternativa |
-| `gptcache` | tokens | Reutiliza respuestas de consultas parecidas a un modelo mediante una caché… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `llmlingua` | tokens | Acorta texto de entrada para modelos de lenguaje y permite medir cuánto… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
+| `gptcache` | tokens | Reutiliza respuestas de consultas parecidas a un modelo mediante una caché… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `llmlingua` | tokens | Acorta texto de entrada para modelos de lenguaje y permite medir cuánto… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
+| `harnessminusminus` | tokens | Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `langfuse` | observabilidad | Plataforma open-source de observabilidad, trazas y evaluación para apps LLM… | 2 Intermedio | 79 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
 | `promptfoo` | observabilidad | CLI para probar prompts, agentes y RAG, comparar modelos y hacer red teaming de… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
 | `opik` | observabilidad | Plataforma de Comet para depurar, evaluar y monitorear apps de LLM, RAG y… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -42,7 +43,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `deepeval` | observabilidad | Framework de evaluación de LLM al estilo pytest, con decenas de métricas listas. | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `loguru` | observabilidad | Librería de logging para Python centrada en la simplicidad ("logging that… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
 | `openllmetry` | observabilidad | Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `lm-eval-harness` | observabilidad | Arnés estándar de EleutherAI para evaluar modelos de lenguaje en cientos de… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `lm-eval-harness` | observabilidad | Arnés estándar de EleutherAI para evaluar modelos de lenguaje en cientos de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `phoenix` | observabilidad | Plataforma open source de Arize para observar, trazar y evaluar apps de LLM… | 1 Básico | 53 | Elastic-2.0 (source-available) | alternativa |
 | `guardrails` | observabilidad | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ragas` | observabilidad | Librería para evaluar aplicaciones de LLM y RAG con métricas objetivas y datos… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -85,6 +86,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA. Es infraestructura especializada y no una instalación universal para cualquier portátil o GPU.
 
+### Ray (`ray`)
+
+- **Repo:** https://github.com/ray-project/ray · Apache-2.0 · nivel 2 · 76/100
+- **Qué es:** Framework de código abierto (Apache-2.0) creado en UC Berkeley y mantenido por Anyscale, que ofrece una plataforma gestionada. Muy maduro y usado a gran escala.
+- **Cuándo elegirlo:** Casos: paralelizar un procesamiento de datos o entrenamiento en varias máquinas; servir modelos con autoescalado mediante Ray Serve.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install ray` — fuente: https://github.com/ray-project/ray/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install ray` y paraleliza una función con `@ray.remote` en tu equipo. Éxito: Las tareas se ejecutan en paralelo y el panel de Ray muestra su progreso.
+- **Combina con:** `vllm`, `pytorch` [24/entrenamiento], `verl` [24/entrenamiento], `openrlhf` [24/entrenamiento]
+- **Riesgos y avisos:** Para un solo equipo, la complejidad de Ray puede no compensar.
+
 ### litellm (`litellm`)
 
 - **Repo:** https://github.com/BerriAI/litellm · MIT + licencia Enterprise (litellm/enterprise/) · nivel 2 · 75/100 · recomendado en «Pasarelas y routers de proveedores LLM»
@@ -97,20 +109,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `omniroute`, `claude-code-router`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): omniroute, claude-code-router. Incidente de cadena de suministro de marzo de 2026 (PYSEC-2026-2): si instalaste 1.82.7 o 1.82.8, rota…. Documenta harnesses de Claude Code y Codex en el SDK; pasar por el gateway no incorpora suscripciones ni elimina diferencias entre protocolos.
 
-### Ray (`ray`)
-
-- **Repo:** https://github.com/ray-project/ray · Apache-2.0 · nivel 2 · 75/100
-- **Qué es:** Framework de código abierto (Apache-2.0) creado en UC Berkeley y mantenido por Anyscale, que ofrece una plataforma gestionada. Muy maduro y usado a gran escala.
-- **Cuándo elegirlo:** Casos: paralelizar un procesamiento de datos o entrenamiento en varias máquinas; servir modelos con autoescalado mediante Ray Serve.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install ray` — fuente: https://github.com/ray-project/ray/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install ray` y paraleliza una función con `@ray.remote` en tu equipo. Éxito: Las tareas se ejecutan en paralelo y el panel de Ray muestra su progreso.
-- **Combina con:** `vllm`, `pytorch` [24/entrenamiento], `verl` [24/entrenamiento], `openrlhf` [24/entrenamiento]
-- **Riesgos y avisos:** Para un solo equipo, la complejidad de Ray puede no compensar.
-
 ### OmniRoute (`omniroute`)
 
-- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 74/100 · alternativa en «Pasarelas y routers de proveedores LLM»
+- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 75/100 · alternativa en «Pasarelas y routers de proveedores LLM»
 - **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Centralizar proveedores de un agente; Comparar rutas y límites de consumo.
 - **Requisitos:** nivel 3: preparación pesada; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional; hardware prerequisites; API de IA: opcional; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional.
@@ -194,7 +195,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TOON (`toon-format`)
 
-- **Repo:** https://github.com/toon-format/toon · MIT · nivel 2 · 72/100
+- **Repo:** https://github.com/toon-format/toon · MIT · nivel 2 · 73/100
 - **Qué es:** TOON es un formato de texto y una biblioteca JavaScript de referencia para codificar datos JSON.
 - **Cuándo elegirlo:** Casos: Representar un inventario ficticio de productos con los mismos tres campos en cada fila.; Preparar una tabla de registros con idéntica estructura para comparar el tamaño con JSON compacto.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Node.js con npm y un proyecto con módulos ES.; Dos registros JSON ficticios con los mismos campos..
@@ -209,7 +210,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; agente y proyecto de prueba; configuración por agente; hardware prerequisites; API de IA: opcional; Binario para tu sistema; agente y proyecto de prueba; configuración por agente.
 - **Instalación (documentada en la fuente; no ejecutada):** `winget install rtk-ai.rtk` — fuente: https://github.com/rtk-ai/rtk/blob/develop/README.md
 - **Primera prueba propuesta (no ejecutada):** Prueba un comando RTK y compara su salida con la versión sin comprimir antes de activar hooks Éxito: Puedes comprobar datos omitidos y contadores de ahorro
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `claude-code-usage-monitor` [23/observabilidad], `mimo-code` [20/terminal]
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `claude-code-usage-monitor` [23/observabilidad], `mimo-code` [20/terminal], `harnessminusminus`
 - **Alternativas:** `headroom`
 - **Riesgos y avisos:** BSL (source-available): no es OSI; revisa usos comerciales y la fecha de cambio de licencia. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): headroom. Si quieres solo código Apache-2.0, instala `rtk-oss`. Claude y Codex tienen hooks documentados; Antigravity usa un archivo de reglas y no la misma automatización; las cifras de ahorro dependen de la tarea.
 
@@ -227,7 +228,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GPTCache (`gptcache`)
 
-- **Repo:** https://github.com/zilliztech/GPTCache · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/zilliztech/GPTCache · MIT · nivel 2 · 59/100
 - **Qué es:** Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.
 - **Cuándo elegirlo:** Casos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, requirements.txt, setup.py; API de IA: opcional; Python y un componente de embeddings y almacenamiento compatible; entorno de prueba con consultas ficticias..
@@ -237,13 +238,23 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LLMLingua (`llmlingua`)
 
-- **Repo:** https://github.com/microsoft/LLMLingua · MIT · nivel 2 · 48/100
+- **Repo:** https://github.com/microsoft/LLMLingua · MIT · nivel 2 · 50/100
 - **Qué es:** Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.
 - **Cuándo elegirlo:** Casos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; hardware model_dependent; API de IA: no; Python, PyTorch y un modelo de compresión compatible con el hardware..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://llmlingua.com/
 - **Primera prueba propuesta (no ejecutada):** Comprime un texto público breve con un modelo local pequeño del proyecto. Éxito: Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas.
 - **Riesgos y avisos:** Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente.
+
+### HarnessMinusMinus (`harnessminusminus`)
+
+- **Repo:** https://github.com/microsoft/HarnessMinusMinus · Apache-2.0 · nivel 2 · 42/100
+- **Qué es:** Código de investigación para reutilizar decisiones dentro del entorno que coordina un agente de IA.
+- **Cuándo elegirlo:** Casos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante….
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `node examples/guarded_reuse.mjs` — fuente: https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start
+- **Primera prueba propuesta (no ejecutada):** Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior. Éxito: El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción.
+- **Combina con:** `codex` [20/terminal], `deepseek-harness` [20/terminal], `rtk`
 
 ### langfuse (`langfuse`)
 
@@ -359,7 +370,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LM Evaluation Harness (`lm-eval-harness`)
 
-- **Repo:** https://github.com/EleutherAI/lm-evaluation-harness · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/EleutherAI/lm-evaluation-harness · MIT · nivel 2 · 58/100
 - **Qué es:** Framework de evaluación de código abierto (MIT) de EleutherAI. Es el motor del Open LLM Leaderboard de Hugging Face.
 - **Cuándo elegirlo:** Casos: comparar un modelo ajustado con su base en MMLU, HellaSwag o GSM8K; reproducir resultados de tablas de clasificación con la misma configuración.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..

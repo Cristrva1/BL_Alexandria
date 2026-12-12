@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,12 +47,12 @@ Grupo **Capas de memoria para apps y agentes de IA**: Letta ocupa la posición 6
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [mem0](mem0.md) ⭐ recomendado | 77 | Si tu app necesita memoria de usuario a largo plazo con una API sencilla. |
-| 2 | [Hindsight](hindsight.md) | 76 | Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama. |
+| 1 | [Hindsight](hindsight.md) ⭐ recomendado | 77 | Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama. |
+| 2 | [mem0](mem0.md) | 75 | Si tu app necesita memoria de usuario a largo plazo con una API sencilla. |
 | 3 | [cognee](cognee.md) | 68 | Si quieres convertir documentos en un grafo de conocimiento consultable por agentes. |
-| 4 | [Graphiti](graphiti.md) | 61 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
-| 5 | [supermemory](supermemory.md) | 61 | Si buscas una API de memoria y contexto rápida orientada a productos. |
-| 6 | **Letta** (esta ficha) | 57 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
+| 4 | [supermemory](supermemory.md) | 60 | Si buscas una API de memoria y contexto rápida orientada a productos. |
+| 5 | [Graphiti](graphiti.md) | 60 | Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo. |
+| 6 | **Letta** (esta ficha) | 56 | Si quieres agentes con estado gestionados por un servidor (antes MemGPT). |
 
 ## Acceso, coste y equipo
 

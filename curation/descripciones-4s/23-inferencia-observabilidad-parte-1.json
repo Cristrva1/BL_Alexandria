@@ -613,6 +613,12 @@
      "motivo": "Combinación recíproca: MiMo-Code lo enlaza como «Reducir la salida de comandos. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde MiMo-Code: Configura los hooks de rtk si son compatibles.",
      "reciproca_de": "mimo-code"
+    },
+    {
+     "id": "harnessminusminus",
+     "motivo": "Combinación recíproca: HarnessMinusMinus lo enlaza como «Compara con el ahorro que se obtiene al acortar la salida de herramientas dentro de otro flujo».",
+     "orden_instalacion": "Orden indicado desde HarnessMinusMinus: sin orden específico",
+     "reciproca_de": "harnessminusminus"
     }
    ],
    "notas": "Alternativas (elige una): headroom. Si quieres solo código Apache-2.0, instala `rtk-oss`.",

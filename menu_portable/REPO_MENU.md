@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-11 · 986 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-12 · 987 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **986 repos** de IA y
+proyecto concreto. Tienes un menú curado de **987 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -1027,7 +1027,7 @@ Detalle: `REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agent
 - `uptime-kuma` [P|loc|E|+] — Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de n — tags: monitoring,self-hosted,javascript,docker
 - `wg-easy` [P|loc|E|+] — Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA. — tags: network,self-hosted,docker,vpn
 
-### 23. Operar, evaluar y medir modelos de IA (30)
+### 23. Operar, evaluar y medir modelos de IA (31)
 Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
 
 - `bentoml` [L|loc|M|+] — Framework Python para convertir modelos y pipelines de IA en APIs de producción, con empaquetado en imágenes D — tags: serving,python,ml,docker
@@ -1038,6 +1038,7 @@ Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
 - `gptcache` [L|hyb|M|?] — Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación
 - `gpustack` [P|loc|H|+] — Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o TensorRT-LLM, expone APIs compa — tags: serving,python,gpu,self-hosted
 - `guardrails` [L|hyb|M|+] — Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales con LLM. — tags: security,chatbot,python
+- `harnessminusminus` [L|hyb|M|+] — Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterio — tags: uso de herramientas,tokens,ejemplo sintético
 - `headroom` [L|hyb|E|+] — Utilidad para compactar contexto y aprovechar mejor la ventana del modelo, condensando texto largo sin perder — tags: automation,llmops,python — alt: rtk
 - `helicone` [P|loc|M|+] — Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestion — tags: observability,typescript,llm,self-hosted — alt: langfuse
 - `langfuse` [P|hyb|M|+] — Plataforma open-source de observabilidad, trazas y evaluación para apps LLM, con vista detallada de cada llama — tags: automation,observability,typescript,docker — alt: phoenix,opik,mlflow,helicone

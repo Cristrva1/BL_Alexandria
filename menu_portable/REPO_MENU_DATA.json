@@ -127,7 +127,7 @@
     {
       "num": 23,
       "title": "Operar, evaluar y medir modelos de IA",
-      "count": 30
+      "count": 31
     },
     {
       "num": 24,
@@ -6057,6 +6057,7 @@
             "claude-code-router",
             "gptcache",
             "gpustack",
+            "harnessminusminus",
             "headroom",
             "litellm",
             "llmlingua",
@@ -6070,7 +6071,7 @@
             "vllm",
             "xinference"
           ],
-          "count": 16
+          "count": 17
         },
         {
           "id": "dev-movil",
@@ -6157,6 +6158,7 @@
         "gpustack",
         "graphify",
         "guardrails",
+        "harnessminusminus",
         "headroom",
         "headscale",
         "helicone",
@@ -6229,7 +6231,7 @@
         "xinference",
         "zed"
       ],
-      "count": 116
+      "count": 117
     },
     {
       "id": "vision",
@@ -31925,7 +31927,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 47,
+      "puntuacion": 48,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -32403,7 +32405,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 61,
+      "puntuacion": 60,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": true,
       "prov": [
@@ -32665,7 +32667,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 76,
+      "puntuacion": 77,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": true,
       "prov": [],
@@ -33033,7 +33035,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 56,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": false,
       "prov": [
@@ -33412,7 +33414,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 77,
+      "puntuacion": 75,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": false,
       "prov": [],
@@ -33547,7 +33549,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 66,
+      "puntuacion": 67,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -33927,7 +33929,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 66,
+      "puntuacion": 69,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -34559,7 +34561,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 61,
+      "puntuacion": 60,
       "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
       "mcp": true,
       "prov": [],
@@ -93997,7 +93999,8 @@
         "engram",
         "agentmemory",
         "litellm",
-        "ollama"
+        "ollama",
+        "harnessminusminus"
       ],
       "alt": []
     },
@@ -102521,7 +102524,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 58,
+      "puntuacion": 59,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -102860,6 +102863,130 @@
         "langchain",
         "promptfoo",
         "vllm"
+      ],
+      "alt": []
+    },
+    {
+      "id": "harnessminusminus",
+      "name": "HarnessMinusMinus",
+      "cat": 23,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 42,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "uso de herramientas",
+        "tokens",
+        "ejemplo sintético"
+      ],
+      "routes": [
+        "no_api",
+        "codex",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "unconfirmed",
+        "claude_code": "not_documented",
+        "codex": "project_integration",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Ejemplo local offline. Las integraciones de investigación son una ruta aparte.",
+        "api_note": "El ejemplo local usa datos sintéticos sin una clave. Los experimentos con un proveedor real pueden requerir credenciales.",
+        "subscription_note": "El proyecto documenta un adaptador para el CLI de Codex. Esto acredita una integración de investigación. Verifica la cuenta y sus límites antes de probar con un modelo real. Claude Code y Antigravity quedan por confirmar.",
+        "local_note": "La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.",
+        "cost_note": "Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.",
+        "hardware_note": "Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.",
+        "checked_at": "2026-12-12",
+        "review": "documented",
+        "sources": [
+          "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/examples/guarded_reuse.mjs",
+          "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
+          "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
+          "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
+          "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "d449947c1d8cbd1b5f1bfe37d1cc37bf13a430f3"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre el repositorio oficial y descarga una copia del código correspondiente al commit enlazado en las fuentes. Instala Node.js 22 o posterior.",
+          "Abre una terminal en la raíz de esa copia y ejecuta el ejemplo JavaScript indicado. Usa un entorno de pruebas sin datos de trabajo.",
+          "Lee el JSON que imprime. Cuenta las tres sustituciones certificadas y busca la devolución del control al agotarse el plan.",
+          "Si después quieres evaluar una integración real, sigue sus instrucciones específicas y registra los costes y el porcentaje de tareas correctas de tu propia muestra."
+        ],
+        "command": "node examples/guarded_reuse.mjs",
+        "command_status": "documented",
+        "entry_url": "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+        "source": "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/README.md#quick-start",
+        "checked_at": "2026-12-12",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Ejecuta el ejemplo JavaScript local con Node.js 22 o posterior.",
+        "success": "El JSON muestra tres sustituciones certificadas y una devolución de control después de la última acción.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-12",
+        "source": "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
+        "source_blob_sha": "d449947c1d8cbd1b5f1bfe37d1cc37bf13a430f3",
+        "previous_category": [
+          23,
+          "tokens"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se cotejaron el manifiesto, el ejemplo sintético al commit indicado y la ejecución de pruebas públicas del proyecto. Ejercicio propuesto sin ejecución local.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "desc": "Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible.",
+      "stack": "Python, package.json, pyproject.toml",
+      "repo": "https://github.com/microsoft/HarnessMinusMinus",
+      "install": "node examples/guarded_reuse.mjs",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Observar tres acciones que el controlador reutiliza cuando los resultados sintéticos cumplen sus condiciones.; Leer las pruebas de contrato para identificar cómo se devuelve el control ante resultados que no permiten continuar.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "codex",
+        "deepseek-harness",
+        "rtk"
       ],
       "alt": []
     },
@@ -103380,7 +103507,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 48,
+      "puntuacion": 50,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -103490,7 +103617,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -103856,7 +103983,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 74,
+      "puntuacion": 75,
       "grupo": "g-pasarelas-y-routers-de-proveedores-llm",
       "mcp": false,
       "prov": [
@@ -104730,7 +104857,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 75,
+      "puntuacion": 76,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -104966,7 +105093,8 @@
         "codex",
         "gemini-cli",
         "claude-code-usage-monitor",
-        "mimo-code"
+        "mimo-code",
+        "harnessminusminus"
       ],
       "alt": [
         "headroom"
@@ -105234,7 +105362,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 72,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": false,
       "prov": [],
