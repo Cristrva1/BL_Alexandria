@@ -49,20 +49,28 @@ def configurar(repo, comandos, segundos=45):
     )
 
 
-@pytest.fixture
-def proyecto(tmp_path):
-    repo = tmp_path / "origen con espacios"
+@pytest.fixture(scope="module")
+def repositorio_base(tmp_path_factory):
+    """Crea una vez el repositorio de muestra; cada prueba recibe una copia independiente."""
+    repo = tmp_path_factory.mktemp("plantilla") / "origen con espacios"
     (repo / ".claude/hooks").mkdir(parents=True)
     shutil.copy2(ROOT / HOOK, repo / HOOK)
     job = Path(HOOK).with_name("ejecutar_en_job.py")
     shutil.copy2(ROOT / job, repo / job)
-    (tmp_path / "cache").mkdir()
     (repo / "control.cjs").write_text(CONTROL, encoding="utf8")
     (repo / "estado.txt").write_text("ok", encoding="utf8")
     configurar(repo, ["node control.cjs origen"])
     git(repo, "init", "-q")
     git(repo, "add", ".")
     git(repo, "commit", "-qm", "Base de prueba")
+    return repo
+
+
+@pytest.fixture
+def proyecto(tmp_path, repositorio_base):
+    repo = tmp_path / repositorio_base.name
+    shutil.copytree(repositorio_base, repo)
+    (tmp_path / "cache").mkdir()
     return repo
 
 

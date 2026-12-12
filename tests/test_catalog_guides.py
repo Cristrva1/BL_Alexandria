@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 from pathlib import Path
@@ -82,12 +83,16 @@ def test_comparisons_stay_focused(built):
 def test_generated_markdown_has_no_broken_relative_links(built):
     root, _ = built
     broken = []
+    exists: dict[str, bool] = {}  # ~24 000 enlaces apuntan a ~1 100 destinos: se comprueba cada uno una vez
     pages = list((root / "human").rglob("*.md")) + [root / "Catalogo.md", root / "Guia.md"]
     for page in pages:
         for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", page.read_text(encoding="utf-8")):
             if target.startswith(("http://", "https://", "mailto:")):
                 continue
-            if not (page.parent / target).resolve().exists():
+            path = os.path.normpath(page.parent / target)
+            if path not in exists:
+                exists[path] = os.path.exists(path)
+            if not exists[path]:
                 broken.append(f"{page.relative_to(root)} → {target}")
     assert not broken, broken[:10]
 

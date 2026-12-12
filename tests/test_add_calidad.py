@@ -18,13 +18,16 @@ def _metrics(rid, stars):
 
 
 @pytest.fixture()
-def project(tmp_path):
+def project(tmp_path, enlazar_carpeta):
     for name in ("INDICE_IA.json", "INDICE_IA.detalle.json"):
         shutil.copy(ROOT / name, tmp_path / name)
-    for rel in ("data/metricas", "data/grupos.json", "curation/grupos.yaml", "curation/complejidad.yaml", "config/calidad.yaml"):
-        src, dst = ROOT / rel, tmp_path / rel
+    for rel in ("data/grupos.json", "curation/grupos.yaml", "curation/complejidad.yaml", "config/calidad.yaml"):
+        dst = tmp_path / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
-        (shutil.copytree if src.is_dir() else shutil.copy)(src, dst)
+        shutil.copy(ROOT / rel, dst)
+    # Todo data/metricas salvo la caché de capturas, que se enlaza (ver conftest.enlazar_carpeta).
+    shutil.copytree(ROOT / "data/metricas", tmp_path / "data/metricas", ignore=shutil.ignore_patterns("cache"))
+    enlazar_carpeta("data/metricas/cache", tmp_path / "data/metricas/cache")
     return tmp_path
 
 
