@@ -25,5 +25,8 @@ jobs:
         run: |
           git diff --ignore-space-at-eol --exit-code --stat
           test -z "$(git ls-files --others --exclude-standard)"
-      - run: uv run --frozen pytest -q
+      - name: Pruebas en paralelo
+        run: uv run --frozen pytest -q -n auto --maxprocesses=8 --dist loadfile -m "not serie"
+      - name: Pruebas sensibles a la carga, en serie
+        run: uv run --frozen pytest -q -m serie
       - run: uv run --frozen python scripts/verificar_fichas.py

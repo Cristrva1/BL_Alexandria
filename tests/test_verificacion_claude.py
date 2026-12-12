@@ -235,6 +235,7 @@ def test_git_ignora_la_configuracion_local_y_los_worktrees_de_claude(proyecto):
     assert len(ejecuciones(proyecto)) == 1
 
 
+@pytest.mark.serie  # mide un plazo real; la carga en paralelo lo alteraría (ADR-0001)
 def test_plazo_total_interrumpe_el_comando_antes_del_limite_del_host(proyecto):
     limite = int(next(arg.split("=")[1] for arg in REGISTRO["args"] if arg.startswith("--limite-stop=")))
     assert 0 < limite < REGISTRO["timeout"]

@@ -158,6 +158,8 @@ uv run repo-intelligence web build
 uv run pytest
 ```
 
+`uv run pytest` ejecuta la suite en serie. Para tardar menos, la verificación de Stop y el CI la dividen en dos fases ([ADR-0001](docs/adr/0001-pruebas-en-paralelo-con-pytest-xdist.md)): `uv run pytest -q -n auto --maxprocesses=8 --dist loadfile -m "not serie"` y después `uv run pytest -q -m serie`. Marca `@pytest.mark.serie` las pruebas que midan tiempos reales, reserven puertos o arranquen un navegador.
+
 `web build` (y `guide build`, que regenera `docs/`) escribe también `docs/llm/`: un Markdown compacto por categoría y subcategoría para pegar en otro proyecto (`docs/alexandria/…` + referencia desde AGENTS.md o CLAUDE.md). Regenerar solo esa carpeta: `uv run repo-intelligence llm export`.
 
 La web pública es [Alexandría](https://cristrva1.github.io/BL_Alexandria/). GitHub Pages publica el contenido generado de `main/docs`: al actualizar el catálogo, ejecuta `guide build` y sube sus resultados para que se desplieguen. El generador conserva `.nojekyll` para servir los archivos estáticos directamente.
