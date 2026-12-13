@@ -47,7 +47,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v0.9.56 (2026-11-16) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/heygen-com/hyperframes/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/heygen-com/hyperframes/blob/main/README.md) · [2](https://hyperframes.heygen.com/quickstart) · [3](https://hyperframes.heygen.com/tools/ai-motion-graphics) · [4](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)</sub>
 
 ## Ver similares
 
@@ -88,30 +88,32 @@ Requiere preparación técnica. [Entender los términos](../vocabulario.md).
 - composición pequeña
 - agente opcional
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. Abre la guía oficial y prepara una carpeta de prueba con Node.js 22 o posterior y FFmpeg.
+2. Prepara una composición con una tarjeta de título inventada. Puedes usar las instrucciones de tu agente o trabajar directamente sobre la composición.
+3. Abre la vista previa del proyecto. Cambia una sola palabra del título y comprueba que el texto se actualiza en la vista previa.
+4. Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido.
 
 **Entrada documentada (shell):**
 
 ```
-npx hyperframes init my-video
+npx hyperframes preview
 ```
 
-Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
+La revisión cotejó la guía del CLI y su publicación. El ejercicio usa texto ficticio y una exportación local.
 
-[Instrucciones originales de instalación](https://github.com/heygen-com/hyperframes/blob/main/README.md)
+[Instrucciones originales de instalación](https://hyperframes.heygen.com/tools/ai-motion-graphics)
+
+[Abrir la web o descarga indicada por el autor](https://hyperframes.heygen.com/quickstart)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar HyperFrames para mi objetivo y necesito pasos guiados. Lee https://github.com/heygen-com/hyperframes/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar HyperFrames para mi objetivo y necesito pasos guiados. Lee https://hyperframes.heygen.com/tools/ai-motion-graphics. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
-Crea un proyecto con un título de pocos segundos, previsualiza y renderiza un MP4.
+Abre la vista previa de una tarjeta sencilla, cambia su título y exporta al equipo..
 
-**Qué comprobar:** Puedes comprobar duración, primer y último frame y archivo exportado.
+**Qué comprobar:** El MP4 abre y muestra el título corregido..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -148,11 +150,14 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-13. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/heygen-com/hyperframes/blob/main/README.md)
+- [Fuente 2](https://hyperframes.heygen.com/quickstart)
+- [Fuente 3](https://hyperframes.heygen.com/tools/ai-motion-graphics)
+- [Fuente 4](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)
 
 ---
 

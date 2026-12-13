@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-12. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-13. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -118,6 +118,7 @@ Revisión: 2026-12-12. Los precios, planes y versiones pueden cambiar.
 - [Stanford CS336: entender modelos de lenguaje](#stanford-cs336)
 - [Copybook para consultar instrucciones de agentes](#copybook-lectura)
 - [Curso de LLM de Hugging Face](#huggingface-llm-course)
+- [Curso de agentes de IA de Hugging Face](#huggingface-agents-course)
 
 ### Seguridad defensiva y análisis
 
@@ -3968,6 +3969,45 @@ Fichas del catálogo: [transformers](fichas/transformers.md)
 
 - [Hugging Face: acceso y estructura del curso](https://huggingface.co/learn/llm-course/chapter1/1) · 2026-12-10
 - [Hugging Face: las etapas del pipeline](https://huggingface.co/learn/llm-course/chapter2/2) · 2026-12-10
+
+<a id="huggingface-agents-course"></a>
+
+## Curso de agentes de IA de Hugging Face
+
+**Tipo:** Curso con actividades
+
+Curso abierto sobre agentes de IA que explica cómo un modelo elige herramientas, actúa y usa el resultado para decidir qué hacer después.
+
+### Antes de empezar
+
+- Navegador para leer la introducción en español
+- Python básico y una cuenta de Hugging Face para las actividades que lo pidan
+
+### Primera prueba
+
+1. Abre la introducción en español y elige si quieres leer por tu cuenta o seguir la ruta de certificación.
+2. Lee el inicio de la unidad 1. Dibuja qué recibe el agente, qué herramienta puede usar y qué dato devuelve esa herramienta.
+3. Prueba con un ejemplo de papel. Para una consulta sobre horarios, escribe qué buscaría el agente y qué respuesta daría si no encuentra el dato.
+4. Cuando pases a los ejercicios, confirma la cuenta, el modelo y los límites de ejecución que usa cada unidad. Revisa los requisitos del certificado en la página oficial.
+
+**Qué comprobar:** Puedes describir una solicitud, la acción de una herramienta y el resultado que debería comprobarse antes de responder.
+
+**Cuenta y compatibilidad:** La lectura pública requiere navegador. La cuenta se usa cuando las actividades o la certificación la solicitan.
+
+**Costes:** Hugging Face documenta la lectura y la certificación gratuitas. Las cuotas de cómputo y los proveedores elegidos para los ejercicios tienen sus propias condiciones.
+
+### Mejoras después de la primera prueba
+
+- Empieza por una herramienta y una tarea breve. Añade varias herramientas después de poder explicar qué decide cada una.
+
+### Límites
+
+- Comprueba los requisitos de cada certificado. La primera lectura en español se puede completar antes de configurar un modelo.
+
+### Fuentes
+
+- [Hugging Face, introducción y certificación del curso](https://huggingface.co/learn/agents-course/es/unit0/introduction) · 2026-12-13
+- [Hugging Face, primera unidad sobre agentes](https://huggingface.co/learn/agents-course/es/unit1/introduction) · 2026-12-13
 
 ## Prompts
 

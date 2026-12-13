@@ -791,8 +791,8 @@ _Una referencia no se instala como un servicio único._
 
 **Elige si:** Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión.
 **Evita si:** Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.
-**Primera prueba propuesta:** Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean
-**Qué comprobar:** Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada
+**Primera prueba propuesta:** Compara el índice de manuscritos con el catálogo de Lean fijado en la misma revisión.
+**Qué comprobar:** Puedes anotar la revisión del manuscrito y el alcance declarado del material que lo acompaña.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `docling`, `jupyterlab`, `scientific-agent-skills`
 

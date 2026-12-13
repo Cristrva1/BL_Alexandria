@@ -1,6 +1,6 @@
 # Alexandría para agentes · Aprendizaje asistido
 
-Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `aprendizaje`. 1 repos. Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 15 «Organizar notas, archivos y servicios personales» › subcategoría `aprendizaje`. 1 repos. Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=15&sub=aprendizaje · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   cd OpenMAIC
   pnpm install
   ```
-- **Primera prueba propuesta (no ejecutada):** Genera una lección pequeña a partir de un texto ficticio y revisa objetivos, preguntas y fuentes Éxito: Puedes corregir la clase antes de usarla y distinguir contenido generado de fuente
+- **Primera prueba propuesta (no ejecutada):** Abre la página oficial de la temporada y entra a una lección pública de muestra. Éxito: Puedes señalar una explicación y la manera de avanzar por la clase.
 - **Combina con:** `openclaw` [21/asistentes], `ollama` [8/motores], `codex` [20/terminal]
 - **Riesgos y avisos:** Sin alternativas declaradas en el catálogo. Revisa costes: una clase completa hace muchas llamadas a modelos, TTS e imágenes. La skill conecta workbenches y no incluye el coste de la clase generada; la exportación offline no demuestra generación totalmente local.
 

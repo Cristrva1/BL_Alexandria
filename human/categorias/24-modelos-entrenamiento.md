@@ -4,7 +4,7 @@
 
 Modelos, bibliotecas de entrenamiento y ajuste fino. Revisa la licencia de los pesos, la memoria necesaria y la opción de inferencia antes de descargar o entrenar.
 
-24 repos · 2 secciones
+25 repos · 2 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Entrenar y afinar modelos](#entrenar-y-afinar-modelos) — 17 repos
-- [Modelos abiertos y fundacionales](#modelos-abiertos-y-fundacionales) — 7 repos
+- [Modelos abiertos y fundacionales](#modelos-abiertos-y-fundacionales) — 8 repos
 
 ## Entrenar y afinar modelos
 
@@ -50,6 +50,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [DeepSeek-V3](../fichas/deepseek-v3.md) | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código y razonamiento; se usa por su API compatible con OpenAI o en servidores con varias GPU. | Tu objetivo encaja con estos ejemplos: Conectar un modelo abierto potente a un agente mediante la API de DeepSeek; Estudiar cómo se sirve un modelo MoE grande con vLLM o SGLang | API de IA opcional |
 | [laya](../fichas/laya.md) | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos y resultados estructurados. | Tu objetivo encaja con estos ejemplos: Clasificar consultas por intención; Elegir una opción estructurada | Sin clave propia de API de IA en la ruta básica |
 | [cosmos](../fichas/cosmos.md) | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment, capaz de generar mundos y datos sintéticos para entrenar agentes y robots. | Tu objetivo encaja con estos ejemplos: Explorar datos sintéticos para robótica; Estudiar generación de escenas físicas | API de IA opcional |
+| [Kev](../fichas/kev.md) | Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo. | Tu objetivo encaja con estos ejemplos: Clasificar una consulta ficticia de soporte entre acceso y facturación.; Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción. | Sin clave propia de API de IA en la ruta básica |
 | [Gemma (biblioteca JAX)](../fichas/gemma.md) | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos abiertos Gemma en JAX: muestreo, multimodal, LoRA y ajuste fino. | Tu objetivo encaja con estos ejemplos: chatear con un modelo Gemma en Python con JAX; ajustar Gemma con LoRA en GPU o TPU | Sin clave propia de API de IA en la ruta básica |
 | [Nemotron (NVIDIA)](../fichas/nemotron.md) | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron: recetas, datasets y ejemplos. | Tu objetivo encaja con estos ejemplos: Explorar modelos abiertos de NVIDIA; Preparar un pipeline guiado de adaptación | API de IA opcional |
 | [Kimi K2.7 Code](../fichas/kimi-k2-7-code.md) | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos oficiales se publican en Hugging Face. | Tu objetivo encaja con estos ejemplos: Comparar generación de código; Estudiar uso de herramientas con un modelo abierto | API de IA opcional |

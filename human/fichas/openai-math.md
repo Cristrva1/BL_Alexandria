@@ -36,7 +36,7 @@ Agrupa documentos relacionados en un índice y mantiene un catálogo que relacio
 
 Estado en GitHub: activo · último push 2026-11-25 · licencia declarada Apache-2.0 (consultado el 2026-12-01).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-01); no se instaló ni ejecutó. Fuentes: [1](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md) · [2](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md) · [3](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml) · [4](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf) · [5](https://openai.com/index/sharing-ai-progress-in-mathematics/) · [6](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-01); no se instaló ni ejecutó. Fuentes: [1](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md) · [2](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md) · [3](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml) · [4](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf) · [5](https://openai.com/index/sharing-ai-progress-in-mathematics/) · [6](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE) · [7](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md) · [8](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml) · [9](https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c)</sub>
 
 ## Acceso, coste y equipo
 
@@ -62,25 +62,25 @@ Material para leer. [Entender los términos](../vocabulario.md).
 
 - Navegador y visor de PDF.
 
-1. Abre el índice de manuscritos en GitHub desde un navegador.
-2. Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.
-3. Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores.
+1. Abre el índice de manuscritos fijado en la revisión del 12 de diciembre desde el navegador.
+2. Elige un título del índice y localízalo por su ruta en el catálogo de formalizaciones Lean de esa misma revisión.
+3. Anota el enlace, la revisión y si la formalización cubre el resultado o una parte. Usa el historial del commit para distinguir una incorporación de una corrección.
 
-La ruta de consulta se hace desde el navegador. La compilación de Lean requiere una preparación aparte.
+Se verificaron los enlaces en la revisión del 12 de diciembre. Consultar un enlace de Lean identifica material para revisar. La validación de la prueba requiere recorrer y ejecutar su preparación aparte.
 
-[Instrucciones originales de instalación](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md)
+[Instrucciones originales de instalación](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md)
 
-[Abrir la web o descarga indicada por el autor](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md)
+[Abrir la web o descarga indicada por el autor](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar OpenAI Math para mi objetivo y necesito pasos guiados. Lee https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar OpenAI Math para mi objetivo y necesito pasos guiados. Lee https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
-Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean.
+Compara el índice de manuscritos con el catálogo de Lean fijado en la misma revisión..
 
-**Qué comprobar:** Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada.
+**Qué comprobar:** Puedes anotar la revisión del manuscrito y el alcance declarado del material que lo acompaña..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -109,16 +109,20 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-12-01. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-13. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md)
-- [Fuente 2](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md)
-- [Fuente 3](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml)
-- [Fuente 4](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf)
-- [Fuente 5](https://openai.com/index/sharing-ai-progress-in-mathematics/)
-- [Fuente 6](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE)
+- [Fuente 1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/README.md)
+- [Fuente 2](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md)
+- [Fuente 3](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml)
+- [Fuente 4](https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c)
+- [Fuente 5](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md)
+- [Fuente 6](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md)
+- [Fuente 7](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml)
+- [Fuente 8](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf)
+- [Fuente 9](https://openai.com/index/sharing-ai-progress-in-mathematics/)
+- [Fuente 10](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE)
 
 ---
 

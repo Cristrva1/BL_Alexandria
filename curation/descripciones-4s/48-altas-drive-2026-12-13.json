@@ -1,0 +1,44 @@
+{
+ "batch": "altas-drive-2026-12-13",
+ "checked_at": "2026-12-13",
+ "method": "Distribución oficial con versión, manifiesto, CI, tarjeta de modelo y demostración pública. Ejercicio con mensajes ficticios.",
+ "repos": {
+  "kev": {
+   "que_es": "Una familia de modelos de decisión con pesos publicados y un servidor para integrarlos en aplicaciones.",
+   "que_hace": "Recibe texto y preguntas con respuestas posibles, y devuelve probabilidades para esas opciones.",
+   "como_lo_hace": "Lee el texto de entrada y las opciones y aplica una capa de decisión al modelo base. La aplicación conserva el control sobre cómo usa los resultados.",
+   "combina_con": [
+    {
+     "id": "scikit-learn",
+     "motivo": "Compara la clasificación con un modelo de referencia sencillo y la misma muestra de textos."
+    },
+    {
+     "id": "pandas",
+     "motivo": "Prepara textos ficticios y registra la opción esperada junto a la probabilidad de cada opción."
+    },
+    {
+     "id": "promptfoo",
+     "motivo": "Diseña pruebas repetibles para comparar la decisión esperada con el resultado que devuelve tu integración."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/jaredpalmer/kev/blob/main/README.md",
+    "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+    "https://github.com/jaredpalmer/kev/blob/kev-1.0/pyproject.toml",
+    "https://github.com/jaredpalmer/kev/releases/tag/kev-1.0",
+    "https://huggingface.co/spaces/jaredpalmer/kev",
+    "https://github.com/jaredpalmer/kev/actions/runs/49109756615",
+    "https://github.com/jaredpalmer/kev/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "jaredpalmer/kev",
+    "archived": false,
+    "pushed_at": "2026-12-13",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-13",
+    "latest_release": "kev-1.0 (2026-10-01)"
+   }
+  }
+ }
+}

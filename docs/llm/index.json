@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -621,8 +621,8 @@
    "titulo": "Aprendizaje asistido",
    "repos": 1,
    "archivo": "categoria-15-aprendizaje.md",
-   "caracteres": 4542,
-   "tokens_estimados": 1298
+   "caracteres": 4511,
+   "tokens_estimados": 1289
   },
   {
    "cat": 15,
@@ -630,8 +630,8 @@
    "titulo": "Organizar notas, archivos y servicios personales",
    "repos": 52,
    "archivo": "categoria-15.md",
-   "caracteres": 79738,
-   "tokens_estimados": 22783
+   "caracteres": 79707,
+   "tokens_estimados": 22774
   },
   {
    "cat": 16,
@@ -899,8 +899,8 @@
    "titulo": "Guías, cursos y cookbooks",
    "repos": 15,
    "archivo": "categoria-19-guias.md",
-   "caracteres": 27178,
-   "tokens_estimados": 7766
+   "caracteres": 27098,
+   "tokens_estimados": 7743
   },
   {
    "cat": 19,
@@ -917,8 +917,8 @@
    "titulo": "Aprender IA y escribir mejores prompts",
    "repos": 31,
    "archivo": "categoria-19.md",
-   "caracteres": 53248,
-   "tokens_estimados": 15214
+   "caracteres": 53168,
+   "tokens_estimados": 15191
   },
   {
    "cat": 20,
@@ -1079,26 +1079,26 @@
    "titulo": "Entrenar y afinar modelos",
    "repos": 17,
    "archivo": "categoria-24-entrenamiento.md",
-   "caracteres": 27757,
-   "tokens_estimados": 7931
+   "caracteres": 27777,
+   "tokens_estimados": 7937
   },
   {
    "cat": 24,
    "sub": "modelos",
    "titulo": "Modelos abiertos y fundacionales",
-   "repos": 7,
+   "repos": 8,
    "archivo": "categoria-24-modelos.md",
-   "caracteres": 14264,
-   "tokens_estimados": 4076
+   "caracteres": 15668,
+   "tokens_estimados": 4477
   },
   {
    "cat": 24,
    "sub": null,
    "titulo": "Modelos abiertos y entrenamiento",
-   "repos": 24,
+   "repos": 25,
    "archivo": "categoria-24.md",
-   "caracteres": 39429,
-   "tokens_estimados": 11266
+   "caracteres": 40863,
+   "tokens_estimados": 11676
   },
   {
    "cat": 25,
@@ -1286,8 +1286,8 @@
    "titulo": "Motores de video y escenas por código",
    "repos": 8,
    "archivo": "categoria-30-motores.md",
-   "caracteres": 16000,
-   "tokens_estimados": 4572
+   "caracteres": 15964,
+   "tokens_estimados": 4562
   },
   {
    "cat": 30,
@@ -1313,8 +1313,8 @@
    "titulo": "Video con código y agentes creativos",
    "repos": 25,
    "archivo": "categoria-30.md",
-   "caracteres": 44080,
-   "tokens_estimados": 12595
+   "caracteres": 44044,
+   "tokens_estimados": 12585
   },
   {
    "cat": 31,

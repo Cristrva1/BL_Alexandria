@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "groups": [
     {
       "id": "agentes",
@@ -4117,6 +4117,49 @@
         "llm course",
         "tokenizador",
         "transformers"
+      ],
+      "commands": []
+    },
+    {
+      "id": "huggingface-agents-course",
+      "name": "Curso de agentes de IA de Hugging Face",
+      "group": "aprendizaje",
+      "kind": "Curso con actividades",
+      "summary": "Curso abierto sobre agentes de IA que explica cómo un modelo elige herramientas, actúa y usa el resultado para decidir qué hacer después.",
+      "prepare": [
+        "Navegador para leer la introducción en español",
+        "Python básico y una cuenta de Hugging Face para las actividades que lo pidan"
+      ],
+      "steps": [
+        "Abre la introducción en español y elige si quieres leer por tu cuenta o seguir la ruta de certificación.",
+        "Lee el inicio de la unidad 1. Dibuja qué recibe el agente, qué herramienta puede usar y qué dato devuelve esa herramienta.",
+        "Prueba con un ejemplo de papel. Para una consulta sobre horarios, escribe qué buscaría el agente y qué respuesta daría si no encuentra el dato.",
+        "Cuando pases a los ejercicios, confirma la cuenta, el modelo y los límites de ejecución que usa cada unidad. Revisa los requisitos del certificado en la página oficial."
+      ],
+      "verify": "Puedes describir una solicitud, la acción de una herramienta y el resultado que debería comprobarse antes de responder.",
+      "access": "La lectura pública requiere navegador. La cuenta se usa cuando las actividades o la certificación la solicitan.",
+      "cost": "Hugging Face documenta la lectura y la certificación gratuitas. Las cuotas de cómputo y los proveedores elegidos para los ejercicios tienen sus propias condiciones.",
+      "improve": [
+        "Empieza por una herramienta y una tarea breve. Añade varias herramientas después de poder explicar qué decide cada una."
+      ],
+      "limits": [
+        "Comprueba los requisitos de cada certificado. La primera lectura en español se puede completar antes de configurar un modelo."
+      ],
+      "sources": [
+        {
+          "title": "Hugging Face, introducción y certificación del curso",
+          "url": "https://huggingface.co/learn/agents-course/es/unit0/introduction",
+          "checked_at": "2026-12-13"
+        },
+        {
+          "title": "Hugging Face, primera unidad sobre agentes",
+          "url": "https://huggingface.co/learn/agents-course/es/unit1/introduction",
+          "checked_at": "2026-12-13"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "Agents Course"
       ],
       "commands": []
     }

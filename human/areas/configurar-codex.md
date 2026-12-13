@@ -402,7 +402,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [heroui](https://github.com/heroui-inc/heroui/blob/v3/README.md), revisado el 2026-11-15.
 - [huashu-motion](https://github.com/alchaincyf/huashu-motion/blob/main/README.md), revisado el 2026-11-15.
 - [Humanizer](https://github.com/blader/humanizer/blob/main/README.md), revisado el 2026-11-15.
-- [HyperFrames](https://github.com/heygen-com/hyperframes/blob/main/README.md), revisado el 2026-11-15.
+- [HyperFrames](https://github.com/heygen-com/hyperframes/blob/main/README.md), revisado el 2026-12-13.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd/blob/main/README.md), revisado el 2026-11-15.
 - [impeccable](https://github.com/pbakaus/impeccable/blob/main/README.md), revisado el 2026-11-15.
 - [Kestra](https://github.com/kestra-io/kestra/blob/develop/README.md), revisado el 2026-11-15.
@@ -452,7 +452,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [openevolve](https://github.com/algorithmicsuperintelligence/openevolve/blob/main/README.md), revisado el 2026-11-15.
 - [openfilm](https://github.com/openfilm/openfilm/blob/main/README.md), revisado el 2026-11-15.
 - [OpenHands](https://github.com/OpenHands/OpenHands/blob/main/README.md), revisado el 2026-11-15.
-- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md), revisado el 2026-11-15.
+- [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md), revisado el 2026-12-13.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md), revisado el 2026-11-15.
 - [OpenUI](https://github.com/thesysdev/openui/blob/main/README.md), revisado el 2026-11-15.
 - [OpenViking](https://github.com/volcengine/OpenViking/blob/main/README.md), revisado el 2026-11-15.

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Aprender IA y escribir mejores prompts
 
-Categoría 19 completa (31 repos, 3 subcategorías). Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 19 completa (31 repos, 3 subcategorías). Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=19 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -207,8 +207,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Qué es:** Archivo de materiales de investigación matemática publicados por OpenAI.
 - **Cuándo elegirlo:** Quieres localizar un resultado matemático de la colección y acceder a los materiales publicados para su revisión. Evítalo si Necesitas un modelo público para generar demostraciones o un curso de matemáticas elementales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Lean; API de IA: no; Navegador y visor de PDF..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md
-- **Primera prueba propuesta (no ejecutada):** Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean Éxito: Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la…
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md
+- **Primera prueba propuesta (no ejecutada):** Compara el índice de manuscritos con el catálogo de Lean fijado en la misma revisión. Éxito: Puedes anotar la revisión del manuscrito y el alcance declarado del material que lo acompaña.
 - **Combina con:** `docling` [13/conversion], `jupyterlab` [25/datos], `scientific-agent-skills` [27/dominio]
 
 ### OpenAI Cookbook (`openai-cookbook`)

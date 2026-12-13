@@ -44844,10 +44844,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 80.8,
+    "puntuacion": 80.7,
     "ejes": {
-     "adopcion": 19.6,
-     "mantenimiento": 20.3,
+     "adopcion": 19.4,
+     "mantenimiento": 20.4,
      "madurez": 8.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -44879,21 +44879,21 @@
      {
       "id": "unsloth",
       "posicion": 1,
-      "puntuacion": 80.8,
+      "puntuacion": 80.7,
       "papel": "recomendado",
       "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU."
      },
      {
       "id": "axolotl",
       "posicion": 2,
-      "puntuacion": 62.2,
+      "puntuacion": 62.3,
       "papel": "alternativa",
       "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU."
      },
      {
       "id": "llama-factory",
       "posicion": 3,
-      "puntuacion": 57.8,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar modelos sin programar."
      }
@@ -45062,10 +45062,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 85.6,
+    "puntuacion": 85.5,
     "ejes": {
-     "adopcion": 22.2,
-     "mantenimiento": 20.2,
+     "adopcion": 22.0,
+     "mantenimiento": 20.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -45249,8 +45249,8 @@
    "calidad": {
     "puntuacion": 77.4,
     "ejes": {
-     "adopcion": 12.0,
-     "mantenimiento": 17.2,
+     "adopcion": 11.8,
+     "mantenimiento": 17.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -45313,7 +45313,7 @@
      {
       "id": "jax",
       "posicion": 3,
-      "puntuacion": 64.4,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU."
      }
@@ -45491,9 +45491,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.8,
+    "puntuacion": 57.6,
     "ejes": {
-     "adopcion": 12.1,
+     "adopcion": 11.9,
      "mantenimiento": 5.2,
      "madurez": 8.0,
      "licencia": 15.0,
@@ -45528,21 +45528,21 @@
      {
       "id": "unsloth",
       "posicion": 1,
-      "puntuacion": 80.8,
+      "puntuacion": 80.7,
       "papel": "recomendado",
       "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU."
      },
      {
       "id": "axolotl",
       "posicion": 2,
-      "puntuacion": 62.2,
+      "puntuacion": 62.3,
       "papel": "alternativa",
       "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU."
      },
      {
       "id": "llama-factory",
       "posicion": 3,
-      "puntuacion": 57.8,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar modelos sin programar."
      }
@@ -45728,8 +45728,8 @@
    "calidad": {
     "puntuacion": 68.1,
     "ejes": {
-     "adopcion": 12.9,
-     "mantenimiento": 14.7,
+     "adopcion": 12.8,
+     "mantenimiento": 14.8,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -45931,10 +45931,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 71.9,
+    "puntuacion": 72.0,
     "ejes": {
-     "adopcion": 7.3,
-     "mantenimiento": 19.1,
+     "adopcion": 7.4,
+     "mantenimiento": 19.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47146,10 +47146,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.8,
+    "puntuacion": 69.0,
     "ejes": {
-     "adopcion": 16.7,
-     "mantenimiento": 11.2,
+     "adopcion": 16.1,
+     "mantenimiento": 11.0,
      "madurez": 9.4,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47336,10 +47336,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 60.5,
+    "puntuacion": 59.8,
     "ejes": {
-     "adopcion": 12.6,
-     "mantenimiento": 13.4,
+     "adopcion": 12.1,
+     "mantenimiento": 13.2,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47547,10 +47547,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 45.1,
+    "puntuacion": 44.4,
     "ejes": {
-     "adopcion": 2.7,
-     "mantenimiento": 7.4,
+     "adopcion": 2.5,
+     "mantenimiento": 6.9,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -73617,18 +73617,21 @@
     "local_note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
     "cost_note": "El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados",
     "hardware_note": "Node 22+; FFmpeg; composición pequeña; agente opcional",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-13",
     "review": "documented",
     "sources": [
-     "https://github.com/heygen-com/hyperframes/blob/main/README.md"
+     "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+     "https://hyperframes.heygen.com/quickstart",
+     "https://hyperframes.heygen.com/tools/ai-motion-graphics",
+     "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41"
     ],
-    "source_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
+    "source_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
     "antigravity": "host"
    },
    "getting_started": {
     "kind": "source",
     "audience": "setup",
-    "entry_url": "",
+    "entry_url": "https://hyperframes.heygen.com/quickstart",
     "prerequisites": [
      "Node 22+",
      "FFmpeg",
@@ -73636,22 +73639,22 @@
      "agente opcional"
     ],
     "steps": [
-     "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-     "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-     "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-     "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+     "Abre la guía oficial y prepara una carpeta de prueba con Node.js 22 o posterior y FFmpeg.",
+     "Prepara una composición con una tarjeta de título inventada. Puedes usar las instrucciones de tu agente o trabajar directamente sobre la composición.",
+     "Abre la vista previa del proyecto. Cambia una sola palabra del título y comprueba que el texto se actualiza en la vista previa.",
+     "Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido."
     ],
-    "command": "npx hyperframes init my-video",
+    "command": "npx hyperframes preview",
     "command_language": "shell",
     "command_status": "documented",
-    "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
-    "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "source": "https://hyperframes.heygen.com/tools/ai-motion-graphics",
+    "note": "La revisión cotejó la guía del CLI y su publicación. El ejercicio usa texto ficticio y una exportación local.",
+    "checked_at": "2026-12-13"
    },
-   "first_step": "Crea un proyecto con un título de pocos segundos, previsualiza y renderiza un MP4",
+   "first_step": "Abre la guía oficial y prepara una carpeta de prueba con Node.js 22 o posterior y FFmpeg.",
    "first_try": {
-    "action": "Crea un proyecto con un título de pocos segundos, previsualiza y renderiza un MP4",
-    "success": "Puedes comprobar duración, primer y último frame y archivo exportado",
+    "action": "Abre la vista previa de una tarjeta sencilla, cambia su título y exporta al equipo.",
+    "success": "El MP4 abre y muestra el título corregido.",
     "execution": "proposed_not_executed"
    },
    "practical_examples": [
@@ -73666,16 +73669,16 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-13",
     "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
-    "source_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
+    "source_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
     "previous_source_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
     "previous_category": [
      30,
      "motores"
     ],
     "category_verdict": "confirmed",
-    "note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
+    "note": "La revisión cotejó la guía del CLI y su publicación. El ejercicio usa texto ficticio y una exportación local.",
     "checks": [
      "identity",
      "category",
@@ -73687,7 +73690,8 @@
      "antigravity",
      "local_model"
     ],
-    "installation_tested": false
+    "installation_tested": false,
+    "previous_source": "https://github.com/heygen-com/hyperframes/blob/main/README.md"
    },
    "source_archived": false,
    "que_es": "HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.",
@@ -73729,7 +73733,10 @@
    ],
    "descripcion_notas": "Alternativas (elige una): remotion, moviepy. Su README compara explícitamente su licencia con la de Remotion.",
    "descripcion_fuentes": [
-    "https://github.com/heygen-com/hyperframes/blob/main/README.md"
+    "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+    "https://hyperframes.heygen.com/quickstart",
+    "https://hyperframes.heygen.com/tools/ai-motion-graphics",
+    "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41"
    ],
    "descripcion_revision": {
     "batch": "42-video-por-codigo-parte-1",
@@ -87886,9 +87893,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 37.0,
+    "puntuacion": 37.1,
     "ejes": {
-     "adopcion": 1.0,
+     "adopcion": 0.9,
      "mantenimiento": 3.6,
      "madurez": 10.0,
      "licencia": 5.0,
@@ -92783,8 +92790,8 @@
    "calidad": {
     "puntuacion": 79.0,
     "ejes": {
-     "adopcion": 20.8,
-     "mantenimiento": 14.3,
+     "adopcion": 20.6,
+     "mantenimiento": 14.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -92834,7 +92841,7 @@
      {
       "id": "jax",
       "posicion": 3,
-      "puntuacion": 64.4,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU."
      }
@@ -116253,10 +116260,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.0,
+    "puntuacion": 69.8,
     "ejes": {
-     "adopcion": 17.0,
-     "mantenimiento": 18.3,
+     "adopcion": 17.2,
+     "mantenimiento": 18.8,
      "madurez": 4.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -123916,20 +123923,22 @@
     "local_note": "La skill conecta workbenches y no incluye el coste de la clase generada; la exportación offline no demuestra generación totalmente local",
     "cost_note": "Admite Ollama y proveedores remotos; chat, voz, imagen y exportación pueden tener requisitos y costes distintos",
     "hardware_note": "Node y pnpm; modelo; servicios de audio o imágenes según clase; material propio",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-13",
     "review": "documented",
     "sources": [
      "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
+     "https://open.maic.chat/tagi",
+     "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1",
      "https://github.com/vercel-labs/skills/blob/main/docs/agents.md"
     ],
     "mode": "software",
-    "source_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
+    "source_blob_sha": "f8d619c20e0e3ec887041e52f2b9a325815655f9",
     "antigravity": "host"
    },
    "getting_started": {
     "kind": "source",
     "audience": "setup",
-    "entry_url": "",
+    "entry_url": "https://open.maic.chat/tagi",
     "prerequisites": [
      "Node y pnpm",
      "modelo",
@@ -123937,19 +123946,18 @@
      "material propio"
     ],
     "steps": [
-     "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.",
-     "Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.",
-     "Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.",
-     "Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar."
+     "Abre la página oficial de la temporada Towards Artificial General Intelligence y consulta sus lecciones públicas.",
+     "Abre una lección de muestra y observa cómo presenta el tema. Busca la actividad o la navegación de la clase antes de subir un documento.",
+     "Si quieres crear una clase propia, consulta el README de la instalación. Usa un tema ficticio y verifica qué cuenta, modelo o servicio usa cada función."
     ],
     "command": "git clone https://github.com/THU-MAIC/OpenMAIC.git\ncd OpenMAIC\npnpm install",
     "command_language": "bash",
     "command_status": "documented",
     "source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-    "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "note": "La temporada publicada cubre diciembre de 2026. El acceso y las condiciones de las funciones alojadas pueden variar. El coste de generar clases se comprueba por separado.",
+    "checked_at": "2026-12-13"
    },
-   "first_step": "Genera una lección pequeña a partir de un texto ficticio y revisa objetivos, preguntas y fuentes",
+   "first_step": "Abre la página oficial de la temporada Towards Artificial General Intelligence y consulta sus lecciones públicas.",
    "sources": {
     "readme_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
     "root_tree_sha": "65d5ac408301a2916d1d7e81b037855760a286ab",
@@ -123960,8 +123968,8 @@
    "why": "Usos propuestos: Preparar una actividad de estudio; Crear un borrador de clase con materiales propios.",
    "models": "Admite Ollama y proveedores remotos; chat, voz, imagen y exportación pueden tener requisitos y costes distintos",
    "first_try": {
-    "action": "Genera una lección pequeña a partir de un texto ficticio y revisa objetivos, preguntas y fuentes",
-    "success": "Puedes corregir la clase antes de usarla y distinguir contenido generado de fuente",
+    "action": "Abre la página oficial de la temporada y entra a una lección pública de muestra.",
+    "success": "Puedes señalar una explicación y la manera de avanzar por la clase.",
     "execution": "proposed_not_executed"
    },
    "practical_examples": [
@@ -123976,16 +123984,16 @@
    ],
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-13",
     "source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-    "source_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
+    "source_blob_sha": "f8d619c20e0e3ec887041e52f2b9a325815655f9",
     "previous_source_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
     "previous_category": [
      15,
      "aprendizaje"
     ],
     "category_verdict": "confirmed",
-    "note": "La skill conecta workbenches y no incluye el coste de la clase generada; la exportación offline no demuestra generación totalmente local",
+    "note": "La temporada publicada cubre diciembre de 2026. El acceso y las condiciones de las funciones alojadas pueden variar. El coste de generar clases se comprueba por separado.",
     "checks": [
      "identity",
      "category",
@@ -123997,7 +124005,8 @@
      "antigravity",
      "local_model"
     ],
-    "installation_tested": false
+    "installation_tested": false,
+    "previous_source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md"
    },
    "source_archived": false,
    "que_es": "OpenMAIC (Open Multi-Agent Interactive Classroom), plataforma open source de la organización THU-MAIC (el README no declara afiliación universitaria), con un artículo en JCST'26. Licencia MIT desde v0.3.0.",
@@ -124024,7 +124033,9 @@
    "descripcion_fuentes": [
     "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
     "https://open.maic.chat/",
-    "https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-025-6000-0"
+    "https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-025-6000-0",
+    "https://open.maic.chat/tagi",
+    "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1"
    ],
    "descripcion_revision": {
     "batch": "19-personal-notas-parte-2",
@@ -128477,10 +128488,10 @@
     "fuente": "https://huggingface.co/moonshotai/Kimi-K2.7-Code/blob/74797c9c62378b951a1f6fcf5c4631024e9b8bef/README.md"
    },
    "calidad": {
-    "puntuacion": 33.8,
+    "puntuacion": 33.7,
     "ejes": {
-     "adopcion": 8.0,
-     "mantenimiento": 3.2,
+     "adopcion": 7.6,
+     "mantenimiento": 3.5,
      "madurez": 5.1,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -129058,10 +129069,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 66.7,
+    "puntuacion": 67.1,
     "ejes": {
-     "adopcion": 21.8,
-     "mantenimiento": 9.8,
+     "adopcion": 22.1,
+     "mantenimiento": 9.9,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -158641,7 +158652,8 @@
     "jupyterlab",
     "mlflow",
     "ml-for-beginners",
-    "pandas"
+    "pandas",
+    "kev"
    ],
    "alternatives": [],
    "repo": "https://github.com/scikit-learn/scikit-learn",
@@ -158764,6 +158776,12 @@
      "motivo": "Combinación recíproca: pandas lo enlaza como «scikit-learn acepta DataFrames de pandas como entrada y puede devolver salidas en pandas con `set_output(transform=\"pandas\")`».",
      "orden_instalacion": "Orden indicado desde pandas: Prepara los datos con pandas; después pásalos a los estimadores de scikit-learn.",
      "reciproca_de": "pandas"
+    },
+    {
+     "id": "kev",
+     "motivo": "Combinación recíproca: Kev lo enlaza como «Compara la clasificación con un modelo de referencia sencillo y la misma muestra de textos».",
+     "orden_instalacion": "Orden indicado desde Kev: sin orden específico",
+     "reciproca_de": "kev"
     }
    ],
    "descripcion_notas": "No está pensado para deep learning ni GPU; para eso usa pytorch o jax.",
@@ -158982,10 +159000,10 @@
     "latest_release": "v0.21.1 (2026-10-27)"
    },
    "calidad": {
-    "puntuacion": 62.2,
+    "puntuacion": 62.3,
     "ejes": {
      "adopcion": 6.4,
-     "mantenimiento": 13.3,
+     "mantenimiento": 13.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -159032,21 +159050,21 @@
      {
       "id": "unsloth",
       "posicion": 1,
-      "puntuacion": 80.8,
+      "puntuacion": 80.7,
       "papel": "recomendado",
       "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU."
      },
      {
       "id": "axolotl",
       "posicion": 2,
-      "puntuacion": 62.2,
+      "puntuacion": 62.3,
       "papel": "alternativa",
       "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU."
      },
      {
       "id": "llama-factory",
       "posicion": 3,
-      "puntuacion": 57.8,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si quieres una interfaz web para afinar modelos sin programar."
      }
@@ -160402,10 +160420,10 @@
     "latest_release": "v3.12.4 (2026-07-29)"
    },
    "calidad": {
-    "puntuacion": 73.8,
+    "puntuacion": 73.9,
     "ejes": {
-     "adopcion": 16.1,
-     "mantenimiento": 16.0,
+     "adopcion": 16.0,
+     "mantenimiento": 16.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -160603,8 +160621,8 @@
    "calidad": {
     "puntuacion": 67.7,
     "ejes": {
-     "adopcion": 13.8,
-     "mantenimiento": 13.4,
+     "adopcion": 13.7,
+     "mantenimiento": 13.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -160797,10 +160815,10 @@
     "latest_release": "jax-v0.12.0.1 (2026-10-22)"
    },
    "calidad": {
-    "puntuacion": 64.4,
+    "puntuacion": 64.5,
     "ejes": {
-     "adopcion": 10.6,
-     "mantenimiento": 13.3,
+     "adopcion": 10.5,
+     "mantenimiento": 13.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -160849,7 +160867,7 @@
      {
       "id": "jax",
       "posicion": 3,
-      "puntuacion": 64.4,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU."
      }
@@ -161014,10 +161032,10 @@
     "latest_release": "2.6.6 (2026-09-10)"
    },
    "calidad": {
-    "puntuacion": 59.9,
+    "puntuacion": 60.0,
     "ejes": {
-     "adopcion": 10.6,
-     "mantenimiento": 8.4,
+     "adopcion": 10.5,
+     "mantenimiento": 8.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -161209,8 +161227,8 @@
    "calidad": {
     "puntuacion": 67.4,
     "ejes": {
-     "adopcion": 13.1,
-     "mantenimiento": 14.6,
+     "adopcion": 13.0,
+     "mantenimiento": 14.7,
      "madurez": 6.7,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -161259,7 +161277,7 @@
      {
       "id": "openrlhf",
       "posicion": 2,
-      "puntuacion": 57.5,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono."
      }
@@ -161427,10 +161445,10 @@
     "latest_release": "v0.11.2 (2026-09-14)"
    },
    "calidad": {
-    "puntuacion": 57.5,
+    "puntuacion": 57.6,
     "ejes": {
-     "adopcion": 6.0,
-     "mantenimiento": 9.1,
+     "adopcion": 5.9,
+     "mantenimiento": 9.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -161482,7 +161500,7 @@
      {
       "id": "openrlhf",
       "posicion": 2,
-      "puntuacion": 57.5,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono."
      }
@@ -161647,10 +161665,10 @@
     "latest_release": "v1.15.0 (2026-09-09)"
    },
    "calidad": {
-    "puntuacion": 63.4,
+    "puntuacion": 63.5,
     "ejes": {
      "adopcion": 8.5,
-     "mantenimiento": 10.6,
+     "mantenimiento": 10.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -161832,10 +161850,10 @@
     "latest_release": "v4.0.1 (2026-05-20)"
    },
    "calidad": {
-    "puntuacion": 52.6,
+    "puntuacion": 52.1,
     "ejes": {
-     "adopcion": 4.4,
-     "mantenimiento": 6.0,
+     "adopcion": 4.1,
+     "mantenimiento": 5.8,
      "madurez": 9.7,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -203290,9 +203308,13 @@
     "local_note": "El índice se puede consultar desde un navegador. Verificar una prueba localmente con Lean es una tarea distinta.",
     "cost_note": "La primera consulta es pública y gratuita. No requiere pago por API o alojamiento.",
     "hardware_note": "Navegador con conexión y visor de PDF.",
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-13",
     "review": "documented",
     "sources": [
+     "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/README.md",
+     "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md",
+     "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml",
+     "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
@@ -203301,7 +203323,7 @@
      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
     ],
     "mode": "reference",
-    "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
+    "source_blob_sha": "31e8183f53a829f316a5f6e2881c8c12b3e92c3b"
    },
    "getting_started": {
     "kind": "reference",
@@ -203310,18 +203332,18 @@
      "Navegador y visor de PDF."
     ],
     "steps": [
-     "Abre el índice de manuscritos en GitHub desde un navegador.",
-     "Busca el ejemplo de embeddings de grafos y abre el PDF enlazado. Busca la misma ruta de archivo en el catálogo de Lean.",
-     "Anota título, enlace con revisión fija y si aparece en el catálogo formal. Consulta el archivo de historial si necesitas ver cambios posteriores."
+     "Abre el índice de manuscritos fijado en la revisión del 12 de diciembre desde el navegador.",
+     "Elige un título del índice y localízalo por su ruta en el catálogo de formalizaciones Lean de esa misma revisión.",
+     "Anota el enlace, la revisión y si la formalización cubre el resultado o una parte. Usa el historial del commit para distinguir una incorporación de una corrección."
     ],
     "command": "",
     "command_status": "readme",
-    "entry_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
-    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md",
-    "checked_at": "2026-12-01",
-    "note": "La ruta de consulta se hace desde el navegador. La compilación de Lean requiere una preparación aparte."
+    "entry_url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md",
+    "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md",
+    "checked_at": "2026-12-13",
+    "note": "Se verificaron los enlaces en la revisión del 12 de diciembre. Consultar un enlace de Lean identifica material para revisar. La validación de la prueba requiere recorrer y ejecutar su preparación aparte."
    },
-   "first_step": "Abre el índice de manuscritos en GitHub desde un navegador.",
+   "first_step": "Abre el índice de manuscritos fijado en la revisión del 12 de diciembre desde el navegador.",
    "sources": {
     "readme_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
     "root_tree_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
@@ -203343,21 +203365,21 @@
     }
    ],
    "first_try": {
-    "action": "Abre el índice y busca L₁ Embeddings of Graphs of Bounded Treewidth. Sigue el enlace al manuscrito y localiza la misma ruta en el catálogo de Lean",
-    "success": "Puedes anotar el título del PDF y la ruta que lo une a una formalización. Esa coincidencia permite localizar la evidencia publicada",
+    "action": "Compara el índice de manuscritos con el catálogo de Lean fijado en la misma revisión.",
+    "success": "Puedes anotar la revisión del manuscrito y el alcance declarado del material que lo acompaña.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-12-01",
-    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
-    "source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+    "checked_at": "2026-12-13",
+    "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/README.md",
+    "source_blob_sha": "31e8183f53a829f316a5f6e2881c8c12b3e92c3b",
     "previous_category": [
      19,
      "guias"
     ],
     "category_verdict": "confirmed",
-    "note": "Se comprobó sin cuenta el índice, la coincidencia de la ruta del manuscrito con el catálogo de Lean y la respuesta HTTP 200 del PDF para la revisión 3344da5. El cotejo verificó la consulta, sin compilar pruebas formales.",
+    "note": "Se verificaron los enlaces en la revisión del 12 de diciembre. Consultar un enlace de Lean identifica material para revisar. La validación de la prueba requiere recorrer y ejecutar su preparación aparte.",
     "checks": [
      "identity",
      "category",
@@ -203369,7 +203391,9 @@
      "antigravity",
      "local_model"
     ],
-    "installation_tested": false
+    "installation_tested": false,
+    "previous_source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/README.md",
+    "previous_source_blob_sha": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
    },
    "que_es": "Archivo de materiales de investigación matemática publicados por OpenAI.",
    "que_hace": "Permite encontrar manuscritos, revisiones y materiales de formalización de algunos resultados.",
@@ -203394,7 +203418,10 @@
     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml",
     "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
     "https://openai.com/index/sharing-ai-progress-in-mathematics/",
-    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE"
+    "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/LICENSE",
+    "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md",
+    "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml",
+    "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c"
    ],
    "descripcion_revision": {
     "batch": "altas-drive-2026-12-01",
@@ -206784,6 +206811,200 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "kev": {
+   "name": "Kev",
+   "cat": 24,
+   "sub": "modelos",
+   "desc": "Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo.",
+   "how": "Combina una base Qwen con un adaptador y una capa que calcula las probabilidades de las opciones definidas por quien usa el modelo.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/jaredpalmer/kev/blob/main/README.md",
+   "cases": [
+    "Clasificar una consulta ficticia de soporte entre acceso y facturación.",
+    "Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción."
+   ],
+   "stack": "Python, pyproject.toml",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Clasificar una consulta ficticia de soporte entre acceso y facturación.; Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción.",
+   "avoid_if": "no tienes el hardware o no aceptas la licencia de los pesos",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El paquete de nombre kev en PyPI pertenece a otro proyecto. Usa la distribución oficial y valida el rendimiento en casos propios antes de decidir automáticamente.",
+   "combines_with": [
+    "scikit-learn",
+    "pandas",
+    "promptfoo"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/jaredpalmer/kev",
+   "homepage": null,
+   "license": "Apache-2.0",
+   "lang": "Python",
+   "updated": "2026-12-13",
+   "doc": "human/fichas/kev.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "supported",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "model_dependent",
+    "scope": "Demo pública o ejecución de referencia local del modelo 0.8B con textos ficticios.",
+    "api_note": "El proceso local expone su propia interfaz y no requiere una clave de API de IA para inferencia.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar una aplicación. El proyecto documenta su propia API de decisiones y su propio servidor.",
+    "local_note": "La tarjeta de Kev-0.8B describe inferencia con CUDA o MLX. La primera ejecución descarga el modelo y su adaptador.",
+    "cost_note": "Código Apache-2.0 y pesos publicados. El proyecto ofrece una demostración pública. La instalación local usa los recursos de tu equipo.",
+    "hardware_note": "La demo requiere navegador. La ruta documentada de Kev-0.8B contempla Apple Silicon o una GPU CUDA de 4 GB compatible. Comprueba disco y memoria antes de descargar.",
+    "checked_at": "2026-12-13",
+    "review": "documented",
+    "sources": [
+     "https://github.com/jaredpalmer/kev/blob/main/README.md",
+     "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+     "https://github.com/jaredpalmer/kev/blob/kev-1.0/pyproject.toml",
+     "https://github.com/jaredpalmer/kev/releases/tag/kev-1.0",
+     "https://huggingface.co/spaces/jaredpalmer/kev",
+     "https://github.com/jaredpalmer/kev/actions/runs/49109756615",
+     "https://github.com/jaredpalmer/kev/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "d0a726c400c17bcf38f6ab51954171bbf099e2be"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "setup",
+    "prerequisites": [
+     "Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida."
+    ],
+    "steps": [
+     "Empieza en la demostración que enlaza el proyecto. Usa un mensaje ficticio, como «Necesito recuperar mi contraseña», y opciones como soporte y facturación.",
+     "Comprueba que la salida asigna una probabilidad a cada opción. Repite con un mensaje ambiguo y revisa cómo se distribuyen las probabilidades.",
+     "Para probarlo en tu equipo descarga el código del repositorio oficial y sigue el apartado de instalación desde código fuente. Usa Python 3.12 o 3.13 con uv y el modelo 0.8B documentado para una primera prueba.",
+     "Desde la raíz, inicia el servidor con el comando de la tarjeta y prueba la misma pregunta con el ejemplo del proyecto. Comprueba el modelo y las etiquetas antes de integrar datos reales."
+    ],
+    "command": "",
+    "command_status": "documented",
+    "entry_url": "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+    "source": "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+    "checked_at": "2026-12-13",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Empieza en la demostración que enlaza el proyecto. Usa un mensaje ficticio, como «Necesito recuperar mi contraseña», y opciones como soporte y facturación.",
+   "sources": {
+    "readme_blob_sha": "d0a726c400c17bcf38f6ab51954171bbf099e2be",
+    "root_tree_sha": "3293aa87b21a121ea36939f684e740e9d1de9cc6",
+    "readme_url": "https://github.com/jaredpalmer/kev/blob/main/README.md",
+    "github_checked": "2026-12-13",
+    "collection": "altas-drive-2026-12-13"
+   },
+   "why": "Usos propuestos: Clasificar una consulta ficticia de soporte entre acceso y facturación.; Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción..",
+   "models": "El proceso local expone su propia interfaz y no requiere una clave de API de IA para inferencia.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Clasificar una consulta ficticia de soporte entre acceso y facturación.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Abre la demo del proyecto y plantea una clasificación simple con dos opciones sobre un mensaje ficticio.",
+    "success": "La salida muestra las probabilidades de las opciones para que puedas compararlas.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-13",
+    "source": "https://github.com/jaredpalmer/kev/blob/main/README.md",
+    "source_blob_sha": "d0a726c400c17bcf38f6ab51954171bbf099e2be",
+    "previous_category": [
+     24,
+     "modelos"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se contrastaron la publicación Kev 1.0, los pesos versionados, la tarjeta, el manifiesto y CI pública. La primera prueba está descrita, no se ejecutaron los pesos.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Una familia de modelos de decisión con pesos publicados y un servidor para integrarlos en aplicaciones.",
+   "que_hace": "Recibe texto y preguntas con respuestas posibles, y devuelve probabilidades para esas opciones.",
+   "como_lo_hace": "Lee el texto de entrada y las opciones y aplica una capa de decisión al modelo base. La aplicación conserva el control sobre cómo usa los resultados.",
+   "combina_con": [
+    {
+     "id": "scikit-learn",
+     "motivo": "Compara la clasificación con un modelo de referencia sencillo y la misma muestra de textos."
+    },
+    {
+     "id": "pandas",
+     "motivo": "Prepara textos ficticios y registra la opción esperada junto a la probabilidad de cada opción."
+    },
+    {
+     "id": "promptfoo",
+     "motivo": "Diseña pruebas repetibles para comparar la decisión esperada con el resultado que devuelve tu integración."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/jaredpalmer/kev/blob/main/README.md",
+    "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+    "https://github.com/jaredpalmer/kev/blob/kev-1.0/pyproject.toml",
+    "https://github.com/jaredpalmer/kev/releases/tag/kev-1.0",
+    "https://huggingface.co/spaces/jaredpalmer/kev",
+    "https://github.com/jaredpalmer/kev/actions/runs/49109756615",
+    "https://github.com/jaredpalmer/kev/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-13",
+    "checked_at": "2026-12-13",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "jaredpalmer/kev",
+    "archived": false,
+    "pushed_at": "2026-12-13",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-13",
+    "latest_release": "kev-1.0 (2026-10-01)"
+   },
+   "calidad": {
+    "puntuacion": 60.4,
+    "ejes": {
+     "adopcion": 16.6,
+     "mantenimiento": 11.0,
+     "madurez": 3.3,
+     "licencia": 15.0,
+     "respaldo": 5.0,
+     "seguridad": 2.5,
+     "encaje": 7.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-13"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación pesada",
+     "necesita GPU"
+    ],
+    "origen": "auto",
+    "auto": 3
    }
   }
  },

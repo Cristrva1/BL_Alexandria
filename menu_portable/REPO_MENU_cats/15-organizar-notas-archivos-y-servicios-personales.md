@@ -1217,8 +1217,8 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una actividad de estudio; Crear un borrador de clase con materiales propios
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Genera una lección pequeña a partir de un texto ficticio y revisa objetivos, preguntas y fuentes
-**Qué comprobar:** Puedes corregir la clase antes de usarla y distinguir contenido generado de fuente
+**Primera prueba propuesta:** Abre la página oficial de la temporada y entra a una lección pública de muestra.
+**Qué comprobar:** Puedes señalar una explicación y la manera de avanzar por la clase.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `openclaw`, `ollama`, `codex`
 

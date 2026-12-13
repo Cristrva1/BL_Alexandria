@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**105 repos.**
+**106 repos.**
 
 ## ⏳ Diferir
 
@@ -97,6 +97,7 @@ _Pesado: solo si llega a finalista._
 | [verl](fichas/verl.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM (HybridFlow): PPO, GRPO y otros algoritmos con FSDP/Megatron y vLLM/SGLang. |
 | [Axolotl](fichas/axolotl.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo, LoRA/QLoRA, DPO/GRPO, multimodal y entrenamiento distribuido. |
 | [cosmos](fichas/cosmos.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment, capaz de generar mundos y datos sintéticos para entrenar agentes y robots. |
+| [Kev](fichas/kev.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo. |
 | [OpenRLHF](fichas/openrlhf.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entrenamiento asíncrono. |
 | [Gemma (biblioteca JAX)](fichas/gemma.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos abiertos Gemma en JAX: muestreo, multimodal, LoRA y ajuste fino. |
 | [Kimi K2.7 Code](fichas/kimi-k2-7-code.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos oficiales se publican en Hugging Face. |

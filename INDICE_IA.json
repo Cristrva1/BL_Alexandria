@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 987 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 988 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -939,7 +939,7 @@
      "title": "Modelos abiertos y fundacionales"
     }
    ],
-   "count": 24
+   "count": 25
   },
   {
    "num": 25,
@@ -11067,7 +11067,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 2
   },
   {
@@ -11175,7 +11175,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 45,
+   "puntuacion": 44,
    "complejidad": 1
   },
   {
@@ -24261,7 +24261,7 @@
    ],
    "goals": [],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 3
   },
   {
@@ -32751,7 +32751,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 3
   },
   {
@@ -32791,7 +32791,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 3
   },
   {
@@ -41645,6 +41645,45 @@
    ],
    "puntuacion": 42,
    "complejidad": 2
+  },
+  {
+   "id": "kev",
+   "name": "Kev",
+   "cat": 24,
+   "sub": "modelos",
+   "role": "runtime",
+   "exec": "local",
+   "setup": "heavy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "clasificación de texto",
+    "probabilidades",
+    "modelos locales"
+   ],
+   "stars": 10748,
+   "gh": "jaredpalmer/kev",
+   "lib": false,
+   "pick": false,
+   "one": "Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo.",
+   "alt": [],
+   "doc": "human/fichas/kev.md",
+   "github_id": 1375069862,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-13",
+   "github_checked": "2026-12-13",
+   "goals": [
+    "datos",
+    "local"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "local_model"
+   ],
+   "puntuacion": 60,
+   "complejidad": 3
   }
  ],
  "discovery": {
@@ -46369,8 +46408,8 @@
      {
       "repo_id": "hyperframes",
       "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
-      "readme_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {
@@ -46733,8 +46772,8 @@
      {
       "repo_id": "openmaic",
       "source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-      "readme_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "f8d619c20e0e3ec887041e52f2b9a325815655f9",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {
@@ -48255,8 +48294,8 @@
      {
       "repo_id": "hyperframes",
       "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
-      "readme_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {
@@ -48605,8 +48644,8 @@
      {
       "repo_id": "openmaic",
       "source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-      "readme_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "f8d619c20e0e3ec887041e52f2b9a325815655f9",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {
@@ -49807,8 +49846,8 @@
      {
       "repo_id": "hyperframes",
       "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
-      "readme_blob_sha": "8e6fb677459ff95bd4d43007095d31f8171b70de",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {
@@ -50045,8 +50084,8 @@
      {
       "repo_id": "openmaic",
       "source": "https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md",
-      "readme_blob_sha": "63a08732e7876839278c0087671a58cb540512be",
-      "checked_at": "2026-11-15",
+      "readme_blob_sha": "f8d619c20e0e3ec887041e52f2b9a325815655f9",
+      "checked_at": "2026-12-13",
       "usage": "documented_integration"
      },
      {

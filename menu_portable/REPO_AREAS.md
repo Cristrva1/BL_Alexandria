@@ -468,7 +468,7 @@ Ejecutar modelos en tu equipo o en una máquina administrada por ti.
 
 Modelos publicados por sus autores para evaluar e integrar.
 
-`cosmos`, `deepseek-v3`, `gemma`, `kimi-k2-7-code`, `nemotron`, `timesfm`
+`cosmos`, `deepseek-v3`, `gemma`, `kev`, `kimi-k2-7-code`, `nemotron`, `timesfm`
 
 ### Entrenamiento y ajuste fino
 

@@ -141,15 +141,15 @@ role=runtime · exec=local · setup=easy · mcp=True · prov=mcp · tags=video,a
 **Instalación** [+]:
 
 ```
-npx hyperframes init my-video
+npx hyperframes preview
 ```
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar un video explicativo por código; Crear una pieza de presentación con HTML
 **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
-**Primera prueba propuesta:** Crea un proyecto con un título de pocos segundos, previsualiza y renderiza un MP4
-**Qué comprobar:** Puedes comprobar duración, primer y último frame y archivo exportado
+**Primera prueba propuesta:** Abre la vista previa de una tarjeta sencilla, cambia su título y exporta al equipo.
+**Qué comprobar:** El MP4 abre y muestra el título corregido.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `gsap`, `kokoro`, `whisperx`, `arcads-claude-code`, `brag`
 **Alternativas (elige una):** `remotion`, `moviepy`
