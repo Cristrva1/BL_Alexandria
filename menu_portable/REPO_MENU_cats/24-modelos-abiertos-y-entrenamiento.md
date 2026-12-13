@@ -275,6 +275,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `jax`, `pytorch`, `tensorflow`
 
+## `kev`
+role=runtime · exec=local · setup=heavy · mcp=False · prov=— · tags=clasificación de texto,probabilidades,modelos locales
+
+**Qué es:** Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo.
+**Stack:** Python, pyproject.toml
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El proceso local expone su propia interfaz y no requiere una clave de API de IA para inferencia.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. La tarjeta de Kev-0.8B describe inferencia con CUDA o MLX. La primera ejecución descarga el modelo y su adaptador.
+- Coste: Sin pago a un modelo en la ruta básica. Código Apache-2.0 y pesos publicados. El proyecto ofrece una demostración pública. La instalación local usa los recursos de tu equipo.
+- Equipo: Memoria y GPU según el modelo. La demo requiere navegador. La ruta documentada de Kev-0.8B contempla Apple Silicon o una GPU CUDA de 4 GB compatible. Comprueba disco y memoria antes de descargar.
+**Repo:** https://github.com/jaredpalmer/kev
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Clasificar una consulta ficticia de soporte entre acceso y facturación.; Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción.
+**Evita si:** no tienes el hardware o no aceptas la licencia de los pesos
+**Primera prueba propuesta:** Abre la demo del proyecto y plantea una clasificación simple con dos opciones sobre un mensaje ficticio.
+**Qué comprobar:** La salida muestra las probabilidades de las opciones para que puedas compararlas.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `scikit-learn`, `pandas`, `promptfoo`
+
 ## `kimi-k2-7-code`
 role=runtime · exec=hybrid · setup=heavy · mcp=False · prov=local · tags=kimi,moonshot,modelo,programacion,pesos-abiertos,huggingface
 
@@ -549,7 +579,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala con `pip install -U scikit-learn` y entrena un clasificador sobre el conjunto iris incluido.
 **Qué comprobar:** Obtienes la precisión del modelo en validación cruzada.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `jupyterlab`, `mlflow`, `ml-for-beginners`, `pandas`
+**Combina con:** `jupyterlab`, `mlflow`, `ml-for-beginners`, `pandas`, `kev`
 
 ## `tensorflow`
 role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=entrenamiento,deep-learning,deep-neural-networks,distributed,machine-learning,ml,neural-network,python

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entrenar y afinar modelos
 
-Categoría 24 «Modelos abiertos y entrenamiento» › subcategoría `entrenamiento`. 17 repos. Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 24 «Modelos abiertos y entrenamiento» › subcategoría `entrenamiento`. 17 repos. Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=24&sub=entrenamiento · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -28,8 +28,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `deepspeed` | Biblioteca de optimización de entrenamiento e inferencia distribuidos de… | 4 Experto | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `peft` | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `verl` | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `accelerate` | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `jax` | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
-| `accelerate` | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `axolotl` | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pytorch-lightning` | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `llama-factory` | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U scikit-learn` — fuente: https://github.com/scikit-learn/scikit-learn/blob/main/README.rst
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install -U scikit-learn` y entrena un clasificador sobre el conjunto iris incluido. Éxito: Obtienes la precisión del modelo en validación cruzada.
-- **Combina con:** `jupyterlab` [25/datos], `mlflow` [23/observabilidad], `ml-for-beginners` [19/aprender], `pandas` [25/datos]
+- **Combina con:** `jupyterlab` [25/datos], `mlflow` [23/observabilidad], `ml-for-beginners` [19/aprender], `pandas` [25/datos], `kev` [24/modelos]
 - **Riesgos y avisos:** No está pensado para deep learning ni GPU; para eso usa pytorch o jax.
 
 ### TRL (`trl`)
@@ -159,6 +159,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `openrlhf`
 - **Riesgos y avisos:** Alternativas (elige una): openrlhf. La rama principal cambia rápido; fija versiones.
 
+### Accelerate (`accelerate`)
+
+- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 64/100
+- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Hugging Face. Muy madura; base del Trainer de Transformers.
+- **Cuándo elegirlo:** Casos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración.
+- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install accelerate` — fuente: https://github.com/huggingface/accelerate/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install accelerate`, ejecuta `accelerate config` y lanza un script de ejemplo con `accelerate launch`. Éxito: El script se ejecuta con la configuración elegida.
+- **Combina con:** `deepspeed`, `transformers`, `pytorch`
+- **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
+
 ### JAX (`jax`)
 
 - **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Frameworks de deep learning»
@@ -170,17 +181,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `keras`, `gemma` [24/modelos], `jupyterlab` [25/datos], `mujoco` [26/simulacion]
 - **Alternativas:** `tensorflow`, `pytorch`
 - **Riesgos y avisos:** Alternativas (elige una): pytorch, tensorflow.
-
-### Accelerate (`accelerate`)
-
-- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 63/100
-- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Hugging Face. Muy madura; base del Trainer de Transformers.
-- **Cuándo elegirlo:** Casos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración.
-- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install accelerate` — fuente: https://github.com/huggingface/accelerate/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install accelerate`, ejecuta `accelerate config` y lanza un script de ejemplo con `accelerate launch`. Éxito: El script se ejecuta con la configuración elegida.
-- **Combina con:** `deepspeed`, `transformers`, `pytorch`
-- **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
 
 ### Axolotl (`axolotl`)
 

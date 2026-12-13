@@ -38,7 +38,7 @@ Es una app TypeScript (Node.js ≥ 22.19, pnpm) con PostgreSQL; se despliega con
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.4.2 (2026-11-09) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md) · [2](https://open.maic.chat/) · [3](https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-025-6000-0)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md) · [2](https://open.maic.chat/) · [3](https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-025-6000-0) · [4](https://open.maic.chat/tagi) · [5](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)</sub>
 
 ## Acceso, coste y equipo
 
@@ -67,10 +67,9 @@ Requiere preparación técnica. [Entender los términos](../vocabulario.md).
 - servicios de audio o imágenes según clase
 - material propio
 
-1. Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación.
-2. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes.
-3. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente.
-4. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar.
+1. Abre la página oficial de la temporada Towards Artificial General Intelligence y consulta sus lecciones públicas.
+2. Abre una lección de muestra y observa cómo presenta el tema. Busca la actividad o la navegación de la clase antes de subir un documento.
+3. Si quieres crear una clase propia, consulta el README de la instalación. Usa un tema ficticio y verifica qué cuenta, modelo o servicio usa cada función.
 
 **Entrada documentada (bash):**
 
@@ -80,9 +79,11 @@ cd OpenMAIC
 pnpm install
 ```
 
-Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
+La temporada publicada cubre diciembre de 2026. El acceso y las condiciones de las funciones alojadas pueden variar. El coste de generar clases se comprueba por separado.
 
 [Instrucciones originales de instalación](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md)
+
+[Abrir la web o descarga indicada por el autor](https://open.maic.chat/tagi)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
@@ -90,9 +91,9 @@ Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos 
 
 ## Tu primera prueba
 
-Genera una lección pequeña a partir de un texto ficticio y revisa objetivos, preguntas y fuentes.
+Abre la página oficial de la temporada y entra a una lección pública de muestra..
 
-**Qué comprobar:** Puedes corregir la clase antes de usarla y distinguir contenido generado de fuente.
+**Qué comprobar:** Puedes señalar una explicación y la manera de avanzar por la clase..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -121,12 +122,14 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-13. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/THU-MAIC/OpenMAIC/blob/main/README.md)
-- [Fuente 2](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
+- [Fuente 2](https://open.maic.chat/tagi)
+- [Fuente 3](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)
+- [Fuente 4](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-12.
+Revisión: 2026-12-13.
 
 ## Diez reglas para empezar
 
@@ -889,12 +889,13 @@ No hace falta saber diseñar movimiento, pero sí nombrarlo: fundido cruzado, el
 2. Nombra el patrón: fundido cruzado al cambiar de pestaña, elemento compartido de tarjeta a página, iconos que crecen al acercar el cursor o desenfoque para dirigir la mirada.
 3. Indica el estilo y la duración de forma específica.
 4. Corrige una escena a la vez en lugar de regenerarlo todo.
+5. Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página.
 
 **Por qué ayuda:** Un nombre preciso evita interpretaciones vagas y movimientos genéricos.
 
 **Antes de usarla:** Demasiadas animaciones distraen y pueden afectar el rendimiento; respeta la preferencia de movimiento reducido de cada usuario.
 
-Fuentes: [Skills oficiales de GSAP para agentes](https://github.com/greensock/gsap-skills) · [Skill de motion design de LottieFiles](https://github.com/LottieFiles/motion-design-skill) · [Repositorio de skills que incluye Animate](https://github.com/emilkowalski/skills)
+Fuentes: [Skills oficiales de GSAP para agentes](https://github.com/greensock/gsap-skills) · [Skill de motion design de LottieFiles](https://github.com/LottieFiles/motion-design-skill) · [Repositorio de skills que incluye Animate](https://github.com/emilkowalski/skills) · [MDN, preferencias de accesibilidad en CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility)
 
 ### Detalles que delatan una app hecha con IA y cómo corregirlos
 
@@ -1124,12 +1125,13 @@ Mantén un conjunto de tareas reales con su respuesta correcta y vuelve a ejecut
 2. Ejecútalos con cada modelo nuevo y anota aciertos, costo y tiempo por tarea.
 3. Usa siempre la misma prueba para comparar modelos entre sí.
 4. Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.
+5. Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.
 
 **Por qué ayuda:** Decides con datos propios en lugar de con benchmarks ajenos o impresiones.
 
 **Antes de usarla:** Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.
 
-Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671)
+Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671) · [Anthropic, verificar el resultado que deja un agente](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
 
 ### Llevar un PR hasta la fusión con /code-review, /ship y /steward
 
@@ -1756,6 +1758,23 @@ Practica con un ejemplo ficticio para distinguir el objetivo, las agrupaciones y
 **Antes de usarla:** El boceto se puede hacer en papel sin cuenta ni gasto. Los ajustes y niveles visibles dependen del tipo de campaña.
 
 Fuentes: [Estructura de campañas de Meta Ads Manager](https://en-gb.facebook.com/business/m/ads-manager-guide/creating-ads) · [Estructura de cuenta y campañas de Google Ads](https://support.google.com/google-ads/answer/1704396?hl=es)
+
+### Escribir un anuncio con AIDA y un beneficio comprobable
+
+*Técnica · nivel inicial*
+
+Escribe cuatro frases para atraer atención, sostener interés, mostrar un beneficio con evidencia y proponer una acción clara.
+
+1. Escoge un producto de prueba y a quién le interesa. Para un taller ficticio de dibujo, abre con una pregunta sobre la primera clase.
+2. Cuenta qué aprenderá la persona y muestra un resultado que pueda comprobar, como los temas que figuran en el programa del taller.
+3. Escribe una sola acción e indica qué verá al pulsarla. Si el enlace abre un calendario, pide consultar los horarios.
+4. Lee las cuatro frases a otra persona y pídele que señale el beneficio, la evidencia y el paso siguiente. Ajusta lo que resulte ambiguo.
+
+**Por qué ayuda:** Permite comprobar si el mensaje explica el beneficio y deja claro cómo continuar.
+
+**Antes de usarla:** No atribuyas resultados ni plazos que tu ejemplo no pueda demostrar. Puedes practicar con un borrador local.
+
+Fuentes: [Mailchimp, modelo AIDA y sus cuatro etapas](https://mailchimp.com/resources/aida-model/)
 
 
 ## 💼 Negocio, inmobiliario y finanzas

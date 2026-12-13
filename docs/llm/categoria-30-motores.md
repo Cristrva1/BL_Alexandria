@@ -1,6 +1,6 @@
 # Alexandría para agentes · Motores de video y escenas por código
 
-Categoría 30 «Video con código y agentes creativos» › subcategoría `motores`. 8 repos. Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 30 «Video con código y agentes creativos» › subcategoría `motores`. 8 repos. Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=30&sub=motores · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -37,8 +37,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video explicativo por código; Crear una pieza de presentación con HTML.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22+; FFmpeg; composición pequeña; agente opcional; hardware prerequisites; API de IA: opcional; Node 22+; FFmpeg; composición pequeña; agente opcional.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx hyperframes init my-video` — fuente: https://github.com/heygen-com/hyperframes/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea un proyecto con un título de pocos segundos, previsualiza y renderiza un MP4 Éxito: Puedes comprobar duración, primer y último frame y archivo exportado
+- **Instalación (documentada en la fuente; no ejecutada):** `npx hyperframes preview` — fuente: https://hyperframes.heygen.com/tools/ai-motion-graphics
+- **Primera prueba propuesta (no ejecutada):** Abre la vista previa de una tarjeta sencilla, cambia su título y exporta al equipo. Éxito: El MP4 abre y muestra el título corregido.
 - **Combina con:** `claude-code` [20/terminal], `gsap` [26/animacion], `kokoro` [29/tts], `whisperx` [29/stt], `arcads-claude-code` [27/dominio], `brag` [30/skills-video]
 - **Alternativas:** `remotion`, `motion-canvas`, `moviepy`, `revideo`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): remotion, moviepy. Su README compara explícitamente su licencia con la de Remotion. Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones.

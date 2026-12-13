@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos abiertos y entrenamiento
 
-Categoría 24 completa (24 repos, 2 subcategorías). Generado el 2026-12-12 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 24 completa (25 repos, 2 subcategorías). Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=24 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -28,19 +28,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `deepspeed` | entrenamiento | Biblioteca de optimización de entrenamiento e inferencia distribuidos de… | 4 Experto | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `peft` | entrenamiento | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `verl` | entrenamiento | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `accelerate` | entrenamiento | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `jax` | entrenamiento | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
-| `accelerate` | entrenamiento | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `axolotl` | entrenamiento | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pytorch-lightning` | entrenamiento | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `llama-factory` | entrenamiento | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | alternativa |
 | `openrlhf` | entrenamiento | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 58 | Apache-2.0 (OSI permisiva) | alternativa |
 | `bionemo-recipes` | entrenamiento | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 37 | — (sin licencia detectada) | sin grupo |
-| `timesfm` | modelos | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `laya` | modelos | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `laya` | modelos | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `timesfm` | modelos | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `deepseek-v3` | modelos | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código… | 3 Avanzado | 67 | MIT (OSI permisiva) | sin grupo |
 | `cosmos` | modelos | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 60 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
-| `gemma` | modelos | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nemotron` | modelos | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 45 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `kev` | modelos | Clasifica textos o responde preguntas de opción múltiple sobre un documento con… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `gemma` | modelos | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nemotron` | modelos | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kimi-k2-7-code` | modelos | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos… | 3 Avanzado | 34 | Modified MIT; revisar condiciones (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -118,7 +119,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U scikit-learn` — fuente: https://github.com/scikit-learn/scikit-learn/blob/main/README.rst
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install -U scikit-learn` y entrena un clasificador sobre el conjunto iris incluido. Éxito: Obtienes la precisión del modelo en validación cruzada.
-- **Combina con:** `jupyterlab` [25/datos], `mlflow` [23/observabilidad], `ml-for-beginners` [19/aprender], `pandas` [25/datos]
+- **Combina con:** `jupyterlab` [25/datos], `mlflow` [23/observabilidad], `ml-for-beginners` [19/aprender], `pandas` [25/datos], `kev` [24/modelos]
 - **Riesgos y avisos:** No está pensado para deep learning ni GPU; para eso usa pytorch o jax.
 
 ### TRL (`trl`)
@@ -166,6 +167,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `openrlhf`
 - **Riesgos y avisos:** Alternativas (elige una): openrlhf. La rama principal cambia rápido; fija versiones.
 
+### Accelerate (`accelerate`)
+
+- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 64/100
+- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Hugging Face. Muy madura; base del Trainer de Transformers.
+- **Cuándo elegirlo:** Casos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración.
+- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install accelerate` — fuente: https://github.com/huggingface/accelerate/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install accelerate`, ejecuta `accelerate config` y lanza un script de ejemplo con `accelerate launch`. Éxito: El script se ejecuta con la configuración elegida.
+- **Combina con:** `deepspeed`, `transformers`, `pytorch`
+- **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
+
 ### JAX (`jax`)
 
 - **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Frameworks de deep learning»
@@ -177,17 +189,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `keras`, `gemma` [24/modelos], `jupyterlab` [25/datos], `mujoco` [26/simulacion]
 - **Alternativas:** `tensorflow`, `pytorch`
 - **Riesgos y avisos:** Alternativas (elige una): pytorch, tensorflow.
-
-### Accelerate (`accelerate`)
-
-- **Repo:** https://github.com/huggingface/accelerate · Apache-2.0 · nivel 3 · 63/100
-- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Hugging Face. Muy madura; base del Trainer de Transformers.
-- **Cuándo elegirlo:** Casos: convertir un bucle de entrenamiento de PyTorch a multi-GPU sin reescribirlo; lanzar un entrenamiento con DeepSpeed desde un archivo de configuración.
-- **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install accelerate` — fuente: https://github.com/huggingface/accelerate/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install accelerate`, ejecuta `accelerate config` y lanza un script de ejemplo con `accelerate launch`. Éxito: El script se ejecuta con la configuración elegida.
-- **Combina con:** `deepspeed`, `transformers`, `pytorch`
-- **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
 
 ### Axolotl (`axolotl`)
 
@@ -254,9 +255,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `transformers`, `pytorch`, `peft`
 - **Riesgos y avisos:** Sin alternativas declaradas. No es un framework único listo para usar; algunas recetas requieren Hopper o Blackwell y sus resultados no son evidencia clínica.
 
+### laya (`laya`)
+
+- **Repo:** https://github.com/NandhaKishorM/laya · Apache-2.0 · nivel 3 · 70/100
+- **Qué es:** laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Se publicó en septiembre de 2026 y promociona Studio, el servicio de pago de Embedding Space.
+- **Cuándo elegirlo:** Casos: Clasificar consultas por intención; Elegir una opción estructurada.
+- **Requisitos:** nivel 3: preparación pesada; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo; hardware prerequisites; API de IA: no; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo.
+- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install laya` — fuente: https://github.com/NandhaKishorM/laya/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Prueba una decisión entre categorías de soporte y comprueba si usas routing offline o inferencia con pesos Éxito: Puedes distinguir una regla de enrutamiento de una predicción del modelo
+- **Combina con:** `langgraph` [3/py], `llama-index` [3/py], `crewai` [3/py]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Recuento de estrellas inusual para su edad. Ofrece MCP stdio opcional; el ejemplo offline sin descarga es routing y no demuestra que se haya cargado un modelo; las probabilidades requieren evaluación….
+
 ### TimesFM (`timesfm`)
 
-- **Repo:** https://github.com/google-research/timesfm · Apache-2.0 · nivel 2 · 70/100
+- **Repo:** https://github.com/google-research/timesfm · Apache-2.0 · nivel 2 · 69/100
 - **Qué es:** TimesFM, modelo fundacional preentrenado de Google Research para pronóstico de series temporales (artículo en ICML 2024). El código es Apache-2.0 y la licencia de los pesos cambia por versión.
 - **Cuándo elegirlo:** Casos: Estudiar demanda con series temporales; Comparar un baseline de pronóstico.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; serie numérica ordenada; backend PyTorch o MLX; pesos permitidos; hardware prerequisites; API de IA: opcional; Python; serie numérica ordenada; backend PyTorch o MLX; pesos permitidos.
@@ -269,17 +281,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pronostica un tramo reservado de una serie de ejemplo y compáralo con datos que no diste al modelo Éxito: Puedes medir error fuera de la muestra
 - **Combina con:** `polars` [25/datos], `duckdb` [25/datos], `pytorch` [24/entrenamiento]
 - **Riesgos y avisos:** Sin alternativas declaradas. Código y pesos hasta 2.5 son Apache; pesos 3.0 autoalojados no permiten uso comercial o productivo, que sí se ofrece mediante servicios Google autorizados.
-
-### laya (`laya`)
-
-- **Repo:** https://github.com/NandhaKishorM/laya · Apache-2.0 · nivel 3 · 69/100
-- **Qué es:** laya, motor de decisión multilingüe no autoregresivo de @NandhaKishorM, con preprint asociado («From Laya to Vega»). Licencia Apache-2.0. Se publicó en septiembre de 2026 y promociona Studio, el servicio de pago de Embedding Space.
-- **Cuándo elegirlo:** Casos: Clasificar consultas por intención; Elegir una opción estructurada.
-- **Requisitos:** nivel 3: preparación pesada; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo; hardware prerequisites; API de IA: no; Python 3.10+; pesos del checkpoint para inferencia real; memoria del modelo.
-- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install laya` — fuente: https://github.com/NandhaKishorM/laya/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Prueba una decisión entre categorías de soporte y comprueba si usas routing offline o inferencia con pesos Éxito: Puedes distinguir una regla de enrutamiento de una predicción del modelo
-- **Combina con:** `langgraph` [3/py], `llama-index` [3/py], `crewai` [3/py]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Recuento de estrellas inusual para su edad. Ofrece MCP stdio opcional; el ejemplo offline sin descarga es routing y no demuestra que se haya cargado un modelo; las probabilidades requieren evaluación….
 
 ### DeepSeek-V3 (`deepseek-v3`)
 
@@ -303,9 +304,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `diffusers` [11/modelos], `pytorch` [24/entrenamiento], `nemotron`, `warp` [26/simulacion]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Autenticarse en Hugging Face no concede por sí solo acceso al repositorio gated de Guardrail; las escenas generadas no prueban fidelidad física ni aptitud para….
 
+### Kev (`kev`)
+
+- **Repo:** https://github.com/jaredpalmer/kev · Apache-2.0 · nivel 3 · 60/100
+- **Qué es:** Una familia de modelos de decisión con pesos publicados y un servidor para integrarlos en aplicaciones.
+- **Cuándo elegirlo:** Casos: Clasificar una consulta ficticia de soporte entre acceso y facturación.; Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción. Evítalo si no tienes el hardware o no aceptas la licencia de los pesos.
+- **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md
+- **Primera prueba propuesta (no ejecutada):** Abre la demo del proyecto y plantea una clasificación simple con dos opciones sobre un mensaje ficticio. Éxito: La salida muestra las probabilidades de las opciones para que puedas compararlas.
+- **Combina con:** `scikit-learn` [24/entrenamiento], `pandas` [25/datos], `promptfoo` [23/observabilidad]
+
 ### Gemma (biblioteca JAX) (`gemma`)
 
-- **Repo:** https://github.com/google-deepmind/gemma · Apache-2.0 · nivel 3 · 53/100
+- **Repo:** https://github.com/google-deepmind/gemma · Apache-2.0 · nivel 3 · 52/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de Google DeepMind para la familia Gemma. Activa, con documentación en gemma-llm.readthedocs.io.
 - **Cuándo elegirlo:** Casos: chatear con un modelo Gemma en Python con JAX; ajustar Gemma con LoRA en GPU o TPU.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -316,7 +327,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Nemotron (NVIDIA) (`nemotron`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 45/100
+- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 44/100
 - **Qué es:** Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias).
 - **Cuándo elegirlo:** Casos: Explorar modelos abiertos de NVIDIA; Preparar un pipeline guiado de adaptación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin; hardware prerequisites; API de IA: opcional; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin.

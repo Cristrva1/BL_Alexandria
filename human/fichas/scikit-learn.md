@@ -34,6 +34,7 @@ Se instala con pip o conda; requiere Python reciente, NumPy y SciPy. La API de e
 | [MLflow](mlflow.md) | MLflow incluye autolog para scikit-learn que registra parámetros, métricas y modelos. | Instala mlflow; después llama a `mlflow.sklearn.autolog()` antes de entrenar. |
 | [ML for Beginners](ml-for-beginners.md) | El curso ML for Beginners enseña machine learning clásico con scikit-learn. | Sigue las lecciones con scikit-learn instalado. |
 | [pandas](pandas.md) | Combinación recíproca: pandas lo enlaza como «scikit-learn acepta DataFrames de pandas como entrada y puede devolver salidas en pandas con `set_output(transform="pandas")`». | Orden indicado desde pandas: Prepara los datos con pandas; después pásalos a los estimadores de scikit-learn. |
+| [Kev](kev.md) | Combinación recíproca: Kev lo enlaza como «Compara la clasificación con un modelo de referencia sencillo y la misma muestra de textos». | Orden indicado desde Kev: sin orden específico |
 
 **Notas:** No está pensado para deep learning ni GPU; para eso usa pytorch o jax.
 

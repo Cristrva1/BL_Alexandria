@@ -1,0 +1,39 @@
+{
+  "lote": "drive-2026-12-13",
+  "checked_at": "2026-12-13",
+  "added": [
+    {
+      "id": "kev",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "jaredpalmer/kev",
+      "github_id": 1375069862,
+      "stars": 10748,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13",
+      "archived": false,
+      "topics": [
+        "decision-model",
+        "jev",
+        "qwen3"
+      ],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
+    }
+  ],
+  "skipped": [],
+  "warnings": [
+    "kev: el comando de entrada «uv run --extra serve python -m kev.serve --run jaredpalmer/kev-0.8b@v1.0 --port 8008» no aparece en el README"
+  ],
+  "reciprocal": {
+    "scikit-learn": [
+      "kev"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

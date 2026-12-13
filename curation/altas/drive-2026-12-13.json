@@ -1,0 +1,71 @@
+{
+ "lote": "drive-2026-12-13",
+ "fecha": "2026-12-13",
+ "metodo": "Distribución oficial con versión, manifiesto, CI, tarjeta de modelo y demostración pública. Ejercicio con mensajes ficticios.",
+ "repos": [
+  {
+   "gh": "jaredpalmer/kev",
+   "id": "kev",
+   "name": "Kev",
+   "cat": 24,
+   "sub": "modelos",
+   "kind": "model",
+   "license": "Apache-2.0",
+   "setup": "heavy",
+   "one": "Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo.",
+   "how": "Combina una base Qwen con un adaptador y una capa que calcula las probabilidades de las opciones definidas por quien usa el modelo.",
+   "tags": [
+    "clasificación de texto",
+    "probabilidades",
+    "modelos locales"
+   ],
+   "goals": [
+    "datos",
+    "local"
+   ],
+   "url": "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+   "cmd": "uv run --extra serve python -m kev.serve --run jaredpalmer/kev-0.8b@v1.0 --port 8008",
+   "steps": [
+    "Empieza en la demostración que enlaza el proyecto. Usa un mensaje ficticio, como «Necesito recuperar mi contraseña», y opciones como soporte y facturación.",
+    "Comprueba que la salida asigna una probabilidad a cada opción. Repite con un mensaje ambiguo y revisa cómo se distribuyen las probabilidades.",
+    "Para probarlo en tu equipo descarga el código del repositorio oficial y sigue el apartado de instalación desde código fuente. Usa Python 3.12 o 3.13 con uv y el modelo 0.8B documentado para una primera prueba.",
+    "Desde la raíz, inicia el servidor con el comando de la tarjeta y prueba la misma pregunta con el ejemplo del proyecto. Comprueba el modelo y las etiquetas antes de integrar datos reales."
+   ],
+   "examples": [
+    "Clasificar una consulta ficticia de soporte entre acceso y facturación.",
+    "Probar si un texto inventado responde a una pregunta de opción múltiple y qué probabilidad devuelve para cada opción."
+   ],
+   "try": [
+    "Abre la demo del proyecto y plantea una clasificación simple con dos opciones sobre un mensaje ficticio.",
+    "La salida muestra las probabilidades de las opciones para que puedas compararlas."
+   ],
+   "caveat": "El paquete de nombre kev en PyPI pertenece a otro proyecto. Usa la distribución oficial y valida el rendimiento en casos propios antes de decidir automáticamente.",
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "supported",
+    "cost": "no_model_fee",
+    "hardware": "model_dependent",
+    "scope": "Demo pública o ejecución de referencia local del modelo 0.8B con textos ficticios.",
+    "api_note": "El proceso local expone su propia interfaz y no requiere una clave de API de IA para inferencia.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudar a preparar una aplicación. El proyecto documenta su propia API de decisiones y su propio servidor.",
+    "local_note": "La tarjeta de Kev-0.8B describe inferencia con CUDA o MLX. La primera ejecución descarga el modelo y su adaptador.",
+    "cost_note": "Código Apache-2.0 y pesos publicados. El proyecto ofrece una demostración pública. La instalación local usa los recursos de tu equipo.",
+    "hardware_note": "La demo requiere navegador. La ruta documentada de Kev-0.8B contempla Apple Silicon o una GPU CUDA de 4 GB compatible. Comprueba disco y memoria antes de descargar.",
+    "sources": [
+     "https://github.com/jaredpalmer/kev/blob/main/README.md",
+     "https://github.com/jaredpalmer/kev/blob/kev-1.0/docs/model-cards/kev-0.8b.md",
+     "https://github.com/jaredpalmer/kev/blob/kev-1.0/pyproject.toml",
+     "https://github.com/jaredpalmer/kev/releases/tag/kev-1.0",
+     "https://huggingface.co/spaces/jaredpalmer/kev",
+     "https://github.com/jaredpalmer/kev/actions/runs/49109756615",
+     "https://github.com/jaredpalmer/kev/security/advisories"
+    ]
+   },
+   "note": "Se contrastaron la publicación Kev 1.0, los pesos versionados, la tarjeta, el manifiesto y CI pública. La primera prueba está descrita, no se ejecutaron los pesos.",
+   "alt": []
+  }
+ ]
+}
