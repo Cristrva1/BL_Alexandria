@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-13. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-14. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -247,6 +247,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 1. Instala la superficie que vas a usar siguiendo la guía oficial; evita configurar varias a la vez.
 2. Abre una copia de prueba del proyecto. Autentica con ChatGPT o API y comprueba cuál está activa.
 3. Pide explicar un archivo y proponer un cambio pequeño. Revisa el diff y una prueba antes de integrarlo.
+4. Si GPT-6.3 Astra aparece en tu selector, prueba con un archivo de ejemplo. Pide un resultado concreto y una comprobación breve. Conserva la misma tarea y comprobación si quieres comparar con otro modelo.
 
 **Qué comprobar:** El cambio queda identificado en Git y la prueba indicada termina con el resultado esperado.
 
@@ -267,6 +268,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.
 - La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.
 - Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.
+- La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado.
 
 ### Comando: Comprobar el método de autenticación activo
 
@@ -280,6 +282,18 @@ Muestra el modo de autenticación activo y termina; no inicia una tarea.
 
 [Fuente del comando](https://learn.chatgpt.com/docs/cli/reference)
 
+### Comando: Abrir Codex CLI con GPT-6.3 Astra
+
+Dónde: Terminal en un proyecto de prueba, con Codex CLI autenticado y acceso a ese modelo
+
+```text
+codex -m gpt-6.3-astra
+```
+
+Inicia una sesión interactiva que solicita GPT-6.3 Astra.
+
+[Fuente del comando](https://learn.chatgpt.com/docs/models)
+
 Fichas del catálogo: [codex](fichas/codex.md)
 
 ### Fuentes
@@ -289,6 +303,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [De una referencia visual a un SVG o una escena 3D](https://learn.chatgpt.com/guides/svg-3d-design) · 2026-12-03
 - [Disponibilidad de plugins por aplicación](https://learn.chatgpt.com/docs/plugins) · 2026-12-03
 - [Entornos de Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) · 2026-12-05
+- [OpenAI, modelos disponibles y selección en Codex CLI](https://learn.chatgpt.com/docs/models) · 2026-12-14
+- [OpenAI, despliegue de GPT-6.3 Astra por superficie](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) · 2026-12-14
 
 <a id="claude-code"></a>
 

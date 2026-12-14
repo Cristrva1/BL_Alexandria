@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,9 +54,9 @@ Grupo **Catálogos de skills y plugins para agentes**: Awesome Agent Skills ocup
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Agentic Awesome Skills (AAS)](antigravity-awesome-skills.md) ⭐ recomendado | 68 | Si quieres el catálogo más grande de skills instalables para varios agentes. |
+| 1 | [Agentic Awesome Skills (AAS)](antigravity-awesome-skills.md) ⭐ recomendado | 69 | Si quieres el catálogo más grande de skills instalables para varios agentes. |
 | 2 | [Claude Code Plugins Directory](claude-plugins-official.md) | 63 | Si quieres solo plugins publicados por Anthropic. |
-| 3 | **Awesome Agent Skills** (esta ficha) | 53 | Si quieres skills en formato portable para varios agentes. |
+| 3 | **Awesome Agent Skills** (esta ficha) | 54 | Si quieres skills en formato portable para varios agentes. |
 | 4 | [wshobson/agents](wshobson-agents.md) | 50 | Si quieres subagentes y plugins listos para Claude Code por especialidad. |
 | 5 | [Awesome Claude Code](awesome-claude-code.md) | 48 | Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos. |
 

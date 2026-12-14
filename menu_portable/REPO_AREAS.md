@@ -744,7 +744,7 @@ Ejemplos de machine learning y entrenamiento desde cero.
 
 Explorar instrucciones generales y formas de trabajar con agentes.
 
-`agent-skills`, `agent-toolkit`, `andrej-karpathy-skills`, `anthropic-skills`, `antigravity-awesome-skills`, `autoskills`, `awesome-agent-skills`, `awesome-agents`, `awesome-claude-code`, `awesome-claude-code-subagents`, `awesome-copilot`, `bmad-method`, `book-to-skill`, `claude-code-hooks-mastery`, `claude-code-templates`, `claude-plugins-official`, `claude-token-efficient`, `codex-plugin-cc`, `ecc`, `elephant-goldfish-model`, `gemini-skills`, `google-skills`, `grok-plugin-claude-code`, `gstack`, `humans-md-plugins`, `plugins`, `ponytail`, `shadcn-improve`, `skills`, `spec-kit`, `superpowers`, `vercel-skills`, `wshobson-agents`
+`agent-skills`, `agent-toolkit`, `andrej-karpathy-skills`, `anthropic-skills`, `antigravity-awesome-skills`, `autoskills`, `awesome-agent-skills`, `awesome-agents`, `awesome-claude-code`, `awesome-claude-code-subagents`, `awesome-copilot`, `bmad-method`, `book-to-skill`, `claude-code-hooks-mastery`, `claude-code-templates`, `claude-plugins-official`, `claude-token-efficient`, `codex-plugin-cc`, `ecc`, `elephant-goldfish-model`, `gemini-skills`, `google-skills`, `grok-plugin-claude-code`, `gstack`, `humans-md-plugins`, `openclaw-agent-skills`, `plugins`, `ponytail`, `shadcn-improve`, `skills`, `spec-kit`, `superpowers`, `vercel-skills`, `wshobson-agents`
 
 ### Skills por oficio y especialidad
 

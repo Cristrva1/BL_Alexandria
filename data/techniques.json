@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "areas": [
     {
       "id": "agentes",
@@ -555,7 +555,9 @@
         "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
         "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.",
         "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.",
-        "Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado."
+        "Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.",
+        "Si hay una especificación grande, prepara un primer ticket que cubra un recorrido completo y pequeño. Por ejemplo, crear una nota ficticia y verla en la lista. Declara el resultado que lo da por terminado y qué ticket depende de él antes de repartir trabajo.",
+        "Si Codex trabaja en una subcarpeta, indica desde qué carpeta se inició la sesión y qué instrucciones de AGENTS.md se aplican allí. Pide al revisor que compruebe el criterio desde esa misma ruta."
       ],
       "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
       "caution": "Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.",
@@ -588,6 +590,14 @@
         {
           "title": "Anthropic: criterios concretos y evaluación separada",
           "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+        },
+        {
+          "title": "Matt Pocock, dividir una especificación en tickets con dependencias",
+          "url": "https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/to-tickets/SKILL.md"
+        },
+        {
+          "title": "OpenAI, descubrimiento y alcance de AGENTS.md",
+          "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
         }
       ],
       "commands": []
@@ -2016,7 +2026,8 @@
         "Ejecútalos con cada modelo nuevo y anota aciertos, costo y tiempo por tarea.",
         "Usa siempre la misma prueba para comparar modelos entre sí.",
         "Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.",
-        "Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado."
+        "Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.",
+        "Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable."
       ],
       "why": "Decides con datos propios en lugar de con benchmarks ajenos o impresiones.",
       "caution": "Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.",
@@ -2045,6 +2056,14 @@
         {
           "title": "Anthropic, verificar el resultado que deja un agente",
           "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+        },
+        {
+          "title": "OpenAI, evaluar habilidades de agentes con pruebas repetibles",
+          "url": "https://developers.openai.com/blog/eval-skills"
+        },
+        {
+          "title": "OpenAI, buenas prácticas para evaluaciones",
+          "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
         }
       ],
       "commands": []
@@ -2758,7 +2777,8 @@
         "Para encontrar preguntas largas, filtra las consultas con la opción Custom (regex) y la expresión ^\\S+(\\s+\\S+){3,}$, que deja las de cuatro palabras o más. Search Console usa la sintaxis RE2.",
         "Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.",
         "Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.",
-        "Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas."
+        "Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas.",
+        "Al medir el cambio, filtra la misma página y la misma consulta en Search Console. Compara dos periodos de igual duración y anota clics e impresiones por separado. Registra cuándo publicaste para distinguir los periodos."
       ],
       "why": "Actualizar lo que casi funciona suele rendir más que crear contenido nuevo desde cero.",
       "caution": "No copies textos de la competencia y, si conectas un servicio externo a Search Console, revisa qué permisos pide.",
@@ -2784,6 +2804,10 @@
         {
           "title": "Carrusel con seis hábitos de SEO con IA",
           "url": "https://www.instagram.com/p/DfQKl35CDD2/"
+        },
+        {
+          "title": "Google Search Central, comparar periodos y páginas en Search Console",
+          "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
         }
       ],
       "commands": []
@@ -3969,7 +3993,8 @@
         "Dibuja dos recorridos. En el primero, carga los documentos de prueba, sepáralos en fragmentos y registra qué texto quedó indexado. En el segundo, sigue una pregunta desde el buscador hasta los fragmentos y la respuesta.",
         "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
         "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
-        "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones."
+        "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.",
+        "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta."
       ],
       "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
       "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
@@ -3991,6 +4016,10 @@
         {
           "title": "Microsoft Learn, diseño de las fases de un sistema RAG",
           "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide"
+        },
+        {
+          "title": "Microsoft Learn, búsqueda por texto, por significado y combinada",
+          "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
         }
       ],
       "commands": []

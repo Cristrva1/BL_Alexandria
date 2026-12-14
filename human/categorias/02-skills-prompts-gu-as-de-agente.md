@@ -4,7 +4,7 @@
 
 Catálogos de skills, plugins y métodos generales de desarrollo. Elige según tu cliente y consulta las especialidades de diseño o negocio en su sala específica.
 
-34 repos · 2 secciones
+35 repos · 2 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Catálogos y marketplaces de skills](#catálogos-y-marketplaces-de-skills) — 16 repos
-- [Metodologías y harness para agentes de código](#metodologías-y-harness-para-agentes-de-código) — 18 repos
+- [Metodologías y harness para agentes de código](#metodologías-y-harness-para-agentes-de-código) — 19 repos
 
 ## Catálogos y marketplaces de skills
 
@@ -62,6 +62,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [claude-token-efficient](../fichas/claude-token-efficient.md) | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de respuestas y contexto. | Tu objetivo encaja con estos ejemplos: Reducir respuestas repetitivas en una sesión larga; Mantener un estilo de comunicación conciso para tareas de código | Sin clave propia de API de IA en la ruta básica |
 | [claude-code-hooks-mastery](../fichas/claude-code-hooks-mastery.md) | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar comprobaciones en su flujo de trabajo. | Tu objetivo encaja con estos ejemplos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla | API de IA opcional |
 | [agent-toolkit](../fichas/agent-toolkit.md) | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code en tareas de desarrollo, documentación y planificación. | Tu objetivo encaja con estos ejemplos: Aclarar una petición ambigua antes de programar; Documentar el contrato entre frontend y backend | Sin clave propia de API de IA en la ruta básica |
+| [OpenClaw Agent Skills](../fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Tu objetivo encaja con estos ejemplos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario. | Sin clave propia de API de IA en la ruta básica |
 | [grok-plugin-claude-code](../fichas/grok-plugin-claude-code.md) | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar. | Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code | API: por confirmar |
 | [HUMANS.md Plugins](../fichas/humans-md-plugins.md) | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin. | Tu objetivo encaja con estos ejemplos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles. | Sin clave propia de API de IA en la ruta básica |
 

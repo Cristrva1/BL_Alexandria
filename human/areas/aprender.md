@@ -4,7 +4,7 @@
 
 Comprende conceptos, practica con ejemplos y elige instrucciones que mejoren el trabajo de tus agentes.
 
-103 repos únicos · 5 subcategorías. [Ver en el explorador](../../docs/index.html#/area/aprender).
+104 repos únicos · 5 subcategorías. [Ver en el explorador](../../docs/index.html#/area/aprender).
 
 ## Opciones para empezar
 
@@ -77,7 +77,7 @@ Ejemplos de machine learning y entrenamiento desde cero.
 
 Explorar instrucciones generales y formas de trabajar con agentes.
 
-[Explorar 33 repos](../../docs/index.html#/explorar?area=aprender&topic=aprender-metodos)
+[Explorar 34 repos](../../docs/index.html#/explorar?area=aprender&topic=aprender-metodos)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -106,6 +106,7 @@ Explorar instrucciones generales y formas de trabajar con agentes.
 | [gstack](../fichas/gstack.md) | Conjunto de skills y herramientas para organizar planificación, implementación, revisión y pruebas con Claude Code. | Sin clave propia de API de IA en la ruta básica |
 | [HUMANS.md Plugins](../fichas/humans-md-plugins.md) | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin. | Sin clave propia de API de IA en la ruta básica |
 | [Improve de shadcn](../fichas/shadcn-improve.md) | Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana. | Sin clave propia de API de IA en la ruta básica |
+| [OpenClaw Agent Skills](../fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Sin clave propia de API de IA en la ruta básica |
 | [plugins](../fichas/plugins.md) | Especificación y colección oficial de plugins de Cursor para estudiar e instalar extensiones de ese agente. | Sin clave propia de API de IA en la ruta básica |
 | [Ponytail](../fichas/ponytail.md) | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace falta o si ya existe. | Sin clave propia de API de IA en la ruta básica |
 | [skills](../fichas/google-skills.md) | Colección de skills para trabajar con productos y tecnologías de Google desde agentes de programación compatibles. | Sin clave propia de API de IA en la ruta básica |

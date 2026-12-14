@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 988 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 989 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -326,7 +326,7 @@
    "title": "Skills, plugins y métodos para agentes",
    "desc": "Catálogos de skills, plugins y métodos generales de desarrollo. Elige según tu cliente y consulta las especialidades de diseño o negocio en su sala específica.",
    "file": "human/categorias/02-skills-prompts-gu-as-de-agente.md",
-   "count": 34,
+   "count": 35,
    "subs": [
     {
      "key": "catalogos",
@@ -3520,7 +3520,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 48,
    "complejidad": 1
   },
   {
@@ -3605,7 +3605,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 69,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3687,7 +3687,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 67,
    "complejidad": 1
   },
   {
@@ -3727,7 +3727,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3806,7 +3806,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -17980,7 +17980,7 @@
     "claude"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 48,
    "complejidad": 1
   },
   {
@@ -21638,7 +21638,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 31,
+   "puntuacion": 32,
    "complejidad": 1
   },
   {
@@ -22381,7 +22381,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -41684,6 +41684,46 @@
    ],
    "puntuacion": 60,
    "complejidad": 3
+  },
+  {
+   "id": "openclaw-agent-skills",
+   "name": "OpenClaw Agent Skills",
+   "cat": 2,
+   "sub": "metodologia",
+   "role": "skill",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "habilidades",
+    "pruebas de comportamiento",
+    "revisión de cambios"
+   ],
+   "stars": 1132,
+   "gh": "openclaw/agent-skills",
+   "lib": false,
+   "pick": false,
+   "one": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+   "alt": [],
+   "doc": "human/fichas/openclaw-agent-skills.md",
+   "github_id": 1246722622,
+   "lang": "Python",
+   "license": "MIT",
+   "added_at": "2026-12-14",
+   "github_checked": "2026-12-14",
+   "goals": [
+    "programar",
+    "skills"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex"
+   ],
+   "puntuacion": 52,
+   "complejidad": 1
   }
  ],
  "discovery": {

@@ -1,0 +1,72 @@
+{
+ "lote": "drive-2026-12-14",
+ "fecha": "2026-12-14",
+ "metodo": "Identidad y versiones oficiales, revisión del comando de inventario, manifiesto y validación pública del proyecto.",
+ "repos": [
+  {
+   "gh": "openclaw/agent-skills",
+   "id": "openclaw-agent-skills",
+   "cat": 2,
+   "sub": "metodologia",
+   "kind": "skill",
+   "name": "OpenClaw Agent Skills",
+   "license": "MIT",
+   "setup": "easy",
+   "one": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+   "how": "Organiza instrucciones de trabajo por habilidad, con ejemplos y utilidades separadas según la tarea.",
+   "tags": [
+    "habilidades",
+    "pruebas de comportamiento",
+    "revisión de cambios"
+   ],
+   "goals": [
+    "programar",
+    "skills"
+   ],
+   "url": "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+   "cmd": "scripts/install-skills --list",
+   "steps": [
+    "Abre la publicación oficial y lee el listado. Empieza por behavior-validator, que describe cómo comprobar el resultado que ve una persona.",
+    "Si prefieres la terminal, descarga el código de esa versión. Desde su carpeta, usa el comando de inventario en macOS o Linux con Python 3 disponible.",
+    "Comprueba que el listado incluye behavior-validator. Abre su plantilla y anota una acción sobre una aplicación ficticia y el resultado que esperas observar.",
+    "Si decides usar una habilidad, selecciona únicamente la que revisaste. Verifica por separado los permisos de las habilidades que conectan servicios, consultan sesiones o publican evidencia."
+   ],
+   "examples": [
+    "Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.",
+    "Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario."
+   ],
+   "try": [
+    "Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla.",
+    "Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "host",
+    "codex": "host",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "choice",
+    "hardware": "ordinary",
+    "scope": "Lectura e inventario de habilidades y primer ejercicio manual con datos ficticios.",
+    "api_note": "Consultar el inventario o escribir una prueba a mano no requiere una clave de API.",
+    "subscription_note": "El repositorio documenta instalación selectiva en Codex y Claude Code. El uso de un agente depende del acceso de esa cuenta.",
+    "local_note": "La lectura del material y el inventario se hacen sin modelo. La ejecución posterior depende del agente y la habilidad.",
+    "cost_note": "Código MIT. La primera prueba documental puede hacerse sin compra. Los servicios conectados por cada habilidad tienen condiciones propias.",
+    "hardware_note": "Navegador para la lectura. Para el comando, una terminal compatible con Git y Python 3.",
+    "sources": [
+     "https://github.com/openclaw/agent-skills/blob/main/README.md",
+     "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+     "https://github.com/openclaw/agent-skills/blob/v0.9.1/scripts/install-skills",
+     "https://github.com/openclaw/agent-skills/blob/v0.9.1/skills/behavior-validator/SKILL.md",
+     "https://github.com/openclaw/agent-skills/blob/v0.9.1/package.json",
+     "https://github.com/openclaw/agent-skills/releases/tag/v0.9.1",
+     "https://github.com/openclaw/agent-skills/actions/runs/49147883210",
+     "https://github.com/openclaw/agent-skills/security/advisories"
+    ]
+   },
+   "caveat": "Cada habilidad tiene permisos distintos. Usa materiales ficticios al probar y revisa qué puede leer, editar o publicar antes de activarla.",
+   "note": "Se revisaron el comando de inventario y una ejecución pública de la validación del proyecto. Ejercicio documental propuesto.",
+   "alt": []
+  }
+ ]
+}

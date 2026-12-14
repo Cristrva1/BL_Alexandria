@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-13 · 988 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-14 · 989 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **988 repos** de IA y
+proyecto concreto. Tienes un menú curado de **989 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -234,7 +234,7 @@ Detalle: `REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.m
 - `trigger-dev` [P|hyb|M|?] — Plataforma para tareas en segundo plano y agentes de IA duraderos escritos en TypeScript. — tags: automation,agents,typescript — alt: windmill,kestra
 - `windmill` [P|loc|M|+] — Plataforma code-first de workflows, scripts y apps internas, auto-hospedable y muy rápida. — tags: automation,agents,rust,docker — alt: kestra,trigger-dev
 
-### 2. Skills, plugins y métodos para agentes (34)
+### 2. Skills, plugins y métodos para agentes (35)
 Detalle: `REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md`
 
 - `agent-skills` [S|loc|E|+] — Colección de Addy Osmani con skills de ingeniería para especificar, planificar, construir, verificar y revisar — tags: skills,coding-agent — alt: superpowers
@@ -263,6 +263,7 @@ Detalle: `REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md`
 - `grok-plugin-claude-code` [S|cld|E|+] — Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar. — tags: metodologia,ai-agents,claude-code,grok,grok-cli,plugin,xai,javascript — prov: xai — tools: claude-code
 - `gstack` [S|loc|M|+] — Conjunto de skills y herramientas para organizar planificación, implementación, revisión y pruebas con Claude — tags: metodologia,skill,typescript — alt: superpowers,ecc
 - `humans-md-plugins` [S|loc|M|?] — Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el p
+- `openclaw-agent-skills` [S|loc|E|+] — Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar u — tags: habilidades,pruebas de comportamiento,revisión de cambios
 - `plugins` [D|loc|E|?] — Especificación y colección oficial de plugins de Cursor para estudiar e instalar extensiones de ese agente. — tags: catalogos,reference,typescript
 - `ponytail` [S|loc|E|+] — Skill que lleva a tu agente de código a escribir solo lo necesario: antes de añadir código comprueba si hace f — tags: skills,coding-agent
 - `shadcn-improve` [S|loc|M|?] — Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión

@@ -808,6 +808,36 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Qué comprobar:** El agente puede leer y explicar esa preferencia sin cargar notas reales.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
+## `openclaw-agent-skills`
+role=skill · exec=local · setup=easy · mcp=False · prov=— · tags=habilidades,pruebas de comportamiento,revisión de cambios
+
+**Qué es:** Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.
+**Stack:** Python, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. Consultar el inventario o escribir una prueba a mano no requiere una clave de API.
+- Claude Code: Dentro del agente: skills o instrucciones
+- Codex: Dentro del agente: skills o instrucciones
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La lectura del material y el inventario se hacen sin modelo. La ejecución posterior depende del agente y la habilidad.
+- Coste: El coste depende del proveedor o la ruta. Código MIT. La primera prueba documental puede hacerse sin compra. Los servicios conectados por cada habilidad tienen condiciones propias.
+- Equipo: Equipo normal; revisar dependencias. Navegador para la lectura. Para el comando, una terminal compatible con Git y Python 3.
+**Repo:** https://github.com/openclaw/agent-skills
+
+**Instalación** [+]:
+
+```
+scripts/install-skills --list
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario.
+**Evita si:** no usas un agente compatible con skills
+**Primera prueba propuesta:** Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla.
+**Qué comprobar:** Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `openclaw`, `codex`, `claude-code`
+
 ## `plugins`
 role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=catalogos,reference,typescript
 

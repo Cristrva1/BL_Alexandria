@@ -22,7 +22,7 @@
     {
       "num": 2,
       "title": "Skills, plugins y métodos para agentes",
-      "count": 34
+      "count": 35
     },
     {
       "num": 3,
@@ -6555,6 +6555,7 @@
             "grok-plugin-claude-code",
             "gstack",
             "humans-md-plugins",
+            "openclaw-agent-skills",
             "plugins",
             "ponytail",
             "shadcn-improve",
@@ -6564,7 +6565,7 @@
             "vercel-skills",
             "wshobson-agents"
           ],
-          "count": 33
+          "count": 34
         },
         {
           "id": "aprender-especialidades",
@@ -6702,6 +6703,7 @@
         "nanochat",
         "openai-cookbook",
         "openai-math",
+        "openclaw-agent-skills",
         "plugins",
         "ponytail",
         "prompt-engineering-guide",
@@ -6726,7 +6728,7 @@
         "vercel-skills",
         "wshobson-agents"
       ],
-      "count": 103
+      "count": 104
     },
     {
       "id": "configurar-claude-code",
@@ -16305,7 +16307,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 68,
+      "puntuacion": 69,
       "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
       "mcp": true,
       "prov": [],
@@ -16553,7 +16555,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 53,
+      "puntuacion": 54,
       "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
       "mcp": false,
       "prov": [],
@@ -17020,7 +17022,7 @@
       "exec": "cloud",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 47,
+      "puntuacion": 48,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -17141,7 +17143,7 @@
       "exec": "cloud",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 66,
+      "puntuacion": 67,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -17508,7 +17510,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 31,
+      "puntuacion": 32,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -17864,7 +17866,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 47,
+      "puntuacion": 48,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -18240,7 +18242,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 67,
+      "puntuacion": 68,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -18974,6 +18976,131 @@
       "alt": []
     },
     {
+      "id": "openclaw-agent-skills",
+      "name": "OpenClaw Agent Skills",
+      "cat": 2,
+      "role": "skill",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 52,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "habilidades",
+        "pruebas de comportamiento",
+        "revisión de cambios"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "host",
+        "codex": "host",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Lectura e inventario de habilidades y primer ejercicio manual con datos ficticios.",
+        "api_note": "Consultar el inventario o escribir una prueba a mano no requiere una clave de API.",
+        "subscription_note": "El repositorio documenta instalación selectiva en Codex y Claude Code. El uso de un agente depende del acceso de esa cuenta.",
+        "local_note": "La lectura del material y el inventario se hacen sin modelo. La ejecución posterior depende del agente y la habilidad.",
+        "cost_note": "Código MIT. La primera prueba documental puede hacerse sin compra. Los servicios conectados por cada habilidad tienen condiciones propias.",
+        "hardware_note": "Navegador para la lectura. Para el comando, una terminal compatible con Git y Python 3.",
+        "checked_at": "2026-12-14",
+        "review": "documented",
+        "sources": [
+          "https://github.com/openclaw/agent-skills/blob/main/README.md",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/scripts/install-skills",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/skills/behavior-validator/SKILL.md",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/package.json",
+          "https://github.com/openclaw/agent-skills/releases/tag/v0.9.1",
+          "https://github.com/openclaw/agent-skills/actions/runs/49147883210",
+          "https://github.com/openclaw/agent-skills/security/advisories"
+        ],
+        "mode": "agent_extension",
+        "source_blob_sha": "04ee5f939fefe6bd4c5e9cd842bdf345b3ce52b0"
+      },
+      "getting_started": {
+        "kind": "skill",
+        "audience": "agent",
+        "prerequisites": [
+          "El agente compatible indicado por el proyecto y acceso activo al modelo de ese agente."
+        ],
+        "steps": [
+          "Abre la publicación oficial y lee el listado. Empieza por behavior-validator, que describe cómo comprobar el resultado que ve una persona.",
+          "Si prefieres la terminal, descarga el código de esa versión. Desde su carpeta, usa el comando de inventario en macOS o Linux con Python 3 disponible.",
+          "Comprueba que el listado incluye behavior-validator. Abre su plantilla y anota una acción sobre una aplicación ficticia y el resultado que esperas observar.",
+          "Si decides usar una habilidad, selecciona únicamente la que revisaste. Verifica por separado los permisos de las habilidades que conectan servicios, consultan sesiones o publican evidencia."
+        ],
+        "command": "scripts/install-skills --list",
+        "command_status": "documented",
+        "entry_url": "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+        "source": "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+        "checked_at": "2026-12-14",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla.",
+        "success": "Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-14",
+        "source": "https://github.com/openclaw/agent-skills/blob/main/README.md",
+        "source_blob_sha": "04ee5f939fefe6bd4c5e9cd842bdf345b3ce52b0",
+        "previous_category": [
+          2,
+          "metodologia"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se revisaron el comando de inventario y una ejecución pública de la validación del proyecto. Ejercicio documental propuesto.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "desc": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "stack": "Python, package.json",
+      "repo": "https://github.com/openclaw/agent-skills",
+      "install": "scripts/install-skills --list",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario.",
+      "avoid_if": "no usas un agente compatible con skills",
+      "combines_with": [
+        "openclaw",
+        "codex",
+        "claude-code"
+      ],
+      "alt": []
+    },
+    {
       "id": "plugins",
       "name": "plugins",
       "cat": 2,
@@ -19328,7 +19455,7 @@
       "exec": "cloud",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 62,
+      "puntuacion": 61,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -127250,19 +127377,20 @@
         "codex": "host",
         "cost": "choice",
         "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
+        "scope": "Primera prueba de edición y exportación local. La herramienta de IA y las funciones alojadas tienen acceso y consumo propios.",
         "api_note": "El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados",
         "subscription_note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
         "local_note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
-        "cost_note": "El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados",
+        "cost_note": "El motor y la exportación local por CLI están disponibles con licencia Apache-2.0. HyperFrames Studio ofrece un plan gratuito. Al 14 de diciembre de 2026, la página oficial muestra HyperFrames Pro por 25 USD al mes con créditos para generación. Es un plan separado de HeyGen y del agente que uses.",
         "hardware_note": "Node 22+; FFmpeg; composición pequeña; agente opcional",
-        "checked_at": "2026-12-13",
+        "checked_at": "2026-12-14",
         "review": "documented",
         "sources": [
           "https://github.com/heygen-com/hyperframes/blob/main/README.md",
           "https://hyperframes.heygen.com/quickstart",
           "https://hyperframes.heygen.com/tools/ai-motion-graphics",
-          "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41"
+          "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41",
+          "https://hyperframes.studio/pricing"
         ],
         "source_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
         "antigravity": "host"
@@ -127281,7 +127409,8 @@
           "Abre la guía oficial y prepara una carpeta de prueba con Node.js 22 o posterior y FFmpeg.",
           "Prepara una composición con una tarjeta de título inventada. Puedes usar las instrucciones de tu agente o trabajar directamente sobre la composición.",
           "Abre la vista previa del proyecto. Cambia una sola palabra del título y comprueba que el texto se actualiza en la vista previa.",
-          "Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido."
+          "Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido.",
+          "Si eliges Studio, revisa en precios qué funciones usan créditos y qué plan estás abriendo. El ejercicio de vista previa y exportación local sigue la ruta del CLI."
         ],
         "command": "npx hyperframes preview",
         "command_language": "shell",
