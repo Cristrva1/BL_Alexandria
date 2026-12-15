@@ -493,8 +493,8 @@ git clone https://github.com/PawanOsman/OpenCursor.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales
+**Evita si:** necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo
 **Primera prueba propuesta:** Instala la extensión y usa un modelo local o cuenta para explicar un archivo antes de permitir comandos
 **Qué comprobar:** Puedes revisar contexto enviado, modelo y diff propuesto
 Revisión documental individual; instalación no ejecutada por Alexandría.

@@ -4,6 +4,12 @@
 
 > Skill para crear videos de presentación de productos con un agente de código, composición, música y revisión visual.
 
+## Cuándo elegir esta ficha
+
+El proyecto documenta previsualización, edición de escenas y comentarios por fotograma en Studio, con interfaz en español. Es una diferencia frente al vídeo rápido de Brag o al montaje en Remotion de Video Shotcraft.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/alchaincyf/huashu-motion) · [Fuente 2](https://github.com/latent-spaces/brag) · [Fuente 3](https://github.com/Vincentwei1021/video-shotcraft)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 2.7k | MIT | JavaScript | 2026-11-14 |
@@ -102,7 +108,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Prototipar una presentación de producto; Explorar estilos de motion graphics | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos | solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion |
 
 **Limitaciones:** Documenta Claude Code y Codex; comercial-grade es una descripción del autor y la licencia GSAP y fuentes siguen aplicándose
 

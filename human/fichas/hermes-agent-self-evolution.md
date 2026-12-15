@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 5.7k | — | Python | 2026-11-14 |
+| 5.7k | MIT | Python | 2026-11-14 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 📚 librería/SDK · **Setup** 🟡 medio
 
@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO VERIFICADO]. Es temprana: solo está implementada la fase 1 y el último push es de junio de 2026.
+Proyecto de investigación de Nous Research que usa DSPy y GEPA para proponer mejoras en Hermes Agent. El archivo LICENSE del proyecto y el manifiesto de Python declaran MIT. Las evaluaciones locales históricas no demuestran el rendimiento de una versión actual.
 
 ## ¿Qué hace?
 
-Lee una skill (SKILL.md) de Hermes Agent, genera un dataset de evaluación (sintético o a partir de historial real de sesiones de Claude Code, Copilot y Hermes) y usa GEPA para proponer y seleccionar variantes mejores a partir de trazas de ejecución. El resultado se propone como PR contra hermes-agent. La optimización de descripciones de herramientas, prompts de sistema y código está planificada pero sin implementar.
+Compara variantes de las instrucciones de Hermes Agent a partir de ejemplos y trazas de evaluación. El proyecto distingue los ensayos de investigación de la validación de mejoras en una instalación actual.
 
 ## ¿Cómo lo hace?
 
@@ -34,11 +34,11 @@ Paquete Python que se instala desde el código fuente (`pip install -e ".[dev]"`
 | [DSPy](dspy.md) | Motor de optimización (DSPy + GEPA) sobre el que está construida. | Se instala como dependencia; consulta la documentación de GEPA en DSPy para entender los parámetros. |
 | [Claude Code](claude-code.md) | Su historial de sesiones puede servir como fuente de evaluación real (`--eval-source sessiondb`). | Úsalo solo si aceptas que esas sesiones se procesen con un LLM externo. |
 
-**Notas:** Sin alternativas declaradas. Sin archivo de licencia en el repositorio.
+**Notas:** El alcance es experimental. Revisa las evaluaciones correspondientes a la versión y tarea que te interesan. Revisión de licencia del 14 de diciembre de 2026. El archivo LICENSE atribuye el proyecto a Nous Research y el manifiesto confirma MIT. Esta conclusión se basa en archivos propios del proyecto, independientemente de la licencia de GEPA.
 
 Estado en GitHub: activo · último push 2026-06-17 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md) · [2](https://github.com/NousResearch/hermes-agent) · [3](https://dspy.ai/api/optimizers/GEPA/overview/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md) · [2](https://github.com/NousResearch/hermes-agent) · [3](https://dspy.ai/api/optimizers/GEPA/overview/) · [4](https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/LICENSE) · [5](https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/pyproject.toml#L10) · [6](https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/README.md#L1-L7)</sub>
 
 ## Acceso, coste y equipo
 

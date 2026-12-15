@@ -179,8 +179,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres ordenar el estudio de hojas de cálculo, SQL, visualización y otras habilidades de análisis
+**Evita si:** necesitas un curso evaluado o confirmar que cada enlace y requisito profesional está vigente
 **Primera prueba propuesta:** Elige SQL o una hoja de cálculo y resuelve una pregunta con una tabla ficticia
 **Qué comprobar:** Puedes explicar dato de entrada, cálculo y resultado
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -768,8 +768,8 @@ cp .env.example .env          # sensible defaults — no keys needed
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres distinguir en una demostración las observaciones públicas de los escenarios simulados
+**Evita si:** necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet
 **Primera prueba propuesta:** Consulta un resumen del estado observado y separa los eventos de los escenarios generados
 **Qué comprobar:** Cada evento tiene origen y los escenarios se identifican como hipótesis
 Revisión documental individual; instalación no ejecutada por Alexandría.

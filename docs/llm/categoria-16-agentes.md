@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 74/100
 - **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
-- **Cuándo elegirlo:** Casos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio.
+- **Cuándo elegirlo:** Necesitas una referencia documental para clasificar los componentes de software de tu propiedad. Evítalo si necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node y npm; agente; herramientas nativas solo según formato; programa propio; hardware prerequisites; API de IA: no; Node y npm; agente; herramientas nativas solo según formato; programa propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx rea-agents setup` — fuente: https://github.com/morluto/rea/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Analiza estáticamente un pequeño proyecto JavaScript propio y revisa el informe y sus rutas de archivos Éxito: Puedes contrastar cada elemento con el código del proyecto

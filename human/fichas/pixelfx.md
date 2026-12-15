@@ -4,6 +4,12 @@
 
 > Colección de efectos de pixel art hechos con código y una skill para ayudar a generar efectos propios.
 
+## Cuándo elegir esta ficha
+
+El catálogo de efectos de píxeles incluye código por efecto. Tiene valor como referencia visual aunque las cifras de popularidad no permitan comprobar la adopción.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/patch-gg/pixelfx)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 7.5k | MIT | JavaScript | 2026-11-14 |
@@ -102,7 +108,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Añadir un efecto a un juego; Preparar una hoja de sprites | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| buscas una referencia visual y fragmentos de código para efectos de arte de píxeles | necesitas un editor completo o una garantía de rendimiento en tu motor de juego |
 
 **Limitaciones:** Documenta plugin de Claude Code; no es necesario publicar el juego para usar o estudiar un efecto existente
 

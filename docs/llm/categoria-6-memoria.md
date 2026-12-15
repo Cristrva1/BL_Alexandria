@@ -124,7 +124,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### supermemory (`supermemory`)
 
 - **Repo:** https://github.com/supermemoryai/supermemory · MIT · nivel 1 · 61/100 · alternativa en «Capas de memoria para apps y agentes de IA»
-- **Qué es:** Motor de memoria y contexto para IA de Supermemory, que se define como laboratorio de investigación. El repositorio es MIT (servidor en versión 0.0.x) y el servicio principal es una API alojada; afirma ser el n.º 1 en LongMemEval, LoCoMo y…
+- **Qué es:** Motor de memoria y contexto para aplicaciones de IA con una API alojada. El proyecto afirma ocupar el primer lugar en LongMemEval, LoCoMo y ConvoMem.
 - **Cuándo elegirlo:** Casos: Conservar contexto entre agentes; Buscar documentos y recuerdos de un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; Node.js para ruta local; modelo elegido; cuenta para Cloud; hardware prerequisites; API de IA: depends; Node.js para ruta local; modelo elegido; cuenta para Cloud.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx supermemory local` — fuente: https://github.com/supermemoryai/supermemory/blob/main/README.md

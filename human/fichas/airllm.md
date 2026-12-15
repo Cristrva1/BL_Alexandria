@@ -32,11 +32,11 @@ Divide el modelo en capas guardadas en disco y las carga una a una durante la in
 |---|---|---|
 | [llmfit](llmfit.md) | Comprobar si un modelo cabe en memoria de forma normal antes de recurrir a la carga por capas, mucho más lenta (combinación por arquitectura). | Ejecuta llmfit primero; usa AirLLM solo si el modelo no cabe. |
 | [Transformers](transformers.md) | AirLLM se usa de forma similar a un modelo de transformers y algunos modelos requieren versiones recientes de esta biblioteca. | Instala la versión de transformers que exige el modelo antes de AirLLM. |
-| [PEFT](peft.md) | Entrenar adaptadores con pesos congelados por capas (combinación por arquitectura; [DATO NO VERIFICADO: si usa PEFT internamente]). | Fija las versiones de PEFT y transformers en el mismo entorno. |
+| [PEFT](peft.md) | El ejemplo training/qlora.py de AirLLM usa PEFT para crear o cargar adaptadores LoRA. El entrenamiento por capas de AirLLM emplea su propio mecanismo de guardado. | Elige el ejemplo QLoRA si necesitas trabajar con PEFT. Revisa las versiones de sus dependencias y el formato de los adaptadores antes de intentar reutilizar pesos. |
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v4.0.0 (2026-09-05) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/lyogavin/airllm/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/lyogavin/airllm/blob/main/README.md) · [2](https://github.com/lyogavin/airllm/blob/main/training/qlora.py#L347-L370) · [3](https://github.com/lyogavin/airllm/blob/main/air_llm/airllm/airllm_lora.py#L370-L378) · [4](https://github.com/huggingface/peft/blob/main/README.md#quickstart)</sub>
 
 ## Acceso, coste y equipo
 

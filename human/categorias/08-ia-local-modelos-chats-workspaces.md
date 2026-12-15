@@ -67,7 +67,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [PrivateGPT](../fichas/private-gpt.md) | Capa de API completa para apps de IA privadas sobre modelos locales: RAG, herramientas y MCP. | Tu objetivo encaja con estos ejemplos: Construir una API privada sobre documentos; Usar un modelo local como backend de programación | Depende de la ruta elegida |
 | [Khoj](../fichas/khoj.md) | Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con agentes y automatizaciones. | Tu objetivo encaja con estos ejemplos: Consultar notas desde Obsidian; Crear un asistente de investigación personal | Depende de la ruta elegida |
 | [Hermes Desktop](../fichas/hermes-desktop.md) | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | Tu objetivo encaja con estos ejemplos: Usar Hermes desde una interfaz de escritorio; Consultar una instancia remota de Hermes | Depende de la ruta elegida |
-| [Claude Second Brain](../fichas/claude-second-brain.md) | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local. | quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta | Sin clave propia de API de IA en la ruta básica |
+| [Claude Second Brain](../fichas/claude-second-brain.md) | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local. | quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git | Sin clave propia de API de IA en la ruta básica |
 
 ## NotebookLM: alternativas y clientes
 

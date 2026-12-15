@@ -42,11 +42,11 @@ Contenido en Markdown en el repositorio, sitio web (frontendchecklist.io) y serv
 | [Chrome DevTools MCP](chrome-devtools-mcp.md) | Comprobar en un navegador real lo que señalan las reglas (combinación por arquitectura). | Ambos MCP en el mismo agente. |
 | [modern-web-guidance](modern-web-guidance.md) | Pautas de implementación moderna para corregir lo que la lista detecta (combinación por arquitectura). | Independientes. |
 
-**Notas:** El servidor MCP es un servicio alojado de terceros [DATO NO VERIFICADO: política de datos].
+**Notas:** La política de privacidad del servicio indica que el cliente de IA envía al servidor MCP alojado las entradas autorizadas, que pueden incluir fragmentos de código, consultas y direcciones web. Las revisiones de páginas públicas también generan una solicitud al sitio de destino. Revisa las políticas del servicio y de tu cliente antes de compartir contenido.
 
 Estado en GitHub: activo · último push 2026-10-31 · última versión publicada v2.0 (2026-05-30) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md) · [2](https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/README.md#L25) · [3](https://frontendchecklist.io/privacy)</sub>
 
 ## Acceso, coste y equipo
 

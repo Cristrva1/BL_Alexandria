@@ -34,7 +34,7 @@ Node/TypeScript. Se crea con `npm create mastra@latest` y se integra en apps Rea
 |---|---|---|
 | [CopilotKit](copilotkit.md) | Interfaz de asistente en la web (integración documentada por CopilotKit y citada en el README). | Crea el backend Mastra y conecta CopilotKit en el frontend. |
 | [langfuse](langfuse.md) | Trazas con la integración oficial de Langfuse para Mastra. | Configura el exportador en la observabilidad de Mastra. |
-| [Ollama](ollama.md) | Modelos locales a través del enrutamiento de proveedores (combinación por arquitectura) [DATO NO VERIFICADO: proveedor exacto]. | Ollama primero. |
+| [Ollama](ollama.md) | Mastra documenta una pasarela personalizada que utiliza la interfaz compatible con OpenAI de Ollama. Esta ruta permite elegir un modelo alojado en el equipo. | Comprueba que Ollama sirve el modelo elegido. Configura la pasarela de Mastra con la dirección local y el nombre del modelo, y confirma en el servidor que recibió una petición de prueba. |
 | [Composio](composio.md) | Combinación recíproca: Composio lo enlaza como «Adaptador de proveedor». | Orden indicado desde Composio: Instala el adaptador de Mastra. |
 | [OpenBot](openbot.md) | Combinación recíproca: OpenBot lo enlaza como «Incluye un agente de ejemplo de Mastra (`agent-mastra`) conectable por AG-UI». | Orden indicado desde OpenBot: Arranca OpenBot y conecta el agente Mastra. |
 
@@ -42,7 +42,7 @@ Node/TypeScript. Se crea con `npm create mastra@latest` y se integra en apps Rea
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada @mastra/core@1.83.0 (2026-11-13) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mastra-ai/mastra/blob/main/README.md) · [2](https://docs.copilotkit.ai/mastra) · [3](https://langfuse.com/integrations/frameworks/mastra) · [4](https://mastra.ai/docs/observability/overview)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mastra-ai/mastra/blob/main/README.md) · [2](https://docs.copilotkit.ai/mastra) · [3](https://langfuse.com/integrations/frameworks/mastra) · [4](https://mastra.ai/docs/observability/overview) · [5](https://mastra.ai/blog/introducing-private-model-gateways) · [6](https://docs.ollama.com/api/openai-compatibility)</sub>
 
 ## Ver similares
 

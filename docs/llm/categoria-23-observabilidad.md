@@ -204,7 +204,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor · MIT · nivel 2 · 51/100
 - **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Su último cambio es de junio de 2026.
-- **Cuándo elegirlo:** Casos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota.
+- **Cuándo elegirlo:** Quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso. Evítalo si necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta.
 - **Requisitos:** nivel 2: preparación media; uv o Python compatible; datos de uso de Claude Code; hardware prerequisites; API de IA: no; uv o Python compatible; datos de uso de Claude Code.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor/blob/main/README.md
 

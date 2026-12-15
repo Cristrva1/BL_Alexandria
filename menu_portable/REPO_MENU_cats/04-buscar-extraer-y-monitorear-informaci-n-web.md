@@ -360,8 +360,8 @@ brew install gallery-dl
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias
+**Evita si:** necesitas seguir cambios del código y solo estás consultando el canal de GitHub
 **Primera prueba propuesta:** Instala gallery-dl (pip, Homebrew o binario) y descarga una galería pública pequeña a una carpeta de prueba.
 **Qué comprobar:** Las imágenes quedan en disco con la estructura de carpetas y nombres configurada.
 Revisión documental individual; instalación no ejecutada por Alexandría.

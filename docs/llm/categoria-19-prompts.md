@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `prompt-engineering-guide` | Guía de referencia de DAIR.AI sobre prompts, ingeniería de contexto, RAG y… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
 | `prompt-master` | Skill de Claude que ayuda a formular encargos para distintas herramientas de… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `chatgpt-system-prompt` | Colección de prompts de GPT y recursos sobre instrucciones de sistema y… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `chatgpt-dan` | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
+| `chatgpt-dan` | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 32 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Configura un proveedor y aplica un patrón de resumen a una nota breve que ya conozcas Éxito: Obtienes un resumen que puedes contrastar con la nota original
 - **Combina con:** `ollama` [8/motores], `yt-dlp` [4/social], `open-webui` [8/chats]
 - **Alternativas:** `prompts-chat`
-- **Riesgos y avisos:** Alternativas (elige una): prompts-chat. Ojo: el uso de OAuth de suscripción vía backend privado puede contravenir los términos del proveedor [DATO NO…. Las rutas de suscripción son adaptadores del proyecto; Codex usa un backend privado y no garantiza continuidad ni cobertura de todo plan.
+- **Riesgos y avisos:** La alternativa del catálogo es prompts-chat. Fabric describe una integración de Codex mediante OAuth y un servicio privado. Las rutas de suscripción son adaptadores del proyecto; Codex usa un backend privado y no garantiza continuidad ni cobertura de todo plan.
 
 ### system-prompts-and-models-of-ai-tools (`system-prompts-and-models-of-ai-tools`)
 
@@ -79,7 +79,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### prompt-master (`prompt-master`)
 
 - **Repo:** https://github.com/nidhinjs/prompt-master · MIT · nivel 1 · 51/100
-- **Qué es:** Skill para Claude (MIT) de nidhinjs que redacta prompts optimizados para otras herramientas de IA. Es un proyecto individual y reciente (último push en octubre de 2026), sin releases.
+- **Qué es:** Una habilidad de Claude para redactar instrucciones adaptadas a distintas herramientas de IA. El autor propone evitar repeticiones y muestra estimaciones de tokens.
 - **Cuándo elegirlo:** Casos: Redactar un encargo de programación; Preparar un prompt de imagen con requisitos concretos.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude con skills o Claude Code; descripción de una tarea; hardware prerequisites; API de IA: no; Claude con skills o Claude Code; descripción de una tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nidhinjs/prompt-master/blob/main/README.md
@@ -95,8 +95,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### chatgpt_system_prompt (`chatgpt-system-prompt`)
 
 - **Repo:** https://github.com/LouisShark/chatgpt_system_prompt · MIT · nivel 1 · 48/100
-- **Qué es:** Colección (MIT) de @LouisShark, llamada 'PromptCraft', con system prompts de ChatGPT, de otros productos de IA y de miles de GPTs personalizados. Es activa (último push en noviembre de 2026).
-- **Cuándo elegirlo:** Casos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio.
+- **Qué es:** PromptCraft reúne instrucciones atribuidas a ChatGPT, otros productos y asistentes personalizados. La licencia MIT declarada por el repositorio no acredita por sí sola la procedencia, autenticidad o autorización de cada texto externo.
+- **Cuándo elegirlo:** Estudias cómo se describían asistentes concretos en recopilaciones comunitarias. Evítalo si necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; ejemplo propio de instrucciones; hardware prerequisites; API de IA: no; Navegador; ejemplo propio de instrucciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Compara una plantilla del archivo con una instrucción de tu autoría y separa objetivo, restricciones y formato Éxito: Puedes identificar patrones sin asumir autenticidad de prompts atribuidos
@@ -105,14 +105,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ChatGPT_DAN (`chatgpt-dan`)
 
-- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · — · nivel 1 · 32/100
+- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · Sin licencia general acreditada · nivel 1 · 32/100
 - **Qué es:** Archivo de prompts de 'jailbreak' (DAN y otros) para ChatGPT, mantenido por @0xk1h0. No tiene licencia declarada. Es contenido histórico: la última nota de funcionamiento del README es de julio de 2023 (DAN 12.0 con GPT-3.5), aunque el…
-- **Cuándo elegirlo:** Casos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones.
+- **Cuándo elegirlo:** Estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales. Evítalo si buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; criterio de lectura histórica; hardware prerequisites; API de IA: no; Navegador; criterio de lectura histórica.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee el aviso de fecha y analiza cómo un prompt intenta sustituir las instrucciones del sistema sin aplicarlo a servicios ajenos Éxito: Puedes explicar por qué no constituye una configuración soportada
 - **Combina con:** `promptfoo` [23/observabilidad], `system-prompts-and-models-of-ai-tools`, `chatgpt-system-prompt`
-- **Riesgos y avisos:** Sin alternativas declaradas. Contenido de jailbreak sin licencia: solo para investigación defensiva. Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual.
+- **Riesgos y avisos:** Material histórico de consulta para investigación defensiva. Revisión de licencia del 14 de diciembre de 2026. Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

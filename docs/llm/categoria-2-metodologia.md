@@ -31,11 +31,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `superpowers` | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 56 | MIT (OSI permisiva) | alternativa |
 | `openclaw-agent-skills` | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 | `claude-token-efficient` | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `andrej-karpathy-skills` | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
+| `andrej-karpathy-skills` | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | MIT (sin licencia detectada) | sin grupo |
 | `shadcn-improve` | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
 | `agent-toolkit` | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code… | 1 Básico | 43 | MIT (OSI permisiva) | sin grupo |
 | `humans-md-plugins` | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 33 | — (sin licencia detectada) | sin grupo |
+| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 33 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `grok-plugin-claude-code` | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 33 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -235,8 +235,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### andrej-karpathy-skills (`andrej-karpathy-skills`)
 
-- **Repo:** https://github.com/multica-ai/andrej-karpathy-skills · — · nivel 1 · 46/100
-- **Qué es:** Un solo archivo `CLAUDE.md`, con plugin de Claude Code, basado en las observaciones de Andrej Karpathy sobre los fallos de los LLM al programar. Lo mantiene multica-ai, cuyo autor promociona su plataforma Multica.
+- **Repo:** https://github.com/multica-ai/andrej-karpathy-skills · MIT · nivel 1 · 46/100
+- **Qué es:** Instrucciones de multica-ai para trabajar con asistentes de programación, disponibles en un archivo CLAUDE.md y como complemento de Claude Code.
 - **Cuándo elegirlo:** Casos: Evitar una refactorización amplia para corregir un fallo pequeño; Hacer explícitas dudas y criterios de éxito antes de programar.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  revisar las instrucciones que ya existen en el proyecto; hardware prerequisites; API de IA: no; Claude Code; revisar las instrucciones que ya existen en el proyecto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md
@@ -248,7 +248,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Pide un cambio pequeño y observa si declara supuestos y limita el alcance Éxito: La propuesta identifica lo que cambiará y cómo comprobar el resultado
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `multica` [21/asistentes], `claude-token-efficient`, `ponytail`
-- **Riesgos y avisos:** Sin licencia declarada. Se quitaron awesome-claude-code y context-engineering porque no hay integración. Son principios inspirados en observaciones de Karpathy, no un proyecto publicado por él ni una garantía de calidad.
+- **Riesgos y avisos:** Se excluyeron awesome-claude-code y context-engineering de las combinaciones porque no se documentó una integración. Son principios inspirados en observaciones de Karpathy, no un proyecto publicado por él ni una garantía de calidad.
 
 ### Improve de shadcn (`shadcn-improve`)
 
@@ -275,7 +275,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/cmdai-hq/humans-md-plugins · Apache-2.0 · nivel 2 · 42/100
 - **Qué es:** Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.
-- **Cuándo elegirlo:** Repites las mismas preferencias al abrir sesiones en clientes compatibles. Evítalo si necesitas imponer permisos de acceso mediante una política técnica.
+- **Cuándo elegirlo:** Quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles. Evítalo si necesitas imponer permisos de acceso mediante una política técnica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); JavaScript, package.json; API de IA: no; Node.js 22.18 o posterior según el README, un anfitrión compatible y perfil de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://humansmd.dev/
 - **Primera prueba propuesta (no ejecutada):** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión. Éxito: Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.
@@ -283,20 +283,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
 
-- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 33/100
-- **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
+- **Repo:** https://github.com/disler/claude-code-hooks-mastery · Sin licencia general acreditada · nivel 1 · 33/100
+- **Qué es:** Material didáctico de disler sobre acciones automáticas de Claude Code, subagentes, estilos de respuesta y líneas de estado.
 - **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Estudia un hook sencillo de sesión y adapta una comprobación en una carpeta de prueba Éxito: El hook produce el evento o registro esperado al activar esa fase de la sesión
 - **Combina con:** `claude-code` [20/terminal], `ecc`, `claude-code-router` [23/serving]
-- **Riesgos y avisos:** Sin licencia: úsalo como referencia didáctica. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
+- **Riesgos y avisos:** Se incluye como referencia didáctica. Revisión de licencia del 14 de diciembre de 2026. La raíz y el README del material didáctico no acreditan una licencia…. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
 
 ### grok-plugin-claude-code (`grok-plugin-claude-code`)
 
 - **Repo:** https://github.com/zachdunn/grok-plugin-claude-code · MIT · nivel 1 · 33/100
 - **Qué es:** Plugin no oficial de zachdunn (MIT) para Claude Code que delega tareas en Grok CLI de xAI. Versión v0.2.0; último cambio en junio de 2026.
-- **Cuándo elegirlo:** Casos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code.
+- **Cuándo elegirlo:** Ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión. Evítalo si solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: unconfirmed; Claude Code; Grok CLI instalado y autenticado; Node.js.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md
 

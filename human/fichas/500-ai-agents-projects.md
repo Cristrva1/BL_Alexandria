@@ -6,9 +6,9 @@
 
 ## Cuándo elegir esta ficha
 
-Usar como índice de ideas y enlaces externos. Se perderían amplitud de dominios y referencias, pero el curso cubre orden didáctico y Awesome LLM Apps ofrece demos con su propio código. Mantener la muestra sin prometer que todos los enlaces son ejecutables.
+La colección mezcla referencias externas y ejemplos propios. El número del título no equivale a una cantidad verificada de aplicaciones ejecutables. Awesome LLM Apps sirve para comparar ejemplos con código.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/e48f78ccf182746d4f01e2093fe2ccd884269656/README.md) · [Fuente 2](https://api.github.com/repos/ashishpatel26/500-AI-Agents-Projects) · [Fuente 3](https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/e48f78ccf182746d4f01e2093fe2ccd884269656)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/ashishpatel26/500-AI-Agents-Projects) · [Fuente 2](https://github.com/Shubhamsaboo/awesome-llm-apps) · [Fuente 3](https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/e48f78ccf182746d4f01e2093fe2ccd884269656/README.md) · [Fuente 4](https://api.github.com/repos/ashishpatel26/500-AI-Agents-Projects) · [Fuente 5](https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/e48f78ccf182746d4f01e2093fe2ccd884269656)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres encontrar ideas por sector y revisar la fuente original de cada proyecto | necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar |
 
 **Limitaciones:** En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio
 

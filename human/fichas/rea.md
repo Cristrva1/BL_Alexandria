@@ -4,6 +4,14 @@
 
 > Herramientas e instrucciones para estudiar el comportamiento y la estructura de software mediante agentes de código.
 
+## Cuándo elegir esta ficha
+
+La captura registra numerosos cambios, estrellas y bifurcaciones. Estas señales de actividad no muestran cuántos equipos lo usan, ni confirman manipulación o compatibilidad con un entorno concreto.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/morluto/rea)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 460k | MIT | TypeScript | 2026-11-14 |
@@ -112,7 +120,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas una referencia documental para clasificar los componentes de software de tu propiedad | necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub |
 
 **Limitaciones:** Los backends tienen requisitos distintos; el setup propone cambios de cliente y conserva copias; no todos los formatos funcionan solo con Node
 

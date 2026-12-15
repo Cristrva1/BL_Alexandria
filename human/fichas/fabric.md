@@ -34,11 +34,11 @@ CLI en Go que se instala con binarios, Homebrew (como `fabric-ai`), paquetes de 
 | [yt-dlp](yt-dlp.md) | Extraer transcripciones de vídeos para resumirlas con `fabric -y`; Fabric delega en yt-dlp (opción `--yt-dlp-args`). | Instala yt-dlp en el PATH antes de usar las funciones de YouTube. |
 | [Open WebUI](open-webui.md) | Usar el servidor REST de Fabric en modo de compatibilidad con Ollama como backend de una interfaz de chat. (combinación por arquitectura) (no hay guía conjunta) | Arranca `fabric --serve` con el modo Ollama y apunta el cliente a esa URL. |
 
-**Notas:** Alternativas (elige una): prompts-chat. Ojo: el uso de OAuth de suscripción vía backend privado puede contravenir los términos del proveedor [DATO NO VERIFICADO].
+**Notas:** La alternativa del catálogo es prompts-chat. Fabric describe una integración de Codex mediante OAuth y un servicio privado. La existencia del conector no acredita autorización del proveedor, cobertura de una suscripción ni acceso a la API. Revisa las condiciones aplicables a tu cuenta.
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v1.4.576 (2026-11-15) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/danielmiessler/Fabric/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/danielmiessler/Fabric/blob/main/README.md) · [2](https://github.com/danielmiessler/Fabric/blob/62bd90ff85818ece8f8e32c3cec969ef0ffe29ab/README.md#L350-L355)</sub>
 
 ## Ver similares
 

@@ -376,15 +376,17 @@
     },
     {
      "id": "coolify",
-     "motivo": "Plataforma autoalojada para desplegar y actualizar los contenedores de una instancia propia (combinación por arquitectura).",
-     "orden_instalacion": "Coolify en el servidor; después sigue la guía de autoalojamiento de Fluxer [DATO NO VERIFICADO: compatibilidad directa con Coolify]."
+     "motivo": "Fluxer permite alojar una instancia en un contenedor. Coolify despliega imágenes Docker. El punto común es la imagen y la propuesta requiere adaptar su configuración.",
+     "orden_instalacion": "Compara los volúmenes, las variables y los puertos de la guía de Fluxer con la configuración de Coolify. Antes de usar datos reales, comprueba que una instancia de prueba conserva los datos al reiniciarla."
     }
    ],
    "notas": "La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio.",
    "fuentes": [
     "https://github.com/fluxerapp/fluxer/blob/main/README.md",
     "https://docs.fluxer.com/http-api/",
-    "https://docs.fluxer.com/gateway/overview/"
+    "https://docs.fluxer.com/gateway/overview/",
+    "https://github.com/fluxerapp/fluxer/blob/main/README.md#self-hosting",
+    "https://coolify.io/docs/applications/deployments/docker-image"
    ],
    "github": {
     "name_with_owner": "fluxerapp/fluxer",

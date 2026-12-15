@@ -128,7 +128,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/getsops/sops · MPL-2.0 · nivel 1 · 56/100
 - **Qué es:** Secrets OPerationS (MPL-2.0).
-- **Cuándo elegirlo:** Casos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo.
+- **Cuándo elegirlo:** Necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida. Evítalo si necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/getsops/sops/blob/main/README.rst
 - **Primera prueba propuesta (no ejecutada):** Instala sops (release) y cifra un YAML de lab con age. Éxito: El fichero en Git permanece cifrado.

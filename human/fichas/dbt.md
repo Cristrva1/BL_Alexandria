@@ -36,11 +36,11 @@ Compila SQL con plantillas Jinja y resuelve dependencias con `ref()`/`source()`;
 | [Dagster](dagster.md) | La biblioteca dagster-dbt carga los modelos de un proyecto dbt como assets de Dagster para orquestarlos y monitorizarlos. | Instala `dagster-dbt`; después carga el proyecto dbt con `@dbt_assets`. |
 | [Apache Airflow](airflow.md) | Airflow se usa habitualmente para programar ejecuciones de dbt (por ejemplo con Astronomer Cosmos u operadores Bash). | Instala dbt en el entorno de Airflow; después crea un DAG que ejecute `dbt build`. |
 
-**Notas:** Los adaptadores comunitarios (dbt-duckdb, dbt-clickhouse, dbt-spark) se documentan para dbt v1; su soporte en v2 no se ha verificado [DATO NO VERIFICADO: compatibilidad de adaptadores con v2]. La orquestación con Airflow es una combinación por arquitectura (Cosmos es un proyecto externo).
+**Notas:** La tabla de dbt v2 indica disponibilidad general de DuckDB en la interfaz de terminal, versión preliminar pública de Apache Spark en esa misma interfaz y fase beta para ClickHouse. Son estados de los conectores de v2. No acreditan compatibilidad directa de los paquetes de Python de v1. Cosmos es un proyecto externo para la integración con Airflow.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.12.7 (2026-11-12) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/dbt-labs/dbt/blob/main/README.md) · [2](https://docs.getdbt.com/docs/core/connect-data-platform/duckdb-setup) · [3](https://github.com/ClickHouse/dbt-clickhouse) · [4](https://docs.dagster.io/integrations/libraries/dbt)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/dbt-labs/dbt/blob/main/README.md) · [2](https://docs.getdbt.com/docs/core/connect-data-platform/duckdb-setup) · [3](https://github.com/ClickHouse/dbt-clickhouse) · [4](https://docs.dagster.io/integrations/libraries/dbt) · [5](https://github.com/dbt-labs/dbt/blob/519d929ddbb8bea0a642916eb89b5ad891a51dd3/README.md#L9-L10) · [6](https://docs.getdbt.com/docs/supported-data-platforms) · [7](https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2)</sub>
 
 ## Acceso, coste y equipo
 

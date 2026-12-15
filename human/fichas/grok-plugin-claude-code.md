@@ -4,6 +4,12 @@
 
 > Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar.
 
+## Cuándo elegir esta ficha
+
+La integración delega tareas desde Claude Code a Grok CLI. Se distingue de un catálogo de instrucciones porque requiere que ambos clientes estén disponibles.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/zachdunn/grok-plugin-claude-code)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 30 | MIT | JavaScript | 2026-11-14 |
@@ -101,7 +107,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión | solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes |
 
 **Limitaciones:** Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README
 

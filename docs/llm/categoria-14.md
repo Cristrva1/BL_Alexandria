@@ -23,7 +23,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `tradingagents` | agentes | Framework experimental que organiza agentes de análisis financiero, debate y… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `finceptterminal` | agentes | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `fingpt` | agentes | Proyecto de LLM financieros abiertos de AI4Finance: modelos ajustados con LoRA… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
-| `dexter` | agentes | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 49 | — (sin licencia detectada) | sin grupo |
+| `dexter` | agentes | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 49 | MIT según README (sin licencia detectada) | sin grupo |
 | `autohedge` | agentes | Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de… | 3 Avanzado | 45 | MIT (OSI permisiva) | sin grupo |
 | `polyweather` | agentes | Reúne datos meteorológicos y de mercados de predicción para explorar cómo las… | 2 Intermedio | 44 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `quantharness` | agentes | Sistema experimental de agentes LLM que combina indicadores técnicos, patrones… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dexter (`dexter`)
 
-- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 49/100
+- **Repo:** https://github.com/virattt/dexter · MIT según README · nivel 2 · 49/100
 - **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Preparar investigación de una empresa; Comparar explicaciones con documentos fuente.
 - **Requisitos:** nivel 2: preparación media; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros; hardware prerequisites; API de IA: depends; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros.

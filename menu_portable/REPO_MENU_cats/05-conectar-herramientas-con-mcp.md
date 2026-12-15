@@ -56,8 +56,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** te interesa una lista comentada de interfaces que pueden actuar como clientes MCP
+**Evita si:** necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico
 **Primera prueba propuesta:** Compara dos clientes por transportes MCP, autenticación y modelos admitidos
 **Qué comprobar:** Puedes elegir un cliente cuyo sistema y conexiones encajen con tu caso
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -116,8 +116,8 @@ claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad
-**Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP
+**Elige si:** mantienes una integración con un servidor de AWS Labs ya identificado
+**Evita si:** vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS
 **Primera prueba propuesta:** Configura el servidor de documentación de AWS con uvx en tu cliente MCP y pregunta por un servicio concreto.
 **Qué comprobar:** El agente devuelve fragmentos de la documentación oficial con su enlace.
 Revisión documental individual; instalación no ejecutada por Alexandría.

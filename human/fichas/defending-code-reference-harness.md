@@ -4,6 +4,14 @@
 
 > Arnés de referencia de Anthropic con skills para modelar amenazas, escanear, priorizar y parchear vulnerabilidades.
 
+## Cuándo elegir esta ficha
+
+Anthropic lo presenta como material de referencia y declara que el repositorio carece de mantenimiento. Sirve para entender el diseño de una revisión defensiva, sin promesa de soporte.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/anthropics/defending-code-reference-harness)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 7.8k | Apache-2.0 | Python | 2026-06-24 |
@@ -106,7 +114,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio | buscas un servicio mantenido o dar por validado un resultado automatizado |
 
 **Limitaciones:** El CLI autónomo y las skills son rutas distintas; el sandbox usa dependencias adicionales y no se configura solo por clonar
 

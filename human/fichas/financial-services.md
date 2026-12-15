@@ -30,7 +30,7 @@ Cada agente se publica de dos formas desde la misma fuente: como plugin de Claud
 
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
-| [Claude Code](claude-code.md) | Reutilizar las skills y comandos en Claude Code (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad de los plugins de Cowork con Claude Code]). | Prueba primero un plugin vertical aislado. |
+| [Claude Code](claude-code.md) | Anthropic documenta cómo añadir su catálogo financiero a Claude Code y enumera complementos concretos, entre ellos financial-analysis. El alcance se limita a los complementos indicados para ese cliente. | Revisa los permisos y los conectores de un único complemento compatible con Claude Code. Usa un ejercicio ficticio y contrasta sus cálculos con resultados conocidos. |
 | [Anthropic Skills](anthropic-skills.md) | Skills de documentos (Excel, PowerPoint, Word) para producir modelos y presentaciones (combinación por arquitectura). | Instala las skills de documentos en el mismo entorno. |
 | [claude-agent-sdk-python](claude-agent-sdk-python.md) | Construir agentes propios a partir de las plantillas (combinación por arquitectura). | Revisa conectores y permisos antes de exponer datos financieros. |
 
@@ -38,7 +38,7 @@ Cada agente se publica de dos formas desde la misma fuente: como plugin de Claud
 
 Estado en GitHub: activo · último push 2026-11-12 · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/anthropics/financial-services/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/anthropics/financial-services/blob/main/README.md) · [2](https://github.com/anthropics/financial-services/blob/main/README.md#claude-code)</sub>
 
 ## Acceso, coste y equipo
 

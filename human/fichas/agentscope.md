@@ -32,14 +32,14 @@ Se instala con `uv pip install agentscope` (o desde el código con `uv pip insta
 |---|---|---|
 | [Ollama](ollama.md) | AgentScope incluye cliente de modelos para Ollama, de modo que los agentes pueden razonar con modelos locales. | Ollama con un modelo descargado; después configura el modelo de Ollama en AgentScope. |
 | [FastMCP](fastmcp.md) | El toolkit de AgentScope registra servidores MCP; FastMCP sirve para escribir esos servidores con herramientas propias (combinación por arquitectura). | Escribe y arranca el servidor con FastMCP; después regístralo en el toolkit del agente. |
-| [langfuse](langfuse.md) | Las trazas de agentes (OpenTelemetry) pueden enviarse a una plataforma de observabilidad como Langfuse (combinación por arquitectura) [DATO NO VERIFICADO: configuración concreta]. | Langfuse en marcha; después configura el exportador de trazas en AgentScope. |
+| [langfuse](langfuse.md) | TracingMiddleware de AgentScope produce trazas de respuestas, modelos y herramientas mediante OpenTelemetry. Langfuse puede recibirlas a través de OTLP si se configura un exportador compatible. | Revisa la versión de AgentScope, configura el proveedor de trazas y el exportador hacia el proyecto de Langfuse, y activa el middleware. Comprueba una interacción ficticia y revisa qué datos se registraron. |
 | [litellm](litellm.md) | Un proxy LiteLLM con API compatible con OpenAI permite cambiar de proveedor sin tocar el código de los agentes (combinación por arquitectura). | LiteLLM primero; después apunta el cliente OpenAI de AgentScope a su URL. |
 
 **Notas:** Alternativas cercanas en el catálogo: crewai, ag2, camel.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v2.0.12 (2026-11-16) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/agentscope-ai/agentscope/blob/main/README.md) · [2](https://docs.agentscope.io/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/agentscope-ai/agentscope/blob/main/README.md) · [2](https://docs.agentscope.io/) · [3](https://github.com/agentscope-ai/agentscope/blob/main/src/agentscope/middleware/_tracing/_trace.py#L120-L136) · [4](https://langfuse.com/integrations/native/opentelemetry)</sub>
 
 ## Acceso, coste y equipo
 

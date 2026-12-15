@@ -98,7 +98,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 40/100
 - **Qué es:** Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.
-- **Cuándo elegirlo:** Quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
+- **Cuándo elegirlo:** Quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP), requiere programar con él; JavaScript, package.json; API de IA: no; Claude Code, Obsidian y una bóveda nueva; consulta la guía para qmd y dependencias..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md
 - **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.

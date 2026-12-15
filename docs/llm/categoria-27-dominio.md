@@ -30,7 +30,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `linkedin-agent-skill` | Skills de Claude para preparar publicaciones, comentarios y planificación de… | 2 Intermedio | 48 | MIT (OSI permisiva) | alternativa |
 | `shopify-ai-toolkit` | Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `arcads-claude-code` | Pack de skills para Claude Code y Cursor que crea anuncios en video e imagen… | 2 Intermedio | 37 | MIT (OSI permisiva) | sin grupo |
-| `minimalist-entrepreneur-skills` | Skills basadas en ideas de The Minimalist Entrepreneur para orientar trabajo de… | 2 Intermedio | 35 | — (sin licencia detectada) | sin grupo |
+| `minimalist-entrepreneur-skills` | Skills basadas en ideas de The Minimalist Entrepreneur para orientar trabajo de… | 2 Intermedio | 35 | MIT para el complemento (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -147,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/ScrapeCreators/social-media-research-skills · MIT · nivel 2 · 51/100
 - **Qué es:** Skills de investigación en redes sociales (MIT) de ScrapeCreators, que funcionan con su API de pago. Sin releases; último cambio en agosto de 2026.
-- **Cuándo elegirlo:** Casos: Comparar temas de contenido; Analizar comentarios públicos de una marca.
+- **Cuándo elegirlo:** Ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él. Evítalo si necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; API key de ScrapeCreators; consulta acotada; hardware prerequisites; API de IA: no; Agente con skills; API key de ScrapeCreators; consulta acotada.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add ScrapeCreators/social-media-research-skills` — fuente: https://github.com/ScrapeCreators/social-media-research-skills/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Investiga una pequeña muestra pública y revisa origen, fecha y coste antes de ampliar la búsqueda Éxito: Puedes rastrear las observaciones a publicaciones concretas
@@ -200,8 +200,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### skills (`minimalist-entrepreneur-skills`)
 
-- **Repo:** https://github.com/slavingia/skills · — · nivel 2 · 35/100
-- **Qué es:** Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`.
+- **Repo:** https://github.com/slavingia/skills · MIT para el complemento · nivel 2 · 35/100
+- **Qué es:** Colección de habilidades para Claude Code que recoge ideas de The Minimalist Entrepreneur, de Sahil Lavingia.
 - **Cuándo elegirlo:** Casos: Explorar un problema de cliente; Preparar preguntas de validación.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; idea de negocio; supuestos escritos; hardware prerequisites; API de IA: no; Claude Code; idea de negocio; supuestos escritos.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/slavingia/skills/blob/main/README.md
@@ -212,7 +212,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Usa una skill para formular una hipótesis de cliente y una prueba pequeña sin gastar ni contactar personas todavía Éxito: Puedes distinguir hipótesis, evidencia pendiente y siguiente experimento
 - **Combina con:** `claude-code` [20/terminal], `marketingskills`, `posthog` [10/producto]
-- **Riesgos y avisos:** Sin licencia declarada: técnicamente no hay permiso explícito de redistribución. El pack está basado en un libro y documenta Claude Code; sus plantillas no demuestran demanda, ingresos o validez de un precio.
+- **Riesgos y avisos:** Distingue las instrucciones incluidas en el complemento del contenido del libro de referencia. Revisión de licencia del 14 de diciembre de 2026. El pack está basado en un libro y documenta Claude Code; sus plantillas no demuestran demanda, ingresos o validez de un precio.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

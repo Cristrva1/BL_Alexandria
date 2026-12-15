@@ -6,9 +6,9 @@
 
 ## Cuándo elegir esta ficha
 
-El upstream presenta una app de agente general, con código reutilizable para quien lo estudia. Su primer resultado pertenece a asistentes.
+OpenManus presenta un agente general que puede estudiarse como aplicación. DeerFlow organiza trabajos extensos con varias herramientas. El solapamiento no acredita equivalencia entre ambos.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/FoundationAgents/OpenManus/blob/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md) · [Fuente 2](https://github.com/FoundationAgents/OpenManus/blob/main/README.md) · [Fuente 3](https://github.com/FoundationAgents/OpenManus)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/FoundationAgents/OpenManus) · [Fuente 2](https://github.com/bytedance/deer-flow) · [Fuente 3](https://github.com/FoundationAgents/OpenManus/blob/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md) · [Fuente 4](https://github.com/FoundationAgents/OpenManus/blob/main/README.md)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -105,7 +105,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework | necesitas una herramienta estable y auditada para datos sensibles |
+| quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas | el requisito principal es coordinar una investigación larga con varias etapas y entregables |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada.
 

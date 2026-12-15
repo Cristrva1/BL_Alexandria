@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 233k | — | — | 2026-06-23 |
+| 233k | MIT | — | 2026-06-23 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 🎨 skill/prompt · **Setup** 🟢 fácil
 
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Un solo archivo `CLAUDE.md`, con plugin de Claude Code, basado en las observaciones de Andrej Karpathy sobre los fallos de los LLM al programar. Lo mantiene multica-ai, cuyo autor promociona su plataforma Multica. No declara licencia y su último cambio es de abril de 2026.
+Instrucciones de multica-ai para trabajar con asistentes de programación, disponibles en un archivo CLAUDE.md y como complemento de Claude Code.
 
 ## ¿Qué hace?
 
@@ -36,11 +36,11 @@ Se copia el `CLAUDE.md` al proyecto o se instala como plugin (`/plugin marketpla
 | [claude-token-efficient](claude-token-efficient.md) | Combinación recíproca: claude-token-efficient lo enlaza como «Principios compatibles contra la sobreingeniería (combinación por arquitectura)». | Orden indicado desde claude-token-efficient: Fusiona ambos en un único CLAUDE.md breve para no duplicar el coste de entrada. |
 | [Ponytail](ponytail.md) | Combinación recíproca: Ponytail lo enlaza como «Principios compatibles de simplicidad y cambios mínimos (combinación por arquitectura)». | Orden indicado desde Ponytail: Evita instrucciones contradictorias si usas ambos. |
 
-**Notas:** Sin licencia declarada. Se quitaron awesome-claude-code y context-engineering porque no hay integración.
+**Notas:** Se excluyeron awesome-claude-code y context-engineering de las combinaciones porque no se documentó una integración. Revisión de licencia del 14 de diciembre de 2026. El README y el manifiesto del complemento declaran MIT. La declaración corresponde al proyecto de multica-ai.
 
 Estado en GitHub: activo · último push 2026-04-20 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md) · [2](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#L169-L171) · [3](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/.claude-plugin/plugin.json#L8)</sub>
 
 ## Acceso, coste y equipo
 

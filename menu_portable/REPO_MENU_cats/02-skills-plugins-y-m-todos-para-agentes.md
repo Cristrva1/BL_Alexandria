@@ -739,8 +739,8 @@ role=skill · exec=cloud · setup=easy · mcp=False · prov=xai · tags=metodolo
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión
+**Evita si:** solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes
 **Primera prueba propuesta:** Ejecuta la comprobación setup del plugin antes de delegar una tarea de prueba
 **Qué comprobar:** El diagnóstico confirma que puede localizar y utilizar el CLI de Grok
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -802,7 +802,7 @@ Seguir la instalación original: https://humansmd.dev/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** repites las mismas preferencias al abrir sesiones en clientes compatibles
+**Elige si:** quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles
 **Evita si:** necesitas imponer permisos de acceso mediante una política técnica
 **Primera prueba propuesta:** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión.
 **Qué comprobar:** Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.

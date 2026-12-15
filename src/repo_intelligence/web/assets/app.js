@@ -746,17 +746,22 @@ ${llmDownload(category,params.get("sub"))}
     return `<section id="repo-access" class="section" aria-labelledby="access-heading"><h2 id="access-heading">Acceso, coste y equipo</h2><p>${esc(a.scope)}</p><dl class="access-facts">${rows.map(([title,value,note])=>`<div><dt>${esc(title)}</dt><dd><strong>${esc(value)}</strong>${note?`<p>${esc(note)}</p>`:""}</dd></div>`).join("")}</dl><p class="access-explanation">${esc(subscription)} <a href="#/acceso">Cómo interpretar estas rutas</a>.</p></section>`;
   }
 
+  function trialSentence(text) {
+    const value = String(text || "").trim();
+    return value && !/[.!?…]$/.test(value) ? value + "." : value;
+  }
+
   function startSection(item) {
     const g=item.getting_started||{};
     const source=safeUrl(g.source||item.repo_url);
-    const prompt=[`Quiero usar ${item.name} y necesito pasos guiados para una persona sin experiencia técnica.`, `Fuente original: ${source}.`, `La ficha de Alexandría indica: ${preparation(item)}; API de IA: ${label("api",item.access.api)}; Claude Code: ${label("client",item.access.claude_code)}; Codex: ${label("client",item.access.codex)}; Antigravity: ${label("client",item.access.antigravity)}; modelo local: ${label("local_model",item.access.local_model)}.`,item.first_try?.action?`Primera prueba propuesta: ${item.first_try.action}. Resultado que comprobar: ${item.first_try.success}.`:"", "Lee la documentación actual antes de dar comandos. Pregunta mi sistema operativo y qué resultado busco. Explica si conviene una aplicación lista, una skill o configurar un proyecto. Distingue tu ayuda para instalar de la cuenta o el modelo que usará la herramienta. Comprueba dependencias, costes y límites de la ruta elegida. Guíame una acción a la vez hasta una primera prueba pequeña y verifica el resultado. No inventes paquetes o comandos ni pidas que pegue contraseñas en el chat."].filter(Boolean).join("\n\n");
+    const prompt=[`Quiero usar ${item.name} y necesito pasos guiados para una persona sin experiencia técnica.`, `Fuente original: ${source}.`, `La ficha de Alexandría indica: ${preparation(item)}; API de IA: ${label("api",item.access.api)}; Claude Code: ${label("client",item.access.claude_code)}; Codex: ${label("client",item.access.codex)}; Antigravity: ${label("client",item.access.antigravity)}; modelo local: ${label("local_model",item.access.local_model)}.`,item.first_try?.action?`Primera prueba propuesta: ${trialSentence(item.first_try.action)} Resultado que comprobar: ${trialSentence(item.first_try.success)}`:"", "Lee la documentación actual antes de dar comandos. Pregunta mi sistema operativo y qué resultado busco. Explica si conviene una aplicación lista, una skill o configurar un proyecto. Distingue tu ayuda para instalar de la cuenta o el modelo que usará la herramienta. Comprueba dependencias, costes y límites de la ruta elegida. Guíame una acción a la vez hasta una primera prueba pequeña y verifica el resultado. No inventes paquetes o comandos ni pidas que pegue contraseñas en el chat."].filter(Boolean).join("\n\n");
     const proof = (url,date) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noreferrer">Fuente consultada el ${esc(date)}</a>` : "";
     const local = g.local_requirements, offline = item.access.offline;
     const browserTrial = g.browser_first_try;
     const routes = [
       safeUrl(g.browser_url) && browserTrial ? `<div class="callout"><h3>Probar en el navegador</h3>
         <p>${esc(g.browser_note||"Revisa las condiciones de la aplicación web.")}</p>
-        <p>${esc(browserTrial.action)}. ${esc(browserTrial.success)}.</p>
+        <p>${esc(trialSentence(browserTrial.action))} ${esc(trialSentence(browserTrial.success))}</p>
         <p><a href="${esc(safeUrl(g.browser_url))}" target="_blank" rel="noreferrer">Abrir aplicación web</a> · ${proof(g.browser_source,g.browser_checked_at)}</p>
         <p class="meta">Prueba propuesta a partir de la documentación. Alexandría no la ejecutó.</p></div>` : "",
       local?.note ? `<p><strong>Equipo para la ruta local.</strong> ${esc(local.note)} ${proof(local.source,local.checked_at)}</p>` : "",
@@ -767,7 +772,7 @@ ${llmDownload(category,params.get("sub"))}
       ${g.steps?.length?`<ol class="start-steps">${g.steps.map(text=>`<li>${esc(text)}</li>`).join("")}</ol>`:"<p>Consulta la ruta de instalación en la documentación original.</p>"}
       ${g.command&&g.command_status==="documented"?`<p id="command-title"><strong>Entrada documentada · ${esc(g.command_language||"consulta la sintaxis original")}</strong></p><pre class="command" role="region" aria-labelledby="command-title" tabindex="0"><code>${esc(g.command)}</code></pre><button class="btn small" type="button" data-action="copy" data-text="${esc(g.command)}">Copiar comando</button>`:""}
       ${g.note?`<p class="meta">${esc(g.note)}</p>`:""}
-      ${item.first_try?.action?`<div class="callout"><h3>Tu primera prueba</h3><p>${esc(item.first_try.action)}.</p><p><strong>Qué comprobar:</strong> ${esc(item.first_try.success)}.</p><p class="meta">Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.</p></div>`:""}
+      ${item.first_try?.action?`<div class="callout"><h3>Tu primera prueba</h3><p>${esc(trialSentence(item.first_try.action))}</p><p><strong>Qué comprobar:</strong> ${esc(trialSentence(item.first_try.success))}</p><p class="meta">Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.</p></div>`:""}
       ${source?`<p><a href="${esc(source)}" target="_blank" rel="noreferrer">Abrir instrucciones originales</a></p>`:""}
       <details class="guided-help"><summary>Necesito ayuda paso a paso con esta herramienta</summary><p>Copia este encargo en Claude Code, Codex o tu asistente. Que te ayude a instalar no significa que la aplicación use su suscripción.</p><label for="help-prompt">Encargo para tu asistente</label><textarea id="help-prompt" rows="9" readonly>${esc(prompt)}</textarea><button class="btn small" type="button" data-action="copy" data-text="${esc(prompt)}">Copiar encargo</button><p class="copy-status" role="status"></p></details></section>`;
   }
@@ -828,6 +833,21 @@ ${llmDownload(category,params.get("sub"))}
       </section>`;
   }
 
+  function editorialDecision(item) {
+    const review = item.audit_guidance;
+    if (!review?.note) return "";
+    const criteria = review.show_criteria && item.choose_if && item.avoid_if
+      ? `<p><strong>Te conviene si</strong> ${esc(item.choose_if)}.</p>
+         <p><strong>Considera otra opción si</strong> ${esc(item.avoid_if)}.</p>` : "";
+    const sources = (review.sources || []).filter(safeUrl).map((url, index) =>
+      `<a href="${esc(safeUrl(url))}" target="_blank" rel="noreferrer">Fuente ${index + 1}</a>`
+    ).join(" · ");
+    return `<section class="section"><h2>Cuándo elegir esta ficha</h2>
+      ${criteria}<p>${esc(review.note)}</p>
+      ${review.reference_only ? "<p>Referencia de consulta del catálogo.</p>" : ""}
+      <p class="meta">Revisión documental${review.checked_at ? " del " + esc(review.checked_at) : ""}. ${sources}</p></section>`;
+  }
+
   function renderRepo(id) {
     const item = repo(id);
     if (!item) {
@@ -839,9 +859,13 @@ ${llmDownload(category,params.get("sub"))}
         ${successor?`<p><a href="${esc(successor)}" target="_blank" rel="noreferrer">Consultar el proyecto sucesor indicado por su autor</a></p>`:''}
         <p><a href="#/empezar?goal=seguridad">Ver rutas de revisión defensiva</a></p>`;
     }
+    const licenseLine = item.license
+      ? `<p class="meta"><strong>Licencia en el catálogo</strong> · ${esc(item.license)}</p>`
+      : "";
     if(item.audit_guidance?.descriptive_only){
       const source=safeUrl(item.repo_url);
       return `<h1>${esc(item.name)}</h1><p>${esc(item.audit_guidance.note||item.one)}</p><p>Referencia descriptiva de seguridad.</p>
+        ${licenseLine}
         ${source?`<p><a href="${esc(source)}" target="_blank" rel="noreferrer">Consultar la ficha original</a></p>`:''}
         <p><a href="#/empezar?goal=seguridad">Ver rutas de revisión defensiva</a></p>`;
     }
@@ -865,8 +889,9 @@ ${llmDownload(category,params.get("sub"))}
       <h1>${esc(item.name)}</h1>
       ${dek}
       ${badges(item)}
+      ${licenseLine}
       <nav class="repo-toc" aria-label="En esta ficha"><a href="#/repo/${encodeURIComponent(item.id)}?section=examples">Ver ejemplos</a><a href="#/repo/${encodeURIComponent(item.id)}?section=access">Ver acceso y costes</a><a href="#/repo/${encodeURIComponent(item.id)}?section=start">Ir a los primeros pasos</a></nav>
-      ${item.audit_guidance?.note?`<section class="section"><h2>Cuándo elegir esta ficha</h2><p>${esc(item.audit_guidance.note)}</p>${item.audit_guidance.reference_only?'<p>Referencia de consulta del catálogo.</p>':''}<p class="meta">Revisión documental del ${esc(item.audit_guidance.checked_at)}. ${(item.audit_guidance.sources||[]).filter(safeUrl).map((url,index)=>`<a href="${esc(safeUrl(url))}" target="_blank" rel="noreferrer">Fuente ${index+1}</a>`).join(' · ')}</p></section>`:''}
+      ${editorialDecision(item)}
       ${fourSections(item)}
       ${similarSection(item)}
       ${item.practical_examples?.length?`<section id="repo-examples" class="section"><h2>Para qué puedes usarlo</h2><ul>${item.practical_examples.map(example=>`<li>${esc(example.scenario)}</li>`).join("")}</ul><p class="meta">Ejemplos de uso propuestos para orientar tu elección.</p></section>`:""}
@@ -1243,8 +1268,14 @@ ${llmDownload(category,params.get("sub"))}
     } catch {
       if (needsDetails(parseHash())) {
         const app = document.getElementById("app");
-        app.innerHTML = '<main class="boot"><h1>No se pudieron cargar las fichas</h1><p>Comprueba tu conexión o extrae todos los archivos del ZIP.</p><button class="btn" type="button">Reintentar</button> <a href="#/inicio">Volver al inicio</a></main>';
-        app.querySelector("button").addEventListener("click", draw, {once: true});
+        app.innerHTML = `<main class="boot" role="alert"><h1>No se pudieron cargar las fichas</h1>
+          <p>Comprueba tu conexión o extrae todos los archivos del ZIP en la misma carpeta.</p>
+          <p>Si la biblioteca se actualizó con esta pestaña abierta, recarga el catálogo para volver aquí.</p>
+          <button class="btn" type="button" data-retry>Reintentar</button>
+          <button class="btn" type="button" data-reload>Recargar catálogo</button>
+          <a href="#/inicio">Volver al inicio</a></main>`;
+        app.querySelector("[data-retry]").addEventListener("click", draw, {once: true});
+        app.querySelector("[data-reload]").addEventListener("click", () => location.reload(), {once: true});
       }
       return;
     } finally {

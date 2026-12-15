@@ -32,11 +32,11 @@ Trata GPU, CPU, memoria del host y almacenamiento como un sistema de memoria jer
 |---|---|---|
 | [Open WebUI](open-webui.md) | Interfaz de chat sobre su API compatible con OpenAI (combinación por arquitectura). | `ft serve` primero; registra http://127.0.0.1:1919/v1 en Open WebUI. |
 | [litellm](litellm.md) | Poner el motor local detrás de un proxy junto a proveedores en la nube (combinación por arquitectura). | FreeToken primero; añádelo como modelo compatible con OpenAI. |
-| [Codex CLI](codex.md) | Su soporte de la API Responses permite apuntar agentes que la usan a un modelo local (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad completa con Codex]). | Configura un proveedor personalizado con la URL base del servidor. |
+| [Codex CLI](codex.md) | FreeToken implementa para Codex un subconjunto sin estado de la API Responses. El servidor ignora las opciones de almacenamiento, continuación por identificador y ejecución en segundo plano. | Comprueba que tu cliente admite un proveedor personalizado con Responses. Prueba una petición ficticia y un segundo turno con el contexto completo, sin depender de respuestas guardadas. |
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v0.2.2 (2026-11-09) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/FlashML-org/FreeToken/blob/main/README.md) · [2](https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/FlashML-org/FreeToken/blob/main/README.md) · [2](https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md) · [3](https://github.com/FlashML-org/FreeToken/blob/main/python/freetoken/server/responses_api.py#L1-L15) · [4](https://github.com/openai/codex/blob/main/codex-rs/model-provider-info/src/lib.rs#L115-L138) · [5](https://developers.openai.com/codex/config-reference/)</sub>
 
 ## Acceso, coste y equipo
 

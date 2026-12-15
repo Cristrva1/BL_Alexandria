@@ -40,9 +40,11 @@ Build desde fuente / paquetes.
 | [Volatility 3](volatility3.md) | Memoria con Volatility; disco con TSK. | Complementarios. |
 | [Autopsy](autopsy.md) | Autopsy ofrece una interfaz gráfica que utiliza The Sleuth Kit. | Consulta los componentes incluidos en la distribución oficial. |
 
+**Notas:** Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas procedencias. Hay que identificar el componente concreto.
+
 Estado en GitHub: activo · último push 2026-11-14 · última versión publicada sleuthkit-4.15.0 (2026-04-15) (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/sleuthkit/sleuthkit#readme) · [2](https://www.sleuthkit.org/sleuthkit/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/sleuthkit/sleuthkit#readme) · [2](https://www.sleuthkit.org/sleuthkit/) · [3](https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/licenses/README.md) · [4](https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/README.md#L150-L153)</sub>
 
 ## Acceso, coste y equipo
 

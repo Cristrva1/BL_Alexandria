@@ -2174,15 +2174,17 @@
     },
     {
      "id": "coolify",
-     "motivo": "Plataforma autoalojada para desplegar y actualizar los contenedores de una instancia propia (combinación por arquitectura).",
-     "orden_instalacion": "Coolify en el servidor; después sigue la guía de autoalojamiento de Fluxer [DATO NO VERIFICADO: compatibilidad directa con Coolify]."
+     "motivo": "Fluxer permite alojar una instancia en un contenedor. Coolify despliega imágenes Docker. El punto común es la imagen y la propuesta requiere adaptar su configuración.",
+     "orden_instalacion": "Compara los volúmenes, las variables y los puertos de la guía de Fluxer con la configuración de Coolify. Antes de usar datos reales, comprueba que una instancia de prueba conserva los datos al reiniciarla."
     }
    ],
    "descripcion_notas": "La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio.",
    "descripcion_fuentes": [
     "https://github.com/fluxerapp/fluxer/blob/main/README.md",
     "https://docs.fluxer.com/http-api/",
-    "https://docs.fluxer.com/gateway/overview/"
+    "https://docs.fluxer.com/gateway/overview/",
+    "https://github.com/fluxerapp/fluxer/blob/main/README.md#self-hosting",
+    "https://coolify.io/docs/applications/deployments/docker-image"
    ],
    "descripcion_revision": {
     "batch": "01-automatizacion-mensajeria",
@@ -12720,8 +12722,8 @@
    ],
    "stack": "Navegador; flujo de agente dibujado",
    "models": "La guía no necesita API; implementar sus ideas sí puede usar modelos de pago o locales",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo",
+   "avoid_if": "necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto",
    "limits": "El bloque de pseudocódigo es ilustrativo y no un instalador ejecutable; la licencia de contenido es CC BY-SA",
    "combines_with": [
     "context-engineering",
@@ -12902,6 +12904,14 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El texto de 2025 reúne principios de diseño para aplicaciones con modelos de lenguaje. El formato de lectura explica por qué la falta de commits pesa menos que en una integración dependiente de una API.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/humanlayer/12-factor-agents"
+    ],
+    "show_criteria": true
    }
   },
   "agents-towards-production": {
@@ -13299,8 +13309,8 @@
    ],
    "stack": "Navegador; agente si utilizas los comandos",
    "models": "El material es abierto; ejecutar comandos o experimentos usa recursos del agente o proveedor",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios",
+   "avoid_if": "necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta",
    "limits": "El curso está en construcción y declara comandos para Claude Code y Codex; los resultados de artículos citados no validan por sí solos todas sus propuestas",
    "combines_with": [
     "12-factor-agents",
@@ -13470,6 +13480,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El propio repositorio presenta el curso como obra en construcción. La amplitud de un temario no demuestra la eficacia de todos sus métodos y 12 Factor Agents ofrece una introducción más breve.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/jasontang-ai/Context-Engineering",
+     "https://github.com/humanlayer/12-factor-agents"
+    ],
+    "show_criteria": true
    }
   },
   "opencode": {
@@ -19381,8 +19400,8 @@
     },
     {
      "id": "langfuse",
-     "motivo": "Trazas (Langfuse documenta AutoGen/AG2) [DATO NO VERIFICADO: vigencia con la API de AG2 1.0].",
-     "orden_instalacion": "Comprueba la compatibilidad con la versión instalada."
+     "motivo": "AG2 permite trazar llamadas al modelo y a herramientas mediante OpenTelemetry. La guía de Langfuse con OpenInference cubre AG2 0.14 y excluye la API 1.0.",
+     "orden_instalacion": "Identifica la versión. Para AG2 1.0 consulta TelemetryMiddleware y configura la exportación de trazas a Langfuse. Comprueba una llamada ficticia antes de registrar conversaciones."
     },
     {
      "id": "agent-framework",
@@ -19394,7 +19413,9 @@
    "descripcion_fuentes": [
     "https://github.com/ag2ai/ag2/blob/main/README.md",
     "https://langfuse.com/integrations/frameworks/autogen",
-    "https://docs.ag2.ai/latest/"
+    "https://docs.ag2.ai/latest/",
+    "https://docs.ag2.ai/docs/user-guide/telemetry/agent/",
+    "https://langfuse.com/integrations/frameworks/ag2"
    ],
    "descripcion_revision": {
     "batch": "12-frameworks-agentes-parte-1",
@@ -19768,8 +19789,8 @@
     },
     {
      "id": "ollama",
-     "motivo": "Modelos locales a través del enrutamiento de proveedores (combinación por arquitectura) [DATO NO VERIFICADO: proveedor exacto].",
-     "orden_instalacion": "Ollama primero."
+     "motivo": "Mastra documenta una pasarela personalizada que utiliza la interfaz compatible con OpenAI de Ollama. Esta ruta permite elegir un modelo alojado en el equipo.",
+     "orden_instalacion": "Comprueba que Ollama sirve el modelo elegido. Configura la pasarela de Mastra con la dirección local y el nombre del modelo, y confirma en el servidor que recibió una petición de prueba."
     },
     {
      "id": "composio",
@@ -19789,7 +19810,9 @@
     "https://github.com/mastra-ai/mastra/blob/main/README.md",
     "https://docs.copilotkit.ai/mastra",
     "https://langfuse.com/integrations/frameworks/mastra",
-    "https://mastra.ai/docs/observability/overview"
+    "https://mastra.ai/docs/observability/overview",
+    "https://mastra.ai/blog/introducing-private-model-gateways",
+    "https://docs.ollama.com/api/openai-compatibility"
    ],
    "descripcion_revision": {
     "batch": "12-frameworks-agentes-parte-1",
@@ -25145,8 +25168,8 @@
    ],
    "stack": "Python y uv; Node.js; clave OpenRouter",
    "models": "Cada pregunta puede producir varias llamadas mediante OpenRouter; el coste crece con los miembros y sus revisiones",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres estudiar cómo varios modelos valoran y resumen sus respuestas",
+   "avoid_if": "necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo",
    "limits": "Una mayoría de modelos puede compartir el mismo error; comprueba las afirmaciones con fuentes",
    "combines_with": [
     "litellm",
@@ -25315,6 +25338,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El autor presentó el proyecto como un experimento sin soporte desde su publicación. La comparación entre modelos sigue siendo didáctica, pero depende de un proveedor y de nombres de modelos que pueden cambiar.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/karpathy/llm-council"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "openevolve": {
@@ -34787,8 +34819,8 @@
    ],
    "stack": "Navegador; preferencias de sistema y modelo",
    "models": "El directorio no cobra modelos; cada cliente puede tener suscripción, API o requisitos locales",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "te interesa una lista comentada de interfaces que pueden actuar como clientes MCP",
+   "avoid_if": "necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico",
    "limits": "Un cliente descrito como basado en Claude Code no es necesariamente el producto oficial ni comparte sus condiciones",
    "combines_with": [
     "awesome-mcp-servers",
@@ -34955,6 +34987,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El autor de la lista remite a Glama para consultar clientes MCP actualizados. La lista sigue siendo útil para entender qué aplicaciones actúan como clientes.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/punkpeye/awesome-mcp-clients",
+     "https://glama.ai/mcp/clients"
+    ],
+    "show_criteria": true
    }
   },
   "mcp": {
@@ -37402,8 +37443,8 @@
     },
     {
      "id": "langfuse",
-     "motivo": "Observar las llamadas a LLM de los flujos (combinación por arquitectura; [DATO NO VERIFICADO: integración nativa]).",
-     "orden_instalacion": "Langfuse en marcha con claves de proyecto antes de configurarlo."
+     "motivo": "RAGFlow 1.1.0 documenta una integración con Langfuse para rastrear las solicitudes de chat y la generación del modelo. El alcance descrito se limita al chat.",
+     "orden_instalacion": "Usa un proyecto de prueba de Langfuse y configura el seguimiento en RAGFlow. Envía una pregunta ficticia y revisa la traza y el consumo de tokens. Las trazas pueden incluir mensajes e identificadores."
     },
     {
      "id": "paddleocr",
@@ -37416,7 +37457,8 @@
    "descripcion_fuentes": [
     "https://github.com/infiniflow/ragflow/blob/main/README.md",
     "https://ragflow.io/docs/dev/deploy_local_llm",
-    "https://ragflow.io/docs/dev/http_api_reference"
+    "https://ragflow.io/docs/dev/http_api_reference",
+    "https://ragflow.io/docs/v1.1.0/tracing"
    ],
    "descripcion_revision": {
     "batch": "06-rag-bases-vectoriales",
@@ -37988,8 +38030,8 @@
    ],
    "stack": "Python según guía; modelo y embeddings; corpus pequeño; presupuesto de indexación",
    "models": "La indexación usa LLM y puede ser costosa antes de la primera consulta; calcula un lote pequeño",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos",
+   "avoid_if": "necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto",
    "limits": "Proyecto de investigación en mantenimiento: el autor no prevé nuevas funciones ni nuevas PRs, aunque mantiene correcciones y dependencias",
    "combines_with": [
     "litellm",
@@ -38229,6 +38271,14 @@
       "cuando": "Si necesitas la metodología GraphRAG de Microsoft para preguntas globales sobre un corpus."
      }
     ]
+   },
+   "audit_guidance": {
+    "note": "Microsoft señala que GraphRAG está en mantenimiento y centra los cambios en correcciones y dependencias. Dentro del grupo complementa la comparación con LightRAG, RAGFlow y PageIndex.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/microsoft/graphrag"
+    ],
+    "show_criteria": true
    }
   },
   "qdrant": {
@@ -44380,8 +44430,8 @@
    ],
    "stack": "Claude Code; Python y Docker para harness aislado; objetivo canary de práctica",
    "models": "Skills interactivas usan el agente; el harness autónomo tiene autenticación API, OAuth o Bedrock según su guía y consume por ejecución",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio",
+   "avoid_if": "buscas un servicio mantenido o dar por validado un resultado automatizado",
    "limits": "El CLI autónomo y las skills son rutas distintas; el sandbox usa dependencias adicionales y no se configura solo por clonar",
    "combines_with": [
     "claude-code",
@@ -44556,6 +44606,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "Anthropic lo presenta como material de referencia y declara que el repositorio carece de mantenimiento. Sirve para entender el diseño de una revisión defensiva, sin promesa de soporte.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/anthropics/defending-code-reference-harness"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "swe-bench": {
@@ -45773,8 +45832,8 @@
     },
     {
      "id": "airllm",
-     "motivo": "Combinación recíproca: airllm lo enlaza como «Entrenar adaptadores con pesos congelados por capas (combinación por arquitectura; [DATO NO VERIFICADO: si usa PEFT internamente])».",
-     "orden_instalacion": "Orden indicado desde airllm: Fija las versiones de PEFT y transformers en el mismo entorno.",
+     "motivo": "El ejemplo QLoRA de AirLLM muestra cómo aplicar un adaptador de PEFT a un modelo base. El uso de PEFT se acredita en ese ejemplo concreto.",
+     "orden_instalacion": "Revisa LoraConfig y get_peft_model en training/qlora.py. Si partes de un adaptador guardado por AirLLMLoRA, verifica su formato por separado antes de cargarlo.",
      "reciproca_de": "airllm"
     },
     {
@@ -45786,7 +45845,10 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas.",
    "descripcion_fuentes": [
-    "https://github.com/huggingface/peft/blob/main/README.md"
+    "https://github.com/huggingface/peft/blob/main/README.md",
+    "https://github.com/lyogavin/airllm/blob/main/training/qlora.py#L347-L370",
+    "https://github.com/lyogavin/airllm/blob/main/air_llm/airllm/airllm_lora.py#L370-L378",
+    "https://github.com/huggingface/peft/blob/main/README.md#quickstart"
    ],
    "descripcion_revision": {
     "batch": "35-infra-agentes-parte-2-y-ml-parte-1",
@@ -46897,8 +46959,8 @@
    ],
    "stack": "Python; Jupyter; entorno PyTorch; equipo adecuado al experimento",
    "models": "No requiere API para el recorrido local; cómputo y GPU opcional se pagan aparte",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje",
+   "avoid_if": "necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala",
    "limits": "Empieza por el capítulo de setup; los comandos del README ofrecen alternativas y no deben concatenarse como si todas fueran obligatorias",
    "combines_with": [
     "nanochat",
@@ -47064,6 +47126,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "Su interés está en explicar las piezas de un modelo moderno mediante código comentado. LLMs from Scratch tiene un recorrido secuencial en PyTorch que permite contrastar esas decisiones.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/raiyanyahya/how-to-train-your-gpt",
+     "https://github.com/rasbt/LLMs-from-scratch"
+    ],
+    "show_criteria": true
    }
   },
   "timesfm": {
@@ -50212,8 +50283,8 @@
    "combina_con": [
     {
      "id": "open-webui",
-     "motivo": "Interfaz de chat sobre el servidor local del llamafile (combinación por arquitectura; [DATO NO VERIFICADO: API compatible con OpenAI en la serie 0.10]).",
-     "orden_instalacion": "Arranca el llamafile en modo servidor y registra su URL en Open WebUI; vigila el puerto 8080."
+     "motivo": "La guía de llamafile describe un servidor con chat compatible con OpenAI. Open WebUI permite añadir proveedores con esa interfaz. La propuesta depende de las rutas que exponga el ejecutable elegido.",
+     "orden_instalacion": "Comprueba que tu compilación responde en /v1/chat/completions. Registra la URL base accesible desde Open WebUI y prueba una conversación con el modelo seleccionado."
     },
     {
      "id": "anything-llm",
@@ -50229,7 +50300,9 @@
    "descripcion_notas": "Alternativas (elige una como motor principal): ollama, llama-cpp.",
    "descripcion_fuentes": [
     "https://github.com/mozilla-ai/llamafile/blob/main/README.md",
-    "https://docs.mozilla.ai/llamafile"
+    "https://docs.mozilla.ai/llamafile",
+    "https://docs.mozilla.ai/llamafile/using-llamafile/api",
+    "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible/"
    ],
    "descripcion_revision": {
     "batch": "03-llm-local-parte-1",
@@ -60784,12 +60857,14 @@
     },
     {
      "id": "design.md",
-     "motivo": "El comando `document` escribe un DESIGN.md que puede validarse con la herramienta de Google (combinación por arquitectura; [DATO NO VERIFICADO: plena conformidad con la especificación de Google]).",
-     "orden_instalacion": "Genera con impeccable y valida con `npx @google/design.md lint`."
+     "motivo": "El comando document de Impeccable genera un archivo DESIGN.md. El validador de Google permite detectar diferencias entre el archivo resultante y su especificación.",
+     "orden_instalacion": "Genera el documento y ejecuta el validador sobre una copia. Revisa las referencias a tokens y las advertencias de estructura y contraste antes de adoptar el archivo."
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/pbakaus/impeccable/blob/main/README.md"
+    "https://github.com/pbakaus/impeccable/blob/main/README.md",
+    "https://github.com/pbakaus/impeccable/blob/main/README.md#L62",
+    "https://github.com/google-labs-code/design.md/blob/main/README.md#lint"
    ],
    "descripcion_revision": {
     "batch": "09-skills-diseno-web",
@@ -66437,8 +66512,8 @@
    ],
    "stack": "Python y PyTorch o binario ncnn compatible; modelo; imagen de prueba",
    "models": "La inferencia local no exige API; hardware, modelos y procesamiento tienen recursos propios",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar una ilustración para mayor tamaño; Mejorar visualmente una copia de material de baja resolución",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres reproducir una etapa de ampliación de imágenes o vídeo en un proyecto existente",
+   "avoid_if": "necesitas soporte reciente para tu equipo o recuperar detalles que la imagen original nunca registró",
    "limits": "La superresolución generativa puede añadir detalles; no recupera de forma verificable información ausente en la imagen",
    "combines_with": [
     "codeformer",
@@ -66604,6 +66679,14 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "La receta de vídeo corto aún enlaza este componente de restauración. La ausencia de actividad reciente aconseja conservar la referencia para reproducir trabajos existentes y revisar una sustitución antes de retirarla.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/xinntao/Real-ESRGAN"
+    ],
+    "show_criteria": true
    }
   },
   "codeformer": {
@@ -79732,8 +79815,8 @@
     },
     {
      "id": "ollama",
-     "motivo": "Traducir con un modelo local para no enviar el documento fuera (combinación por arquitectura; [DATO NO VERIFICADO: soporte en la versión actual]).",
-     "orden_instalacion": "Ollama con un modelo multilingüe antes de configurar el servicio."
+     "motivo": "El código de pdf2zh incluye OllamaTranslator y permite elegir el servidor y el modelo para traducir texto. La ubicación de ese servidor determina dónde se procesa la traducción.",
+     "orden_instalacion": "Confirma que tu versión ofrece el servicio ollama y elige un modelo multilingüe. Prueba una página ficticia y revisa los destinos de todas las etapas antes de tratar documentos privados."
     },
     {
      "id": "litellm",
@@ -79743,7 +79826,9 @@
    ],
    "descripcion_notas": "El servicio público en línea procesa tus documentos en servidores ajenos.",
    "descripcion_fuentes": [
-    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md"
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md",
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/converter.py#L159-L177",
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/translator.py#L286-L320"
    ],
    "descripcion_revision": {
     "batch": "07-documentos-ocr-pdf",
@@ -83834,8 +83919,8 @@
    ],
    "stack": "Agente con skills; API key de ScrapeCreators; consulta acotada",
    "models": "Necesita la API del servicio ScrapeCreators para obtener datos y el modelo del agente para analizarlos; no son créditos incluidos",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar temas de contenido; Analizar comentarios públicos de una marca",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él",
+   "avoid_if": "necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas",
    "limits": "La API externa es de datos y no necesariamente una segunda API LLM; el estándar Agent Skills admite los hosts compatibles pero las redes imponen sus límites",
    "combines_with": [
     "claude-code",
@@ -84015,6 +84100,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "La fuente documenta una dependencia de ScrapeCreators para acceder a los datos. Last30days ofrece otro enfoque de investigación temática. Los recuentos de GitHub no resuelven la duda sobre adopción.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/ScrapeCreators/social-media-research-skills",
+     "https://github.com/mvanhorn/last30days-skill"
+    ],
+    "show_criteria": true
    }
   },
   "awesome-chrome-devtools": {
@@ -85447,8 +85541,8 @@
    ],
    "stack": "Claude Code;  Grok CLI instalado y autenticado;  Node.js",
    "models": "Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión",
+   "avoid_if": "solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes",
    "limits": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
    "combines_with": [
     "claude-code",
@@ -85620,6 +85714,14 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "La integración delega tareas desde Claude Code a Grok CLI. Se distingue de un catálogo de instrucciones porque requiere que ambos clientes estén disponibles.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/zachdunn/grok-plugin-claude-code"
+    ],
+    "show_criteria": true
    }
   },
   "paperclip": {
@@ -85636,8 +85738,8 @@
    ],
    "stack": "Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba",
    "models": "Usa modelos y agentes propios; servidor, proveedores y servicios conectados tienen costes independientes",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio",
+   "avoid_if": "necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas",
    "limits": "El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)",
    "combines_with": [
     "openclaw",
@@ -85851,6 +85953,17 @@
       "cuando": "Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso."
      }
     ]
+   },
+   "audit_guidance": {
+    "note": "Paperclip lidera su grupo por coordinación de equipos y presupuestos. Multica organiza agentes de código sobre un tablero compartido. El aviso de Paperclip identifica la versión 2026.403.0 y no declara corrección. La versión de la captura es posterior, lo que por sí solo no demuestra que el riesgo haya desaparecido.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/paperclipai/paperclip",
+     "https://github.com/paperclipai/paperclip/security/advisories/GHSA-gqqj-85qm-8qhf",
+     "https://github.com/multica-ai/multica"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "hermes-agent-self-evolution": {
@@ -86716,8 +86829,8 @@
    ],
    "stack": "Ollama con modelo descargado; Python y uv; checkout Osiris; dependencias del script",
    "models": "El autor ofrece feeds sin claves y modelo local; eso consume hardware y depende de disponibilidad de fuentes",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres distinguir en una demostración las observaciones públicas de los escenarios simulados",
+   "avoid_if": "necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet",
    "limits": "Las predicciones son resultados generados y no probabilidades verificadas; MCP stdio permite consultar el motor desde los clientes",
    "combines_with": [
     "osiris",
@@ -86903,6 +87016,14 @@
     ],
     "origen": "auto",
     "auto": 3
+   },
+   "audit_guidance": {
+    "note": "El proyecto integra la visualización de Osiris con simulaciones de MiroFish. Puede servir para explorar escenarios, pero ni el motor local ni la cantidad de fuentes validan sus predicciones.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/jangles-byte/Pythia"
+    ],
+    "show_criteria": true
    }
   },
   "transformers.js": {
@@ -88566,8 +88687,8 @@
    ],
    "stack": "Navegador; nombre de dominio de prueba",
    "models": "El recurso describe opciones gratuitas sujetas a políticas, disponibilidad y elegibilidad; alojamiento no está incluido",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender DNS; Evaluar un dominio para un proyecto personal",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba",
+   "avoid_if": "la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre",
    "limits": "No se instala un dominio con este README ni se promete disponibilidad o renovación perpetua de cualquier nombre",
    "combines_with": [
     "coolify",
@@ -88741,6 +88862,14 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El repositorio reúne documentación para aprender DNS y consultar requisitos de registro. Las estrellas y bifurcaciones no acreditan disponibilidad, renovación ni adopción real.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/DigitalPlatDev/FreeDomain"
+    ],
+    "show_criteria": true
    }
   },
   "mimo-code": {
@@ -89771,8 +89900,8 @@
    "combina_con": [
     {
      "id": "claude-code",
-     "motivo": "Reutilizar las skills y comandos en Claude Code (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad de los plugins de Cowork con Claude Code]).",
-     "orden_instalacion": "Prueba primero un plugin vertical aislado."
+     "motivo": "Anthropic documenta cómo añadir su catálogo financiero a Claude Code y enumera complementos concretos, entre ellos financial-analysis. El alcance se limita a los complementos indicados para ese cliente.",
+     "orden_instalacion": "Revisa los permisos y los conectores de un único complemento compatible con Claude Code. Usa un ejercicio ficticio y contrasta sus cálculos con resultados conocidos."
     },
     {
      "id": "anthropic-skills",
@@ -89787,7 +89916,8 @@
    ],
    "descripcion_notas": "Los conectores de datos de socios requieren licencias propias de esos proveedores.",
    "descripcion_fuentes": [
-    "https://github.com/anthropics/financial-services/blob/main/README.md"
+    "https://github.com/anthropics/financial-services/blob/main/README.md",
+    "https://github.com/anthropics/financial-services/blob/main/README.md#claude-code"
    ],
    "descripcion_revision": {
     "batch": "08-skills-escritura-dominio",
@@ -90044,8 +90174,8 @@
    ],
    "stack": "Python según guía estable; proveedor o Ollama; directorio de salida de prueba",
    "models": "Cada rol puede llamar varias veces al modelo; Ollama está en la configuración; APIs y herramientas externas cuestan según uso",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software",
+   "avoid_if": "tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes",
    "limits": "Los artefactos generados no acreditan una aplicación lista ni sustituyen pruebas y revisión",
    "combines_with": [
     "ollama",
@@ -90219,6 +90349,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El ejemplo de equipo de software por roles distingue MetaGPT de la alternativa CrewAI. El README acota Python a 3.9–3.11 y la captura registra un solo cambio anual.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/FoundationAgents/MetaGPT",
+     "https://github.com/crewAIInc/crewAI"
+    ],
+    "show_criteria": true
    }
   },
   "awesome-agents": {
@@ -90436,8 +90575,8 @@
    ],
    "stack": "Navegador; dependencias y proveedor de un agente elegido",
    "models": "La lista es libre; ejecutar cada implementación tiene costes y requisitos propios",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres encontrar ideas por sector y revisar la fuente original de cada proyecto",
+   "avoid_if": "necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar",
    "limits": "En diciembre de 2026 incluye una veintena de agentes autocontenidos en `agents/` además de enlaces externos; mencionar un proyecto de Claude Code no hace compatible todo el directorio",
    "combines_with": [
     "crewai",
@@ -90609,14 +90748,17 @@
     "fuente": "https://github.com/ashishpatel26/500-AI-Agents-Projects/blob/main/README.md"
    },
    "audit_guidance": {
-    "note": "Usar como índice de ideas y enlaces externos. Se perderían amplitud de dominios y referencias, pero el curso cubre orden didáctico y Awesome LLM Apps ofrece demos con su propio código. Mantener la muestra sin prometer que todos los enlaces son ejecutables.",
+    "note": "La colección mezcla referencias externas y ejemplos propios. El número del título no equivale a una cantidad verificada de aplicaciones ejecutables. Awesome LLM Apps sirve para comparar ejemplos con código.",
     "sources": [
+     "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+     "https://github.com/Shubhamsaboo/awesome-llm-apps",
      "https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/e48f78ccf182746d4f01e2093fe2ccd884269656/README.md",
      "https://api.github.com/repos/ashishpatel26/500-AI-Agents-Projects",
      "https://github.com/ashishpatel26/500-AI-Agents-Projects/commit/e48f78ccf182746d4f01e2093fe2ccd884269656"
     ],
-    "checked_at": "2026-11-27",
-    "placement": "19/guias como referencia de ideas"
+    "checked_at": "2026-12-14",
+    "placement": "19/guias como referencia de ideas",
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 1,
@@ -93920,8 +94062,8 @@
    ],
    "stack": "Navegador; tiempo de estudio; una tabla pequeña de práctica",
    "models": "Leer la hoja de ruta no necesita API; cursos y herramientas enlazados pueden ser de pago",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres ordenar el estudio de hojas de cálculo, SQL, visualización y otras habilidades de análisis",
+   "avoid_if": "necesitas un curso evaluado o confirmar que cada enlace y requisito profesional está vigente",
    "limits": "Es una ruta basada en experiencia del autor, no una garantía de empleo ni un programa que debas completar entero",
    "combines_with": [
     "duckdb",
@@ -94095,6 +94237,14 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "La captura registra cinco cambios en 90 días y un envío el 8 de diciembre. El motivo de inactividad del 5 de diciembre ya no se sostiene. El itinerario sigue siendo una propuesta personal de aprendizaje.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/mtahiraslan/data-analyst-roadmap"
+    ],
+    "show_criteria": true
    }
   },
   "tradingagents": {
@@ -94300,8 +94450,8 @@
    ],
    "stack": "Navegador; ejemplo propio de instrucciones",
    "models": "Leer el repositorio no consume API; probar prompts usa el servicio elegido",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "estudias cómo se describían asistentes concretos en recopilaciones comunitarias",
+   "avoid_if": "necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados",
    "limits": "Colección comunitaria educativa; atribuciones o extracciones no son documentación oficial ni garantías sobre productos actuales",
    "combines_with": [
     "system-prompts-and-models-of-ai-tools",
@@ -94476,15 +94626,17 @@
     "fuente": "https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md"
    },
    "audit_guidance": {
-    "note": "Dejar como consulta histórica con autoría atribuida. Se perdería el enfoque en GPTs concretos. La guía tiene técnicas reproducibles y el segundo archivo aporta amplitud entre herramientas, con procedencia también por verificar.",
+    "note": "El archivo se centra en ejemplos atribuidos a GPT concretos. La colección más amplia de instrucciones de distintas herramientas no resuelve la procedencia de cada texto.",
     "sources": [
+     "https://github.com/LouisShark/chatgpt_system_prompt",
      "https://raw.githubusercontent.com/LouisShark/chatgpt_system_prompt/9f6274a26eccebcd279ba2ae3f03bc2658632a31/README.md",
      "https://api.github.com/repos/LouisShark/chatgpt_system_prompt",
      "https://github.com/LouisShark/chatgpt_system_prompt/commit/9f6274a26eccebcd279ba2ae3f03bc2658632a31"
     ],
-    "checked_at": "2026-11-27",
+    "checked_at": "2026-12-14",
     "reference_only": true,
-    "placement": "19/prompts como referencia atribuida"
+    "placement": "19/prompts como referencia atribuida",
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 1,
@@ -94777,8 +94929,8 @@
    ],
    "stack": "Navegador; criterio de lectura histórica",
    "models": "El archivo se consulta sin API; no incluye acceso a modelos ni créditos",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales",
+   "avoid_if": "buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa",
    "limits": "Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual",
    "combines_with": [
     "promptfoo",
@@ -94980,8 +95132,8 @@
    ],
    "stack": "VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba",
    "models": "Admite cuentas de Claude Code, Codex y Antigravity por flujos del proyecto, API y modelos locales; costes y cuotas son externos",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales",
+   "avoid_if": "necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo",
    "limits": "Es una extensión independiente; las rutas de cuenta no la convierten en producto oficial de esos proveedores y los servicios de embeddings pueden ser distintos del modelo",
    "combines_with": [
     "ollama",
@@ -95155,14 +95307,15 @@
     "fuente": "https://github.com/PawanOsman/OpenCursor/blob/main/README.md"
    },
    "audit_guidance": {
-    "note": "Mantener visible para búsqueda semántica y ruta Ollama/llama.cpp documentadas. Se solapa en chat y edición agéntica dentro de VS Code. En el corte, la extensión y el README ofrecen una diferencia verificable sin asumir igual flujo ni igual seguridad por defecto.",
+    "note": "Su extensión para VS Code documenta búsqueda semántica y varios motores, entre ellos Ollama y llama.cpp. Esa combinación justifica conservarla como consulta junto a Cline.",
     "sources": [
      "https://github.com/PawanOsman/OpenCursor",
      "https://github.com/cline/cline",
      "https://github.com/Kilo-Org/kilocode"
     ],
-    "checked_at": "2026-11-27",
-    "reference_only": true
+    "checked_at": "2026-12-14",
+    "reference_only": true,
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 2,
@@ -97457,8 +97610,8 @@
     "Explorar estilos de motion graphics"
    ],
    "stack": "Agente compatible; dependencias del runtime; brief y recursos propios",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Prototipar una presentación de producto; Explorar estilos de motion graphics",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos",
+   "avoid_if": "solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion",
    "limits": "Documenta Claude Code y Codex; comercial-grade es una descripción del autor y la licencia GSAP y fuentes siguen aplicándose",
    "combines_with": [
     "gsap",
@@ -97632,6 +97785,16 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El proyecto documenta previsualización, edición de escenas y comentarios por fotograma en Studio, con interfaz en español. Es una diferencia frente al vídeo rápido de Brag o al montaje en Remotion de Video Shotcraft.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/alchaincyf/huashu-motion",
+     "https://github.com/latent-spaces/brag",
+     "https://github.com/Vincentwei1021/video-shotcraft"
+    ],
+    "show_criteria": true
    }
   },
   "angr": {
@@ -98719,8 +98882,8 @@
     "Explorar variaciones de una superficie"
    ],
    "stack": "Proyecto WebGL; conocimientos de GLSL; shader de prueba",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Crear textura de nube procedural; Explorar variaciones de una superficie",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas entender las funciones GLSL originales de un proyecto WebGL existente",
+   "avoid_if": "estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu",
    "limits": "El autor remite a su clon stegu/webgl-noise para mantenimiento; es código de shader y no una aplicación generativa de IA",
    "combines_with": [
     "three.js",
@@ -98896,6 +99059,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El coautor recomienda su propia copia y GitHub la identifica como una bifurcación del proyecto original. La identidad independiente impide tratar el cambio como un simple renombrado.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/ashima/webgl-noise",
+     "https://github.com/stegu/webgl-noise"
+    ],
+    "show_criteria": true
    }
   },
   "genjutsu": {
@@ -101215,8 +101387,8 @@
     "Preparar puntos de movimiento para una demo"
    ],
    "stack": "Plataforma compatible; dependencias de compilación; modelos; imagen autorizada",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose",
+   "avoid_if": "vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones",
    "limits": "Detecta keypoints y no mide clínicamente una postura ni garantiza seguimiento sin errores u oclusiones",
    "combines_with": [
     "opencv",
@@ -101399,14 +101571,17 @@
     "restrictiva": true
    },
    "audit_guidance": {
-    "note": "La referencia aporta esquemas de puntos y compatibilidad con datasets históricos. Para nuevas integraciones, MediaPipe o MMPose tienen pipelines distintos y no deben asumir compatibilidad de índices. La licencia académica y actividad efectivamente observada desaconsejan usarlo como predeterminado.",
+    "note": "El esquema de puntos corporales es útil para interpretar conjuntos de datos y trabajos anteriores. La captura no registra cambios anuales. MediaPipe utiliza su propia representación.",
     "sources": [
+     "https://github.com/CMU-Perceptual-Computing-Lab/openpose",
+     "https://github.com/google-ai-edge/mediapipe",
      "https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/5c5d96523ef917bd30301245fdc8343937cae48d/README.md",
      "https://github.com/CMU-Perceptual-Computing-Lab/openpose/commit/5c5d96523ef917bd30301245fdc8343937cae48d",
      "https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/README.md"
     ],
-    "checked_at": "2026-11-27",
-    "reference_only": true
+    "checked_at": "2026-12-14",
+    "reference_only": true,
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 3,
@@ -102293,8 +102468,8 @@
     "Explorar una línea de tiempo web"
    ],
    "stack": "Node; proyecto web; elemento de prueba",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Crear una animación de interfaz; Explorar una línea de tiempo web",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js",
+   "avoid_if": "vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca",
    "limits": "Los bloques JavaScript se integran en una app y no son órdenes para pegar en la terminal; los plugins de medios tienen dependencias separadas",
    "combines_with": [
     "motion-design-skill",
@@ -102457,14 +102632,16 @@
     "fecha": "2026-12-15"
    },
    "audit_guidance": {
-    "note": "El último commit comprobado de la rama predeterminada es de 2023. Se perdería la ruta concreta de timelines JS/CSS y el flujo de exportación descrito por el autor. Anime.js y GSAP cubren secuencias JS, no una migración de la API ni todos los exportadores.",
+    "note": "La línea de tiempo que combina JavaScript y CSS sigue siendo útil para reproducir animaciones previas. La actividad reciente es nula y Anime.js ofrece otra opción con una API diferente.",
     "sources": [
      "https://github.com/daybrush/scenejs",
+     "https://github.com/juliangarnier/anime",
      "https://daybrush.com/scenejs/features.html",
      "https://animejs.com/documentation/timeline/"
     ],
-    "checked_at": "2026-11-27",
-    "reference_only": true
+    "checked_at": "2026-12-14",
+    "reference_only": true,
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 2,
@@ -104688,13 +104865,16 @@
     },
     {
      "id": "codex",
-     "motivo": "Su soporte de la API Responses permite apuntar agentes que la usan a un modelo local (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad completa con Codex]).",
-     "orden_instalacion": "Configura un proveedor personalizado con la URL base del servidor."
+     "motivo": "FreeToken implementa para Codex un subconjunto sin estado de la API Responses. El servidor ignora las opciones de almacenamiento, continuación por identificador y ejecución en segundo plano.",
+     "orden_instalacion": "Comprueba que tu cliente admite un proveedor personalizado con Responses. Prueba una petición ficticia y un segundo turno con el contexto completo, sin depender de respuestas guardadas."
     }
    ],
    "descripcion_fuentes": [
     "https://github.com/FlashML-org/FreeToken/blob/main/README.md",
-    "https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md"
+    "https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md",
+    "https://github.com/FlashML-org/FreeToken/blob/main/python/freetoken/server/responses_api.py#L1-L15",
+    "https://github.com/openai/codex/blob/main/codex-rs/model-provider-info/src/lib.rs#L115-L138",
+    "https://developers.openai.com/codex/config-reference/"
    ],
    "descripcion_revision": {
     "batch": "04-llm-local-parte-2",
@@ -114023,12 +114203,15 @@
     },
     {
      "id": "peft",
-     "motivo": "Entrenar adaptadores con pesos congelados por capas (combinación por arquitectura; [DATO NO VERIFICADO: si usa PEFT internamente]).",
-     "orden_instalacion": "Fija las versiones de PEFT y transformers en el mismo entorno."
+     "motivo": "El ejemplo training/qlora.py de AirLLM usa PEFT para crear o cargar adaptadores LoRA. El entrenamiento por capas de AirLLM emplea su propio mecanismo de guardado.",
+     "orden_instalacion": "Elige el ejemplo QLoRA si necesitas trabajar con PEFT. Revisa las versiones de sus dependencias y el formato de los adaptadores antes de intentar reutilizar pesos."
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/lyogavin/airllm/blob/main/README.md"
+    "https://github.com/lyogavin/airllm/blob/main/README.md",
+    "https://github.com/lyogavin/airllm/blob/main/training/qlora.py#L347-L370",
+    "https://github.com/lyogavin/airllm/blob/main/air_llm/airllm/airllm_lora.py#L370-L378",
+    "https://github.com/huggingface/peft/blob/main/README.md#quickstart"
    ],
    "descripcion_revision": {
     "batch": "04-llm-local-parte-2",
@@ -114085,8 +114268,8 @@
     "Estudiar alertas y proyecciones de cuota"
    ],
    "stack": "uv o Python compatible; datos de uso de Claude Code",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso",
+   "avoid_if": "necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta",
    "limits": "Las previsiones son estimaciones y las fuentes tienen distinta cobertura; es una integración de lectura de Claude Code y no un modelo alternativo",
    "combines_with": [
     "claude-code",
@@ -114265,6 +114448,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El monitor muestra el consumo durante la sesión y ofrece estimaciones y alertas. El análisis del historial con ccusage sigue cubriendo otra necesidad.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+     "https://github.com/ccusage/ccusage"
+    ],
+    "show_criteria": true
    }
   },
   "magnitude": {
@@ -115703,8 +115895,8 @@
     "Comparar dos versiones de un formato de laboratorio"
    ],
    "stack": "Node y npm; agente; herramientas nativas solo según formato; programa propio",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas una referencia documental para clasificar los componentes de software de tu propiedad",
+   "avoid_if": "necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub",
    "limits": "Los backends tienen requisitos distintos; el setup propone cambios de cliente y conserva copias; no todos los formatos funcionan solo con Node",
    "combines_with": [
     "claude-code",
@@ -115901,6 +116093,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "La captura registra numerosos cambios, estrellas y bifurcaciones. Estas señales de actividad no muestran cuántos equipos lo usan, ni confirman manipulación o compatibilidad con un entorno concreto.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/morluto/rea"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "claude-animated-shorts": {
@@ -115915,8 +116116,8 @@
     "Estudiar personajes 2D en escena 3D"
    ],
    "stack": "Claude Code; Three.js y Remotion; dependencias de render; historia propia",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios",
+   "avoid_if": "necesitas material de terceros listo para publicar o previsiones de audiencia demostrables",
    "limits": "Código y documentos MIT; los frames de referencia son solo para estudio de estilo y no se entregan como assets comerciales reutilizables; viral no es garantía",
    "combines_with": [
     "remotion",
@@ -116095,6 +116296,14 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El repositorio aporta una guía de producción para cortos con personajes. Dos cambios en la captura son una base insuficiente para afirmar adopción sostenida, eficacia comercial o manipulación de métricas.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/mromidev/claude-animated-shorts"
+    ],
+    "show_criteria": true
    }
   },
   "claude-code-router": {
@@ -117209,8 +117418,8 @@
     "Comparar confianza y aciertos sobre un conjunto ficticio"
    ],
    "stack": "Node.js y npm; claves Together y AI Gateway solo para ejecución nueva",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "estudias cómo separar casos claros y dudosos en una demostración con datos ficticios",
+   "avoid_if": "necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado",
    "limits": "Es una demo sobre una muestra pequeña; sus resultados no validan un detector de fraude en producción",
    "combines_with": [
     "vercel-ai",
@@ -117377,14 +117586,15 @@
     "fecha": "2026-12-15"
    },
    "audit_guidance": {
-    "note": "La fuente presenta un demostrador de clasificación de fraude y su pila. Ubicar como caso de uso aplicado o referencia de aprendizaje. La sección de simulación y debate puede enlazarlo si explica la métrica estudiada.",
+    "note": "El autor presenta un ejemplo de clasificación de casos difíciles. Ilustra el tratamiento de casos dudosos, sin acreditar decisiones fiables sobre operaciones reales.",
     "sources": [
+     "https://github.com/Nutlope/jev-fraud",
      "https://github.com/Nutlope/jev-fraud/blob/HEAD/README.md",
-     "https://github.com/Nutlope/jev-fraud/blob/main/README.md",
-     "https://github.com/Nutlope/jev-fraud"
+     "https://github.com/Nutlope/jev-fraud/blob/main/README.md"
     ],
-    "checked_at": "2026-11-27",
-    "reference_only": true
+    "checked_at": "2026-12-14",
+    "reference_only": true,
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 2,
@@ -120256,8 +120466,8 @@
     "Preparar una hoja de sprites"
    ],
    "stack": "Proyecto JavaScript o motor que admita sprites; Claude Code opcional",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Añadir un efecto a un juego; Preparar una hoja de sprites",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "buscas una referencia visual y fragmentos de código para efectos de arte de píxeles",
+   "avoid_if": "necesitas un editor completo o una garantía de rendimiento en tu motor de juego",
    "limits": "Documenta plugin de Claude Code; no es necesario publicar el juego para usar o estudiar un efecto existente",
    "combines_with": [
     "claude-code",
@@ -120446,6 +120656,14 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El catálogo de efectos de píxeles incluye código por efecto. Tiene valor como referencia visual aunque las cifras de popularidad no permitan comprobar la adopción.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/patch-gg/pixelfx"
+    ],
+    "show_criteria": true
    }
   },
   "pencil": {
@@ -122098,8 +122316,8 @@
     "Revisar metadatos de una biblioteca propia"
    ],
    "stack": "Distribución del sistema; binario propio de prueba",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas",
+   "avoid_if": "tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general",
    "limits": "Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables. Avisos de seguridad publicados el 28 de noviembre de 2026 (entre ellos GHSA-hpq2-24jp-rw63, inyección de comandos en `mv`) afectan a la v0.9.1 y anteriores; a 5 de diciembre de 2026 no hay versión corregida publicada, así que analiza archivos de origen desconocido en una máquina aislada.",
    "combines_with": [
     "ghidra",
@@ -122314,6 +122532,16 @@
       "cuando": "Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin."
      }
     ]
+   },
+   "audit_guidance": {
+    "note": "El grupo lo mantiene como alternativa a Ghidra y radare2. La captura recoge v0.9.1, incluida en el intervalo del aviso consultado, sin versión corregida identificada.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/rizinorg/rizin",
+     "https://github.com/rizinorg/rizin/security/advisories/GHSA-hpq2-24jp-rw63"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "shepherd": {
@@ -127184,8 +127412,8 @@
     "Comparar reconstrucción antes y después de refinamiento"
    ],
    "stack": "Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento",
-   "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+   "choose_if": "quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena",
+   "avoid_if": "necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans",
    "limits": "El script de descarga necesita acceso a los modelos externos; MIT del código no concede automáticamente licencia de SMPL o de los datos",
    "combines_with": [
     "4d-humans",
@@ -127367,6 +127595,16 @@
     ],
     "origen": "auto",
     "auto": 3
+   },
+   "audit_guidance": {
+    "note": "La implementación académica reconstruye movimiento humano en coordenadas de la escena. El seguimiento de personas de 4D Humans permite otro tipo de comparación y no garantiza el mismo sistema de coordenadas.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/yohanshin/WHAM",
+     "https://github.com/shubham-goel/4D-Humans"
+    ],
+    "reference_only": true,
+    "show_criteria": true
    }
   },
   "design-dna": {
@@ -133690,8 +133928,8 @@
     },
     {
      "id": "langfuse",
-     "motivo": "Las trazas de agentes (OpenTelemetry) pueden enviarse a una plataforma de observabilidad como Langfuse (combinación por arquitectura) [DATO NO VERIFICADO: configuración concreta].",
-     "orden_instalacion": "Langfuse en marcha; después configura el exportador de trazas en AgentScope."
+     "motivo": "TracingMiddleware de AgentScope produce trazas de respuestas, modelos y herramientas mediante OpenTelemetry. Langfuse puede recibirlas a través de OTLP si se configura un exportador compatible.",
+     "orden_instalacion": "Revisa la versión de AgentScope, configura el proveedor de trazas y el exportador hacia el proyecto de Langfuse, y activa el middleware. Comprueba una interacción ficticia y revisa qué datos se registraron."
     },
     {
      "id": "litellm",
@@ -133702,7 +133940,9 @@
    "descripcion_notas": "Alternativas cercanas en el catálogo: crewai, ag2, camel.",
    "descripcion_fuentes": [
     "https://github.com/agentscope-ai/agentscope/blob/main/README.md",
-    "https://docs.agentscope.io/"
+    "https://docs.agentscope.io/",
+    "https://github.com/agentscope-ai/agentscope/blob/main/src/agentscope/middleware/_tracing/_trace.py#L120-L136",
+    "https://langfuse.com/integrations/native/opentelemetry"
    ],
    "descripcion_revision": {
     "batch": "47-expansion-p01",
@@ -133759,8 +133999,8 @@
     "experimentar con un agente general en local antes de elegir un framework"
    ],
    "stack": "Python, Dockerfile, requirements.txt, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework",
-   "avoid_if": "necesitas una herramienta estable y auditada para datos sensibles",
+   "choose_if": "quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas",
+   "avoid_if": "el requisito principal es coordinar una investigación larga con varias etapas y entregables",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada.",
    "combines_with": [
     "browser-use",
@@ -133931,13 +134171,15 @@
     "fuente": "https://github.com/FoundationAgents/OpenManus/blob/main/README.md"
    },
    "audit_guidance": {
-    "note": "El upstream presenta una app de agente general, con código reutilizable para quien lo estudia. Su primer resultado pertenece a asistentes.",
+    "note": "OpenManus presenta un agente general que puede estudiarse como aplicación. DeerFlow organiza trabajos extensos con varias herramientas. El solapamiento no acredita equivalencia entre ambos.",
     "sources": [
+     "https://github.com/FoundationAgents/OpenManus",
+     "https://github.com/bytedance/deer-flow",
      "https://github.com/FoundationAgents/OpenManus/blob/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md",
-     "https://github.com/FoundationAgents/OpenManus/blob/main/README.md",
-     "https://github.com/FoundationAgents/OpenManus"
+     "https://github.com/FoundationAgents/OpenManus/blob/main/README.md"
     ],
-    "checked_at": "2026-11-27"
+    "checked_at": "2026-12-14",
+    "show_criteria": true
    },
    "complejidad_detalle": {
     "nivel": 2,
@@ -134544,8 +134786,8 @@
     "descargar un conjunto de imágenes públicas para un dataset con permiso de uso"
    ],
    "stack": "Python, Dockerfile, pyproject.toml, requirements.txt, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "choose_if": "quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias",
+   "avoid_if": "necesitas seguir cambios del código y solo estás consultando el canal de GitHub",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Descargar contenido ajeno puede vulnerar términos de servicio o derechos de autor.",
    "combines_with": [
     "yt-dlp",
@@ -134732,6 +134974,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El mantenedor anunció que el desarrollo pasó a Codeberg. El canal de GitHub conserva publicaciones, por lo que su actividad no demuestra que allí se mantenga el código fuente. El aviso del autor acredita el traslado a Codeberg. La consulta directa del destino queda pendiente.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/mikf/gallery-dl",
+     "https://github.com/mikf/gallery-dl/issues/9374"
+    ],
+    "show_criteria": true
    }
   },
   "freshrss": {
@@ -136137,8 +136388,8 @@
     "revisar y generar plantillas de CloudFormation o CDK con validación de seguridad"
    ],
    "stack": "Python",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad",
-   "avoid_if": "necesitas un producto autónomo y esta pieza requiere un cliente MCP",
+   "choose_if": "mantienes una integración con un servidor de AWS Labs ya identificado",
+   "avoid_if": "vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. La mayoría de servidores necesitan una cuenta de AWS; las acciones sobre recursos pueden generar costes.",
    "combines_with": [
     "claude-code",
@@ -136316,6 +136567,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "AWS presenta Agent Toolkit for AWS como sucesor y mantiene abiertos los servidores de AWS Labs. La actividad reciente es compatible con una migración gradual.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/awslabs/mcp",
+     "https://github.com/aws/agent-toolkit-for-aws"
+    ],
+    "show_criteria": true
    }
   },
   "weaviate": {
@@ -136792,8 +137052,8 @@
     "comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus"
    ],
    "stack": "Python, Dockerfile, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "choose_if": "te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos",
+   "avoid_if": "buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Último push en julio de 2026: ritmo de mantenimiento bajo.",
    "combines_with": [
     "ollama",
@@ -136978,6 +137238,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "La interfaz permite explorar documentos y consultar las referencias de una respuesta. Su actividad es escasa, pero el caso de comparación de recuperación documental sigue siendo distinguible frente a AnythingLLM.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/Cinnamon/kotaemon",
+     "https://github.com/Mintplex-Labs/anything-llm"
+    ],
+    "show_criteria": true
    }
   },
   "txtai": {
@@ -145378,8 +145647,8 @@
     "disparar automatizaciones de Home Assistant cuando se detecta un objeto"
    ],
    "stack": "Python, docker-compose.yml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto",
-   "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+   "choose_if": "necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica",
+   "avoid_if": "necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Grabar personas o espacios ajenos puede estar regulado; revisa la normativa de videovigilancia y privacidad aplicable. Aviso GHSA-4xp7-86rr-9758 (consultado el 5 de diciembre de 2026): la v0.18.3 incluye go2rtc 1.9.14, y una fuente RTSP maliciosa o comprometida puede detener el restreaming; añade solo cámaras de confianza hasta que se publique la corrección.",
    "combines_with": [
     "home-assistant",
@@ -145556,6 +145825,16 @@
     ],
     "origen": "auto",
     "auto": 3
+   },
+   "audit_guidance": {
+    "note": "La ficha de diciembre citaba la versión 0.18.3. La receta de construcción de la 0.18.4 también incluye go2rtc 1.9.14. El aviso oficial sigue sin identificar una versión corregida.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/blakeblackshear/frigate",
+     "https://github.com/blakeblackshear/frigate/security/advisories/GHSA-4xp7-86rr-9758",
+     "https://github.com/blakeblackshear/frigate/blob/v0.18.4/docker/main/Dockerfile#L66"
+    ],
+    "show_criteria": true
    }
   },
   "jellyfin": {
@@ -148170,14 +148449,16 @@
     },
     {
      "id": "claude-code",
-     "motivo": "El proyecto se presenta como espacio de trabajo con agentes (tema MCP en GitHub); un agente puede trabajar con sus documentos mediante la API del núcleo (combinación por arquitectura) [DATO NO VERIFICADO: integración MCP concreta].",
-     "orden_instalacion": "SiYuan en marcha con token de API; después configura el acceso del agente."
+     "motivo": "SiYuan permite exportar una nota como Markdown y Claude Code puede leer archivos del proyecto. Es un intercambio manual de una copia, sin sincronización automática ni dependencia de un conector MCP.",
+     "orden_instalacion": "Exporta una nota ficticia, revisa el texto y guarda una copia en una carpeta aislada. Pide a Claude Code que la resuma y contrasta el resultado con la copia. Mantén el token de SiYuan fuera del proyecto."
     }
    ],
    "descripcion_notas": "Alternativas (elige una): joplin, trilium, logseq.",
    "descripcion_fuentes": [
     "https://github.com/siyuan-note/siyuan/blob/master/README.md",
-    "https://b3log.org/siyuan"
+    "https://b3log.org/siyuan",
+    "https://github.com/siyuan-note/siyuan/blob/master/docs/API.md#export-markdown",
+    "https://code.claude.com/docs/en/how-claude-code-works"
    ],
    "descripcion_revision": {
     "batch": "47-expansion-p04",
@@ -154227,8 +154508,8 @@
     "publicar una página de estado de tus servicios"
    ],
    "stack": "JavaScript, compose.yaml, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios",
-   "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+   "choose_if": "quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras",
+   "avoid_if": "necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-qjxc-h5jf-c7rj (consultado el 5 de diciembre de 2026): en servidores de nube con servicio de metadatos, cualquier usuario con cuenta en Uptime Kuma puede leer esos metadatos con un monitor HTTP; afecta a todas las versiones y no hay corrección publicada, así que da cuentas solo a personas de confianza.",
    "combines_with": [
     "grafana",
@@ -154406,6 +154687,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "El monitor autoalojado cubre disponibilidad y avisos. El aviso publicado incluye todas las versiones y su ficha no identifica una versión corregida.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/louislam/uptime-kuma",
+     "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-qjxc-h5jf-c7rj"
+    ],
+    "show_criteria": true
    }
   },
   "dokploy": {
@@ -169907,8 +170197,8 @@
     "obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero"
    ],
    "stack": "Python, Dockerfile, docker-compose.yml, package.json, requirements.txt",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero",
-   "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+   "choose_if": "necesitas identificar esta dependencia en el inventario de un sistema existente",
+   "avoid_if": "buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Evadir protecciones anti-bot puede violar los términos de servicio de los sitios; úsalo solo con autorización. Cada petición lanza un navegador: alto consumo de memoria. Los solucionadores de captcha no funcionan actualmente. Aviso GHSA-c52x-qhrp-8qqp (consultado el 5 de diciembre de 2026): la v3.5.2 y anteriores permiten inyectar código a través de los campos de proxy de la API /v1; no expongas el servicio a otras personas hasta que haya una versión corregida.",
    "combines_with": [
     "selenium",
@@ -175403,8 +175693,8 @@
     "bloquear indicadores conocidos en un pipeline de análisis"
    ],
    "stack": "C",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "choose_if": "debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico",
+   "avoid_if": "planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado.",
    "combines_with": [
     "ghidra",
@@ -175590,6 +175880,15 @@
     ],
     "origen": "auto",
     "auto": 3
+   },
+   "audit_guidance": {
+    "note": "VirusTotal identifica a YARA clásico como proyecto en mantenimiento y publica YARA-X por separado. Los cambios recientes de la edición clásica no anulan el aviso. Para una implementación nueva, comprueba la compatibilidad de la edición que vas a usar.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/VirusTotal/yara",
+     "https://github.com/VirusTotal/yara-x"
+    ],
+    "show_criteria": true
    }
   },
   "seclists": {
@@ -185166,8 +185465,8 @@
     "rotar claves age de un repo"
    ],
    "stack": "Go, Makefile, go.mod",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "choose_if": "necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida",
+   "avoid_if": "necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-jgf3-f6rg-8x3h (gravedad alta, consultado el 5 de diciembre de 2026): si descifras un archivo de origen desconocido con un token de HashiCorp Vault u OpenBao disponible, SOPS puede enviar ese token al servidor que indique el archivo. Desde la 3.13.0 puedes limitarlo con SOPS_HC_VAULT_ALLOWLIST, que por defecto permite cualquier servidor.",
    "combines_with": [
     "age",
@@ -185335,6 +185634,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "SOPS conserva un uso diferenciado para cifrar archivos de configuración. El aviso incluye todas las versiones y no identifica una versión corregida. Una publicación reciente por sí sola no resuelve el riesgo.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/getsops/sops",
+     "https://github.com/getsops/sops/security/advisories/GHSA-jgf3-f6rg-8x3h"
+    ],
+    "show_criteria": true
    }
   },
   "age": {
@@ -189710,8 +190018,8 @@
     "priorizar defensas contra inyección de prompts en un agente"
    ],
    "stack": "Python, Gemfile",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente",
-   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
+   "choose_if": "necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje",
+   "avoid_if": "estás preparando una revisión actual y solo has consultado el archivo antiguo",
    "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Contenido CC BY-SA 4.0: puedes reutilizarlo citando a OWASP y compartiendo las obras derivadas con la misma licencia. Licencia confirmada en LICENSE.md pese a NOASSERTION en la API de GitHub.",
    "combines_with": [
     "garak",
@@ -189887,6 +190195,15 @@
     ],
     "origen": "auto",
     "auto": 1
+   },
+   "audit_guidance": {
+    "note": "OWASP identifica este repositorio como archivo y punto de entrada histórico. El trabajo actual se desarrolla en el repositorio de GenAI Security Project.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications",
+     "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10"
+    ],
+    "show_criteria": true
    }
   },
   "owasp-ai-testing-guide": {
@@ -194509,7 +194826,7 @@
     "Reutilizar preferencias de comunicación entre dos clientes compatibles."
    ],
    "stack": "JavaScript, package.json",
-   "choose_if": "repites las mismas preferencias al abrir sesiones en clientes compatibles",
+   "choose_if": "quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles",
    "avoid_if": "necesitas imponer permisos de acceso mediante una política técnica",
    "limits": "El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
@@ -194665,6 +194982,14 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El proyecto comparte preferencias personales mediante HUMANS.md entre varios asistentes. La función es concreta y la escasa adopción registrada en noviembre no basta para descartarla.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/cmdai-hq/humans-md-plugins"
+    ],
+    "show_criteria": true
    }
   },
   "video2threejs": {
@@ -196431,7 +196756,7 @@
     "Buscar referencias locales a un tema en una bóveda de demostración."
    ],
    "stack": "JavaScript, package.json",
-   "choose_if": "quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta",
+   "choose_if": "quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git",
    "avoid_if": "necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo",
    "limits": "El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
@@ -196585,6 +196910,15 @@
     ],
     "origen": "auto",
     "auto": 2
+   },
+   "audit_guidance": {
+    "note": "El proyecto prepara una bóveda de Obsidian con búsqueda mediante qmd y control de cambios mediante Git. Permite comparar ese flujo concreto con Claude Obsidian.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/jessepinkman9900/claude-second-brain",
+     "https://github.com/AgriciDaniel/claude-obsidian"
+    ],
+    "show_criteria": true
    }
   },
   "ffmpeg-skill": {
@@ -196847,8 +197181,8 @@
     }
    ],
    "first_try": {
-    "action": "Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.",
-    "success": "Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.",
+    "action": "Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Configura la primera con Cache-Control: max-age=60 y la segunda con Cache-Control: no-store.",
+    "success": "En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda. La política de cada respuesta explica la diferencia.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196883,7 +197217,8 @@
    "descripcion_fuentes": [
     "https://github.com/karpetrosyan/hishel/blob/a2afd91ad34c25f2ace1e1b804e9d7bcbd1e2724/README.md",
     "https://hishel.com",
-    "https://github.com/karpetrosyan/hishel/blob/master/LICENSE"
+    "https://github.com/karpetrosyan/hishel/blob/master/LICENSE",
+    "https://hishel.com/policies"
    ],
    "descripcion_revision": {
     "batch": "altas-drive-2026-11-22",
@@ -198030,8 +198365,8 @@
     }
    ],
    "first_try": {
-    "action": "Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.",
-    "success": "Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.",
+    "action": "Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta.",
+    "success": "La primera respuesta indica from_cache=False y la segunda, from_cache=True. Así identificas la copia local desde tu programa en Python.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198066,7 +198401,8 @@
    "descripcion_fuentes": [
     "https://github.com/requests-cache/requests-cache/blob/b6dedd798c231aecd5f13e1010a9373cea81528a/README.md",
     "https://requests-cache.readthedocs.io/",
-    "https://github.com/requests-cache/requests-cache/blob/main/LICENSE"
+    "https://github.com/requests-cache/requests-cache/blob/main/LICENSE",
+    "https://requests-cache.readthedocs.io/en/stable/user_guide/responses.html"
    ],
    "descripcion_revision": {
     "batch": "altas-drive-2026-11-22",

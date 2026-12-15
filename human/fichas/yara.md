@@ -4,6 +4,12 @@
 
 > Motor de reglas para identificar malware y artefactos por patrones de bytes, strings y condiciones lógicas.
 
+## Cuándo elegir esta ficha
+
+VirusTotal identifica a YARA clásico como proyecto en mantenimiento y publica YARA-X por separado. Los cambios recientes de la edición clásica no anulan el aviso. Para una implementación nueva, comprueba la compatibilidad de la edición que vas a usar.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/VirusTotal/yara) · [Fuente 2](https://github.com/VirusTotal/yara-x)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 10k | BSD-3-Clause | C | 2026-11-16 |
@@ -107,7 +113,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis | necesitas una instalación sin cuentas ni dependencias adicionales |
+| debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico | planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado.
 

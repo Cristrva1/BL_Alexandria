@@ -20,8 +20,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 |---|---|---|---:|---|---|
 | `mirofish` | Motor de inteligencia colectiva/predicción que construye mundos digitales con… | 3 Avanzado | 63 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `openevolve` | Agente de codificación evolutivo que optimiza algoritmos por simulación… | 3 Avanzado | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `hermes-agent-self-evolution` | Herramientas para optimizar skills, prompts y código de Hermes Agent mediante… | 2 Intermedio | 51 | — (OSI permisiva) | sin grupo |
-| `llm-council` | "consejo" donde varios LLMs deliberan y se evalúan entre sí para responder. | 2 Intermedio | 38 | — (sin licencia detectada) | sin grupo |
+| `hermes-agent-self-evolution` | Herramientas para optimizar skills, prompts y código de Hermes Agent mediante… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
+| `llm-council` | "consejo" donde varios LLMs deliberan y se evalúan entre sí para responder. | 2 Intermedio | 38 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `jev-fraud` | Demostración de clasificación con modelos y servicios de IA para estudiar un… | 2 Intermedio | 35 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -66,8 +66,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### hermes-agent-self-evolution (`hermes-agent-self-evolution`)
 
-- **Repo:** https://github.com/NousResearch/hermes-agent-self-evolution · — · nivel 2 · 51/100
-- **Qué es:** Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO…
+- **Repo:** https://github.com/NousResearch/hermes-agent-self-evolution · MIT · nivel 2 · 51/100
+- **Qué es:** Proyecto de investigación de Nous Research que usa DSPy y GEPA para proponer mejoras en Hermes Agent. El archivo LICENSE del proyecto y el manifiesto de Python declaran MIT.
 - **Cuándo elegirlo:** Casos: Refinar una skill de revisión de código; Comparar instrucciones con fallos observados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación; hardware prerequisites; API de IA: sí; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md
@@ -80,13 +80,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Optimiza una skill pequeña con datos sintéticos y compara el candidato antes de aceptarlo Éxito: Puedes revisar diferencias y puntuaciones manteniendo la versión inicial
 - **Combina con:** `hermes-agent` [21/asistentes], `dspy` [3/py], `claude-code` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin archivo de licencia en el repositorio. Solo la evolución de skills figura implementada; herramientas, prompts del sistema, código y bucle continuo son fases previstas; lee sesiones Claude Code como….
+- **Riesgos y avisos:** El alcance es experimental. Revisa las evaluaciones correspondientes a la versión y tarea que te interesan. Revisión de licencia del 14 de diciembre de 2026. Solo la evolución de skills figura implementada; herramientas, prompts del sistema, código y bucle continuo son fases previstas; lee sesiones Claude Code como….
 
 ### llm-council (`llm-council`)
 
-- **Repo:** https://github.com/karpathy/llm-council · — · nivel 2 · 38/100
-- **Qué es:** Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y…
-- **Cuándo elegirlo:** Casos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica.
+- **Repo:** https://github.com/karpathy/llm-council · Sin licencia general acreditada · nivel 2 · 38/100
+- **Qué es:** Experimento personal de Andrej Karpathy que reúne varias respuestas de modelos en una misma consulta. El autor advierte que el proyecto carece de soporte y mantenimiento comprometidos.
+- **Cuándo elegirlo:** Quieres estudiar cómo varios modelos valoran y resumen sus respuestas. Evítalo si necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python y uv; Node.js; clave OpenRouter; hardware prerequisites; API de IA: sí; Python y uv; Node.js; clave OpenRouter.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/karpathy/llm-council/blob/master/README.md
 
@@ -99,13 +99,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Envía una pregunta acotada y compara las respuestas y las revisiones entre modelos Éxito: Se distinguen propuestas iniciales, evaluaciones y síntesis final
 - **Combina con:** `litellm` [23/serving], `ollama` [8/motores], `promptfoo` [23/observabilidad]
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin licencia: no reutilices el código en proyectos distribuidos sin permiso. Una mayoría de modelos puede compartir el mismo error; comprueba las afirmaciones con fuentes.
+- **Riesgos y avisos:** La combinación anterior con openevolve se retiró de su ficha. Revisión de licencia del 14 de diciembre de 2026. Una mayoría de modelos puede compartir el mismo error; comprueba las afirmaciones con fuentes.
 
 ### jev-fraud (`jev-fraud`)
 
 - **Repo:** https://github.com/Nutlope/jev-fraud · MIT · nivel 2 · 35/100
 - **Qué es:** Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: su último push es de septiembre de 2026.
-- **Cuándo elegirlo:** Casos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio.
+- **Cuándo elegirlo:** Estudias cómo separar casos claros y dudosos en una demostración con datos ficticios. Evítalo si necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva; hardware prerequisites; API de IA: opcional; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Nutlope/jev-fraud/blob/main/README.md
 

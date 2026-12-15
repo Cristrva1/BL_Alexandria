@@ -6,11 +6,11 @@
 
 ## Cuándo elegir esta ficha
 
-Mantener visible para búsqueda semántica y ruta Ollama/llama.cpp documentadas. Se solapa en chat y edición agéntica dentro de VS Code. En el corte, la extensión y el README ofrecen una diferencia verificable sin asumir igual flujo ni igual seguridad por defecto.
+Su extensión para VS Code documenta búsqueda semántica y varios motores, entre ellos Ollama y llama.cpp. Esa combinación justifica conservarla como consulta junto a Cline.
 
 Referencia de consulta del catálogo.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/PawanOsman/OpenCursor) · [Fuente 2](https://github.com/cline/cline) · [Fuente 3](https://github.com/Kilo-Org/kilocode)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/PawanOsman/OpenCursor) · [Fuente 2](https://github.com/cline/cline) · [Fuente 3](https://github.com/Kilo-Org/kilocode)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -111,7 +111,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales | necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo |
 
 **Limitaciones:** Es una extensión independiente; las rutas de cuenta no la convierten en producto oficial de esos proveedores y los servicios de embeddings pueden ser distintos del modelo
 

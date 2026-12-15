@@ -24,7 +24,7 @@ Permite construir dashboards, paneles de administración, vistas «customer 360�
 
 ## ¿Cómo lo hace?
 
-Se instala principalmente con Docker (imagen `appsmith/appsmith-ce`) o Kubernetes siguiendo sus guías; también puede usarse Appsmith Cloud. GitHub muestra un monorepo con TypeScript y JavaScript en el frontend y Java en el backend. Las apps se conectan a fuentes como PostgreSQL mediante consultas configuradas en el editor [DATO NO VERIFICADO: base de datos interna que usa la imagen].
+El editor conecta las aplicaciones con sus fuentes de datos mediante consultas. El despliegue predeterminado de Docker incluye MongoDB, Redis y PostgreSQL en el contenedor de Appsmith. Estos servicios internos cumplen una función distinta de las bases de datos que el usuario conecta a cada aplicación.
 
 ## ¿Con qué otros repos se combina?
 
@@ -38,7 +38,7 @@ Se instala principalmente con Docker (imagen `appsmith/appsmith-ce`) o Kubernete
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v2.7.0 (2026-11-12) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/appsmithorg/appsmith/blob/release/README.md) · [2](https://docs.appsmith.com/connect-data/reference/querying-postgres) · [3](https://docs.appsmith.com/advanced-concepts/version-control-with-git) · [4](https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/appsmithorg/appsmith/blob/release/README.md) · [2](https://docs.appsmith.com/connect-data/reference/querying-postgres) · [3](https://docs.appsmith.com/advanced-concepts/version-control-with-git) · [4](https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key) · [5](https://docs.appsmith.com/getting-started/setup/installation-guides/docker) · [6](https://docs.appsmith.com/getting-started/setup/deployment-architecture) · [7](https://github.com/appsmithorg/appsmith/blob/b43b85f799954b352b0a06a55bc78bdd918e767c/deploy/docker/base.dockerfile#L71)</sub>
 
 ## Ver similares
 

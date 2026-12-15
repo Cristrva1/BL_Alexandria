@@ -24,7 +24,7 @@ Unifica en una interfaz OpenAI, Azure, Anthropic, AWS Bedrock, Google/Vertex y c
 
 ## ¿Cómo lo hace?
 
-Aplicación Node.js/React configurada con `librechat.yaml`. El Docker Compose del repositorio levanta la API con MongoDB, Meilisearch para búsqueda, PostgreSQL con pgvector y un servicio RAG API para archivos; la interfaz suele quedar en el puerto 3080 [DATO NO VERIFICADO: puerto por defecto, tomado de la documentación].
+Aplicación de Node.js y React configurable mediante librechat.yaml. Su ejemplo de Docker Compose incluye MongoDB, Meilisearch, una base vectorial y una API para buscar en documentos. El ejemplo de configuración fija PORT en 3080 y Compose toma el puerto de esa variable, por lo que puede cambiar en cada instalación.
 
 ## ¿Con qué otros repos se combina?
 
@@ -47,7 +47,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-15 · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/LibreChat-AI/LibreChat/blob/main/README.md) · [2](https://github.com/LibreChat-AI/LibreChat/blob/main/docker-compose.yml)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/LibreChat-AI/LibreChat/blob/main/README.md) · [2](https://github.com/LibreChat-AI/LibreChat/blob/main/docker-compose.yml) · [3](https://github.com/LibreChat-AI/LibreChat/blob/e431522b4d414f09855f7e915a8396336e574f6f/docker-compose.yml) · [4](https://github.com/LibreChat-AI/LibreChat/blob/e431522b4d414f09855f7e915a8396336e574f6f/.env.example#L15)</sub>
 
 ## Ver similares
 

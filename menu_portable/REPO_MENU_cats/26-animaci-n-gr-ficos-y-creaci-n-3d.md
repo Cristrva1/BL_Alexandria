@@ -571,8 +571,8 @@ role=library · exec=local · setup=medium · mcp=False · prov=— · tags=anim
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Añadir un efecto a un juego; Preparar una hoja de sprites
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** buscas una referencia visual y fragmentos de código para efectos de arte de píxeles
+**Evita si:** necesitas un editor completo o una garantía de rendimiento en tu motor de juego
 **Primera prueba propuesta:** Abre un efecto existente y cambia tamaño o paleta antes de pedir generar uno nuevo
 **Qué comprobar:** Puedes inspeccionar frames y exportar una muestra
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -811,8 +811,8 @@ npm install scenejs
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear una animación de interfaz; Explorar una línea de tiempo web
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js
+**Evita si:** vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca
 **Primera prueba propuesta:** Crea una animación con dos keyframes y cambia su progreso desde un control
 **Qué comprobar:** Puedes identificar tiempo, propiedad y valor final
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -931,8 +931,8 @@ Seguir la instalación original: https://github.com/ashima/webgl-noise/blob/mast
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear textura de nube procedural; Explorar variaciones de una superficie
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas entender las funciones GLSL originales de un proyecto WebGL existente
+**Evita si:** estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu
 **Primera prueba propuesta:** Integra una función de ruido y cambia su escala para observar el patrón
 **Qué comprobar:** Puedes reconocer un patrón procedural sin cargar una textura
 Revisión documental individual; instalación no ejecutada por Alexandría.

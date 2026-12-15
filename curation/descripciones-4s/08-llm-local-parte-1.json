@@ -191,8 +191,8 @@
    "combina_con": [
     {
      "id": "open-webui",
-     "motivo": "Interfaz de chat sobre el servidor local del llamafile (combinación por arquitectura; [DATO NO VERIFICADO: API compatible con OpenAI en la serie 0.10]).",
-     "orden_instalacion": "Arranca el llamafile en modo servidor y registra su URL en Open WebUI; vigila el puerto 8080."
+     "motivo": "La guía de llamafile describe un servidor con chat compatible con OpenAI. Open WebUI permite añadir proveedores con esa interfaz. La propuesta depende de las rutas que exponga el ejecutable elegido.",
+     "orden_instalacion": "Comprueba que tu compilación responde en /v1/chat/completions. Registra la URL base accesible desde Open WebUI y prueba una conversación con el modelo seleccionado."
     },
     {
      "id": "anything-llm",
@@ -208,7 +208,9 @@
    "notas": "Alternativas (elige una como motor principal): ollama, llama-cpp.",
    "fuentes": [
     "https://github.com/mozilla-ai/llamafile/blob/main/README.md",
-    "https://docs.mozilla.ai/llamafile"
+    "https://docs.mozilla.ai/llamafile",
+    "https://docs.mozilla.ai/llamafile/using-llamafile/api",
+    "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible/"
    ],
    "github": {
     "name_with_owner": "mozilla-ai/llamafile",

@@ -135,12 +135,14 @@
     },
     {
      "id": "design.md",
-     "motivo": "El comando `document` escribe un DESIGN.md que puede validarse con la herramienta de Google (combinación por arquitectura; [DATO NO VERIFICADO: plena conformidad con la especificación de Google]).",
-     "orden_instalacion": "Genera con impeccable y valida con `npx @google/design.md lint`."
+     "motivo": "El comando document de Impeccable genera un archivo DESIGN.md. El validador de Google permite detectar diferencias entre el archivo resultante y su especificación.",
+     "orden_instalacion": "Genera el documento y ejecuta el validador sobre una copia. Revisa las referencias a tokens y las advertencias de estructura y contraste antes de adoptar el archivo."
     }
    ],
    "fuentes": [
-    "https://github.com/pbakaus/impeccable/blob/main/README.md"
+    "https://github.com/pbakaus/impeccable/blob/main/README.md",
+    "https://github.com/pbakaus/impeccable/blob/main/README.md#L62",
+    "https://github.com/google-labs-code/design.md/blob/main/README.md#lint"
    ],
    "github": {
     "name_with_owner": "pbakaus/impeccable",

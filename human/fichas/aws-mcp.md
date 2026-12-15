@@ -4,6 +4,12 @@
 
 > Colección oficial de AWS Labs con decenas de servidores MCP para documentación, infraestructura como código, EKS, ECS, serverless y otros servicios.
 
+## Cuándo elegir esta ficha
+
+AWS presenta Agent Toolkit for AWS como sucesor y mantiene abiertos los servidores de AWS Labs. La actividad reciente es compatible con una migración gradual.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/awslabs/mcp) · [Fuente 2](https://github.com/aws/agent-toolkit-for-aws)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 9.9k | Apache-2.0 | Python | 2026-11-16 |
@@ -99,7 +105,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad | necesitas un producto autónomo y esta pieza requiere un cliente MCP |
+| mantienes una integración con un servidor de AWS Labs ya identificado | vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. La mayoría de servidores necesitan una cuenta de AWS; las acciones sobre recursos pueden generar costes.
 

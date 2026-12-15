@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`. El repositorio no declara licencia y su último cambio es de abril de 2026.
+Colección de habilidades para Claude Code que recoge ideas de The Minimalist Entrepreneur, de Sahil Lavingia.
 
 ## ¿Qué hace?
 
@@ -34,11 +34,11 @@ Plugin de Claude Code: `/plugin marketplace add slavingia/skills` y `/plugin ins
 | [Marketing Skills](marketingskills.md) | Ejecutar el plan de marketing con skills más especializadas (combinación por arquitectura). | Independientes. |
 | [posthog](posthog.md) | Medir la validación y el crecimiento con datos reales (combinación por arquitectura). | Define los eventos clave antes de lanzar. |
 
-**Notas:** Sin licencia declarada: técnicamente no hay permiso explícito de redistribución.
+**Notas:** Distingue las instrucciones incluidas en el complemento del contenido del libro de referencia. Revisión de licencia del 14 de diciembre de 2026. El manifiesto de Claude declara MIT para el complemento. Esta declaración no acredita los derechos sobre el libro The Minimalist Entrepreneur ni sobre obras citadas.
 
 Estado en GitHub: activo · último push 2026-04-14 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/slavingia/skills/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/slavingia/skills/blob/main/README.md) · [2](https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/.claude-plugin/plugin.json#L9) · [3](https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/README.md)</sub>
 
 ## Acceso, coste y equipo
 

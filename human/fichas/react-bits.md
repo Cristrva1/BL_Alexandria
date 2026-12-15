@@ -26,7 +26,7 @@ Ofrece animaciones de texto, fondos, componentes interactivos y efectos para web
 
 ## ¿Cómo lo hace?
 
-Los componentes se copian al proyecto manualmente o con CLIs de registro (shadcn o jsrepo, según la documentación de instalación). Algunas animaciones dependen de bibliotecas como GSAP o Motion [DATO NO VERIFICADO: dependencias por componente]. Hay que revisar el rendimiento y la accesibilidad: muchas animaciones son pesadas en móviles.
+Cada componente se integra en el proyecto con sus propias dependencias. Por ejemplo, AnimatedContent importa GSAP y ScrollTrigger, mientras que BlurText importa Motion para React. Conviene revisar las importaciones del componente elegido y comprobar su rendimiento y accesibilidad en el dispositivo de destino.
 
 ## ¿Con qué otros repos se combina?
 
@@ -40,7 +40,7 @@ Los componentes se copian al proyecto manualmente o con CLIs de registro (shadcn
 
 Estado en GitHub: activo · último push 2026-11-14 · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/DavidHDev/react-bits/blob/main/README.md) · [2](https://reactbits.dev/get-started/mcp) · [3](https://github.com/DavidHDev/react-bits/blob/HEAD/LICENSE.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/DavidHDev/react-bits/blob/main/README.md) · [2](https://reactbits.dev/get-started/mcp) · [3](https://github.com/DavidHDev/react-bits/blob/HEAD/LICENSE.md) · [4](https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/AnimatedContent/AnimatedContent.jsx#L4-L7) · [5](https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/BlurText/BlurText.jsx#L3)</sub>
 
 ## Ver similares
 

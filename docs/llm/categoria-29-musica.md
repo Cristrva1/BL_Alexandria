@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** En Linux con una GPU NVIDIA de 24 GB, clona el repo, ejecuta `python -m pip install .` y genera una canción con `YuE2Pipeline`. Éxito: Obtienes un audio estéreo y la partitura ABC editable.
 - **Combina con:** `claude-code` [20/terminal], `pytorch` [24/entrenamiento], `audacity` [29/audio]
 - **Alternativas:** `ace-step-1.5`, `audiocraft`
-- **Riesgos y avisos:** Alternativa abierta de ACE-Step 1.5 y AudioCraft (MusicGen). El README dice que YuE2 compite con Suno v5/v6 en WildSongBench [DATO NO VERIFICADO: benchmark del….
+- **Riesgos y avisos:** El equipo de YuE2 compara su modelo con Suno en WildSongBench usando 192 instrucciones. Una de las configuraciones selecciona el mejor de ocho resultados.
 
 ### AudioCraft (`audiocraft`)
 

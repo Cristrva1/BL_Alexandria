@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 27.8k | — | TypeScript | 2026-11-14 |
+| 27.8k | MIT según README | TypeScript | 2026-11-14 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 🖥️ app · **Setup** 🟡 medio
 
@@ -34,11 +34,11 @@ Requiere el runtime Bun, una clave de OpenAI y una de Financial Datasets API (Ex
 | [TradingAgents](tradingagents.md) | Complementar la investigación con un debate multiagente de decisiones. (combinación por arquitectura) | Usa Dexter para investigar y TradingAgents para contrastar. |
 | [langfuse](langfuse.md) | Trazar las llamadas del agente. (combinación por arquitectura) | Instrumenta las llamadas de LLM con Langfuse. |
 
-**Notas:** Sin alternativas declaradas. Depende de APIs de datos de pago. Riesgo financiero: no es asesoramiento de inversión.
+**Notas:** Sin alternativas declaradas. Depende de APIs de datos de pago. Riesgo financiero: no es asesoramiento de inversión. Revisión de licencia del 14 de diciembre de 2026. El autor declara MIT en el README. En la raíz consultada no hay un archivo LICENSE separado. Los datos financieros y servicios externos tienen sus propias condiciones.
 
 Estado en GitHub: activo · último push 2026-09-23 · última versión publicada v1.1.0 (2026-09-23) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/virattt/dexter/blob/main/README.md) · [2](https://financialdatasets.ai)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/virattt/dexter/blob/main/README.md) · [2](https://financialdatasets.ai) · [3](https://github.com/virattt/dexter/blob/534f6be455523c5926eba72bdaf4f914555be5c9/README.md#L190-L192)</sub>
 
 ## Acceso, coste y equipo
 

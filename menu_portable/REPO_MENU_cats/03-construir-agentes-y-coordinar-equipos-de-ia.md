@@ -562,8 +562,8 @@ npm run dev -- --port 3017
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo separar casos claros y dudosos en una demostración con datos ficticios
+**Evita si:** necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado
 **Primera prueba propuesta:** Abre la aplicación y usa primero 10s replay sobre la grabación incluida
 **Qué comprobar:** Ves la demostración grabada sin lanzar una clasificación nueva
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -787,8 +787,8 @@ cd ..
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres estudiar cómo varios modelos valoran y resumen sus respuestas
+**Evita si:** necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo
 **Primera prueba propuesta:** Envía una pregunta acotada y compara las respuestas y las revisiones entre modelos
 **Qué comprobar:** Se distinguen propuestas iniciales, evaluaciones y síntesis final
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -850,8 +850,8 @@ pip install --upgrade metagpt
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software
+**Evita si:** tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes
 **Primera prueba propuesta:** Pide el diseño de una lista de tareas mínima y revisa requisitos y estructura antes del código
 **Qué comprobar:** Obtienes artefactos separados que puedes revisar y corregir
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -979,8 +979,8 @@ git clone https://github.com/FoundationAgents/OpenManus.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework
-**Evita si:** necesitas una herramienta estable y auditada para datos sensibles
+**Elige si:** quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas
+**Evita si:** el requisito principal es coordinar una investigación larga con varias etapas y entregables
 **Primera prueba propuesta:** Crea el entorno con uv según el README, configura la clave del modelo en config.toml y lanza una tarea pequeña de búsqueda.
 **Qué comprobar:** El agente completa los pasos visibles en consola y deja el resultado en el espacio de trabajo.
 Revisión documental individual; instalación no ejecutada por Alexandría.

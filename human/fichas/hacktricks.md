@@ -33,9 +33,11 @@ Web / clone / compose.
 | [PEASS-ng](peass-ng.md) | PEASS automatiza chequeos descritos en HackTricks. | Lee → ejecuta PEASS. |
 | [PayloadsAllTheThings](payloadsallthethings.md) | Otra cheatsheet del catálogo. | Consulta ambas. |
 
+**Notas:** Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso. Las referencias externas se revisan por separado.
+
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada searchindex-ja (2025-10-01) (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/HackTricks-wiki/hacktricks#readme) · [2](http://book.hacktricks.xyz/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/HackTricks-wiki/hacktricks#readme) · [2](http://book.hacktricks.xyz/) · [3](https://github.com/HackTricks-wiki/hacktricks/blob/759d69f40cd4a8a45bee08d35cdf803cda357da7/src/LICENSE.md#L3-L7)</sub>
 
 ## Acceso, coste y equipo
 

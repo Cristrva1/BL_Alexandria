@@ -40,9 +40,11 @@ Instalador / build.
 | [Wazuh](wazuh.md) | Tras el análisis forense, correlaciona con alertas Wazuh. | Autopsy + Wazuh. |
 | [The Sleuth Kit](sleuthkit.md) | Autopsy utiliza el motor forense The Sleuth Kit y añade la interfaz gráfica. | Consulta los componentes incluidos en la distribución oficial. |
 
+**Notas:** Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código. Algunas bibliotecas incluidas tienen licencias propias.
+
 Estado en GitHub: activo · último push 2026-06-20 · última versión publicada autopsy-4.23.1 (2026-05-07) (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/sleuthkit/autopsy#readme) · [2](http://www.sleuthkit.org/autopsy/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/sleuthkit/autopsy#readme) · [2](http://www.sleuthkit.org/autopsy/) · [3](https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/README.txt#L15-L16) · [4](https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/LICENSE-2.0.txt)</sub>
 
 ## Acceso, coste y equipo
 

@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
+Material didáctico de disler sobre acciones automáticas de Claude Code, subagentes, estilos de respuesta y líneas de estado.
 
 ## ¿Qué hace?
 
@@ -34,11 +34,11 @@ Los hooks son scripts Python de un solo archivo ejecutados con uv (dependencias 
 | [ECC](ecc.md) | Marco que también usa hooks; sirve de ejemplo de producción (combinación por arquitectura). | No mezcles hooks de ambos sin revisar los conflictos. |
 | [claude-code-router](claude-code-router.md) | Enrutar Claude Code a otros modelos mientras experimentas con hooks (combinación por arquitectura). | Independientes. |
 
-**Notas:** Sin licencia: úsalo como referencia didáctica.
+**Notas:** Se incluye como referencia didáctica. Revisión de licencia del 14 de diciembre de 2026. La raíz y el README del material didáctico no acreditan una licencia general para los ejemplos y scripts. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-03-04 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md) · [2](https://github.com/disler/claude-code-hooks-mastery/blob/052ad1cbd5aeb1ec4a1def22012d1293c6225625/README.md) · [3](https://github.com/disler/claude-code-hooks-mastery/tree/052ad1cbd5aeb1ec4a1def22012d1293c6225625)</sub>
 
 ## Acceso, coste y equipo
 

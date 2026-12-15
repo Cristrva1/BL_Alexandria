@@ -4,6 +4,12 @@
 
 > Monitor de uso de Claude Code que presenta consumo, previsiones y avisos a partir de la información disponible.
 
+## Cuándo elegir esta ficha
+
+El monitor muestra el consumo durante la sesión y ofrece estimaciones y alertas. El análisis del historial con ccusage sigue cubriendo otra necesidad.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · [Fuente 2](https://github.com/ccusage/ccusage)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 8.8k | MIT | Python | 2026-11-14 |
@@ -105,7 +111,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso | necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta |
 
 **Limitaciones:** Las previsiones son estimaciones y las fuentes tienen distinta cobertura; es una integración de lectura de Claude Code y no un modelo alternativo
 

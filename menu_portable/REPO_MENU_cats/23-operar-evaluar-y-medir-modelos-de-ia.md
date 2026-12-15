@@ -122,8 +122,8 @@ claude-monitor  # or cmonitor, ccmonitor for short
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso
+**Evita si:** necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta
 **Primera prueba propuesta:** Abre el monitor y compara una cifra con su etiqueta de procedencia y fecha
 **Qué comprobar:** Puedes distinguir consumo observado, estado oficial y previsión
 Revisión documental individual; instalación no ejecutada por Alexandría.

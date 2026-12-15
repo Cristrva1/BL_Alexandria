@@ -428,8 +428,8 @@ git clone https://github.com/paperclipai/paperclip.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio
+**Evita si:** necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas
 **Primera prueba propuesta:** Crea una tarea de explicación para un agente y revisa historial y presupuesto antes de activar heartbeats
 **Qué comprobar:** Puedes atribuir una ejecución a su tarea, agente y coste registrado
 Revisión documental individual; instalación no ejecutada por Alexandría.

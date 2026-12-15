@@ -253,3 +253,18 @@ Anthropic lo presenta como material de referencia y declara que el repositorio c
 ### 42 · rea · Acotar
 
 La captura registra numerosos cambios, estrellas y bifurcaciones. Estas señales de actividad no muestran cuántos equipos lo usan, ni confirman manipulación o compatibilidad con un entorno concreto. La captura registra 499 551 estrellas y 119 910 bifurcaciones. Conservar solo para consulta defensiva. Mantener separadas las métricas de actividad y la evidencia de funcionamiento.
+
+## Cómo se reflejan las decisiones
+
+Se ajustaron los criterios para elegir cada ficha y se mantuvieron las advertencias anteriores. En 40 casos se amplió la nota de revisión con sus fuentes. En los dos restantes se conservó la nota que ya existía. El catálogo mantiene las 42 identidades. Las cifras de calidad no cambian con este ajuste editorial.
+
+Seis fichas pasan a ser de consulta en el recomendador de la terminal y en Guíame. Son `llm-council`, `paperclip`, `wham`, `rizin`, `defending-code-reference-harness` y `rea`. Esta lista responde al uso recomendado de cada ficha. Las seis remisiones a otra fuente que figuran en la tabla responden a una decisión distinta.
+
+## Dos ejemplos adicionales sobre caché HTTP
+
+El material de noviembre proponía dos consultas idénticas en ambos casos. La nueva comparación distingue las preguntas que puede resolver cada persona. Son ejercicios propuestos a partir de documentación consultada el 14 de diciembre de 2026.
+
+* [Hishel](https://hishel.com/policies) ayuda a observar cómo influyen las instrucciones de una respuesta HTTP en el número de solicitudes que recibe un servidor. El ejercicio usa dos rutas de ejemplo con políticas distintas.
+* [Requests Cache](https://requests-cache.readthedocs.io/en/stable/user_guide/responses.html) permite identificar una respuesta guardada desde Python. El ejercicio observa el campo `from_cache` en dos respuestas consecutivas.
+
+Se conservaron en las fichas las fechas y los identificadores de las fuentes anteriores. Los [ejemplos del lote original](../curation/altas/drive-2026-11-22.json) y las [fuentes de sus descripciones](../curation/descripciones-4s/48-altas-drive-2026-11-22.json) incluyen los cambios.

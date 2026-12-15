@@ -430,8 +430,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender DNS; Evaluar un dominio para un proyecto personal
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba
+**Evita si:** la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre
 **Primera prueba propuesta:** Lee las condiciones de registro y dibuja registros DNS para un sitio ficticio sin cambiar dominios activos
 **Qué comprobar:** Puedes distinguir registro, DNS y alojamiento
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -947,8 +947,8 @@ docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name upti
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios
-**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Elige si:** quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras
+**Evita si:** necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente
 **Primera prueba propuesta:** Arranca Uptime Kuma con el `docker run` del README, añade un monitor HTTP para una web propia y configura una notificación.
 **Qué comprobar:** El panel muestra el monitor en verde y el historial de tiempos de respuesta.
 Revisión documental individual; instalación no ejecutada por Alexandría.

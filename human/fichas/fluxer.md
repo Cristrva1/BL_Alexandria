@@ -32,13 +32,13 @@ Es un monorepo con servicios separados (API, gateway en tiempo real, mensajes, u
 |---|---|---|
 | [activepieces](activepieces.md) | Automatizar avisos o moderación llamando a la API HTTP de Fluxer desde un flujo (combinación por arquitectura). | Crea una aplicación o token en tu instancia y úsalo en la pieza HTTP de Activepieces; respeta los límites de tasa documentados. |
 | [Ollama](ollama.md) | Un bot que escucha el Gateway de Fluxer puede responder con un modelo local sin enviar las conversaciones a terceros (combinación por arquitectura). | Ollama primero; después el proceso del bot conectado al Gateway con su token. |
-| [coolify](coolify.md) | Plataforma autoalojada para desplegar y actualizar los contenedores de una instancia propia (combinación por arquitectura). | Coolify en el servidor; después sigue la guía de autoalojamiento de Fluxer [DATO NO VERIFICADO: compatibilidad directa con Coolify]. |
+| [coolify](coolify.md) | Fluxer permite alojar una instancia en un contenedor. Coolify despliega imágenes Docker. El punto común es la imagen y la propuesta requiere adaptar su configuración. | Compara los volúmenes, las variables y los puertos de la guía de Fluxer con la configuración de Coolify. Antes de usar datos reales, comprueba que una instancia de prueba conserva los datos al reiniciarla. |
 
 **Notas:** La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada fluxer-release@2026.1116.2733 (2026-11-16) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/fluxerapp/fluxer/blob/main/README.md) · [2](https://docs.fluxer.com/http-api/) · [3](https://docs.fluxer.com/gateway/overview/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/fluxerapp/fluxer/blob/main/README.md) · [2](https://docs.fluxer.com/http-api/) · [3](https://docs.fluxer.com/gateway/overview/) · [4](https://github.com/fluxerapp/fluxer/blob/main/README.md#self-hosting) · [5](https://coolify.io/docs/applications/deployments/docker-image)</sub>
 
 ## Acceso, coste y equipo
 

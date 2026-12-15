@@ -20,7 +20,7 @@ Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Vol
 
 ## ¿Qué hace?
 
-Organiza conocimiento, memoria y skills de un agente como un sistema de archivos virtual bajo `viking://`, que el agente recorre como carpetas. Limita la búsqueda semántica a un subárbol, genera resúmenes por directorio (L0) y vistas generales (L1) antes del contenido completo (L2), y archiva cada sesión extrayendo memorias en Markdown editables. Según su benchmark eleva la precisión en LoCoMo de OpenClaw, Hermes y Claude Code [DATO NO VERIFICADO: benchmark propio].
+Organiza documentos, memoria y habilidades en un sistema virtual de carpetas. La búsqueda puede consultar un resumen breve, una vista general y finalmente el contenido completo. El proyecto comunica mejoras en LoCoMo con OpenClaw, Hermes y Claude Code. La magnitud de cada mejora depende de la configuración de la evaluación y no se reprodujo en esta revisión.
 
 ## ¿Cómo lo hace?
 
@@ -38,7 +38,7 @@ Servidor Python 3.10+ instalado con `uv tool install openviking` y configurado c
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v0.5.5 (2026-11-13) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/volcengine/OpenViking/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/volcengine/OpenViking/blob/main/README.md) · [2](https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/benchmark/README.md#L58-L66) · [3](https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L61) · [4](https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L91-L99) · [5](https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L125) · [6](https://blog.openviking.ai/post/openviking-benchmark-results/)</sub>
 
 ## Acceso, coste y equipo
 

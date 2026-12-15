@@ -4,6 +4,12 @@
 
 > Interfaz RAG limpia y personalizable para chatear con documentos, con modelos locales o por API y soporte de GraphRAG y LightRAG.
 
+## Cuándo elegir esta ficha
+
+La interfaz permite explorar documentos y consultar las referencias de una respuesta. Su actividad es escasa, pero el caso de comparación de recuperación documental sigue siendo distinguible frente a AnythingLLM.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/Cinnamon/kotaemon) · [Fuente 2](https://github.com/Mintplex-Labs/anything-llm)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 25.9k | Apache-2.0 | Python | 2026-11-16 |
@@ -100,7 +106,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus | necesitas una instalación sin cuentas ni dependencias adicionales |
+| te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos | buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Último push en julio de 2026: ritmo de mantenimiento bajo.
 

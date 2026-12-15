@@ -26,8 +26,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo
+**Evita si:** necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto
 **Primera prueba propuesta:** Aplica el principio de controlar el flujo a un agente imaginario de soporte y señala dónde pedir intervención humana
 **Qué comprobar:** Obtienes un diagrama con pasos deterministas y decisiones del modelo
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -56,8 +56,8 @@ git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres encontrar ideas por sector y revisar la fuente original de cada proyecto
+**Evita si:** necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar
 **Primera prueba propuesta:** Selecciona el agente de investigación web y revisa su .env.example sin añadir credenciales todavía
 **Qué comprobar:** Puedes enumerar fuentes de datos, modelo y permisos necesarios
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -328,8 +328,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales
+**Evita si:** buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa
 **Primera prueba propuesta:** Lee el aviso de fecha y analiza cómo un prompt intenta sustituir las instrucciones del sistema sin aplicarlo a servicios ajenos
 **Qué comprobar:** Puedes explicar por qué no constituye una configuración soportada
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -358,8 +358,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo se describían asistentes concretos en recopilaciones comunitarias
+**Evita si:** necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados
 **Primera prueba propuesta:** Compara una plantilla del archivo con una instrucción de tu autoría y separa objetivo, restricciones y formato
 **Qué comprobar:** Puedes identificar patrones sin asumir autenticidad de prompts atribuidos
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -449,8 +449,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios
+**Evita si:** necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta
 **Primera prueba propuesta:** Lee el mapa de contexto y reduce un encargo a objetivo, datos pertinentes y límites
 **Qué comprobar:** Puedes justificar qué datos incluyes y cuáles omites
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -545,8 +545,8 @@ jupyter notebook notebooks/02_tokenization.ipynb
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje
+**Evita si:** necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala
 **Primera prueba propuesta:** Abre el notebook de tokenización y procesa una frase antes de pasar a entrenamiento
 **Qué comprobar:** Puedes inspeccionar tokens y reconstrucción del texto
 Revisión documental individual; instalación no ejecutada por Alexandría.

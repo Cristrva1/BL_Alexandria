@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/PawanOsman/OpenCursor · MIT · nivel 2 · 48/100
 - **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Última versión: 0.2.1 (26 de octubre de 2026).
-- **Cuándo elegirlo:** Casos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota.
+- **Cuándo elegirlo:** Comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales. Evítalo si necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo.
 - **Requisitos:** nivel 2: preparación media; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba; hardware prerequisites; API de IA: opcional; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/PawanOsman/OpenCursor.git` — fuente: https://github.com/PawanOsman/OpenCursor/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala la extensión y usa un modelo local o cuenta para explicar un archivo antes de permitir comandos Éxito: Puedes revisar contexto enviado, modelo y diff propuesto

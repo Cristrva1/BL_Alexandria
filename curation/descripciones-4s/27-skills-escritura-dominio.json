@@ -209,8 +209,8 @@
    "combina_con": [
     {
      "id": "claude-code",
-     "motivo": "Reutilizar las skills y comandos en Claude Code (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad de los plugins de Cowork con Claude Code]).",
-     "orden_instalacion": "Prueba primero un plugin vertical aislado."
+     "motivo": "Anthropic documenta cómo añadir su catálogo financiero a Claude Code y enumera complementos concretos, entre ellos financial-analysis. El alcance se limita a los complementos indicados para ese cliente.",
+     "orden_instalacion": "Revisa los permisos y los conectores de un único complemento compatible con Claude Code. Usa un ejercicio ficticio y contrasta sus cálculos con resultados conocidos."
     },
     {
      "id": "anthropic-skills",
@@ -225,7 +225,8 @@
    ],
    "notas": "Los conectores de datos de socios requieren licencias propias de esos proveedores.",
    "fuentes": [
-    "https://github.com/anthropics/financial-services/blob/main/README.md"
+    "https://github.com/anthropics/financial-services/blob/main/README.md",
+    "https://github.com/anthropics/financial-services/blob/main/README.md#claude-code"
    ],
    "github": {
     "name_with_owner": "anthropics/financial-services",

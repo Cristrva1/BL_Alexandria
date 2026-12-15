@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 41/100
 - **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
-- **Cuándo elegirlo:** Casos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales.
+- **Cuándo elegirlo:** Te interesa una lista comentada de interfaces que pueden actuar como clientes MCP. Evítalo si necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; preferencias de sistema y modelo; hardware prerequisites; API de IA: no; Navegador; preferencias de sistema y modelo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Compara dos clientes por transportes MCP, autenticación y modelos admitidos Éxito: Puedes elegir un cliente cuyo sistema y conexiones encajen con tu caso

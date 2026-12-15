@@ -34,11 +34,11 @@ Un backbone AR–NAR Mixture-of-Transformers predice partitura y tokens semánti
 | [PyTorch](pytorch.md) | YuE2 se ejecuta sobre PyTorch con CUDA en GPU NVIDIA. | Instala PyTorch con CUDA; después instala YuE2. |
 | [Audacity](audacity.md) | Las canciones generadas por YuE2 se pueden recortar, mezclar y masterizar en Audacity (combinación por arquitectura). | Genera el audio con YuE2; después ábrelo en Audacity para editarlo. |
 
-**Notas:** Alternativa abierta de ACE-Step 1.5 y AudioCraft (MusicGen). El README dice que YuE2 compite con Suno v5/v6 en WildSongBench [DATO NO VERIFICADO: benchmark del propio equipo].
+**Notas:** El equipo de YuE2 compara su modelo con Suno en WildSongBench usando 192 instrucciones. Una de las configuraciones selecciona el mejor de ocho resultados. Esa cifra pertenece al protocolo del equipo y no permite anticipar la calidad de una generación individual.
 
 Estado en GitHub: activo · último push 2026-11-01 · última versión publicada yue2-v0.1.6 (2026-09-09) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/multimodal-art-projection/YuE/blob/main/README.md) · [2](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/multimodal-art-projection/YuE/blob/main/README.md) · [2](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) · [3](https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L65-L71) · [4](https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L211-L222)</sub>
 
 ## Ver similares
 

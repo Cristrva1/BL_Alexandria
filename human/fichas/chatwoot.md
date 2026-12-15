@@ -42,11 +42,11 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (7). La lista se 
 
 [OpenWA](openwa.md) · [SuiteCRM](suitecrm.md) · [Typebot](typebot.md) · [WAHA](waha.md) · [whatsapp-agentkit](whatsapp-agentkit.md) · [whatsapp-web.js](whatsapp-web-js.md) · [whatsmeow](whatsmeow.md)
 
-**Notas:** Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. Se resuelve el antiguo [DATO NO VERIFICADO] sobre Captain: no está en la Community Edition.
+**Notas:** El equipo desaconseja usar Community Edition para réplicas de Chatwoot Cloud o servicios de cambio de marca. Según la guía para instalaciones propias, Captain requiere un plan Premium o Enterprise y una clave de OpenAI del cliente. Community Edition queda excluida.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v4.19.1 (2026-10-24) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/chatwoot/chatwoot/blob/develop/README.md) · [2](https://www.chatwoot.com/docs/self-hosted/deployment/docker) · [3](https://api.github.com/repos/chatwoot/chatwoot/languages) · [4](https://github.com/evolution-foundation/evolution-api/blob/main/README.md) · [5](https://www.chatwoot.com/pricing/self-hosted-plans) · [6](https://developers.chatwoot.com/self-hosted/faq) · [7](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/chatwoot/chatwoot/blob/develop/README.md) · [2](https://www.chatwoot.com/docs/self-hosted/deployment/docker) · [3](https://api.github.com/repos/chatwoot/chatwoot/languages) · [4](https://github.com/evolution-foundation/evolution-api/blob/main/README.md) · [5](https://www.chatwoot.com/pricing/self-hosted-plans) · [6](https://developers.chatwoot.com/self-hosted/faq) · [7](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot) · [8](https://app.chatwoot.com/hc/user-guide/articles/1755284287-how-to-enable-captain-on-self_hosted-installations)</sub>
 
 ## Acceso, coste y equipo
 

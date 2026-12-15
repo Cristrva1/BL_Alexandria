@@ -23,7 +23,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `mastg` | Guía OWASP de pruebas de seguridad de apps móviles (Android e iOS): técnicas… | 1 Básico | 68 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `seclists` | Colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
 | `payloadsallthethings` | Enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
-| `hacktricks` | Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con… | 1 Básico | 61 | — (sin licencia detectada) | sin grupo |
+| `hacktricks` | Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con… | 1 Básico | 61 | CC BY-NC 4.0 (sin licencia detectada) | sin grupo |
 | `awesome-reverse-engineering` | Directorio de herramientas y recursos para aprender análisis de binarios… | 1 Básico | 60 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `masvs` | Estándar OWASP de verificación de seguridad de aplicaciones móviles: controles… | 1 Básico | 56 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `asvs` | Estándar OWASP de verificación de seguridad de aplicaciones: requisitos… | 1 Básico | 54 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
@@ -92,13 +92,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### HackTricks (`hacktricks`)
 
-- **Repo:** https://github.com/HackTricks-wiki/hacktricks · — · nivel 1 · 61/100
+- **Repo:** https://github.com/HackTricks-wiki/hacktricks · CC BY-NC 4.0 · nivel 1 · 61/100
 - **Qué es:** Wiki de pentest (sin SPDX en API).
 - **Cuándo elegirlo:** Casos: repasar privesc Linux antes de un lab; consultar técnicas AD.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; JavaScript, Dockerfile, docker-compose.yml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/HackTricks-wiki/hacktricks` — fuente: https://github.com/HackTricks-wiki/hacktricks/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre https://book.hacktricks.xyz o `docker compose up` tras clonar. Éxito: Navegas la técnica buscada.
 - **Combina con:** `peass-ng` [16/explotacion-c2], `payloadsallthethings`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso.
 
 ### awesome-reverse-engineering (`awesome-reverse-engineering`)
 
@@ -146,7 +147,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/OWASP/www-project-top-10-for-large-language-model-applications · CC-BY-SA-4.0 · nivel 1 · 52/100
 - **Qué es:** Proyecto insignia de OWASP (GenAI Security Project) con los diez riesgos principales de las aplicaciones basadas en modelos de lenguaje.
-- **Cuándo elegirlo:** Casos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente.
+- **Cuándo elegirlo:** Necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje. Evítalo si estás preparando una revisión actual y solo has consultado el archivo antiguo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, Gemfile; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre la edición vigente en genai.owasp.org y revisa el riesgo de inyección de prompts. Éxito: Obtienes escenarios de ataque y medidas de mitigación.

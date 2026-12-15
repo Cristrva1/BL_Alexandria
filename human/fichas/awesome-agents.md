@@ -14,7 +14,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/kyrolabs/awes
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 3k | — | — | 2026-11-14 |
+| 3k | Sin licencia general acreditada | — | 2026-11-14 |
 
 **Ejecución** 🔀 híbrido · **Rol** 📂 catálogo/recurso · **Setup** 🟢 fácil
 
@@ -42,11 +42,11 @@ README con enlaces. No se instala.
 | [hermes-agent](hermes-agent.md) | Uno de los frameworks destacados (combinación por arquitectura). | No aplica. |
 | [Awesome Agent Skills](awesome-agent-skills.md) | Complemento: esta lista cubre herramientas para crear agentes y aquella, skills (combinación por arquitectura). | No aplica. |
 
-**Notas:** Sin licencia declarada. Muchas entradas son proyectos pequeños que se autopromocionan: verifica la madurez de cada uno.
+**Notas:** Conviene comprobar el mantenimiento y alcance de cada proyecto enlazado. Revisión de licencia del 14 de diciembre de 2026. El README y la guía de contribución de la lista no especifican una licencia general. Los proyectos enlazados tienen condiciones individuales. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-11 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/kyrolabs/awesome-agents/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/kyrolabs/awesome-agents/blob/main/README.md) · [2](https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/README.md) · [3](https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/CONTRIBUTING.md) · [4](https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed)</sub>
 
 ## Acceso, coste y equipo
 

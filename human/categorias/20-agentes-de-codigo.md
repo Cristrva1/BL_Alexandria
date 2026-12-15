@@ -46,7 +46,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Cline](../fichas/cline.md) | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con cualquier modelo. | Tu objetivo encaja con estos ejemplos: Explicar un error de código; Comparar una propuesta antes de editar | API de IA opcional |
 | [Kilo Code](../fichas/kilocode.md) | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de muchos proveedores, modos de trabajo y marketplace de agentes, skills y MCP. | Tu objetivo encaja con estos ejemplos: delegar en el editor una tarea de refactorización con revisión de cambios; usar el mismo agente en VS Code y en la terminal con distintos modelos | API de IA necesaria |
 | [openidea](../fichas/openidea.md) | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar con código en distintos lenguajes. | Tu objetivo encaja con estos ejemplos: Explorar código con atajos tipo IntelliJ; Probar un editor nativo con plugins | Sin clave propia de API de IA en la ruta básica |
-| [OpenCursor](../fichas/opencursor.md) | Extensión abierta de VS Code con chat de agente, búsqueda semántica, herramientas y conexión a varios modelos. | Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota | API de IA opcional |
+| [OpenCursor](../fichas/opencursor.md) | Extensión abierta de VS Code con chat de agente, búsqueda semántica, herramientas y conexión a varios modelos. | comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales | API de IA opcional |
 
 ## Agentes para issues y tareas de ingeniería
 

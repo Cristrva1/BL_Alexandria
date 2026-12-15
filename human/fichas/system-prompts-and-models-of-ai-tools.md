@@ -28,7 +28,7 @@ Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramienta
 
 ## ¿Qué hace?
 
-Permite estudiar cómo instruyen las empresas a sus agentes de programación y asistentes (estructura, reglas, uso de herramientas). Es útil como referencia para diseñar prompts de agentes y para entender riesgos de extracción de prompts. La autenticidad y vigencia de cada prompt no está verificada [DATO NO VERIFICADO]: muchos son extracciones que pueden estar desactualizadas.
+Permite comparar la estructura y las reglas de textos atribuidos a distintos asistentes. Es una recopilación de terceros. El catálogo no ha cotejado cada texto con su proveedor original, así que su autoría, versión y vigencia quedan sin confirmar.
 
 ## ¿Cómo lo hace?
 
@@ -47,7 +47,7 @@ Archivos de texto y JSON organizados por producto, sin código ni instalación. 
 
 Estado en GitHub: activo · último push 2026-10-12 · licencia declarada GPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md) · [2](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/162db92f54d717d8ebd12292e155aeef32bb4b3c/README.md)</sub>
 
 ## Acceso, coste y equipo
 

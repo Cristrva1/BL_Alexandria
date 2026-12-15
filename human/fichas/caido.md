@@ -22,11 +22,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://www.caido.io/pricing/) �
 
 **Puntuación de calidad** 39/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
-> ⚠️ **Licencia y costes:** Caido no es open source: el repositorio de GitHub solo aloja roadmap, issues y plugins, no el código del producto. Plan Basic gratuito con límites (2 proyectos, 7 workflows, 3 plugins, sin asistente IA ni backups); planes Individual, Team y Enterprise de pago (caido.io/pricing, consultado 2026-11-16). Alternativa open source en el catálogo: ZAP.
+> ⚠️ **Licencia y costes:** Caido no es open source. El acceso al software se rige por los términos de su proveedor. Consulta el plan vigente para conocer los límites y precios. La alternativa de código abierto del catálogo es ZAP.
 
 ## ¿Qué es?
 
-Proxy de pentest web propietario (no open source) de Caido Labs. Plan Basic gratuito con límites; Individual, Team y Enterprise de pago.
+Software propietario de Caido Labs para revisión de aplicaciones web. Las funciones disponibles dependen de las condiciones del plan.
 
 ## ¿Qué hace?
 
@@ -49,9 +49,11 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (2). La lista se 
 
 [OWASP Noir](noir.md) · [WebGoat](webgoat.md)
 
+**Notas:** Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de sus complementos tienen alcances distintos.
+
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v0.59.1 (2026-11-13) (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/caido/caido#readme) · [2](https://caido.io/) · [3](https://caido.io/pricing)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/caido/caido#readme) · [2](https://caido.io/) · [3](https://caido.io/pricing) · [4](https://www.caido.io/legal/terms-software/) · [5](https://github.com/caido/caido/blob/cb9d78c420e1493353bb975f6b3d31327a8cdc28/README.md#L21-L30)</sub>
 
 ## Ver similares
 

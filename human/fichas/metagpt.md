@@ -4,6 +4,12 @@
 
 > Framework de agentes que representa roles de un equipo de software para coordinar tareas de desarrollo.
 
+## Cuándo elegir esta ficha
+
+El ejemplo de equipo de software por roles distingue MetaGPT de la alternativa CrewAI. El README acota Python a 3.9–3.11 y la captura registra un solo cambio anual.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/FoundationAgents/MetaGPT) · [Fuente 2](https://github.com/crewAIInc/crewAI)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 71.3k | MIT | Python | 2026-11-14 |
@@ -104,7 +110,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software | tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes |
 
 **Limitaciones:** Los artefactos generados no acreditan una aplicación lista ni sustituyen pruebas y revisión
 

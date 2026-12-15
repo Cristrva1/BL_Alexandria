@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Motor de memoria y contexto para IA de Supermemory, que se define como laboratorio de investigación. El repositorio es MIT (servidor en versión 0.0.x) y el servicio principal es una API alojada; afirma ser el n.º 1 en LongMemEval, LoCoMo y ConvoMem [DATO NO VERIFICADO: benchmarks propios].
+Motor de memoria y contexto para aplicaciones de IA con una API alojada. El proyecto afirma ocupar el primer lugar en LongMemEval, LoCoMo y ConvoMem. Esa clasificación procede de su propia presentación de resultados y no se reprodujo de manera independiente.
 
 ## ¿Qué hace?
 
@@ -38,7 +38,7 @@ Ofrece una API única con SDK, un servidor MCP alojado (`https://mcp.supermemory
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada server-v0.0.9 (2026-10-12) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/supermemoryai/supermemory/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/supermemoryai/supermemory/blob/main/README.md) · [2](https://github.com/supermemoryai/supermemory/blob/2f6e019ffb79e0d9911d59ab319a4c9ed666c2f8/README.md#L32-L39) · [3](https://github.com/supermemoryai/supermemory/blob/2f6e019ffb79e0d9911d59ab319a4c9ed666c2f8/README.md#L375-L379)</sub>
 
 ## Ver similares
 

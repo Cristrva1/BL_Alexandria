@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### twenty-main (`twenty-main`)
 
 - **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 79/100 · recomendado en «CRM y ERP auto-hospedados»
-- **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código…
+- **Qué es:** CRM de Twenty orientado a equipos técnicos que gestionan el despliegue y las versiones junto con su código. El archivo de licencia asigna AGPLv3 al grueso del proyecto, condiciones comerciales a los archivos marcados @license Enterprise y…
 - **Cuándo elegirlo:** Casos: Modelar un proceso comercial propio; Desarrollar una app sobre un CRM.
 - **Requisitos:** nivel 3: preparación pesada; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI; hardware prerequisites; API de IA: opcional; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -g twenty` — fuente: https://github.com/twentyhq/twenty/blob/main/README.md
@@ -82,7 +82,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una bandeja de ensayo y recorre una conversación ficticia con etiquetas y asignación Éxito: Puedes seguir estado, agente asignado e historial de la conversación
 - **Combina con:** `evolution-api` [17/whatsapp], `activepieces` [1/motores], `firecrawl` [4/crawlers]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). El equipo desaconseja usar Community Edition para réplicas de Chatwoot Cloud o servicios de cambio de marca. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
 
 ### crm (`compai-crm`)
 
@@ -192,7 +192,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mautic (`mautic`)
 
 - **Repo:** https://github.com/mautic/mautic · GPL-3.0-or-later · nivel 3 · 64/100
-- **Qué es:** Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y…
+- **Qué es:** Plataforma de automatización de marketing para gestionar contactos, segmentos y campañas. El archivo de licencia de Mautic permite elegir la versión 3 de la GPL o una versión posterior.
 - **Cuándo elegirlo:** Casos: Estudiar segmentación de audiencias; Prototipar una secuencia de marketing.
 - **Requisitos:** nivel 3: preparación pesada; Servidor y versión compatibles; SMTP; contactos ficticios; colas y tareas según guía; hardware prerequisites; API de IA: no; Servidor y versión compatibles; SMTP; contactos ficticios; colas y tareas según guía.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.mautic.org/

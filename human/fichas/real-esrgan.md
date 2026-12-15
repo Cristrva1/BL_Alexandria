@@ -4,6 +4,12 @@
 
 > Modelo y herramientas de superresolución para ampliar y mejorar visualmente imágenes o video, con posible generación de detalles nuevos.
 
+## Cuándo elegir esta ficha
+
+La receta de vídeo corto aún enlaza este componente de restauración. La ausencia de actividad reciente aconseja conservar la referencia para reproducir trabajos existentes y revisar una sustitución antes de retirarla.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/xinntao/Real-ESRGAN)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 37.5k | BSD-3-Clause | Python | 2026-06-23 |
@@ -118,7 +124,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Preparar una ilustración para mayor tamaño; Mejorar visualmente una copia de material de baja resolución | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres reproducir una etapa de ampliación de imágenes o vídeo en un proyecto existente | necesitas soporte reciente para tu equipo o recuperar detalles que la imagen original nunca registró |
 
 **Limitaciones:** La superresolución generativa puede añadir detalles; no recupera de forma verificable información ausente en la imagen
 

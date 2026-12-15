@@ -601,14 +601,16 @@
     },
     {
      "id": "claude-code",
-     "motivo": "El proyecto se presenta como espacio de trabajo con agentes (tema MCP en GitHub); un agente puede trabajar con sus documentos mediante la API del núcleo (combinación por arquitectura) [DATO NO VERIFICADO: integración MCP concreta].",
-     "orden_instalacion": "SiYuan en marcha con token de API; después configura el acceso del agente."
+     "motivo": "SiYuan permite exportar una nota como Markdown y Claude Code puede leer archivos del proyecto. Es un intercambio manual de una copia, sin sincronización automática ni dependencia de un conector MCP.",
+     "orden_instalacion": "Exporta una nota ficticia, revisa el texto y guarda una copia en una carpeta aislada. Pide a Claude Code que la resuma y contrasta el resultado con la copia. Mantén el token de SiYuan fuera del proyecto."
     }
    ],
    "notas": "Alternativas (elige una): joplin, trilium, logseq.",
    "fuentes": [
     "https://github.com/siyuan-note/siyuan/blob/master/README.md",
-    "https://b3log.org/siyuan"
+    "https://b3log.org/siyuan",
+    "https://github.com/siyuan-note/siyuan/blob/master/docs/API.md#export-markdown",
+    "https://code.claude.com/docs/en/how-claude-code-works"
    ],
    "github": {
     "name_with_owner": "siyuan-note/siyuan",

@@ -4,6 +4,12 @@
 
 > Top 10 de riesgos de seguridad en aplicaciones con LLM y GenAI (inyección de prompts, fuga de datos, agencia excesiva) del GenAI Security Project.
 
+## Cuándo elegir esta ficha
+
+OWASP identifica este repositorio como archivo y punto de entrada histórico. El trabajo actual se desarrolla en el repositorio de GenAI Security Project.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) · [Fuente 2](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 1.5k | CC-BY-SA-4.0 | Python | 2026-11-16 |
@@ -100,7 +106,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente | necesitas una aplicación lista para ejecutar en lugar de material de consulta |
+| necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje | estás preparando una revisión actual y solo has consultado el archivo antiguo |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Contenido CC BY-SA 4.0: puedes reutilizarlo citando a OWASP y compartiendo las obras derivadas con la misma licencia. Licencia confirmada en LICENSE.md pese a NOASSERTION en la API de GitHub.
 

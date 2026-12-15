@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 59/100
 - **Qué es:** Colección (MIT) de @ashishpatel26 con casos de uso y proyectos de agentes de IA organizados por industria y framework. Su título promete más de 500, pero el 5 de diciembre de 2026 las tablas del README enlazaban unos 110 y la carpeta…
-- **Cuándo elegirlo:** Casos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API.
+- **Cuándo elegirlo:** Quieres encontrar ideas por sector y revisar la fuente original de cada proyecto. Evítalo si necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; dependencias y proveedor de un agente elegido; hardware prerequisites; API de IA: opcional; Navegador; dependencias y proveedor de un agente elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git` — fuente: https://github.com/ashishpatel26/500-AI-Agents-Projects/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Selecciona el agente de investigación web y revisa su .env.example sin añadir credenciales todavía Éxito: Puedes enumerar fuentes de datos, modelo y permisos necesarios
@@ -183,7 +183,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/humanlayer/12-factor-agents · Apache-2.0 · nivel 1 · 49/100
 - **Qué es:** Guía de 12 principios para construir aplicaciones con LLM fiables, escrita por Dex (HumanLayer) a imagen de las '12 Factor Apps'. El código es Apache 2.0 y el contenido CC BY-SA 4.0 (GitHub lo marca NOASSERTION).
-- **Cuándo elegirlo:** Casos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes.
+- **Cuándo elegirlo:** Quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo. Evítalo si necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; flujo de agente dibujado; hardware prerequisites; API de IA: no; Navegador; flujo de agente dibujado.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/humanlayer/12-factor-agents/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Aplica el principio de controlar el flujo a un agente imaginario de soporte y señala dónde pedir intervención humana Éxito: Obtienes un diagrama con pasos deterministas y decisiones del modelo
@@ -210,7 +210,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jasontang-ai/Context-Engineering · MIT · nivel 1 · 43/100
 - **Qué es:** Guía y curso en construcción (MIT) sobre 'ingeniería de contexto', inspirada en la definición de Andrej Karpathy. El repositorio cambió de dueño, de davidkimai/Context-Engineering a jasontang-ai/Context-Engineering, y el README todavía…
-- **Cuándo elegirlo:** Casos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación.
+- **Cuándo elegirlo:** Quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios. Evítalo si necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; agente si utilizas los comandos; hardware prerequisites; API de IA: no; Navegador; agente si utilizas los comandos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee el mapa de contexto y reduce un encargo a objetivo, datos pertinentes y límites Éxito: Puedes justificar qué datos incluyes y cuáles omites

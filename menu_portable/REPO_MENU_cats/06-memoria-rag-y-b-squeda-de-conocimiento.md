@@ -361,8 +361,8 @@ python -m pip install graphrag
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos
+**Evita si:** necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto
 **Primera prueba propuesta:** Indexa unos textos ficticios y pregunta por un tema que conecte varios de ellos
 **Qué comprobar:** Puedes revisar entidades, comunidades y fuentes de la respuesta
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -423,8 +423,8 @@ docker run -e GRADIO_SERVER_NAME=0.0.0.0 -e GRADIO_SERVER_PORT=7860 -v ./ktem_ap
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos
+**Evita si:** buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente
 **Primera prueba propuesta:** Arranca la imagen Docker main-lite (u ollama) del README, sube un PDF y haz una pregunta.
 **Qué comprobar:** La respuesta incluye citas enlazadas a las páginas del documento.
 Revisión documental individual; instalación no ejecutada por Alexandría.

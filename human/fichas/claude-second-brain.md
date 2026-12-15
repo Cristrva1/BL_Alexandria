@@ -4,6 +4,12 @@
 
 > Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.
 
+## Cuándo elegir esta ficha
+
+El proyecto prepara una bóveda de Obsidian con búsqueda mediante qmd y control de cambios mediante Git. Permite comparar ese flujo concreto con Claude Obsidian.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/jessepinkman9900/claude-second-brain) · [Fuente 2](https://github.com/AgriciDaniel/claude-obsidian)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 178 | MIT | JavaScript | 2026-11-22 |
@@ -85,7 +91,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta | necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo |
+| quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git | necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo |
 
 **Limitaciones:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental. No se probaron la instalación ni los binarios.
 

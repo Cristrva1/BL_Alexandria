@@ -335,13 +335,16 @@
     },
     {
      "id": "codex",
-     "motivo": "Su soporte de la API Responses permite apuntar agentes que la usan a un modelo local (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad completa con Codex]).",
-     "orden_instalacion": "Configura un proveedor personalizado con la URL base del servidor."
+     "motivo": "FreeToken implementa para Codex un subconjunto sin estado de la API Responses. El servidor ignora las opciones de almacenamiento, continuación por identificador y ejecución en segundo plano.",
+     "orden_instalacion": "Comprueba que tu cliente admite un proveedor personalizado con Responses. Prueba una petición ficticia y un segundo turno con el contexto completo, sin depender de respuestas guardadas."
     }
    ],
    "fuentes": [
     "https://github.com/FlashML-org/FreeToken/blob/main/README.md",
-    "https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md"
+    "https://github.com/FlashML-org/FreeToken/blob/main/docs/quickstart.md",
+    "https://github.com/FlashML-org/FreeToken/blob/main/python/freetoken/server/responses_api.py#L1-L15",
+    "https://github.com/openai/codex/blob/main/codex-rs/model-provider-info/src/lib.rs#L115-L138",
+    "https://developers.openai.com/codex/config-reference/"
    ],
    "github": {
     "name_with_owner": "FlashML-org/FreeToken",
@@ -370,12 +373,15 @@
     },
     {
      "id": "peft",
-     "motivo": "Entrenar adaptadores con pesos congelados por capas (combinación por arquitectura; [DATO NO VERIFICADO: si usa PEFT internamente]).",
-     "orden_instalacion": "Fija las versiones de PEFT y transformers en el mismo entorno."
+     "motivo": "El ejemplo training/qlora.py de AirLLM usa PEFT para crear o cargar adaptadores LoRA. El entrenamiento por capas de AirLLM emplea su propio mecanismo de guardado.",
+     "orden_instalacion": "Elige el ejemplo QLoRA si necesitas trabajar con PEFT. Revisa las versiones de sus dependencias y el formato de los adaptadores antes de intentar reutilizar pesos."
     }
    ],
    "fuentes": [
-    "https://github.com/lyogavin/airllm/blob/main/README.md"
+    "https://github.com/lyogavin/airllm/blob/main/README.md",
+    "https://github.com/lyogavin/airllm/blob/main/training/qlora.py#L347-L370",
+    "https://github.com/lyogavin/airllm/blob/main/air_llm/airllm/airllm_lora.py#L370-L378",
+    "https://github.com/huggingface/peft/blob/main/README.md#quickstart"
    ],
    "github": {
     "name_with_owner": "lyogavin/airllm",

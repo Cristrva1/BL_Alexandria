@@ -20,7 +20,7 @@ Skill de escritura de código abierto (MIT) de blader que hace que un texto escr
 
 ## ¿Qué hace?
 
-Reescribe borradores eliminando las marcas de escritura de IA descritas en la guía «Signs of AI writing» de Wikipedia: entusiasmo vacío, emojis, fórmulas y estructuras repetidas. Se invoca con `/humanizer`. Edita para lectores humanos, no para burlar detectores de IA; según su README, en una prueba ciega los jueces prefirieron su versión 16 de 16 veces [DATO NO VERIFICADO: prueba del propio proyecto].
+Revisa borradores para reducir fórmulas repetidas, entusiasmo vacío y otros rasgos señalados por la guía de estilo que utiliza el proyecto. El README cita una comparación comunitaria a ciegas en la que evaluadores de IA prefirieron una reescritura anterior en 16 de 16 comparaciones. Todos los jueces pertenecían a una misma familia de modelos. El resultado no establece una preferencia de lectores humanos.
 
 ## ¿Cómo lo hace?
 
@@ -39,7 +39,7 @@ Es un conjunto de instrucciones para agentes (formato skill). Se instala como pl
 
 Estado en GitHub: activo · último push 2026-11-10 · última versión publicada v4.0.0 (2026-11-10) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/blader/humanizer/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/blader/humanizer/blob/main/README.md) · [2](https://github.com/blader/humanizer/blob/a7d8ee075f06e624024beac0d4485b179a5e16ab/README.md#L246)</sub>
 
 ## Ver similares
 

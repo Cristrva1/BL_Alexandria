@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `gemini-cli` | terminal | CLI de Google orientado desde junio de 2026 a Code Assist empresarial; el… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
 | `qwen-code` | terminal | Agente de código de terminal del equipo Qwen, multiprotocolo (OpenAI… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
 | `goose` | terminal | Agente de IA open source, extensible por MCP, que instala, ejecuta, edita y… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | alternativa |
-| `claude-code` | terminal | Agente de código de Anthropic que trabaja en tu terminal, IDE o la web y… | 1 Básico | 59 | — (propietaria) | alternativa |
+| `claude-code` | terminal | Agente de código de Anthropic que trabaja en tu terminal, IDE o la web y… | 1 Básico | 59 | Términos comerciales de Anthropic (propietaria) | alternativa |
 | `open-interpreter` | terminal | Agente de código para modelos abiertos como Kimi y GLM, pensado para correr con… | 1 Básico | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `aider` | terminal | Programación en pareja con IA en la terminal que edita tu repo y hace commits… | 1 Básico | 49 | Apache-2.0 (OSI permisiva) | alternativa |
 | `mimo-code` | terminal | Asistente de código de Xiaomi MiMo para la terminal con herramientas de… | 2 Intermedio | 48 | MIT (OSI permisiva) | alternativa |
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Claude Code (`claude-code`)
 
-- **Repo:** https://github.com/anthropics/claude-code · — · nivel 1 · 59/100 · alternativa en «Agentes de programación en terminal»
+- **Repo:** https://github.com/anthropics/claude-code · Términos comerciales de Anthropic · nivel 1 · 59/100 · alternativa en «Agentes de programación en terminal»
 - **Qué es:** Claude Code, agente de programación de Anthropic para la terminal, el IDE y la web. Es software propietario: el repo contiene documentación, plugins y seguimiento de issues, y el uso se rige por los Términos Comerciales de Anthropic…
 - **Cuándo elegirlo:** Casos: Entender código sin editar; Preparar una propuesta de corrección.
 - **Requisitos:** nivel 1: preparación sencilla; Equipo compatible; terminal; cuenta de Claude o proveedor elegido; carpeta de prueba; hardware prerequisites; API de IA: opcional; Equipo compatible; terminal; cuenta de Claude o proveedor elegido; carpeta de prueba.
@@ -135,7 +135,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala el CLI para tu sistema, comprueba la versión y pide explicar un archivo sin modificarlo Éxito: Puedes revisar el archivo citado y la configuración de acceso
 - **Combina con:** `superpowers` [2/metodologia], `anthropic-skills` [2/catalogos], `claude-mem` [6/memoria], `context7` [5/servidores]
 - **Alternativas:** `opencode`, `codex`, `gemini-cli`, `qwen-code`, `goose`, `aider`, `mimo-code`, `antigravity-cli`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source. La ruta local procede de la integración de Ollama y necesita modelos compatibles con herramientas; las funciones y el acceso no son idénticos a Claude alojado.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source. Revisión de licencia del 14 de diciembre de 2026. La ruta local procede de la integración de Ollama y necesita modelos compatibles con herramientas; las funciones y el acceso no son idénticos a Claude alojado.
 
 ### Open Interpreter (`open-interpreter`)
 
@@ -240,7 +240,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/PawanOsman/OpenCursor · MIT · nivel 2 · 48/100
 - **Qué es:** OpenCursor, extensión open source de VS Code con agente de programación, de @PawanOsman. Licencia MIT. Última versión: 0.2.1 (26 de octubre de 2026).
-- **Cuándo elegirlo:** Casos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota.
+- **Cuándo elegirlo:** Comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales. Evítalo si necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo.
 - **Requisitos:** nivel 2: preparación media; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba; hardware prerequisites; API de IA: opcional; VS Code; extensión o VSIX; cuenta, API u Ollama/llama.cpp; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/PawanOsman/OpenCursor.git` — fuente: https://github.com/PawanOsman/OpenCursor/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala la extensión y usa un modelo local o cuenta para explicar un archivo antes de permitir comandos Éxito: Puedes revisar contexto enviado, modelo y diff propuesto

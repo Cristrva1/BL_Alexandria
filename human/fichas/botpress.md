@@ -38,13 +38,13 @@ Es un monorepo en TypeScript. Se instala la CLI con `npm install -g @botpress/cl
 |---|---|---|
 | [activepieces](activepieces.md) | Botpress puede llamar a un webhook de Activepieces (o recibir llamadas de su pieza HTTP) para conectar el bot con otros servicios. (combinación por arquitectura) | Cuenta en Botpress y Activepieces accesible por internet; protege el webhook con un secreto. |
 | [Odoo](odoo.md) | Integración oficial con Odoo para consultar o registrar datos del ERP/CRM desde el bot. | Odoo con usuario de API; después configura la integración. |
-| [cal.diy](cal-diy.md) | Existe una integración oficial con Cal.com; cal.diy es su edición comunitaria, así que la compatibilidad con una instancia propia está [DATO NO VERIFICADO]. | Instancia de cal.diy accesible por internet y token de API antes de configurar la integración. |
+| [cal.diy](cal-diy.md) | El conector de Botpress para Cal.com utiliza la API alojada de Cal.com. Una instalación propia de cal.diy exigiría una adaptación para el servidor de destino. La integración publicada no acredita compatibilidad directa. | Antes de elegir esta combinación, comprueba la API y la autenticación de la edición instalada. No se validó una adaptación. |
 
 **Notas:** La ficha del catálogo debe entenderse como herramientas para Botpress Cloud, no como plataforma autoalojada.
 
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v12.30.9 (2023-06-22) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/botpress/botpress/blob/master/readme.md) · [2](https://github.com/botpress/botpress/tree/master/integrations)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/botpress/botpress/blob/master/readme.md) · [2](https://github.com/botpress/botpress/tree/master/integrations) · [3](https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21) · [4](https://botpress.com/new-integration-items/calcom) · [5](https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5)</sub>
 
 ## Acceso, coste y equipo
 

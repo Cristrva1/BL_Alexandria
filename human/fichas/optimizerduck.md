@@ -26,7 +26,7 @@ Aplica ajustes de rendimiento, energía y privacidad: desactiva telemetría, inf
 
 ## ¿Cómo lo hace?
 
-Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Modifica el registro y la configuración del sistema, así que necesita privilegios de administrador. El binario no está firmado, por lo que SmartScreen lo advertirá. Dice no tener telemetría ni conexiones salientes [DATO NO VERIFICADO].
+Es una aplicación de escritorio para Windows basada en WPF y .NET 10. Modifica ajustes del sistema y el registro con permisos de administrador. El autor indica que el ejecutable carece de firma y declara que funciona sin telemetría ni envío de datos. Esta revisión no inspeccionó el binario ni observó su tráfico de red.
 
 ## ¿Con qué otros repos se combina?
 
@@ -40,7 +40,7 @@ Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Mod
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v2.29.0 (2026-10-07) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/itsfatduck/optimizerDuck/blob/master/README.md) · [2](https://optimizerduck.app/docs/guides/how-it-works)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/itsfatduck/optimizerDuck/blob/master/README.md) · [2](https://optimizerduck.app/docs/guides/how-it-works) · [3](https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L229-L250) · [4](https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L287-L293)</sub>
 
 ## Acceso, coste y equipo
 

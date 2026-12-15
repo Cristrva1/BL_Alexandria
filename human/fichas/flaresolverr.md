@@ -105,7 +105,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
+| necesitas identificar esta dependencia en el inventario de un sistema existente | buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Evadir protecciones anti-bot puede violar los términos de servicio de los sitios; úsalo solo con autorización. Cada petición lanza un navegador: alto consumo de memoria. Los solucionadores de captcha no funcionan actualmente. Aviso GHSA-c52x-qhrp-8qqp (consultado el 5 de diciembre de 2026): la v3.5.2 y anteriores permiten inyectar código a través de los campos de proxy de la API /v1; no expongas el servicio a otras personas hasta que haya una versión corregida.
 

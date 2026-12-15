@@ -27,11 +27,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `pixelfx` | Colección de efectos de pixel art hechos con código y una skill para ayudar a… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `animejs` | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
 | `regl` | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
-| `gsap` | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 53 | — (sin licencia detectada) | alternativa |
+| `gsap` | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 53 | GSAP Standard No Charge (sin licencia detectada) | alternativa |
 | `scenejs` | Biblioteca JavaScript para crear y controlar animaciones mediante líneas de… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
 | `pencil` | Aplicación para crear animación 2D dibujada a mano mediante herramientas de… | 1 Básico | 48 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `webgl-noise` | Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
-| `zdog` | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 46 | — (sin licencia detectada) | sin grupo |
+| `zdog` | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 46 | MIT (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/patch-gg/pixelfx · MIT · nivel 2 · 64/100
 - **Qué es:** pixelfx, colección de 244 efectos y animaciones de pixel art hechos con código, de patch-gg. Licencia MIT. Creado en octubre de 2026.
-- **Cuándo elegirlo:** Casos: Añadir un efecto a un juego; Preparar una hoja de sprites.
+- **Cuándo elegirlo:** Buscas una referencia visual y fragmentos de código para efectos de arte de píxeles. Evítalo si necesitas un editor completo o una garantía de rendimiento en tu motor de juego.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript o motor que admita sprites; Claude Code opcional; hardware prerequisites; API de IA: opcional; Proyecto JavaScript o motor que admita sprites; Claude Code opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add patch-gg/pixelfx` — fuente: https://github.com/patch-gg/pixelfx/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre un efecto existente y cambia tamaño o paleta antes de pedir generar uno nuevo Éxito: Puedes inspeccionar frames y exportar una muestra
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GSAP (`gsap`)
 
-- **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 53/100 · alternativa en «Animación web en JavaScript»
+- **Repo:** https://github.com/greensock/GSAP · GSAP Standard No Charge · nivel 2 · 53/100 · alternativa en «Animación web en JavaScript»
 - **Qué es:** GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso…
 - **Cuándo elegirlo:** Casos: Sincronizar una transición compleja; Animar un diagrama explicativo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; elementos de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; elementos de prueba.
@@ -162,7 +162,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/daybrush/scenejs · MIT · nivel 2 · 50/100
 - **Qué es:** Scene.js, biblioteca JavaScript y CSS de animación basada en líneas de tiempo, de @daybrush. Licencia MIT. Su último commit es de junio de 2023 (1.10.3).
-- **Cuándo elegirlo:** Casos: Crear una animación de interfaz; Explorar una línea de tiempo web.
+- **Cuándo elegirlo:** Necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js. Evítalo si vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; elemento de prueba; hardware prerequisites; API de IA: no; Node; proyecto web; elemento de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install scenejs` — fuente: https://github.com/daybrush/scenejs/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una animación con dos keyframes y cambia su progreso desde un control Éxito: Puedes identificar tiempo, propiedad y valor final
@@ -184,7 +184,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 46/100
 - **Qué es:** webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Su README pide usar la copia del coautor, stegu/webgl-noise, que recibió correcciones hasta abril de 2025; este…
-- **Cuándo elegirlo:** Casos: Crear textura de nube procedural; Explorar variaciones de una superficie.
+- **Cuándo elegirlo:** Necesitas entender las funciones GLSL originales de un proyecto WebGL existente. Evítalo si estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto WebGL; conocimientos de GLSL; shader de prueba; hardware prerequisites; API de IA: no; Proyecto WebGL; conocimientos de GLSL; shader de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ashima/webgl-noise/blob/master/README
 - **Primera prueba propuesta (no ejecutada):** Integra una función de ruido y cambia su escala para observar el patrón Éxito: Puedes reconocer un patrón procedural sin cargar una textura
@@ -193,14 +193,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### zdog (`zdog`)
 
-- **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 46/100
+- **Repo:** https://github.com/metafizzy/zdog · MIT · nivel 2 · 46/100
 - **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
 - **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una ilustración pequeña y cambia su rotación para observar la profundidad aparente Éxito: Puedes reconocer las formas y su orden
 - **Combina con:** `animejs`, `gsap`, `three.js`, `scenejs`
-- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
+- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Revisión de licencia del 14 de diciembre de 2026. El README y el campo de licencia del paquete de Metafizzy coinciden en…. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

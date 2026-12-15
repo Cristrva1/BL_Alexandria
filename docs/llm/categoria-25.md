@@ -146,7 +146,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install dbt` — fuente: https://docs.getdbt.com/docs/local/install-dbt?version=2
 - **Primera prueba propuesta (no ejecutada):** Sigue la guía de instalación oficial, crea un proyecto con un modelo SELECT simple y ejecútalo con `dbt run` contra una base de pruebas. Éxito: El modelo aparece como tabla o vista en la base y `dbt test` informa de las pruebas.
 - **Combina con:** `duckdb`, `clickhouse`, `spark`, `dagster` [1/motores], `airflow` [1/motores]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Los adaptadores comunitarios (dbt-duckdb, dbt-clickhouse, dbt-spark) se documentan para dbt v1; su soporte en v2 no se ha verificado [DATO NO VERIFICADO….
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. La tabla de dbt v2 indica disponibilidad general de DuckDB en la interfaz de terminal, versión preliminar pública de Apache Spark en esa misma interfaz y fase….
 
 ### Apache Iceberg (`apache-iceberg`)
 

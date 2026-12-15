@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].
+CRM de Twenty orientado a equipos técnicos que gestionan el despliegue y las versiones junto con su código. El archivo de licencia asigna AGPLv3 al grueso del proyecto, condiciones comerciales a los archivos marcados @license Enterprise y MIT a determinados paquetes identificados en sus propios manifiestos y licencias.
 
 ## ¿Qué hace?
 
@@ -40,7 +40,7 @@ Backend NestJS en TypeScript con BullMQ, PostgreSQL y Redis, y frontend en React
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada twenty/v2.58.0 (2026-11-13) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/twentyhq/twenty/blob/main/README.md) · [2](https://docs.twenty.com/developers/self-host/capabilities/docker-compose) · [3](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/twentyhq/twenty/blob/main/README.md) · [2](https://docs.twenty.com/developers/self-host/capabilities/docker-compose) · [3](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty) · [4](https://github.com/twentyhq/twenty/blob/a47d3e424219191e8efb46b09eb17097f17d706b/LICENSE#L1-L9)</sub>
 
 ## Ver similares
 

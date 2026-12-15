@@ -504,7 +504,8 @@
    "fuentes": [
     "https://github.com/karpetrosyan/hishel/blob/a2afd91ad34c25f2ace1e1b804e9d7bcbd1e2724/README.md",
     "https://hishel.com",
-    "https://github.com/karpetrosyan/hishel/blob/master/LICENSE"
+    "https://github.com/karpetrosyan/hishel/blob/master/LICENSE",
+    "https://hishel.com/policies"
    ],
    "github": {
     "name_with_owner": "karpetrosyan/hishel",
@@ -641,7 +642,8 @@
    "fuentes": [
     "https://github.com/requests-cache/requests-cache/blob/b6dedd798c231aecd5f13e1010a9373cea81528a/README.md",
     "https://requests-cache.readthedocs.io/",
-    "https://github.com/requests-cache/requests-cache/blob/main/LICENSE"
+    "https://github.com/requests-cache/requests-cache/blob/main/LICENSE",
+    "https://requests-cache.readthedocs.io/en/stable/user_guide/responses.html"
    ],
    "github": {
     "name_with_owner": "requests-cache/requests-cache",

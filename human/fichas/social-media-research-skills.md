@@ -4,6 +4,12 @@
 
 > Skills para investigar publicaciones, comentarios, competidores y anuncios en redes mediante ScrapeCreators.
 
+## Cuándo elegir esta ficha
+
+La fuente documenta una dependencia de ScrapeCreators para acceder a los datos. Last30days ofrece otro enfoque de investigación temática. Los recuentos de GitHub no resuelven la duda sobre adopción.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/ScrapeCreators/social-media-research-skills) · [Fuente 2](https://github.com/mvanhorn/last30days-skill)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 6.5k | MIT | Python | 2026-11-14 |
@@ -103,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar temas de contenido; Analizar comentarios públicos de una marca | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él | necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas |
 
 **Limitaciones:** La API externa es de datos y no necesariamente una segunda API LLM; el estándar Agent Skills admite los hosts compatibles pero las redes imponen sus límites
 

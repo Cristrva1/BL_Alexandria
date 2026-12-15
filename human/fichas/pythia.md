@@ -4,6 +4,12 @@
 
 > Plataforma local que reúne fuentes de actualidad y genera escenarios con motores de inteligencia y predicción.
 
+## Cuándo elegir esta ficha
+
+El proyecto integra la visualización de Osiris con simulaciones de MiroFish. Puede servir para explorar escenarios, pero ni el motor local ni la cantidad de fuentes validan sus predicciones.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/jangles-byte/Pythia)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 1.2k | MIT | TypeScript | 2026-11-14 |
@@ -107,7 +113,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres distinguir en una demostración las observaciones públicas de los escenarios simulados | necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet |
 
 **Limitaciones:** Las predicciones son resultados generados y no probabilidades verificadas; MCP stdio permite consultar el motor desde los clientes
 

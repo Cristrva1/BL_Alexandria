@@ -4,6 +4,12 @@
 
 > Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.
 
+## Cuándo elegir esta ficha
+
+El monitor autoalojado cubre disponibilidad y avisos. El aviso publicado incluye todas las versiones y su ficha no identifica una versión corregida.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/louislam/uptime-kuma) · [Fuente 2](https://github.com/louislam/uptime-kuma/security/advisories/GHSA-qjxc-h5jf-c7rj)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 94.5k | MIT | JavaScript | 2026-11-16 |
@@ -105,7 +111,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
+| quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras | necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-qjxc-h5jf-c7rj (consultado el 5 de diciembre de 2026): en servidores de nube con servicio de metadatos, cualquier usuario con cuenta en Uptime Kuma puede leer esos metadatos con un monitor HTTP; afecta a todas las versiones y no hay corrección publicada, así que da cuentas solo a personas de confianza.
 

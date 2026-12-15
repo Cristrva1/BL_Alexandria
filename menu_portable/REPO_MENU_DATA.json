@@ -18739,8 +18739,8 @@
       "install": "/plugin marketplace add zachdunn/grok-plugin-claude-code\n/plugin install grok-cc@grok-plugin-claude-code",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión",
+      "avoid_if": "solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes",
       "combines_with": [
         "claude-code",
         "codex-plugin-cc",
@@ -18983,7 +18983,7 @@
       "install": "Seguir la instalación original: https://humansmd.dev/",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "repites las mismas preferencias al abrir sesiones en clientes compatibles",
+      "choose_if": "quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles",
       "avoid_if": "necesitas imponer permisos de acceso mediante una política técnica",
       "combines_with": [],
       "alt": []
@@ -22320,8 +22320,8 @@
       "install": "git clone https://github.com/Nutlope/jev-fraud.git\n   cd jev-fraud\n   npm install\n   cp .env.example .env.local\n\nnpm run dev -- --port 3017",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "estudias cómo separar casos claros y dudosos en una demostración con datos ficticios",
+      "avoid_if": "necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado",
       "combines_with": [
         "vercel-ai",
         "promptfoo",
@@ -23213,8 +23213,8 @@
       "install": "uv sync\n\ncd frontend\nnpm install\ncd ..",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres estudiar cómo varios modelos valoran y resumen sus respuestas",
+      "avoid_if": "necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo",
       "combines_with": [
         "litellm",
         "ollama",
@@ -23467,8 +23467,8 @@
       "install": "pip install --upgrade metagpt\n# or `pip install --upgrade git+https://github.com/geekan/MetaGPT.git`\n# or `git clone https://github.com/geekan/MetaGPT && cd MetaGPT && pip install --upgrade -e .`",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software",
+      "avoid_if": "tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes",
       "combines_with": [
         "ollama",
         "e2b",
@@ -23956,8 +23956,8 @@
       "install": "git clone https://github.com/FoundationAgents/OpenManus.git",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework",
-      "avoid_if": "necesitas una herramienta estable y auditada para datos sensibles",
+      "choose_if": "quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas",
+      "avoid_if": "el requisito principal es coordinar una investigación larga con varias etapas y entregables",
       "combines_with": [
         "browser-use",
         "playwright",
@@ -26072,8 +26072,8 @@
       "install": "brew install gallery-dl",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso",
-      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "choose_if": "quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias",
+      "avoid_if": "necesitas seguir cambios del código y solo estás consultando el canal de GitHub",
       "combines_with": [
         "yt-dlp",
         "ffmpeg",
@@ -28254,8 +28254,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "te interesa una lista comentada de interfaces que pueden actuar como clientes MCP",
+      "avoid_if": "necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico",
       "combines_with": [
         "awesome-mcp-servers",
         "claude-code",
@@ -28490,8 +28490,8 @@
       "install": "claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad",
-      "avoid_if": "necesitas un producto autónomo y esta pieza requiere un cliente MCP",
+      "choose_if": "mantienes una integración con un servidor de AWS Labs ya identificado",
+      "avoid_if": "vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS",
       "combines_with": [
         "claude-code",
         "codex",
@@ -32795,8 +32795,8 @@
       "install": "python -m pip install graphrag",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos",
+      "avoid_if": "necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto",
       "combines_with": [
         "litellm",
         "mcp-neo4j",
@@ -33049,8 +33049,8 @@
       "install": "docker run -e GRADIO_SERVER_NAME=0.0.0.0 -e GRADIO_SERVER_PORT=7860 -v ./ktem_app_data:/app/ktem_app_data -p 7860:7860 -it --rm ghcr.io/cinnamon/kotaemon:main-full",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus",
-      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "choose_if": "te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos",
+      "avoid_if": "buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente",
       "combines_with": [
         "ollama",
         "lightrag",
@@ -36703,8 +36703,8 @@
         "note": "La primera prueba se propone; no se ejecutó el proyecto."
       },
       "first_try": {
-        "action": "Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.",
-        "success": "Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.",
+        "action": "Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Configura la primera con Cache-Control: max-age=60 y la segunda con Cache-Control: no-store.",
+        "success": "En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda. La política de cada respuesta explica la diferencia.",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -38001,8 +38001,8 @@
         "note": "La primera prueba se propone; no se ejecutó el proyecto."
       },
       "first_try": {
-        "action": "Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.",
-        "success": "Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.",
+        "action": "Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta.",
+        "success": "La primera respuesta indica from_cache=False y la segunda, from_cache=True. Así identificas la copia local desde tu programa en Python.",
         "execution": "proposed_not_executed"
       },
       "practical_examples": [
@@ -39508,7 +39508,7 @@
       "install": "Seguir la instalación original: https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta",
+      "choose_if": "quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git",
       "avoid_if": "necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo",
       "combines_with": [],
       "alt": []
@@ -47791,8 +47791,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres ordenar el estudio de hojas de cálculo, SQL, visualización y otras habilidades de análisis",
+      "avoid_if": "necesitas un curso evaluado o confirmar que cada enlace y requisito profesional está vigente",
       "combines_with": [
         "duckdb",
         "marimo",
@@ -50091,8 +50091,8 @@
       "install": "git clone https://github.com/jangles-byte/Pythia && cd Pythia\ncp .env.example .env          # sensible defaults — no keys needed\n./run-all.sh                  # starts Osiris + the engine and opens the UI",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres distinguir en una demostración las observaciones públicas de los escenarios simulados",
+      "avoid_if": "necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet",
       "combines_with": [
         "osiris",
         "mirofish",
@@ -52666,8 +52666,8 @@
       "install": "git clone https://github.com/xinntao/Real-ESRGAN.git\n    cd Real-ESRGAN\n\n# Install basicsr - https://github.com/xinntao/BasicSR\n    # We use BasicSR for both training and inference\n    pip install basicsr\n    # facexlib and gfpgan are for face enhancement\n    pip install facexlib\n    pip install gfpgan\n    pip install -r requirements.txt\n    python setup.py develop",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar una ilustración para mayor tamaño; Mejorar visualmente una copia de material de baja resolución",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres reproducir una etapa de ampliación de imágenes o vídeo en un proyecto existente",
+      "avoid_if": "necesitas soporte reciente para tu equipo o recuperar detalles que la imagen original nunca registró",
       "combines_with": [
         "codeformer",
         "comfyui",
@@ -63941,8 +63941,8 @@
       "install": "docker pull ghcr.io/blakeblackshear/frigate:stable",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto",
-      "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+      "choose_if": "necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica",
+      "avoid_if": "necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo",
       "combines_with": [
         "home-assistant",
         "opencv",
@@ -67530,8 +67530,8 @@
       "install": "Seguir la instalación original: https://github.com/getsops/sops/blob/main/README.rst",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo",
-      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "choose_if": "necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida",
+      "avoid_if": "necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración",
       "combines_with": [
         "age",
         "vault"
@@ -72129,8 +72129,8 @@
       "install": "git clone https://github.com/anthropics/defending-code-reference-harness\ncd defending-code-reference-harness\nclaude",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio",
+      "avoid_if": "buscas un servicio mantenido o dar por validado un resultado automatizado",
       "combines_with": [
         "claude-code",
         "semgrep",
@@ -79264,8 +79264,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente",
-      "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
+      "choose_if": "necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje",
+      "avoid_if": "estás preparando una revisión actual y solo has consultado el archivo antiguo",
       "combines_with": [
         "garak",
         "promptfoo"
@@ -80788,8 +80788,8 @@
       "install": "npx rea-agents setup",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas una referencia documental para clasificar los componentes de software de tu propiedad",
+      "avoid_if": "necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub",
       "combines_with": [
         "claude-code",
         "ghidra",
@@ -81022,8 +81022,8 @@
       "install": "git clone https://github.com/rizinorg/rizin",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas",
+      "avoid_if": "tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general",
       "combines_with": [
         "ghidra",
         "angr",
@@ -84920,8 +84920,8 @@
       "install": "brew install yara",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis",
-      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "choose_if": "debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico",
+      "avoid_if": "planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X",
       "combines_with": [
         "ghidra",
         "radare2",
@@ -89742,8 +89742,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo",
+      "avoid_if": "necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto",
       "combines_with": [
         "context-engineering",
         "langgraph",
@@ -89865,8 +89865,8 @@
       "install": "git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres encontrar ideas por sector y revisar la fuente original de cada proyecto",
+      "avoid_if": "necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar",
       "combines_with": [
         "crewai",
         "langgraph",
@@ -90960,8 +90960,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales",
+      "avoid_if": "buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa",
       "combines_with": [
         "promptfoo",
         "system-prompts-and-models-of-ai-tools",
@@ -91080,8 +91080,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "estudias cómo se describían asistentes concretos en recopilaciones comunitarias",
+      "avoid_if": "necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados",
       "combines_with": [
         "system-prompts-and-models-of-ai-tools",
         "promptfoo",
@@ -91445,8 +91445,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios",
+      "avoid_if": "necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta",
       "combines_with": [
         "12-factor-agents",
         "prompt-engineering-guide",
@@ -91818,8 +91818,8 @@
       "install": "# Install everything you need\npip install jupyter tiktoken torch numpy datasets matplotlib --index-url https://download.pytorch.org/whl/cpu\n\n# Start with chapter 2 (tokenization)\njupyter notebook notebooks/02_tokenization.ipynb",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje",
+      "avoid_if": "necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala",
       "combines_with": [
         "nanochat",
         "pytorch",
@@ -95468,8 +95468,8 @@
       "install": "git clone https://github.com/PawanOsman/OpenCursor.git",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales",
+      "avoid_if": "necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo",
       "combines_with": [
         "ollama",
         "llama-cpp",
@@ -97848,8 +97848,8 @@
       "install": "git clone https://github.com/paperclipai/paperclip.git",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio",
+      "avoid_if": "necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas",
       "combines_with": [
         "openclaw",
         "claude-code",
@@ -99927,8 +99927,8 @@
       "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
       "install_conf": "clone",
       "install_note": "Una referencia no se instala como un servicio único.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Aprender DNS; Evaluar un dominio para un proyecto personal",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba",
+      "avoid_if": "la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre",
       "combines_with": [
         "coolify",
         "free-for-dev",
@@ -101980,8 +101980,8 @@
       "install": "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios",
-      "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+      "choose_if": "quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras",
+      "avoid_if": "necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente",
       "combines_with": [
         "grafana",
         "coolify",
@@ -102580,8 +102580,8 @@
       "install": "# Install directly from PyPI with uv (easiest)\nuv tool install claude-monitor\n\n# Run from anywhere\nclaude-monitor  # or cmonitor, ccmonitor for short",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso",
+      "avoid_if": "necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta",
       "combines_with": [
         "claude-code",
         "rtk",
@@ -113790,8 +113790,8 @@
       "install": "/plugin marketplace add patch-gg/pixelfx",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Añadir un efecto a un juego; Preparar una hoja de sprites",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "buscas una referencia visual y fragmentos de código para efectos de arte de píxeles",
+      "avoid_if": "necesitas un editor completo o una garantía de rendimiento en tu motor de juego",
       "combines_with": [
         "claude-code",
         "threejs-game-skills",
@@ -114732,8 +114732,8 @@
       "install": "npm install scenejs",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear una animación de interfaz; Explorar una línea de tiempo web",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js",
+      "avoid_if": "vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca",
       "combines_with": [
         "motion-design-skill",
         "remotion",
@@ -115207,8 +115207,8 @@
       "install": "Seguir la instalación original: https://github.com/ashima/webgl-noise/blob/master/README",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear textura de nube procedural; Explorar variaciones de una superficie",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas entender las funciones GLSL originales de un proyecto WebGL existente",
+      "avoid_if": "estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu",
       "combines_with": [
         "three.js",
         "regl",
@@ -119253,8 +119253,8 @@
       "install": "npx skills add ScrapeCreators/social-media-research-skills",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar temas de contenido; Analizar comentarios públicos de una marca",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él",
+      "avoid_if": "necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas",
       "combines_with": [
         "claude-code",
         "codex",
@@ -121970,8 +121970,8 @@
       "install": "git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose",
+      "avoid_if": "vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones",
       "combines_with": [
         "opencv",
         "easymocap",
@@ -122580,8 +122580,8 @@
       "install": "docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena",
+      "avoid_if": "necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans",
       "combines_with": [
         "4d-humans",
         "blender",
@@ -127234,8 +127234,8 @@
       "install": "Seguir la instalación original: https://github.com/mromidev/claude-animated-shorts/blob/main/README.md",
       "install_conf": "clone",
       "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios",
+      "avoid_if": "necesitas material de terceros listo para publicar o previsiones de audiencia demostrables",
       "combines_with": [
         "remotion",
         "three.js",
@@ -127468,8 +127468,8 @@
       "install": "npx skills add alchaincyf/huashu-motion",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: Prototipar una presentación de producto; Explorar estilos de motion graphics",
-      "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
+      "choose_if": "quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos",
+      "avoid_if": "solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion",
       "combines_with": [
         "gsap",
         "kokoro",
@@ -132444,8 +132444,8 @@
       "install": "docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --restart unless-stopped ghcr.io/flaresolverr/flaresolverr:latest",
       "install_conf": "ok",
       "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
-      "choose_if": "Tu objetivo encaja con estos ejemplos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero",
-      "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+      "choose_if": "necesitas identificar esta dependencia en el inventario de un sistema existente",
+      "avoid_if": "buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada",
       "combines_with": [
         "selenium",
         "scrapy",

@@ -149,7 +149,7 @@ Seguir la instalación original: https://github.com/jessepinkman9900/claude-seco
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta
+**Elige si:** quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git
 **Evita si:** necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo
 **Primera prueba propuesta:** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo.
 **Qué comprobar:** De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.

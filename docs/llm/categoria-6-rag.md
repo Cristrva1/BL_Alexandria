@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/Cinnamon/kotaemon · Apache-2.0 · nivel 2 · 61/100
 - **Qué es:** Herramienta RAG de código abierto (Apache-2.0) de Cinnamon AI, pensada tanto para usuarios finales como para desarrolladores. Popular, aunque el ritmo de cambios se ha reducido (último push en julio de 2026).
-- **Cuándo elegirlo:** Casos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus.
+- **Cuándo elegirlo:** Te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos. Evítalo si buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: opcional.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Cinnamon/kotaemon/blob/main/README.md
 
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/microsoft/graphrag · MIT · nivel 2 · 55/100 · alternativa en «RAG con grafos e índices de conocimiento»
 - **Qué es:** Proyecto de investigación de Microsoft Research (MIT) que usa grafos de conocimiento para construir el contexto de respuesta de un LLM. Publicado en julio de 2024; según su README está mayormente en modo mantenimiento: no acepta PR ni…
-- **Cuándo elegirlo:** Casos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global.
+- **Cuándo elegirlo:** Quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos. Evítalo si necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python según guía; modelo y embeddings; corpus pequeño; presupuesto de indexación; hardware prerequisites; API de IA: depends; Python según guía; modelo y embeddings; corpus pequeño; presupuesto de indexación.
 - **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install graphrag` — fuente: https://github.com/microsoft/graphrag/blob/main/docs/get_started.md
 - **Primera prueba propuesta (no ejecutada):** Indexa unos textos ficticios y pregunta por un tema que conecte varios de ellos Éxito: Puedes revisar entidades, comunidades y fuentes de la respuesta

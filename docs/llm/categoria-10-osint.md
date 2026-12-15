@@ -108,7 +108,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jangles-byte/Pythia · MIT · nivel 3 · 48/100
 - **Qué es:** PYTHIA, plataforma local de predicción geopolítica de @jangles-byte que fusiona MiroFish (motor de predicción por inteligencia de enjambre) y Osiris (panel de inteligencia global). Licencia MIT.
-- **Cuándo elegirlo:** Casos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos.
+- **Cuándo elegirlo:** Quieres distinguir en una demostración las observaciones públicas de los escenarios simulados. Evítalo si necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet.
 - **Requisitos:** nivel 3: preparación pesada; Ollama con modelo descargado; Python y uv; checkout Osiris; dependencias del script; hardware prerequisites; API de IA: no; Ollama con modelo descargado; Python y uv; checkout Osiris; dependencias del script.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/jangles-byte/Pythia/blob/main/README.md
 

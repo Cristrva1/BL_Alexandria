@@ -20,7 +20,7 @@ Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de document
 
 ## ¿Qué hace?
 
-Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.
+Organiza un libro en un índice, marcos de decisión y archivos de capítulo para consultar solo el material pertinente. La tabla de rendimiento estima que cargar dos libros completos consumiría, respectivamente, 24 y 35 veces los tokens de una consulta dirigida de unos 5.000 tokens. El autor aclara que los textos de origen no están publicados. Estas cifras dependen de la muestra y no incluyen el coste total de conversión.
 
 ## ¿Cómo lo hace?
 
@@ -38,7 +38,7 @@ Combina un extractor determinista en Python (documento → texto limpio y metada
 
 Estado en GitHub: activo · último push 2026-11-08 · última versión publicada v1.4.0 (2026-08-10) · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/virgiliojr94/book-to-skill/blob/master/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/virgiliojr94/book-to-skill/blob/master/README.md) · [2](https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/docs/performance.md#L48-L68) · [3](https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/README.md#L112)</sub>
 
 ## Acceso, coste y equipo
 

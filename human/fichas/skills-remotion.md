@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 7.1k | — | TypeScript | 2026-06-24 |
+| 7.1k | Sin licencia general acreditada | TypeScript | 2026-06-24 |
 
 **Ejecución** 🏠 local · **Rol** 🎨 skill/prompt · **Setup** 🟢 fácil
 
@@ -34,11 +34,11 @@ Se instala con `npx skills add remotion-dev/skills`. Algunas skills requieren ve
 | [Claude Code](claude-code.md) | Agente compatible. | Instala las skills en el proyecto. |
 | [Remotion Superpowers](remotion-superpowers.md) | Plugin que se apoya en las skills oficiales. | Instala las skills y luego el plugin. |
 
-**Notas:** Sin alternativas declaradas. Sin licencia detectada.
+**Notas:** Las condiciones de uso del producto Remotion se revisan por separado. Revisión de licencia del 14 de diciembre de 2026. El README explica cómo consultar la licencia del producto Remotion. Ni esa referencia ni el manifiesto del paquete acreditan una licencia general de las instrucciones del repositorio. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-11 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/remotion-dev/skills/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/remotion-dev/skills/blob/main/README.md) · [2](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/README.md#L111-L113) · [3](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/package.json) · [4](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-best-practices/SKILL.md) · [5](https://github.com/remotion-dev/skills/tree/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a)</sub>
 
 ## Acceso, coste y equipo
 

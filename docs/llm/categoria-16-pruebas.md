@@ -33,7 +33,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `hashcat` | Herramienta de recuperación de contraseñas acelerada por GPU; su README declara… | 2 Intermedio | 63 | MIT (sin licencia detectada) | recomendado |
 | `wrongsecrets` | Aplicación vulnerable de OWASP con retos sobre cómo no gestionar secretos en… | 1 Básico | 61 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `nettacker` | Marco OWASP de pruebas de penetración automatizadas: escaneo de puertos… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `dirsearch` | Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en… | 1 Básico | 58 | — (OSI copyleft) | alternativa |
+| `dirsearch` | Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en… | 1 Básico | 58 | GPL-2.0 según README (OSI copyleft) | alternativa |
 | `feroxbuster` | Dirbuster rápido en Rust con recursión, filtros y salidas flexibles para… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `securecodebox` | Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en… | 4 Experto | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gobuster` | Fuzzing y descubrimiento de directorios, DNS y buckets en Go; clásico de… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -44,7 +44,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `owtf` | Offensive Web Testing Framework de OWASP: orquesta herramientas de pentest web… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `aircrack-ng` | Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre… | 2 Intermedio | 51 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `crapi` | API deliberadamente vulnerable de OWASP (completely ridiculous API) para… | 2 Intermedio | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `caido` | Proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic)… | 1 Básico | 39 | — (propietaria) | alternativa |
+| `caido` | Proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic)… | 1 Básico | 39 | Propietaria de Caido (propietaria) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -223,7 +223,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dirsearch (`dirsearch`)
 
-- **Repo:** https://github.com/maurosoria/dirsearch · — · nivel 1 · 58/100 · alternativa en «Fuzzing de rutas y contenido web»
+- **Repo:** https://github.com/maurosoria/dirsearch · GPL-2.0 según README · nivel 1 · 58/100 · alternativa en «Fuzzing de rutas y contenido web»
 - **Qué es:** Dirbuster Python (GPL-2 según README; API sin SPDX).
 - **Cuándo elegirlo:** Casos: enumerar paneles admin en un lab; fuzzear extensiones de ficheros.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
@@ -231,7 +231,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Clona el repo o `pip3 install git+https://github.com/maurosoria/dirsearch.git` y apunta a un lab. Éxito: Lista paths descubiertos.
 - **Combina con:** `seclists` [16/referencias], `ffuf`
 - **Alternativas:** `ffuf`, `feroxbuster`, `gobuster`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite….
 
 ### feroxbuster (`feroxbuster`)
 
@@ -355,15 +355,15 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Caido (`caido`)
 
-- **Repo:** https://github.com/caido/caido · — · nivel 1 · 39/100 · alternativa en «Proxies de pruebas de aplicaciones web»
-- **Qué es:** Proxy de pentest web propietario (no open source) de Caido Labs. Plan Basic gratuito con límites; Individual, Team y Enterprise de pago.
+- **Repo:** https://github.com/caido/caido · Propietaria de Caido · nivel 1 · 39/100 · alternativa en «Proxies de pruebas de aplicaciones web»
+- **Qué es:** Software propietario de Caido Labs para revisión de aplicaciones web. Las funciones disponibles dependen de las condiciones del plan.
 - **Cuándo elegirlo:** Casos: interceptar tráfico de una app de lab; reproducir requests en un ejercicio web.
 - **Requisitos:** nivel 1: preparación sencilla; Shell; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/caido/caido/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea cuenta en dashboard.caido.io, descarga el cliente Basic y apunta el proxy al lab. Éxito: Tráfico HTTP visible en Caido.
 - **Combina con:** `nuclei`, `ffuf`
 - **Alternativas:** `zaproxy`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de….
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

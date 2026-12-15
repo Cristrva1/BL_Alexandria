@@ -4,6 +4,12 @@
 
 > Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y efectos visuales en tiempo real.
 
+## Cuándo elegir esta ficha
+
+El coautor recomienda su propia copia y GitHub la identifica como una bifurcación del proyecto original. La identidad independiente impide tratar el cambio como un simple renombrado.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/ashima/webgl-noise) · [Fuente 2](https://github.com/stegu/webgl-noise)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 3k | MIT | C++ | 2026-11-14 |
@@ -94,7 +100,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Crear textura de nube procedural; Explorar variaciones de una superficie | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas entender las funciones GLSL originales de un proyecto WebGL existente | estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu |
 
 **Limitaciones:** El autor remite a su clon stegu/webgl-noise para mantenimiento; es código de shader y no una aplicación generativa de IA
 

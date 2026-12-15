@@ -971,8 +971,8 @@ npx skills add ScrapeCreators/social-media-research-skills
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar temas de contenido; Analizar comentarios públicos de una marca
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él
+**Evita si:** necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas
 **Primera prueba propuesta:** Investiga una pequeña muestra pública y revisa origen, fecha y coste antes de ampliar la búsqueda
 **Qué comprobar:** Puedes rastrear las observaciones a publicaciones concretas
 Revisión documental individual; instalación no ejecutada por Alexandría.

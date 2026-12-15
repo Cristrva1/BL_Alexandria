@@ -398,8 +398,8 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
 **Elige si:** quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché
 **Evita si:** el cliente que utilizas carece de un adaptador compatible
-**Primera prueba propuesta:** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.
-**Qué comprobar:** Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.
+**Primera prueba propuesta:** Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Configura la primera con Cache-Control: max-age=60 y la segunda con Cache-Control: no-store.
+**Qué comprobar:** En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda. La política de cada respuesta explica la diferencia.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `knip`
@@ -725,8 +725,8 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
 **Elige si:** tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local
 **Evita si:** cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente
-**Primera prueba propuesta:** Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.
-**Qué comprobar:** Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.
+**Primera prueba propuesta:** Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta.
+**Qué comprobar:** La primera respuesta indica from_cache=False y la segunda, from_cache=True. Así identificas la copia local desde tu programa en Python.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `ripgrep`
