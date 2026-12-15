@@ -70,9 +70,10 @@
      "orden_instalacion": "Arranca `fabric --serve` con el modo Ollama y apunta el cliente a esa URL."
     }
    ],
-   "notas": "Alternativas (elige una): prompts-chat. Ojo: el uso de OAuth de suscripción vía backend privado puede contravenir los términos del proveedor [DATO NO VERIFICADO].",
+   "notas": "La alternativa del catálogo es prompts-chat. Fabric describe una integración de Codex mediante OAuth y un servicio privado. La existencia del conector no acredita autorización del proveedor, cobertura de una suscripción ni acceso a la API. Revisa las condiciones aplicables a tu cuenta.",
    "fuentes": [
-    "https://github.com/danielmiessler/Fabric/blob/main/README.md"
+    "https://github.com/danielmiessler/Fabric/blob/main/README.md",
+    "https://github.com/danielmiessler/Fabric/blob/62bd90ff85818ece8f8e32c3cec969ef0ffe29ab/README.md#L350-L355"
    ],
    "github": {
     "name_with_owner": "danielmiessler/Fabric",
@@ -454,7 +455,7 @@
   },
   "context-engineering": {
    "que_es": "Guía y curso en construcción (MIT) sobre 'ingeniería de contexto', inspirada en la definición de Andrej Karpathy. El repositorio cambió de dueño, de davidkimai/Context-Engineering a jasontang-ai/Context-Engineering, y el README todavía enlaza al nombre antiguo. Último push en febrero de 2026.",
-   "que_hace": "Propone un recorrido desde primeros principios: prompts atómicos, few-shot, memoria, sistemas multiagente, 'campos' cognitivos y protocolos. Incluye plantillas, ejemplos y referencias a investigación reciente, como un survey de más de 1.400 artículos. Parte del marco teórico (campos neuronales, 'residuo simbólico') es especulativo y poco contrastado [DATO NO VERIFICADO].",
+   "que_hace": "Relaciona ejemplos de instrucciones, memoria y coordinación de agentes con una revisión bibliográfica sobre ingeniería de contexto. Los campos neuronales y el residuo simbólico forman parte del marco conceptual propuesto por el autor. La revisión bibliográfica enlazada no prueba por sí sola esas interpretaciones.",
    "como_lo_hace": "Contenido en Markdown y notebooks Python, más plantillas reutilizables; no se instala. El curso '00_COURSE' está marcado como en construcción. Enlaza recursos externos como DeepWiki y NotebookLM.",
    "combina_con": [
     {
@@ -475,7 +476,10 @@
    ],
    "notas": "Sin alternativas declaradas. Hallazgo: el catálogo debería documentar el cambio de dueño (davidkimai → jasontang-ai). Combinación anterior con andrej-karpathy-skills eliminada: sin relación documentada.",
    "fuentes": [
-    "https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md"
+    "https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md",
+    "https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L35-L49",
+    "https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L91-L119",
+    "https://arxiv.org/abs/2507.13334"
    ],
    "github": {
     "name_with_owner": "jasontang-ai/Context-Engineering",

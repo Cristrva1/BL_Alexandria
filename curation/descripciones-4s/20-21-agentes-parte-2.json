@@ -300,7 +300,7 @@
    }
   },
   "autoresearch": {
-   "que_es": "autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia). Su último commit es del 26 de marzo de 2026.",
+   "que_es": "Experimento de Andrej Karpathy para investigar de forma automatizada el entrenamiento de nanochat con una GPU.",
    "que_hace": "El agente modifica `train.py`, entrena 5 minutos, comprueba si mejoró, conserva o descarta el cambio y repite durante la noche. El humano itera sobre `program.md`, que contiene las instrucciones del agente.",
    "como_lo_hace": "Usa uv (`uv sync`, `uv run prepare.py`) y requiere una GPU NVIDIA; hay forks comunitarios para otras plataformas, como AMD. Sirve con cualquier agente de programación al que se le indique `program.md`.",
    "combina_con": [
@@ -320,9 +320,10 @@
      "orden_instalacion": "Apunta Codex a `program.md`."
     }
    ],
-   "notas": "Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web.",
+   "notas": "Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web. Revisión de licencia del 14 de diciembre de 2026. La sección de licencia del README declara MIT para el proyecto. No se identificó un archivo LICENSE independiente en la raíz.",
    "fuentes": [
-    "https://github.com/karpathy/autoresearch/blob/master/README.md"
+    "https://github.com/karpathy/autoresearch/blob/master/README.md",
+    "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/README.md#L90-L92"
    ],
    "github": {
     "name_with_owner": "karpathy/autoresearch",

@@ -70,10 +70,12 @@
      "orden_instalacion": "Añade el servidor MCP de Context7."
     }
    ],
-   "notas": "Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source.",
+   "notas": "Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source. Revisión de licencia del 14 de diciembre de 2026. LICENSE.md reserva los derechos y remite a los términos comerciales de Anthropic. Revisa aparte las condiciones de cada extensión y servicio.",
    "fuentes": [
     "https://github.com/anthropics/claude-code/blob/main/README.md",
-    "https://code.claude.com/docs/en/overview"
+    "https://code.claude.com/docs/en/overview",
+    "https://github.com/anthropics/claude-code/blob/ab1432d9f1eebfe7b9c805e96bd787d6292f1306/LICENSE.md",
+    "https://www.anthropic.com/legal/commercial-terms"
    ],
    "github": {
     "name_with_owner": "anthropics/claude-code",

@@ -20,8 +20,8 @@
     },
     {
      "id": "ollama",
-     "motivo": "Dar a Nextcloud Assistant un modelo local mediante un backend compatible con la API de OpenAI. (combinación por arquitectura) (la app integration_openai admite endpoints compatibles; la compatibilidad concreta con Ollama es [DATO NO VERIFICADO] en este lote)",
-     "orden_instalacion": "Levanta Ollama, instala la app de integración y apunta su URL al endpoint compatible."
+     "motivo": "La integración de OpenAI y LocalAI de Nextcloud admite expresamente servidores Ollama. Nextcloud Assistant puede utilizar esa integración para tareas de texto que soporte el modelo elegido.",
+     "orden_instalacion": "Revisa la compatibilidad de la tarea y del modelo en la documentación de Nextcloud. No se probó el servidor del lector."
     },
     {
      "id": "casaos",
@@ -49,7 +49,9 @@
     "https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html",
     "https://apps.nextcloud.com/apps/integration_openai",
     "https://coolify.io/docs/services/nextcloud",
-    "https://www.home-assistant.io/integrations/nextcloud/"
+    "https://www.home-assistant.io/integrations/nextcloud/",
+    "https://github.com/nextcloud/integration_openai/blob/96c0eb4e295336bec7d7f1027a1bf62216c8536f/README.md",
+    "https://docs.nextcloud.com/server/stable/admin_manual/ai/overview.html"
    ],
    "github": {
     "name_with_owner": "nextcloud/server",
@@ -471,7 +473,7 @@
   },
   "cleanyourtv": {
    "que_es": "Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION. Es muy reciente (creado el 17 de octubre de 2026); el README enlaza patrocinios (0G Private Computer).",
-   "que_hace": "Desactiva telemetría del fabricante, servicios de anuncios, filas de contenido y apps preinstaladas con `pm disable-user`, sin desinstalar nada ni requerir root. Instala un lanzador nativo ligero como pantalla de inicio y deja un script de restauración de una línea. Dice cubrir 481 modelos de 131 marcas [DATO NO VERIFICADO]; para Samsung, LG, Roku, Vizio o VIDAA ofrece solo guías, porque no puede ejecutarse allí.",
+   "que_hace": "Permite desactivar determinados servicios y aplicaciones preinstaladas en televisores Android compatibles y cambiar el lanzador. El proyecto anuncia 549 modelos de 149 marcas y reúne listas aportadas por colaboradores. Esa cifra no garantiza que una versión concreta del televisor sea compatible. Para Tizen, webOS, Roku, Vizio y VIDAA ofrece orientación aparte.",
    "como_lo_hace": "Se activa la depuración (USB o red) en el televisor y un agente (Claude Code, Codex, Gemini CLI, entre otros) sigue las instrucciones del repo, ejecuta ADB y compila el lanzador con build-tools de Android. También existe un procedimiento manual con los mismos comandos y apps comunitarias para móvil y escritorio. Desactivar paquetes del sistema puede romper funciones; revisa la lista antes de aplicarla.",
    "combina_con": [
     {
@@ -505,7 +507,9 @@
    "notas": "Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (MIT). Da acceso ADB al agente solo mientras dure la tarea.",
    "fuentes": [
     "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
-    "https://cleanyour.tv"
+    "https://cleanyour.tv",
+    "https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L19",
+    "https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L125-L130"
    ],
    "github": {
     "name_with_owner": "Gathin23/cleanyourtv",
@@ -520,7 +524,7 @@
   "optimizerduck": {
    "que_es": "Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.",
    "que_hace": "Aplica ajustes de rendimiento, energía y privacidad: desactiva telemetría, informes de errores, ID de publicidad, ubicación, Cortana, Copilot y sugerencias de contenido. También desactiva servicios y tareas programadas y quita apps preinstaladas. Cada cambio guarda un archivo de reversión, permite deshacer con un clic y sugiere un punto de restauración antes del primer uso.",
-   "como_lo_hace": "Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Modifica el registro y la configuración del sistema, así que necesita privilegios de administrador. El binario no está firmado, por lo que SmartScreen lo advertirá. Dice no tener telemetría ni conexiones salientes [DATO NO VERIFICADO].",
+   "como_lo_hace": "Es una aplicación de escritorio para Windows basada en WPF y .NET 10. Modifica ajustes del sistema y el registro con permisos de administrador. El autor indica que el ejecutable carece de firma y declara que funciona sin telemetría ni envío de datos. Esta revisión no inspeccionó el binario ni observó su tráfico de red.",
    "combina_con": [
     {
      "id": "adguardhome",
@@ -541,7 +545,9 @@
    "notas": "Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (GPL-3.0). Binario sin firmar con permisos de administrador: verifica la release y crea un punto de restauración.",
    "fuentes": [
     "https://github.com/itsfatduck/optimizerDuck/blob/master/README.md",
-    "https://optimizerduck.app/docs/guides/how-it-works"
+    "https://optimizerduck.app/docs/guides/how-it-works",
+    "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L229-L250",
+    "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L287-L293"
    ],
    "github": {
     "name_with_owner": "itsfatduck/optimizerDuck",

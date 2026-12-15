@@ -42,9 +42,12 @@
      "reciproca_de": "financial-services"
     }
    ],
-   "notas": "Se quitaron claude-plugins-official y superpowers porque no hay integración documentada.",
+   "notas": "Se quitaron claude-plugins-official y superpowers porque no hay integración documentada. Revisión de licencia del 14 de diciembre de 2026. Anthropic declara Apache 2.0 para muchas habilidades, incluidas las de documentos. Comprueba el archivo de la carpeta elegida antes de extender esa licencia a otros materiales.",
    "fuentes": [
-    "https://github.com/anthropics/skills/blob/main/README.md"
+    "https://github.com/anthropics/skills/blob/main/README.md",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md#L20",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/LICENSE.txt"
    ],
    "github": {
     "name_with_owner": "anthropics/skills",
@@ -115,11 +118,12 @@
      "orden_instalacion": "Audita cada skill antes de instalarla."
     }
    ],
-   "notas": "Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia.",
+   "notas": "Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia. Revisión de licencia del 14 de diciembre de 2026. ComposioHQ declara Apache 2.0 para el repositorio y advierte que cada habilidad puede tener condiciones diferentes.",
    "fuentes": [
     "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/README.md",
     "https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills",
-    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md"
+    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md",
+    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md#L495-L499"
    ],
    "github": {
     "name_with_owner": "ComposioHQ/awesome-claude-skills",
@@ -507,7 +511,7 @@
    }
   },
   "andrej-karpathy-skills": {
-   "que_es": "Un solo archivo `CLAUDE.md`, con plugin de Claude Code, basado en las observaciones de Andrej Karpathy sobre los fallos de los LLM al programar. Lo mantiene multica-ai, cuyo autor promociona su plataforma Multica. No declara licencia y su último cambio es de abril de 2026.",
+   "que_es": "Instrucciones de multica-ai para trabajar con asistentes de programación, disponibles en un archivo CLAUDE.md y como complemento de Claude Code.",
    "que_hace": "Aplica cuatro principios: pensar antes de programar (no asumir, aclarar dudas, mostrar alternativas), simplicidad primero (sin abstracciones infladas), cambios quirúrgicos (no tocar código ajeno a la tarea) y ejecución orientada a objetivos con criterios verificables y tests primero.",
    "como_lo_hace": "Se copia el `CLAUDE.md` al proyecto o se instala como plugin (`/plugin marketplace add forrestchang/andrej-karpathy-skills`, ruta que todavía usa el README tras el cambio de propietario).",
    "combina_con": [
@@ -539,9 +543,11 @@
      "reciproca_de": "ponytail"
     }
    ],
-   "notas": "Sin licencia declarada. Se quitaron awesome-claude-code y context-engineering porque no hay integración.",
+   "notas": "Se excluyeron awesome-claude-code y context-engineering de las combinaciones porque no se documentó una integración. Revisión de licencia del 14 de diciembre de 2026. El README y el manifiesto del complemento declaran MIT. La declaración corresponde al proyecto de multica-ai.",
    "fuentes": [
-    "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md"
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md",
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#L169-L171",
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/.claude-plugin/plugin.json#L8"
    ],
    "github": {
     "name_with_owner": "multica-ai/andrej-karpathy-skills",

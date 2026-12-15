@@ -21,7 +21,9 @@
    ],
    "fuentes": [
     "https://github.com/sleuthkit/sleuthkit#readme",
-    "https://www.sleuthkit.org/sleuthkit/"
+    "https://www.sleuthkit.org/sleuthkit/",
+    "https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/licenses/README.md",
+    "https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/README.md#L150-L153"
    ],
    "github": {
     "name_with_owner": "sleuthkit/sleuthkit",
@@ -31,7 +33,8 @@
     "primary_language": "C",
     "checked_at": "2026-11-16",
     "latest_release": "sleuthkit-4.15.0 (2026-04-15)"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas procedencias. Hay que identificar el componente concreto."
   },
   "autopsy": {
    "que_es": "GUI forense (Apache-2.0 en LICENSE-2.0.txt; API sin SPDX).",
@@ -51,7 +54,9 @@
    ],
    "fuentes": [
     "https://github.com/sleuthkit/autopsy#readme",
-    "http://www.sleuthkit.org/autopsy/"
+    "http://www.sleuthkit.org/autopsy/",
+    "https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/README.txt#L15-L16",
+    "https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/LICENSE-2.0.txt"
    ],
    "github": {
     "name_with_owner": "sleuthkit/autopsy",
@@ -61,7 +66,8 @@
     "primary_language": "Java",
     "checked_at": "2026-11-16",
     "latest_release": "autopsy-4.23.1 (2026-05-07)"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código. Algunas bibliotecas incluidas tienen licencias propias."
   },
   "capa": {
    "que_es": "Capability scanner de Mandiant (Apache-2.0).",
@@ -408,7 +414,8 @@
    ],
    "fuentes": [
     "https://github.com/HackTricks-wiki/hacktricks#readme",
-    "http://book.hacktricks.xyz/"
+    "http://book.hacktricks.xyz/",
+    "https://github.com/HackTricks-wiki/hacktricks/blob/759d69f40cd4a8a45bee08d35cdf803cda357da7/src/LICENSE.md#L3-L7"
    ],
    "github": {
     "name_with_owner": "HackTricks-wiki/hacktricks",
@@ -418,7 +425,8 @@
     "primary_language": "JavaScript",
     "checked_at": "2026-11-16",
     "latest_release": "searchindex-ja (2025-10-01)"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso. Las referencias externas se revisan por separado."
   },
   "cheatsheetseries": {
    "que_es": "Serie OWASP (CC-BY-SA-4.0).",
@@ -450,7 +458,7 @@
    }
   },
   "caido": {
-   "que_es": "Proxy de pentest web propietario (no open source) de Caido Labs. Plan Basic gratuito con límites; Individual, Team y Enterprise de pago.",
+   "que_es": "Software propietario de Caido Labs para revisión de aplicaciones web. Las funciones disponibles dependen de las condiciones del plan.",
    "que_hace": "Intercepta, inspecciona y reenvía HTTP/S para AppSec.",
    "como_lo_hace": "Descarga desde el dashboard; este repo es branding/roadmap/plugins.",
    "combina_con": [
@@ -468,7 +476,9 @@
    "fuentes": [
     "https://github.com/caido/caido#readme",
     "https://caido.io/",
-    "https://caido.io/pricing"
+    "https://caido.io/pricing",
+    "https://www.caido.io/legal/terms-software/",
+    "https://github.com/caido/caido/blob/cb9d78c420e1493353bb975f6b3d31327a8cdc28/README.md#L21-L30"
    ],
    "github": {
     "name_with_owner": "caido/caido",
@@ -479,7 +489,8 @@
     "checked_at": "2026-11-16",
     "latest_release": "v0.59.1 (2026-11-13)"
    },
-   "licencia_nota": "Caido no es open source: el repositorio de GitHub solo aloja roadmap, issues y plugins, no el código del producto. Plan Basic gratuito con límites (2 proyectos, 7 workflows, 3 plugins, sin asistente IA ni backups); planes Individual, Team y Enterprise de pago (caido.io/pricing, consultado 2026-11-16). Alternativa open source en el catálogo: ZAP."
+   "licencia_nota": "Caido no es open source: el repositorio de GitHub solo aloja roadmap, issues y plugins, no el código del producto. Plan Basic gratuito con límites (2 proyectos, 7 workflows, 3 plugins, sin asistente IA ni backups); planes Individual, Team y Enterprise de pago (caido.io/pricing, consultado 2026-11-16). Alternativa open source en el catálogo: ZAP.",
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de sus complementos tienen alcances distintos."
   },
   "detection-rules": {
    "que_es": "Detection rules Elastic (Elastic License 2.0).",
@@ -556,7 +567,9 @@
     }
    ],
    "fuentes": [
-    "https://github.com/trustedsec/social-engineer-toolkit#readme"
+    "https://github.com/trustedsec/social-engineer-toolkit#readme",
+    "https://github.com/trustedsec/social-engineer-toolkit/blob/5e0fbb50ca8b156ac93532a0a4d138900c6e0827/readme/LICENSE",
+    "https://github.com/trustedsec/social-engineer-toolkit/blob/5e0fbb50ca8b156ac93532a0a4d138900c6e0827/pyproject.toml#L11"
    ],
    "github": {
     "name_with_owner": "trustedsec/social-engineer-toolkit",
@@ -565,7 +578,8 @@
     "license": null,
     "primary_language": "Python",
     "checked_at": "2026-11-16"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución. Antes de redistribuir, consulta el texto completo."
   },
   "vault": {
    "que_es": "Gestor de secretos de HashiCorp/IBM bajo Business Source License 1.1 desde la 1.15 (source-available, no OSI); cada versión pasa a MPL-2.0 a los 4 años. OpenBao es el fork MPL-2.0.",

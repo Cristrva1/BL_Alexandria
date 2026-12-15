@@ -357,15 +357,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Los agentes de IA y flujos RAG de Kestra pueden apuntar a un proveedor de modelos local para no enviar datos a una API externa (combinación por arquitectura; el proveedor exacto depende del plugin de IA) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; desde Kestra en Docker usa la dirección del host."
+     "motivo": "El complemento oficial de IA de Kestra incluye un proveedor Ollama para conversar con un modelo o convertir textos en vectores. La documentación requiere un servidor accesible y un modelo identificado.",
+     "orden_instalacion": "Revisa la versión mínima del complemento y qué modelo está disponible para la tarea. La compatibilidad está documentada, sin prueba local."
     }
    ],
    "descripcion_notas": "Alternativas (elige una): windmill, trigger-dev. El arranque rápido monta `/var/run/docker.sock` como root: úsalo solo en entornos de prueba.",
    "descripcion_fuentes": [
     "https://github.com/kestra-io/kestra/blob/develop/README.md",
     "https://kestra.io/plugins/plugin-jdbc-duckdb",
-    "https://kestra.io/docs/ai-tools/mcp-server"
+    "https://kestra.io/docs/ai-tools/mcp-server",
+    "https://kestra.io/plugins/plugin-ai/provider/io.kestra.plugin.ai.provider.ollama"
    ],
    "descripcion_revision": {
     "batch": "01-automatizacion-mensajeria",
@@ -3275,14 +3276,17 @@
     },
     {
      "id": "cal.diy",
-     "motivo": "Existe una integración oficial con Cal.com; cal.diy es su edición comunitaria, así que la compatibilidad con una instancia propia está [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia de cal.diy accesible por internet y token de API antes de configurar la integración."
+     "motivo": "El conector de Botpress para Cal.com utiliza la API alojada de Cal.com. Una instalación propia de cal.diy exigiría una adaptación para el servidor de destino. La integración publicada no acredita compatibilidad directa.",
+     "orden_instalacion": "Antes de elegir esta combinación, comprueba la API y la autenticación de la edición instalada. No se validó una adaptación."
     }
    ],
    "descripcion_notas": "La ficha del catálogo debe entenderse como herramientas para Botpress Cloud, no como plataforma autoalojada.",
    "descripcion_fuentes": [
     "https://github.com/botpress/botpress/blob/master/readme.md",
-    "https://github.com/botpress/botpress/tree/master/integrations"
+    "https://github.com/botpress/botpress/tree/master/integrations",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5"
    ],
    "descripcion_revision": {
     "batch": "01-automatizacion-mensajeria",
@@ -4208,7 +4212,8 @@
     "https://github.com/evolution-foundation/evolution-api/blob/main/README.md",
     "https://www.chatwoot.com/pricing/self-hosted-plans",
     "https://developers.chatwoot.com/self-hosted/faq",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot",
+    "https://app.chatwoot.com/hc/user-guide/articles/1755284287-how-to-enable-captain-on-self_hosted-installations"
    ],
    "descripcion_revision": {
     "batch": "45-piloto-profundizado",
@@ -4216,7 +4221,7 @@
     "status": "source_reviewed",
     "installation_tested": false
    },
-   "descripcion_notas": "Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. Se resuelve el antiguo [DATO NO VERIFICADO] sobre Captain: no está en la Community Edition.",
+   "descripcion_notas": "El equipo desaconseja usar Community Edition para réplicas de Chatwoot Cloud o servicios de cambio de marca. Según la guía para instalaciones propias, Captain requiere un plan Premium o Enterprise y una clave de OpenAI del cliente. Community Edition queda excluida.",
    "descripcion_github": {
     "name_with_owner": "chatwoot/chatwoot",
     "archived": false,
@@ -5745,14 +5750,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Usar un modelo local para los agentes si Budibase permite un proveedor compatible con OpenAI en tu edición (combinación por arquitectura) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; configura el proveedor de IA en Budibase si tu versión lo permite."
+     "motivo": "Budibase admite modelos con una API compatible con OpenAI. Ollama cubre parte de esa API. Es una opción por estudiar para agentes, con compatibilidad sujeta a la función, el modelo y la edición de Budibase.",
+     "orden_instalacion": "Comprueba que tu edición incluye agentes y que ambas herramientas admiten las funciones que necesitas. No se probó la conexión."
     }
    ],
    "descripcion_notas": "Alternativas (elige una): appsmith, tooljet, nocodb. Comprueba qué funciones de IA o administración caen en la licencia de pago.",
    "descripcion_fuentes": [
     "https://github.com/Budibase/budibase/blob/master/README.md",
-    "https://docs.budibase.com/docs/postgresql"
+    "https://docs.budibase.com/docs/postgresql",
+    "https://docs.budibase.com/docs/agents-config",
+    "https://docs.ollama.com/api/openai-compatibility"
    ],
    "descripcion_revision": {
     "batch": "01-automatizacion-mensajeria",
@@ -5897,7 +5904,7 @@
    "alternatives": [],
    "repo": "https://github.com/anthropics/skills",
    "homepage": "",
-   "license": "",
+   "license": "Apache-2.0 según componente",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/anthropic-skills.md",
@@ -6024,9 +6031,12 @@
      "reciproca_de": "financial-services"
     }
    ],
-   "descripcion_notas": "Se quitaron claude-plugins-official y superpowers porque no hay integración documentada.",
+   "descripcion_notas": "Se quitaron claude-plugins-official y superpowers porque no hay integración documentada. Revisión de licencia del 14 de diciembre de 2026. Anthropic declara Apache 2.0 para muchas habilidades, incluidas las de documentos. Comprueba el archivo de la carpeta elegida antes de extender esa licencia a otros materiales.",
    "descripcion_fuentes": [
-    "https://github.com/anthropics/skills/blob/main/README.md"
+    "https://github.com/anthropics/skills/blob/main/README.md",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md#L20",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt",
+    "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/LICENSE.txt"
    ],
    "descripcion_revision": {
     "batch": "10-skills-plugins-parte-1",
@@ -6335,7 +6345,7 @@
    "alternatives": [],
    "repo": "https://github.com/ComposioHQ/awesome-claude-skills",
    "homepage": "",
-   "license": "",
+   "license": "Apache-2.0 con excepciones por habilidad",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/awesome-claude-skills.md",
@@ -6442,11 +6452,12 @@
      "orden_instalacion": "Audita cada skill antes de instalarla."
     }
    ],
-   "descripcion_notas": "Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia.",
+   "descripcion_notas": "Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia. Revisión de licencia del 14 de diciembre de 2026. ComposioHQ declara Apache 2.0 para el repositorio y advierte que cada habilidad puede tener condiciones diferentes.",
    "descripcion_fuentes": [
     "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/README.md",
     "https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills",
-    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md"
+    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md",
+    "https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md#L495-L499"
    ],
    "descripcion_revision": {
     "batch": "10-skills-plugins-parte-1",
@@ -8578,7 +8589,7 @@
    "alternatives": [],
    "repo": "https://github.com/multica-ai/andrej-karpathy-skills",
    "homepage": "",
-   "license": "",
+   "license": "MIT",
    "lang": "",
    "updated": "2026-11-14",
    "doc": "human/fichas/andrej-karpathy-skills.md",
@@ -8669,7 +8680,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Un solo archivo `CLAUDE.md`, con plugin de Claude Code, basado en las observaciones de Andrej Karpathy sobre los fallos de los LLM al programar. Lo mantiene multica-ai, cuyo autor promociona su plataforma Multica. No declara licencia y su último cambio es de abril de 2026.",
+   "que_es": "Instrucciones de multica-ai para trabajar con asistentes de programación, disponibles en un archivo CLAUDE.md y como complemento de Claude Code.",
    "que_hace": "Aplica cuatro principios: pensar antes de programar (no asumir, aclarar dudas, mostrar alternativas), simplicidad primero (sin abstracciones infladas), cambios quirúrgicos (no tocar código ajeno a la tarea) y ejecución orientada a objetivos con criterios verificables y tests primero.",
    "como_lo_hace": "Se copia el `CLAUDE.md` al proyecto o se instala como plugin (`/plugin marketplace add forrestchang/andrej-karpathy-skills`, ruta que todavía usa el README tras el cambio de propietario).",
    "combina_con": [
@@ -8701,9 +8712,11 @@
      "reciproca_de": "ponytail"
     }
    ],
-   "descripcion_notas": "Sin licencia declarada. Se quitaron awesome-claude-code y context-engineering porque no hay integración.",
+   "descripcion_notas": "Se excluyeron awesome-claude-code y context-engineering de las combinaciones porque no se documentó una integración. Revisión de licencia del 14 de diciembre de 2026. El README y el manifiesto del complemento declaran MIT. La declaración corresponde al proyecto de multica-ai.",
    "descripcion_fuentes": [
-    "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md"
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md",
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#L169-L171",
+    "https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/.claude-plugin/plugin.json#L8"
    ],
    "descripcion_revision": {
     "batch": "10-skills-plugins-parte-1",
@@ -11101,9 +11114,10 @@
      "orden_instalacion": "Arranca `fabric --serve` con el modo Ollama y apunta el cliente a esa URL."
     }
    ],
-   "descripcion_notas": "Alternativas (elige una): prompts-chat. Ojo: el uso de OAuth de suscripción vía backend privado puede contravenir los términos del proveedor [DATO NO VERIFICADO].",
+   "descripcion_notas": "La alternativa del catálogo es prompts-chat. Fabric describe una integración de Codex mediante OAuth y un servicio privado. La existencia del conector no acredita autorización del proveedor, cobertura de una suscripción ni acceso a la API. Revisa las condiciones aplicables a tu cuenta.",
    "descripcion_fuentes": [
-    "https://github.com/danielmiessler/Fabric/blob/main/README.md"
+    "https://github.com/danielmiessler/Fabric/blob/main/README.md",
+    "https://github.com/danielmiessler/Fabric/blob/62bd90ff85818ece8f8e32c3cec969ef0ffe29ab/README.md#L350-L355"
    ],
    "descripcion_revision": {
     "batch": "14-aprendizaje-prompts-parte-1",
@@ -13370,7 +13384,7 @@
    },
    "source_archived": false,
    "que_es": "Guía y curso en construcción (MIT) sobre 'ingeniería de contexto', inspirada en la definición de Andrej Karpathy. El repositorio cambió de dueño, de davidkimai/Context-Engineering a jasontang-ai/Context-Engineering, y el README todavía enlaza al nombre antiguo. Último push en febrero de 2026.",
-   "que_hace": "Propone un recorrido desde primeros principios: prompts atómicos, few-shot, memoria, sistemas multiagente, 'campos' cognitivos y protocolos. Incluye plantillas, ejemplos y referencias a investigación reciente, como un survey de más de 1.400 artículos. Parte del marco teórico (campos neuronales, 'residuo simbólico') es especulativo y poco contrastado [DATO NO VERIFICADO].",
+   "que_hace": "Relaciona ejemplos de instrucciones, memoria y coordinación de agentes con una revisión bibliográfica sobre ingeniería de contexto. Los campos neuronales y el residuo simbólico forman parte del marco conceptual propuesto por el autor. La revisión bibliográfica enlazada no prueba por sí sola esas interpretaciones.",
    "como_lo_hace": "Contenido en Markdown y notebooks Python, más plantillas reutilizables; no se instala. El curso '00_COURSE' está marcado como en construcción. Enlaza recursos externos como DeepWiki y NotebookLM.",
    "combina_con": [
     {
@@ -13391,7 +13405,10 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas. Hallazgo: el catálogo debería documentar el cambio de dueño (davidkimai → jasontang-ai). Combinación anterior con andrej-karpathy-skills eliminada: sin relación documentada.",
    "descripcion_fuentes": [
-    "https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md"
+    "https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md",
+    "https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L35-L49",
+    "https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L91-L119",
+    "https://arxiv.org/abs/2507.13334"
    ],
    "descripcion_revision": {
     "batch": "14-aprendizaje-prompts-parte-1",
@@ -13741,7 +13758,7 @@
    ],
    "repo": "https://github.com/anthropics/claude-code",
    "homepage": "https://code.claude.com/docs/en/overview",
-   "license": "",
+   "license": "Términos comerciales de Anthropic",
    "lang": "TypeScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/claude-code.md",
@@ -13859,10 +13876,12 @@
      "orden_instalacion": "Añade el servidor MCP de Context7."
     }
    ],
-   "descripcion_notas": "Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source.",
+   "descripcion_notas": "Alternativas (elige una): codex, gemini-cli, opencode, goose, antigravity-cli. No es open source. Revisión de licencia del 14 de diciembre de 2026. LICENSE.md reserva los derechos y remite a los términos comerciales de Anthropic. Revisa aparte las condiciones de cada extensión y servicio.",
    "descripcion_fuentes": [
     "https://github.com/anthropics/claude-code/blob/main/README.md",
-    "https://code.claude.com/docs/en/overview"
+    "https://code.claude.com/docs/en/overview",
+    "https://github.com/anthropics/claude-code/blob/ab1432d9f1eebfe7b9c805e96bd787d6292f1306/LICENSE.md",
+    "https://www.anthropic.com/legal/commercial-terms"
    ],
    "descripcion_revision": {
     "batch": "32-agentes-de-codigo-parte-1",
@@ -22832,7 +22851,7 @@
    "alternatives": [],
    "repo": "https://github.com/karpathy/autoresearch",
    "homepage": "",
-   "license": "",
+   "license": "MIT según README",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/autoresearch.md",
@@ -22925,7 +22944,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia). Su último commit es del 26 de marzo de 2026.",
+   "que_es": "Experimento de Andrej Karpathy para investigar de forma automatizada el entrenamiento de nanochat con una GPU.",
    "que_hace": "El agente modifica `train.py`, entrena 5 minutos, comprueba si mejoró, conserva o descarta el cambio y repite durante la noche. El humano itera sobre `program.md`, que contiene las instrucciones del agente.",
    "como_lo_hace": "Usa uv (`uv sync`, `uv run prepare.py`) y requiere una GPU NVIDIA; hay forks comunitarios para otras plataformas, como AMD. Sirve con cualquier agente de programación al que se le indique `program.md`.",
    "combina_con": [
@@ -22945,9 +22964,10 @@
      "orden_instalacion": "Apunta Codex a `program.md`."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web.",
+   "descripcion_notas": "Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web. Revisión de licencia del 14 de diciembre de 2026. La sección de licencia del README declara MIT para el proyecto. No se identificó un archivo LICENSE independiente en la raíz.",
    "descripcion_fuentes": [
-    "https://github.com/karpathy/autoresearch/blob/master/README.md"
+    "https://github.com/karpathy/autoresearch/blob/master/README.md",
+    "https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/README.md#L90-L92"
    ],
    "descripcion_revision": {
     "batch": "33-agentes-de-codigo-parte-2-y-agentes-autonomos-parte-1",
@@ -25120,7 +25140,7 @@
    "alternatives": [],
    "repo": "https://github.com/karpathy/llm-council",
    "homepage": "",
-   "license": "",
+   "license": "Sin licencia general acreditada",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/llm-council.md",
@@ -25211,7 +25231,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y su último push es de noviembre de 2025.",
+   "que_es": "Experimento personal de Andrej Karpathy que reúne varias respuestas de modelos en una misma consulta. El autor advierte que el proyecto carece de soporte y mantenimiento comprometidos.",
    "que_hace": "Envía una pregunta a varios LLM a la vez (el 'consejo') en 3 etapas. Primero recoge respuestas individuales, que se ven en pestañas. Después cada modelo revisa y ordena las respuestas anonimizadas de los demás. Por último un modelo 'presidente' redacta la respuesta final.",
    "como_lo_hace": "El backend es FastAPI (Python 3.10+, httpx asíncrono) y el frontend React con Vite, gestionados con uv y npm. Todas las llamadas pasan por OpenRouter (`OPENROUTER_API_KEY`) y los modelos se configuran en el backend. Cada consulta dispara varias llamadas de pago.",
    "combina_con": [
@@ -25231,9 +25251,13 @@
      "orden_instalacion": "Úsalo en paralelo para validar con datasets lo que el consejo sugiere de forma anecdótica."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Sin licencia: no reutilices el código en proyectos distribuidos sin permiso. Combinación anterior con openevolve (desde openevolve) eliminada en esa ficha.",
+   "descripcion_notas": "La combinación anterior con openevolve se retiró de su ficha. Revisión de licencia del 14 de diciembre de 2026. No se encontró declaración general en la raíz, el README, el manifiesto de Python ni el de la interfaz. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/karpathy/llm-council/blob/master/README.md"
+    "https://github.com/karpathy/llm-council/blob/master/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/pyproject.toml",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/frontend/package.json",
+    "https://github.com/karpathy/llm-council/tree/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131"
    ],
    "descripcion_revision": {
     "batch": "13-frameworks-agentes-parte-2",
@@ -57427,7 +57451,7 @@
    ],
    "repo": "https://github.com/greensock/GSAP",
    "homepage": "https://gsap.com",
-   "license": "",
+   "license": "GSAP Standard No Charge",
    "lang": "JavaScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/gsap.md",
@@ -57536,10 +57560,13 @@
      "orden_instalacion": "Controla timelines de GSAP por frame."
     }
    ],
-   "descripcion_notas": "Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow.",
+   "descripcion_notas": "Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow. Revisión de licencia del 14 de diciembre de 2026. El README y el paquete remiten a la licencia propia de GSAP. Consulta los usos permitidos y las restricciones sobre herramientas visuales antes de integrar la biblioteca.",
    "descripcion_fuentes": [
     "https://github.com/greensock/GSAP/blob/master/README.md",
-    "https://gsap.com/standard-license"
+    "https://gsap.com/standard-license",
+    "https://gsap.com/community/standard-license/",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/README.md#L90-L93",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/package.json#L66"
    ],
    "descripcion_revision": {
     "batch": "37-datos-y-graficos-3d-parte-1",
@@ -67258,7 +67285,7 @@
    "alternatives": [],
    "repo": "https://github.com/deepinsight/insightface",
    "homepage": "https://insightface.ai",
-   "license": "",
+   "license": "MIT para el código, restricciones para datos y modelos",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/insightface.md",
@@ -67375,9 +67402,10 @@
      "reciproca_de": "deepface"
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Los pesos no permiten uso comercial.",
+   "descripcion_notas": "Sin alternativas declaradas. Los pesos no permiten uso comercial. Revisión de licencia del 14 de diciembre de 2026. El proyecto declara MIT para el código. Reserva los datos de entrenamiento anotados y los modelos entrenados con ellos para investigación no comercial, también en las descargas automáticas.",
    "descripcion_fuentes": [
-    "https://github.com/deepinsight/insightface/blob/master/README.md"
+    "https://github.com/deepinsight/insightface/blob/master/README.md",
+    "https://github.com/deepinsight/insightface/blob/c6c3af7bd2d0a0bf4b78c78437357f3521aa5d52/README.md#L38-L44"
    ],
    "descripcion_revision": {
     "batch": "39-vision-parte-2",
@@ -73974,7 +74002,7 @@
    "alternatives": [],
    "repo": "https://github.com/remotion-dev/skills",
    "homepage": "",
-   "license": "",
+   "license": "Sin licencia general acreditada",
    "lang": "TypeScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/skills-remotion.md",
@@ -74086,9 +74114,13 @@
      "orden_instalacion": "Instala las skills y luego el plugin."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Sin licencia detectada.",
+   "descripcion_notas": "Las condiciones de uso del producto Remotion se revisan por separado. Revisión de licencia del 14 de diciembre de 2026. El README explica cómo consultar la licencia del producto Remotion. Ni esa referencia ni el manifiesto del paquete acreditan una licencia general de las instrucciones del repositorio. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/remotion-dev/skills/blob/main/README.md"
+    "https://github.com/remotion-dev/skills/blob/main/README.md",
+    "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/README.md#L111-L113",
+    "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/package.json",
+    "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-best-practices/SKILL.md",
+    "https://github.com/remotion-dev/skills/tree/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a"
    ],
    "descripcion_revision": {
     "batch": "42-video-por-codigo-parte-1",
@@ -82624,7 +82656,7 @@
    },
    "source_archived": false,
    "que_es": "Colección (MIT) de @patchy631 con tutoriales y más de 93 proyectos de ingeniería de IA: 22 de nivel principiante, 48 intermedios y 23 avanzados. Es activa (último push en noviembre de 2026) y está asociada a una newsletter.",
-   "que_hace": "Ofrece proyectos prácticos sobre LLMs, RAG, agentes, MCP (el tema más presente) y aplicaciones multimodales, a menudo con modelos como DeepSeek y herramientas como CrewAI, LlamaIndex o Firecrawl. Sirve como material de aprendizaje por proyectos. El README los califica de 'production-ready' [DATO NO VERIFICADO].",
+   "que_hace": "Reúne proyectos de aprendizaje sobre modelos de lenguaje, búsqueda en documentos, agentes, MCP y aplicaciones multimodales. El autor presenta varios ejemplos como preparados para producción. Esa descripción no acredita por sí misma la seguridad, el rendimiento ni la operación continua de cada proyecto.",
    "como_lo_hace": "Cada proyecto vive en su carpeta con instrucciones y dependencias propias, en su mayoría Python. Requiere las claves de API de los servicios que use cada ejemplo, aunque algunos usan modelos locales con Ollama. Hay que revisar versiones, porque muchos ejemplos fijan bibliotecas que evolucionan rápido.",
    "combina_con": [
     {
@@ -82650,7 +82682,8 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas.",
    "descripcion_fuentes": [
-    "https://github.com/patchy631/ai-engineering-hub/blob/main/README.md"
+    "https://github.com/patchy631/ai-engineering-hub/blob/main/README.md",
+    "https://github.com/patchy631/ai-engineering-hub/blob/042aeb5067384981eeba6a07fa882f436bb1660d/README.md#L15-L25"
    ],
    "descripcion_revision": {
     "batch": "15-aprendizaje-prompts-parte-2",
@@ -85819,7 +85852,7 @@
    "alternatives": [],
    "repo": "https://github.com/NousResearch/hermes-agent-self-evolution",
    "homepage": "",
-   "license": "",
+   "license": "MIT",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/hermes-agent-self-evolution.md",
@@ -85917,8 +85950,8 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO VERIFICADO]. Es temprana: solo está implementada la fase 1 y el último push es de junio de 2026.",
-   "que_hace": "Lee una skill (SKILL.md) de Hermes Agent, genera un dataset de evaluación (sintético o a partir de historial real de sesiones de Claude Code, Copilot y Hermes) y usa GEPA para proponer y seleccionar variantes mejores a partir de trazas de ejecución. El resultado se propone como PR contra hermes-agent. La optimización de descripciones de herramientas, prompts de sistema y código está planificada pero sin implementar.",
+   "que_es": "Proyecto de investigación de Nous Research que usa DSPy y GEPA para proponer mejoras en Hermes Agent. El archivo LICENSE del proyecto y el manifiesto de Python declaran MIT. Las evaluaciones locales históricas no demuestran el rendimiento de una versión actual.",
+   "que_hace": "Compara variantes de las instrucciones de Hermes Agent a partir de ejemplos y trazas de evaluación. El proyecto distingue los ensayos de investigación de la validación de mejoras en una instalación actual.",
    "como_lo_hace": "Paquete Python que se instala desde el código fuente (`pip install -e \".[dev]\"`) y se apunta al repositorio local de hermes-agent con `HERMES_AGENT_REPO`. No necesita GPU, todo va por llamadas a API; el README estima de 2 a 10 dólares por ejecución. Hay que revisar qué historial de sesiones se envía al LLM, porque puede contener datos sensibles.",
    "combina_con": [
     {
@@ -85937,11 +85970,14 @@
      "orden_instalacion": "Úsalo solo si aceptas que esas sesiones se procesen con un LLM externo."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Sin archivo de licencia en el repositorio.",
+   "descripcion_notas": "El alcance es experimental. Revisa las evaluaciones correspondientes a la versión y tarea que te interesan. Revisión de licencia del 14 de diciembre de 2026. El archivo LICENSE atribuye el proyecto a Nous Research y el manifiesto confirma MIT. Esta conclusión se basa en archivos propios del proyecto, independientemente de la licencia de GEPA.",
    "descripcion_fuentes": [
     "https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md",
     "https://github.com/NousResearch/hermes-agent",
-    "https://dspy.ai/api/optimizers/GEPA/overview/"
+    "https://dspy.ai/api/optimizers/GEPA/overview/",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/LICENSE",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/pyproject.toml#L10",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/README.md#L1-L7"
    ],
    "descripcion_revision": {
     "batch": "13-frameworks-agentes-parte-2",
@@ -87056,7 +87092,7 @@
    "alternatives": [],
    "repo": "https://github.com/iosifache/annas-mcp",
    "homepage": "https://annas-archive.gl",
-   "license": "",
+   "license": "MIT para el código",
    "lang": "Go",
    "updated": "2026-11-14",
    "doc": "human/fichas/annas-mcp.md",
@@ -87152,7 +87188,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.",
+   "que_es": "Servidor MCP y cliente de terminal de iosifache para consultar libros y artículos de Anna’s Archive.",
    "que_hace": "Busca documentos sin configuración y los descarga si aportas una clave de donante de Anna's Archive (`ANNAS_SECRET_KEY`). Permite elegir el espejo cuando el dominio principal no funciona. Se usa desde un cliente MCP o la terminal.",
    "como_lo_hace": "Se descarga el binario de Releases y se configura en el cliente MCP (p. ej. Claude Desktop) o se ejecuta como CLI. El README afirma que se orienta a documentos con licencias permisivas, pero Anna's Archive es una biblioteca en la sombra con contenido protegido por derechos de autor.",
    "combina_con": [
@@ -87172,9 +87208,11 @@
      "orden_instalacion": "Procesa los PDF con Docling."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Riesgo legal: descargar obras protegidas puede infringir derechos de autor según tu país. Sin licencia declarada.",
+   "descripcion_notas": "Utiliza únicamente documentos a los que tengas derecho de acceso y uso. Revisión de licencia del 14 de diciembre de 2026. La licencia de iosifache cubre el software y su documentación. Los derechos sobre los libros y artículos consultados son independientes.",
    "descripcion_fuentes": [
-    "https://github.com/iosifache/annas-mcp/blob/main/README.md"
+    "https://github.com/iosifache/annas-mcp/blob/main/README.md",
+    "https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/LICENSE",
+    "https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/README.md#L6"
    ],
    "descripcion_revision": {
     "batch": "24-mcp-parte-2",
@@ -87888,7 +87926,7 @@
    "alternatives": [],
    "repo": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes",
    "homepage": "https://nvidia-bionemo.github.io/bionemo-recipes/",
-   "license": "",
+   "license": "Apache-2.0 con avisos de terceros",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/bionemo-recipes.md",
@@ -88005,9 +88043,12 @@
      "orden_instalacion": "Aplica LoRA sobre el checkpoint."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas.",
+   "descripcion_notas": "Sin alternativas declaradas. Revisión de licencia del 14 de diciembre de 2026. El README remite al texto Apache 2.0 del proyecto y hay atribuciones separadas para terceros. Las condiciones de datos y pesos se comprueban por separado.",
    "descripcion_fuentes": [
-    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md"
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/README.md#L273-L275",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/license.txt",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/third_party.txt"
    ],
    "descripcion_revision": {
     "batch": "36-modelos-y-entrenamiento-y-datos-parte-1",
@@ -88196,8 +88237,8 @@
     },
     {
      "id": "botpress",
-     "motivo": "Botpress Cloud tiene integración con Cal.com para que un bot ofrezca horarios; con cal.diy es [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia accesible por internet y token de API antes de configurar la integración."
+     "motivo": "La edición comunitaria cal.diy se aloja en un servidor propio. El conector de Botpress fija como destino el servicio de Cal.com. Para una agenda alojada por el usuario habría que adaptar y validar el conector.",
+     "orden_instalacion": "Comprueba primero que la API de tu edición ofrece las operaciones de agenda necesarias. La integración directa no está acreditada."
     },
     {
      "id": "compai-crm",
@@ -88207,7 +88248,10 @@
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/calcom/cal.diy/blob/main/README.md"
+    "https://github.com/calcom/cal.diy/blob/main/README.md",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom"
    ],
    "descripcion_revision": {
     "batch": "02-crm-ventas-marketing",
@@ -89491,8 +89535,8 @@
     },
     {
      "id": "ollama",
-     "motivo": "Dar a Nextcloud Assistant un modelo local mediante un backend compatible con la API de OpenAI. (combinación por arquitectura) (la app integration_openai admite endpoints compatibles; la compatibilidad concreta con Ollama es [DATO NO VERIFICADO] en este lote)",
-     "orden_instalacion": "Levanta Ollama, instala la app de integración y apunta su URL al endpoint compatible."
+     "motivo": "La integración de OpenAI y LocalAI de Nextcloud admite expresamente servidores Ollama. Nextcloud Assistant puede utilizar esa integración para tareas de texto que soporte el modelo elegido.",
+     "orden_instalacion": "Revisa la compatibilidad de la tarea y del modelo en la documentación de Nextcloud. No se probó el servidor del lector."
     },
     {
      "id": "casaos",
@@ -89520,7 +89564,9 @@
     "https://docs.nextcloud.com/server/latest/admin_manual/ai/index.html",
     "https://apps.nextcloud.com/apps/integration_openai",
     "https://coolify.io/docs/services/nextcloud",
-    "https://www.home-assistant.io/integrations/nextcloud/"
+    "https://www.home-assistant.io/integrations/nextcloud/",
+    "https://github.com/nextcloud/integration_openai/blob/96c0eb4e295336bec7d7f1027a1bf62216c8536f/README.md",
+    "https://docs.nextcloud.com/server/stable/admin_manual/ai/overview.html"
    ],
    "descripcion_revision": {
     "batch": "18-personal-notas-parte-1",
@@ -89783,7 +89829,7 @@
    "alternatives": [],
    "repo": "https://github.com/virattt/dexter",
    "homepage": "",
-   "license": "",
+   "license": "MIT según README",
    "lang": "TypeScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/dexter.md",
@@ -89900,10 +89946,11 @@
      "orden_instalacion": "Instrumenta las llamadas de LLM con Langfuse."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Depende de APIs de datos de pago. Riesgo financiero: no es asesoramiento de inversión.",
+   "descripcion_notas": "Sin alternativas declaradas. Depende de APIs de datos de pago. Riesgo financiero: no es asesoramiento de inversión. Revisión de licencia del 14 de diciembre de 2026. El autor declara MIT en el README. En la raíz consultada no hay un archivo LICENSE separado. Los datos financieros y servicios externos tienen sus propias condiciones.",
    "descripcion_fuentes": [
     "https://github.com/virattt/dexter/blob/main/README.md",
-    "https://financialdatasets.ai"
+    "https://financialdatasets.ai",
+    "https://github.com/virattt/dexter/blob/534f6be455523c5926eba72bdaf4f914555be5c9/README.md#L190-L192"
    ],
    "descripcion_revision": {
     "batch": "31-trading-parte-2",
@@ -90171,7 +90218,7 @@
    "alternatives": [],
    "repo": "https://github.com/kyrolabs/awesome-agents",
    "homepage": "",
-   "license": "",
+   "license": "Sin licencia general acreditada",
    "lang": "",
    "updated": "2026-11-14",
    "doc": "human/fichas/awesome-agents.md",
@@ -90285,9 +90332,12 @@
      "orden_instalacion": "No aplica."
     }
    ],
-   "descripcion_notas": "Sin licencia declarada. Muchas entradas son proyectos pequeños que se autopromocionan: verifica la madurez de cada uno.",
+   "descripcion_notas": "Conviene comprobar el mantenimiento y alcance de cada proyecto enlazado. Revisión de licencia del 14 de diciembre de 2026. El README y la guía de contribución de la lista no especifican una licencia general. Los proyectos enlazados tienen condiciones individuales. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/kyrolabs/awesome-agents/blob/main/README.md"
+    "https://github.com/kyrolabs/awesome-agents/blob/main/README.md",
+    "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/README.md",
+    "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/CONTRIBUTING.md",
+    "https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed"
    ],
    "descripcion_revision": {
     "batch": "11-skills-plugins-parte-2",
@@ -92159,7 +92209,7 @@
    "alternatives": [],
    "repo": "https://github.com/ripienaar/free-for-dev",
    "homepage": "https://free-for.dev/",
-   "license": "",
+   "license": "Sin licencia general acreditada",
    "lang": "HTML",
    "updated": "2026-11-14",
    "doc": "human/fichas/free-for-dev.md",
@@ -92279,9 +92329,12 @@
      "reciproca_de": "masterdnsvpn"
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Recurso, no software.",
+   "descripcion_notas": "Sin alternativas declaradas. Recurso, no software. Revisión de licencia del 14 de diciembre de 2026. Las menciones de licencias en el listado corresponden a servicios concretos. No se identificó una licencia general para la recopilación en el README o la guía de contribución. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/ripienaar/free-for-dev/blob/master/README.md"
+    "https://github.com/ripienaar/free-for-dev/blob/master/README.md",
+    "https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/README.md",
+    "https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/CONTRIBUTING.md",
+    "https://github.com/ripienaar/free-for-dev/tree/8a48cafae538f9c027381f5763f5fd1981f849a5"
    ],
    "descripcion_revision": {
     "batch": "35-infra-agentes-parte-2-y-ml-parte-1",
@@ -92450,7 +92503,7 @@
    },
    "source_archived": false,
    "que_es": "Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf. Se financia con patrocinios, donaciones en criptomonedas y Patreon, y promociona un servicio comercial de seguridad (ZeroLeaks).",
-   "que_hace": "Permite estudiar cómo instruyen las empresas a sus agentes de programación y asistentes (estructura, reglas, uso de herramientas). Es útil como referencia para diseñar prompts de agentes y para entender riesgos de extracción de prompts. La autenticidad y vigencia de cada prompt no está verificada [DATO NO VERIFICADO]: muchos son extracciones que pueden estar desactualizadas.",
+   "que_hace": "Permite comparar la estructura y las reglas de textos atribuidos a distintos asistentes. Es una recopilación de terceros. El catálogo no ha cotejado cada texto con su proveedor original, así que su autoría, versión y vigencia quedan sin confirmar.",
    "como_lo_hace": "Archivos de texto y JSON organizados por producto, sin código ni instalación. Redistribuir prompts propietarios de terceros puede tener implicaciones legales; la licencia GPL-3.0 del repositorio no garantiza derechos sobre ese contenido.",
    "combina_con": [
     {
@@ -92477,7 +92530,8 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas. Contenido de procedencia no verificada.",
    "descripcion_fuentes": [
-    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md"
+    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md",
+    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/162db92f54d717d8ebd12292e155aeef32bb4b3c/README.md"
    ],
    "descripcion_revision": {
     "batch": "15-aprendizaje-prompts-parte-2",
@@ -94702,7 +94756,7 @@
    "alternatives": [],
    "repo": "https://github.com/0xk1h0/ChatGPT_DAN",
    "homepage": "",
-   "license": "",
+   "license": "Sin licencia general acreditada",
    "lang": "",
    "updated": "2026-11-14",
    "doc": "human/fichas/chatgpt-dan.md",
@@ -94816,9 +94870,12 @@
      "orden_instalacion": "Consulta su guía de seguridad para endurecer tus prompts."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Contenido de jailbreak sin licencia: solo para investigación defensiva.",
+   "descripcion_notas": "Material histórico de consulta para investigación defensiva. Revisión de licencia del 14 de diciembre de 2026. El archivo de recopilación y sus metadatos de cita no indican una licencia general. La procedencia y los derechos de cada texto tampoco quedan acreditados. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md"
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md",
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/README.md",
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/citation.cff",
+    "https://github.com/0xk1h0/ChatGPT_DAN/tree/2b1221c70732108df43e0656a1733083348b2720"
    ],
    "descripcion_revision": {
     "batch": "15-aprendizaje-prompts-parte-2",
@@ -101795,7 +101852,7 @@
    "alternatives": [],
    "repo": "https://github.com/cursor/plugins",
    "homepage": null,
-   "license": null,
+   "license": "MIT según README",
    "lang": "TypeScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/plugins.md",
@@ -101891,7 +101948,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.",
+   "que_es": "Catálogo oficial de Cursor con complementos propios y de terceros para herramientas de desarrollo, bibliotecas y servicios en línea.",
    "que_hace": "Contiene unos 130 plugins: propios de Cursor (teaching, continual-learning para actualizar AGENTS.md, cursor-team-kit, thermos para revisiones profundas de ramas, create-plugin, ralph-loop, agent-compatibility…) e integraciones de terceros como Ashby o Workable, organizados por categoría.",
    "como_lo_hace": "Cada plugin es un directorio con su manifiesto `.cursor-plugin/plugin.json` que aparece en el marketplace de Cursor.",
    "combina_con": [
@@ -101911,9 +101968,11 @@
      "orden_instalacion": "Instala desde su marketplace."
     }
    ],
-   "descripcion_notas": "Sin licencia declarada en la raíz; revisa la de cada plugin de terceros.",
+   "descripcion_notas": "Revisa las condiciones particulares de la carpeta del complemento antes de incorporarlo. Revisión de licencia del 14 de diciembre de 2026. Cursor declara MIT en el README del catálogo. Los complementos de terceros pueden incluir su propio archivo de licencia.",
    "descripcion_fuentes": [
-    "https://github.com/cursor/plugins/blob/main/README.md"
+    "https://github.com/cursor/plugins/blob/main/README.md",
+    "https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L387-L389",
+    "https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L336-L361"
    ],
    "descripcion_revision": {
     "batch": "11-skills-plugins-parte-2",
@@ -102409,7 +102468,7 @@
    "alternatives": [],
    "repo": "https://github.com/disler/claude-code-hooks-mastery",
    "homepage": "",
-   "license": null,
+   "license": "Sin licencia general acreditada",
    "lang": "Python",
    "updated": "2026-11-14",
    "doc": "human/fichas/claude-code-hooks-mastery.md",
@@ -102505,7 +102564,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.",
+   "que_es": "Material didáctico de disler sobre acciones automáticas de Claude Code, subagentes, estilos de respuesta y líneas de estado.",
    "que_hace": "Muestra el ciclo de vida y los payloads de todos los hooks, el control de flujo con códigos de error, un análisis a fondo de `UserPromptSubmit`, subagentes, un sistema de validación por equipos, una colección de estilos de salida y líneas de estado personalizadas, con ejemplos como avisos de voz.",
    "como_lo_hace": "Los hooks son scripts Python de un solo archivo ejecutados con uv (dependencias declaradas en el propio script, sin gestionar entornos). Requiere uv y Claude Code; opcionalmente usa ElevenLabs (con su servidor MCP), OpenAI y Anthropic para voz y LLM.",
    "combina_con": [
@@ -102525,9 +102584,11 @@
      "orden_instalacion": "Independientes."
     }
    ],
-   "descripcion_notas": "Sin licencia: úsalo como referencia didáctica.",
+   "descripcion_notas": "Se incluye como referencia didáctica. Revisión de licencia del 14 de diciembre de 2026. La raíz y el README del material didáctico no acreditan una licencia general para los ejemplos y scripts. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
-    "https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md"
+    "https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md",
+    "https://github.com/disler/claude-code-hooks-mastery/blob/052ad1cbd5aeb1ec4a1def22012d1293c6225625/README.md",
+    "https://github.com/disler/claude-code-hooks-mastery/tree/052ad1cbd5aeb1ec4a1def22012d1293c6225625"
    ],
    "descripcion_revision": {
     "batch": "11-skills-plugins-parte-2",
@@ -105398,7 +105459,7 @@
    },
    "source_archived": false,
    "que_es": "Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION. Es muy reciente (creado el 17 de octubre de 2026); el README enlaza patrocinios (0G Private Computer).",
-   "que_hace": "Desactiva telemetría del fabricante, servicios de anuncios, filas de contenido y apps preinstaladas con `pm disable-user`, sin desinstalar nada ni requerir root. Instala un lanzador nativo ligero como pantalla de inicio y deja un script de restauración de una línea. Dice cubrir 481 modelos de 131 marcas [DATO NO VERIFICADO]; para Samsung, LG, Roku, Vizio o VIDAA ofrece solo guías, porque no puede ejecutarse allí.",
+   "que_hace": "Permite desactivar determinados servicios y aplicaciones preinstaladas en televisores Android compatibles y cambiar el lanzador. El proyecto anuncia 549 modelos de 149 marcas y reúne listas aportadas por colaboradores. Esa cifra no garantiza que una versión concreta del televisor sea compatible. Para Tizen, webOS, Roku, Vizio y VIDAA ofrece orientación aparte.",
    "como_lo_hace": "Se activa la depuración (USB o red) en el televisor y un agente (Claude Code, Codex, Gemini CLI, entre otros) sigue las instrucciones del repo, ejecuta ADB y compila el lanzador con build-tools de Android. También existe un procedimiento manual con los mismos comandos y apps comunitarias para móvil y escritorio. Desactivar paquetes del sistema puede romper funciones; revisa la lista antes de aplicarla.",
    "combina_con": [
     {
@@ -105432,7 +105493,9 @@
    "descripcion_notas": "Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (MIT). Da acceso ADB al agente solo mientras dure la tarea.",
    "descripcion_fuentes": [
     "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
-    "https://cleanyour.tv"
+    "https://cleanyour.tv",
+    "https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L19",
+    "https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L125-L130"
    ],
    "descripcion_revision": {
     "batch": "18-personal-notas-parte-1",
@@ -109258,7 +109321,7 @@
    "source_archived": false,
    "que_es": "Herramienta gratuita y open source para optimizar Windows en rendimiento, privacidad y simplicidad, de @itsfatduck. El archivo LICENSE es GPL-3.0, aunque GitHub muestra NOASSERTION. Es activa.",
    "que_hace": "Aplica ajustes de rendimiento, energía y privacidad: desactiva telemetría, informes de errores, ID de publicidad, ubicación, Cortana, Copilot y sugerencias de contenido. También desactiva servicios y tareas programadas y quita apps preinstaladas. Cada cambio guarda un archivo de reversión, permite deshacer con un clic y sugiere un punto de restauración antes del primer uso.",
-   "como_lo_hace": "Es una app de escritorio en C# sobre .NET 10 que se descarga desde Releases. Modifica el registro y la configuración del sistema, así que necesita privilegios de administrador. El binario no está firmado, por lo que SmartScreen lo advertirá. Dice no tener telemetría ni conexiones salientes [DATO NO VERIFICADO].",
+   "como_lo_hace": "Es una aplicación de escritorio para Windows basada en WPF y .NET 10. Modifica ajustes del sistema y el registro con permisos de administrador. El autor indica que el ejecutable carece de firma y declara que funciona sin telemetría ni envío de datos. Esta revisión no inspeccionó el binario ni observó su tráfico de red.",
    "combina_con": [
     {
      "id": "adguardhome",
@@ -109279,7 +109342,9 @@
    "descripcion_notas": "Sin alternativas declaradas. Discrepancia de licencia entre GitHub (NOASSERTION) y el archivo LICENSE (GPL-3.0). Binario sin firmar con permisos de administrador: verifica la release y crea un punto de restauración.",
    "descripcion_fuentes": [
     "https://github.com/itsfatduck/optimizerDuck/blob/master/README.md",
-    "https://optimizerduck.app/docs/guides/how-it-works"
+    "https://optimizerduck.app/docs/guides/how-it-works",
+    "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L229-L250",
+    "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md#L287-L293"
    ],
    "descripcion_revision": {
     "batch": "18-personal-notas-parte-1",
@@ -110796,7 +110861,7 @@
    "alternatives": [],
    "repo": "https://github.com/kepano/40-questions",
    "homepage": "http://stephanango.com/40-questions",
-   "license": null,
+   "license": "Sin licencia general acreditada",
    "lang": null,
    "updated": "2026-11-14",
    "doc": "human/fichas/40-questions.md",
@@ -110912,10 +110977,14 @@
      "orden_instalacion": "Escribe las respuestas en el vault y deja que la skill las indexe."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Sin licencia: no lo redistribuyas sin permiso.",
+   "descripcion_notas": "Comprueba las condiciones de las traducciones antes de difundirlas. Revisión de licencia del 14 de diciembre de 2026. El README y las listas anual y decenal no indican una licencia general para las preguntas o las traducciones. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
     "https://github.com/kepano/40-questions/blob/master/README.md",
-    "https://stephango.com/40-questions"
+    "https://stephango.com/40-questions",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/README.md",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/year.md",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/decade.md",
+    "https://github.com/kepano/40-questions/tree/b6c2b165848ab60a9b3f5dae197e85162cdf222d"
    ],
    "descripcion_revision": {
     "batch": "19-personal-notas-parte-2",
@@ -114791,7 +114860,7 @@
    "alternatives": [],
    "repo": "https://github.com/metafizzy/zdog",
    "homepage": "https://zzz.dog",
-   "license": null,
+   "license": "MIT",
    "lang": "JavaScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/zdog.md",
@@ -114915,10 +114984,12 @@
      "reciproca_de": "scenejs"
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Inactivo.",
+   "descripcion_notas": "Sin alternativas declaradas. Inactivo. Revisión de licencia del 14 de diciembre de 2026. El README y el campo de licencia del paquete de Metafizzy coinciden en MIT.",
    "descripcion_fuentes": [
     "https://github.com/metafizzy/zdog/blob/master/README.md",
-    "https://zzz.dog"
+    "https://zzz.dog",
+    "https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/package.json#L38",
+    "https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/README.md#L104"
    ],
    "descripcion_revision": {
     "batch": "38-graficos-3d-parte-2-y-vision-parte-1",
@@ -117731,7 +117802,7 @@
    "alternatives": [],
    "repo": "https://github.com/obsidianmd/obsidian-help",
    "homepage": "https://obsidian.md/help",
-   "license": null,
+   "license": "Sin licencia general acreditada",
    "lang": "JavaScript",
    "updated": "2026-11-14",
    "doc": "human/fichas/obsidian-help.md",
@@ -117852,10 +117923,13 @@
      "orden_instalacion": "Consulta la especificación cuando necesites leer o generar lienzos fuera de Obsidian."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Sin licencia explícita.",
+   "descripcion_notas": "La documentación y el programa tienen alcances distintos. Revisión de licencia del 14 de diciembre de 2026. La licencia de la aplicación Obsidian y sus planes de pago no establecen una licencia general para reutilizar los textos o traducciones del repositorio de ayuda. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
     "https://github.com/obsidianmd/obsidian-help/blob/master/README.md",
-    "https://obsidian.md/help/"
+    "https://obsidian.md/help/",
+    "https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/README.md",
+    "https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/AGENTS.md",
+    "https://github.com/obsidianmd/obsidian-help/tree/50c20c5bae8441eb229711dd85c52f9c15f4e4b1"
    ],
    "descripcion_revision": {
     "batch": "19-personal-notas-parte-2",
@@ -118130,7 +118204,7 @@
    "alternatives": [],
    "repo": "https://github.com/obsidianmd/obsidian-releases",
    "homepage": "https://obsidian.md",
-   "license": null,
+   "license": "Sin licencia general acreditada",
    "lang": null,
    "updated": "2026-11-14",
    "doc": "human/fichas/obsidian-releases.md",
@@ -118246,11 +118320,15 @@
      "orden_instalacion": "Instálalo desde el navegador de plugins."
     }
    ],
-   "descripcion_notas": "Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución.",
+   "descripcion_notas": "Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Revisión de licencia del 14 de diciembre de 2026. El acuerdo de contribución trata de las aportaciones al proyecto. No se identificó una licencia general del directorio, la aplicación o los complementos de terceros. Esta revisión no acredita permiso para redistribuir el material.",
    "descripcion_fuentes": [
     "https://github.com/obsidianmd/obsidian-releases/blob/master/README.md",
     "https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin",
-    "https://docs.obsidian.md/Developer+policies"
+    "https://docs.obsidian.md/Developer+policies",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/README.md",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/cla.md",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/package.json",
+    "https://github.com/obsidianmd/obsidian-releases/tree/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29"
    ],
    "descripcion_revision": {
     "batch": "19-personal-notas-parte-2",
@@ -122820,7 +122898,7 @@
    "alternatives": [],
    "repo": "https://github.com/slavingia/skills",
    "homepage": "https://minimalistentrepreneur.com",
-   "license": null,
+   "license": "MIT para el complemento",
    "lang": null,
    "updated": "2026-11-14",
    "doc": "human/fichas/minimalist-entrepreneur-skills.md",
@@ -122919,7 +122997,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`. El repositorio no declara licencia y su último cambio es de abril de 2026.",
+   "que_es": "Colección de habilidades para Claude Code que recoge ideas de The Minimalist Entrepreneur, de Sahil Lavingia.",
    "que_hace": "Guían cada etapa de un negocio pequeño y rentable: encontrar comunidad, validar ideas, definir un MVP, «procesar» el servicio a mano antes de programar, conseguir los primeros clientes, fijar precios, plan de marketing, crecimiento sostenible y valores de empresa, cada una con su comando (`/validate-idea`, `/mvp`, `/pricing`…).",
    "como_lo_hace": "Plugin de Claude Code: `/plugin marketplace add slavingia/skills` y `/plugin install minimalist-entrepreneur`, o desde un clon local.",
    "combina_con": [
@@ -122939,9 +123017,11 @@
      "orden_instalacion": "Define los eventos clave antes de lanzar."
     }
    ],
-   "descripcion_notas": "Sin licencia declarada: técnicamente no hay permiso explícito de redistribución.",
+   "descripcion_notas": "Distingue las instrucciones incluidas en el complemento del contenido del libro de referencia. Revisión de licencia del 14 de diciembre de 2026. El manifiesto de Claude declara MIT para el complemento. Esta declaración no acredita los derechos sobre el libro The Minimalist Entrepreneur ni sobre obras citadas.",
    "descripcion_fuentes": [
-    "https://github.com/slavingia/skills/blob/main/README.md"
+    "https://github.com/slavingia/skills/blob/main/README.md",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/.claude-plugin/plugin.json#L9",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/README.md"
    ],
    "descripcion_revision": {
     "batch": "08-skills-escritura-dominio",
@@ -177308,7 +177388,7 @@
    ],
    "repo": "https://github.com/maurosoria/dirsearch",
    "homepage": null,
-   "license": null,
+   "license": "GPL-2.0 según README",
    "lang": "Python",
    "updated": "2026-11-16",
    "doc": "human/fichas/dirsearch.md",
@@ -177420,7 +177500,10 @@
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/maurosoria/dirsearch#readme"
+    "https://github.com/maurosoria/dirsearch#readme",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/README.md#L82-L86",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L2-L5",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L28"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-1",
@@ -177498,7 +177581,8 @@
       "cuando": "Si quieres un enumerador simple de directorios, DNS y vhosts."
      }
     ]
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite versiones posteriores. Se conserva la diferencia para consultar al titular antes de elegir otra versión."
   },
   "rustscan": {
    "name": "RustScan",
@@ -178673,7 +178757,7 @@
    "alternatives": [],
    "repo": "https://github.com/gentilkiwi/mimikatz",
    "homepage": "http://blog.gentilkiwi.com/mimikatz",
-   "license": null,
+   "license": "CC BY 4.0 según README",
    "lang": "C",
    "updated": "2026-11-16",
    "doc": "human/fichas/mimikatz.md",
@@ -178785,7 +178869,8 @@
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/gentilkiwi/mimikatz#readme"
+    "https://github.com/gentilkiwi/mimikatz#readme",
+    "https://github.com/gentilkiwi/mimikatz/blob/7663c7cad24c964beb4e6601b7559388ac65edd4/README.md#L126-L127"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-1",
@@ -178837,7 +178922,8 @@
     ],
     "origen": "auto",
     "auto": 3
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia. La referencia documental no extiende esa declaración a obras o componentes de terceros."
   },
   "responder": {
    "name": "Responder",
@@ -181216,7 +181302,7 @@
    "alternatives": [],
    "repo": "https://github.com/sleuthkit/sleuthkit",
    "homepage": "http://www.sleuthkit.org/sleuthkit/",
-   "license": null,
+   "license": "Licencias por componente",
    "lang": "C",
    "updated": "2026-11-16",
    "doc": "human/fichas/sleuthkit.md",
@@ -181335,7 +181421,9 @@
    ],
    "descripcion_fuentes": [
     "https://github.com/sleuthkit/sleuthkit#readme",
-    "https://www.sleuthkit.org/sleuthkit/"
+    "https://www.sleuthkit.org/sleuthkit/",
+    "https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/licenses/README.md",
+    "https://github.com/sleuthkit/sleuthkit/blob/38df5e7cb1e66d8ae663780f22b4026a051a8a4b/README.md#L150-L153"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-2",
@@ -181393,7 +181481,8 @@
     ],
     "origen": "auto",
     "auto": 3
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas procedencias. Hay que identificar el componente concreto."
   },
   "autopsy": {
    "name": "Autopsy",
@@ -181418,7 +181507,7 @@
    "alternatives": [],
    "repo": "https://github.com/sleuthkit/autopsy",
    "homepage": "http://www.sleuthkit.org/autopsy/",
-   "license": null,
+   "license": "Apache-2.0 para Autopsy 4",
    "lang": "Java",
    "updated": "2026-11-16",
    "doc": "human/fichas/autopsy.md",
@@ -181537,7 +181626,9 @@
    ],
    "descripcion_fuentes": [
     "https://github.com/sleuthkit/autopsy#readme",
-    "http://www.sleuthkit.org/autopsy/"
+    "http://www.sleuthkit.org/autopsy/",
+    "https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/README.txt#L15-L16",
+    "https://github.com/sleuthkit/autopsy/blob/cb3dacdcad67abe7cf863c74f10dcdb8e25a5c21/LICENSE-2.0.txt"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-2",
@@ -181594,7 +181685,8 @@
     ],
     "origen": "auto",
     "auto": 3
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código. Algunas bibliotecas incluidas tienen licencias propias."
   },
   "capa": {
    "name": "capa",
@@ -183681,7 +183773,7 @@
    "alternatives": [],
    "repo": "https://github.com/HackTricks-wiki/hacktricks",
    "homepage": "http://book.hacktricks.xyz/",
-   "license": null,
+   "license": "CC BY-NC 4.0",
    "lang": "JavaScript",
    "updated": "2026-11-16",
    "doc": "human/fichas/hacktricks.md",
@@ -183793,7 +183885,8 @@
    ],
    "descripcion_fuentes": [
     "https://github.com/HackTricks-wiki/hacktricks#readme",
-    "http://book.hacktricks.xyz/"
+    "http://book.hacktricks.xyz/",
+    "https://github.com/HackTricks-wiki/hacktricks/blob/759d69f40cd4a8a45bee08d35cdf803cda357da7/src/LICENSE.md#L3-L7"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-2",
@@ -183836,7 +183929,8 @@
     ],
     "origen": "auto",
     "auto": 1
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso. Las referencias externas se revisan por separado."
   },
   "cheatsheetseries": {
    "name": "OWASP CheatSheet Series",
@@ -184044,7 +184138,7 @@
    ],
    "repo": "https://github.com/caido/caido",
    "homepage": "https://caido.io",
-   "license": null,
+   "license": "Propietaria de Caido",
    "lang": "Shell",
    "updated": "2026-11-16",
    "doc": "human/fichas/caido.md",
@@ -184140,7 +184234,7 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Proxy de pentest web propietario (no open source) de Caido Labs. Plan Basic gratuito con límites; Individual, Team y Enterprise de pago.",
+   "que_es": "Software propietario de Caido Labs para revisión de aplicaciones web. Las funciones disponibles dependen de las condiciones del plan.",
    "que_hace": "Intercepta, inspecciona y reenvía HTTP/S para AppSec.",
    "como_lo_hace": "Descarga desde el dashboard; este repo es branding/roadmap/plugins.",
    "combina_con": [
@@ -184158,7 +184252,9 @@
    "descripcion_fuentes": [
     "https://github.com/caido/caido#readme",
     "https://caido.io/",
-    "https://caido.io/pricing"
+    "https://caido.io/pricing",
+    "https://www.caido.io/legal/terms-software/",
+    "https://github.com/caido/caido/blob/cb9d78c420e1493353bb975f6b3d31327a8cdc28/README.md#L21-L30"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-2",
@@ -184175,7 +184271,7 @@
     "checked_at": "2026-11-16",
     "latest_release": "v0.59.1 (2026-11-13)"
    },
-   "licencia_nota": "Caido no es open source: el repositorio de GitHub solo aloja roadmap, issues y plugins, no el código del producto. Plan Basic gratuito con límites (2 proyectos, 7 workflows, 3 plugins, sin asistente IA ni backups); planes Individual, Team y Enterprise de pago (caido.io/pricing, consultado 2026-11-16). Alternativa open source en el catálogo: ZAP.",
+   "licencia_nota": "Caido no es open source. El acceso al software se rige por los términos de su proveedor. Consulta el plan vigente para conocer los límites y precios. La alternativa de código abierto del catálogo es ZAP.",
    "calidad": {
     "puntuacion": 39.4,
     "ejes": {
@@ -184240,7 +184336,8 @@
       "cuando": "Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo."
      }
     ]
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de sus complementos tienen alcances distintos."
   },
   "detection-rules": {
    "name": "Elastic detection-rules",
@@ -184650,7 +184747,7 @@
    "alternatives": [],
    "repo": "https://github.com/trustedsec/social-engineer-toolkit",
    "homepage": null,
-   "license": null,
+   "license": "BSD de tres cláusulas con notas del autor",
    "lang": "Python",
    "updated": "2026-11-16",
    "doc": "human/fichas/social-engineer-toolkit.md",
@@ -184762,7 +184859,9 @@
     }
    ],
    "descripcion_fuentes": [
-    "https://github.com/trustedsec/social-engineer-toolkit#readme"
+    "https://github.com/trustedsec/social-engineer-toolkit#readme",
+    "https://github.com/trustedsec/social-engineer-toolkit/blob/5e0fbb50ca8b156ac93532a0a4d138900c6e0827/readme/LICENSE",
+    "https://github.com/trustedsec/social-engineer-toolkit/blob/5e0fbb50ca8b156ac93532a0a4d138900c6e0827/pyproject.toml#L11"
    ],
    "descripcion_revision": {
     "batch": "altas-ciber-segundo-2",
@@ -184808,7 +184907,8 @@
     ],
     "origen": "auto",
     "auto": 3
-   }
+   },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución. Antes de redistribuir, consulta el texto completo."
   },
   "vault": {
    "name": "HashiCorp Vault",

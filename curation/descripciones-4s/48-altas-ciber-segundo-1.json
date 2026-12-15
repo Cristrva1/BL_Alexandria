@@ -139,7 +139,10 @@
     }
    ],
    "fuentes": [
-    "https://github.com/maurosoria/dirsearch#readme"
+    "https://github.com/maurosoria/dirsearch#readme",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/README.md#L82-L86",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L2-L5",
+    "https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L28"
    ],
    "github": {
     "name_with_owner": "maurosoria/dirsearch",
@@ -149,7 +152,8 @@
     "primary_language": "Python",
     "checked_at": "2026-11-16",
     "latest_release": "v0.5.0 (2026-08-14)"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite versiones posteriores. Se conserva la diferencia para consultar al titular antes de elegir otra versión."
   },
   "rustscan": {
    "que_es": "Port scanner Rust que complementa Nmap.",
@@ -346,7 +350,8 @@
     }
    ],
    "fuentes": [
-    "https://github.com/gentilkiwi/mimikatz#readme"
+    "https://github.com/gentilkiwi/mimikatz#readme",
+    "https://github.com/gentilkiwi/mimikatz/blob/7663c7cad24c964beb4e6601b7559388ac65edd4/README.md#L126-L127"
    ],
    "github": {
     "name_with_owner": "gentilkiwi/mimikatz",
@@ -356,7 +361,8 @@
     "primary_language": "C",
     "checked_at": "2026-11-16",
     "latest_release": "2.2.0-20220919 (2022-09-19)"
-   }
+   },
+   "notas": "Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia. La referencia documental no extiende esa declaración a obras o componentes de terceros."
   },
   "responder": {
    "que_es": "Poisoner de resolución de nombres (GPL-3).",

@@ -205,7 +205,7 @@
   },
   "ai-engineering-hub": {
    "que_es": "Colección (MIT) de @patchy631 con tutoriales y más de 93 proyectos de ingeniería de IA: 22 de nivel principiante, 48 intermedios y 23 avanzados. Es activa (último push en noviembre de 2026) y está asociada a una newsletter.",
-   "que_hace": "Ofrece proyectos prácticos sobre LLMs, RAG, agentes, MCP (el tema más presente) y aplicaciones multimodales, a menudo con modelos como DeepSeek y herramientas como CrewAI, LlamaIndex o Firecrawl. Sirve como material de aprendizaje por proyectos. El README los califica de 'production-ready' [DATO NO VERIFICADO].",
+   "que_hace": "Reúne proyectos de aprendizaje sobre modelos de lenguaje, búsqueda en documentos, agentes, MCP y aplicaciones multimodales. El autor presenta varios ejemplos como preparados para producción. Esa descripción no acredita por sí misma la seguridad, el rendimiento ni la operación continua de cada proyecto.",
    "como_lo_hace": "Cada proyecto vive en su carpeta con instrucciones y dependencias propias, en su mayoría Python. Requiere las claves de API de los servicios que use cada ejemplo, aunque algunos usan modelos locales con Ollama. Hay que revisar versiones, porque muchos ejemplos fijan bibliotecas que evolucionan rápido.",
    "combina_con": [
     {
@@ -231,7 +231,8 @@
    ],
    "notas": "Sin alternativas declaradas.",
    "fuentes": [
-    "https://github.com/patchy631/ai-engineering-hub/blob/main/README.md"
+    "https://github.com/patchy631/ai-engineering-hub/blob/main/README.md",
+    "https://github.com/patchy631/ai-engineering-hub/blob/042aeb5067384981eeba6a07fa882f436bb1660d/README.md#L15-L25"
    ],
    "github": {
     "name_with_owner": "patchy631/ai-engineering-hub",
@@ -263,9 +264,12 @@
      "orden_instalacion": "Consulta su guía de seguridad para endurecer tus prompts."
     }
    ],
-   "notas": "Sin alternativas declaradas. Contenido de jailbreak sin licencia: solo para investigación defensiva.",
+   "notas": "Material histórico de consulta para investigación defensiva. Revisión de licencia del 14 de diciembre de 2026. El archivo de recopilación y sus metadatos de cita no indican una licencia general. La procedencia y los derechos de cada texto tampoco quedan acreditados. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md"
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md",
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/README.md",
+    "https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/citation.cff",
+    "https://github.com/0xk1h0/ChatGPT_DAN/tree/2b1221c70732108df43e0656a1733083348b2720"
    ],
    "github": {
     "name_with_owner": "0xk1h0/ChatGPT_DAN",
@@ -351,7 +355,7 @@
   },
   "system-prompts-and-models-of-ai-tools": {
    "que_es": "Colección (GPL-3.0) de @x1xhlol con system prompts, definiciones de herramientas y modelos atribuidos a herramientas de IA comerciales como Cursor, Devin, v0, Lovable o Windsurf. Se financia con patrocinios, donaciones en criptomonedas y Patreon, y promociona un servicio comercial de seguridad (ZeroLeaks).",
-   "que_hace": "Permite estudiar cómo instruyen las empresas a sus agentes de programación y asistentes (estructura, reglas, uso de herramientas). Es útil como referencia para diseñar prompts de agentes y para entender riesgos de extracción de prompts. La autenticidad y vigencia de cada prompt no está verificada [DATO NO VERIFICADO]: muchos son extracciones que pueden estar desactualizadas.",
+   "que_hace": "Permite comparar la estructura y las reglas de textos atribuidos a distintos asistentes. Es una recopilación de terceros. El catálogo no ha cotejado cada texto con su proveedor original, así que su autoría, versión y vigencia quedan sin confirmar.",
    "como_lo_hace": "Archivos de texto y JSON organizados por producto, sin código ni instalación. Redistribuir prompts propietarios de terceros puede tener implicaciones legales; la licencia GPL-3.0 del repositorio no garantiza derechos sobre ese contenido.",
    "combina_con": [
     {
@@ -378,7 +382,8 @@
    ],
    "notas": "Sin alternativas declaradas. Contenido de procedencia no verificada.",
    "fuentes": [
-    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md"
+    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/main/README.md",
+    "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/162db92f54d717d8ebd12292e155aeef32bb4b3c/README.md"
    ],
    "github": {
     "name_with_owner": "x1xhlol/system-prompts-and-models-of-ai-tools",

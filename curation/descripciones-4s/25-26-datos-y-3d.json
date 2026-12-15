@@ -445,10 +445,13 @@
      "orden_instalacion": "Controla timelines de GSAP por frame."
     }
    ],
-   "notas": "Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow.",
+   "notas": "Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow. Revisión de licencia del 14 de diciembre de 2026. El README y el paquete remiten a la licencia propia de GSAP. Consulta los usos permitidos y las restricciones sobre herramientas visuales antes de integrar la biblioteca.",
    "fuentes": [
     "https://github.com/greensock/GSAP/blob/master/README.md",
-    "https://gsap.com/standard-license"
+    "https://gsap.com/standard-license",
+    "https://gsap.com/community/standard-license/",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/README.md#L90-L93",
+    "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/package.json#L66"
    ],
    "github": {
     "name_with_owner": "greensock/GSAP",

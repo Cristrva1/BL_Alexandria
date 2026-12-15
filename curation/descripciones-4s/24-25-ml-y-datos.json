@@ -320,9 +320,12 @@
      "orden_instalacion": "Aplica LoRA sobre el checkpoint."
     }
    ],
-   "notas": "Sin alternativas declaradas.",
+   "notas": "Sin alternativas declaradas. Revisión de licencia del 14 de diciembre de 2026. El README remite al texto Apache 2.0 del proyecto y hay atribuciones separadas para terceros. Las condiciones de datos y pesos se comprueban por separado.",
    "fuentes": [
-    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md"
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/README.md#L273-L275",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/license.txt",
+    "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/third_party.txt"
    ],
    "github": {
     "name_with_owner": "NVIDIA-BioNeMo/bionemo-recipes",

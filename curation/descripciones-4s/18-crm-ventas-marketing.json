@@ -255,8 +255,8 @@
     },
     {
      "id": "botpress",
-     "motivo": "Botpress Cloud tiene integración con Cal.com para que un bot ofrezca horarios; con cal.diy es [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia accesible por internet y token de API antes de configurar la integración."
+     "motivo": "La edición comunitaria cal.diy se aloja en un servidor propio. El conector de Botpress fija como destino el servicio de Cal.com. Para una agenda alojada por el usuario habría que adaptar y validar el conector.",
+     "orden_instalacion": "Comprueba primero que la API de tu edición ofrece las operaciones de agenda necesarias. La integración directa no está acreditada."
     },
     {
      "id": "compai-crm",
@@ -272,7 +272,10 @@
     }
    ],
    "fuentes": [
-    "https://github.com/calcom/cal.diy/blob/main/README.md"
+    "https://github.com/calcom/cal.diy/blob/main/README.md",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom"
    ],
    "github": {
     "name_with_owner": "calcom/cal.diy",
