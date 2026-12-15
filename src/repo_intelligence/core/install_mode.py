@@ -6,6 +6,8 @@ from typing import Any
 
 import yaml
 
+HIGH_SETUP = frozenset({"heavy", "hard"})
+
 _DEFAULTS = {
     "global": ["repomix", "gitnexus"],
     "local_project": ["markitdown", "crawl4ai", "litellm"],
@@ -67,7 +69,7 @@ def install_mode(repo: dict[str, Any] | None, *, project_root: Path | None = Non
             return mode
     if role in {"skill", "directory"}:
         return "reference_only"
-    if repo.get("setup") == "heavy":
+    if repo.get("setup") in HIGH_SETUP:
         return "deferred"
     return repo.get("install_mode") or "reference_only"
 

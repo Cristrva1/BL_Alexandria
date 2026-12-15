@@ -181,6 +181,7 @@ LABELS: dict[str, dict[str, str]] = {
         "easy": "Arranque fácil",
         "medium": "Configuración media",
         "heavy": "Infra pesada",
+        "hard": "Difícil",
     },
     "confidence": {
         "ok": "Documentado en la fuente",
