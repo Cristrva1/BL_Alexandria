@@ -107,8 +107,8 @@
    }
   },
   "claude-ads": {
-   "que_es": "Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.",
-   "que_hace": "Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.",
+   "que_es": "Un conjunto de instrucciones de auditoría publicitaria para Claude Code.",
+   "que_hace": "Ordena las incidencias de una campaña por plataforma y prioridad, y señala qué cifras respaldan cada observación.",
    "como_lo_hace": "Contrasta métricas con reglas por plataforma y conserva un informe con lo que pudo comprobar.",
    "combina_con": [],
    "fuentes": [
@@ -126,8 +126,8 @@
    }
   },
   "apscheduler": {
-   "que_es": "Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.",
-   "que_hace": "Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.",
+   "que_es": "Un planificador de tareas que se integra en un programa Python.",
+   "que_hace": "Llama a una función una vez, a intervalos regulares o según un calendario. Por ejemplo, puede actualizar un dato cada minuto.",
    "como_lo_hace": "Un planificador conserva los disparadores y llama a funciones cuando llega su hora.",
    "combina_con": [],
    "fuentes": [
@@ -147,8 +147,8 @@
    }
   },
   "knowledge-work-plugins": {
-   "que_es": "Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.",
-   "que_hace": "Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.",
+   "que_es": "Una colección de complementos para Claude organizada por funciones de trabajo, como ventas y soporte.",
+   "que_hace": "Ayuda a preparar preguntas para una reunión, clasificar solicitudes de ayuda o revisar una tabla con las instrucciones del área elegida.",
    "como_lo_hace": "Cada plugin agrupa instrucciones, comandos y conectores relacionados con el trabajo.",
    "combina_con": [],
    "fuentes": [
@@ -166,8 +166,8 @@
    }
   },
   "semantic-router": {
-   "que_es": "Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.",
-   "que_hace": "Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.",
+   "que_es": "Una biblioteca que clasifica mensajes según la intención expresada en ejemplos.",
+   "que_hace": "Asigna una consulta a una ruta, como facturación o asistencia técnica, aunque cambien las palabras de la petición.",
    "como_lo_hace": "Compara la representación de la consulta con frases que ilustran cada intención.",
    "combina_con": [],
    "fuentes": [
@@ -187,8 +187,8 @@
    }
   },
   "celery": {
-   "que_es": "Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.",
-   "que_hace": "Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.",
+   "que_es": "Una cola de tareas para aplicaciones Python con procesos dedicados a ejecutar los trabajos.",
+   "que_hace": "Permite que una aplicación encargue una miniatura o un informe a otro proceso y siga atendiendo solicitudes.",
    "como_lo_hace": "El intermediario entrega mensajes a los trabajadores, que consumen la cola fuera del proceso de la aplicación.",
    "combina_con": [],
    "fuentes": [
@@ -207,8 +207,8 @@
    }
   },
   "kitesurf": {
-   "que_es": "Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.",
-   "que_hace": "Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.",
+   "que_es": "Un motor experimental de renderizado web con ejemplos locales y para Cloudflare Workers.",
+   "que_hace": "Produce una captura o el HTML de una página de prueba para comparar el resultado con el de otro navegador.",
    "como_lo_hace": "El motor renderiza páginas en un entorno experimental, con rutas separadas para la prueba local y Workers.",
    "combina_con": [],
    "fuentes": [
@@ -226,8 +226,8 @@
    }
   },
   "humans-md-plugins": {
-   "que_es": "Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.",
-   "que_hace": "Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.",
+   "que_es": "Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.",
+   "que_hace": "Incorpora al comienzo de la sesión indicaciones como pedir permiso antes de editar una configuración.",
    "como_lo_hace": "El plugin lee el archivo de preferencias y añade su contenido al contexto de una sesión.",
    "combina_con": [],
    "fuentes": [
@@ -246,8 +246,8 @@
    }
   },
   "video2threejs": {
-   "que_es": "Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.",
-   "que_hace": "Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.",
+   "que_es": "Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.",
+   "que_hace": "Muestra qué ajustes de cámara, geometría e iluminación acercan la vista tridimensional al encuadre original.",
    "como_lo_hace": "Descompone la referencia en geometría, cámara, luz y recursos que luego se ajustan por separado.",
    "combina_con": [],
    "fuentes": [
@@ -264,8 +264,8 @@
    }
   },
   "pybreaker": {
-   "que_es": "Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.",
-   "que_hace": "Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.",
+   "que_es": "Una biblioteca de Python que interrumpe temporalmente las llamadas a un servicio que falla.",
+   "que_hace": "Tras alcanzar el límite de fallos, bloquea nuevas llamadas durante una pausa y deja pasar una prueba de recuperación.",
    "como_lo_hace": "Cuenta fallos y controla cuándo se dejan pasar nuevas llamadas y cuándo se comprueba la recuperación.",
    "combina_con": [],
    "fuentes": [
@@ -283,8 +283,8 @@
    }
   },
   "claude-code-templates": {
-   "que_es": "Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.",
-   "que_hace": "Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.",
+   "que_es": "Un catálogo de componentes configurables para Claude Code, con agentes, instrucciones y acciones automáticas.",
+   "que_hace": "Ayuda a localizar una plantilla y examinar qué archivos, scripts o conexiones añadiría a un proyecto.",
    "como_lo_hace": "Indexa recursos de distintas fuentes y los organiza como componentes instalables.",
    "combina_con": [],
    "fuentes": [
@@ -304,8 +304,8 @@
    }
   },
   "isponsorblocktv": {
-   "que_es": "Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.",
-   "que_hace": "Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.",
+   "que_es": "Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.",
+   "que_hace": "Salta partes de un video que la comunidad ha marcado y que coinciden con las categorías elegidas.",
    "como_lo_hace": "El cliente consulta los segmentos de SponsorBlock y controla la reproducción en el dispositivo emparejado.",
    "combina_con": [],
    "fuentes": [
@@ -324,8 +324,8 @@
    }
   },
   "prediction-market-backtesting": {
-   "que_es": "Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.",
-   "que_hace": "Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.",
+   "que_es": "Una colección de ejemplos y componentes para simular estrategias en mercados de predicción.",
+   "que_hace": "Reproduce eventos históricos y permite comparar qué cambia al variar el periodo de prueba o las comisiones supuestas.",
    "como_lo_hace": "Convierte datos históricos en eventos que el simulador usa para evaluar una estrategia.",
    "combina_con": [
     {
@@ -348,8 +348,8 @@
    }
   },
   "chonkie": {
-   "que_es": "Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.",
-   "que_hace": "Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.",
+   "que_es": "Una biblioteca para preparar documentos extensos antes de incorporarlos a un índice de búsqueda.",
+   "que_hace": "Corta el texto en bloques según su tamaño o contenido y permite revisar dónde termina un fragmento y empieza el siguiente.",
    "como_lo_hace": "Sus fragmentadores dividen texto por tamaño o señales semánticas para facilitar el índice posterior.",
    "combina_con": [],
    "fuentes": [
@@ -368,8 +368,8 @@
    }
   },
   "flagembedding": {
-   "que_es": "Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.",
-   "que_hace": "Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.",
+   "que_es": "Un conjunto de herramientas para trabajar con modelos BGE de representación y clasificación de textos.",
+   "que_hace": "Convierte frases en vectores o puntúa la relación de una consulta con cada documento para reordenar los resultados.",
    "como_lo_hace": "Un modelo convierte textos en vectores o asigna puntuaciones a pares de consulta y documento.",
    "combina_con": [],
    "fuentes": [
@@ -387,8 +387,8 @@
    }
   },
   "robotics-antigravity-plugin": {
-   "que_es": "Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.",
-   "que_hace": "Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.",
+   "que_es": "Un complemento de Antigravity con instrucciones para ejercicios de robótica en simuladores como MuJoCo.",
+   "que_hace": "Guía la preparación de una escena virtual y la observación de cambios en la posición o el recorrido de un objeto.",
    "como_lo_hace": "Las skills guían al asistente en el uso de simuladores y herramientas definidas para cada ejercicio.",
    "combina_con": [],
    "fuentes": [
@@ -405,8 +405,8 @@
    }
   },
   "hyperframes-launches": {
-   "que_es": "Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.",
-   "que_hace": "Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.",
+   "que_es": "Una colección de proyectos de video de lanzamiento de HeyGen escritos con HyperFrames.",
+   "que_hace": "Permite seguir una transición desde el código de la escena hasta los textos, imágenes y sonidos que intervienen.",
    "como_lo_hace": "Cada carpeta conserva la composición y los recursos con los que se construyó el video.",
    "combina_con": [
     {
@@ -428,8 +428,8 @@
    }
   },
   "ha-mcp": {
-   "que_es": "Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.",
-   "que_hace": "Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.",
+   "que_es": "Un conector MCP que da a un asistente acceso autorizado a Home Assistant.",
+   "que_hace": "Permite preguntar por el estado de un sensor y preparar una automatización con las entidades disponibles.",
    "como_lo_hace": "El conector presenta entidades y acciones como herramientas MCP con el alcance de la conexión.",
    "combina_con": [
     {
@@ -454,8 +454,8 @@
    }
   },
   "claude-second-brain": {
-   "que_es": "Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.",
-   "que_hace": "Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.",
+   "que_es": "Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.",
+   "que_hace": "Relaciona una pregunta con las notas de la bóveda y ayuda a mantener sus referencias y contenido.",
    "como_lo_hace": "Combina notas versionadas, búsqueda local y skills que dan contexto a Claude Code.",
    "combina_con": [],
    "fuentes": [
@@ -473,8 +473,8 @@
    }
   },
   "ffmpeg-skill": {
-   "que_es": "Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.",
-   "que_hace": "Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.",
+   "que_es": "Un conjunto de instrucciones y herramientas para que un agente edite audio y video con FFmpeg local.",
+   "que_hace": "Recorta un clip, cambia su encuadre o ajusta el volumen y guarda el resultado en un archivo nuevo.",
    "como_lo_hace": "Ejecuta operaciones de video y audio mediante herramientas que convierten parámetros en llamadas a FFmpeg.",
    "combina_con": [
     {
@@ -497,8 +497,8 @@
    }
   },
   "hishel": {
-   "que_es": "Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.",
-   "que_hace": "Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.",
+   "que_es": "Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.",
+   "que_hace": "Decide qué respuestas guardar y cuándo puede reutilizarlas según las reglas HTTP de expiración.",
    "como_lo_hace": "Aplica reglas de caché HTTP y escribe las respuestas elegibles en el almacenamiento configurado.",
    "combina_con": [],
    "fuentes": [
@@ -517,8 +517,8 @@
    }
   },
   "astryx": {
-   "que_es": "Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.",
-   "que_hace": "Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.",
+   "que_es": "Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.",
+   "que_hace": "Permite cambiar el aspecto de botones y campos desde un tema común y comprobarlos juntos en una página.",
    "como_lo_hace": "Los componentes usan temas y estilos que puedes configurar de forma compartida.",
    "combina_con": [],
    "fuentes": [
@@ -536,8 +536,8 @@
    }
   },
   "llmlingua": {
-   "que_es": "Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.",
-   "que_hace": "Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.",
+   "que_es": "Una herramienta de compresión de instrucciones y contexto para modelos de lenguaje.",
+   "que_hace": "Crea una versión abreviada del texto para comparar el ahorro de tokens con la información que se perdió.",
    "como_lo_hace": "El compresor usa un modelo local para conservar términos relevantes y retirar partes menos útiles.",
    "combina_con": [],
    "fuentes": [
@@ -556,8 +556,8 @@
    }
   },
   "motionbricks": {
-   "que_es": "Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.",
-   "que_hace": "Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.",
+   "que_es": "Un proyecto de investigación sobre animación de personajes mediante modelos de movimiento.",
+   "que_hace": "Genera los movimientos intermedios entre poses y permite observar cómo cambia la trayectoria al variar una meta.",
    "como_lo_hace": "Un modelo latente genera movimiento entre metas y combina primitivas según la demostración.",
    "combina_con": [],
    "fuentes": [
@@ -574,8 +574,8 @@
    }
   },
   "openjarvis": {
-   "que_es": "Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.",
-   "que_hace": "Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.",
+   "que_es": "Un asistente personal configurable con chat, memoria y conectores opcionales.",
+   "que_hace": "Permite conversar con un modelo elegido y añadir después búsqueda de documentos o acceso a otros servicios.",
    "como_lo_hace": "El asistente combina motores de inferencia con perfiles de conversación y, si los habilitas, herramientas y memoria.",
    "combina_con": [],
    "fuentes": [
@@ -594,8 +594,8 @@
    }
   },
   "portkey-gateway": {
-   "que_es": "Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.",
-   "que_hace": "Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.",
+   "que_es": "Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.",
+   "que_hace": "Dirige cada solicitud al proveedor configurado y permite revisar la ruta, aplicar presupuestos y definir reintentos.",
    "como_lo_hace": "La pasarela decide a qué backend enviar cada solicitud y puede aplicar presupuestos y reglas de reintento.",
    "combina_con": [],
    "fuentes": [
@@ -614,8 +614,8 @@
    }
   },
   "openreality": {
-   "que_es": "Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.",
-   "que_hace": "Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.",
+   "que_es": "Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.",
+   "que_hace": "Procesa vistas de un objeto o entorno grabado en video para que puedas explorar la escena o consultar un elemento.",
    "como_lo_hace": "Un motor de reconstrucción procesa video y el conector expone operaciones de consulta sobre la escena.",
    "combina_con": [],
    "fuentes": [
@@ -634,8 +634,8 @@
    }
   },
   "requests-cache": {
-   "que_es": "Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.",
-   "que_hace": "Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.",
+   "que_es": "Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.",
+   "que_hace": "Reutiliza una descarga anterior mientras siga vigente, por ejemplo al consultar varias veces un catálogo público.",
    "como_lo_hace": "Un adaptador guarda respuestas y las reutiliza mientras sean válidas según la política elegida.",
    "combina_con": [],
    "fuentes": [
@@ -654,8 +654,8 @@
    }
   },
   "shadcn-improve": {
-   "que_es": "Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.",
-   "que_hace": "Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.",
+   "que_es": "Un método para convertir una revisión de código en un plan que otra sesión de trabajo pueda aplicar.",
+   "que_hace": "Separa el diagnóstico y las correcciones propuestas para que una persona revise los archivos afectados y las pruebas previstas.",
    "como_lo_hace": "Da un método para separar diagnóstico, plan e implementación y transferir el plan entre sesiones.",
    "combina_con": [],
    "fuentes": [
@@ -672,8 +672,8 @@
    }
   },
   "shopify-ai-toolkit": {
-   "que_es": "Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.",
-   "que_hace": "Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.",
+   "que_es": "Un conjunto de herramientas y guías de Shopify para asistentes de desarrollo.",
+   "que_hace": "Ayuda a consultar cómo se estructura una sección de tema o cómo preparar una consulta de catálogo para una tienda de desarrollo.",
    "como_lo_hace": "El plugin reúne skills y herramientas que consultan la documentación y APIs de Shopify.",
    "combina_con": [],
    "fuentes": [
@@ -691,8 +691,8 @@
    }
   },
   "eve": {
-   "que_es": "Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.",
-   "que_hace": "Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.",
+   "que_es": "Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.",
+   "que_hace": "Permite modificar el comportamiento del agente y revisar en Git qué instrucciones cambiaron entre versiones.",
    "como_lo_hace": "Organiza cada agente en archivos que definen instrucciones, estado, herramientas y funciones.",
    "combina_con": [],
    "fuentes": [
@@ -711,8 +711,8 @@
    }
   },
   "awesome-claude-code-subagents": {
-   "que_es": "Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.",
-   "que_hace": "Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.",
+   "que_es": "Un directorio comunitario de perfiles especializados para delegar tareas en Claude Code.",
+   "que_hace": "Permite comparar qué instrucciones y herramientas recibe cada perfil antes de incorporarlo a un proyecto.",
    "como_lo_hace": "Cada perfil describe una especialidad, instrucciones y herramientas que Claude puede delegar.",
    "combina_con": [],
    "fuentes": [
@@ -729,8 +729,8 @@
    }
   },
   "inferssd": {
-   "que_es": "Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.",
-   "que_hace": "Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.",
+   "que_es": "Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.",
+   "que_hace": "Lee desde el disco los bloques de pesos que necesita durante la generación para reducir la memoria ocupada a la vez.",
    "como_lo_hace": "Mantiene activos los pesos necesarios y lee desde SSD partes del modelo MoE cuando las solicita la inferencia.",
    "combina_con": [],
    "fuentes": [
@@ -748,8 +748,8 @@
    }
   },
   "polyweather": {
-   "que_es": "Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.",
-   "que_hace": "Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.",
+   "que_es": "Una interfaz de análisis que reúne previsiones meteorológicas y datos de mercados relacionados con el clima.",
+   "que_hace": "Permite cotejar una previsión con el contrato correspondiente al mismo lugar y periodo.",
    "como_lo_hace": "Alinea datos de clima y mercados por ubicación y fecha para compararlos en una misma interfaz.",
    "combina_con": [],
    "fuentes": [
@@ -766,8 +766,8 @@
    }
   },
   "claude-context": {
-   "que_es": "Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.",
-   "que_hace": "Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.",
+   "que_es": "Un conector MCP de búsqueda semántica para proyectos de software.",
+   "que_hace": "Recupera fragmentos de código relacionados con la función descrita en una pregunta aunque desconozcas su nombre exacto.",
    "como_lo_hace": "Fragmenta e indexa el código en una base vectorial para recuperar resultados por similitud.",
    "combina_con": [],
    "fuentes": [
@@ -784,8 +784,8 @@
    }
   },
   "gptcache": {
-   "que_es": "Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.",
-   "que_hace": "Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.",
+   "que_es": "Una caché semántica de preguntas y respuestas para aplicaciones con modelos de lenguaje.",
+   "que_hace": "Decide si una pregunta se parece lo suficiente a otra anterior como para reutilizar la respuesta guardada.",
    "como_lo_hace": "Compara representaciones de las preguntas para decidir si conserva o vuelve a calcular una respuesta.",
    "combina_con": [],
    "fuentes": [
@@ -804,8 +804,8 @@
    }
   },
   "npkill": {
-   "que_es": "Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.",
-   "que_hace": "Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.",
+   "que_es": "Una herramienta de terminal para localizar carpetas generadas durante el desarrollo y revisar el espacio que ocupan.",
+   "que_hace": "Muestra la ruta y el tamaño de directorios como node_modules para que decidas cuáles conviene conservar.",
    "como_lo_hace": "Escanea rutas según perfiles de desarrollo y muestra el espacio de cada candidato antes del borrado.",
    "combina_con": [],
    "fuentes": [
