@@ -24,7 +24,7 @@ def read_json(path: Path, default: Any) -> Any:
 
 def write_json(path: Path, data: Any) -> None:
     ensure_parent(path)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def read_yaml(path: Path, default: Any) -> Any:
@@ -35,11 +35,11 @@ def read_yaml(path: Path, default: Any) -> Any:
 
 def write_yaml(path: Path, data: Any) -> None:
     ensure_parent(path)
-    path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8")
+    path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8", newline="\n")
 
 
 @contextmanager
-def catalog_update(root: Path):
+def catalog_update(root: Path, *, recover: bool = True):
     """Serialize catalog writers and finish any previously prepared batch."""
     root = root.resolve()
     key = hashlib.sha256(os.path.normcase(str(root)).encode()).hexdigest()
@@ -47,6 +47,8 @@ def catalog_update(root: Path):
     with lock:
         pending = root / "data" / ".alta-pendiente"
         if pending.exists():
+            if not recover:
+                raise ValueError("Lote pendiente de recuperación. Abre el catálogo antes de consultar.")
             _finish_batch(root, pending)
         yield
 
@@ -81,7 +83,7 @@ def write_catalog_batch(root: Path, documents: dict[Path, dict]) -> None:
             if target.exists() and not target.is_file():
                 raise ValueError(f"El destino del lote debe ser un archivo: {target}")
             indent = 2 if names[-1].startswith("reports/") else 1
-            (stage / str(i)).write_text(json.dumps(document, ensure_ascii=False, indent=indent) + "\n", encoding="utf8")
-        (stage / "archivos.json").write_text(json.dumps(names), encoding="utf8")
+            (stage / str(i)).write_text(json.dumps(document, ensure_ascii=False, indent=indent) + "\n", encoding="utf8", newline="\n")
+        (stage / "archivos.json").write_text(json.dumps(names), encoding="utf8", newline="\n")
         stage.rename(pending)
     _finish_batch(root, pending)

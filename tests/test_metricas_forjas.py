@@ -95,7 +95,8 @@ def test_native_targets_cache_offline_and_failed_refresh(tmp_path, monkeypatch):
     def fail(*_):
         pytest.fail("Se intentó consultar GitHub para una forja externa")
 
-    monkeypatch.setattr(forges, "collect_native", lambda t, n: {"id": t["id"], "fecha": n.date().isoformat()})
+    monkeypatch.setattr(forges, "collect_native", lambda t, n: {
+        "id": t["id"], "fecha": n.date().isoformat(), "proveedor_metricas": t["provider"], "full_name": t["source"]})
     initial = mx.collect(tmp_path, targets, config={}, gh=fail, now=NOW)
 
     def unavailable(*_):

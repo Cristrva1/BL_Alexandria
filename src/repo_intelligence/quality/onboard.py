@@ -78,10 +78,7 @@ def evaluate(root: Path, ids: list[str], compact: dict, detail: dict, *, simulat
                 "y ejecuta `repo-intelligence grupos`.")
         out[rid] = info
     if not simulate:
-        sx.publish_scores(root, scores, config, today)
-        cx.apply_all(root)
-        if (root / "curation" / "grupos.yaml").exists():
-            gx.rebuild(root, today)
+        sx.publish_scores(root, scores, config, today, include_levels=True)
     return out
 
 

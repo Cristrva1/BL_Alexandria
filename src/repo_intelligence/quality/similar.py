@@ -11,11 +11,11 @@
 """
 from __future__ import annotations
 
-import json
 import math
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 from typing import Iterable
 
@@ -23,6 +23,8 @@ import yaml
 
 from repo_intelligence.core.catalog import is_public_repo
 from repo_intelligence.core.taxonomy import topic_repo_ids
+from repo_intelligence.core.io import catalog_update, read_json
+from repo_intelligence.quality.projections import read_pair, write_projections
 
 STOP = set("""de la el en y a los las un una que con para por del se su al lo como o es sus más sin desde entre sobre tu tus
 cada ya hasta muy este esta estos otro otra otros pero también mediante the and of to for with in on an is it or""".split())
@@ -180,23 +182,22 @@ def build_groups(curated: dict, compact: dict, scores: dict[str, float | None]) 
     return out
 
 
+def groups_document(groups: list[dict], today: str) -> dict:
+    return {"fecha": today, "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
+            "grupos": groups}
+
+
 def write_groups(root: Path, groups: list[dict], today: str) -> Path:
-    path = root / "data" / "grupos.json"
-    payload = {"fecha": today, "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
-               "grupos": groups}
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    return path
+    sync_groups(root, groups, today=today)
+    return root / "data" / "grupos.json"
 
 
 def membership(groups: list[dict]) -> dict[str, dict]:
     return {r["id"]: {"grupo": g, "fila": r} for g in groups for r in g["ranking"]}
 
 
-def sync_groups(root: Path, groups: list[dict], scores_meta: dict[str, dict] | None = None) -> int:
-    """Escribe ``grupo`` en INDICE_IA.json y ``similares`` en INDICE_IA.detalle.json (y limpia los obsoletos)."""
-    cpath, dpath = root / "INDICE_IA.json", root / "INDICE_IA.detalle.json"
-    compact = json.loads(cpath.read_text(encoding="utf-8"))
-    detail = json.loads(dpath.read_text(encoding="utf-8"))
+def project_groups(compact: dict, detail: dict, groups: list[dict]) -> int:
+    """Actualiza grupo y similares, incluyendo la limpieza de grupos obsoletos."""
     member = membership(groups)
     n = 0
     for r in compact["repos"]:
@@ -217,20 +218,36 @@ def sync_groups(root: Path, groups: list[dict], scores_meta: dict[str, dict] | N
                              "cuando": x["cuando"]} for x in g["ranking"]],
             }
         n += 1
-    cpath.write_text(json.dumps(compact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    dpath.write_text(json.dumps(detail, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return n
 
 
+def sync_groups(root: Path, groups: list[dict], scores_meta: dict[str, dict] | None = None, *,
+                today: str | None = None) -> int:
+    with catalog_update(root):
+        compact, detail = read_pair(root)
+        path = root / "data" / "grupos.json"
+        today = today or read_json(path, {}).get("fecha") or date.today().isoformat()
+        count = project_groups(compact, detail, groups)
+        write_projections(root, compact, detail, {path: groups_document(groups, today)})
+        return count
+
+
+def ranked_groups(root: Path, compact: dict, scores: dict[str, dict]) -> list[dict]:
+    curated = load_curated(root)
+    if errors := validate_curated(curated, compact):
+        raise ValueError(", ".join(errors))
+    return build_groups(curated, compact, {rid: row["puntuacion"] for rid, row in scores.items()})
+
+
 def rebuild(root: Path, today: str) -> list[dict]:
-    """Recalcula ``data/grupos.json`` con las puntuaciones actuales y lo sincroniza con los índices."""
-    compact = json.loads((root / "INDICE_IA.json").read_text(encoding="utf-8"))
-    spath = root / "data" / "metricas" / "puntuaciones.json"
-    scores = {k: v["puntuacion"] for k, v in (json.loads(spath.read_text(encoding="utf-8"))["repos"].items() if spath.exists() else [])}
-    groups = build_groups(load_curated(root), compact, scores)
-    write_groups(root, groups, today)
-    sync_groups(root, groups)
-    return groups
+    """Recalcula las clasificaciones y actualiza los tres documentos en un lote."""
+    with catalog_update(root):
+        compact, detail = read_pair(root)
+        scores = read_json(root / "data" / "metricas" / "puntuaciones.json", {"repos": {}})["repos"]
+        groups = ranked_groups(root, compact, scores)
+        project_groups(compact, detail, groups)
+        write_projections(root, compact, detail, {root / "data" / "grupos.json": groups_document(groups, today)})
+        return groups
 
 
 def validate_curated(curated: dict, compact: dict) -> list[str]:

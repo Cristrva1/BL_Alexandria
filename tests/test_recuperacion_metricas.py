@@ -297,10 +297,18 @@ def test_score_solo_ids_keeps_other_scores_and_uses_cached_peers(tmp_path, monke
     assert published["new"]["fecha_metricas"] == capture["fecha"]
 
     monkeypatch.setattr(metrics, "collect", no_network)
-    legacy_mode = CliRunner().invoke(app, ["score", "--id", "new", "--sin-red"])
+    # El recálculo global conserva las publicaciones anteriores en caso de pérdida de caché.
+    global_flags = ["score", "--id", "new", "--sin-red"]
+    blocked = CliRunner().invoke(app, global_flags)
+    assert blocked.exit_code == 2 and "legacy" in blocked.output
+    assert assert_synced(tmp_path, {"peer", "legacy", "new"}) == published
+
+    metrics.save_cache(tmp_path, "legacy", legacy)
+    legacy_mode = CliRunner().invoke(app, global_flags)
     assert legacy_mode.exit_code == 0, legacy_mode.exception or legacy_mode.output
-    rescored = assert_synced(tmp_path, {"peer", "new"})
-    assert rescored["new"] == published["new"]
+    rescored = assert_synced(tmp_path, {"peer", "legacy", "new"})
+    assert rescored["new"]["percentiles"] == {"estrellas": 0.833}
+    assert rescored["new"]["fecha_metricas"] == published["new"]["fecha_metricas"]
     assert rescored["peer"] != published["peer"]
 
 

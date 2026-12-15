@@ -32,7 +32,7 @@ def project(tmp_path):
         k: {"puntuacion": v, "ejes": _axes(), "licencia": {"clase": "osi_permisiva"}} for k, v in scores.items()}}), encoding="utf8")
     for rid, n in commits.items():
         (tmp_path / f"data/metricas/cache/{rid}.json").write_text(json.dumps({
-            "id": rid, "commits_365d": n, "commits_90d": 0, "ultimo_push": "2025-01-01", "archivado": rid == "archivado",
+            "id": rid, "gh": f"acme/{rid}", "fecha": "2026-11-16", "commits_365d": n, "commits_90d": 0, "ultimo_push": "2025-01-01", "archivado": rid == "archivado",
             "estrellas": 100}), encoding="utf8")
     ranking = [{"id": r, "posicion": i + 1, "puntuacion": scores[r], "papel": "recomendado" if r == "lider" else "alternativa",
                 "cuando": "Si buscas esto", "cuando_origen": "plantilla", "caso_unico": r == "unico"}
