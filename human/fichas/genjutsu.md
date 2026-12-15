@@ -54,13 +54,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 |---|---|
 | API de IA | Sin clave propia de API de IA en la ruta básica. Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios |
 | Claude Code | Dentro del agente: skills o instrucciones |
-| Codex | Compatibilidad por confirmar |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | La función básica no necesita un modelo. El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles |
+| Codex | Dentro del agente: skills o instrucciones |
+| Antigravity | Integración no documentada |
+| Modelos locales | La función básica no necesita un modelo. Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas. |
 | Coste | Consumo del agente que ya utilizas. Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios |
 | Equipo | Preparación según la ruta elegida. Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea |
 
-El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles
+El proyecto nombra Codex como anfitrión de sus instrucciones. La lista revisada no menciona Antigravity. La calidad de las respuestas puede variar entre modelos.
 
 ## Cómo empezar
 
@@ -125,11 +125,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/AThevon/genjutsu/blob/main/README.md)
+- [Fuente 2](https://github.com/AThevon/genjutsu/blob/main/README.md#L7-L32)
 
 ---
 

@@ -63,8 +63,8 @@
    "titulo": "Frameworks de agentes en Python",
    "repos": 21,
    "archivo": "categoria-3-py.md",
-   "caracteres": 36533,
-   "tokens_estimados": 10439
+   "caracteres": 36589,
+   "tokens_estimados": 10455
   },
   {
    "cat": 3,
@@ -72,8 +72,8 @@
    "titulo": "Frameworks en TypeScript y multi-lenguaje",
    "repos": 6,
    "archivo": "categoria-3-ts.md",
-   "caracteres": 12436,
-   "tokens_estimados": 3554
+   "caracteres": 12468,
+   "tokens_estimados": 3563
   },
   {
    "cat": 3,
@@ -99,8 +99,8 @@
    "titulo": "Construir agentes y coordinar equipos de IA",
    "repos": 36,
    "archivo": "categoria-3.md",
-   "caracteres": 62708,
-   "tokens_estimados": 17917
+   "caracteres": 62796,
+   "tokens_estimados": 17942
   },
   {
    "cat": 4,
@@ -1043,8 +1043,8 @@
    "titulo": "Serving y gateways de LLM",
    "repos": 11,
    "archivo": "categoria-23-serving.md",
-   "caracteres": 19830,
-   "tokens_estimados": 5666
+   "caracteres": 19835,
+   "tokens_estimados": 5668
   },
   {
    "cat": 23,
@@ -1070,8 +1070,8 @@
    "titulo": "Operar, evaluar y medir modelos de IA",
    "repos": 31,
    "archivo": "categoria-23.md",
-   "caracteres": 51553,
-   "tokens_estimados": 14730
+   "caracteres": 51558,
+   "tokens_estimados": 14731
   },
   {
    "cat": 24,

@@ -16709,7 +16709,7 @@
    "sub": "py",
    "desc": "Framework para orquestar \"crews\" de agentes con roles y tareas.",
    "why": "Usos propuestos: Preparar investigación de mercado; Separar investigación y redacción de producto.",
-   "how": "Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración",
+   "how": "La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.",
    "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/crewAIInc/crewAI/blob/main/README.md",
    "cases": [
     "Preparar investigación de mercado",
@@ -16719,7 +16719,7 @@
    "models": "Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar investigación de mercado; Separar investigación y redacción de producto",
    "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
-   "limits": "Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración",
+   "limits": "La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.",
    "combines_with": [
     "mem0",
     "langfuse",
@@ -16750,17 +16750,18 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte",
-    "subscription_note": "Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración",
-    "local_note": "Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración",
+    "subscription_note": "La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.",
+    "local_note": "Algunas configuraciones de CrewAI admiten un modelo local. La conexión del agente de programación es independiente del modelo de ejecución.",
     "cost_note": "Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte",
     "hardware_note": "Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/crewAIInc/crewAI/blob/main/README.md"
+     "https://github.com/crewAIInc/crewAI/blob/main/README.md",
+     "https://github.com/crewAIInc/crewAI/blob/main/docs/v1.15.1/en/guides/coding-tools/agents-md.mdx"
     ],
     "source_blob_sha": "4a5360ad587a35625684747157881558c6acae1d",
-    "antigravity": "unconfirmed"
+    "antigravity": "host"
    },
    "getting_started": {
     "kind": "source",
@@ -16811,7 +16812,7 @@
      "py"
     ],
     "category_verdict": "confirmed",
-    "note": "Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración",
+    "note": "La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.",
     "checks": [
      "identity",
      "category",
@@ -19934,22 +19935,25 @@
     "api": "depends",
     "local_model": "not_documented",
     "claude_code": "host",
-    "codex": "unconfirmed",
+    "codex": "project_integration",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados",
-    "subscription_note": "El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación",
-    "local_note": "El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación",
+    "subscription_note": "El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación. AI SDK documenta la conexión con Codex mediante HarnessAgent. Las fuentes consultadas no detallan una integración específica de AI SDK con Antigravity.",
+    "local_note": "Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo.",
     "cost_note": "El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados",
     "hardware_note": "Node.js; proyecto TypeScript; paquete del proveedor",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/vercel/ai/blob/main/README.md"
+     "https://github.com/vercel/ai/blob/main/README.md",
+     "https://ai-sdk.dev/docs/introduction",
+     "https://ai-sdk.dev/providers/community-providers/acp",
+     "https://github.com/vercel/ai"
     ],
     "source_blob_sha": "456d3853992ce379bda7e16d04612f0c506041b9",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -30035,17 +30039,17 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies",
-    "subscription_note": "El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial",
+    "subscription_note": "El proyecto identifica varios asistentes de terminal. La documentación revisada no indica una ruta específica para Antigravity. Conserva la precaución del autor sobre el paquete homónimo de PyPI.",
     "local_note": "El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial",
     "cost_note": "Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies",
     "hardware_note": "Agente con terminal; uv; sesiones de sitios solo cuando corresponda",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/Panniantong/Agent-Reach/blob/main/README.md"
     ],
     "source_blob_sha": "915ce8313a9d8d823d4828921c8a8f60eb99e34b",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -30797,22 +30801,24 @@
     "api": "not_required",
     "local_model": "not_applicable",
     "claude_code": "unconfirmed",
-    "codex": "unconfirmed",
+    "codex": "not_documented",
     "cost": "no_model_fee",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "No requiere modelo; almacenamiento, navegador y servidor son recursos propios",
-    "subscription_note": "El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica",
-    "local_note": "El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica",
+    "subscription_note": "Una referencia antigua a Claude Code aparece en material de desarrollo. La documentación vigente del proyecto y el catálogo de extractores no permiten confirmar esa integración. Tampoco detallan una conexión con Codex o Antigravity.",
+    "local_note": "La captura y el archivo de páginas no necesitan un modelo de lenguaje para la función básica.",
     "cost_note": "No requiere modelo; almacenamiento, navegador y servidor son recursos propios",
     "hardware_note": "Docker o dependencias nativas; directorio persistente; espacio en disco",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md"
+     "https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md",
+     "https://github.com/ArchiveBox/abx-plugins",
+     "https://docs.archivebox.io/_/downloads/en/dev/pdf/"
     ],
     "source_blob_sha": "3d084074a1ee24df83d3c531ca5138b54727f60c",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -59864,7 +59870,7 @@
     "Conectar herramientas Stitch a un agente mediante proxy MCP"
    ],
    "stack": "Node.js; clave Stitch u OAuth con proyecto; servicio Stitch",
-   "models": "Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada",
+   "models": "La ruta del SDK utiliza el servicio de Stitch y se autentica con la clave del producto o con OAuth, según la configuración. El foro de Google confirmó el 9 de diciembre de 2026 una cuota diaria de créditos sin cargo durante el desarrollo activo de Stitch para el servicio MCP con cuenta individual. Comprueba los límites vigentes y las condiciones de otras cuentas.",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Automatizar borradores de UI; Conectar herramientas Stitch a un agente mediante proxy MCP",
    "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
    "limits": "El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas",
@@ -59889,18 +59895,19 @@
     "local_model": "not_documented",
     "claude_code": "connector",
     "codex": "connector",
-    "cost": "unconfirmed",
+    "cost": "no_model_fee",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-    "api_note": "Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada",
+    "api_note": "La ruta del SDK utiliza el servicio de Stitch y se autentica con la clave del producto o con OAuth, según la configuración.",
     "subscription_note": "El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas",
-    "local_note": "El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas",
-    "cost_note": "Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada",
+    "local_note": "El SDK conecta con el servicio en línea de Stitch. El proceso local no aporta un modelo propio.",
+    "cost_note": "El foro de Google confirmó el 9 de diciembre de 2026 una cuota diaria de créditos sin cargo durante el desarrollo activo de Stitch para el servicio MCP con cuenta individual. Comprueba los límites vigentes y las condiciones de otras cuentas.",
     "hardware_note": "Node.js; clave Stitch u OAuth con proyecto; servicio Stitch",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/google-labs-code/stitch-sdk/blob/main/README.md"
+     "https://github.com/google-labs-code/stitch-sdk/blob/main/README.md",
+     "https://discuss.ai.google.dev/t/request-for-a-higher-stitch-daily-credit-limit/210687"
     ],
     "source_blob_sha": "960df4c63a365a94eb57c7e8a2e85d1d41b98306",
     "antigravity": "connector"
@@ -82233,7 +82240,7 @@
     "Explorar voces disponibles"
    ],
    "stack": "Python y pipx; internet; texto no sensible",
-   "models": "Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA",
+   "models": "Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA En 2024 el mantenedor describió el uso básico sin cargo e indicó que desconocía los límites exactos. La herramienta usa el servicio en línea de Edge. Queda por confirmar la tarifa aplicable hoy y las condiciones de Microsoft para tu uso.",
    "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar una voz de prueba online; Explorar voces disponibles",
    "avoid_if": "Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo",
    "limits": "No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz",
@@ -82271,12 +82278,13 @@
     "api_note": "Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA",
     "subscription_note": "No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz",
     "local_note": "No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz",
-    "cost_note": "Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA",
+    "cost_note": "En 2024 el mantenedor describió el uso básico sin cargo e indicó que desconocía los límites exactos. La herramienta usa el servicio en línea de Edge. Queda por confirmar la tarifa aplicable hoy y las condiciones de Microsoft para tu uso.",
     "hardware_note": "Python y pipx; internet; texto no sensible",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/rany2/edge-tts/blob/master/README.md"
+     "https://github.com/rany2/edge-tts/blob/master/README.md",
+     "https://github.com/rany2/edge-tts/issues/201"
     ],
     "source_blob_sha": "0f99cbe7ed39016fe1395e02a89b7440fbb3ba65",
     "antigravity": "not_documented"
@@ -85533,17 +85541,17 @@
    "sub": "metodologia",
    "desc": "Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar.",
    "why": "Usos propuestos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code.",
-   "how": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
+   "how": "Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.",
    "install": "Abre las instrucciones originales enlazadas y elige tu sistema operativo y una sola ruta de instalación. Prepara los requisitos de la lista en una carpeta o entorno de prueba. Descargar código y tener el programa funcionando son pasos diferentes. Sigue la entrada documentada de abajo y los pasos restantes de la guía; sustituye rutas y valores de ejemplo por los de tu entorno. Si es un comando del agente,úsalo dentro de ese agente. Configura la cuenta,el proveedor o los modelos de la ruta elegida según Acceso y costes. Comprueba qué servicio recibirá tus datos y qué consumo puede generar. Guía original: https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md",
    "cases": [
     "Solicitar una segunda opinión sobre un cambio pequeño usando Grok",
     "Delegar una tarea acotada desde una sesión de Claude Code"
    ],
    "stack": "Claude Code;  Grok CLI instalado y autenticado;  Node.js",
-   "models": "Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor",
+   "models": "El complemento requiere una sesión de Grok CLI además de Claude Code. La herramienta de Grok admite inicio de sesión en el navegador y una clave de API como alternativa. La ruta documentada del complemento parte de una sesión iniciada. Revisa el acceso de Grok CLI y los límites de ambas cuentas. Una suscripción a Claude Code no incluye el consumo de Grok.",
    "choose_if": "ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión",
    "avoid_if": "solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes",
-   "limits": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
+   "limits": "Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.",
    "combines_with": [
     "claude-code",
     "codex-plugin-cc",
@@ -85565,22 +85573,24 @@
    },
    "access": {
     "mode": "agent_extension",
-    "api": "unconfirmed",
+    "api": "optional",
     "local_model": "not_applicable",
     "claude_code": "host",
     "codex": "not_documented",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
-    "api_note": "Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor",
-    "subscription_note": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
-    "local_note": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
-    "cost_note": "Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor",
-    "hardware_note": "Claude Code;  Grok CLI instalado y autenticado;  Node.js",
-    "checked_at": "2026-11-15",
+    "api_note": "El complemento requiere una sesión de Grok CLI además de Claude Code. La herramienta de Grok admite inicio de sesión en el navegador y una clave de API como alternativa. La ruta documentada del complemento parte de una sesión iniciada.",
+    "subscription_note": "Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.",
+    "local_note": "El complemento local transmite la consulta y el código que lea Grok al servicio de xAI.",
+    "cost_note": "Revisa el acceso de Grok CLI y los límites de ambas cuentas. Una suscripción a Claude Code no incluye el consumo de Grok.",
+    "hardware_note": "Claude Code, Grok CLI autenticado y Node.js.",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md"
+     "https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md",
+     "https://docs.grok.com/build/settings/reference",
+     "https://docs.grok.com/build/cli/reference"
     ],
     "source_blob_sha": "e52b5775841126b023ae6903a858c7e7875b7de1",
     "antigravity": "not_documented"
@@ -85634,7 +85644,7 @@
      "metodologia"
     ],
     "category_verdict": "confirmed",
-    "note": "Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README",
+    "note": "Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.",
     "checks": [
      "identity",
      "category",
@@ -95767,24 +95777,24 @@
    "access": {
     "api": "optional",
     "local_model": "not_documented",
-    "claude_code": "unconfirmed",
+    "claude_code": "not_documented",
     "codex": "host",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio",
-    "subscription_note": "El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados",
-    "local_note": "El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados",
+    "subscription_note": "El autor describe su experiencia con Codex. Menciona un modelo Claude como posibilidad, sin documentar una integración con Claude Code o Antigravity.",
+    "local_note": "Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo.",
     "cost_note": "Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio",
     "hardware_note": "Agente con visión y generación de imagen; Blender para modelado propio; presupuesto",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/achimala/dream-loop/blob/main/README.md"
     ],
     "mode": "agent_extension",
     "source_blob_sha": "324c9a24be4fcb269fabb5d1e04c2deda6a58901",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -99101,23 +99111,24 @@
     "api": "not_required",
     "local_model": "not_applicable",
     "claude_code": "host",
-    "codex": "unconfirmed",
+    "codex": "host",
     "cost": "host_plan",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios",
-    "subscription_note": "El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles",
-    "local_note": "El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles",
+    "subscription_note": "El proyecto nombra Codex como anfitrión de sus instrucciones. La lista revisada no menciona Antigravity. La calidad de las respuestas puede variar entre modelos.",
+    "local_note": "Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas.",
     "cost_note": "Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios",
     "hardware_note": "Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/AThevon/genjutsu/blob/main/README.md"
+     "https://github.com/AThevon/genjutsu/blob/main/README.md",
+     "https://github.com/AThevon/genjutsu/blob/main/README.md#L7-L32"
     ],
     "mode": "agent_extension",
     "source_blob_sha": "9079745ccb957851f2cb1e812b7be1b3d186707f",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -110074,18 +110085,18 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte",
-    "subscription_note": "La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity",
-    "local_note": "La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity",
+    "subscription_note": "El autor documenta la plantilla para Claude Code y Codex. La portabilidad de sus instrucciones deja sin acreditar la compatibilidad con Antigravity.",
+    "local_note": "Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas.",
     "cost_note": "Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte",
     "hardware_note": "Node; agente con acceso de navegador; web propia o referencia autorizada",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/JCodesMore/ai-website-cloner-template/blob/master/README.md"
     ],
     "mode": "software",
     "source_blob_sha": "0234b66ae1896b94dad0b13db82d82f8b84be82c",
-    "antigravity": "unconfirmed"
+    "antigravity": "not_documented"
    },
    "getting_started": {
     "kind": "source",
@@ -113288,19 +113299,20 @@
     "api": "optional",
     "local_model": "supported",
     "claude_code": "host",
-    "codex": "unconfirmed",
+    "codex": "depends",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia",
-    "subscription_note": "El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente",
+    "subscription_note": "El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente. Codex CLI con generación de imágenes figura como opción para tres estilos. El alcance documentado se limita a esa etapa del trabajo.",
     "local_note": "El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente",
     "cost_note": "Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia",
     "hardware_note": "Claude Code; dependencias del estilo; material propio; Kokoro según voz",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md"
+     "https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md",
+     "https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md#L107"
     ],
     "mode": "agent_extension",
     "source_blob_sha": "457ca524354b771051dfb94ffb8328d301c71850",
@@ -123356,23 +123368,26 @@
     "api": "depends",
     "local_model": "supported",
     "claude_code": "project_integration",
-    "codex": "unconfirmed",
+    "codex": "project_integration",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas",
-    "subscription_note": "El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción",
-    "local_note": "El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción",
+    "subscription_note": "El proyecto documenta un adaptador para Codex y ha incorporado el de Antigravity. Comprueba qué versión incluye tu instalación. Cada cliente administra su autenticación y su consumo.",
+    "local_note": "El modo de preguntas admite un servidor de modelos local. Revisa por separado los requisitos del agente de reconstrucción.",
     "cost_note": "Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas",
     "hardware_note": "Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/storytold/craft-anything/blob/main/README.md"
+     "https://github.com/storytold/craft-anything/blob/main/README.md",
+     "https://github.com/storytold/craft-anything/blob/main/docs/codex.md",
+     "https://github.com/storytold/craft-anything/pull/89",
+     "https://github.com/storytold/craft-anything/issues/182"
     ],
     "mode": "software",
     "source_blob_sha": "02a6b393f96f3e31489e94b47f3c1fd0f0bee3ac",
-    "antigravity": "unconfirmed"
+    "antigravity": "project_integration"
    },
    "getting_started": {
     "kind": "source",
@@ -126214,18 +126229,19 @@
     "hardware": "prerequisites",
     "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
     "api_note": "La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth",
-    "subscription_note": "El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks",
+    "subscription_note": "El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks. El proyecto documenta un complemento de contexto para Antigravity que permite recuperar información entre sesiones y proyectos. Revisa el alcance de las memorias que compartes.",
     "local_note": "El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks",
     "cost_note": "La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth",
     "hardware_note": "uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins",
-    "checked_at": "2026-11-15",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
-     "https://github.com/volcengine/OpenViking/blob/main/README.md"
+     "https://github.com/volcengine/OpenViking/blob/main/README.md",
+     "https://docs.openviking.ai/en/agent-integrations/25-antigravity"
     ],
     "mode": "software",
     "source_blob_sha": "bfc447860187e4d699fb8c5d6dfabdf1e94161ed",
-    "antigravity": "unconfirmed"
+    "antigravity": "project_integration"
    },
    "getting_started": {
     "kind": "source",
@@ -197961,25 +197977,27 @@
    "updated": "2026-11-22",
    "doc": "human/fichas/portkey-gateway.md",
    "access": {
-    "api": "required",
-    "local_model": "unconfirmed",
+    "api": "depends",
+    "local_model": "supported",
     "claude_code": "not_documented",
     "codex": "not_documented",
     "antigravity": "not_documented",
-    "cost": "usage_based",
+    "cost": "choice",
     "hardware": "ordinary",
     "scope": "Rutas descritas en la ficha; evalúa por separado los servicios opcionales.",
-    "api_note": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
+    "api_note": "La pasarela necesita un destino para la inferencia. Los proveedores alojados pueden exigir una clave. El adaptador para Ollama permite elegir un servidor propio y depende de cómo se haya protegido.",
     "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-    "local_note": "La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.",
-    "cost_note": "La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento.",
-    "hardware_note": "Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba.",
-    "checked_at": "2026-11-22",
+    "local_note": "El adaptador de Ollama permite enviar solicitudes a un servidor de modelos propio al que tenga acceso la pasarela. La ubicación de la pasarela también determina por dónde pasan los datos.",
+    "cost_note": "El coste depende de la pasarela, del servidor que aloja el modelo y de las condiciones de cada proveedor.",
+    "hardware_note": "Node.js con npm o un contenedor compatible. El servidor que ejecuta el modelo debe contar con recursos suficientes.",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md",
      "https://github.com/advisories/GHSA-hhh5-2cvx-vmfp",
-     "https://github.com/Portkey-AI/gateway/blob/main/LICENSE"
+     "https://github.com/Portkey-AI/gateway/blob/main/LICENSE",
+     "https://github.com/Portkey-AI/gateway/blob/main/src/providers/ollama/api.ts",
+     "https://portkey.ai/models/ollama"
     ],
     "mode": "software",
     "source_blob_sha": "199b744cab2e0a3cf48f98a44782aeda482fc0f1"
@@ -198012,7 +198030,7 @@
     "commit_sha": "669825cbe89ee51569918b8f78a9db486fd69dd4"
    },
    "why": "Un error simulado permite revisar qué ruta sigue la petición y cuánto tarda cada proveedor en responder.",
-   "models": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
+   "models": "El adaptador de Ollama permite enviar solicitudes a un servidor de modelos propio al que tenga acceso la pasarela. La ubicación de la pasarela también determina por dónde pasan los datos.",
    "source_archived": false,
    "practical_examples": [
     {
@@ -198806,25 +198824,26 @@
    "updated": "2026-11-22",
    "doc": "human/fichas/eve.md",
    "access": {
-    "api": "required",
-    "local_model": "unconfirmed",
+    "api": "optional",
+    "local_model": "supported",
     "claude_code": "not_documented",
     "codex": "not_documented",
     "antigravity": "not_documented",
-    "cost": "usage_based",
-    "hardware": "ordinary",
+    "cost": "choice",
+    "hardware": "model_dependent",
     "scope": "Rutas descritas en la ficha; evalúa por separado los servicios opcionales.",
-    "api_note": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
+    "api_note": "El ejemplo con Ollama usa un servidor en el equipo sin clave de un proveedor remoto. Los proveedores alojados y AI Gateway requieren su propia autenticación.",
     "subscription_note": "Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.",
-    "local_note": "La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.",
-    "cost_note": "La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento.",
-    "hardware_note": "Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional.",
-    "checked_at": "2026-11-22",
+    "local_note": "La guía incluye modelos servidos localmente con Ollama, LM Studio, llama.cpp o vLLM a través de la interfaz de chat de OpenAI. Elige un modelo compatible con las herramientas y el tamaño de contexto que necesita el agente.",
+    "cost_note": "Puedes usar un servidor propio. Los servicios de modelos, alojamiento y almacenamiento se cobran según el proveedor elegido.",
+    "hardware_note": "Node.js con npm. En la ruta local, revisa memoria y contexto del modelo. Con un proveedor alojado, comprueba las credenciales.",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/vercel/eve/blob/5c52fbff40d90e55ef1aa27daa467c298479b374/README.md",
      "https://eve.dev/",
-     "https://github.com/vercel/eve/blob/main/LICENSE"
+     "https://github.com/vercel/eve/blob/main/LICENSE",
+     "https://github.com/vercel/eve/blob/main/docs/agent-config.md"
     ],
     "mode": "software",
     "source_blob_sha": "b46498ef03abe20e01ae7826129f93df271ddfa3"
@@ -198857,7 +198876,7 @@
     "commit_sha": "5c52fbff40d90e55ef1aa27daa467c298479b374"
    },
    "why": "El historial de Git permite relacionar una diferencia en las respuestas del agente con un cambio concreto de instrucciones.",
-   "models": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
+   "models": "La guía incluye modelos servidos localmente con Ollama, LM Studio, llama.cpp o vLLM a través de la interfaz de chat de OpenAI. Elige un modelo compatible con las herramientas y el tamaño de contexto que necesita el agente.",
    "source_archived": false,
    "practical_examples": [
     {
@@ -200183,19 +200202,19 @@
    "doc": "human/fichas/open-code-review.md",
    "access": {
     "api": "optional",
-    "local_model": "unconfirmed",
+    "local_model": "supported",
     "claude_code": "host",
     "codex": "host",
     "antigravity": "not_documented",
     "cost": "choice",
     "hardware": "prerequisites",
     "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
-    "api_note": "El modo delegado usa el acceso del asistente. Para el modo nativo se configura y autentica un proveedor aparte.",
+    "api_note": "El modo delegado usa el acceso de tu asistente. El modo nativo permite elegir un proveedor alojado o un servidor local compatible.",
     "subscription_note": "La skill delegada está documentada para Claude Code y Codex; esto no otorga una credencial para el modo nativo de OCR.",
-    "local_note": "No se ha comprobado una ruta local completa; la ficha se limita al modo delegado.",
-    "cost_note": "En modo delegado consumes el acceso y los límites de Claude Code o Codex. En modo nativo se configura el proveedor de OCR y su facturación por separado.",
+    "local_note": "En el modo nativo, el proyecto documenta Ollama en el equipo como proveedor personalizado compatible con la interfaz de OpenAI. Confirma el modelo y revisa qué otras etapas consultan servicios externos.",
+    "cost_note": "El modo delegado consume los recursos de tu asistente. El coste del modo nativo depende del proveedor o servidor elegido.",
     "hardware_note": "Git 2.41 o superior, la CLI ocr y un cliente apropiado para la ruta delegada.",
-    "checked_at": "2026-11-22",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/alibaba/open-code-review/blob/284ff013f0705ae6cac4c8dfbffa2f2551886d56/README.md",
@@ -200204,7 +200223,8 @@
      "https://github.com/alibaba/open-code-review/blob/284ff013f0705ae6cac4c8dfbffa2f2551886d56/.github/SECURITY.md",
      "https://github.com/alibaba/open-code-review/releases/tag/v1.14.1",
      "https://github.com/alibaba/open-code-review/blob/main/LICENSE",
-     "https://github.com/alibaba/open-code-review/security/advisories/GHSA-wwg6-qfxw-xffj"
+     "https://github.com/alibaba/open-code-review/security/advisories/GHSA-wwg6-qfxw-xffj",
+     "https://github.com/alibaba/open-code-review/blob/main/pages/src/content/docs/en/configuration.md"
     ],
     "mode": "agent_extension",
     "source_blob_sha": "8728015fc50b50da660a793da84694df9652aa80"
@@ -200238,7 +200258,7 @@
     "reviewed_release": "https://github.com/alibaba/open-code-review/releases/tag/v1.14.1"
    },
    "why": "Usos propuestos: Revisar condiciones de error en un cambio de ejemplo.; Preparar una lista de comprobaciones para una PR de un proyecto propio..",
-   "models": "No se ha comprobado una ruta local completa; la ficha se limita al modo delegado.",
+   "models": "En el modo nativo, el proyecto documenta Ollama en el equipo como proveedor personalizado compatible con la interfaz de OpenAI. Confirma el modelo y revisa qué otras etapas consultan servicios externos.",
    "source_archived": false,
    "practical_examples": [
     {
@@ -206992,17 +207012,17 @@
     "api": "optional",
     "local_model": "supported",
     "claude_code": "connector",
-    "codex": "unconfirmed",
-    "antigravity": "unconfirmed",
+    "codex": "project_integration",
+    "antigravity": "project_integration",
     "cost": "choice",
     "hardware": "model_dependent",
     "scope": "Primera prueba con datos ficticios. Consulta las fuentes de instalación y requisitos antes de preparar tu entorno.",
     "api_note": "La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado.",
-    "subscription_note": "El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity.",
+    "subscription_note": "El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity. El complemento de memoria de proyecto enumera Codex CLI y Antigravity CLI. El acceso a la memoria y las llamadas a modelos dependen de la configuración de Hindsight.",
     "local_note": "La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas.",
     "cost_note": "MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias.",
     "hardware_note": "Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio.",
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/hindsightai/hindsight/blob/main/README.md",
@@ -207011,7 +207031,8 @@
      "https://hindsight.ai/oss/sdks/integrations/local-mcp",
      "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2",
      "https://github.com/hindsightai/hindsight/blob/v1.3.2/pyproject.toml",
-     "https://github.com/hindsightai/hindsight/security/advisories"
+     "https://github.com/hindsightai/hindsight/security/advisories",
+     "https://github.com/hindsightai/hindsight/blob/main/README.md#L251-L261"
     ],
     "mode": "software",
     "source_blob_sha": "2f7a33856ca20af2883c34090ba591b0c9169352"
@@ -207234,7 +207255,7 @@
    "doc": "human/fichas/harnessminusminus.md",
    "access": {
     "api": "optional",
-    "local_model": "unconfirmed",
+    "local_model": "not_applicable",
     "claude_code": "not_documented",
     "codex": "project_integration",
     "antigravity": "not_documented",
@@ -207243,10 +207264,10 @@
     "scope": "Ejemplo local offline. Las integraciones de investigación son una ruta aparte.",
     "api_note": "El ejemplo local usa datos sintéticos sin una clave. Los experimentos con un proveedor real pueden requerir credenciales.",
     "subscription_note": "El proyecto documenta un adaptador para el CLI de Codex. Esto acredita una integración de investigación. Verifica la cuenta y sus límites antes de probar con un modelo real. Claude Code y Antigravity quedan por confirmar.",
-    "local_note": "La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.",
+    "local_note": "El ejemplo de reutilización usa datos sintéticos y prescinde de un modelo. Para evaluar un agente real, comprueba por separado la compatibilidad de su proveedor y la ubicación del modelo.",
     "cost_note": "Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.",
     "hardware_note": "Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.",
-    "checked_at": "2026-12-12",
+    "checked_at": "2026-12-14",
     "review": "documented",
     "sources": [
      "https://github.com/microsoft/HarnessMinusMinus/blob/main/README.md",
@@ -207255,7 +207276,8 @@
      "https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/pyproject.toml",
      "https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness",
      "https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824",
-     "https://github.com/microsoft/HarnessMinusMinus/security/advisories"
+     "https://github.com/microsoft/HarnessMinusMinus/security/advisories",
+     "https://github.com/microsoft/HarnessMinusMinus/blob/main/examples/guarded_reuse.mjs"
     ],
     "mode": "software",
     "source_blob_sha": "d449947c1d8cbd1b5f1bfe37d1cc37bf13a430f3"

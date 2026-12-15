@@ -648,7 +648,7 @@ cp claude-token-efficient/profiles/CLAUDE.coding.md your-project/CLAUDE.md` (com
 #### 🧠 grok-plugin-claude-code
 **Etiquetas:** Ejecución ☁️ cloud/API · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 30<br>
 **Qué es:** Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar.<br>
-**Acceso:** API: por confirmar · El coste depende del proveedor o la ruta<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `/plugin marketplace add zachdunn/grok-plugin-claude-code
 /plugin install grok-cc@grok-plugin-claude-code` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión — **Evita si:** solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes<br>
@@ -944,7 +944,7 @@ uv add openai-agents` (comprobar los pasos completos en la ficha).<br>
 #### 📚 Eve
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 6k<br>
 **Qué es:** Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.<br>
-**Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://eve.dev/); no se deduce un paquete por el nombre.<br>
 **Elige si:** quieres mantener las reglas y funciones de un agente junto al código de un proyecto — **Evita si:** necesitas un chat listo para usar sin configurar un proveedor de modelos<br>
 **Más:** [ficha completa](human/fichas/eve.md) · [GitHub](https://github.com/vercel/eve)
@@ -2978,7 +2978,7 @@ npm install @json-render/core @json-render/react` (comprobar los pasos completos
 #### 🪄 Stitch SDK
 **Etiquetas:** Ejecución ☁️ cloud/API · MCP 🔌 · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 1.9k<br>
 **Qué es:** SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y capturas por código.<br>
-**Acceso:** API de IA necesaria · Coste por confirmar<br>
+**Acceso:** API de IA necesaria · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install @google/stitch-sdk` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Automatizar borradores de UI; Conectar herramientas Stitch a un agente mediante proxy MCP — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [AI SDK (Vercel)](human/fichas/vercel-ai.md) · [Stitch Skills](human/fichas/stitch-skills.md) · [design.md](human/fichas/design-md.md)<br>
@@ -8001,7 +8001,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 #### ⚙️ Portkey AI Gateway
 **Etiquetas:** Ejecución 🔀 híbrido · Rol ⚙️ plataforma · Setup 🔴 pesado · ⭐ 13.4k<br>
 **Qué es:** Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.<br>
-**Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
+**Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida — **Evita si:** esperas que la pasarela incluya el coste del modelo al que envías la solicitud<br>
 **Más:** [ficha completa](human/fichas/portkey-gateway.md) · [GitHub](https://github.com/Portkey-AI/gateway)

@@ -12,7 +12,7 @@ role=app · exec=local · setup=easy · mcp=False · prov=— · tags=scraping,r
 - API de IA: API de IA opcional. Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies
 - Claude Code: Integración documentada por el proyecto
 - Codex: Integración documentada por el proyecto
-- Antigravity: Compatibilidad por confirmar
+- Antigravity: Integración no documentada
 - Modelos locales: La función básica no necesita un modelo. El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial
 - Coste: El coste depende del proveedor o la ruta. Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies
 - Equipo: Preparación según la ruta elegida. Agente con terminal; uv; sesiones de sitios solo cuando corresponda
@@ -41,9 +41,9 @@ role=app · exec=local · setup=easy · mcp=False · prov=— · tags=scraping,d
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. No requiere modelo; almacenamiento, navegador y servidor son recursos propios
 - Claude Code: Compatibilidad por confirmar
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: La función básica no necesita un modelo. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La captura y el archivo de páginas no necesitan un modelo de lenguaje para la función básica.
 - Coste: Sin pago a un modelo en la ruta básica. No requiere modelo; almacenamiento, navegador y servidor son recursos propios
 - Equipo: Preparación según la ruta elegida. Docker o dependencias nativas; directorio persistente; espacio en disco
 **Repo:** https://github.com/ArchiveBox/ArchiveBox

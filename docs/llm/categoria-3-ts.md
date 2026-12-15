@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Repo:** https://github.com/vercel/eve · Apache-2.0 · nivel 2 · 63/100
 - **Qué es:** Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.
 - **Cuándo elegirlo:** Quieres mantener las reglas y funciones de un agente junto al código de un proyecto. Evítalo si necesitas un chat listo para usar sin configurar un proveedor de modelos.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; TypeScript, package.json; API de IA: sí; Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional..
+- **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; TypeScript, package.json; hardware model_dependent; API de IA: opcional; Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://eve.dev/
 - **Primera prueba propuesta (no ejecutada):** Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio. Éxito: La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia.
 - **Riesgos y avisos:** La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve.

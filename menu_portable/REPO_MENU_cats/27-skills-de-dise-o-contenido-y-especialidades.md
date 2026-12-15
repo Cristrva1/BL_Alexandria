@@ -347,10 +347,10 @@ role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=skills
 **Stack:** Agente con visión y generación de imagen; Blender para modelado propio; presupuesto
 **Acceso y costes:**
 - API de IA: API de IA opcional. Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio
-- Claude Code: Compatibilidad por confirmar
+- Claude Code: Integración no documentada
 - Codex: Dentro del agente: skills o instrucciones
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelo local no documentado. El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados
+- Antigravity: Integración no documentada
+- Modelos locales: Modelo local no documentado. Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo.
 - Coste: El coste depende del proveedor o la ruta. Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio
 - Equipo: Preparación según la ruta elegida. Agente con visión y generación de imagen; Blender para modelado propio; presupuesto
 **Repo:** https://github.com/achimala/dream-loop
@@ -442,9 +442,9 @@ role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=skills
 **Acceso y costes:**
 - API de IA: Sin clave propia de API de IA en la ruta básica. Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios
 - Claude Code: Dentro del agente: skills o instrucciones
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: La función básica no necesita un modelo. El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles
+- Codex: Dentro del agente: skills o instrucciones
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas.
 - Coste: Consumo del agente que ya utilizas. Usa el agente anfitrión y recursos del proyecto; no incluye modelos ni APIs de medios
 - Equipo: Preparación según la ruta elegida. Claude Code; proyecto o pantalla de prueba; herramientas de navegador según tarea
 **Repo:** https://github.com/AThevon/genjutsu

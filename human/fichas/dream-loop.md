@@ -47,14 +47,14 @@ Estado en GitHub: activo · último push 2026-09-09 · licencia declarada MIT (c
 | Pregunta | Respuesta |
 |---|---|
 | API de IA | API de IA opcional. Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio |
-| Claude Code | Compatibilidad por confirmar |
+| Claude Code | Integración no documentada |
 | Codex | Dentro del agente: skills o instrucciones |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | Modelo local no documentado. El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados |
+| Antigravity | Integración no documentada |
+| Modelos locales | Modelo local no documentado. Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo. |
 | Coste | El coste depende del proveedor o la ruta. Necesita generación de imagen incluida en el host o vía API y consumo del agente; Blender usa equipo propio |
 | Equipo | Preparación según la ruta elegida. Agente con visión y generación de imagen; Blender para modelado propio; presupuesto |
 
-El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados
+El autor describe su experiencia con Codex. Menciona un modelo Claude como posibilidad, sin documentar una integración con Claude Code o Antigravity.
 
 ## Cómo empezar
 
@@ -118,7 +118,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 

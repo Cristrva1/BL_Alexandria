@@ -259,7 +259,7 @@ role=library · exec=hybrid · setup=medium · mcp=False · prov=— · tags=uso
 - Claude Code: Integración no documentada
 - Codex: Integración documentada por el proyecto
 - Antigravity: Integración no documentada
-- Modelos locales: Ejecución con modelos locales por confirmar. La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real.
+- Modelos locales: La función básica no necesita un modelo. El ejemplo de reutilización usa datos sintéticos y prescinde de un modelo. Para evaluar un agente real, comprueba por separado la compatibilidad de su proveedor y la ubicación del modelo.
 - Coste: El coste depende del proveedor o la ruta. Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos.
 - Equipo: Equipo normal; revisar dependencias. Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación.
 **Repo:** https://github.com/microsoft/HarnessMinusMinus
@@ -659,13 +659,13 @@ role=platform · exec=hybrid · setup=heavy · mcp=False · prov=—
 **Qué es:** Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.
 **Stack:** TypeScript, Dockerfile, package.json
 **Acceso y costes:**
-- API de IA: API de IA necesaria. La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.
+- API de IA: Depende de la ruta elegida. La pasarela necesita un destino para la inferencia. Los proveedores alojados pueden exigir una clave. El adaptador para Ollama permite elegir un servidor propio y depende de cómo se haya protegido.
 - Claude Code: Integración no documentada
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
-- Modelos locales: Ejecución con modelos locales por confirmar. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
-- Coste: Consumo de APIs o servicios. La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento.
-- Equipo: Equipo normal; revisar dependencias. Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba.
+- Modelos locales: Modelos locales documentados. El adaptador de Ollama permite enviar solicitudes a un servidor de modelos propio al que tenga acceso la pasarela. La ubicación de la pasarela también determina por dónde pasan los datos.
+- Coste: El coste depende del proveedor o la ruta. El coste depende de la pasarela, del servidor que aloja el modelo y de las condiciones de cada proveedor.
+- Equipo: Equipo normal; revisar dependencias. Node.js con npm o un contenedor compatible. El servidor que ejecuta el modelo debe contar con recursos suficientes.
 **Repo:** https://github.com/Portkey-AI/gateway
 
 **Instalación** [?]:

@@ -58,13 +58,13 @@ Estado en GitHub: activo · último push 2026-11-12 · última versión publicad
 |---|---|
 | API de IA | API de IA opcional. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia |
 | Claude Code | Dentro del agente: skills o instrucciones |
-| Codex | Compatibilidad por confirmar |
+| Codex | Depende del recurso o la configuración |
 | Antigravity | Depende del recurso o la configuración |
 | Modelos locales | Modelos locales documentados. El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente |
 | Coste | El coste depende del proveedor o la ruta. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia |
 | Equipo | Preparación según la ruta elegida. Claude Code; dependencias del estilo; material propio; Kokoro según voz |
 
-El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente
+El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente. Codex CLI con generación de imágenes figura como opción para tres estilos. El alcance documentado se limita a esa etapa del trabajo.
 
 ## Cómo empezar
 
@@ -131,11 +131,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md)
+- [Fuente 2](https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md#L107)
 
 ---
 

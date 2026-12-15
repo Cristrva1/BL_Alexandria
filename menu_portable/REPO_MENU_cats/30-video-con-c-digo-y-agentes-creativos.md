@@ -192,7 +192,7 @@ role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=progra
 **Acceso y costes:**
 - API de IA: API de IA opcional. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia
 - Claude Code: Dentro del agente: skills o instrucciones
-- Codex: Compatibilidad por confirmar
+- Codex: Depende del recurso o la configuración
 - Antigravity: Depende del recurso o la configuración
 - Modelos locales: Modelos locales documentados. El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente
 - Coste: El coste depende del proveedor o la ruta. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia

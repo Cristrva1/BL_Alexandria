@@ -5520,6 +5520,7 @@
    "routes": [
     "claude",
     "codex",
+    "antigravity",
     "local_model",
     "api"
    ],
@@ -6080,6 +6081,7 @@
    ],
    "routes": [
     "claude",
+    "codex",
     "api"
    ],
    "source_archived": false,
@@ -13554,8 +13556,7 @@
     "claude",
     "codex",
     "antigravity",
-    "api",
-    "review"
+    "api"
    ],
    "source_archived": false,
    "puntuacion": 50,
@@ -18292,8 +18293,9 @@
     "skills"
    ],
    "routes": [
+    "no_api",
     "claude",
-    "review"
+    "api"
    ],
    "source_archived": false,
    "puntuacion": 33,
@@ -21135,7 +21137,8 @@
    "github_checked": "2026-11-14",
    "routes": [
     "no_api",
-    "claude"
+    "claude",
+    "codex"
    ],
    "goals": [
     "web",
@@ -25706,6 +25709,8 @@
    "github_checked": "2026-11-14",
    "routes": [
     "claude",
+    "codex",
+    "antigravity",
     "local_model",
     "api"
    ],
@@ -26263,6 +26268,7 @@
    "routes": [
     "claude",
     "codex",
+    "antigravity",
     "local_model",
     "api"
    ],
@@ -39963,6 +39969,7 @@
    "source_archived": false,
    "nivel": "ligero",
    "routes": [
+    "local_model",
     "api"
    ],
    "puntuacion": 52,
@@ -40139,6 +40146,8 @@
    "source_archived": false,
    "nivel": "ligero",
    "routes": [
+    "no_api",
+    "local_model",
     "api"
    ],
    "puntuacion": 63,
@@ -40422,6 +40431,7 @@
     "no_api",
     "claude",
     "codex",
+    "local_model",
     "api"
    ],
    "puntuacion": 71,
@@ -41807,6 +41817,8 @@
    "routes": [
     "no_api",
     "claude",
+    "codex",
+    "antigravity",
     "local_model",
     "api"
    ],

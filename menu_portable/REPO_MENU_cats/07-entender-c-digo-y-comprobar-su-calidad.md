@@ -527,12 +527,12 @@ role=skill · exec=hybrid · setup=medium · mcp=False · prov=—
 **Qué es:** Revisa cambios de código con reglas y un informe guiado, usando su propio proveedor de IA o el asistente de programación que ya tienes.
 **Stack:** Go, Makefile, go.mod, package.json
 **Acceso y costes:**
-- API de IA: API de IA opcional. El modo delegado usa el acceso del asistente. Para el modo nativo se configura y autentica un proveedor aparte.
+- API de IA: API de IA opcional. El modo delegado usa el acceso de tu asistente. El modo nativo permite elegir un proveedor alojado o un servidor local compatible.
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Integración no documentada
-- Modelos locales: Ejecución con modelos locales por confirmar. No se ha comprobado una ruta local completa; la ficha se limita al modo delegado.
-- Coste: El coste depende del proveedor o la ruta. En modo delegado consumes el acceso y los límites de Claude Code o Codex. En modo nativo se configura el proveedor de OCR y su facturación por separado.
+- Modelos locales: Modelos locales documentados. En el modo nativo, el proyecto documenta Ollama en el equipo como proveedor personalizado compatible con la interfaz de OpenAI. Confirma el modelo y revisa qué otras etapas consultan servicios externos.
+- Coste: El coste depende del proveedor o la ruta. El modo delegado consume los recursos de tu asistente. El coste del modo nativo depende del proveedor o servidor elegido.
 - Equipo: Preparación según la ruta elegida. Git 2.41 o superior, la CLI ocr y un cliente apropiado para la ruta delegada.
 **Repo:** https://github.com/alibaba/open-code-review
 

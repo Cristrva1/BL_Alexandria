@@ -119,7 +119,7 @@ _Catálogos de skills, plugins y métodos generales de desarrollo. Elige según 
 | [claude-code-hooks-mastery](human/fichas/claude-code-hooks-mastery.md) | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar comprobaciones en su flujo de trabajo. | API de IA opcional | 📂 catálogo/recurso | 🟢 fácil |
 | [agent-toolkit](human/fichas/agent-toolkit.md) | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code en tareas de desarrollo, documentación y planificación. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [OpenClaw Agent Skills](human/fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
-| [grok-plugin-claude-code](human/fichas/grok-plugin-claude-code.md) | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar. | API: por confirmar | 🎨 skill/prompt | 🟢 fácil |
+| [grok-plugin-claude-code](human/fichas/grok-plugin-claude-code.md) | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar. | API de IA opcional | 🎨 skill/prompt | 🟢 fácil |
 | [HUMANS.md Plugins](human/fichas/humans-md-plugins.md) | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
 
 ## 🕸️ 3. Construir agentes y coordinar equipos de IA
@@ -160,7 +160,7 @@ _Frameworks, builders visuales y experimentos de coordinación. Separa la base t
 | [AI SDK (Vercel)](human/fichas/vercel-ai.md) | Toolkit TypeScript de Vercel para apps con IA: streaming, herramientas, agentes y UI de chat. | Depende de la ruta elegida | 📚 librería/SDK | 🟢 fácil |
 | [Microsoft Agent Framework](human/fichas/agent-framework.md) | Framework de Microsoft para agentes y workflows multiagente en Python y .NET, sucesor de AutoGen y Semantic Kernel. | Depende de la ruta elegida | 🧩 motor/runtime | 🟡 medio |
 | [langchain4j](human/fichas/langchain4j.md) | Biblioteca de Java para integrar LLM, herramientas, agentes, RAG y almacenes vectoriales en aplicaciones de la JVM. | Depende de la ruta elegida | 📚 librería/SDK | 🟡 medio |
-| [Eve](human/fichas/eve.md) | Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git. | API de IA necesaria | 📚 librería/SDK | 🟡 medio |
+| [Eve](human/fichas/eve.md) | Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [LangGraph.js](human/fichas/langgraphjs.md) | Versión TypeScript de LangGraph para agentes con estado como grafos en Node o el navegador. | API de IA opcional | 🧩 motor/runtime | 🟡 medio |
 
 ### Builders visuales y plataformas de agentes
@@ -1317,7 +1317,7 @@ _Servidores de inferencia, gateways, evaluación, trazas y control de contexto. 
 | [SGLang](human/fichas/sglang.md) | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🔴 pesado |
 | [claude-code-router](human/fichas/claude-code-router.md) | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes mediante un punto de control local. | Depende de la ruta elegida | ⚙️ plataforma | 🔴 pesado |
 | [TensorRT-LLM](human/fichas/tensorrt-llm.md) | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de lenguaje con kernels y runtimes especializados. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
-| [Portkey AI Gateway](human/fichas/portkey-gateway.md) | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes. | API de IA necesaria | ⚙️ plataforma | 🔴 pesado |
+| [Portkey AI Gateway](human/fichas/portkey-gateway.md) | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes. | Depende de la ruta elegida | ⚙️ plataforma | 🔴 pesado |
 | [Xinference](human/fichas/xinference.md) | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings, reranking, imagen, audio y vídeo, con API compatible con OpenAI y varios motores. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟡 medio |
 | [BentoML](human/fichas/bentoml.md) | Framework Python para convertir modelos y pipelines de IA en APIs de producción, con empaquetado en imágenes Docker y despliegue reproducible. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [GPUStack](human/fichas/gpustack.md) | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o TensorRT-LLM, expone APIs compatibles con OpenAI y aprovisiona instancias GPU. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🔴 pesado |

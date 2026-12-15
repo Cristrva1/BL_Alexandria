@@ -64,7 +64,7 @@ Grupo **TTS ligero y rápido**: edge-tts ocupa la posición 1 de 3 (recomendado)
 | Codex | Integración no documentada |
 | Antigravity | Integración no documentada |
 | Modelos locales | Modelo local no documentado. No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz |
-| Coste | Coste por confirmar. Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA |
+| Coste | Coste por confirmar. En 2024 el mantenedor describió el uso básico sin cargo e indicó que desconocía los límites exactos. La herramienta usa el servicio en línea de Edge. Queda por confirmar la tarifa aplicable hoy y las condiciones de Microsoft para tu uso. |
 | Equipo | Preparación según la ruta elegida. Python y pipx; internet; texto no sensible |
 
 No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz
@@ -137,11 +137,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/rany2/edge-tts/blob/master/README.md)
+- [Fuente 2](https://github.com/rany2/edge-tts/issues/201)
 
 ---
 

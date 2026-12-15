@@ -36,13 +36,13 @@ Estado en GitHub: activo · último push 2026-11-22 · última versión publicad
 
 | Pregunta | Respuesta |
 |---|---|
-| API de IA | API de IA necesaria. La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo. |
+| API de IA | API de IA opcional. El ejemplo con Ollama usa un servidor en el equipo sin clave de un proveedor remoto. Los proveedores alojados y AI Gateway requieren su propia autenticación. |
 | Claude Code | Integración no documentada |
 | Codex | Integración no documentada |
 | Antigravity | Integración no documentada |
-| Modelos locales | Ejecución con modelos locales por confirmar. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo. |
-| Coste | Consumo de APIs o servicios. La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento. |
-| Equipo | Equipo normal; revisar dependencias. Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional. |
+| Modelos locales | Modelos locales documentados. La guía incluye modelos servidos localmente con Ollama, LM Studio, llama.cpp o vLLM a través de la interfaz de chat de OpenAI. Elige un modelo compatible con las herramientas y el tamaño de contexto que necesita el agente. |
+| Coste | El coste depende del proveedor o la ruta. Puedes usar un servidor propio. Los servicios de modelos, alojamiento y almacenamiento se cobran según el proveedor elegido. |
+| Equipo | Memoria y GPU según el modelo. Node.js con npm. En la ruta local, revisa memoria y contexto del modelo. Con un proveedor alojado, comprueba las credenciales. |
 
 Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.
 
@@ -101,13 +101,14 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-22. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/vercel/eve/blob/5c52fbff40d90e55ef1aa27daa467c298479b374/README.md)
 - [Fuente 2](https://eve.dev/)
 - [Fuente 3](https://github.com/vercel/eve/blob/main/LICENSE)
+- [Fuente 4](https://github.com/vercel/eve/blob/main/docs/agent-config.md)
 
 ---
 

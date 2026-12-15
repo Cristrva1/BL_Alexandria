@@ -326,8 +326,8 @@ role=library · exec=cloud · setup=easy · mcp=False · prov=— · tags=automa
 - API de IA: Depende de la ruta elegida. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelos locales documentados. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración
+- Antigravity: Dentro del agente: skills o instrucciones
+- Modelos locales: Modelos locales documentados. Algunas configuraciones de CrewAI admiten un modelo local. La conexión del agente de programación es independiente del modelo de ejecución.
 - Coste: El coste depende del proveedor o la ruta. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte
 - Equipo: Preparación según la ruta elegida. Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio
 **Repo:** https://github.com/crewAIInc/crewAI
@@ -447,13 +447,13 @@ role=library · exec=hybrid · setup=medium · mcp=False · prov=—
 **Qué es:** Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.
 **Stack:** TypeScript, package.json
 **Acceso y costes:**
-- API de IA: API de IA necesaria. La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.
+- API de IA: API de IA opcional. El ejemplo con Ollama usa un servidor en el equipo sin clave de un proveedor remoto. Los proveedores alojados y AI Gateway requieren su propia autenticación.
 - Claude Code: Integración no documentada
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
-- Modelos locales: Ejecución con modelos locales por confirmar. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
-- Coste: Consumo de APIs o servicios. La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento.
-- Equipo: Equipo normal; revisar dependencias. Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional.
+- Modelos locales: Modelos locales documentados. La guía incluye modelos servidos localmente con Ollama, LM Studio, llama.cpp o vLLM a través de la interfaz de chat de OpenAI. Elige un modelo compatible con las herramientas y el tamaño de contexto que necesita el agente.
+- Coste: El coste depende del proveedor o la ruta. Puedes usar un servidor propio. Los servicios de modelos, alojamiento y almacenamiento se cobran según el proveedor elegido.
+- Equipo: Memoria y GPU según el modelo. Node.js con npm. En la ruta local, revisa memoria y contexto del modelo. Con un proveedor alojado, comprueba las credenciales.
 **Repo:** https://github.com/vercel/eve
 
 **Instalación** [?]:
@@ -1116,9 +1116,9 @@ role=library · exec=hybrid · setup=easy · mcp=False · prov=openai,anthropic,
 **Acceso y costes:**
 - API de IA: Depende de la ruta elegida. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados
 - Claude Code: Dentro del agente: skills o instrucciones
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelo local no documentado. El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración no documentada
+- Modelos locales: Modelo local no documentado. Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo.
 - Coste: El coste depende del proveedor o la ruta. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados
 - Equipo: Preparación según la ruta elegida. Node.js; proyecto TypeScript; paquete del proveedor
 **Repo:** https://github.com/vercel/ai

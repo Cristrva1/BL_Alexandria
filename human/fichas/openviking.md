@@ -49,12 +49,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 | API de IA | Depende de la ruta elegida. La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth |
 | Claude Code | Integración documentada por el proyecto |
 | Codex | Integración documentada por el proyecto |
-| Antigravity | Compatibilidad por confirmar |
+| Antigravity | Integración documentada por el proyecto |
 | Modelos locales | Modelos locales documentados. El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks |
 | Coste | El coste depende del proveedor o la ruta. La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth |
 | Equipo | Preparación según la ruta elegida. uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins |
 
-El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks
+El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks. El proyecto documenta un complemento de contexto para Antigravity que permite recuperar información entre sesiones y proyectos. Revisa el alcance de las memorias que compartes.
 
 ## Cómo empezar
 
@@ -120,11 +120,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/volcengine/OpenViking/blob/main/README.md)
+- [Fuente 2](https://docs.openviking.ai/en/agent-integrations/25-antigravity)
 
 ---
 

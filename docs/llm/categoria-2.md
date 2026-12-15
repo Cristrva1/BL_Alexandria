@@ -518,7 +518,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Repo:** https://github.com/zachdunn/grok-plugin-claude-code · MIT · nivel 1 · 33/100
 - **Qué es:** Plugin no oficial de zachdunn (MIT) para Claude Code que delega tareas en Grok CLI de xAI. Versión v0.2.0; último cambio en junio de 2026.
 - **Cuándo elegirlo:** Ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión. Evítalo si solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: unconfirmed; Claude Code; Grok CLI instalado y autenticado; Node.js.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: opcional; Claude Code; Grok CLI instalado y autenticado; Node.js.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md
 
   ```text
@@ -527,7 +527,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Ejecuta la comprobación setup del plugin antes de delegar una tarea de prueba Éxito: El diagnóstico confirma que puede localizar y utilizar el CLI de Grok
 - **Combina con:** `claude-code` [20/terminal], `codex-plugin-cc`, `codex` [20/terminal]
-- **Riesgos y avisos:** Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README.
+- **Riesgos y avisos:** Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

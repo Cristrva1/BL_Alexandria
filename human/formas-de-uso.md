@@ -6,14 +6,14 @@ Estas rutas se pueden combinar con un objetivo o categoría. Revisa la ficha: ca
 
 | Ruta | Repos | Abrir |
 |---|---:|---|
-| Sin clave de API de IA | 885 | [Explorar](../docs/index.html#/explorar?route=no_api) |
+| Sin clave de API de IA | 887 | [Explorar](../docs/index.html#/explorar?route=no_api) |
 | Con Claude Code | 259 | [Explorar](../docs/index.html#/explorar?route=claude) |
-| Con Codex | 225 | [Explorar](../docs/index.html#/explorar?route=codex) |
-| Con Antigravity | 165 | [Explorar](../docs/index.html#/explorar?route=antigravity) |
-| Con modelos locales | 268 | [Explorar](../docs/index.html#/explorar?route=local_model) |
-| Con API de IA | 298 | [Explorar](../docs/index.html#/explorar?route=api) |
+| Con Codex | 229 | [Explorar](../docs/index.html#/explorar?route=codex) |
+| Con Antigravity | 169 | [Explorar](../docs/index.html#/explorar?route=antigravity) |
+| Con modelos locales | 271 | [Explorar](../docs/index.html#/explorar?route=local_model) |
+| Con API de IA | 299 | [Explorar](../docs/index.html#/explorar?route=api) |
 | Leer y aprender | 63 | [Explorar](../docs/index.html#/explorar?route=reference) |
-| Requisitos por confirmar | 3 | [Explorar](../docs/index.html#/explorar?route=review) |
+| Requisitos por confirmar | 1 | [Explorar](../docs/index.html#/explorar?route=review) |
 
 ## Requisitos por confirmar
 

@@ -268,7 +268,7 @@ role=library · exec=cloud · setup=easy · mcp=False · prov=— · tags=tts,sp
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
 - Modelos locales: Modelo local no documentado. No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz
-- Coste: Coste por confirmar. Usa el servicio online de Microsoft Edge sin pedir una clave propia en el ejemplo; no se confirma garantía de coste, cuota o SLA
+- Coste: Coste por confirmar. En 2024 el mantenedor describió el uso básico sin cargo e indicó que desconocía los límites exactos. La herramienta usa el servicio en línea de Edge. Queda por confirmar la tarifa aplicable hoy y las condiciones de Microsoft para tu uso.
 - Equipo: Preparación según la ruta elegida. Python y pipx; internet; texto no sensible
 **Repo:** https://github.com/rany2/edge-tts
 

@@ -825,9 +825,9 @@ role=app · exec=hybrid · setup=medium · mcp=True · prov=local · tags=agente
 **Acceso y costes:**
 - API de IA: Depende de la ruta elegida. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas
 - Claude Code: Integración documentada por el proyecto
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelos locales documentados. El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración documentada por el proyecto
+- Modelos locales: Modelos locales documentados. El modo de preguntas admite un servidor de modelos local. Revisa por separado los requisitos del agente de reconstrucción.
 - Coste: El coste depende del proveedor o la ruta. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas
 - Equipo: Preparación según la ruta elegida. Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba
 **Repo:** https://github.com/storytold/craft-anything

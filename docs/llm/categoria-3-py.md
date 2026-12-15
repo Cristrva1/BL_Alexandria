@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Crea una crew que investiga y luego redacta una comparación de dos productos Éxito: Puedes revisar la salida y las fuentes de cada tarea
 - **Combina con:** `mem0` [6/memoria], `langfuse` [23/observabilidad], `fastmcp` [5/sdk], `500-ai-agents-projects` [19/guias], `ai-engineering-hub` [19/guias], `copilotkit` [9/ia-ui]
 - **Alternativas:** `langgraph`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`, `metagpt`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y….
 
 ### Deep Agents (`deepagents`)
 

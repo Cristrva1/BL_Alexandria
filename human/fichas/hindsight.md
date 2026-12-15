@@ -59,13 +59,13 @@ Grupo **Capas de memoria para apps y agentes de IA**: Hindsight ocupa la posici�
 |---|---|
 | API de IA | API de IA opcional. La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado. |
 | Claude Code | Herramienta MCP para el agente |
-| Codex | Compatibilidad por confirmar |
-| Antigravity | Compatibilidad por confirmar |
+| Codex | Integración documentada por el proyecto |
+| Antigravity | Integración documentada por el proyecto |
 | Modelos locales | Modelos locales documentados. La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas. |
 | Coste | El coste depende del proveedor o la ruta. MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias. |
 | Equipo | Memoria y GPU según el modelo. Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio. |
 
-El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity.
+El proyecto documenta una conexión MCP para Claude. Esa sesión abre herramientas de memoria y el modelo que procesa los recuerdos se configura en Hindsight. Compatibilidad por confirmar con Codex y Antigravity. El complemento de memoria de proyecto enumera Codex CLI y Antigravity CLI. El acceso a la memoria y las llamadas a modelos dependen de la configuración de Hindsight.
 
 ## Cómo empezar
 
@@ -131,7 +131,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-12-11. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
@@ -142,6 +142,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 5](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
 - [Fuente 6](https://github.com/hindsightai/hindsight/blob/v1.3.2/pyproject.toml)
 - [Fuente 7](https://github.com/hindsightai/hindsight/security/advisories)
+- [Fuente 8](https://github.com/hindsightai/hindsight/blob/main/README.md#L251-L261)
 
 ---
 
