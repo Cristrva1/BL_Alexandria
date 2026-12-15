@@ -146,14 +146,26 @@ def scan_score() -> None:
     console.print(f"Wrote {output}")
 
 
+def _quality_command(function):
+    """Una consulta no debe finalizar por accidente una escritura interrumpida."""
+    @wraps(function)
+    def locked(*args, **kwargs):
+        try:
+            with catalog_update(ProjectPaths.load().project_root, recover=kwargs.get("mostrar") is None):
+                return function(*args, **kwargs)
+        except ValueError as error:
+            raise typer.BadParameter(str(error)) from error
+    return locked
+
+
 @app.command("score")
-@catalog_command
+@_quality_command
 def score_command(
     refrescar: Annotated[bool, typer.Option("--refrescar", help="Vuelve a pedir todas las métricas aunque la caché esté vigente.")] = False,
     sin_red: Annotated[bool, typer.Option("--sin-red", help="Solo puntúa con la caché de data/metricas/cache (no llama a ninguna API).")] = False,
     ids: Annotated[list[str] | None, typer.Option("--id", help="Limita la obtención de métricas a estos ids (la puntuación se recalcula para todos).")] = None,
     solo_ids: Annotated[bool, typer.Option("--solo-ids", help="Publica solo los ids indicados y usa toda la caché válida para compararlos.")] = False,
-    mostrar: Annotated[str | None, typer.Option("--mostrar", help="Imprime el desglose de un id.")] = None,
+    mostrar: Annotated[str | None, typer.Option("--mostrar", help="Calcula un desglose con la caché, sin red ni escritura.")] = None,
 ) -> None:
     """Métricas públicas + rúbrica de calidad (0-100) para cada repo del catálogo.
 
@@ -165,41 +177,39 @@ def score_command(
 
     from repo_intelligence.quality import metrics as metrics_mod
     from repo_intelligence.quality import score as score_mod
+    from repo_intelligence.quality.projections import read_pair
 
     root = ProjectPaths.load().project_root
     config = score_mod.load_config(root)
-    compact = _json.loads((root / "INDICE_IA.json").read_text(encoding="utf8"))
-    detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
+    compact, detail_doc = read_pair(root)
+    detail = detail_doc["repos"]
     targets = metrics_mod.catalog_targets(compact, detail)
     selected = set(ids or [])
     chosen = [t for t in targets if not selected or t["id"] in selected]
-    if solo_ids:
-        if not selected:
-            raise typer.BadParameter("--solo-ids requiere al menos un --id.")
-        if unknown := selected - {t["id"] for t in chosen}:
-            raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
+    if solo_ids and not selected:
+        raise typer.BadParameter("--solo-ids requiere al menos un --id.")
+    required = selected | ({mostrar} if mostrar is not None else set())
+    available = {t["id"] for t in targets}
+    if unknown := required - available:
+        raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
     metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_target_cache(root, t))}
-    if not sin_red:
+    if mostrar is None and not sin_red:
         metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected), log=console.print))
-    if solo_ids and (missing := selected - {rid for rid, capture in metrics.items() if not capture.get("error")}):
-        raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(missing))}")
+    missing = available - {rid for rid, capture in metrics.items() if not capture.get("error")}
+    if missing:
+        typer.echo(f"Sin métricas ({len(missing)}): {', '.join(sorted(missing))}", err=True)
+        if invalid := required & missing:
+            raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(invalid))}")
     today = _now()[:10]
     membership = score_mod.load_groups(root)
     scores = score_mod.score_all(metrics, compact, detail, config, membership, today=today)
+    if mostrar is not None:
+        console.print_json(_json.dumps(scores[mostrar], ensure_ascii=False))
+        return
     if solo_ids:
         scores = {rid: scores[rid] for rid in selected}
     out, n = score_mod.publish_scores(root, scores, config, today, reconcile_all=not solo_ids)
-    errors = sorted(i for i, m in metrics.items() if m.get("error"))
     console.print(f"Puntuados {n} repos. Escrito {out}")
-    if (not solo_ids or not selected.isdisjoint(membership)) and (root / "curation" / "grupos.yaml").exists():
-        from repo_intelligence.quality import similar as similar_mod
-
-        groups = similar_mod.rebuild(root, today)
-        console.print(f"Grupos de similares reordenados: {len(groups)}")
-    if errors:
-        console.print(f"[yellow]Sin métricas ({len(errors)}):[/yellow] {', '.join(errors[:30])}")
-    if mostrar and mostrar in scores:
-        console.print_json(_json.dumps(scores[mostrar], ensure_ascii=False))
 
 
 @app.command("candidatos-retiro")
@@ -252,7 +262,7 @@ def grupos_command(
 
 
 @app.command("complejidad")
-@catalog_command
+@_quality_command
 def complejidad_command(
     mostrar: Annotated[str | None, typer.Option("--mostrar", help="Muestra nivel y motivos de un id.")] = None,
 ) -> None:
@@ -262,11 +272,19 @@ def complejidad_command(
     from repo_intelligence.quality import complexity as cx
 
     root = ProjectPaths.load().project_root
+    if mostrar is not None:
+        from repo_intelligence.core.catalog import is_public_repo
+        from repo_intelligence.quality.projections import read_pair
+
+        compact, detail = read_pair(root)
+        entry = next((r for r in compact["repos"] if r["id"] == mostrar and is_public_repo(r)), None)
+        if not entry or mostrar not in detail["repos"]:
+            raise typer.BadParameter(f"Id sin ficha pública: {mostrar}")
+        level = cx.resolve(mostrar, entry, detail["repos"][mostrar], cx.load_overrides(root))
+        console.print_json(_json.dumps(level, ensure_ascii=False))
+        return
     dist = cx.apply_all(root)
     console.print("Complejidad: " + " · ".join(f"{n} {cx.NAMES[n]}: {dist.get(n, 0)}" for n in (1, 2, 3, 4)))
-    if mostrar:
-        detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
-        console.print_json(_json.dumps(detail.get(mostrar, {}).get("complejidad_detalle"), ensure_ascii=False))
 
 
 @app.command()

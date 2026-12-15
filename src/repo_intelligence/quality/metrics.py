@@ -529,28 +529,39 @@ def load_cache(root: Path, rid: str) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
-def load_target_cache(root: Path, target: dict) -> dict | None:
-    """Lee la última captura válida para la fuente canónica del target."""
-    cached = load_cache(root, target["id"])
-    if not cached or not cached.get("fecha") or cached.get("error"):
-        return None
+def matches_target(capture: dict | None, target: dict) -> bool:
+    """El archivo por id puede pertenecer a un dueño, espejo o proveedor anterior."""
+    if not isinstance(capture, dict) or capture.get("id") != target["id"] or capture.get("error"):
+        return False
+    try:
+        datetime.fromisoformat(capture["fecha"])
+    except (KeyError, TypeError, ValueError):
+        return False
     provider = target.get("provider")
     if provider:
-        if cached.get("gh") or cached.get("proveedor_metricas", provider) != provider:
-            return None
-        if cached.get("full_name", target["source"]).casefold() != target["source"].casefold():
-            return None
-    elif cached.get("proveedor_metricas") not in (None, "github"):
+        return (capture.get("proveedor_metricas") == provider and not capture.get("gh")
+                and isinstance(capture.get("full_name"), str)
+                and capture["full_name"].casefold() == target["source"].casefold())
+    return (capture.get("proveedor_metricas") in (None, "github")
+            and isinstance(capture.get("gh"), str)
+            and capture["gh"].casefold() == target["gh"].casefold()
+            and ("full_name" not in capture or (isinstance(capture["full_name"], str)
+                 and capture["full_name"].casefold() == target["gh"].casefold())))
+
+
+def load_target_cache(root: Path, target: dict) -> dict | None:
+    """Lee la última captura válida para la fuente canónica del target."""
+    try:
+        cached = load_cache(root, target["id"])
+    except (json.JSONDecodeError, UnicodeDecodeError):
         return None
-    elif cached.get("gh", target["gh"]).casefold() != target["gh"].casefold():
-        return None
-    return cached
+    return cached if matches_target(cached, target) else None
 
 
 def save_cache(root: Path, rid: str, data: dict) -> None:
     path = root / CACHE_DIR / f"{rid}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    staged = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False)
+    staged = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", newline="\n", dir=path.parent, delete=False)
     staged_path = Path(staged.name)
     try:
         with staged:
@@ -592,6 +603,8 @@ def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = Fa
 
     def record(target: dict, result: dict) -> None:
         rid = target["id"]
+        if not result.get("error") and not matches_target(result, target):
+            result = incomplete(target, "identidad o fecha de captura inválida")
         if result.get("error"):
             cached = load_target_cache(root, target)
             if cached is not None:
@@ -603,6 +616,8 @@ def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = Fa
 
     def github_metrics(t: dict, node: dict) -> dict:
         fn = node["nameWithOwner"]
+        if fn.casefold() != t["gh"].casefold():
+            raise MetricsError("La identidad devuelta por GitHub no coincide con el catálogo")
         contribs = contributors(fn, gh)
         m = summarize(node, contribs, now)
         upstream = derived.get(t["id"])

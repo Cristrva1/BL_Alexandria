@@ -15,6 +15,7 @@ import json
 from datetime import date
 from pathlib import Path
 
+from repo_intelligence.core.io import catalog_update
 from repo_intelligence.quality import metrics as mx
 
 UMBRAL = 45.0
@@ -25,8 +26,13 @@ def _load(path: Path, default):
 
 
 def evaluate(root: Path, *, threshold: float = UMBRAL, today: str | None = None) -> dict:
-    today = today or date.today().isoformat()
+    with catalog_update(root):
+        return _evaluate(root, threshold=threshold, today=today or date.today().isoformat())
+
+
+def _evaluate(root: Path, *, threshold: float, today: str) -> dict:
     compact = _load(root / "INDICE_IA.json", {"repos": []})
+    targets = {t["id"]: t for t in mx.catalog_targets(compact, {})}
     scores = _load(root / "data" / "metricas" / "puntuaciones.json", {"repos": {}})["repos"]
     groups = _load(root / "data" / "grupos.json", {"grupos": []})["grupos"]
     retired = {r.get("id") for r in _load(root / "data" / "retired.json", {"repos": []}).get("repos", [])}
@@ -41,12 +47,17 @@ def evaluate(root: Path, *, threshold: float = UMBRAL, today: str | None = None)
         if repo.get("alias_of") or int(repo.get("cat") or 0) <= 0 or rid in retired:
             continue
         s = scores.get(rid)
-        m = mx.load_cache(root, rid) or {}
-        if not s or not m or m.get("error") or m.get("commits_365d") is None:
-            why = ("sin repositorio de GitHub" if not repo.get("gh") else
-                   f"alojado en {repo['repository_host']}" if repo.get("repository_host") not in (None, "github", "github.com") else
-                   f"error de métricas: {m['error']}" if m.get("error") else "sin métricas en caché")
+        target = targets.get(rid)
+        m = mx.load_target_cache(root, target) if target else None
+        if not s or not m or m.get("commits_365d") is None:
+            why = ("sin repositorio de GitHub" if not target and not repo.get("gh") else
+                   f"alojado en {repo['repository_host']}" if not target else
+                   "sin métricas en caché" if not m else
+                   "sin puntuación" if not s else "sin historial de actividad")
             missing.append({"id": rid, "motivo": why})
+            continue
+        if s.get("fecha_metricas") and s["fecha_metricas"] != m["fecha"]:
+            missing.append({"id": rid, "motivo": "la puntuación corresponde a otra captura"})
             continue
         low = s["puntuacion"] < threshold
         archived = bool(m.get("archivado"))
@@ -157,6 +168,6 @@ def write_report(root: Path, data: dict) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     js = out / f"candidatos-retiro-{data['fecha']}.json"
     md = out / f"candidatos-retiro-{data['fecha']}.md"
-    js.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    md.write_text(render_md(data), encoding="utf-8")
+    js.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    md.write_text(render_md(data), encoding="utf-8", newline="\n")
     return [md, js]

@@ -36,6 +36,7 @@ ROLE_LABELS: dict[str, tuple[str, str]] = {
 SETUP_LABELS: dict[str, tuple[str, str]] = {
     "easy": ("🟢", "fácil"),
     "medium": ("🟡", "medio"),
+    "hard": ("🟠", "difícil"),
     "heavy": ("🔴", "pesado"),
 }
 DECISION_LABELS: dict[str, tuple[str, str]] = {
@@ -214,6 +215,33 @@ def _is_draft(entry: dict, card: dict) -> bool:
     )
 
 
+def validate_quality(compact: dict, detail: dict) -> None:
+    """Las proyecciones son opcionales, pero deben existir y coincidir en ambos índices."""
+    cards = detail["repos"]
+    for entry in compact["repos"]:
+        rid = entry["id"]
+        card = cards.get(rid)
+        if not isinstance(card, dict):
+            raise ValueError(f"Falta la ficha de detalle de {rid}.")
+        for key, section, field in (("complejidad", "complejidad_detalle", "nivel"),
+                                    ("puntuacion", "calidad", "puntuacion"),
+                                    ("grupo", "similares", "grupo")):
+            if key not in entry and section not in card:
+                continue
+            data = card.get(section)
+            value = data.get(field) if isinstance(data, dict) else None
+            if key == "complejidad":
+                valid = type(value) is int and value in range(1, 5)
+            elif key == "puntuacion":
+                valid = type(value) in (int, float) and 0 <= value <= 100
+                if valid:
+                    value = round(value)
+            else:
+                valid = isinstance(value, str) and bool(value.strip())
+            if not valid or type(entry.get(key)) is not type(value) or entry[key] != value:
+                raise ValueError(f"Índices discordantes para {rid}: {key} y {section}.{field}.")
+
+
 def read_indices(root: Path, *, for_publication: bool = False) -> tuple[dict, dict]:
     """Validate the canonical inputs. Editorial readers may inspect drafts."""
     with catalog_update(root):
@@ -238,6 +266,7 @@ def read_indices(root: Path, *, for_publication: bool = False) -> tuple[dict, di
     if ids != cards.keys():
         raise ValueError("Los identificadores de ambos índices deben coincidir.")
     if for_publication:
+        validate_quality(compact, detail)
         drafts = sorted(entry["id"] for entry in entries if _is_draft(entry, cards[entry["id"]]))
         if drafts:
             raise ValueError("Completa las fichas en borrador antes de publicar: " + ", ".join(drafts))
