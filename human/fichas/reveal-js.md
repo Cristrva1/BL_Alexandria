@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,8 +48,8 @@ Grupo **Presentaciones desde Markdown**: reveal.js ocupa la posición 2 de 3 (al
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado. |
-| 2 | **reveal.js** (esta ficha) | 59 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
-| 3 | [Marp](marp.md) | 47 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
+| 2 | **reveal.js** (esta ficha) | 60 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
+| 3 | [Marp](marp.md) | 49 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
 
 ## Acceso, coste y equipo
 

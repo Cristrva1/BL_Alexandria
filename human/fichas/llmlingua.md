@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.
+Una herramienta de compresión de instrucciones y contexto para modelos de lenguaje.
 
 ## ¿Qué hace?
 
-Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.
+Crea una versión abreviada del texto para comparar el ahorro de tokens con la información que se perdió.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Comprime un texto público breve con un modelo local pequeño del proyecto..
 
-**Qué comprobar:** Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas..
+**Qué comprobar:** Puedes comparar el número de tokens antes y después e identificar si se conservó una restricción importante..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| tu entrada es larga y puedes comprobar si tras comprimirla se conservan instrucciones esenciales | cada palabra del texto original debe llegar intacta al modelo |
 
-**Limitaciones:** Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

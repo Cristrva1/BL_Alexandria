@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/formbricks/fo
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** AGPL-3.0 + licencia Enterprise (ee/). Algunos paquetes (SDK, surveys) son MIT. Fuente: [LICENSE](https://github.com/formbricks/formbricks/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

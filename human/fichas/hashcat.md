@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 62/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,8 +53,8 @@ Grupo **Cracking de contraseñas**: hashcat ocupa la posición 1 de 2 (recomenda
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **hashcat** (esta ficha) ⭐ recomendado | 62 | Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. |
-| 2 | [John the Ripper (jumbo)](john.md) | 54 | Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. |
+| 1 | **hashcat** (esta ficha) ⭐ recomendado | 63 | Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque. |
+| 2 | [John the Ripper (jumbo)](john.md) | 55 | Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA. |
 
 ## Acceso, coste y equipo
 

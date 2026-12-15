@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.
+Una colección de complementos para Claude organizada por funciones de trabajo, como ventas y soporte.
 
 ## ¿Qué hace?
 
-Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.
+Ayuda a preparar preguntas para una reunión, clasificar solicitudes de ayuda o revisar una tabla con las instrucciones del área elegida.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia..
 
-**Qué comprobar:** Claude devuelve objetivos y preguntas sin conectarse a sistemas reales..
+**Qué comprobar:** El resumen distingue los objetivos de la reunión y las preguntas pendientes sobre la empresa ficticia..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM. | no usas un agente compatible con skills |
+| buscas un procedimiento de ventas o soporte que puedas probar con información ficticia | necesitas consultar un sistema interno cuyo conector aún no tienes autorizado |
 
-**Limitaciones:** El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

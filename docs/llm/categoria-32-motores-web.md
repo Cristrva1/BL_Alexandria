@@ -20,9 +20,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 |---|---|---|---:|---|---|
 | `lightpanda` | Navegador headless escrito en Zig para IA y automatización, mucho más ligero… | 1 Básico | 73 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `ladybird` | Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado… | 4 Experto | 72 | BSD-2-Clause (OSI permisiva) | recomendado |
-| `servo` | Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar… | 4 Experto | 58 | MPL-2.0 (OSI copyleft) | alternativa |
+| `servo` | Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar… | 4 Experto | 59 | MPL-2.0 (OSI copyleft) | alternativa |
 | `kitesurf` | Explora un motor experimental para renderizar páginas en Workers y obtener… | 3 Avanzado | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `camoufox` | Navegador basado en Firefox para scraping y agentes que genera una identidad de… | 2 Intermedio | 49 | MPL-2.0 (navegador) y MIT (paquetes de Python) (OSI copyleft) | sin grupo |
+| `camoufox` | Navegador basado en Firefox para scraping y agentes que genera una identidad de… | 2 Intermedio | 50 | MPL-2.0 (navegador) y MIT (paquetes de Python) (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Servo (`servo`)
 
-- **Repo:** https://github.com/servo/servo · MPL-2.0 · nivel 4 · 58/100 · alternativa en «Motores de navegador independientes»
+- **Repo:** https://github.com/servo/servo · MPL-2.0 · nivel 4 · 59/100 · alternativa en «Motores de navegador independientes»
 - **Qué es:** Motor de navegador de código abierto (MPL-2.0) iniciado por Mozilla y alojado ahora en Linux Foundation Europe. Sigue considerándose un prototipo. Su política prohíbe contribuciones generadas con modelos de lenguaje.
 - **Cuándo elegirlo:** Casos: incrustar renderizado web en una aplicación Rust sin depender de Chromium; experimentar con un motor de navegador moderno y seguro en memoria. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 4: preparación difícil, necesita GPU; Rust, Cargo.toml, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -66,20 +66,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Kitesurf (`kitesurf`)
 
 - **Repo:** https://github.com/cloudflare/kitesurf · Apache-2.0 · nivel 3 · 57/100
-- **Qué es:** Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.
-- **Cuándo elegirlo:** Casos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
+- **Qué es:** Un motor experimental de renderizado web con ejemplos locales y para Cloudflare Workers.
+- **Cuándo elegirlo:** Quieres detectar diferencias al representar una página sencilla en un entorno de prueba. Evítalo si necesitas garantizar que todas las páginas se verán igual que en un navegador de producción.
 - **Requisitos:** nivel 3: preparación pesada; TypeScript, Cargo.toml, package.json; hardware model_dependent; API de IA: no; Contenedor local para el ejemplo o Cloudflare Workers con los servicios que indique su guía..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://kitesurf.dev/
-- **Primera prueba propuesta (no ejecutada):** Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies. Éxito: Se obtiene una captura o HTML del ejemplo y puedes compararlo con tu navegador.
+- **Primera prueba propuesta (no ejecutada):** Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies. Éxito: Puedes colocar la captura o el HTML junto a la página original y comprobar si aparecen los mismos elementos.
 - **Riesgos y avisos:** El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta.
 
-### Camoufox (`camoufox`)
+### Camoucat (antes Camoufox) (`camoufox`)
 
-- **Repo:** https://github.com/daijro/camoufox · MPL-2.0 (navegador) y MIT (paquetes de Python) · nivel 2 · 49/100
+- **Repo:** https://github.com/daijro/camoucat · MPL-2.0 (navegador) y MIT (paquetes de Python) · nivel 2 · 50/100
 - **Qué es:** Navegador antidetección de código abierto creado por daijro. El navegador es MPL-2.0 y los paquetes de lanzamiento de Python son MIT. El propio README avisa de que está en desarrollo.
 - **Cuándo elegirlo:** Casos: automatizar navegación en sitios propios o autorizados que bloquean navegadores headless; probar cómo responde tu web a distintas huellas de navegador.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; C; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install -U "camoufox[geoip]"` — fuente: https://github.com/daijro/camoufox/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install -U "camoufox[geoip]"` — fuente: https://github.com/daijro/camoucat/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install -U "camoufox[geoip]"`, descarga el navegador con su comando `fetch` y abre una página con el ejemplo del README. Éxito: Obtienes un objeto `Browser` de Playwright normal controlando Camoufox.
 - **Combina con:** `playwright` [32/bibliotecas], `crawlee-python` [4/crawlers], `crawlee` [4/crawlers]
 

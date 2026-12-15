@@ -18,12 +18,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `anything-llm` | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
+| `anything-llm` | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
 | `odysseus` | Workspace auto-hospedado que unifica chats, research, documentos, correo… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `private-gpt` | Capa de API completa para apps de IA privadas sobre modelos locales: RAG… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `hermes-desktop` | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
 | `khoj` | Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con… | 2 Intermedio | 49 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `claude-second-brain` | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
+| `claude-second-brain` | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas… | 2 Intermedio | 40 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### AnythingLLM (`anything-llm`)
 
-- **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 79/100 · recomendado en «Workspaces privados con documentos y chat»
+- **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 78/100 · recomendado en «Workspaces privados con documentos y chat»
 - **Qué es:** Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.
 - **Cuándo elegirlo:** Casos: Consultar documentación propia; Separar bases de conocimiento por proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; App de escritorio o Docker; LLM y embeddings; documento de prueba; hardware prerequisites; API de IA: opcional; App de escritorio o Docker; LLM y embeddings; documento de prueba.
@@ -96,13 +96,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Claude Second Brain (`claude-second-brain`)
 
-- **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 41/100
-- **Qué es:** Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.
-- **Cuándo elegirlo:** Casos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración.
+- **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 40/100
+- **Qué es:** Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.
+- **Cuándo elegirlo:** Quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP), requiere programar con él; JavaScript, package.json; API de IA: no; Claude Code, Obsidian y una bóveda nueva; consulta la guía para qmd y dependencias..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md
-- **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: El asistente encuentra la nota relevante y muestra qué documento utilizó.
-- **Riesgos y avisos:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local.
+- **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.
+- **Riesgos y avisos:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

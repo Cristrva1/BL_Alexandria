@@ -18,11 +18,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `rea` | Herramientas e instrucciones para estudiar el comportamiento y la estructura de… | 2 Intermedio | 75 | MIT (OSI permisiva) | sin grupo |
-| `strix` | Agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
-| `shannon` | Agente para analizar código y comprobar vulnerabilidades de aplicaciones web y… | 2 Intermedio | 63 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `rea` | Herramientas e instrucciones para estudiar el comportamiento y la estructura de… | 2 Intermedio | 74 | MIT (OSI permisiva) | sin grupo |
+| `strix` | Agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | recomendado |
+| `shannon` | Agente para analizar código y comprobar vulnerabilidades de aplicaciones web y… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `garak` | Escáner de vulnerabilidades de LLM de NVIDIA: prueba jailbreaks, inyección de… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `craft-anything` | Herramientas para estudiar cómo funciona una aplicación y ayudar a construir… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `craft-anything` | Herramientas para estudiar cómo funciona una aplicación y ayudar a construir… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### rea (`rea`)
 
-- **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 75/100
+- **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 74/100
 - **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
 - **Cuándo elegirlo:** Casos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node y npm; agente; herramientas nativas solo según formato; programa propio; hardware prerequisites; API de IA: no; Node y npm; agente; herramientas nativas solo según formato; programa propio.
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### strix (`strix`)
 
-- **Repo:** https://github.com/usestrix/strix · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Pentesting autónomo con agentes»
+- **Repo:** https://github.com/usestrix/strix · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Pentesting autónomo con agentes»
 - **Qué es:** Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.
 - **Cuándo elegirlo:** Casos: Estudiar una revisión de seguridad en laboratorio; Integrar un escaneo autorizado en CI de prueba.
 - **Requisitos:** nivel 2: preparación media; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado; hardware prerequisites; API de IA: depends; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado.
@@ -53,7 +53,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### shannon (`shannon`)
 
-- **Repo:** https://github.com/KeygraphHQ/shannon · AGPL-3.0 · nivel 2 · 63/100 · alternativa en «Pentesting autónomo con agentes»
+- **Repo:** https://github.com/KeygraphHQ/shannon · AGPL-3.0 · nivel 2 · 64/100 · alternativa en «Pentesting autónomo con agentes»
 - **Qué es:** Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Evaluar una app propia en un laboratorio; Comparar evidencias y veredictos de una prueba autorizada.
 - **Requisitos:** nivel 2: preparación media; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local; hardware prerequisites; API de IA: depends; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local.
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### craft-anything (`craft-anything`)
 
-- **Repo:** https://github.com/storytold/craft-anything · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/storytold/craft-anything · Apache-2.0 · nivel 2 · 61/100
 - **Qué es:** Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0.
 - **Cuándo elegirlo:** Casos: Comprender una implementación propia existente; Comparar comportamiento antes de una reimplementación.
 - **Requisitos:** nivel 2: preparación media; Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba; hardware prerequisites; API de IA: depends; Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba.

@@ -18,26 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `livekit-agents` | Framework para agentes de voz y video en tiempo real sobre la infraestructura… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pipecat` | Framework open source para agentes de voz y apps multimodales en tiempo real. | 2 Intermedio | 73 | BSD-2-Clause (OSI permisiva) | recomendado |
-| `dograh` | Plataforma para construir agentes de voz con flujos visuales, telefonía y… | 2 Intermedio | 62 | BSD-2-Clause (OSI permisiva) | alternativa |
+| `livekit-agents` | Framework para agentes de voz y video en tiempo real sobre la infraestructura… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | alternativa |
+| `dograh` | Plataforma para construir agentes de voz con flujos visuales, telefonía y… | 2 Intermedio | 64 | BSD-2-Clause (OSI permisiva) | alternativa |
 | `ten-framework` | Framework para agentes de voz conversacionales en tiempo real, con grafo de… | 3 Avanzado | 46 | Apache-2.0 con condiciones adicionales (Agora) (source-available) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
-
-### LiveKit Agents (`livekit-agents`)
-
-- **Repo:** https://github.com/livekit/agents · Apache-2.0 · nivel 2 · 73/100 · alternativa en «Agentes de voz en tiempo real»
-- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License».
-- **Cuándo elegirlo:** Casos: Construir un asistente de voz; Evaluar conversación en tiempo real.
-- **Requisitos:** nivel 2: preparación media; Python; LiveKit; proveedores o modelos locales; micrófono de prueba; hardware prerequisites; API de IA: opcional; Python; LiveKit; proveedores o modelos locales; micrófono de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install "livekit-agents[openai,deepgram,cartesia]"` — fuente: https://github.com/livekit/agents/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Usa terminal mode para una conversación breve y revisa cada etapa antes de añadir telefonía Éxito: Puedes comprobar audio de entrada, modelo y respuesta
-- **Combina con:** `kokoro` [29/tts], `ollama` [8/motores], `whisper-cpp` [29/stt], `elevenlabs-python` [29/tts]
-- **Alternativas:** `pipecat`, `dograh`, `ten-framework`
-- **Riesgos y avisos:** Alternativas (elige una): pipecat, dograh. El MCP del README consulta documentación para desarrollar y no controla automáticamente tus agentes; usar Ollama no vuelve locales todos los componentes de….
 
 ### Pipecat (`pipecat`)
 
@@ -56,9 +44,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `livekit-agents`, `dograh`, `ten-framework`
 - **Riesgos y avisos:** Alternativas (elige una): livekit-agents, dograh. Tiene skills específicos de Claude Code; un agente que genera el código no aporta automáticamente el runtime ni créditos de telefonía o voz.
 
+### LiveKit Agents (`livekit-agents`)
+
+- **Repo:** https://github.com/livekit/agents · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Agentes de voz en tiempo real»
+- **Qué es:** LiveKit Agents, framework para agentes de voz y vídeo en tiempo real sobre la infraestructura WebRTC de LiveKit. Licencia Apache-2.0; sus modelos de detección de turno usan la «LiveKit Model License».
+- **Cuándo elegirlo:** Casos: Construir un asistente de voz; Evaluar conversación en tiempo real.
+- **Requisitos:** nivel 2: preparación media; Python; LiveKit; proveedores o modelos locales; micrófono de prueba; hardware prerequisites; API de IA: opcional; Python; LiveKit; proveedores o modelos locales; micrófono de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install "livekit-agents[openai,deepgram,cartesia]"` — fuente: https://github.com/livekit/agents/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Usa terminal mode para una conversación breve y revisa cada etapa antes de añadir telefonía Éxito: Puedes comprobar audio de entrada, modelo y respuesta
+- **Combina con:** `kokoro` [29/tts], `ollama` [8/motores], `whisper-cpp` [29/stt], `elevenlabs-python` [29/tts]
+- **Alternativas:** `pipecat`, `dograh`, `ten-framework`
+- **Riesgos y avisos:** Alternativas (elige una): pipecat, dograh. El MCP del README consulta documentación para desarrollar y no controla automáticamente tus agentes; usar Ollama no vuelve locales todos los componentes de….
+
 ### dograh (`dograh`)
 
-- **Repo:** https://github.com/dograh-hq/dograh · BSD-2-Clause · nivel 2 · 62/100 · alternativa en «Agentes de voz en tiempo real»
+- **Repo:** https://github.com/dograh-hq/dograh · BSD-2-Clause · nivel 2 · 64/100 · alternativa en «Agentes de voz en tiempo real»
 - **Qué es:** Dograh AI, plataforma open source y autoalojable para construir agentes de voz, alternativa a Vapi y Retell. Licencia BSD-2-Clause.
 - **Cuándo elegirlo:** Casos: Diseñar un agente de voz; Editar un workflow mediante MCP.
 - **Requisitos:** nivel 2: preparación media; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba; hardware prerequisites; API de IA: depends; Docker o entorno documentado; proveedores de voz/modelo; micrófono de prueba.

@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** GPL-3.0-or-later. Fuente: [LICENSE](https://github.com/mautic/mautic/blob/7.x/LICENSE.txt). GitHub la marca como NOASSERTION.
 

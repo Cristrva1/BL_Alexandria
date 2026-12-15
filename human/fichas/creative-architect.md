@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 40/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 39/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -36,7 +36,7 @@ Se instala como plugin (`/plugin marketplace add Hainrixz/creative-architect`) y
 
 **Notas:** El README dice que el repositorio es privado, pero es público en GitHub: documentación desactualizada. Los proveedores son de pago.
 
-Estado en GitHub: activo · último push 2026-10-25 · última versión publicada v1.0.1 (2026-10-17) · licencia declarada MIT (consultado el 2026-11-15).
+Estado en GitHub: activo · último push 2026-12-10 · última versión publicada v1.0.1 (2026-10-17) · licencia declarada MIT (consultado el 2026-12-14).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/Hainrixz/creative-architect/blob/main/README.md)</sub>
 
@@ -75,17 +75,17 @@ Se configura en tu agente. [Entender los términos](../vocabulario.md).
 **Entrada documentada (text):**
 
 ```
-/plugin marketplace add Hainrixz/creative-architect
+/plugin marketplace add soyenriquerocha/creative-architect
 /plugin install creative-architect@creative-architect
 ```
 
 Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.
 
-[Instrucciones originales de instalación](https://github.com/Hainrixz/creative-architect/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/soyenriquerocha/creative-architect/blob/main/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar Creative Architect para mi objetivo y necesito pasos guiados. Lee https://github.com/Hainrixz/creative-architect/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar Creative Architect para mi objetivo y necesito pasos guiados. Lee https://github.com/soyenriquerocha/creative-architect/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Enlaces
 
-- 🐙 GitHub: [Hainrixz/creative-architect](https://github.com/Hainrixz/creative-architect)
+- 🐙 GitHub: [soyenriquerocha/creative-architect](https://github.com/soyenriquerocha/creative-architect)
 - 🌐 Web: <https://www.tododeia.com/community/creative-architect>
 
 ## Fuentes y alcance de revisión
@@ -125,7 +125,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/Hainrixz/creative-architect/blob/main/README.md)
+- [Fuente 1](https://github.com/soyenriquerocha/creative-architect/blob/main/README.md)
 
 ---
 

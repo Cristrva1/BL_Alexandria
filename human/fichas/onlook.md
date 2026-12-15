@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Editores visuales de diseño con IA**: Onlook ocupa la posición 2 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [open-design](open-design.md) ⭐ recomendado | 78 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
-| 2 | **Onlook** (esta ficha) | 53 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
+| 1 | [open-design](open-design.md) ⭐ recomendado | 76 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
+| 2 | **Onlook** (esta ficha) | 59 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; dominio especializado
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** wxWindows Library Licence 3.1. LGPL con excepción para binarios. Fuente: [LICENSE](https://github.com/frida/frida/blob/main/COPYING). GitHub la marca como NOASSERTION.
 

@@ -19,12 +19,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `daily-stock-analysis` | Sistema que analiza acciones de varios mercados con LLM y envía un tablero de… | 2 Intermedio | 79 | MIT (OSI permisiva) | sin grupo |
-| `tradingagents` | Framework experimental que organiza agentes de análisis financiero, debate y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `vibe-trading` | Agente de investigación y trabajo con estrategias de trading que utiliza… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `finceptterminal` | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `fingpt` | Proyecto de LLM financieros abiertos de AI4Finance: modelos ajustados con LoRA… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
-| `dexter` | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 48 | — (sin licencia detectada) | sin grupo |
-| `autohedge` | Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de… | 3 Avanzado | 46 | MIT (OSI permisiva) | sin grupo |
+| `vibe-trading` | Agente de investigación y trabajo con estrategias de trading que utiliza… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `tradingagents` | Framework experimental que organiza agentes de análisis financiero, debate y… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `finceptterminal` | Terminal de análisis financiero que reúne datos, investigación, paneles y… | 3 Avanzado | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `fingpt` | Proyecto de LLM financieros abiertos de AI4Finance: modelos ajustados con LoRA… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
+| `dexter` | Agente de investigación financiera que planifica consultas, obtiene datos de… | 2 Intermedio | 49 | — (sin licencia detectada) | sin grupo |
+| `autohedge` | Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de… | 3 Avanzado | 45 | MIT (OSI permisiva) | sin grupo |
 | `polyweather` | Reúne datos meteorológicos y de mercados de predicción para explorar cómo las… | 2 Intermedio | 44 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `quantharness` | Sistema experimental de agentes LLM que combina indicadores técnicos, patrones… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
 
@@ -51,9 +51,26 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `activepieces` [1/motores], `litellm` [23/serving]
 - **Riesgos y avisos:** Sin alternativas declaradas. Riesgo financiero: no es asesoramiento de inversión. El panel generado no verifica por sí solo la exactitud financiera; una ejecución programada necesita infraestructura aunque tenga cupo gratuito.
 
+### Vibe-Trading (`vibe-trading`)
+
+- **Repo:** https://github.com/HKUDS/Vibe-Trading · MIT · nivel 2 · 73/100
+- **Qué es:** Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Probar sensibilidad de una estrategia; Organizar artefactos de investigación reproducibles.
+- **Requisitos:** nivel 2: preparación media; Python; proveedor o modelo local; fuente de datos; entorno de investigación; hardware prerequisites; API de IA: depends; Python; proveedor o modelo local; fuente de datos; entorno de investigación.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/Vibe-Trading/blob/main/README.md
+
+  ```bash
+  pip install vibe-trading-ai
+  vibe-trading init
+  vibe-trading
+  ```
+- **Primera prueba propuesta (no ejecutada):** Guarda una investigación histórica y repítela variando solo comisiones y deslizamiento Éxito: Puedes comparar supuestos y resultados sin cambiar los datos de entrada
+- **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `vectorbt` [14/cuant]
+- **Riesgos y avisos:** Sin alternativas declaradas. Riesgo financiero: no es asesoramiento de inversión. Las referencias Codex OAuth no garantizan todas las funciones de cada cuenta; usa la guía de proveedores y límites de la versión.
+
 ### TradingAgents (`tradingagents`)
 
-- **Repo:** https://github.com/TauricResearch/TradingAgents · Apache-2.0 · nivel 2 · 74/100
+- **Repo:** https://github.com/TauricResearch/TradingAgents · Apache-2.0 · nivel 2 · 72/100
 - **Qué es:** TradingAgents, framework multiagente con LLM para trading financiero, de Tauric Research. Licencia Apache-2.0. Su README promociona Trading-R1.
 - **Cuándo elegirlo:** Casos: Estudiar debate entre agentes financieros; Comparar proveedores sobre la misma muestra histórica.
 - **Requisitos:** nivel 2: preparación media; Python; proveedor u Ollama; datos; configuración del grafo; hardware prerequisites; API de IA: depends; Python; proveedor u Ollama; datos; configuración del grafo.
@@ -69,26 +86,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `langgraph` [3/py], `ollama` [8/motores], `dexter`
 - **Riesgos y avisos:** Sin alternativas declaradas. Herramienta de investigación. Riesgo financiero: no es asesoramiento de inversión. La investigación multiagente no equivale a rentabilidad validada ni a un motor listo para operar capital.
 
-### Vibe-Trading (`vibe-trading`)
-
-- **Repo:** https://github.com/HKUDS/Vibe-Trading · MIT · nivel 2 · 72/100
-- **Qué es:** Vibe-Trading, agente personal de investigación de trading de la organización HKUDS. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Probar sensibilidad de una estrategia; Organizar artefactos de investigación reproducibles.
-- **Requisitos:** nivel 2: preparación media; Python; proveedor o modelo local; fuente de datos; entorno de investigación; hardware prerequisites; API de IA: depends; Python; proveedor o modelo local; fuente de datos; entorno de investigación.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/HKUDS/Vibe-Trading/blob/main/README.md
-
-  ```bash
-  pip install vibe-trading-ai
-  vibe-trading init
-  vibe-trading
-  ```
-- **Primera prueba propuesta (no ejecutada):** Guarda una investigación histórica y repítela variando solo comisiones y deslizamiento Éxito: Puedes comparar supuestos y resultados sin cambiar los datos de entrada
-- **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `vectorbt` [14/cuant]
-- **Riesgos y avisos:** Sin alternativas declaradas. Riesgo financiero: no es asesoramiento de inversión. Las referencias Codex OAuth no garantizan todas las funciones de cada cuenta; usa la guía de proveedores y límites de la versión.
-
 ### FinceptTerminal (`finceptterminal`)
 
-- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 65/100
+- **Repo:** https://github.com/Fincept-Corporation/FinceptTerminal · AGPL-3.0 · nivel 3 · 64/100
 - **Qué es:** Fincept Terminal, terminal nativo de escritorio para investigación financiera, de Fincept Corporation. Licencia AGPL-3.0 o posterior, con una edición Enterprise propietaria de pago.
 - **Cuándo elegirlo:** Casos: Explorar indicadores de varios mercados; Comparar información económica de fuentes distintas.
 - **Requisitos:** nivel 3: preparación pesada; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; cuenta o claves según módulo; datos de prueba.
@@ -99,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FinGPT (`fingpt`)
 
-- **Repo:** https://github.com/AI4Finance-Foundation/FinGPT · MIT · nivel 3 · 55/100
+- **Repo:** https://github.com/AI4Finance-Foundation/FinGPT · MIT · nivel 3 · 56/100
 - **Qué es:** Proyecto de código abierto (MIT) de la AI4Finance Foundation, ligado a investigación académica. Activo, aunque gran parte del contenido son cuadernos y recetas.
 - **Cuándo elegirlo:** Casos: clasificar el sentimiento de noticias financieras con un modelo ajustado; reproducir un ajuste LoRA barato sobre datos financieros para investigación. Evítalo si no tienes el hardware o no aceptas la licencia de los pesos.
 - **Requisitos:** nivel 3: preparación pesada; Jupyter Notebook, requirements.txt, setup.py; hardware model_dependent; API de IA: opcional; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -110,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dexter (`dexter`)
 
-- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 48/100
+- **Repo:** https://github.com/virattt/dexter · — · nivel 2 · 49/100
 - **Qué es:** Dexter, agente autónomo de investigación financiera de @virattt. El README declara MIT, pero GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Preparar investigación de una empresa; Comparar explicaciones con documentos fuente.
 - **Requisitos:** nivel 2: preparación media; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros; hardware prerequisites; API de IA: depends; Runtime y gestor de la guía; proveedor u Ollama; acceso a datos financieros.
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### AutoHedge (`autohedge`)
 
-- **Repo:** https://github.com/The-Swarm-Corporation/AutoHedge · MIT · nivel 3 · 46/100
+- **Repo:** https://github.com/The-Swarm-Corporation/AutoHedge · MIT · nivel 3 · 45/100
 - **Qué es:** AutoHedge, «fondo de cobertura autónomo» de agentes de The Swarm Corporation. Licencia MIT. No publica releases y su último commit en la rama principal es de marzo de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar coordinación de analistas y riesgo; Revisar el diseño de un pipeline de trading.
 - **Requisitos:** nivel 3: preparación pesada, requiere clave de API; Python; credenciales de modelo y herramientas; entorno de investigación sin fondos; hardware prerequisites; API de IA: sí; Python; credenciales de modelo y herramientas; entorno de investigación sin fondos.
@@ -133,11 +133,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### PolyWeather (`polyweather`)
 
 - **Repo:** https://github.com/yangyuan-zhen/PolyWeather · AGPL-3.0 · nivel 2 · 44/100
-- **Qué es:** Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.
-- **Cuándo elegirlo:** Casos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones.
+- **Qué es:** Una interfaz de análisis que reúne previsiones meteorológicas y datos de mercados relacionados con el clima.
+- **Cuándo elegirlo:** Quieres comprobar si dos conjuntos de datos se refieren a la misma zona y fecha. Evítalo si buscas una recomendación de operación basada en una previsión.
 - **Requisitos:** nivel 2: preparación sencilla, app o instalador listo para usar, varios servicios con Docker Compose; Python, Dockerfile, docker-compose.yml, pyproject.toml, requirements.txt; API de IA: no; Docker Compose o el entorno documentado y fuentes meteorológicas o de mercado de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/yangyuan-zhen/PolyWeather/blob/d3a02039208f88860cbe02e0846a8a23783b220a/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre una vista de datos de prueba y compara fechas de previsión y mercado. Éxito: Puedes identificar la fuente, zona y fecha de los datos mostrados.
+- **Primera prueba propuesta (no ejecutada):** Abre una vista de datos de prueba y compara fechas de previsión y mercado. Éxito: Puedes señalar la fuente, la ubicación y la fecha de cada dato y comprobar si los periodos coinciden.
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0.
 
 ### QuantHarness (`quantharness`)

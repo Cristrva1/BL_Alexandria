@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP); requiere clave de API
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 47/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.
+Un conector MCP de búsqueda semántica para proyectos de software.
 
 ## ¿Qué hace?
 
-Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.
+Recupera fragmentos de código relacionados con la función descrita en una pregunta aunque desconozcas su nombre exacto.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Configura un índice de prueba sobre código público e intenta encontrar una función conocida..
 
-**Qué comprobar:** La búsqueda devuelve el archivo y fragmento esperado, y puedes comprobar el proveedor de embeddings utilizado..
+**Qué comprobar:** El resultado apunta al archivo y al fragmento de prueba esperados, y puedes identificar dónde se calcularon los vectores..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Encontrar archivos relacionados con la autenticación en un proyecto de ejemplo.; Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función. | necesitas un producto autónomo y esta pieza requiere un cliente MCP |
+| conoces el comportamiento que buscas pero no el archivo ni el nombre de la función | solo necesitas localizar un nombre exacto y prefieres evitar la creación de un índice vectorial |
 
-**Limitaciones:** Los embeddings y almacenamiento pueden ser servicios externos. La cuenta del cliente no cubre esos cargos; no enviar código sensible sin revisar destino y retención. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Los embeddings y almacenamiento pueden ser servicios externos. La cuenta del cliente no cubre esos cargos; no enviar código sensible sin revisar destino y retención. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

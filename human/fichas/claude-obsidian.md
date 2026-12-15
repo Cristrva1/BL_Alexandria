@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,7 +48,7 @@ Grupo **Obsidian como segundo cerebro para agentes**: claude-obsidian ocupa la p
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [obsidian-second-brain](obsidian-second-brain.md) ⭐ recomendado | 62 | Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda. |
-| 2 | **claude-obsidian** (esta ficha) | 60 | Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada. |
+| 2 | **claude-obsidian** (esta ficha) | 59 | Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada. |
 
 ## Acceso, coste y equipo
 

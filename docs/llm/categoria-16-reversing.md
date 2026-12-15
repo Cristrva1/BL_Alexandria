@@ -20,14 +20,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 |---|---|---|---:|---|---|
 | `angr` | Plataforma en Python para analizar programas binarios mediante técnicas como… | 3 Avanzado | 73 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ghidra` | Conjunto de herramientas para desensamblar, descompilar y analizar programas y… | 3 Avanzado | 71 | Apache-2.0 (OSI permisiva) | recomendado |
-| `ilspy` | Descompilador de .NET para explorar ensamblados y estudiar el código y… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
-| `radare2` | Conjunto de herramientas de consola para inspeccionar, desensamblar y depurar… | 3 Avanzado | 69 | LGPL-3.0 (partes GPL) (OSI copyleft) | alternativa |
+| `radare2` | Conjunto de herramientas de consola para inspeccionar, desensamblar y depurar… | 3 Avanzado | 68 | LGPL-3.0 (partes GPL) (OSI copyleft) | alternativa |
+| `ilspy` | Descompilador de .NET para explorar ensamblados y estudiar el código y… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
 | `apktool` | Herramienta para decodificar recursos y reconstruir paquetes APK de Android… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `imhex` | Editor hexadecimal para inspeccionar archivos binarios, identificar estructuras… | 2 Intermedio | 64 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `jadx` | Descompilador de archivos DEX y APK para explorar código Java reconstruido y… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `jadx` | Descompilador de archivos DEX y APK para explorar código Java reconstruido y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `imhex` | Editor hexadecimal para inspeccionar archivos binarios, identificar estructuras… | 2 Intermedio | 63 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `capa` | Detecta capacidades en binarios/malware (anti-debug, C2, persistencia…)… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `frida` | Herramientas de instrumentación dinámica para observar y modificar el… | 3 Avanzado | 59 | wxWindows Library Licence 3.1 (OSI copyleft) | sin grupo |
-| `yara` | Motor de reglas para identificar malware y artefactos por patrones de bytes… | 3 Avanzado | 54 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `yara` | Motor de reglas para identificar malware y artefactos por patrones de bytes… | 3 Avanzado | 55 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `rizin` | Herramientas para analizar binarios y estudiar programas mediante… | 3 Avanzado | 48 | LGPL-3.0 (OSI copyleft) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -57,20 +57,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `radare2`, `rizin`
 - **Riesgos y avisos:** Alternativas (elige una): radare2. Úsalo solo con software y sistemas que tengas derecho a analizar. Descarga el ZIP de release Ghidra; los archivos Source Code no son la distribución lista para ejecutar.
 
-### ILSpy (`ilspy`)
-
-- **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 69/100
-- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
-- **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
-- **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre una biblioteca propia y navega por un método y sus referencias Éxito: Puedes distinguir metadatos y C# descompilado
-- **Combina con:** `dnspy` [16/depuracion], `claude-code` [20/terminal], `imhex`
-- **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. Es un descompilador; el resultado reconstruido puede diferir de la fuente original.
-
 ### radare2 (`radare2`)
 
-- **Repo:** https://github.com/radareorg/radare2 · LGPL-3.0 (partes GPL) · nivel 3 · 69/100 · alternativa en «Ingeniería inversa y desensambladores»
+- **Repo:** https://github.com/radareorg/radare2 · LGPL-3.0 (partes GPL) · nivel 3 · 68/100 · alternativa en «Ingeniería inversa y desensambladores»
 - **Qué es:** Framework libre de ingeniería inversa para línea de comandos (r2), reescritura completa de radare. Licencia LGPL-3.0, aunque cada plugin puede tener la suya (GitHub muestra NOASSERTION; `r2 -Lj` lista las licencias).
 - **Cuándo elegirlo:** Casos: Inspeccionar un archivo ELF propio; Estudiar instrucciones de un programa de laboratorio.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Release o compilación compatible; binario propio de práctica; hardware prerequisites; API de IA: no; Release o compilación compatible; binario propio de práctica.
@@ -79,6 +68,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `frida`, `claude-code` [20/terminal], `imhex`, `yara`
 - **Alternativas:** `ghidra`, `rizin`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): rizin, ghidra. Úsalo solo con software y sistemas que tengas derecho a analizar. El ecosistema permite depuración y escritura; para empezar limita la prueba a lectura estática.
+
+### ILSpy (`ilspy`)
+
+- **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 67/100
+- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
+- **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
+- **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre una biblioteca propia y navega por un método y sus referencias Éxito: Puedes distinguir metadatos y C# descompilado
+- **Combina con:** `dnspy` [16/depuracion], `claude-code` [20/terminal], `imhex`
+- **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. Es un descompilador; el resultado reconstruido puede diferir de la fuente original.
 
 ### Apktool (`apktool`)
 
@@ -91,20 +91,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `jadx`, `frida`, `mitmproxy` [16/pruebas], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. No reconstruye el código Java original ni certifica el comportamiento de toda la aplicación.
 
-### ImHex (`imhex`)
-
-- **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 64/100
-- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
-- **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
-- **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
-- **Primera prueba propuesta (no ejecutada):** Abre un archivo propio pequeño y aplica un patrón conocido para interpretar su cabecera Éxito: Los campos interpretados coinciden con los bytes del archivo
-- **Combina con:** `ghidra`, `radare2`, `x64dbg` [16/depuracion]
-- **Riesgos y avisos:** Sin alternativas declaradas. Un patrón ayuda a interpretar bytes y no demuestra por sí solo que toda estructura inferida sea correcta.
-
 ### jadx (`jadx`)
 
-- **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 64/100
+- **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 65/100
 - **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar una app Android propia; Documentar recursos y referencias de un APK.
 - **Requisitos:** nivel 2: app con interfaz gráfica; hay que saber leer código Java; Java y release apropiada; APK o DEX propio; hardware prerequisites; API de IA: no; Java y release apropiada; APK o DEX propio.
@@ -112,6 +101,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre una app Android de prueba y navega por una clase y sus recursos Éxito: Puedes identificar métodos y líneas que no se reconstruyen correctamente
 - **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. El Java reconstruido no es necesariamente el código original ni compila de nuevo sin cambios.
+
+### ImHex (`imhex`)
+
+- **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 63/100
+- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
+- **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
+- **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
+- **Primera prueba propuesta (no ejecutada):** Abre un archivo propio pequeño y aplica un patrón conocido para interpretar su cabecera Éxito: Los campos interpretados coinciden con los bytes del archivo
+- **Combina con:** `ghidra`, `radare2`, `x64dbg` [16/depuracion]
+- **Riesgos y avisos:** Sin alternativas declaradas. Un patrón ayuda a interpretar bytes y no demuestra por sí solo que toda estructura inferida sea correcta.
 
 ### capa (`capa`)
 
@@ -136,7 +136,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### YARA (`yara`)
 
-- **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 54/100
+- **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 55/100
 - **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
 - **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.

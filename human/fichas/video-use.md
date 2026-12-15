@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP); requiere clave de API
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Skills y flujos de producción de video**: video-use ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 72 | Si quieres que un agente produzca un video completo, del guion al montaje en Remotion. |
+| 1 | [OpenMontage](openmontage.md) ⭐ recomendado | 71 | Si quieres que un agente produzca un video completo, del guion al montaje en Remotion. |
 | 2 | **video-use** (esta ficha) | 60 | Si ya tienes material grabado y quieres que el agente lo corte y subtitule con FFmpeg. |
 | 3 | [Remotion Superpowers](remotion-superpowers.md) | 47 | Si ya usas Remotion y quieres sumar servicios externos de voz, música o imagen con sus claves. |
 

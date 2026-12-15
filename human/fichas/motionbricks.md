@@ -12,15 +12,15 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; necesita GPU
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.
+Un proyecto de investigación sobre animación de personajes mediante modelos de movimiento.
 
 ## ¿Qué hace?
 
-Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.
+Genera los movimientos intermedios entre poses y permite observar cómo cambia la trayectoria al variar una meta.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados..
 
-**Qué comprobar:** Ves el movimiento entre las poses y puedes revisar cambios de trayectoria..
+**Qué comprobar:** La escena muestra la transición entre las poses elegidas y puedes seguir la trayectoria del personaje..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales. | no quieres preparar modelos, dependencias y hardware propios |
+| quieres estudiar el paso entre dos poses de un personaje en una escena de prueba | necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado |
 
-**Limitaciones:** El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

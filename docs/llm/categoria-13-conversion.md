@@ -18,16 +18,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `docling` | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
-| `markitdown` | Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
-| `mineru` | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos… | 2 Intermedio | 68 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
-| `xberg` | Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
-| `langextract` | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `docling` | Librería de IBM que convierte PDF, DOCX, PPTX e imágenes en Markdown o JSON… | 2 Intermedio | 79 | MIT (OSI permisiva) | recomendado |
+| `mineru` | Convierte PDFs y documentos de Office complejos en Markdown o JSON para flujos… | 2 Intermedio | 69 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
+| `markitdown` | Utilidad Python de Microsoft que convierte archivos complejos (PDF, Word… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
+| `xberg` | Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de… | 2 Intermedio | 62 | MIT (OSI permisiva) | alternativa |
+| `langextract` | Extrae campos como importes, fechas o nombres de un texto y señala el fragmento… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `marker` | Convierte PDF a Markdown y JSON de forma rápida y precisa, con tablas, fórmulas… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | alternativa |
-| `tika` | Kit de Apache que detecta y extrae texto y metadatos de más de mil tipos de… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
-| `unstructured` | ETL open source que transforma documentos complejos en datos estructurados para… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | alternativa |
+| `tika` | Kit de Apache que detecta y extrae texto y metadatos de más de mil tipos de… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | alternativa |
+| `unstructured` | ETL open source que transforma documentos complejos en datos estructurados para… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
+| `pdf-inspector` | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `pandoc` | Conversor universal de documentos entre Markdown, Word, HTML, LaTeX, EPUB y… | 1 Básico | 57 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `pdf-inspector` | Librería en Rust que clasifica PDFs (texto o escaneado) y extrae su texto con… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -35,7 +35,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Docling (`docling`)
 
-- **Repo:** https://github.com/docling-project/docling · MIT · nivel 2 · 78/100 · recomendado en «Conversión de documentos a Markdown/JSON para IA»
+- **Repo:** https://github.com/docling-project/docling · MIT · nivel 2 · 79/100 · recomendado en «Conversión de documentos a Markdown/JSON para IA»
 - **Qué es:** Docling, librería y CLI de Python que convierte documentos a formatos listos para IA generativa. Nació en IBM Research y hoy está alojada en LF AI & Data (Linux Foundation). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar documentos para RAG; Extraer tablas antes de un análisis.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10; modelos y dependencias del formato; documento de prueba; hardware prerequisites; API de IA: opcional; Python >=3.10; modelos y dependencias del formato; documento de prueba.
@@ -45,20 +45,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `mineru`, `xberg`, `marker`, `tika`, `unstructured`, `olmocr`
 - **Riesgos y avisos:** Alternativas (elige una): marker, mineru, unstructured, olmocr. ragflow trae su propio analizador de documentos, por eso se retiró de las combinaciones. MCP es un paquete complementario y convierte localmente por defecto; configura explícitamente cualquier delegación a un servicio remoto.
 
-### markitdown (`markitdown`)
-
-- **Repo:** https://github.com/microsoft/markitdown · MIT · nivel 2 · 69/100
-- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. El repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
-- **Cuándo elegirlo:** Casos: Preparar documentos Office para consulta; Crear una copia textual de un informe.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; entorno virtual; extras del formato elegido; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; entorno virtual; extras del formato elegido.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install 'markitdown[all]'` — fuente: https://github.com/microsoft/markitdown/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Convierte un DOCX ficticio a Markdown y revisa títulos, listas y tablas Éxito: El texto y el orden se pueden contrastar con el documento
-- **Combina con:** `claude-code` [20/terminal], `khoj` [8/workspaces], `pandoc`
-- **Riesgos y avisos:** Se retiraron las combinaciones antiguas con ppt-master y open-notebook por falta de relación documentada. Instala los extras necesarios; convertir a Markdown no conserva toda la maquetación del original.
-
 ### MinerU (`mineru`)
 
-- **Repo:** https://github.com/opendatalab/MinerU · Apache-2.0 con condiciones adicionales · nivel 2 · 68/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
+- **Repo:** https://github.com/opendatalab/MinerU · Apache-2.0 con condiciones adicionales · nivel 2 · 69/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
 - **Qué es:** Herramienta de análisis de documentos de OpenDataLab (Shanghai AI Laboratory) que convierte PDF y otros formatos en datos estructurados. Usa la «MinerU Open Source License», basada en Apache 2.0 con condiciones adicionales.
 - **Cuándo elegirlo:** Casos: Preparar PDFs complejos para un índice; Extraer tablas y fórmulas de un documento propio.
 - **Requisitos:** nivel 2: preparación media; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido; hardware prerequisites; API de IA: opcional; Python 3.11–3.14; entorno virtual; modelos y backend del nivel elegido.
@@ -68,9 +57,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `docling`, `xberg`, `marker`, `tika`, `unstructured`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): docling, marker. Revisa las condiciones adicionales de su licencia antes de uso comercial. Se retiró ragflow por no estar documentado. La skill ayuda al agente a operar la herramienta; no es un modelo incluido en la suscripción del cliente; la telemetría tiene configuración propia.
 
+### markitdown (`markitdown`)
+
+- **Repo:** https://github.com/microsoft/markitdown · MIT · nivel 2 · 66/100
+- **Qué es:** Utilidad Python ligera de Microsoft (MIT) para convertir archivos a Markdown destinado a LLM y análisis de texto. El repositorio incluye también un servidor MCP, un complemento de OCR y un complemento de ejemplo.
+- **Cuándo elegirlo:** Casos: Preparar documentos Office para consulta; Crear una copia textual de un informe.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10–3.14; entorno virtual; extras del formato elegido; hardware prerequisites; API de IA: opcional; Python 3.10–3.14; entorno virtual; extras del formato elegido.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install 'markitdown[all]'` — fuente: https://github.com/microsoft/markitdown/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Convierte un DOCX ficticio a Markdown y revisa títulos, listas y tablas Éxito: El texto y el orden se pueden contrastar con el documento
+- **Combina con:** `claude-code` [20/terminal], `khoj` [8/workspaces], `pandoc`
+- **Riesgos y avisos:** Se retiraron las combinaciones antiguas con ppt-master y open-notebook por falta de relación documentada. Instala los extras necesarios; convertir a Markdown no conserva toda la maquetación del original.
+
 ### Xberg (antes Kreuzberg) (`xberg`)
 
-- **Repo:** https://github.com/xberg-io/xberg · MIT · nivel 2 · 63/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
+- **Repo:** https://github.com/xberg-io/xberg · MIT · nivel 2 · 62/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
 - **Qué es:** Motor de inteligencia documental de código abierto (MIT) de xberg-io. Es la nueva iteración de Kreuzberg, reconstruida y renombrada en una línea v1; la API de GitHub redirige el repositorio original a este nombre.
 - **Cuándo elegirlo:** Casos: preparar documentos variados (PDF, Office, correos, archivos comprimidos) para un sistema RAG; extraer texto y tablas de escaneos con OCR en lote sin GPU.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Rust, Cargo.toml, composer.json, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -82,7 +82,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LangExtract (`langextract`)
 
-- **Repo:** https://github.com/google/langextract · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/google/langextract · Apache-2.0 · nivel 2 · 61/100
 - **Qué es:** Biblioteca de Python para convertir texto en campos estructurados con referencia al fragmento de origen.
 - **Cuándo elegirlo:** Casos: Extraer importes y moneda de notas de pedido ficticias que ya están en texto.; Extraer fecha y nombre de evento de un anuncio público y comprobar dónde aparecen. Evítalo si Si necesitas transcribir una imagen o digitalizar un escaneo, extrae texto con OCR antes de elegir los campos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: opcional; Python 3.10 o posterior para LangExtract 1.7.2.; Un motor Ollama con un modelo compatible para la ruta local, o credenciales para la ruta alojada..
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Apache Tika (`tika`)
 
-- **Repo:** https://github.com/apache/tika · Apache-2.0 · nivel 2 · 59/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
+- **Repo:** https://github.com/apache/tika · Apache-2.0 · nivel 2 · 60/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
 - **Qué es:** Proyecto de la Apache Software Foundation (Apache-2.0), referencia histórica en extracción de contenido. Muy maduro; la serie 4.x se orienta a pipelines de agentes.
 - **Cuándo elegirlo:** Casos: extraer texto y metadatos de archivos heterogéneos en un pipeline de indexación; alimentar un sistema RAG con Markdown generado desde documentos Office y PDF.
 - **Requisitos:** nivel 2: preparación media; Java, pom.xml; API de IA: opcional.
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Unstructured (`unstructured`)
 
-- **Repo:** https://github.com/Unstructured-IO/unstructured · Apache-2.0 · nivel 2 · 58/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
+- **Repo:** https://github.com/Unstructured-IO/unstructured · Apache-2.0 · nivel 2 · 59/100 · alternativa en «Conversión de documentos a Markdown/JSON para IA»
 - **Qué es:** Biblioteca de código abierto (Apache 2.0) de Unstructured.io para ingerir y preprocesar documentos e imágenes. La empresa ofrece modelos de mayor calidad en su API de pago y, según su propia tabla, la versión abierta queda por debajo en…
 - **Cuándo elegirlo:** Casos: Preparar documentos para una base de conocimiento; Crear un pipeline ETL de archivos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extras por formato; herramientas del sistema para PDF o imágenes; hardware prerequisites; API de IA: opcional; Python; extras por formato; herramientas del sistema para PDF o imágenes.
@@ -125,6 +125,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `tesseract` [13/ocr], `langchain` [3/py], `qdrant` [6/vectores]
 - **Alternativas:** `docling`, `mineru`, `xberg`, `marker`, `tika`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativa (elige una): docling. Se retiró llama-index por no estar documentado en el README. Instala dependencias del formato; el contenedor y la biblioteca no garantizan por sí solos todas las funciones de la plataforma.
+
+### PDF Inspector (`pdf-inspector`)
+
+- **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 58/100
+- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
+- **Cuándo elegirlo:** Casos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba; hardware prerequisites; API de IA: no; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install pdf-inspector` — fuente: https://github.com/firecrawl/pdf-inspector/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Clasifica un PDF con texto y otro escaneado y compara el resultado Éxito: Puedes enrutar el escaneado a OCR y extraer el otro sin ese procesamiento
+- **Combina con:** `firecrawl` [4/crawlers], `pdfmathtranslate` [13/pdf], `paddleocr` [13/ocr], `ocrmypdf` [13/ocr]
+- **Riesgos y avisos:** La instalación base y las funciones OCR no tienen los mismos recursos; la clasificación no verifica exactitud de todo el texto.
 
 ### Pandoc (`pandoc`)
 
@@ -136,17 +147,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Convierte un Markdown con títulos y tabla a DOCX y revisa el resultado Éxito: Puedes abrir el documento y comprobar estructura y contenido
 - **Combina con:** `reveal.js` [31/slides], `markitdown`, `marker`, `ppt-master` [31/slides], `marp` [31/slides], `pdf-craft` [13/ocr]
 - **Riesgos y avisos:** Cambiar formato no garantiza conservar cada detalle de diseño; elige plantilla y motor según la salida.
-
-### PDF Inspector (`pdf-inspector`)
-
-- **Repo:** https://github.com/firecrawl/pdf-inspector · MIT · nivel 2 · 57/100
-- **Qué es:** Biblioteca en Rust de Firecrawl (MIT) para clasificar PDF y extraer su texto. Está disponible para Rust, CLI, Python, Node y WebAssembly en navegador.
-- **Cuándo elegirlo:** Casos: Decidir cuándo hace falta OCR; Extraer texto con posiciones de un PDF.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba; hardware prerequisites; API de IA: no; Python para esta ruta; runtime OCR y pesos solo si activas OCR; PDFs de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install pdf-inspector` — fuente: https://github.com/firecrawl/pdf-inspector/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Clasifica un PDF con texto y otro escaneado y compara el resultado Éxito: Puedes enrutar el escaneado a OCR y extraer el otro sin ese procesamiento
-- **Combina con:** `firecrawl` [4/crawlers], `pdfmathtranslate` [13/pdf], `paddleocr` [13/ocr], `ocrmypdf` [13/ocr]
-- **Riesgos y avisos:** La instalación base y las funciones OCR no tienen los mismos recursos; la clasificación no verifica exactitud de todo el texto.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

@@ -18,42 +18,42 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `umami` | producto | Analítica web y de producto respetuosa con la privacidad, sin cookies… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
-| `posthog` | producto | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 72 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `umami` | producto | Analítica web y de producto respetuosa con la privacidad, sin cookies… | 1 Básico | 71 | MIT (OSI permisiva) | recomendado |
+| `posthog` | producto | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 70 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `matomo` | producto | Alternativa open source a Google Analytics con control total de los datos. | 2 Intermedio | 61 | GPL-3.0 (OSI copyleft) | alternativa |
 | `plausible` | producto | Analítica web ligera, sin cookies y centrada en la privacidad, en la nube o… | 2 Intermedio | 60 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `matomo` | producto | Alternativa open source a Google Analytics con control total de los datos. | 2 Intermedio | 58 | GPL-3.0 (OSI copyleft) | alternativa |
-| `superset` | bi | Plataforma de exploración y visualización de datos de Apache, alternativa… | 2 Intermedio | 82 | Apache-2.0 (OSI permisiva) | recomendado |
+| `superset` | bi | Plataforma de exploración y visualización de datos de Apache, alternativa… | 2 Intermedio | 84 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grafana` | bi | Plataforma de visualización y observabilidad para métricas, logs y trazas de… | 2 Intermedio | 80 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `auto-ontology` | bi | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `metabase` | bi | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 67 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
+| `metabase` | bi | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 66 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
 | `evidence` | bi | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `redash` | bi | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | alternativa |
 | `wrenai` | bi | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica… | 2 Intermedio | 56 | Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0) (OSI copyleft) | sin grupo |
 | `lightweight-charts` | graficos | Dibuja series de precios, velas y volúmenes interactivos en un navegador a… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `echarts` | graficos | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `d3` | graficos | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y… | 2 Intermedio | 70 | ISC (OSI permisiva) | alternativa |
-| `recharts` | graficos | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
-| `chart-js` | graficos | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 65 | MIT (OSI permisiva) | alternativa |
+| `echarts` | graficos | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | alternativa |
+| `recharts` | graficos | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `chart-js` | graficos | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
 | `uplot` | graficos | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
-| `awesome-dataviz` | recursos | Directorio curado de herramientas, librerías y recursos de visualización de… | 1 Básico | 57 | CC-BY-4.0 (OSI permisiva) | sin grupo |
-| `awesome-bigdata` | recursos | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
+| `awesome-dataviz` | recursos | Directorio curado de herramientas, librerías y recursos de visualización de… | 1 Básico | 56 | CC-BY-4.0 (OSI permisiva) | sin grupo |
+| `awesome-bigdata` | recursos | Directorio curado de frameworks, bases de datos y herramientas de big data… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
 | `data-analyst-roadmap` | recursos | Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y… | 1 Básico | 37 | MIT (OSI permisiva) | sin grupo |
 | `gods-eye-view` | osint | Visualizador geoespacial en un globo 3D que reúne fuentes abiertas para… | 2 Intermedio | 69 | MIT (solo código) (OSI permisiva) | recomendado |
-| `sherlock` | osint | CLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios… | 1 Básico | 67 | MIT (OSI permisiva) | recomendado |
-| `theharvester` | osint | Herramienta OSINT de reconocimiento que reúne correos, subdominios, IP y… | 2 Intermedio | 66 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `maigret` | osint | Recopila un dossier sobre una persona a partir de un nombre de usuario… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
+| `maigret` | osint | Recopila un dossier sobre una persona a partir de un nombre de usuario… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
+| `sherlock` | osint | CLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios… | 1 Básico | 65 | MIT (OSI permisiva) | alternativa |
+| `theharvester` | osint | Herramienta OSINT de reconocimiento que reúne correos, subdominios, IP y… | 2 Intermedio | 65 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `osiris` | osint | Panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
 | `pythia` | osint | Plataforma local que reúne fuentes de actualidad y genera escenarios con… | 3 Avanzado | 48 | MIT (OSI permisiva) | sin grupo |
-| `recon-ng` | osint | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 45 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `leaflet` | geoespacial | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de… | 2 Intermedio | 71 | BSD-2-Clause (OSI permisiva) | recomendado |
-| `deck.gl` | geoespacial | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
-| `kepler.gl` | geoespacial | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 70 | MIT (OSI permisiva) | sin grupo |
-| `maplibre` | geoespacial | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 68 | BSD-3-Clause (OSI permisiva) | alternativa |
-| `qgis` | geoespacial | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 66 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `recon-ng` | osint | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 43 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `leaflet` | geoespacial | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de… | 2 Intermedio | 73 | BSD-2-Clause (OSI permisiva) | recomendado |
+| `deck.gl` | geoespacial | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
+| `kepler.gl` | geoespacial | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
+| `maplibre` | geoespacial | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 66 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `qgis` | geoespacial | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 65 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `webodm` | geoespacial | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el… | 3 Avanzado | 61 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `odm` | geoespacial | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `globalbuildingatlas` | geoespacial | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 35 | MIT + Commons Clause (source-available) | sin grupo |
-| `natural-earth-vector` | geoespacial | Descarga capas vectoriales de dominio público para crear mapas de países… | 1 Básico | 31 | Dominio público (Natural Earth) (sin licencia detectada) | sin grupo |
+| `odm` | geoespacial | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos… | 2 Intermedio | 57 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `globalbuildingatlas` | geoespacial | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 36 | MIT + Commons Clause (source-available) | sin grupo |
+| `natural-earth-vector` | geoespacial | Descarga capas vectoriales de dominio público para crear mapas de países… | 1 Básico | 30 | Dominio público (Natural Earth) (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Umami (`umami`)
 
-- **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 74/100 · recomendado en «Analítica web auto-hospedada»
+- **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 71/100 · recomendado en «Analítica web auto-hospedada»
 - **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Medir visitas de una web; Comparar campañas mediante eventos propios.
 - **Requisitos:** nivel 1: preparación sencilla; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env; hardware prerequisites; API de IA: no; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env.
@@ -74,12 +74,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Añade el script a una página propia de prueba y genera un evento ficticio Éxito: El panel recibe la visita y el evento del sitio correcto
 - **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
-- **Alternativas:** `plausible`, `matomo`
+- **Alternativas:** `matomo`, `plausible`
 - **Riesgos y avisos:** Alternativas (elige una): plausible, matomo. Configura DATABASE_URL y APP_SECRET antes de build; cambia la contraseña inicial cuando lo solicite.
 
 ### posthog (`posthog`)
 
-- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 72/100
+- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 70/100
 - **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Entender abandono en un flujo de registro; Revisar errores y sesiones de una app.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta y región de datos; SDK o snippet; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Cuenta y región de datos; SDK o snippet; cliente MCP opcional.
@@ -87,6 +87,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Registra un evento ficticio y construye un embudo de dos pasos en un proyecto de prueba Éxito: Puedes ver cada evento y cómo se calcula el embudo
 - **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `metabase` [10/bi], `claude-seo` [27/dominio], `marketingskills` [27/dominio], `mautic` [18/marketing]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El autoalojamiento «hobby» no es para producción. El MCP remoto documenta Claude Code y Codex y enruta por región; empieza consultando datos antes de permitir cambios.
+
+### Matomo (`matomo`)
+
+- **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 61/100 · alternativa en «Analítica web auto-hospedada»
+- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
+- **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
+- **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/
+- **Primera prueba propuesta (no ejecutada):** Añade seguimiento a una página propia y verifica una visita y un objetivo ficticio Éxito: El informe identifica las acciones de la visita de prueba
+- **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
+- **Alternativas:** `umami`, `plausible`
+- **Riesgos y avisos:** Alternativas (elige una): umami, plausible. Ajusta seguimiento y privacidad a tu implementación; instalar Matomo no configura automáticamente todas las políticas del sitio.
 
 ### Plausible Analytics (`plausible`)
 
@@ -100,21 +112,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `umami`, `matomo`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): umami, matomo. Para self-hosting sigue el repositorio Community Edition enlazado, no asumas que clonar analytics completa el despliegue.
 
-### Matomo (`matomo`)
-
-- **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 58/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
-- **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
-- **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/
-- **Primera prueba propuesta (no ejecutada):** Añade seguimiento a una página propia y verifica una visita y un objetivo ficticio Éxito: El informe identifica las acciones de la visita de prueba
-- **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
-- **Alternativas:** `umami`, `plausible`
-- **Riesgos y avisos:** Alternativas (elige una): umami, plausible. Ajusta seguimiento y privacidad a tu implementación; instalar Matomo no configura automáticamente todas las políticas del sitio.
-
 ### Apache Superset (`superset`)
 
-- **Repo:** https://github.com/apache/superset · Apache-2.0 · nivel 2 · 82/100 · recomendado en «BI y dashboards»
+- **Repo:** https://github.com/apache/superset · Apache-2.0 · nivel 2 · 84/100 · recomendado en «BI y dashboards»
 - **Qué es:** Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar métricas de una base SQL; Compartir un dashboard interno.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios; hardware prerequisites; API de IA: no; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios.
@@ -149,7 +149,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### metabase (`metabase`)
 
-- **Repo:** https://github.com/metabase/metabase · AGPL-3.0 + licencia comercial (enterprise/) · nivel 2 · 67/100 · alternativa en «BI y dashboards»
+- **Repo:** https://github.com/metabase/metabase · AGPL-3.0 + licencia comercial (enterprise/) · nivel 2 · 66/100 · alternativa en «BI y dashboards»
 - **Qué es:** Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar ventas sin escribir cada consulta SQL; Compartir un informe operativo.
 - **Requisitos:** nivel 2: preparación media; Ruta Docker o Java según guía; base de prueba; usuario de lectura; hardware prerequisites; API de IA: no; Ruta Docker o Java según guía; base de prueba; usuario de lectura.
@@ -210,18 +210,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas. Éxito: El cursor muestra un valor diferente al recorrer los puntos del gráfico.
 - **Combina con:** `duckdb` [25/datos], `pandas` [25/datos], `playwright` [32/bibliotecas]
 
-### echarts (`echarts`)
-
-- **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Librerías de gráficos»
-- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; contenedor con tamaño; datos; hardware prerequisites; API de IA: no; JavaScript; contenedor con tamaño; datos.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install echarts --save` — fuente: https://github.com/apache/echarts/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una serie de ventas y añade una segunda para comparar Éxito: La leyenda distingue ambas series y el tooltip muestra valores correctos
-- **Combina con:** `metabase` [10/bi], `superset` [10/bi], `heroui` [9/componentes], `ant-design` [9/componentes], `awesome-dataviz` [10/recursos], `dash` [25/apps]
-- **Alternativas:** `d3`, `recharts`, `chart-js`
-- **Riesgos y avisos:** Alternativas (elige una): d3, chart-js, recharts. Npm install del README prepara el desarrollo del repositorio; sigue el handbook para integrar ECharts en tu app.
-
 ### D3.js (`d3`)
 
 - **Repo:** https://github.com/d3/d3 · ISC · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
@@ -231,12 +219,24 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `yarn add d3` — fuente: https://github.com/d3/d3/blob/main/docs/getting-started.md
 - **Primera prueba propuesta (no ejecutada):** Construye un gráfico de barras de tres categorías con escala y ejes explícitos Éxito: Cada barra y etiqueta corresponde a su valor
 - **Combina con:** `recharts`, `awesome-dataviz` [10/recursos], `marimo` [25/apps]
-- **Alternativas:** `echarts`, `recharts`, `chart-js`
+- **Alternativas:** `recharts`, `echarts`, `chart-js`
 - **Riesgos y avisos:** Alternativas (elige una): echarts. Curva de aprendizaje alta. Ofrece piezas de bajo nivel; exige más programación que una biblioteca de gráficos ya montados.
+
+### echarts (`echarts`)
+
+- **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
+- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; contenedor con tamaño; datos; hardware prerequisites; API de IA: no; JavaScript; contenedor con tamaño; datos.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install echarts --save` — fuente: https://github.com/apache/echarts/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una serie de ventas y añade una segunda para comparar Éxito: La leyenda distingue ambas series y el tooltip muestra valores correctos
+- **Combina con:** `metabase` [10/bi], `superset` [10/bi], `heroui` [9/componentes], `ant-design` [9/componentes], `awesome-dataviz` [10/recursos], `dash` [25/apps]
+- **Alternativas:** `recharts`, `d3`, `chart-js`
+- **Riesgos y avisos:** Alternativas (elige una): d3, chart-js, recharts. Npm install del README prepara el desarrollo del repositorio; sigue el handbook para integrar ECharts en tu app.
 
 ### Recharts (`recharts`)
 
-- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
+- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 70/100 · recomendado en «Librerías de gráficos»
 - **Qué es:** Recharts, librería de gráficos para React construida con D3. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Visualizar una serie de ventas; Comparar categorías en un dashboard React.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; react-is compatible; datos de prueba; hardware prerequisites; API de IA: no; React; Node; react-is compatible; datos de prueba.
@@ -248,19 +248,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Dibuja una línea con cinco valores y comprueba etiquetas y tooltip Éxito: Los puntos corresponden a los datos y el gráfico cabe en móvil
 - **Combina con:** `ui` [9/componentes], `d3`, `tailwindcss` [9/estilos], `mui` [9/componentes], `mantine` [9/componentes]
-- **Alternativas:** `echarts`, `d3`, `chart-js`
+- **Alternativas:** `d3`, `echarts`, `chart-js`
 - **Riesgos y avisos:** Alternativas (elige una): chart-js, echarts. El signo $ del ejemplo es un indicador de terminal y no parte del comando; ajusta react-is a la versión de React.
 
 ### Chart.js (`chart-js`)
 
-- **Repo:** https://github.com/chartjs/Chart.js · MIT · nivel 2 · 65/100 · alternativa en «Librerías de gráficos»
+- **Repo:** https://github.com/chartjs/Chart.js · MIT · nivel 2 · 68/100 · alternativa en «Librerías de gráficos»
 - **Qué es:** Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Añadir gráficos a una página sencilla; Comparar resultados por periodo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; canvas; gestor npm o script distribuido; hardware prerequisites; API de IA: no; JavaScript; canvas; gestor npm o script distribuido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install chart.js` — fuente: https://github.com/chartjs/Chart.js/blob/master/docs/getting-started/installation.md
 - **Primera prueba propuesta (no ejecutada):** Muestra un gráfico con tres categorías y cambia un valor Éxito: El gráfico se actualiza y conserva etiquetas y leyenda
 - **Combina con:** `tailwindcss` [9/estilos], `duckdb` [25/datos], `supabase` [22/infraestructura]
-- **Alternativas:** `echarts`, `d3`, `recharts`
+- **Alternativas:** `recharts`, `d3`, `echarts`
 - **Riesgos y avisos:** Alternativas (elige una): echarts, recharts. El canvas necesita tamaño y alternativa textual adecuados para comunicar los datos a todos los usuarios.
 
 ### uPlot (`uplot`)
@@ -276,7 +276,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-dataviz (`awesome-dataviz`)
 
-- **Repo:** https://github.com/hal9ai/awesome-dataviz · CC-BY-4.0 · nivel 1 · 57/100
+- **Repo:** https://github.com/hal9ai/awesome-dataviz · CC-BY-4.0 · nivel 1 · 56/100
 - **Qué es:** Awesome Dataviz, lista curada de frameworks, librerías y software de visualización open source, creada por @fasouto y mantenida con patrocinio de Hal9. Licencia CC BY 4.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Encontrar una biblioteca de mapas; Comparar gráficos para React y JavaScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de gráfico y framework objetivo; hardware prerequisites; API de IA: no; Navegador; tipo de gráfico y framework objetivo.
@@ -287,7 +287,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-bigdata (`awesome-bigdata`)
 
-- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 56/100
+- **Repo:** https://github.com/oxnr/awesome-bigdata · MIT · nivel 1 · 55/100
 - **Qué es:** Awesome Big Data, lista curada de frameworks, bases de datos y recursos de big data, mantenida por @oxnr desde 2014. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar el ecosistema de datos; Comparar motores antes de montar infraestructura.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; problema de datos definido; hardware prerequisites; API de IA: no; Navegador; problema de datos definido.
@@ -327,9 +327,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `osiris`
 - **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): osiris. El seguimiento de cámaras y ALPR plantea cuestiones de privacidad. MCP de Claude y Codex sí está documentado; reutilizar sesión OAuth para voz es otra función experimental y no acredita un contrato Realtime cubierto por tu plan.
 
+### Maigret (`maigret`)
+
+- **Repo:** https://github.com/soxoj/maigret · MIT · nivel 1 · 66/100 · recomendado en «Búsqueda de usuarios en redes sociales»
+- **Qué es:** Herramienta OSINT de código abierto (MIT) creada por soxoj, derivada de Sherlock y ampliada. Activa; el autor advierte de que las comprobaciones de sitios se rompen con el tiempo y requieren mantenimiento.
+- **Cuándo elegirlo:** Casos: auditar la huella pública de un alias propio; investigaciones OSINT autorizadas que requieren un informe consolidado.
+- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install maigret` — fuente: https://github.com/soxoj/maigret/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install maigret` (Python 3.10+) y busca un alias propio con salida HTML. Éxito: Se genera un informe HTML con los perfiles encontrados y los datos extraídos.
+- **Combina con:** `theharvester`, `claude-code` [20/terminal], `duckdb` [25/datos]
+- **Alternativas:** `sherlock`
+- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): sherlock. El README incluye patrocinios de proxies y servicios de pago no necesarios para la herramienta.
+
 ### Sherlock (`sherlock`)
 
-- **Repo:** https://github.com/sherlock-project/sherlock · MIT · nivel 1 · 67/100 · recomendado en «Búsqueda de usuarios en redes sociales»
+- **Repo:** https://github.com/sherlock-project/sherlock · MIT · nivel 1 · 65/100 · alternativa en «Búsqueda de usuarios en redes sociales»
 - **Qué es:** Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
 - **Cuándo elegirlo:** Casos: comprobar dónde está registrado un nombre de usuario propio o de tu marca; iniciar una investigación OSINT autorizada a partir de un alias.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
@@ -341,7 +353,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### theHarvester (`theharvester`)
 
-- **Repo:** https://github.com/laramies/theHarvester · GPL-2.0 · nivel 2 · 66/100
+- **Repo:** https://github.com/laramies/theHarvester · GPL-2.0 · nivel 2 · 65/100
 - **Qué es:** Herramienta OSINT de código abierto (solo GPL-2.0) creada por Christian Martorella (laramies) y mantenida por la comunidad desde hace años. Activa; requiere Python 3.14 y uv.
 - **Cuándo elegirlo:** Casos: inventariar la superficie expuesta de tu propio dominio; fase inicial de reconocimiento en una auditoría de seguridad autorizada.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
@@ -349,18 +361,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Clona el repositorio, ejecuta `uv sync` y lanza la búsqueda de ejemplo con las fuentes pasivas crtsh y certspotter sobre un dominio propio. Éxito: La terminal informa del resultado de cada fuente y lista subdominios encontrados.
 - **Combina con:** `sherlock`, `maigret`, `katana` [4/crawlers], `recon-ng`
 - **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Alternativa cercana: recon-ng (framework modular de reconocimiento).
-
-### Maigret (`maigret`)
-
-- **Repo:** https://github.com/soxoj/maigret · MIT · nivel 1 · 63/100 · alternativa en «Búsqueda de usuarios en redes sociales»
-- **Qué es:** Herramienta OSINT de código abierto (MIT) creada por soxoj, derivada de Sherlock y ampliada. Activa; el autor advierte de que las comprobaciones de sitios se rompen con el tiempo y requieren mantenimiento.
-- **Cuándo elegirlo:** Casos: auditar la huella pública de un alias propio; investigaciones OSINT autorizadas que requieren un informe consolidado.
-- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install maigret` — fuente: https://github.com/soxoj/maigret/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install maigret` (Python 3.10+) y busca un alias propio con salida HTML. Éxito: Se genera un informe HTML con los perfiles encontrados y los datos extraídos.
-- **Combina con:** `theharvester`, `claude-code` [20/terminal], `duckdb` [25/datos]
-- **Alternativas:** `sherlock`
-- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): sherlock. El README incluye patrocinios de proxies y servicios de pago no necesarios para la herramienta.
 
 ### osiris (`osiris`)
 
@@ -400,7 +400,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Recon-ng (`recon-ng`)
 
-- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 45/100
+- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 43/100
 - **Qué es:** Framework de reconocimiento de código abierto (GPL-3.0) creado por Tim Tomes (lanmaster53). Maduro, con ritmo de cambios bajo (último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: organizar un reconocimiento OSINT autorizado en espacios de trabajo reproducibles; automatizar consultas a varias fuentes con módulos y claves de API.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, docker-compose.yml; API de IA: no.
@@ -411,7 +411,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Leaflet (`leaflet`)
 
-- **Repo:** https://github.com/Leaflet/Leaflet · BSD-2-Clause · nivel 2 · 71/100 · recomendado en «Mapas web interactivos»
+- **Repo:** https://github.com/Leaflet/Leaflet · BSD-2-Clause · nivel 2 · 73/100 · recomendado en «Mapas web interactivos»
 - **Qué es:** Biblioteca de código abierto (BSD-2-Clause) creada en 2010 por Volodymyr Agafonkin y mantenida por la comunidad Leaflet. La biblioteca de mapas web interactivos más extendida; muy madura.
 - **Cuándo elegirlo:** Casos: añadir un mapa con marcadores y popups a una web; publicar datos GeoJSON propios sobre un mapa base de OpenStreetMap.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -423,7 +423,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### deck.gl (`deck.gl`)
 
-- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 72/100
 - **Qué es:** Framework de visualización de código abierto (MIT) del grupo vis.gl de la OpenJS Foundation, creado originalmente en Uber. Maduro y activo.
 - **Cuándo elegirlo:** Casos: visualizar millones de puntos geográficos con interacción fluida; crear mapas 3D de densidad o rutas en una web o cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -434,7 +434,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### kepler.gl (`kepler.gl`)
 
-- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 70/100
+- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 72/100
 - **Qué es:** Aplicación de análisis geoespacial de código abierto (MIT), creada en Uber y hoy proyecto de la OpenJS Foundation dentro del ecosistema vis.gl. Activa.
 - **Cuándo elegirlo:** Casos: explorar millones de viajes o eventos geolocalizados en el navegador; incrustar un explorador de mapas en una aplicación React o en un cuaderno.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
@@ -445,7 +445,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MapLibre GL JS (`maplibre`)
 
-- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 68/100 · alternativa en «Mapas web interactivos»
+- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 66/100 · alternativa en «Mapas web interactivos»
 - **Qué es:** Biblioteca de código abierto (BSD-3-Clause) de la organización MapLibre, creada como fork de mapbox-gl-js cuando este pasó a una licencia no libre en diciembre de 2020. Madura y con amplio respaldo.
 - **Cuándo elegirlo:** Casos: publicar mapas vectoriales con estilo propio sin depender de un proveedor; crear mapas 3D con edificios y terreno en una web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -457,7 +457,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### QGIS (`qgis`)
 
-- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 66/100
+- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 65/100
 - **Qué es:** SIG de escritorio de código abierto (GPL-2.0 o posterior) desarrollado por la comunidad QGIS y miembro de OSGeo. Muy maduro, con versiones LTR y regulares.
 - **Cuándo elegirlo:** Casos: preparar y analizar capas geográficas para un estudio o mapa impreso; publicar servicios de mapas WMS/WFS con QGIS Server.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt, requirements.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -480,7 +480,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ODM (`odm`)
 
-- **Repo:** https://github.com/OpenDroneMap/ODM · AGPL-3.0 · nivel 2 · 58/100 · alternativa en «Fotogrametría con drones»
+- **Repo:** https://github.com/OpenDroneMap/ODM · AGPL-3.0 · nivel 2 · 57/100 · alternativa en «Fotogrametría con drones»
 - **Qué es:** ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un mapa a partir de fotos de dron; Producir una nube de puntos para inspección.
 - **Requisitos:** nivel 2: preparación media; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote; hardware prerequisites; API de IA: no; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote.
@@ -497,7 +497,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GlobalBuildingAtlas (`globalbuildingatlas`)
 
-- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 35/100
+- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 36/100
 - **Qué es:** GlobalBuildingAtlas, dataset global de edificios en nivel de detalle LoD1 (polígonos, alturas y modelos 3D) del grupo zhu-xlab (TUM). Tiene licencias mixtas: polígonos ODbL más polígonos, LoD1 y mapas de altura CC BY-NC 4.0 (GitHub muestra…
 - **Cuándo elegirlo:** Casos: Explorar edificios en un GIS; Preparar una escena urbana de prueba.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa; hardware prerequisites; API de IA: no; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa.
@@ -508,7 +508,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Natural Earth Vector (`natural-earth-vector`)
 
-- **Repo:** https://github.com/nvkelso/natural-earth-vector · Dominio público (Natural Earth) · nivel 1 · 31/100
+- **Repo:** https://github.com/nvkelso/natural-earth-vector · Dominio público (Natural Earth) · nivel 1 · 30/100
 - **Qué es:** Colección de archivos cartográficos vectoriales para mapas generales.
 - **Cuándo elegirlo:** Casos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla. Evítalo si Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Dockerfile, Makefile; API de IA: no; Navegador y editor o visor de GeoJSON..

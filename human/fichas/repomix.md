@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,10 +48,10 @@ Grupo **Mapas e índices de código para agentes**: Repomix ocupa la posición 4
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [graphify](graphify.md) ⭐ recomendado | 74 | Si quieres convertir carpetas de código y documentos en un grafo navegable. |
-| 2 | [codegraph](codegraph.md) | 66 | Si quieres un grafo de código local para que el agente navegue símbolos y dependencias. |
-| 3 | [codebase-memory-mcp](codebase-memory-mcp.md) | 58 | Si quieres un índice persistente del código servido por MCP con poco consumo de tokens. |
-| 4 | **Repomix** (esta ficha) | 53 | Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo. |
+| 1 | [graphify](graphify.md) ⭐ recomendado | 73 | Si quieres convertir carpetas de código y documentos en un grafo navegable. |
+| 2 | [codegraph](codegraph.md) | 64 | Si quieres un grafo de código local para que el agente navegue símbolos y dependencias. |
+| 3 | [codebase-memory-mcp](codebase-memory-mcp.md) | 62 | Si quieres un índice persistente del código servido por MCP con poco consumo de tokens. |
+| 4 | **Repomix** (esta ficha) | 54 | Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo. |
 
 ## Acceso, coste y equipo
 

@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `twenty-main` | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna… | 3 Avanzado | 75 | AGPL-3.0 + licencia comercial (archivos @license Enterprise) (open-core) | recomendado |
-| `erpnext` | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 74 | GPL-3.0 (OSI copyleft) | alternativa |
-| `compai-crm` | CRM de Comp AI diseñado alrededor de agentes que investigan contactos… | 3 Avanzado | 66 | MIT (OSI permisiva) | sin grupo |
-| `odoo` | Suite ERP y CRM de código abierto con módulos de ventas, inventario… | 3 Avanzado | 66 | LGPL-3.0 (OSI copyleft) | alternativa |
+| `twenty-main` | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna… | 3 Avanzado | 79 | AGPL-3.0 + licencia comercial (archivos @license Enterprise) (open-core) | recomendado |
+| `erpnext` | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 72 | GPL-3.0 (OSI copyleft) | alternativa |
 | `chatwoot` | Plataforma open-source de soporte al cliente que unifica conversaciones de… | 3 Avanzado | 65 | MIT + licencia Enterprise (enterprise/) (open-core) | sin grupo |
-| `freescout` | Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help… | 2 Intermedio | 59 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `zammad` | Sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y… | 3 Avanzado | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `compai-crm` | CRM de Comp AI diseñado alrededor de agentes que investigan contactos… | 3 Avanzado | 65 | MIT (OSI permisiva) | sin grupo |
+| `odoo` | Suite ERP y CRM de código abierto con módulos de ventas, inventario… | 3 Avanzado | 65 | LGPL-3.0 (OSI copyleft) | alternativa |
+| `zammad` | Sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y… | 3 Avanzado | 61 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `freescout` | Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `espocrm` | CRM web ligero y autoalojable para gestionar contactos, cuentas, oportunidades… | 2 Intermedio | 53 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `suitecrm` | CRM open source clásico (fork de SugarCRM): contactos, oportunidades, casos y… | 2 Intermedio | 45 | AGPL-3.0 (OSI copyleft) | alternativa |
 
@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### twenty-main (`twenty-main`)
 
-- **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 75/100 · recomendado en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 79/100 · recomendado en «CRM y ERP auto-hospedados»
 - **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código…
 - **Cuándo elegirlo:** Casos: Modelar un proceso comercial propio; Desarrollar una app sobre un CRM.
 - **Requisitos:** nivel 3: preparación pesada; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI; hardware prerequisites; API de IA: opcional; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI.
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ERPNext (`erpnext`)
 
-- **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 74/100 · alternativa en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 72/100 · alternativa en «CRM y ERP auto-hospedados»
 - **Qué es:** Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.
 - **Cuándo elegirlo:** Casos: Evaluar inventario y ventas; Estudiar un ERP con datos de muestra.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba; hardware prerequisites; API de IA: no; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba.
@@ -63,9 +63,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `twenty-main`, `odoo`, `espocrm`, `suitecrm`
 - **Riesgos y avisos:** Alternativa (elige una): odoo. Pwd.yml es un entorno de evaluación; no equivale a configurar una instalación de producción con respaldos y credenciales propias.
 
+### chatwoot (`chatwoot`)
+
+- **Repo:** https://github.com/chatwoot/chatwoot · MIT + licencia Enterprise (enterprise/) · nivel 3 · 65/100
+- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.
+- **Cuándo elegirlo:** Casos: Organizar una mesa de soporte; Comparar atención humana y asistencia AI.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI; hardware prerequisites; API de IA: opcional; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una bandeja de ensayo y recorre una conversación ficticia con etiquetas y asignación Éxito: Puedes seguir estado, agente asignado e historial de la conversación
+- **Combina con:** `evolution-api` [17/whatsapp], `activepieces` [1/motores], `firecrawl` [4/crawlers]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
+
 ### crm (`compai-crm`)
 
-- **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 66/100
+- **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 65/100
 - **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.
 - **Cuándo elegirlo:** Casos: Estudiar un CRM con investigación de contactos; Organizar tareas con evidencia de su origen.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel; hardware prerequisites; API de IA: opcional; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel.
@@ -88,7 +99,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Odoo (`odoo`)
 
-- **Repo:** https://github.com/odoo/odoo · LGPL-3.0 · nivel 3 · 66/100 · alternativa en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/odoo/odoo · LGPL-3.0 · nivel 3 · 65/100 · alternativa en «CRM y ERP auto-hospedados»
 - **Qué es:** Suite de aplicaciones de negocio web de código abierto de Odoo S.A. La edición comunitaria del repositorio se publica bajo LGPL v3 y convive con una edición Enterprise de pago; es un proyecto maduro (desde 2004) con desarrollo diario y…
 - **Cuándo elegirlo:** Casos: Evaluar un CRM para un negocio; Estudiar cómo se conectan ventas e inventario.
 - **Requisitos:** nivel 3: preparación pesada; Edición y versión elegidas; servidor y PostgreSQL; negocio ficticio; hardware prerequisites; API de IA: opcional; Edición y versión elegidas; servidor y PostgreSQL; negocio ficticio.
@@ -98,32 +109,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `twenty-main`, `erpnext`, `espocrm`, `suitecrm`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): erpnext. Algunas apps solo existen en la edición Enterprise. La edición determina módulos y licencia; instalar el repositorio Community no incluye todas las funciones comerciales.
 
-### chatwoot (`chatwoot`)
-
-- **Repo:** https://github.com/chatwoot/chatwoot · MIT + licencia Enterprise (enterprise/) · nivel 3 · 65/100
-- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.
-- **Cuándo elegirlo:** Casos: Organizar una mesa de soporte; Comparar atención humana y asistencia AI.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI; hardware prerequisites; API de IA: opcional; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una bandeja de ensayo y recorre una conversación ficticia con etiquetas y asignación Éxito: Puedes seguir estado, agente asignado e historial de la conversación
-- **Combina con:** `evolution-api` [17/whatsapp], `activepieces` [1/motores], `firecrawl` [4/crawlers]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
-
-### FreeScout (`freescout`)
-
-- **Repo:** https://github.com/freescout-help-desk/freescout · AGPL-3.0 · nivel 2 · 59/100 · recomendado en «Help desk y tickets»
-- **Qué es:** Helpdesk de código abierto (AGPL-3.0) del proyecto FreeScout, financiado con la venta de módulos. Maduro y activo.
-- **Cuándo elegirlo:** Casos: gestionar el correo de soporte de un equipo pequeño en un hosting barato; unificar correo, WhatsApp o Telegram de clientes con módulos.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; PHP, composer.json, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://freescout.net/docker/
-- **Primera prueba propuesta (no ejecutada):** Instala FreeScout en un servidor PHP o con su imagen Docker, conecta un buzón de prueba y responde a una conversación. Éxito: El correo aparece como conversación y la respuesta se envía desde FreeScout.
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
-- **Alternativas:** `zammad`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): zammad.
-
 ### Zammad (`zammad`)
 
-- **Repo:** https://github.com/zammad/zammad · AGPL-3.0 · nivel 3 · 58/100 · alternativa en «Help desk y tickets»
+- **Repo:** https://github.com/zammad/zammad · AGPL-3.0 · nivel 3 · 61/100 · recomendado en «Help desk y tickets»
 - **Qué es:** Helpdesk de código abierto (AGPL-3.0) de la Zammad Foundation, con alojamiento y soporte de pago de Zammad GmbH. Muy maduro.
 - **Cuándo elegirlo:** Casos: centralizar el soporte por correo y chat de un equipo pequeño; crear una base de conocimiento y métricas de atención.
 - **Requisitos:** nivel 3: preparación pesada; Ruby, Dockerfile, Gemfile, package.json; API de IA: no.
@@ -132,6 +120,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
 - **Alternativas:** `freescout`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): freescout. Chatwoot cubre atención por chat y mensajería con otro enfoque.
+
+### FreeScout (`freescout`)
+
+- **Repo:** https://github.com/freescout-help-desk/freescout · AGPL-3.0 · nivel 2 · 58/100 · alternativa en «Help desk y tickets»
+- **Qué es:** Helpdesk de código abierto (AGPL-3.0) del proyecto FreeScout, financiado con la venta de módulos. Maduro y activo.
+- **Cuándo elegirlo:** Casos: gestionar el correo de soporte de un equipo pequeño en un hosting barato; unificar correo, WhatsApp o Telegram de clientes con módulos.
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; PHP, composer.json, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://freescout.net/docker/
+- **Primera prueba propuesta (no ejecutada):** Instala FreeScout en un servidor PHP o con su imagen Docker, conecta un buzón de prueba y responde a una conversación. Éxito: El correo aparece como conversación y la respuesta se envía desde FreeScout.
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
+- **Alternativas:** `zammad`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): zammad.
 
 ### EspoCRM (`espocrm`)
 

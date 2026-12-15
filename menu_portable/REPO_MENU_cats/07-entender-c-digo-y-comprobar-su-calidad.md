@@ -26,10 +26,10 @@ Seguir la instalación original: https://apscheduler.readthedocs.io/en/3.x/userg
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** tu aplicación sigue en ejecución y necesita activar una función a una hora concreta
+**Evita si:** necesitas repartir los trabajos entre procesos que consumen una cola
 **Primera prueba propuesta:** Sigue la guía 3.x y programa una función de prueba que imprima la hora.
-**Qué comprobar:** La función se ejecuta en el intervalo elegido y deja una marca visible.
+**Qué comprobar:** El registro muestra dos horas consecutivas separadas por el intervalo elegido, con el almacén en memoria.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `ast-grep`
@@ -396,10 +396,10 @@ Seguir la instalación original: https://hishel.com
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché
+**Evita si:** el cliente que utilizas carece de un adaptador compatible
 **Primera prueba propuesta:** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.
-**Qué comprobar:** La segunda consulta se sirve de la caché cuando las reglas lo permiten.
+**Qué comprobar:** Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `knip`
@@ -515,10 +515,10 @@ Seguir la instalación original: https://npkill.js.org
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas.
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** quieres revisar qué carpetas de dependencias ocupan más espacio en un proyecto de prueba
+**Evita si:** necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles
 **Primera prueba propuesta:** Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones.
-**Qué comprobar:** Ves una lista de candidatos y los archivos del ejemplo siguen presentes.
+**Qué comprobar:** La simulación muestra las rutas y tamaños de las carpetas candidatas, y los archivos de prueba siguen en su sitio.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `open-code-review`
@@ -664,10 +664,10 @@ Seguir la instalación original: https://github.com/danielfm/pybreaker/blob/2b0b
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** una dependencia falla repetidamente y necesitas dejar de llamarla por un tiempo
+**Evita si:** buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud
 **Primera prueba propuesta:** Configura un ejemplo con una función local que falle repetidamente.
-**Qué comprobar:** El interruptor abre y deja de invocar la función hasta el periodo de recuperación.
+**Qué comprobar:** El contador de llamadas a la función deja de aumentar durante la pausa y vuelve a cambiar al intentar la recuperación.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `repomix`
@@ -723,10 +723,10 @@ Seguir la instalación original: https://requests-cache.readthedocs.io/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local
+**Evita si:** cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente
 **Primera prueba propuesta:** Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.
-**Qué comprobar:** La primera lectura consulta el servidor y la siguiente puede reutilizar la respuesta guardada.
+**Qué comprobar:** Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `ripgrep`

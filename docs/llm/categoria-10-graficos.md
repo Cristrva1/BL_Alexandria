@@ -19,10 +19,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `lightweight-charts` | Dibuja series de precios, velas y volúmenes interactivos en un navegador a… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `echarts` | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | recomendado |
 | `d3` | Librería JavaScript para visualizaciones de datos a medida con SVG, Canvas y… | 2 Intermedio | 70 | ISC (OSI permisiva) | alternativa |
-| `recharts` | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
-| `chart-js` | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 65 | MIT (OSI permisiva) | alternativa |
+| `echarts` | Librería de visualización potente para gráficos y dashboards web (proyecto… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | alternativa |
+| `recharts` | Librería de gráficos para React construida con D3, declarativa y componible. | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `chart-js` | Librería JavaScript para dibujar gráficos en canvas dentro de una página o… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
 | `uplot` | Biblioteca compacta de gráficos de series temporales en JavaScript, orientada a… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -39,18 +39,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas. Éxito: El cursor muestra un valor diferente al recorrer los puntos del gráfico.
 - **Combina con:** `duckdb` [25/datos], `pandas` [25/datos], `playwright` [32/bibliotecas]
 
-### echarts (`echarts`)
-
-- **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Librerías de gráficos»
-- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; contenedor con tamaño; datos; hardware prerequisites; API de IA: no; JavaScript; contenedor con tamaño; datos.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install echarts --save` — fuente: https://github.com/apache/echarts/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una serie de ventas y añade una segunda para comparar Éxito: La leyenda distingue ambas series y el tooltip muestra valores correctos
-- **Combina con:** `metabase` [10/bi], `superset` [10/bi], `heroui` [9/componentes], `ant-design` [9/componentes], `awesome-dataviz` [10/recursos], `dash` [25/apps]
-- **Alternativas:** `d3`, `recharts`, `chart-js`
-- **Riesgos y avisos:** Alternativas (elige una): d3, chart-js, recharts. Npm install del README prepara el desarrollo del repositorio; sigue el handbook para integrar ECharts en tu app.
-
 ### D3.js (`d3`)
 
 - **Repo:** https://github.com/d3/d3 · ISC · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
@@ -60,12 +48,24 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `yarn add d3` — fuente: https://github.com/d3/d3/blob/main/docs/getting-started.md
 - **Primera prueba propuesta (no ejecutada):** Construye un gráfico de barras de tres categorías con escala y ejes explícitos Éxito: Cada barra y etiqueta corresponde a su valor
 - **Combina con:** `recharts`, `awesome-dataviz` [10/recursos], `marimo` [25/apps]
-- **Alternativas:** `echarts`, `recharts`, `chart-js`
+- **Alternativas:** `recharts`, `echarts`, `chart-js`
 - **Riesgos y avisos:** Alternativas (elige una): echarts. Curva de aprendizaje alta. Ofrece piezas de bajo nivel; exige más programación que una biblioteca de gráficos ya montados.
+
+### echarts (`echarts`)
+
+- **Repo:** https://github.com/apache/echarts · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
+- **Qué es:** Apache ECharts, librería de visualización de la Apache Software Foundation. Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Construir un dashboard interactivo; Combinar mapa y estadísticas en una web.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript; contenedor con tamaño; datos; hardware prerequisites; API de IA: no; JavaScript; contenedor con tamaño; datos.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install echarts --save` — fuente: https://github.com/apache/echarts/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una serie de ventas y añade una segunda para comparar Éxito: La leyenda distingue ambas series y el tooltip muestra valores correctos
+- **Combina con:** `metabase` [10/bi], `superset` [10/bi], `heroui` [9/componentes], `ant-design` [9/componentes], `awesome-dataviz` [10/recursos], `dash` [25/apps]
+- **Alternativas:** `recharts`, `d3`, `chart-js`
+- **Riesgos y avisos:** Alternativas (elige una): d3, chart-js, recharts. Npm install del README prepara el desarrollo del repositorio; sigue el handbook para integrar ECharts en tu app.
 
 ### Recharts (`recharts`)
 
-- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 70/100 · alternativa en «Librerías de gráficos»
+- **Repo:** https://github.com/recharts/recharts · MIT · nivel 2 · 70/100 · recomendado en «Librerías de gráficos»
 - **Qué es:** Recharts, librería de gráficos para React construida con D3. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Visualizar una serie de ventas; Comparar categorías en un dashboard React.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; react-is compatible; datos de prueba; hardware prerequisites; API de IA: no; React; Node; react-is compatible; datos de prueba.
@@ -77,19 +77,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Dibuja una línea con cinco valores y comprueba etiquetas y tooltip Éxito: Los puntos corresponden a los datos y el gráfico cabe en móvil
 - **Combina con:** `ui` [9/componentes], `d3`, `tailwindcss` [9/estilos], `mui` [9/componentes], `mantine` [9/componentes]
-- **Alternativas:** `echarts`, `d3`, `chart-js`
+- **Alternativas:** `d3`, `echarts`, `chart-js`
 - **Riesgos y avisos:** Alternativas (elige una): chart-js, echarts. El signo $ del ejemplo es un indicador de terminal y no parte del comando; ajusta react-is a la versión de React.
 
 ### Chart.js (`chart-js`)
 
-- **Repo:** https://github.com/chartjs/Chart.js · MIT · nivel 2 · 65/100 · alternativa en «Librerías de gráficos»
+- **Repo:** https://github.com/chartjs/Chart.js · MIT · nivel 2 · 68/100 · alternativa en «Librerías de gráficos»
 - **Qué es:** Chart.js, librería JavaScript de gráficos sobre Canvas para diseñadores y desarrolladores. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Añadir gráficos a una página sencilla; Comparar resultados por periodo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript; canvas; gestor npm o script distribuido; hardware prerequisites; API de IA: no; JavaScript; canvas; gestor npm o script distribuido.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install chart.js` — fuente: https://github.com/chartjs/Chart.js/blob/master/docs/getting-started/installation.md
 - **Primera prueba propuesta (no ejecutada):** Muestra un gráfico con tres categorías y cambia un valor Éxito: El gráfico se actualiza y conserva etiquetas y leyenda
 - **Combina con:** `tailwindcss` [9/estilos], `duckdb` [25/datos], `supabase` [22/infraestructura]
-- **Alternativas:** `echarts`, `d3`, `recharts`
+- **Alternativas:** `recharts`, `d3`, `echarts`
 - **Riesgos y avisos:** Alternativas (elige una): echarts, recharts. El canvas necesita tamaño y alternativa textual adecuados para comunicar los datos a todos los usuarios.
 
 ### uPlot (`uplot`)

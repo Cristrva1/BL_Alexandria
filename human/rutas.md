@@ -398,3 +398,127 @@ Elegir una aplicación visual, una biblioteca o instrucciones para un agente; re
 | [unity-mcp](fichas/unity-mcp.md) | Servidor MCP que permite a un asistente operar escenas, scripts y recursos dentro de un proyecto del editor Unity. | Sin clave propia de API de IA en la ruta básica |
 
 [Ver la ruta en el explorador](../docs/index.html#/rutas?goal=3d)
+
+## Crear y coordinar agentes de IA
+
+Definir tareas, dar memoria a los agentes y decidir cuándo deben pedir intervención humana.
+
+**Resultado buscado:** Un agente que completa una tarea pequeña y se detiene a pedir revisión
+
+**Prepara:** Una entrada de ejemplo y un criterio para dar el trabajo por terminado
+
+**Decide primero:** ¿Prefieres conectar bloques visuales o programar cada paso?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [LangGraph](fichas/langgraph.md) | Framework de LangChain para agentes con estado como grafos, con persistencia, human-in-the-loop y streaming. | API de IA opcional |
+| [crewAI](fichas/crewai.md) | Framework para orquestar "crews" de agentes con roles y tareas. | Depende de la ruta elegida |
+| [langflow](fichas/langflow.md) | Constructor visual de flujos LLM/agentes construido sobre LangChain. | Depende de la ruta elegida |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=agentes)
+
+## Servir, medir y evaluar modelos
+
+Revisar el uso de un modelo, comparar resultados y controlar los recursos de una aplicación de IA.
+
+**Resultado buscado:** Un registro con la entrada de prueba, el resultado y su duración
+
+**Prepara:** Una petición ficticia y una respuesta que consideres correcta
+
+**Decide primero:** ¿Necesitas servir el modelo, inspeccionar una ejecución o comparar la calidad de varias respuestas?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [langfuse](fichas/langfuse.md) | Plataforma open-source de observabilidad, trazas y evaluación para apps LLM, con vista detallada de cada llamada y agente. | API de IA opcional |
+| [MLflow](fichas/mlflow.md) | Plataforma open source para el ciclo de vida de modelos de ML y apps de LLM: experimentos, trazas y registro. | API de IA opcional |
+| [litellm](fichas/litellm.md) | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola interfaz compatible con el formato de OpenAI. | API de IA opcional |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=operar-modelos)
+
+## Entrenar o adaptar un modelo
+
+Empezar con un ejemplo de aprendizaje automático y comparar sus resultados antes y después de un ajuste.
+
+**Resultado buscado:** Dos resultados comparables en ejemplos que el modelo no usó para entrenar
+
+**Prepara:** Un conjunto pequeño de ejemplos de uso autorizado y un equipo con recursos suficientes
+
+**Decide primero:** ¿Puedes ajustar un modelo preentrenado o necesitas entrenar uno desde el principio?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [PyTorch](fichas/pytorch.md) | Framework de deep learning con tensores y redes neuronales dinámicas acelerados en GPU. | Sin clave propia de API de IA en la ruta básica |
+| [Transformers](fichas/transformers.md) | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y multimodales. | Sin clave propia de API de IA en la ruta básica |
+| [PEFT](fichas/peft.md) | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | Sin clave propia de API de IA en la ruta básica |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=entrenar)
+
+## Generar música y efectos de sonido
+
+Probar ideas musicales y crear fragmentos de audio a partir de indicaciones.
+
+**Resultado buscado:** Un fragmento de audio corto que puedas escuchar y revisar
+
+**Prepara:** Una descripción del ritmo, los instrumentos y la duración
+
+**Decide primero:** ¿Quieres una canción o sonidos para acompañar otra pieza?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [ACE-Step-1.5](fichas/ace-step-1-5.md) | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. | Sin clave propia de API de IA en la ruta básica |
+| [YuE2](fichas/yue.md) | Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. | Sin clave propia de API de IA en la ruta básica |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=musica)
+
+## Organizar archivos, cuentas y dispositivos
+
+Sincronizar archivos, gestionar credenciales o revisar la configuración de tus dispositivos.
+
+**Resultado buscado:** Una prueba acotada de sincronización, gestión de cuentas o revisión de ajustes
+
+**Prepara:** Archivos ficticios o un equipo de prueba que puedas restaurar
+
+**Decide primero:** ¿Vas a organizar archivos, gestionar cuentas o revisar ajustes de un equipo?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [syncthing](fichas/syncthing.md) | Aplicación para sincronizar archivos entre dispositivos directamente y controlar qué carpetas se comparten. | Sin clave propia de API de IA en la ruta básica |
+| [Bitwarden Clients](fichas/bitwarden-clients.md) | Clientes oficiales de Bitwarden para gestionar credenciales y utilizar funciones como compartir información con Send. | Sin clave propia de API de IA en la ruta básica |
+| [optimizerDuck](fichas/optimizerduck.md) | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y configuración de un equipo con Windows. | Sin clave propia de API de IA en la ruta básica |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=equipo)
+
+## Preparar campañas y notificaciones
+
+Preparar boletines, publicaciones y avisos sin enviar mensajes a destinatarios reales.
+
+**Resultado buscado:** Un borrador con un destinatario ficticio y una vista previa revisada
+
+**Prepara:** Un texto de ejemplo y una audiencia ficticia
+
+**Decide primero:** ¿Necesitas una campaña editorial o un aviso que responda a un evento?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [listmonk](fichas/listmonk.md) | Gestor self-hosted de newsletters y listas de correo de alto rendimiento, pensado para envíos masivos sin depender de un SaaS. | Sin clave propia de API de IA en la ruta básica |
+| [mautic](fichas/mautic.md) | Plataforma open-source de marketing automation y segmentación de audiencias, alternativa soberana a suites comerciales como HubSpot o Marketo. | Sin clave propia de API de IA en la ruta básica |
+| [novu](fichas/novu.md) | Infraestructura open-source de notificaciones que centraliza la comunicación multicanal (email, SMS, push y chat) desde un único backend. | Sin clave propia de API de IA en la ruta básica |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=campanas)
+
+## Estudiar un tema con ayuda de IA
+
+Preparar explicaciones, ejercicios o una clase a partir de un tema o material de estudio.
+
+**Resultado buscado:** Una actividad con una pregunta y una solución que puedas contrastar
+
+**Prepara:** Un concepto y una fuente que puedas utilizar como referencia
+
+**Decide primero:** ¿Buscas ayuda para estudiar a tu ritmo o necesitas preparar una clase?
+
+| Punto de partida | Qué hace | Acceso básico |
+|---|---|---|
+| [DeepTutor](fichas/deeptutor.md) | Sistema de tutoría con agentes que personaliza el aprendizaje a partir de tus documentos. | API de IA opcional |
+| [OpenMAIC](fichas/openmaic.md) | Aplicación educativa con varios agentes que prepara clases y actividades mediante modelos y recursos configurables. | Depende de la ruta elegida |
+
+[Ver la ruta en el explorador](../docs/index.html#/rutas?goal=estudiar)

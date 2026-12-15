@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -44,7 +44,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se 
 
 **Notas:** Alternativas (elige una): antigravity-awesome-skills. Algunas entradas enlazan herramientas de pago o con pagos integrados.
 
-Estado en GitHub: activo · último push 2026-11-15 · licencia declarada MIT (consultado el 2026-11-15).
+Estado en GitHub: activo · último push 2026-12-13 · licencia declarada MIT (consultado el 2026-12-14).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md)</sub>
 
@@ -54,11 +54,11 @@ Grupo **Catálogos de skills y plugins para agentes**: Awesome Agent Skills ocup
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Agentic Awesome Skills (AAS)](antigravity-awesome-skills.md) ⭐ recomendado | 69 | Si quieres el catálogo más grande de skills instalables para varios agentes. |
-| 2 | [Claude Code Plugins Directory](claude-plugins-official.md) | 63 | Si quieres solo plugins publicados por Anthropic. |
-| 3 | **Awesome Agent Skills** (esta ficha) | 54 | Si quieres skills en formato portable para varios agentes. |
-| 4 | [wshobson/agents](wshobson-agents.md) | 50 | Si quieres subagentes y plugins listos para Claude Code por especialidad. |
-| 5 | [Awesome Claude Code](awesome-claude-code.md) | 48 | Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos. |
+| 1 | [Agentic Awesome Skills (AAS)](antigravity-awesome-skills.md) ⭐ recomendado | 68 | Si quieres el catálogo más grande de skills instalables para varios agentes. |
+| 2 | [Claude Code Plugins Directory](claude-plugins-official.md) | 62 | Si quieres solo plugins publicados por Anthropic. |
+| 3 | **Awesome Agent Skills** (esta ficha) | 52 | Si quieres skills en formato portable para varios agentes. |
+| 4 | [Awesome Claude Code](awesome-claude-code.md) | 50 | Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos. |
+| 5 | [wshobson/agents](wshobson-agents.md) | 50 | Si quieres subagentes y plugins listos para Claude Code por especialidad. |
 
 ## Acceso, coste y equipo
 
@@ -90,11 +90,11 @@ Material para leer. [Entender los términos](../vocabulario.md).
 
 Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.
 
-[Instrucciones originales de instalación](https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/VoltAgent/claude-code-skills/blob/main/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar Awesome Agent Skills para mi objetivo y necesito pasos guiados. Lee https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar Awesome Agent Skills para mi objetivo y necesito pasos guiados. Lee https://github.com/VoltAgent/claude-code-skills/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -131,7 +131,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Enlaces
 
-- 🐙 GitHub: [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+- 🐙 GitHub: [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)
 - 🌐 Web: <https://mobile-starterkit.getdesign.md/>
 
 ## Fuentes y alcance de revisión
@@ -140,7 +140,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md)
+- [Fuente 1](https://github.com/VoltAgent/claude-code-skills/blob/main/README.md)
 
 ---
 

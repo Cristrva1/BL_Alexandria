@@ -18,21 +18,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ffmpeg` | Conjunto de librerías y CLI para convertir, cortar, filtrar y transmitir audio… | 2 Intermedio | 70 | LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) (OSI copyleft) | sin grupo |
+| `ffmpeg` | Conjunto de librerías y CLI para convertir, cortar, filtrar y transmitir audio… | 2 Intermedio | 72 | LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) (OSI copyleft) | sin grupo |
 | `obs-studio` | App de escritorio libre para grabar pantalla y transmitir en directo, con… | 1 Básico | 70 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `cap` | Graba pantalla, cámara y micrófono, edita el video en tu equipo con fondos… | 1 Básico | 68 | AGPL-3.0 (partes MIT) (open-core) | sin grupo |
-| `videolingo` | App para reconocer voz, traducir subtítulos y preparar doblaje, con ASR local… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `concat` | Editor de video local con interfaz y mecanismos de automatización mediante… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `lossless-cut` | App de escritorio para cortar, unir y remuxar video y audio sin recodificar, en… | 1 Básico | 63 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `opencut` | Editor de video abierto cuya versión clásica puede probarse en la web mientras… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
+| `videolingo` | App para reconocer voz, traducir subtítulos y preparar doblaje, con ASR local… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `auto-editor` | Corta de forma automática los silencios o tramos sin movimiento de un video y… | 1 Básico | 62 | Unlicense (OSI permisiva) | sin grupo |
-| `concat` | Editor de video local con interfaz y mecanismos de automatización mediante… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `opencut` | Editor de video abierto cuya versión clásica puede probarse en la web mientras… | 2 Intermedio | 62 | MIT (OSI permisiva) | recomendado |
 | `vhs` | Graba demostraciones reproducibles de terminal desde un guion de texto y las… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
 | `handbrake` | Transcodificador de vídeo libre para Linux, macOS y Windows con interfaz… | 1 Básico | 60 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `shotcut` | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de… | 1 Básico | 60 | GPL-3.0 (OSI copyleft) | alternativa |
-| `kdenlive` | Editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | alternativa |
-| `davinci-resolve-mcp` | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `kdenlive` | Editor de vídeo no lineal libre de KDE basado en MLT: multipista, efectos… | 1 Básico | 60 | GPL-3.0 (OSI copyleft) | alternativa |
+| `davinci-resolve-mcp` | Servidor MCP que deja a un agente de IA controlar DaVinci Resolve: montaje… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `shotcut` | Editor de vídeo libre y multiplataforma basado en Qt y MLT, con línea de… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | alternativa |
 | `pysubs2` | Convierte formatos de subtítulos y ajusta sus tiempos en lote desde Python o la… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
-| `openrv` | Reproductor de revisión de video y secuencias de imágenes para comparar tomas y… | 1 Básico | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `openrv` | Reproductor de revisión de video y secuencias de imágenes para comparar tomas y… | 1 Básico | 48 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `libass` | Dibuja subtítulos ASS y SSA con estilos, posiciones y tiempos en programas de… | 3 Avanzado | 46 | ISC (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FFmpeg (`ffmpeg`)
 
-- **Repo:** https://github.com/FFmpeg/FFmpeg · LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) · nivel 2 · 70/100
+- **Repo:** https://github.com/FFmpeg/FFmpeg · LGPL-2.1-or-later (partes opcionales GPL-2.0-or-later) · nivel 2 · 72/100
 - **Qué es:** FFmpeg, conjunto de librerías y herramientas para procesar contenido multimedia. Licencia mayoritariamente LGPL con componentes opcionales GPL (GitHub muestra NOASSERTION). El repositorio de GitHub es un espejo de git.ffmpeg.org.
 - **Cuándo elegirlo:** Casos: Convertir un video para una plataforma; Extraer audio de una grabación propia.
 - **Requisitos:** nivel 2: instalación simple, pero se usa con opciones de línea de comandos; Binario apropiado al sistema; archivo de video propio; espacio de salida; hardware prerequisites; API de IA: no; Binario apropiado al sistema; archivo de video propio; espacio de salida.
@@ -74,9 +74,31 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `obs-studio`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
 
+### Concat (`concat`)
+
+- **Repo:** https://github.com/jub0t/Concat · AGPL-3.0 · nivel 2 · 64/100
+- **Qué es:** Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Se creó en agosto de 2026.
+- **Cuándo elegirlo:** Casos: Editar un video sin subir el material; Automatizar una variante de montaje mediante MCP.
+- **Requisitos:** nivel 2: preparación media; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP; hardware prerequisites; API de IA: no; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jub0t/Concat/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Recorta una copia de un clip y añade subtítulos locales antes de exportar Éxito: Puedes revisar texto, puntos de corte y archivo final
+- **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `yt-dlp` [4/social]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Está en beta; MCP puede usar la ventana o un proceso separado y sus modos tienen límites distintos al editar el mismo proyecto.
+
+### LosslessCut (`lossless-cut`)
+
+- **Repo:** https://github.com/mifi/lossless-cut · GPL-2.0 · nivel 1 · 63/100
+- **Qué es:** LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. La mantiene una sola persona.
+- **Cuándo elegirlo:** Casos: Quitar una parte de una grabación; Separar o unir medios compatibles.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Distribución para tu sistema; archivo compatible; espacio de salida; hardware prerequisites; API de IA: no; Distribución para tu sistema; archivo compatible; espacio de salida.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://losslesscut.app/docs/getting-started
+- **Primera prueba propuesta (no ejecutada):** Marca dos puntos de un video propio y exporta el segmento sin recodificar Éxito: Compruebas duración, comienzo, final y pistas del clip
+- **Combina con:** `ffmpeg`, `yt-dlp` [4/social], `whisperx` [29/stt], `moviepy` [30/motores], `obs-studio`, `opencut`
+- **Riesgos y avisos:** Sin alternativas declaradas. Descarga solo desde las fuentes oficiales. Los cortes sin recodificar dependen de fotogramas clave y del contenedor; no prometas precisión idéntica a un render completo.
+
 ### VideoLingo (`videolingo`)
 
-- **Repo:** https://github.com/Huanshere/VideoLingo · Apache-2.0 · nivel 2 · 65/100
+- **Repo:** https://github.com/Huanshere/VideoLingo · Apache-2.0 · nivel 2 · 63/100
 - **Qué es:** VideoLingo, app para subtitular, traducir y doblar vídeos, de @Huanshere. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Subtitular un tutorial propio; Preparar una traducción de una demostración.
 - **Requisitos:** nivel 2: preparación media; Python y uv; FFmpeg y modelos según ruta; LLM con salida JSON; video propio; hardware prerequisites; API de IA: depends; Python y uv; FFmpeg y modelos según ruta; LLM con salida JSON; video propio.
@@ -91,29 +113,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `omnivoice-studio`
 - **Riesgos y avisos:** Alternativas (elige una): omnivoice-studio. Se retiró whisperx de las combinaciones: ya no es el ASR por defecto y solo aparece en agradecimientos. El reconocimiento local actual usa Qwen3-ASR y ForcedAligner por defecto; no se debe seguir describiendo todo el pipeline como WhisperX.
 
-### LosslessCut (`lossless-cut`)
-
-- **Repo:** https://github.com/mifi/lossless-cut · GPL-2.0 · nivel 1 · 63/100
-- **Qué es:** LosslessCut, app de escritorio para editar vídeo y audio sin pérdida mediante FFmpeg, de @mifi. Licencia GPL-2.0. La mantiene una sola persona.
-- **Cuándo elegirlo:** Casos: Quitar una parte de una grabación; Separar o unir medios compatibles.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Distribución para tu sistema; archivo compatible; espacio de salida; hardware prerequisites; API de IA: no; Distribución para tu sistema; archivo compatible; espacio de salida.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://losslesscut.app/docs/getting-started
-- **Primera prueba propuesta (no ejecutada):** Marca dos puntos de un video propio y exporta el segmento sin recodificar Éxito: Compruebas duración, comienzo, final y pistas del clip
-- **Combina con:** `ffmpeg`, `yt-dlp` [4/social], `whisperx` [29/stt], `moviepy` [30/motores], `obs-studio`, `opencut`
-- **Riesgos y avisos:** Sin alternativas declaradas. Descarga solo desde las fuentes oficiales. Los cortes sin recodificar dependen de fotogramas clave y del contenedor; no prometas precisión idéntica a un render completo.
-
-### OpenCut (`opencut`)
-
-- **Repo:** https://github.com/OpenCut-app/OpenCut · MIT · nivel 2 · 63/100 · recomendado en «Editores de video»
-- **Qué es:** OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Se está reescribiendo desde cero.
-- **Cuándo elegirlo:** Casos: Evaluar una alternativa de edición abierta; Estudiar la arquitectura de un editor con plugins.
-- **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba; hardware prerequisites; API de IA: no; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OpenCut-app/OpenCut/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Prueba un corte corto en la versión disponible y revisa qué funciones pertenecen a la reescritura Éxito: Puedes exportar o identificar con claridad qué parte aún no está disponible
-- **Combina con:** `lossless-cut`, `obs-studio`, `whisperx` [29/stt]
-- **Alternativas:** `shotcut`, `kdenlive`
-- **Riesgos y avisos:** Sin alternativas declaradas. En reescritura: el código del repo principal aún no es un editor utilizable. El proyecto se reescribe; la versión clásica web y la rama principal no tienen necesariamente las mismas funciones ni instalación.
-
 ### Auto-Editor (`auto-editor`)
 
 - **Repo:** https://github.com/WyattBlue/auto-editor · Unlicense · nivel 1 · 62/100
@@ -124,16 +123,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Ejecuta auto-editor con una grabación propia de un solo archivo que tenga pausas Éxito: Aparece un archivo nuevo con _ALTERED en el nombre, más corto que el original y sin las pausas
 - **Combina con:** `kdenlive`, `shotcut`, `claude-code` [20/terminal], `whisperx` [29/stt]
 
-### Concat (`concat`)
+### OpenCut (`opencut`)
 
-- **Repo:** https://github.com/jub0t/Concat · AGPL-3.0 · nivel 2 · 62/100
-- **Qué es:** Concat, editor de vídeo libre y multiplataforma, de @jub0t. Licencia AGPL-3.0 o posterior, con licencia comercial disponible. Se creó en agosto de 2026.
-- **Cuándo elegirlo:** Casos: Editar un video sin subir el material; Automatizar una variante de montaje mediante MCP.
-- **Requisitos:** nivel 2: preparación media; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP; hardware prerequisites; API de IA: no; Distribución compatible; clip propio; modelos opcionales descargados; permisos de automatización para MCP.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jub0t/Concat/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Recorta una copia de un clip y añade subtítulos locales antes de exportar Éxito: Puedes revisar texto, puntos de corte y archivo final
-- **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `yt-dlp` [4/social]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Está en beta; MCP puede usar la ventana o un proceso separado y sus modos tienen límites distintos al editar el mismo proyecto.
+- **Repo:** https://github.com/OpenCut-app/OpenCut · MIT · nivel 2 · 62/100 · recomendado en «Editores de video»
+- **Qué es:** OpenCut, editor de vídeo libre para web, escritorio y móvil. Licencia MIT. Se está reescribiendo desde cero.
+- **Cuándo elegirlo:** Casos: Evaluar una alternativa de edición abierta; Estudiar la arquitectura de un editor con plugins.
+- **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba; hardware prerequisites; API de IA: no; Navegador para versión clásica o herramientas de la nueva rama; clip de prueba.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OpenCut-app/OpenCut/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Prueba un corte corto en la versión disponible y revisa qué funciones pertenecen a la reescritura Éxito: Puedes exportar o identificar con claridad qué parte aún no está disponible
+- **Combina con:** `lossless-cut`, `obs-studio`, `whisperx` [29/stt]
+- **Alternativas:** `kdenlive`, `shotcut`
+- **Riesgos y avisos:** Sin alternativas declaradas. En reescritura: el código del repo principal aún no es un editor utilizable. El proyecto se reescribe; la versión clásica web y la rama principal no tienen necesariamente las mismas funciones ni instalación.
 
 ### VHS (`vhs`)
 
@@ -156,21 +156,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ffmpeg`, `obs-studio`, `lossless-cut`, `jellyfin` [15/lectura]
 - **Riesgos y avisos:** No elimina protecciones anticopia; respeta los derechos del material que conviertes.
 
-### Shotcut (`shotcut`)
-
-- **Repo:** https://github.com/mltframework/shotcut · GPL-3.0 · nivel 1 · 60/100 · alternativa en «Editores de video»
-- **Qué es:** Editor de vídeo de código abierto (GPL-3.0) cuyo autor principal es Dan Dennedy, también mantenedor de MLT. Maduro, con versiones regulares para Windows, macOS y Linux.
-- **Cuándo elegirlo:** Casos: editar vídeos de YouTube o cursos con cortes, transiciones y títulos; generar subtítulos automáticos a partir del audio de un vídeo.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mltframework/shotcut/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Shotcut desde shotcut.org, importa dos clips, córtalos en la línea de tiempo y exporta un MP4. Éxito: El MP4 exportado reproduce los dos clips con el corte aplicado.
-- **Combina con:** `ffmpeg`, `whisper-cpp` [29/stt], `obs-studio`, `auto-editor`
-- **Alternativas:** `opencut`, `kdenlive`
-- **Riesgos y avisos:** Alternativas (elige una): kdenlive, opencut.
-
 ### Kdenlive (`kdenlive`)
 
-- **Repo:** https://github.com/KDE/kdenlive · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Editores de video»
+- **Repo:** https://github.com/KDE/kdenlive · GPL-3.0 · nivel 1 · 60/100 · alternativa en «Editores de video»
 - **Qué es:** Editor de vídeo de código abierto (GPL-3.0 según GitHub) desarrollado por la comunidad KDE. El repositorio de GitHub es un espejo: el desarrollo canónico vive en invent.kde.org (multimedia/kdenlive). Maduro, con versiones trimestrales.
 - **Cuándo elegirlo:** Casos: montar vídeos con varias pistas, efectos y corrección de color; subtitular automáticamente entrevistas o tutoriales.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -182,7 +170,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### DaVinci Resolve MCP (`davinci-resolve-mcp`)
 
-- **Repo:** https://github.com/samuelgursky/davinci-resolve-mcp · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/samuelgursky/davinci-resolve-mcp · MIT · nivel 2 · 59/100
 - **Qué es:** DaVinci Resolve MCP Server, servidor MCP que permite a asistentes de IA controlar DaVinci Resolve mediante su API oficial de scripting, de @samuelgursky. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Organizar material desde un agente; Preparar ajustes de render con revisión.
 - **Requisitos:** nivel 2: preparación media; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita; hardware prerequisites; API de IA: no; Resolve >=18.5; Python 64 bits; FFmpeg; Studio o puente interno para edición gratuita.
@@ -190,6 +178,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** En un proyecto de prueba consulta el media pool y añade un marcador antes de automatizar montaje Éxito: El marcador aparece en el clip o timeline esperado
 - **Combina con:** `claude-code` [20/terminal], `ffmpeg`, `whisper` [29/stt]
 - **Riesgos y avisos:** Sin alternativas declaradas. Trabaja sobre copias de proyectos: el agente puede modificar la línea de tiempo. Studio permite scripting externo Local; la edición gratuita usa un puente interno documentado; instalar MCP no activa por sí solo Resolve.
+
+### Shotcut (`shotcut`)
+
+- **Repo:** https://github.com/mltframework/shotcut · GPL-3.0 · nivel 1 · 58/100 · alternativa en «Editores de video»
+- **Qué es:** Editor de vídeo de código abierto (GPL-3.0) cuyo autor principal es Dan Dennedy, también mantenedor de MLT. Maduro, con versiones regulares para Windows, macOS y Linux.
+- **Cuándo elegirlo:** Casos: editar vídeos de YouTube o cursos con cortes, transiciones y títulos; generar subtítulos automáticos a partir del audio de un vídeo.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mltframework/shotcut/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Shotcut desde shotcut.org, importa dos clips, córtalos en la línea de tiempo y exporta un MP4. Éxito: El MP4 exportado reproduce los dos clips con el corte aplicado.
+- **Combina con:** `ffmpeg`, `whisper-cpp` [29/stt], `obs-studio`, `auto-editor`
+- **Alternativas:** `opencut`, `kdenlive`
+- **Riesgos y avisos:** Alternativas (elige una): kdenlive, opencut.
 
 ### pysubs2 (`pysubs2`)
 
@@ -202,7 +202,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenRV (`openrv`)
 
-- **Repo:** https://github.com/AcademySoftwareFoundation/OpenRV · Apache-2.0 · nivel 1 · 47/100
+- **Repo:** https://github.com/AcademySoftwareFoundation/OpenRV · Apache-2.0 · nivel 1 · 48/100
 - **Qué es:** Open RV, visor de imágenes y secuencias para artistas de VFX y animación, de la Academy Software Foundation. Licencia Apache-2.0 con componentes bajo otras licencias (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Revisar una entrega de animación; Comparar versiones de un efecto visual.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Build compatible o herramientas de compilación; secuencia o video de prueba; hardware prerequisites; API de IA: no; Build compatible o herramientas de compilación; secuencia o video de prueba.

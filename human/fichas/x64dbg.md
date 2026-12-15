@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación sencilla; app o instalador listo para usar; dominio especializado
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** GPL-3.0 (texto modificado). El LICENSE indica «THIS DOCUMENT HAS BEEN MODIFIED». Fuente: [LICENSE](https://github.com/x64dbg/x64dbg/blob/development/LICENSE). GitHub la marca como NOASSERTION.
 

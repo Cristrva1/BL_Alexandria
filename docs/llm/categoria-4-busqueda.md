@@ -19,14 +19,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `rsshub` | Generador de feeds RSS para miles de webs y redes sin RSS propio; instancia… | 1 Básico | 73 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `changedetection` | Monitor de cambios en páginas web con alertas por email, Slack, Telegram y más. | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `last30days-skill` | Skill para agentes que investiga un tema en Reddit, X, YouTube, HN, Polymarket… | 1 Básico | 70 | MIT (OSI permisiva) | sin grupo |
-| `searxng` | Metabuscador libre y privado que agrega resultados de muchos buscadores, ideal… | 1 Básico | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `archivebox` | Archivador web auto-hospedado que guarda páginas en HTML, PDF, capturas y… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
-| `freshrss` | Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps… | 1 Básico | 65 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `agent-reach` | CLI que da a tu agente acceso de lectura y búsqueda a Twitter, Reddit, YouTube… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `changedetection` | Monitor de cambios en páginas web con alertas por email, Slack, Telegram y más. | 1 Básico | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `last30days-skill` | Skill para agentes que investiga un tema en Reddit, X, YouTube, HN, Polymarket… | 1 Básico | 69 | MIT (OSI permisiva) | sin grupo |
+| `searxng` | Metabuscador libre y privado que agrega resultados de muchos buscadores, ideal… | 1 Básico | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `freshrss` | Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps… | 1 Básico | 66 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `archivebox` | Archivador web auto-hospedado que guarda páginas en HTML, PDF, capturas y… | 1 Básico | 65 | MIT (OSI permisiva) | sin grupo |
+| `agent-reach` | CLI que da a tu agente acceso de lectura y búsqueda a Twitter, Reddit, YouTube… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
+| `wallabag` | Aplicación autoalojada para guardar páginas web y leerlas más tarde sin… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `miniflux` | Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad… | 1 Básico | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `wallabag` | Aplicación autoalojada para guardar páginas web y leerlas más tarde sin… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `vane` | Motor de respuestas con IA auto-hospedado, alternativa abierta a Perplexity… | 1 Básico | 54 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### changedetection.io (`changedetection`)
 
-- **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 70/100
+- **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 69/100
 - **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.
 - **Cuándo elegirlo:** Casos: Detectar cambios de precio permitidos; Monitorear avisos de una página.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; URL a vigilar; canal de aviso opcional; hardware prerequisites; API de IA: opcional; Docker; URL a vigilar; canal de aviso opcional.
@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### last30days (`last30days-skill`)
 
-- **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 70/100
+- **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 69/100
 - **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una reunión sobre una empresa; Revisar novedades de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; dependencias de los canales; credenciales solo donde se indiquen; hardware prerequisites; API de IA: opcional; Agente compatible; dependencias de los canales; credenciales solo donde se indiquen.
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SearXNG (`searxng`)
 
-- **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 69/100
+- **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 68/100
 - **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.
 - **Cuándo elegirlo:** Casos: Añadir búsqueda a una herramienta de investigación; Disponer de un metabuscador propio.
 - **Requisitos:** nivel 1: preparación sencilla; Servidor o Docker; configuración de motores de búsqueda; hardware prerequisites; API de IA: no; Servidor o Docker; configuración de motores de búsqueda.
@@ -87,20 +87,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `gpt-researcher` [21/research], `open-webui` [8/chats], `vane`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Sin alternativas declaradas. No expongas tu instancia sin limitación de peticiones. La privacidad del metabuscador no vuelve locales las consultas enviadas a motores externos.
 
-### ArchiveBox (`archivebox`)
-
-- **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 66/100
-- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
-- **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
-- **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Archiva una página propia y abre las copias HTML y captura desde el panel Éxito: La captura conserva la URL y se puede consultar después
-- **Combina con:** `yt-dlp` [4/social], `changedetection`, `karakeep` [15/notas], `instaloader` [4/social]
-- **Riesgos y avisos:** Sin alternativas declaradas. Desactiva el envío a archive.org si archivas páginas privadas. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica.
-
 ### FreshRSS (`freshrss`)
 
-- **Repo:** https://github.com/FreshRSS/FreshRSS · AGPL-3.0 · nivel 1 · 65/100 · recomendado en «Lectores RSS auto-hospedados»
+- **Repo:** https://github.com/FreshRSS/FreshRSS · AGPL-3.0 · nivel 1 · 66/100 · recomendado en «Lectores RSS auto-hospedados»
 - **Qué es:** Agregador RSS autoalojado de código abierto (AGPL-3.0) mantenido por la comunidad FreshRSS. Proyecto maduro y traducido a más de 20 idiomas.
 - **Cuándo elegirlo:** Casos: centralizar en tu servidor los feeds de noticias y blogs que sigues; seguir webs sin RSS con reglas de extracción XPath.
 - **Requisitos:** nivel 1: preparación sencilla; PHP, composer.json, package.json; API de IA: no.
@@ -110,9 +99,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `miniflux`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): miniflux.
 
+### ArchiveBox (`archivebox`)
+
+- **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 65/100
+- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
+- **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
+- **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Archiva una página propia y abre las copias HTML y captura desde el panel Éxito: La captura conserva la URL y se puede consultar después
+- **Combina con:** `yt-dlp` [4/social], `changedetection`, `karakeep` [15/notas], `instaloader` [4/social]
+- **Riesgos y avisos:** Sin alternativas declaradas. Desactiva el envío a archive.org si archivas páginas privadas. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica.
+
 ### Agent-Reach (`agent-reach`)
 
-- **Repo:** https://github.com/Panniantong/Agent-Reach · MIT · nivel 1 · 64/100
+- **Repo:** https://github.com/Panniantong/Agent-Reach · MIT · nivel 1 · 63/100
 - **Qué es:** Herramienta para que agentes de IA de línea de comandos busquen y lean plataformas a las que no llegan solos (X, Reddit, YouTube, Xiaohongshu y otras), de @Panniantong. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Leer una discusión pública para investigación; Obtener transcripciones de un video permitido.
 - **Requisitos:** nivel 1: preparación sencilla; Agente con terminal; uv; sesiones de sitios solo cuando corresponda; hardware prerequisites; API de IA: opcional; Agente con terminal; uv; sesiones de sitios solo cuando corresponda.
@@ -120,6 +120,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Lista los canales y lee un README público de GitHub antes de añadir canales opcionales Éxito: Puedes distinguir canales disponibles, autenticados y experimentales
 - **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `last30days-skill`
 - **Riesgos y avisos:** Sin alternativas declaradas. Instala solo desde GitHub (hay un paquete homónimo en PyPI que no es este). El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial.
+
+### wallabag (`wallabag`)
+
+- **Repo:** https://github.com/wallabag/wallabag · MIT · nivel 2 · 61/100
+- **Qué es:** Aplicación «leer más tarde» de código abierto (MIT) mantenida por la comunidad wallabag desde 2013. Madura, con apps oficiales para Android e iOS y servicio alojado (wallabag.it) aparte.
+- **Cuándo elegirlo:** Casos: guardar artículos para leerlos sin conexión en el móvil; archivar lecturas con etiquetas y anotaciones en tu propio servidor.
+- **Requisitos:** nivel 2: preparación media; PHP, compose.yaml, composer.json, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/wallabag/wallabag.git` — fuente: https://github.com/wallabag/wallabag/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala wallabag con Docker o según su documentación y guarda un artículo desde la extensión del navegador. Éxito: El artículo aparece limpio en la lista de lectura y se puede exportar.
+- **Combina con:** `freshrss`, `miniflux`, `coolify` [22/infraestructura]
+- **Riesgos y avisos:** Alternativa cercana en el catálogo: karakeep (marcadores con IA).
 
 ### Miniflux (`miniflux`)
 
@@ -132,17 +143,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `rsshub`, `wallabag`, `coolify` [22/infraestructura]
 - **Alternativas:** `freshrss`
 - **Riesgos y avisos:** Alternativas (elige una): freshrss.
-
-### wallabag (`wallabag`)
-
-- **Repo:** https://github.com/wallabag/wallabag · MIT · nivel 2 · 58/100
-- **Qué es:** Aplicación «leer más tarde» de código abierto (MIT) mantenida por la comunidad wallabag desde 2013. Madura, con apps oficiales para Android e iOS y servicio alojado (wallabag.it) aparte.
-- **Cuándo elegirlo:** Casos: guardar artículos para leerlos sin conexión en el móvil; archivar lecturas con etiquetas y anotaciones en tu propio servidor.
-- **Requisitos:** nivel 2: preparación media; PHP, compose.yaml, composer.json, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/wallabag/wallabag.git` — fuente: https://github.com/wallabag/wallabag/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala wallabag con Docker o según su documentación y guarda un artículo desde la extensión del navegador. Éxito: El artículo aparece limpio en la lista de lectura y se puede exportar.
-- **Combina con:** `freshrss`, `miniflux`, `coolify` [22/infraestructura]
-- **Riesgos y avisos:** Alternativa cercana en el catálogo: karakeep (marcadores con IA).
 
 ### Vane (`vane`)
 

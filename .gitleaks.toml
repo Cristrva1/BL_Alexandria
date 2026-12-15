@@ -1,0 +1,11 @@
+title = "Alexandría"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Identificador público de la subcategoría 16. Solo en las salidas del explorador."
+condition = "AND"
+paths = ['''^(?:web|docs)[\\/](?:index\.html|catalog\.json)$''']
+regexTarget = "secret"
+regexes = ['''^explotacion-c2$''']

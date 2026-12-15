@@ -19,12 +19,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `gods-eye-view` | Visualizador geoespacial en un globo 3D que reúne fuentes abiertas para… | 2 Intermedio | 69 | MIT (solo código) (OSI permisiva) | recomendado |
-| `sherlock` | CLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios… | 1 Básico | 67 | MIT (OSI permisiva) | recomendado |
-| `theharvester` | Herramienta OSINT de reconocimiento que reúne correos, subdominios, IP y… | 2 Intermedio | 66 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `maigret` | Recopila un dossier sobre una persona a partir de un nombre de usuario… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
+| `maigret` | Recopila un dossier sobre una persona a partir de un nombre de usuario… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
+| `sherlock` | CLI OSINT que busca un nombre de usuario en más de 400 redes sociales y sitios… | 1 Básico | 65 | MIT (OSI permisiva) | alternativa |
+| `theharvester` | Herramienta OSINT de reconocimiento que reúne correos, subdominios, IP y… | 2 Intermedio | 65 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `osiris` | Panel OSINT que combina mapas, noticias, vuelos, sismos y otras fuentes… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
 | `pythia` | Plataforma local que reúne fuentes de actualidad y genera escenarios con… | 3 Avanzado | 48 | MIT (OSI permisiva) | sin grupo |
-| `recon-ng` | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 45 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `recon-ng` | Framework modular de reconocimiento web OSINT con espacios de trabajo, base de… | 2 Intermedio | 43 | GPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -50,9 +50,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `osiris`
 - **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): osiris. El seguimiento de cámaras y ALPR plantea cuestiones de privacidad. MCP de Claude y Codex sí está documentado; reutilizar sesión OAuth para voz es otra función experimental y no acredita un contrato Realtime cubierto por tu plan.
 
+### Maigret (`maigret`)
+
+- **Repo:** https://github.com/soxoj/maigret · MIT · nivel 1 · 66/100 · recomendado en «Búsqueda de usuarios en redes sociales»
+- **Qué es:** Herramienta OSINT de código abierto (MIT) creada por soxoj, derivada de Sherlock y ampliada. Activa; el autor advierte de que las comprobaciones de sitios se rompen con el tiempo y requieren mantenimiento.
+- **Cuándo elegirlo:** Casos: auditar la huella pública de un alias propio; investigaciones OSINT autorizadas que requieren un informe consolidado.
+- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install maigret` — fuente: https://github.com/soxoj/maigret/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install maigret` (Python 3.10+) y busca un alias propio con salida HTML. Éxito: Se genera un informe HTML con los perfiles encontrados y los datos extraídos.
+- **Combina con:** `theharvester`, `claude-code` [20/terminal], `duckdb` [25/datos]
+- **Alternativas:** `sherlock`
+- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): sherlock. El README incluye patrocinios de proxies y servicios de pago no necesarios para la herramienta.
+
 ### Sherlock (`sherlock`)
 
-- **Repo:** https://github.com/sherlock-project/sherlock · MIT · nivel 1 · 67/100 · recomendado en «Búsqueda de usuarios en redes sociales»
+- **Repo:** https://github.com/sherlock-project/sherlock · MIT · nivel 1 · 65/100 · alternativa en «Búsqueda de usuarios en redes sociales»
 - **Qué es:** Herramienta OSINT de código abierto (MIT) mantenida por el Sherlock Project y su comunidad. El README advierte de que los paquetes de terceros para ParrotOS y Ubuntu 24.04 parecen estar rotos.
 - **Cuándo elegirlo:** Casos: comprobar dónde está registrado un nombre de usuario propio o de tu marca; iniciar una investigación OSINT autorizada a partir de un alias.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
@@ -64,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### theHarvester (`theharvester`)
 
-- **Repo:** https://github.com/laramies/theHarvester · GPL-2.0 · nivel 2 · 66/100
+- **Repo:** https://github.com/laramies/theHarvester · GPL-2.0 · nivel 2 · 65/100
 - **Qué es:** Herramienta OSINT de código abierto (solo GPL-2.0) creada por Christian Martorella (laramies) y mantenida por la comunidad desde hace años. Activa; requiere Python 3.14 y uv.
 - **Cuándo elegirlo:** Casos: inventariar la superficie expuesta de tu propio dominio; fase inicial de reconocimiento en una auditoría de seguridad autorizada.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
@@ -72,18 +84,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Clona el repositorio, ejecuta `uv sync` y lanza la búsqueda de ejemplo con las fuentes pasivas crtsh y certspotter sobre un dominio propio. Éxito: La terminal informa del resultado de cada fuente y lista subdominios encontrados.
 - **Combina con:** `sherlock`, `maigret`, `katana` [4/crawlers], `recon-ng`
 - **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Alternativa cercana: recon-ng (framework modular de reconocimiento).
-
-### Maigret (`maigret`)
-
-- **Repo:** https://github.com/soxoj/maigret · MIT · nivel 1 · 63/100 · alternativa en «Búsqueda de usuarios en redes sociales»
-- **Qué es:** Herramienta OSINT de código abierto (MIT) creada por soxoj, derivada de Sherlock y ampliada. Activa; el autor advierte de que las comprobaciones de sitios se rompen con el tiempo y requieren mantenimiento.
-- **Cuándo elegirlo:** Casos: auditar la huella pública de un alias propio; investigaciones OSINT autorizadas que requieren un informe consolidado.
-- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install maigret` — fuente: https://github.com/soxoj/maigret/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install maigret` (Python 3.10+) y busca un alias propio con salida HTML. Éxito: Se genera un informe HTML con los perfiles encontrados y los datos extraídos.
-- **Combina con:** `theharvester`, `claude-code` [20/terminal], `duckdb` [25/datos]
-- **Alternativas:** `sherlock`
-- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): sherlock. El README incluye patrocinios de proxies y servicios de pago no necesarios para la herramienta.
 
 ### osiris (`osiris`)
 
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Recon-ng (`recon-ng`)
 
-- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 45/100
+- **Repo:** https://github.com/lanmaster53/recon-ng · GPL-3.0 · nivel 2 · 43/100
 - **Qué es:** Framework de reconocimiento de código abierto (GPL-3.0) creado por Tim Tomes (lanmaster53). Maduro, con ritmo de cambios bajo (último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: organizar un reconocimiento OSINT autorizado en espacios de trabajo reproducibles; automatizar consultas a varias fuentes con módulos y claves de API.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, docker-compose.yml; API de IA: no.

@@ -20,7 +20,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/3b1b/manim/bl
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -55,7 +55,7 @@ Grupo **Animaciones matemáticas (Manim)**: Manim (ManimGL) ocupa la posición 2
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [manim](manim-community.md) ⭐ recomendado | 71 | Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad. |
-| 2 | **Manim (ManimGL)** (esta ficha) | 54 | Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl). |
+| 2 | **Manim (ManimGL)** (esta ficha) | 52 | Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl). |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 4 Experto — preparación pesada; requiere programar con él; necesita GPU; dominio especializado
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Aprendizaje por refuerzo para LLM**: OpenRLHF ocupa la posición 2 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [verl](verl.md) ⭐ recomendado | 67 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
-| 2 | **OpenRLHF** (esta ficha) | 58 | Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono. |
+| 1 | [verl](verl.md) ⭐ recomendado | 70 | Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang. |
+| 2 | **OpenRLHF** (esta ficha) | 56 | Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono. |
 
 ## Acceso, coste y equipo
 

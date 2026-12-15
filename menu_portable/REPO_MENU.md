@@ -41,7 +41,7 @@ REGLA CLAVE — herramienta de código ≠ modelo en ejecución:
 
 LEYENDA de columnas del índice:
 `role`: P=plataforma R=runtime L=librería S=skill D=catálogo A=app
-`exec`: loc=local cld=cloud hyb=híbrido · `setup`: E=easy M=medium H=heavy
+`exec`: loc=local cld=cloud hyb=híbrido · `setup`: E=easy M=medium H=heavy D=difícil (hard)
 `inst`: +=documentado ~=revisar ?=consultar fuente
 `tags` / `prov` / `tools` (`agent_tools`): solo si el repo los declara
 `alt`: repos sustitutos (elige uno)
@@ -673,7 +673,7 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `anytype-ts` [A|loc|E|+] — Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en un espacio de conocimiento pers — tags: notas,app,typescript — alt: appflowy
 - `appflowy` [A|hyb|E|?] — Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones de IA y opciones de alojamiento — tags: notas,app,dart — alt: anytype-ts
 - `audiobookshelf` [P|loc|H|?] — Servidor personal para organizar audiolibros y podcasts, escuchar contenido y conservar el progreso de reprodu — tags: lectura,server,javascript
-- `authentik` [P|loc|-|+] — IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales. — tags: idp,sso — alt: keycloak
+- `authentik` [P|loc|D|+] — IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales. — tags: idp,sso — alt: keycloak
 - `bitwarden-clients` [A|loc|E|+] — Clientes oficiales de Bitwarden para gestionar credenciales y utilizar funciones como compartir información co — tags: privacidad,app,typescript
 - `calibre-web` [P|loc|E|+] — Aplicación web para explorar, leer y descargar libros electrónicos de una base de datos de Calibre, con usuari — tags: self-hosted,python,server,reading — alt: kavita
 - `claude-obsidian` [S|loc|M|+] — Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro de una bóveda de notas de Obsi — tags: notas,skill,python — alt: obsidian-second-brain
@@ -692,7 +692,7 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `kavita` [P|loc|E|?] — Servidor de lectura rápido y multiplataforma para manga, cómics y libros, con lector web, usuarios, OPDS y met — tags: self-hosted,csharp,server,reading — alt: calibre-web
 - `keepassxc` [A|loc|E|+] — Gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con TOTP, SSH agent y navegador. — tags: security — alt: vaultwarden
 - `kepano-obsidian` [L|loc|M|?] — Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas e información personal. — tags: notas,template,reference
-- `keycloak` [P|loc|-|?] — IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java. — tags: idp,sso — alt: authentik
+- `keycloak` [P|loc|D|?] — IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java. — tags: idp,sso — alt: authentik
 - `logseq` [A|loc|E|+] — Plataforma de gestión del conocimiento local-first en forma de esquema, con páginas enlazadas, diario, consult — tags: notas,clojure,app,local — alt: joplin,trilium,siyuan
 - `memos` [P|loc|E|+] — App de notas rápidas autoalojada con línea temporal personal, Markdown, etiquetas, compartición controlada, AP — tags: notas,go,self-hosted,mcp
 - `nextcloud-server` [P|hyb|H|?] — Servidor de Nextcloud para almacenar y compartir archivos, contactos y calendarios en infraestructura propia. — tags: workspaces,cloud,collaboration,decentralized,design,distributed,enterprise,federation
@@ -714,20 +714,20 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `syncthing` [A|loc|E|?] — Aplicación para sincronizar archivos entre dispositivos directamente y controlar qué carpetas se comparten. — tags: archivos,app,go
 - `trilium` [A|hyb|E|+] — App de notas jerárquicas para bases de conocimiento grandes: clonado de notas, scripts, relaciones, mapas y se — tags: notas,typescript,app,self-hosted — alt: joplin,siyuan,logseq
 - `universal-android-debloater-next-generation` [A|loc|M|?] — Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android mediante ADB y listas de aplica — tags: personal,app,rust
-- `vault` [P|loc|-|?] — Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. BSL 1.1 desde 1.15+ (IBM); no es OSI open sou — tags: security
+- `vault` [P|loc|D|?] — Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. BSL 1.1 desde 1.15+ (IBM); no es OSI open sou — tags: security
 - `vaultwarden` [P|loc|H|+] — Servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructur — tags: privacidad,server,rust — alt: keepassxc
 - `zigbee2mqtt` [P|loc|M|?] — Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin pasarelas propietarias, integrable — tags: automation,typescript,iot,self-hosted
 
 ### 16. Analizar software y comprobar su seguridad (144)
 Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 
-- `aflplusplus` [A|loc|-|+] — Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado. — tags: security
+- `aflplusplus` [A|loc|D|+] — Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado. — tags: security
 - `aircrack-ng` [A|loc|M|+] — Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre redes propias o autorizadas. — tags: security
 - `aisvs` [D|loc|E|?] — Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos verificables para datos, modelos, — tags: security,ai,standard,requirements
 - `amass` [A|loc|M|?] — Mapea la superficie de ataque externa: subdominios, ASNs, certificados y hosts descubiertos a partir de OSINT — tags: security,osint,recon,go
 - `angr` [L|loc|M|+] — Plataforma en Python para analizar programas binarios mediante técnicas como ejecución simbólica y análisis de — tags: reversing,library,python
 - `apktool` [A|loc|M|?] — Herramienta para decodificar recursos y reconstruir paquetes APK de Android durante el análisis de una aplicac — tags: reversing,app,java
-- `arkime` [A|loc|-|+] — Captura e indexación de PCAP a escala (ex Moloch) con UI de búsqueda para NSM/forense de red. — tags: security
+- `arkime` [A|loc|D|+] — Captura e indexación de PCAP a escala (ex Moloch) con UI de búsqueda para NSM/forense de red. — tags: security
 - `asvs` [D|loc|E|?] — Estándar OWASP de verificación de seguridad de aplicaciones: requisitos verificables en tres niveles para dise — tags: security,standard,requirements,appsec
 - `atomic-red-team` [D|loc|M|?] — Biblioteca de pruebas ATT&CK pequeñas y documentadas para validar detecciones y controles en un laboratorio pr — tags: security,attack,purple
 - `autopsy` [A|loc|M|?] — GUI forense sobre The Sleuth Kit: casos, timelines e ingest modules para investigar discos en laboratorio. — tags: security
@@ -738,7 +738,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `bloodhound` [P|loc|M|?] — Aplicación de análisis de rutas de ataque basada en grafos para Active Directory, Entra ID y otros sistemas de — tags: pruebas,go,security,graph
 - `brakeman` [A|loc|E|+] — Revisa el código de aplicaciones Ruby on Rails sin ponerlas en marcha y avisa de inyecciones SQL o de comandos — tags: ruby,rails,análisis estático,seguridad
 - `caido` [A|loc|E|?] — Proxy de pentest web moderno (alternativa a Burp): core HTTP gratis (Basic); Individual/Team/Enterprise de pag — tags: security — alt: zaproxy
-- `caldera` [A|loc|-|+] — Framework Apache de emulación de adversario automatizado: agentes, adversarios ATT&CK y operaciones controlada — tags: security,attack,purple
+- `caldera` [A|loc|D|+] — Framework Apache de emulación de adversario automatizado: agentes, adversarios ATT&CK y operaciones controlada — tags: security,attack,purple
 - `capa` [A|loc|E|?] — Detecta capacidades en binarios/malware (anti-debug, C2, persistencia…) mediante reglas y análisis estático. — tags: security
 - `cdxgen` [A|loc|E|+] — Generador de SBOM CycloneDX del ecosistema OWASP para código fuente, contenedores y binarios en decenas de len — tags: security,sbom,cyclonedx,supply-chain,javascript — alt: syft
 - `certipy` [A|loc|M|+] — Enumeración y abuso de Active Directory Certificate Services (AD CS) en laboratorios autorizados. — tags: security
@@ -761,16 +761,16 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `dirsearch` [A|loc|E|+] — Herramienta en Python tipo Dirbuster para descubrir rutas y ficheros en aplicaciones web de laboratorio. — tags: security — alt: gobuster,feroxbuster
 - `dnspy` [A|loc|E|+] — Depurador y editor de ensamblados .NET para inspeccionar y analizar aplicaciones de esa plataforma. — tags: depuracion,app,c
 - `dnsx` [A|loc|E|+] — Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más, lista para encadenar con Subfinder — tags: security
-- `empire` [A|loc|-|+] — Framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados. — tags: security — alt: mythic,sliver
-- `evilginx2` [A|loc|-|?] — Proxy de phishing que captura credenciales y cookies de sesión (bypass MFA) en simulaciones de ingeniería soci — tags: security,phishing,redteam
+- `empire` [A|loc|D|+] — Framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados. — tags: security — alt: mythic,sliver
+- `evilginx2` [A|loc|D|?] — Proxy de phishing que captura credenciales y cookies de sesión (bypass MFA) en simulaciones de ingeniería soci — tags: security,phishing,redteam
 - `fail2ban` [A|loc|M|+] — Bloquea IPs tras intentos fallidos de autenticación leyendo logs (ssh, web…); defensa clásica de hosts. — tags: security — alt: crowdsec
-- `falco` [A|loc|-|?] — Runtime security para contenedores y Linux: reglas que alertan sobre syscalls anómalas en nodos y clústeres Ku — tags: security,k8s,runtime
+- `falco` [A|loc|D|?] — Runtime security para contenedores y Linux: reglas que alertan sobre syscalls anómalas en nodos y clústeres Ku — tags: security,k8s,runtime
 - `feroxbuster` [A|loc|E|+] — Dirbuster rápido en Rust con recursión, filtros y salidas flexibles para descubrimiento de contenidos web. — tags: security — alt: gobuster,dirsearch,ffuf
 - `ffuf` [A|loc|E|+] — Fuzzer web rápido en Go para descubrir contenido, hosts virtuales y parámetros, con filtros, modo interactivo — tags: pruebas,go,security,cli — alt: gobuster,feroxbuster
 - `frida` [A|loc|M|?] — Herramientas de instrumentación dinámica para observar y modificar el comportamiento de programas durante su e — tags: reversing,app,meson
 - `garak` [A|hyb|M|+] — Escáner de vulnerabilidades de LLM de NVIDIA: prueba jailbreaks, inyección de prompts, fugas de datos, alucina — tags: security,llm,python,evaluation
 - `ghidra` [A|loc|M|+] — Conjunto de herramientas para desensamblar, descompilar y analizar programas y su estructura binaria. — tags: reversing,app,java — alt: radare2
-- `goad` [D|loc|-|?] — Lab Active Directory vulnerable (Orange Cyberdefense) para practicar ataques AD en VMs locales aisladas. — tags: security
+- `goad` [D|loc|D|?] — Lab Active Directory vulnerable (Orange Cyberdefense) para practicar ataques AD en VMs locales aisladas. — tags: security
 - `gobuster` [A|loc|E|+] — Fuzzing y descubrimiento de directorios, DNS y buckets en Go; clásico de pentest web autorizado. — tags: security — alt: feroxbuster,dirsearch,ffuf
 - `gosec` [A|hyb|E|?] — Revisa código Go en busca de problemas de seguridad, como criptografía débil, comandos armados con datos exter — tags: go,análisis estático,seguridad,sarif
 - `grype` [A|loc|E|+] — Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja paquetes con CVE y prioriza remediac — tags: security,containers,sbom — alt: trivy
@@ -796,18 +796,18 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `masvs` [D|loc|E|?] — Estándar OWASP de verificación de seguridad de aplicaciones móviles: controles para almacenamiento, criptograf — tags: security,mobile,standard
 - `metasploit` [L|loc|M|?] — Framework de referencia para pruebas de penetración: módulos de exploits, cargas útiles, escáneres y post-expl — tags: pruebas,ruby,security,cli
 - `mimikatz` [A|loc|M|?] — Referencia para extracción de credenciales Windows (LSASS, tickets, DCSync) en laboratorios aislados. — tags: security
-- `misp` [P|loc|-|?] — Plataforma de intercambio de threat intelligence: eventos, IOCs, taxonomías y sincronización entre organizacio — tags: security,ti,soc
+- `misp` [P|loc|D|?] — Plataforma de intercambio de threat intelligence: eventos, IOCs, taxonomías y sincronización entre organizacio — tags: security,ti,soc
 - `mitmproxy` [A|loc|M|+] — Proxy interactivo para inspeccionar tráfico HTTP y HTTPS al depurar aplicaciones o realizar pruebas autorizada — tags: pruebas,app,python
 - `mobsf` [P|loc|M|?] — Analiza apps Android, iOS y Windows propias desde el navegador y genera un informe de permisos, configuración, — tags: móvil,android,ios,análisis estático,seguridad
-- `modsecurity` [R|loc|-|+] — Motor WAF de código abierto (libmodsecurity v3) que inspecciona peticiones HTTP con reglas SecLang como el OWA — tags: security,waf,http,nginx,c++ — alt: coraza
-- `mythic` [A|loc|-|?] — Framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli. — tags: security — alt: empire,sliver
+- `modsecurity` [R|loc|D|+] — Motor WAF de código abierto (libmodsecurity v3) que inspecciona peticiones HTTP con reglas SecLang como el OWA — tags: security,waf,http,nginx,c++ — alt: coraza
+- `mythic` [A|loc|D|?] — Framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli. — tags: security — alt: empire,sliver
 - `naabu` [A|loc|E|+] — Escáner de puertos SYN/CONNECT/UDP en Go, ligero y pensado para encadenarse con Nmap y con Nuclei. — tags: security,portscan,go
 - `netexec` [A|loc|M|+] — Suite de post-explotación y enumeración de redes Windows/AD (sucesora de CrackMapExec) para validar credencial — tags: security,ad,python
 - `nettacker` [A|loc|E|+] — Marco OWASP de pruebas de penetración automatizadas: escaneo de puertos, subdominios, servicios y vulnerabilid — tags: security,pentest,scanner,python
 - `nmap` [A|loc|E|?] — El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas operativos, con scripts NSE par — tags: pruebas,c,security,cli
 - `noir` [A|loc|E|+] — Descubre endpoints y parámetros en el código fuente (y API ocultas) para mapear la superficie de ataque y alim — tags: security,sast,attack-surface,api,crystal
 - `nuclei` [A|loc|E|+] — Escáner de vulnerabilidades rápido basado en plantillas YAML de la comunidad para aplicaciones, APIs, redes, D — tags: pruebas,go,security,cli
-- `opencti` [P|loc|-|+] — Plataforma de threat intel orientada a grafos (Filigran): Community Edition Apache-2.0; Enterprise añade playb — tags: security,ti,stix
+- `opencti` [P|loc|D|+] — Plataforma de threat intel orientada a grafos (Filigran): Community Edition Apache-2.0; Enterprise añade playb — tags: security,ti,stix
 - `osquery` [A|loc|M|?] — Instrumenta el endpoint como base SQL: procesos, sockets, usuarios y más, base de muchos EDR y hunts. — tags: security,endpoint,sql
 - `osv-scanner` [A|loc|E|+] — Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de código. — tags: security
 - `owasp-ai-testing-guide` [D|loc|E|?] — Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA: casos de prueba para aplicación, m — tags: security,ai,llm,testing,guide
@@ -834,26 +834,26 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `rustscan` [A|loc|E|+] — Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para obtener el detalle de los servicio — tags: security
 - `scubagear` [A|loc|M|+] — Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra baselines de seguridad. — tags: security
 - `seclists` [D|loc|E|+] — Colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de referencia para pruebas autorizad — tags: security,wordlists — alt: payloadsallthethings
-- `securecodebox` [A|loc|-|+] — Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en Kubernetes para automatizar análisis con — tags: security,kubernetes,scanner,devsecops,go
+- `securecodebox` [A|loc|D|+] — Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en Kubernetes para automatizar análisis con — tags: security,kubernetes,scanner,devsecops,go
 - `security-audit-skill` [S|hyb|M|+] — Skill de Cloudflare que organiza auditorías de código con búsqueda, validación independiente y hallazgos estru — tags: metodologia,javascript
-- `securityonion` [A|loc|-|?] — Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y sensores; pesada en recursos. — tags: security
+- `securityonion` [A|loc|D|?] — Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y sensores; pesada en recursos. — tags: security
 - `semgrep` [A|loc|E|+] — Análisis estático ligero para muchos lenguajes con reglas que se parecen al código. — tags: security,code — alt: ast-grep,sonarqube,codeql
 - `shannon` [A|hyb|M|+] — Agente para analizar código y comprobar vulnerabilidades de aplicaciones web y APIs dentro de un alcance autor — tags: agentes,agent,typescript — prov: local — alt: strix
-- `shuffle` [A|loc|-|+] — SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de seguridad vía workflows. — tags: security
+- `shuffle` [A|loc|D|+] — SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de seguridad vía workflows. — tags: security
 - `sigma` [D|loc|M|?] — Formato y reglas de detección SIEM multi-vendor: escribe una vez, convierte a Elastic, Splunk, QRadar, etc. — tags: security,detection,siem
 - `skillspector` [A|cld|E|+] — Herramienta que audita skills de agentes y detecta comandos peligrosos, exfiltración o prompts ocultos. — tags: skills,coding-agent,python
 - `sleuthkit` [L|loc|M|?] — Toolkit forense de sistemas de archivos: recupera y analiza particiones, ficheros borrados y metadatos en evid — tags: security
-- `sliver` [A|loc|-|+] — Framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y can — tags: security,c2,redteam — alt: mythic,empire
+- `sliver` [A|loc|D|+] — Framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y can — tags: security,c2,redteam — alt: mythic,empire
 - `social-engineer-toolkit` [A|loc|M|+] — Toolkit clásico de ingeniería social (TrustedSec): plantillas de phishing y vectores solo con consentimiento. — tags: security
 - `sqlmap` [A|loc|E|?] — Herramienta de pruebas de penetración que detecta y explota automáticamente inyecciones SQL y permite tomar el — tags: pruebas,python,security,cli
 - `strix` [A|hyb|M|+] — Agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos locales y acceso documentado de Ch — tags: agentes,agent,python — prov: local — alt: shannon
 - `subfinder` [A|loc|E|+] — Herramienta rápida de enumeración pasiva de subdominios a partir de fuentes públicas en línea, diseñada para e — tags: pruebas,go,security,osint
-- `suricata` [A|loc|-|?] — IDS/IPS y motor de inspección de tráfico de red de referencia (OISF): firmas, protocolos y captura a alta velo — tags: security,ids,network
+- `suricata` [A|loc|D|?] — IDS/IPS y motor de inspección de tráfico de red de referencia (OISF): firmas, protocolos y captura a alta velo — tags: security,ids,network
 - `syft` [A|loc|E|+] — Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes para alimentar Grype u otros scan — tags: security — alt: cdxgen
-- `syzkaller` [A|loc|-|+] — Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran escala; infraestructura pesada. — tags: security
+- `syzkaller` [A|loc|D|+] — Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran escala; infraestructura pesada. — tags: security
 - `threat-dragon` [A|loc|E|+] — Herramienta OWASP de modelado de amenazas: diagramas de flujo de datos con amenazas STRIDE, LINDDUN o CIA, en — tags: security,threat-modeling,stride,javascript — alt: pytm
 - `trivy` [A|loc|E|+] — Escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC, secretos y licencias en imágenes, r — tags: security,go,cli,devops — alt: grype
-- `velociraptor` [A|loc|-|+] — EDR/IR open source para recolección forense a escala: consultas VQL sobre endpoints Windows, Linux y macOS. — tags: security,ir,edr
+- `velociraptor` [A|loc|D|+] — EDR/IR open source para recolección forense a escala: consultas VQL sobre endpoints Windows, Linux y macOS. — tags: security,ir,edr
 - `volatility3` [A|loc|M|+] — Framework forense de memoria RAM (v3): analiza dumps Windows/Linux/macOS para procesos, redes y malware. — tags: security,forensics,memory
 - `wazuh` [P|loc|H|?] — Plataforma de seguridad abierta con SIEM y XDR: agentes en los equipos, detección de intrusiones, integridad d — tags: security,server,self-hosted,cpp
 - `webgoat` [A|loc|E|+] — Aplicación web deliberadamente insegura de OWASP con lecciones guiadas para aprender y practicar vulnerabilida — tags: security,training,vulnerable-app,java — alt: juice-shop
@@ -864,7 +864,7 @@ Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 - `x64dbg` [A|loc|E|?] — Depurador de Windows para inspeccionar programas en ejecución y estudiar instrucciones, memoria y llamadas. — tags: depuracion,app,c
 - `yara` [A|loc|M|+] — Motor de reglas para identificar malware y artefactos por patrones de bytes, strings y condiciones lógicas. — tags: security,malware,yara
 - `zaproxy` [A|loc|M|?] — Escáner de seguridad de aplicaciones web (antes OWASP ZAP, ahora ZAP by Checkmarx) con proxy interceptor, arañ — tags: pruebas,java,security,app — alt: caido
-- `zeek` [A|loc|-|+] — Analizador de tráfico de red (ex Bro): telemetría rica de protocolos para caza de amenazas y forense de red. — tags: security,network,nsm
+- `zeek` [A|loc|D|+] — Analizador de tráfico de red (ex Bro): telemetría rica de protocolos para caza de amenazas y forense de red. — tags: security,network,nsm
 
 ### 17. WhatsApp, mensajería y chatbots (18)
 Detalle: `REPO_MENU_cats/17-whatsapp-mensajer-a-y-chatbots.md`
@@ -886,7 +886,7 @@ Detalle: `REPO_MENU_cats/17-whatsapp-mensajer-a-y-chatbots.md`
 - `whatsapp-agentkit` [S|hyb|E|+] — Instrucciones y scripts que guían a Claude Code para construir un bot de WhatsApp; el bot resultante necesita — tags: agents,automation,python
 - `whatsapp-web-js` [L|loc|E|+] — Librería Node.js que automatiza WhatsApp controlando WhatsApp Web en un navegador headless. — tags: whatsapp,chatbot,javascript — alt: baileys,waha,evolution-api
 - `whatsmeow` [L|hyb|M|?] — Biblioteca de Go para interactuar con el protocolo multidispositivo de WhatsApp Web. — tags: whatsapp,go,golang,whatsapp-web
-- `zulip` [P|loc|-|+] — Chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto. — tags: chat,self-hosted — alt: mattermost,rocket-chat
+- `zulip` [P|loc|D|+] — Chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto. — tags: chat,self-hosted — alt: mattermost,rocket-chat
 
 ### 18. CRM, ventas y marketing (19)
 Detalle: `REPO_MENU_cats/18-crm-ventas-y-marketing.md`
@@ -1114,7 +1114,7 @@ Detalle: `REPO_MENU_cats/25-procesar-datos-y-trabajar-con-notebooks.md`
 - `polars` [L|loc|E|+] — Motor de consultas y DataFrames en Rust con API Python para procesar datos tabulares. — tags: data,python,rust — alt: duckdb,pandas
 - `pygwalker` [L|loc|E|+] — Convierte un DataFrame de pandas o Polars en una interfaz de exploración visual tipo Tableau dentro de Jupyter — tags: dataviz,python,jupyter,eda
 - `reflex` [L|loc|E|+] — Framework para crear aplicaciones web completas (frontend y backend) solo con Python, con estado en clases, co — tags: python,web,framework,ui — alt: nicegui,panel,streamlit,gradio
-- `spark` [R|loc|-|?] — Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y DataFrames, streaming, machine l — tags: data,bigdata,sql,streaming
+- `spark` [R|loc|D|?] — Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y DataFrames, streaming, machine l — tags: data,bigdata,sql,streaming
 - `streamlit` [L|loc|E|+] — Framework para levantar apps internas y prototipos de datos desde Python con solo unas líneas de script, sin t — tags: ui,dataviz,python — alt: gradio,reflex,nicegui,panel
 
 ### 26. Animación, gráficos y creación 3D (32)
@@ -1127,7 +1127,7 @@ Detalle: `REPO_MENU_cats/26-animaci-n-gr-ficos-y-creaci-n-3d.md`
 - `blender` [A|loc|E|?] — Código de Blender, la aplicación para modelar, animar, renderizar y editar escenas y contenido tridimensional. — tags: creacion-3d,app,c
 - `filament` [L|loc|M|?] — Motor de renderizado físicamente basado para integrar gráficos 3D en aplicaciones móviles, web y de escritorio — tags: creacion-3d,library,c
 - `freecad` [A|loc|E|?] — Modelador CAD 3D paramétrico libre para diseño de producto, ingeniería mecánica y arquitectura (BIM), con plan — tags: cad,3d,cpp,app
-- `genesis-world` [L|loc|-|+] — Plataforma de simulación para IA física y robótica con motor multifísica unificado (rígidos, FEM, MPM, fluidos — tags: simulation,robotics,physics,python
+- `genesis-world` [L|loc|D|+] — Plataforma de simulación para IA física y robótica con motor multifísica unificado (rígidos, FEM, MPM, fluidos — tags: simulation,robotics,physics,python
 - `godot` [A|loc|E|?] — Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en GDScript o C# y exportación a escr — tags: gamedev,3d,2d,cpp — alt: bevy
 - `gsap` [L|loc|M|+] — Librería de animación de alto rendimiento para la web, capaz de orquestar timelines complejos y efectos sincro — tags: ui,design,javascript — alt: animejs
 - `meshoptimizer` [L|loc|M|+] — Biblioteca para optimizar geometría y reducir el coste de almacenar y renderizar mallas tridimensionales. — tags: creacion-3d,library,c
@@ -1202,7 +1202,7 @@ Detalle: `REPO_MENU_cats/28-visi-n-artificial-rostros-y-percepci-n.md`
 - `cvat` [P|loc|M|+] — Plataforma autoalojable para anotar imágenes, vídeo, audio y 3D con equipos, preanotación con modelos y export — tags: annotation,vision,dataset,self-hosted — alt: label-studio
 - `deep-live-cam` [R|loc|H|+] — Herramienta de face swap y deepfake en tiempo real a partir de una sola imagen, aplicable a webcam o video. — tags: vision,image,python — alt: facefusion
 - `deepface` [L|loc|E|+] — Biblioteca Python ligera de reconocimiento facial y análisis de atributos (edad, género, emoción) que envuelve — tags: face,python,vision,biometrics
-- `detectron2` [L|loc|-|+] — Biblioteca de Meta AI para detección de objetos y segmentación (instancias, panóptica, keypoints) sobre PyTorc — tags: vision,pytorch,detection,segmentation
+- `detectron2` [L|loc|D|+] — Biblioteca de Meta AI para detección de objetos y segmentación (instancias, panóptica, keypoints) sobre PyTorc — tags: vision,pytorch,detection,segmentation
 - `dlib` [L|loc|M|+] — Toolkit C++ con bindings de Python para aprendizaje automático y visión: detección de caras, 68 puntos faciale — tags: vision,cpp,python,face
 - `easymocap` [R|loc|H|?] — Herramientas y ejemplos para capturar y reconstruir movimiento humano a partir de cámaras y secuencias de imág — tags: vision,model,python — prov: local
 - `facefusion` [A|loc|M|+] — Plataforma para intercambio y mejora de rostros en imágenes y video. — tags: image,video,vision,python — alt: deep-live-cam
@@ -1250,14 +1250,14 @@ Detalle: `REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md`
 - `rubberband` [L|loc|M|?] — Biblioteca de audio para modificar duración y tono de una grabación, integrada como código en otras herramient — tags: edicion,library,c
 - `rvc` [A|loc|M|+] — Interfaz y herramientas para convertir una grabación a otra voz mediante modelos locales. — tags: audio,tts,python — prov: local
 - `sherpa-onnx` [R|loc|M|?] — Motor de voz offline con ONNX Runtime: reconocimiento, síntesis, VAD, diarización e identificación de hablante — tags: speech,stt,tts,onnx
-- `ten-framework` [L|hyb|-|+] — Framework para agentes de voz conversacionales en tiempo real, con grafo de extensiones (ASR, LLM, TTS, VAD, t — tags: voice,agents,realtime,framework — alt: pipecat,livekit-agents,dograh
+- `ten-framework` [L|hyb|D|+] — Framework para agentes de voz conversacionales en tiempo real, con grafo de extensiones (ASR, LLM, TTS, VAD, t — tags: voice,agents,realtime,framework — alt: pipecat,livekit-agents,dograh
 - `ultimate-vocal-remover` [A|loc|E|?] — Aplicación de escritorio para separar voz e instrumentos de canciones con modelos de IA (MDX-Net, VR, Demucs), — tags: audio,music,separation,app
 - `vibevoice` [L|loc|H|+] — Familia de modelos de voz de Microsoft con herramientas para generación y procesamiento de audio. — tags: tts,audio,python — prov: local
 - `voxcpm` [R|loc|H|+] — VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz. — tags: tts,audio,python
 - `whisper` [R|loc|M|+] — Modelo de OpenAI para convertir habla en texto y traducir audio, con ejecución en tu equipo. — tags: stt,audio,python — alt: whisper-cpp
 - `whisper-cpp` [R|loc|E|+] — Port de Whisper de OpenAI en C/C++ para transcribir audio rápido en CPU, Mac y móviles. — tags: stt,audio,local,cpp — prov: local — alt: faster-whisper,whisper
 - `whisperx` [R|loc|M|+] — Pipeline de transcripción que añade alineación temporal de palabras y funciones de separación de hablantes. — tags: stt,audio,python — alt: nemo
-- `yue` [R|loc|-|+] — Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con par — tags: music,generation,audio,model — alt: ace-step-1.5,audiocraft
+- `yue` [R|loc|D|+] — Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con par — tags: music,generation,audio,model — alt: ace-step-1.5,audiocraft
 
 ### 30. Video con código y agentes creativos (25)
 Detalle: `REPO_MENU_cats/30-video-con-c-digo-y-agentes-creativos.md`
@@ -1315,14 +1315,14 @@ Detalle: `REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md`
 - `cypress` [L|loc|E|+] — Framework de pruebas end-to-end y de componentes para todo lo que corre en un navegador, con ejecución interac — tags: testing,e2e,javascript,browser — alt: webdriverio,playwright,selenium,puppeteer
 - `flaresolverr` [P|loc|E|+] — Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un Chrome automatizado y devuelve el — tags: scraping,proxy,cloudflare,docker
 - `kitesurf` [R|hyb|H|?] — Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramienta
-- `ladybird` [A|loc|-|?] — Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Ch — tags: browser,engine,cpp,independent — alt: servo
+- `ladybird` [A|loc|D|?] — Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Ch — tags: browser,engine,cpp,independent — alt: servo
 - `lightpanda` [R|loc|E|+] — Navegador headless escrito en Zig para IA y automatización, mucho más ligero que Chrome. — tags: browser,scraping
 - `nanobrowser` [A|hyb|E|+] — Extensión de Chrome con un agente de IA que navega, hace clic y rellena formularios en tu propio navegador, co — tags: browser,agent,chrome,extension
 - `playwright` [L|hyb|M|+] — Framework de Microsoft para automatización y testing de navegadores Chromium, Firefox y WebKit, con una sola A — tags: automation,browser,typescript — alt: puppeteer,selenium,cypress,webdriverio
 - `playwright-cli` [S|hyb|E|+] — Interfaz CLI de Playwright expuesta como SKILLs para agentes de código, que les deja automatizar el navegador — tags: browser,typescript — alt: agent-browser
 - `puppeteer` [L|loc|E|+] — Librería de Google para controlar Chrome y Firefox desde Node.js. — tags: browser,scraping,typescript — alt: playwright,selenium,cypress,webdriverio
 - `selenium` [L|loc|M|?] — Framework veterano de automatización de navegadores con soporte para casi todos los lenguajes. — tags: browser,java,python — alt: playwright,puppeteer,cypress,webdriverio
-- `servo` [R|loc|-|?] — Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; — tags: browser,engine,rust,embedding — alt: ladybird
+- `servo` [R|loc|D|?] — Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; — tags: browser,engine,rust,embedding — alt: ladybird
 - `skyvern` [P|hyb|M|+] — Automatiza flujos en el navegador con LLM y visión, sin selectores frágiles. — tags: browser,automation,python — prov: openai,anthropic — alt: browser-use,stagehand,computer-use-preview
 - `stagehand` [L|hyb|E|+] — SDK de Browserbase para automatizar el navegador mezclando código con acciones en lenguaje natural. — tags: browser,agents,typescript — prov: openai,anthropic — alt: browser-use,skyvern
 - `steel-browser` [P|loc|M|+] — API de navegador autoalojable para agentes y apps: sesiones de Chrome con cookies, proxies, extensiones y repe — tags: browser,api,agents,docker

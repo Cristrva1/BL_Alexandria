@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 47/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** BUSL-1.1. Source-available; cada versión pasa a MIT cuatro años después de publicarse. Fuente: [LICENSE](https://github.com/eneskirca/nodeterm/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

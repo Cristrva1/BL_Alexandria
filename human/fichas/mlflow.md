@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 71/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -56,9 +56,9 @@ Grupo **Observabilidad y trazas de LLM**: MLflow ocupa la posición 3 de 5 (alte
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [langfuse](langfuse.md) ⭐ recomendado | 79 | Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable. |
-| 2 | [Opik](opik.md) | 75 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
-| 3 | **MLflow** (esta ficha) | 70 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
-| 4 | [Phoenix](phoenix.md) | 53 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |
+| 2 | [Opik](opik.md) | 72 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
+| 3 | **MLflow** (esta ficha) | 71 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
+| 4 | [Phoenix](phoenix.md) | 54 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |
 | 5 | [Helicone](helicone.md) | 50 | Si quieres observabilidad como proxy con solo cambiar la URL base. |
 
 ## Acceso, coste y equipo

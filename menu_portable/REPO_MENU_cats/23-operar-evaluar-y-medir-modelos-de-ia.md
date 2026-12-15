@@ -183,10 +183,10 @@ Seguir la instalación original: https://gptcache.readthedocs.io
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** recibes distintas formulaciones de una misma pregunta y puedes medir cuándo sería incorrecto reutilizar la respuesta
+**Evita si:** un cambio pequeño de fecha, usuario o contexto modifica la respuesta correcta
 **Primera prueba propuesta:** Configura el ejemplo en un entorno aislado y manda dos consultas de ejemplo similares.
-**Qué comprobar:** Puedes observar cuándo se reutiliza una respuesta y cuándo se vuelve a calcular.
+**Qué comprobar:** Puedes distinguir qué pregunta reutilizó una respuesta y cuál requirió un cálculo nuevo, y revisar si la decisión fue adecuada.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `gpustack`
@@ -431,10 +431,10 @@ Seguir la instalación original: https://llmlingua.com/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** tu entrada es larga y puedes comprobar si tras comprimirla se conservan instrucciones esenciales
+**Evita si:** cada palabra del texto original debe llegar intacta al modelo
 **Primera prueba propuesta:** Comprime un texto público breve con un modelo local pequeño del proyecto.
-**Qué comprobar:** Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas.
+**Qué comprobar:** Puedes comparar el número de tokens antes y después e identificar si se conservó una restricción importante.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `lm-eval-harness`
@@ -676,10 +676,10 @@ Seguir la instalación original: https://github.com/Portkey-AI/gateway/blob/6698
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada.
-**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Elige si:** necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida
+**Evita si:** esperas que la pasarela incluya el coste del modelo al que envías la solicitud
 **Primera prueba propuesta:** Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido.
-**Qué comprobar:** Puedes identificar el proveedor utilizado en la respuesta o el registro de prueba.
+**Qué comprobar:** Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `promptfoo`

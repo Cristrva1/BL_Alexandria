@@ -19,35 +19,35 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `motion` | animacion | Librería de animación declarativa para React/JS (antes Framer Motion) que añade… | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
-| `react-three-fiber` | animacion | Renderer de React para three.js que expresa escenas 3D como componentes… | 2 Intermedio | 76 | MIT (OSI permisiva) | sin grupo |
-| `pixijs` | animacion | Motor de renderizado 2D para la web sobre WebGL y WebGPU, muy rápido, para… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `react-three-fiber` | animacion | Renderer de React para three.js que expresa escenas 3D como componentes… | 2 Intermedio | 77 | MIT (OSI permisiva) | sin grupo |
+| `pixijs` | animacion | Motor de renderizado 2D para la web sobre WebGL y WebGPU, muy rápido, para… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `three.js` | animacion | Biblioteca JavaScript para escenas 3D interactivas con renderizadores WebGL y… | 3 Avanzado | 70 | MIT (OSI permisiva) | recomendado |
 | `babylonjs` | animacion | Motor 3D completo para la web de Microsoft y la comunidad, con física… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | alternativa |
 | `playcanvas` | animacion | Motor gráfico web de código abierto sobre WebGPU y WebGL2 para apps, juegos y… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
 | `pixelfx` | animacion | Colección de efectos de pixel art hechos con código y una skill para ayudar a… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `animejs` | animacion | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
-| `regl` | animacion | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `gsap` | animacion | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 55 | — (sin licencia detectada) | alternativa |
+| `animejs` | animacion | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `regl` | animacion | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `gsap` | animacion | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 53 | — (sin licencia detectada) | alternativa |
 | `scenejs` | animacion | Biblioteca JavaScript para crear y controlar animaciones mediante líneas de… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
 | `pencil` | animacion | Aplicación para crear animación 2D dibujada a mano mediante herramientas de… | 1 Básico | 48 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `zdog` | animacion | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 47 | — (sin licencia detectada) | sin grupo |
 | `webgl-noise` | animacion | Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
+| `zdog` | animacion | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 46 | — (sin licencia detectada) | sin grupo |
+| `godot` | creacion-3d | Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
 | `blender` | creacion-3d | Código de Blender, la aplicación para modelar, animar, renderizar y editar… | 1 Básico | 77 | GPL-2.0-or-later (OSI copyleft) | sin grupo |
-| `godot` | creacion-3d | Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en… | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
 | `freecad` | creacion-3d | Modelador CAD 3D paramétrico libre para diseño de producto, ingeniería mecánica… | 1 Básico | 72 | LGPL-2.1 (OSI copyleft) | sin grupo |
 | `filament` | creacion-3d | Motor de renderizado físicamente basado para integrar gráficos 3D en… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bevy` | creacion-3d | Motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o… | 2 Intermedio | 66 | MIT OR Apache-2.0 (OSI permisiva) | alternativa |
 | `meshoptimizer` | creacion-3d | Biblioteca para optimizar geometría y reducir el coste de almacenar y… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `openscad` | creacion-3d | CAD 3D por código: describes la pieza en un lenguaje de script y OpenSCAD la… | 1 Básico | 61 | GPL-2.0 (con excepción CGAL) (OSI copyleft) | sin grupo |
-| `openreality` | creacion-3d | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 57 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `openscad` | creacion-3d | CAD 3D por código: describes la pieza en un lenguaje de script y OpenSCAD la… | 1 Básico | 60 | GPL-2.0 (con excepción CGAL) (OSI copyleft) | sin grupo |
+| `openreality` | creacion-3d | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 56 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ozz-animation` | creacion-3d | Biblioteca C++ y herramientas para preparar y reproducir animación esquelética… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
-| `awesome-cad` | creacion-3d | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 36 | MIT (OSI permisiva) | sin grupo |
+| `awesome-cad` | creacion-3d | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 39 | MIT (OSI permisiva) | sin grupo |
 | `video2threejs` | creacion-3d | Explica con un caso cómo reconstruir la apariencia de un video como una escena… | 1 Básico | 35 | MIT (OSI permisiva) | sin grupo |
-| `genesis-world` | simulacion | Plataforma de simulación para IA física y robótica con motor multifísica… | 3 Avanzado | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `genesis-world` | simulacion | Plataforma de simulación para IA física y robótica con motor multifísica… | 3 Avanzado | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `mujoco` | simulacion | Motor de física de Google DeepMind para simular estructuras articuladas con… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `warp` | simulacion | Framework de NVIDIA para kernels y simulación física en CPU o GPU; no es un… | 3 Avanzado | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `planck-js` | simulacion | Motor de física 2D para simular cuerpos, colisiones y uniones dentro de juegos… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `motionbricks` | simulacion | Genera movimiento de personajes a partir de poses y objetivos mediante modelos… | 3 Avanzado | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `warp` | simulacion | Framework de NVIDIA para kernels y simulación física en CPU o GPU; no es un… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `planck-js` | simulacion | Motor de física 2D para simular cuerpos, colisiones y uniones dentro de juegos… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `motionbricks` | simulacion | Genera movimiento de personajes a partir de poses y objetivos mediante modelos… | 3 Avanzado | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `react-three-rapier` | simulacion | Integración del motor de física Rapier con React Three Fiber para añadir… | 2 Intermedio | 49 | MIT (OSI permisiva) | sin grupo |
 | `robotics-antigravity-plugin` | simulacion | Añade a Antigravity instrucciones para crear, probar y observar escenas de… | 2 Intermedio | 48 | Apache-2.0 (OSI permisiva) | sin grupo |
 
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### react-three-fiber (`react-three-fiber`)
 
-- **Repo:** https://github.com/pmndrs/react-three-fiber · MIT · nivel 2 · 76/100
+- **Repo:** https://github.com/pmndrs/react-three-fiber · MIT · nivel 2 · 77/100
 - **Qué es:** react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Crear un configurador 3D; Construir una escena React interactiva.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React; Three.js; versiones compatibles; navegador; hardware prerequisites; API de IA: no; React; Three.js; versiones compatibles; navegador.
@@ -85,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PixiJS (`pixijs`)
 
-- **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 73/100
+- **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 72/100
 - **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.
 - **Cuándo elegirlo:** Casos: crear un juego 2D o una experiencia interactiva para navegador; dibujar miles de elementos animados en una visualización web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -143,7 +143,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Anime.js (`animejs`)
 
-- **Repo:** https://github.com/juliangarnier/anime · MIT · nivel 2 · 61/100 · alternativa en «Animación web en JavaScript»
+- **Repo:** https://github.com/juliangarnier/anime · MIT · nivel 2 · 63/100 · alternativa en «Animación web en JavaScript»
 - **Qué es:** Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Se financia con patrocinios.
 - **Cuándo elegirlo:** Casos: Mostrar una transición de estado; Animar un SVG sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto JavaScript; DOM o SVG de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; DOM o SVG de prueba.
@@ -155,7 +155,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### regl (`regl`)
 
-- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 57/100
 - **Qué es:** regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar visualización acelerada; Aprender render funcional.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto WebGL; nociones de shaders; hardware prerequisites; API de IA: no; Node; proyecto WebGL; nociones de shaders.
@@ -166,7 +166,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GSAP (`gsap`)
 
-- **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 55/100 · alternativa en «Animación web en JavaScript»
+- **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 53/100 · alternativa en «Animación web en JavaScript»
 - **Qué es:** GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso…
 - **Cuándo elegirlo:** Casos: Sincronizar una transición compleja; Animar un diagrama explicativo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; elementos de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; elementos de prueba.
@@ -198,17 +198,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ffmpeg` [12/edicion], `blender` [26/creacion-3d], `pixelfx`
 - **Riesgos y avisos:** Sin alternativas declaradas. Pencil2D es un editor de animación 2D tradicional; no debe confundirse con herramientas IA o editores de UI que comparten nombre.
 
-### zdog (`zdog`)
-
-- **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 47/100
-- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
-- **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una ilustración pequeña y cambia su rotación para observar la profundidad aparente Éxito: Puedes reconocer las formas y su orden
-- **Combina con:** `animejs`, `gsap`, `three.js`, `scenejs`
-- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
-
 ### webgl-noise (`webgl-noise`)
 
 - **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 46/100
@@ -220,6 +209,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `three.js`, `regl`, `react-three-fiber`
 - **Riesgos y avisos:** Sin alternativas declaradas. El autor remite a su clon stegu/webgl-noise para mantenimiento; es código de shader y no una aplicación generativa de IA.
 
+### zdog (`zdog`)
+
+- **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 46/100
+- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
+- **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una ilustración pequeña y cambia su rotación para observar la profundidad aparente Éxito: Puedes reconocer las formas y su orden
+- **Combina con:** `animejs`, `gsap`, `three.js`, `scenejs`
+- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
+
+### Godot Engine (`godot`)
+
+- **Repo:** https://github.com/godotengine/godot · MIT · nivel 2 · 78/100 · recomendado en «Motores de videojuegos»
+- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
+- **Cuándo elegirlo:** Casos: crear un juego 2D o 3D y exportarlo a Windows, Android y web; construir una visualización interactiva o una simulación con editor visual.
+- **Requisitos:** nivel 2: instalación simple, pero crear juegos exige aprender el motor y GDScript; C++, pyproject.toml; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/godotengine/godot/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga Godot desde su web, abre un proyecto de las demos oficiales y ejecútalo con F5. Éxito: La demo se ejecuta en una ventana y puedes modificar sus escenas en el editor.
+- **Combina con:** `blender`, `meshoptimizer`, `ffmpeg` [12/edicion]
+- **Alternativas:** `bevy`
+- **Riesgos y avisos:** Alternativa de Bevy (motor en Rust con ECS y sin editor visual completo).
+
 ### blender (`blender`)
 
 - **Repo:** https://github.com/blender/blender · GPL-2.0-or-later · nivel 1 · 77/100
@@ -230,18 +242,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Usa una escena nueva con un cubo y prueba mover, iluminar y renderizar una imagen Éxito: Puedes guardar el proyecto y localizar el render
 - **Combina con:** `blender-mcp` [5/servidores], `3dviz-pro-max` [27/skills], `three.js` [26/animacion]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Este repositorio es un espejo del código; para utilizar Blender elige la distribución de la aplicación y no compiles todo el espejo; los conectores AI son….
-
-### Godot Engine (`godot`)
-
-- **Repo:** https://github.com/godotengine/godot · MIT · nivel 2 · 77/100 · recomendado en «Motores de videojuegos»
-- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
-- **Cuándo elegirlo:** Casos: crear un juego 2D o 3D y exportarlo a Windows, Android y web; construir una visualización interactiva o una simulación con editor visual.
-- **Requisitos:** nivel 2: instalación simple, pero crear juegos exige aprender el motor y GDScript; C++, pyproject.toml; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/godotengine/godot/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga Godot desde su web, abre un proyecto de las demos oficiales y ejecútalo con F5. Éxito: La demo se ejecuta en una ventana y puedes modificar sus escenas en el editor.
-- **Combina con:** `blender`, `meshoptimizer`, `ffmpeg` [12/edicion]
-- **Alternativas:** `bevy`
-- **Riesgos y avisos:** Alternativa de Bevy (motor en Rust con ECS y sin editor visual completo).
 
 ### FreeCAD (`freecad`)
 
@@ -289,7 +289,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenSCAD (`openscad`)
 
-- **Repo:** https://github.com/openscad/openscad · GPL-2.0 (con excepción CGAL) · nivel 1 · 61/100
+- **Repo:** https://github.com/openscad/openscad · GPL-2.0 (con excepción CGAL) · nivel 1 · 60/100
 - **Qué es:** Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Se usa en impresión 3D (p. ej. el personalizador de Thingiverse).
 - **Cuándo elegirlo:** Casos: diseñar piezas paramétricas para impresión 3D cambiando variables; generar variantes de una pieza (tamaños, agujeros) desde el mismo script.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -299,12 +299,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Open Reality (`openreality`)
 
-- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 57/100
-- **Qué es:** Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.
-- **Cuándo elegirlo:** Casos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
+- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 56/100
+- **Qué es:** Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.
+- **Cuándo elegirlo:** Quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena. Evítalo si solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js.
 - **Requisitos:** nivel 3: preparación media, se instala dentro de un agente (skill, plugin o MCP), necesita GPU; Python; API de IA: no; Node.js para el conector, datos propios y un servidor que pueda procesar el video; la ruta alojada y la GPU tienen requisitos aparte..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://open-reality.io/mcp
-- **Primera prueba propuesta (no ejecutada):** Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado. Éxito: Puedes abrir la escena o consultar un elemento sin compartir datos privados.
+- **Primera prueba propuesta (no ejecutada):** Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado. Éxito: Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción.
 - **Riesgos y avisos:** Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector.
 
 ### ozz-animation (`ozz-animation`)
@@ -320,7 +320,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-cad (`awesome-cad`)
 
-- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 36/100
+- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 39/100
 - **Qué es:** Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.
 - **Cuándo elegirlo:** Casos: Encontrar software CAD; Comparar bibliotecas de geometría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de diseño que necesitas; hardware prerequisites; API de IA: no; Navegador; tipo de diseño que necesitas.
@@ -332,16 +332,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### video2threejs (`video2threejs`)
 
 - **Repo:** https://github.com/cpppppp7/video2threejs · MIT · nivel 1 · 35/100
-- **Qué es:** Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.
-- **Cuándo elegirlo:** Casos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla.
+- **Qué es:** Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.
+- **Cuándo elegirlo:** Quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales. Evítalo si necesitas convertir automáticamente cualquier video en una escena 3D.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; JavaScript; API de IA: no; Navegador para leer el caso y, si adaptas la técnica, una escena de prueba en Three.js..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/cpppppp7/video2threejs/blob/4c3869e2e4338283c32c56dc9f371fef371dd447/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia. Éxito: Puedes identificar una diferencia visible y el principio que la guía usa para reducirla.
-- **Riesgos y avisos:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. Revisión documental; no acredita binarios ni una instalación probada.
+- **Primera prueba propuesta (no ejecutada):** Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia. Éxito: Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce.
+- **Riesgos y avisos:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. El caso muestra los ajustes de una toma concreta. La revisión fue documental.
 
 ### Genesis World (`genesis-world`)
 
-- **Repo:** https://github.com/Genesis-Embodied-AI/genesis-world · Apache-2.0 · nivel 3 · 75/100
+- **Repo:** https://github.com/Genesis-Embodied-AI/genesis-world · Apache-2.0 · nivel 3 · 76/100
 - **Qué es:** Plataforma de simulación de código abierto (Apache-2.0), antes llamada Genesis, que nació como proyecto académico en diciembre de 2024 y ahora cuenta con el apoyo de la empresa Genesis AI.
 - **Cuándo elegirlo:** Casos: entrenar políticas de robots con miles de entornos paralelos en GPU; generar datos sintéticos de manipulación con cuerpos rígidos y deformables.
 - **Requisitos:** nivel 3: pip install; simulación física con GPU; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -362,7 +362,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### warp (`warp`)
 
-- **Repo:** https://github.com/NVIDIA/warp · Apache-2.0 · nivel 3 · 70/100
+- **Repo:** https://github.com/NVIDIA/warp · Apache-2.0 · nivel 3 · 68/100
 - **Qué es:** NVIDIA Warp, framework Python para simulación, robótica y ML acelerados por GPU. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar simulación física; Prototipar cómputo para robótica.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python 3.11+; CPU o GPU soportada; ejemplo pequeño; hardware prerequisites; API de IA: no; Python 3.11+; CPU o GPU soportada; ejemplo pequeño.
@@ -373,7 +373,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### planck.js (`planck-js`)
 
-- **Repo:** https://github.com/piqnt/planck.js · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/piqnt/planck.js · MIT · nivel 2 · 59/100
 - **Qué es:** Planck.js, reescritura en JavaScript/TypeScript del motor de física 2D Box2D, de piqnt. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar física de un juego 2D; Explicar gravedad con una simulación.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; escena 2D de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; escena 2D de prueba.
@@ -384,12 +384,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MotionBricks (`motionbricks`)
 
-- **Repo:** https://github.com/NVlabs/motionbricks · Apache-2.0 · nivel 3 · 55/100
-- **Qué es:** Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.
-- **Cuándo elegirlo:** Casos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
+- **Repo:** https://github.com/NVlabs/motionbricks · Apache-2.0 · nivel 3 · 54/100
+- **Qué es:** Un proyecto de investigación sobre animación de personajes mediante modelos de movimiento.
+- **Cuándo elegirlo:** Quieres estudiar el paso entre dos poses de un personaje en una escena de prueba. Evítalo si necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; GPU NVIDIA con TensorRT, entorno x86-64 compatible y pesos para el ejemplo. Las pruebas del autor se hicieron con RTX 4090..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/NVlabs/motionbricks/blob/54fc563aeaaf819a753d72cc9fdc6713989cdd43/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados. Éxito: Ves el movimiento entre las poses y puedes revisar cambios de trayectoria.
+- **Primera prueba propuesta (no ejecutada):** Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados. Éxito: La escena muestra la transición entre las poses elegidas y puedes seguir la trayectoria del personaje.
 - **Riesgos y avisos:** El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir.
 
 ### react-three-rapier (`react-three-rapier`)
@@ -406,11 +406,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Robotics for Antigravity (`robotics-antigravity-plugin`)
 
 - **Repo:** https://github.com/google-deepmind/robotics-antigravity-plugin · Apache-2.0 · nivel 2 · 48/100
-- **Qué es:** Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.
-- **Cuándo elegirlo:** Casos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo. Evítalo si no usas un agente compatible con skills.
+- **Qué es:** Un complemento de Antigravity con instrucciones para ejercicios de robótica en simuladores como MuJoCo.
+- **Cuándo elegirlo:** Quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio. Evítalo si tu objetivo es controlar directamente un dispositivo físico.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; API de IA: depends; Antigravity, dependencias de simulación indicadas y una escena de ejemplo sin robot físico..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/google-deepmind/robotics-antigravity-plugin/blob/3dde33820355c70fe8d8e33e42707cdcb742ceb4/README.md
-- **Primera prueba propuesta (no ejecutada):** Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo. Éxito: Se observa el comportamiento de la escena virtual y queda un resultado que puedes comparar.
+- **Primera prueba propuesta (no ejecutada):** Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo. Éxito: Puedes identificar la posición inicial y final de un objeto de la escena sin conectar un dispositivo físico.
 - **Riesgos y avisos:** Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

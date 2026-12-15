@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://magicui.design/docs/comp
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 55/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,8 +54,8 @@ Grupo **Componentes animados para React**: magicui ocupa la posición 2 de 2 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [React Bits](react-bits.md) ⭐ recomendado | 59 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
-| 2 | **magicui** (esta ficha) | 53 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
+| 1 | [React Bits](react-bits.md) ⭐ recomendado | 57 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
+| 2 | **magicui** (esta ficha) | 55 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
 
 ## Acceso, coste y equipo
 

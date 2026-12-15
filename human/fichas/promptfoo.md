@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 80/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,8 +52,8 @@ Grupo **Evaluación y pruebas de LLM**: promptfoo ocupa la posición 1 de 3 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **promptfoo** (esta ficha) ⭐ recomendado | 79 | Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal. |
-| 2 | [DeepEval](deepeval.md) | 64 | Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest. |
+| 1 | **promptfoo** (esta ficha) ⭐ recomendado | 80 | Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal. |
+| 2 | [DeepEval](deepeval.md) | 62 | Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest. |
 | 3 | [Ragas](ragas.md) | 52 | Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos. |
 
 ## Acceso, coste y equipo

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 51/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Servidores MCP de Neo4j**: mcp-neo4j ocupa la posición 2 de 2 (alternat
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Neo4j MCP (oficial)](neo4j-mcp.md) ⭐ recomendado | 60 | Si quieres el servidor oficial de Neo4j para leer el esquema del grafo y ejecutar consultas Cypher. |
-| 2 | **mcp-neo4j** (esta ficha) | 52 | Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs. |
+| 2 | **mcp-neo4j** (esta ficha) | 51 | Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs. |
 
 ## Acceso, coste y equipo
 

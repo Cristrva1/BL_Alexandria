@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 73/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 75/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,10 +49,10 @@ Grupo **Agentes que navegan la web**: browser-use ocupa la posición 1 de 4 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **browser-use** (esta ficha) ⭐ recomendado | 73 | Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita. |
+| 1 | **browser-use** (esta ficha) ⭐ recomendado | 75 | Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita. |
 | 2 | [Stagehand](stagehand.md) | 61 | Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural. |
-| 3 | [Skyvern](skyvern.md) | 60 | Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles. |
-| 4 | [Browser Harness](browser-harness.md) | 60 | Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión. |
+| 3 | [Skyvern](skyvern.md) | 59 | Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles. |
+| 4 | [Browser Harness](browser-harness.md) | 58 | Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión. |
 
 ## Acceso, coste y equipo
 

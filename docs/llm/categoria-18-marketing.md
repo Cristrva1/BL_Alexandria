@@ -18,32 +18,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `postiz-app` | Plataforma para preparar, programar y gestionar publicaciones en redes… | 3 Avanzado | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `open-seo` | Aplicación de análisis SEO que consulta datos de buscadores mediante DataForSEO… | 3 Avanzado | 68 | MIT (OSI permisiva) | sin grupo |
+| `open-seo` | Aplicación de análisis SEO que consulta datos de buscadores mediante DataForSEO… | 3 Avanzado | 69 | MIT (OSI permisiva) | sin grupo |
+| `postiz-app` | Plataforma para preparar, programar y gestionar publicaciones en redes… | 3 Avanzado | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `mautic` | Plataforma open-source de marketing automation y segmentación de audiencias… | 3 Avanzado | 64 | GPL-3.0-or-later (OSI copyleft) | sin grupo |
-| `novu` | Infraestructura open-source de notificaciones que centraliza la comunicación… | 2 Intermedio | 64 | MIT + licencia Enterprise (enterprise/packages) (open-core) | sin grupo |
-| `cloud-mail` | Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y… | 3 Avanzado | 60 | MIT (OSI permisiva) | sin grupo |
+| `novu` | Infraestructura open-source de notificaciones que centraliza la comunicación… | 2 Intermedio | 63 | MIT + licencia Enterprise (enterprise/packages) (open-core) | sin grupo |
 | `listmonk` | Gestor self-hosted de newsletters y listas de correo de alto rendimiento… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `sellbird` | Plataforma de prospección por correo que documenta el uso de sesiones de Claude… | 2 Intermedio | 48 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `cloud-mail` | Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y… | 3 Avanzado | 57 | MIT (OSI permisiva) | sin grupo |
+| `sellbird` | Plataforma de prospección por correo que documenta el uso de sesiones de Claude… | 2 Intermedio | 53 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
 
-### postiz-app (`postiz-app`)
-
-- **Repo:** https://github.com/gitroomhq/postiz-app · AGPL-3.0 · nivel 3 · 70/100
-- **Qué es:** Plataforma de gestión de redes sociales para programar, automatizar y analizar contenido, de gitroomhq. La edición autoalojada es de código abierto (AGPL-3.0) sin funciones limitadas por licencia, y existe Postiz Cloud gestionado.
-- **Cuándo elegirlo:** Casos: Organizar un calendario de contenido; Evaluar generación asistida de borradores.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI; hardware prerequisites; API de IA: opcional; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.postiz.com/quickstart
-- **Primera prueba propuesta (no ejecutada):** Prepara una publicación ficticia en borrador y revisa preview, canal y horario sin programarla Éxito: Puedes comprobar contenido y cuenta de destino antes de publicar
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura], `humanizer` [27/escritura], `instagram-agent-skill` [27/dominio], `linkedin-agent-skill` [27/dominio]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. MCP y CLI están incluidos por ambas rutas; clonar el código no obtiene automáticamente credenciales aprobadas de cada red.
-
 ### open-seo (`open-seo`)
 
-- **Repo:** https://github.com/every-app/open-seo · MIT · nivel 3 · 68/100
+- **Repo:** https://github.com/every-app/open-seo · MIT · nivel 3 · 69/100
 - **Qué es:** Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.
 - **Cuándo elegirlo:** Casos: Investigar palabras clave de una web propia; Preparar una revisión técnica SEO.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba; hardware prerequisites; API de IA: no; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba.
@@ -51,6 +40,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Consulta una métrica de un dominio propio y revisa origen, fecha y coste de la solicitud Éxito: Puedes identificar qué datos devuelve DataForSEO y qué interpreta el agente
 - **Combina con:** `claude-code` [20/terminal], `coolify` [22/infraestructura], `claude-seo` [27/dominio], `cloud-mail`, `marketingskills` [27/dominio]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Cada consulta a DataForSEO tiene coste; vigila el gasto en su panel. El plugin Codex agrupa MCP y skills; MCP HTTP también conecta otros clientes; el agente mantiene sus propios límites.
+
+### postiz-app (`postiz-app`)
+
+- **Repo:** https://github.com/gitroomhq/postiz-app · AGPL-3.0 · nivel 3 · 69/100
+- **Qué es:** Plataforma de gestión de redes sociales para programar, automatizar y analizar contenido, de gitroomhq. La edición autoalojada es de código abierto (AGPL-3.0) sin funciones limitadas por licencia, y existe Postiz Cloud gestionado.
+- **Cuándo elegirlo:** Casos: Organizar un calendario de contenido; Evaluar generación asistida de borradores.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI; hardware prerequisites; API de IA: opcional; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.postiz.com/quickstart
+- **Primera prueba propuesta (no ejecutada):** Prepara una publicación ficticia en borrador y revisa preview, canal y horario sin programarla Éxito: Puedes comprobar contenido y cuenta de destino antes de publicar
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura], `humanizer` [27/escritura], `instagram-agent-skill` [27/dominio], `linkedin-agent-skill` [27/dominio]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. MCP y CLI están incluidos por ambas rutas; clonar el código no obtiene automáticamente credenciales aprobadas de cada red.
 
 ### mautic (`mautic`)
 
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### novu (`novu`)
 
-- **Repo:** https://github.com/novuhq/novu · MIT + licencia Enterprise (enterprise/packages) · nivel 2 · 64/100
+- **Repo:** https://github.com/novuhq/novu · MIT + licencia Enterprise (enterprise/packages) · nivel 2 · 63/100
 - **Qué es:** Infraestructura de comunicación de código abierto para productos y agentes, de Novu. Sigue un modelo «open core»: el núcleo es abierto y la carpeta `enterprise` requiere licencia comercial; publica versiones con frecuencia.
 - **Cuándo elegirlo:** Casos: Añadir una bandeja de notificaciones a una app; Coordinar avisos de email y chat.
 - **Requisitos:** nivel 2: preparación media; Proyecto de notificaciones; credenciales del canal; destino propio de prueba; hardware prerequisites; API de IA: no; Proyecto de notificaciones; credenciales del canal; destino propio de prueba.
@@ -73,17 +73,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Define un evento ficticio y comprueba su preview y entrega en un canal de ensayo Éxito: Puedes rastrear evento, plantilla y estado de entrega
 - **Combina con:** `vercel-ai` [3/ts], `langgraph` [3/py], `listmonk`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Novu conecta agentes y productos a canales; no es el agente ni incluye el modelo que toma decisiones.
-
-### cloud-mail (`cloud-mail`)
-
-- **Repo:** https://github.com/maillab/cloud-mail · MIT · nivel 3 · 60/100
-- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
-- **Cuándo elegirlo:** Casos: Estudiar correo sobre Workers; Gestionar buzones de un dominio de prueba.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío; hardware prerequisites; API de IA: no; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maillab/cloud-mail/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Despliega un entorno de prueba y comprueba recepción con un buzón propio antes de usar correo real Éxito: Puedes identificar dónde se guarda el mensaje y qué servicio lo entrega
-- **Combina con:** `activepieces` [1/motores], `open-seo`, `changedetection` [4/busqueda]
-- **Riesgos y avisos:** Depende de servicios de Cloudflare (Workers, D1, KV, R2) y de sus límites de plan. No es una app totalmente local: se apoya en servicios Cloudflare y en la configuración del dominio.
 
 ### listmonk (`listmonk`)
 
@@ -104,9 +93,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `novu`, `postiz-app`, `formbricks` [18/encuestas]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Necesitas un proveedor SMTP con buena reputación (SPF, DKIM y DMARC configurados). mautic cubre automatización de marketing más amplia y se solapa en email…. No incluye un servicio de entrega de correo gratuito por instalarlo; configura el proveedor y prueba con tu propio destinatario.
 
+### cloud-mail (`cloud-mail`)
+
+- **Repo:** https://github.com/maillab/cloud-mail · MIT · nivel 3 · 57/100
+- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
+- **Cuándo elegirlo:** Casos: Estudiar correo sobre Workers; Gestionar buzones de un dominio de prueba.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío; hardware prerequisites; API de IA: no; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maillab/cloud-mail/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Despliega un entorno de prueba y comprueba recepción con un buzón propio antes de usar correo real Éxito: Puedes identificar dónde se guarda el mensaje y qué servicio lo entrega
+- **Combina con:** `activepieces` [1/motores], `open-seo`, `changedetection` [4/busqueda]
+- **Riesgos y avisos:** Depende de servicios de Cloudflare (Workers, D1, KV, R2) y de sus límites de plan. No es una app totalmente local: se apoya en servicios Cloudflare y en la configuración del dominio.
+
 ### sellbird (`sellbird`)
 
-- **Repo:** https://github.com/ethanplusai/sellbird · AGPL-3.0 · nivel 2 · 48/100
+- **Repo:** https://github.com/ethanplusai/sellbird · AGPL-3.0 · nivel 2 · 53/100
 - **Qué es:** Plataforma de prospección («outreach») de código abierto (AGPL-3.0) que funciona con tu plan de Claude o ChatGPT, antes llamada Harvey. Es reciente (v0.4 en 2026) y tiene una versión alojada en acceso anticipado.
 - **Cuándo elegirlo:** Casos: Preparar un borrador de prospección; Evaluar criterios de selección de empresas.
 - **Requisitos:** nivel 2: preparación media; Python 3.13; Claude Code o Codex CLI autenticado; SMTP y fuentes solo según la prueba; hardware prerequisites; API de IA: no; Python 3.13; Claude Code o Codex CLI autenticado; SMTP y fuentes solo según la prueba.

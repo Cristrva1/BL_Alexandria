@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Motores de videojuegos**: Bevy ocupa la posición 2 de 2 (alternativa). 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Godot Engine](godot.md) ⭐ recomendado | 77 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
+| 1 | [Godot Engine](godot.md) ⭐ recomendado | 78 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
 | 2 | **Bevy** (esta ficha) | 66 | Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS. |
 
 ## Acceso, coste y equipo

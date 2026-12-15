@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Sustainable Use License (no OSI). Rama master bajo Sustainable Use License; uso comercial limitado. Fuente: [LICENSE](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md). GitHub la marca como NOASSERTION.
 
@@ -44,17 +44,17 @@ Estado en GitHub: activo · último push 2026-11-14 · última versión publicad
 
 ## Ver similares
 
-Grupo **Herramientas internas y bases de datos no-code**: NocoDB ocupa la posición 3 de 7 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Herramientas internas y bases de datos no-code**: NocoDB ocupa la posición 2 de 7 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ToolJet](tooljet.md) ⭐ recomendado | 75 | Si quieres un builder de apps internas con muchos conectores y opciones de IA. |
-| 2 | [Appsmith](appsmith.md) | 72 | Si construyes paneles internos arrastrando componentes sobre APIs y bases de datos. |
-| 3 | **NocoDB** (esta ficha) | 70 | Si quieres una interfaz tipo Airtable sobre tu base de datos SQL existente. |
-| 4 | [Budibase](budibase.md) | 63 | Si quieres formularios, portales y automatizaciones internas con poco código. |
+| 1 | [ToolJet](tooljet.md) ⭐ recomendado | 74 | Si quieres un builder de apps internas con muchos conectores y opciones de IA. |
+| 2 | **NocoDB** (esta ficha) | 72 | Si quieres una interfaz tipo Airtable sobre tu base de datos SQL existente. |
+| 3 | [Appsmith](appsmith.md) | 71 | Si construyes paneles internos arrastrando componentes sobre APIs y bases de datos. |
+| 4 | [Budibase](budibase.md) | 62 | Si quieres formularios, portales y automatizaciones internas con poco código. |
 | 5 | [Teable](teable.md) | 56 | Si quieres una hoja-base de datos rápida sobre PostgreSQL con buen rendimiento en tablas grandes. |
 | 6 | [Grist](grist-core.md) | 54 | Si necesitas una hoja de cálculo relacional con fórmulas en Python. |
-| 7 | [Baserow](baserow.md) | 50 | Si buscas una alternativa a Airtable auto-hospedada y fácil de usar. |
+| 7 | [Baserow](baserow.md) | 52 | Si buscas una alternativa a Airtable auto-hospedada y fácil de usar. |
 
 ## Acceso, coste y equipo
 

@@ -30,21 +30,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
 
-### Dependency-Track (`dependency-track`)
-
-- **Repo:** https://github.com/DependencyTrack/dependency-track · Apache-2.0 · nivel 2 · 64/100
-- **Qué es:** Proyecto insignia de OWASP para análisis continuo de componentes (Component Analysis) a partir de listas de materiales de software (SBOM).
-- **Cuándo elegirlo:** Casos: subir el SBOM de cada build en CI y recibir avisos cuando aparece un CVE nuevo en una dependencia; auditar licencias de componentes de toda la cartera de aplicaciones.
-- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Java, Makefile, pom.xml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://docs.dependencytrack.org/getting-started/deploy-docker/
-
-  ```bash
-  curl -LO https://dependencytrack.org/docker-compose.yml
-  docker compose up -d
-  ```
-- **Primera prueba propuesta (no ejecutada):** Sigue el tutorial Quickstart de la documentación de la versión 5 para levantar una instancia local con Docker Compose y sube un SBOM CycloneDX de un proyecto propio. Éxito: Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web.
-- **Combina con:** `cdxgen`, `syft` [16/nube-contenedores], `defectdojo`, `dependency-check`
-
 ### cdxgen (`cdxgen`)
 
 - **Repo:** https://github.com/cdxgen/cdxgen · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Generadores de SBOM»
@@ -66,6 +51,32 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Crea prueba.py con import subprocess y subprocess.call(input('Carpeta: '), shell=True) y ejecuta bandit prueba.py Éxito: El informe muestra el hallazgo B602 (subprocess_popen_with_shell_equals_true) con gravedad High y confianza High en la…
 - **Combina con:** `pre-commit` [7/calidad], `gitleaks` [7/calidad], `defectdojo`
 
+### Dependency-Track (`dependency-track`)
+
+- **Repo:** https://github.com/DependencyTrack/dependency-track · Apache-2.0 · nivel 2 · 62/100
+- **Qué es:** Proyecto insignia de OWASP para análisis continuo de componentes (Component Analysis) a partir de listas de materiales de software (SBOM).
+- **Cuándo elegirlo:** Casos: subir el SBOM de cada build en CI y recibir avisos cuando aparece un CVE nuevo en una dependencia; auditar licencias de componentes de toda la cartera de aplicaciones.
+- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Java, Makefile, pom.xml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://docs.dependencytrack.org/getting-started/deploy-docker/
+
+  ```bash
+  curl -LO https://dependencytrack.org/docker-compose.yml
+  docker compose up -d
+  ```
+- **Primera prueba propuesta (no ejecutada):** Sigue el tutorial Quickstart de la documentación de la versión 5 para levantar una instancia local con Docker Compose y sube un SBOM CycloneDX de un proyecto propio. Éxito: Ves el inventario de componentes con vulnerabilidades y licencias detectadas en la interfaz web.
+- **Combina con:** `cdxgen`, `syft` [16/nube-contenedores], `defectdojo`, `dependency-check`
+
+### OWASP dep-scan (`dep-scan`)
+
+- **Repo:** https://github.com/owasp-dep-scan/dep-scan · MIT · nivel 1 · 60/100 · alternativa en «Análisis de dependencias vulnerables (SCA)»
+- **Qué es:** Proyecto OWASP de auditoría de seguridad y riesgo de dependencias.
+- **Cuándo elegirlo:** Casos: auditar las dependencias de un repositorio en CI; priorizar CVE alcanzables en un proyecto Java o JavaScript.
+- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install owasp-depscan` — fuente: https://github.com/owasp-dep-scan/dep-scan/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con pip como indica el README y ejecuta depscan sobre un proyecto propio. Éxito: Obtienes un informe de vulnerabilidades y riesgos de dependencias.
+- **Combina con:** `cdxgen`, `dependency-track`
+- **Alternativas:** `osv-scanner`, `dependency-check`
+
 ### OWASP Dependency-Check (`dependency-check`)
 
 - **Repo:** https://github.com/dependency-check/DependencyCheck · Apache-2.0 · nivel 1 · 60/100 · alternativa en «Análisis de dependencias vulnerables (SCA)»
@@ -79,7 +90,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Noir (`noir`)
 
-- **Repo:** https://github.com/owasp-noir/noir · MIT · nivel 1 · 59/100
+- **Repo:** https://github.com/owasp-noir/noir · MIT · nivel 1 · 60/100
 - **Qué es:** Proyecto OWASP para descubrir endpoints a partir del código y mapear la superficie de ataque.
 - **Cuándo elegirlo:** Casos: listar todos los endpoints de un repositorio propio antes de un pentest; pasar endpoints descubiertos a ZAP para un escaneo autorizado.
 - **Requisitos:** nivel 1: preparación sencilla; Crystal; API de IA: no.
@@ -89,7 +100,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP pytm (`pytm`)
 
-- **Repo:** https://github.com/OWASP/pytm · MIT · nivel 2 · 58/100 · alternativa en «Modelado de amenazas»
+- **Repo:** https://github.com/OWASP/pytm · MIT · nivel 2 · 59/100 · alternativa en «Modelado de amenazas»
 - **Qué es:** Proyecto OWASP para modelado de amenazas como código en Python.
 - **Cuándo elegirlo:** Casos: versionar el modelo de amenazas junto al código de un servicio; generar informes de amenazas en CI.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Dockerfile, Makefile, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -99,20 +110,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `threat-dragon`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
-### OWASP dep-scan (`dep-scan`)
-
-- **Repo:** https://github.com/owasp-dep-scan/dep-scan · MIT · nivel 1 · 57/100 · alternativa en «Análisis de dependencias vulnerables (SCA)»
-- **Qué es:** Proyecto OWASP de auditoría de seguridad y riesgo de dependencias.
-- **Cuándo elegirlo:** Casos: auditar las dependencias de un repositorio en CI; priorizar CVE alcanzables en un proyecto Java o JavaScript.
-- **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install owasp-depscan` — fuente: https://github.com/owasp-dep-scan/dep-scan/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con pip como indica el README y ejecuta depscan sobre un proyecto propio. Éxito: Obtienes un informe de vulnerabilidades y riesgos de dependencias.
-- **Combina con:** `cdxgen`, `dependency-track`
-- **Alternativas:** `osv-scanner`, `dependency-check`
-
 ### OWASP Java HTML Sanitizer (`java-html-sanitizer`)
 
-- **Repo:** https://github.com/OWASP/java-html-sanitizer · Apache-2.0 · nivel 2 · 57/100
+- **Repo:** https://github.com/OWASP/java-html-sanitizer · Apache-2.0 · nivel 2 · 56/100
 - **Qué es:** Proyecto OWASP: un saneador de HTML para aplicaciones Java.
 - **Cuándo elegirlo:** Casos: permitir HTML enriquecido de usuarios en comentarios sin XSS; sanear contenido importado de fuentes externas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Java, pom.xml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -133,7 +133,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Java Encoder (`owasp-java-encoder`)
 
-- **Repo:** https://github.com/OWASP/owasp-java-encoder · BSD-3-Clause · nivel 2 · 54/100
+- **Repo:** https://github.com/OWASP/owasp-java-encoder · BSD-3-Clause · nivel 2 · 56/100
 - **Qué es:** Proyecto OWASP: un codificador de salida contextual para Java.
 - **Cuándo elegirlo:** Casos: codificar datos de usuario al renderizar plantillas JSP; escapar valores insertados en JavaScript en línea.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Java, pom.xml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -216,7 +216,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### awesome-reverse-engineering (`awesome-reverse-engineering`)
 
-- **Repo:** https://github.com/morluto/awesome-reverse-engineering · CC0-1.0 · nivel 1 · 56/100
+- **Repo:** https://github.com/morluto/awesome-reverse-engineering · CC0-1.0 · nivel 1 · 60/100
 - **Qué es:** Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Creada en octubre de 2026, presenta REA al inicio de la lista.
 - **Cuándo elegirlo:** Casos: Buscar un analizador de ELF; Encontrar material introductorio de ensamblador.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; plataforma y formato de interés; hardware prerequisites; API de IA: no; Navegador; plataforma y formato de interés.
@@ -237,7 +237,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP ASVS (`asvs`)
 
-- **Repo:** https://github.com/OWASP/ASVS · CC-BY-SA-4.0 · nivel 1 · 53/100
+- **Repo:** https://github.com/OWASP/ASVS · CC-BY-SA-4.0 · nivel 1 · 54/100
 - **Qué es:** Proyecto insignia de OWASP: el estándar de verificación de seguridad de aplicaciones web.
 - **Cuándo elegirlo:** Casos: definir los requisitos de seguridad de un proyecto según su nivel de riesgo; usar los requisitos como lista de verificación en una auditoría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Makefile; API de IA: no.
@@ -247,7 +247,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Top 10 (`owasp-top10`)
 
-- **Repo:** https://github.com/OWASP/Top10 · CC-BY-SA-4.0 · nivel 1 · 53/100
+- **Repo:** https://github.com/OWASP/Top10 · CC-BY-SA-4.0 · nivel 1 · 54/100
 - **Qué es:** Proyecto insignia de OWASP: el documento de referencia sobre los riesgos de seguridad más críticos en aplicaciones web.
 - **Cuándo elegirlo:** Casos: formar a un equipo de desarrollo en los riesgos web más comunes; priorizar una revisión de código por categorías de riesgo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Makefile, package.json, requirements.txt; API de IA: no.
@@ -269,7 +269,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP AISVS (`aisvs`)
 
-- **Repo:** https://github.com/OWASP/AISVS · CC-BY-SA-4.0 · nivel 1 · 51/100
+- **Repo:** https://github.com/OWASP/AISVS · CC-BY-SA-4.0 · nivel 1 · 50/100
 - **Qué es:** Proyecto OWASP: el estándar de verificación de seguridad para sistemas de inteligencia artificial.
 - **Cuándo elegirlo:** Casos: definir requisitos de seguridad para una aplicación con LLM y agentes; auditar controles de un pipeline de ML.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; API de IA: no.
@@ -300,7 +300,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP AI Testing Guide (`owasp-ai-testing-guide`)
 
-- **Repo:** https://github.com/OWASP/www-project-ai-testing-guide · CC-BY-SA-4.0 · nivel 1 · 38/100
+- **Repo:** https://github.com/OWASP/www-project-ai-testing-guide · CC-BY-SA-4.0 · nivel 1 · 36/100
 - **Qué es:** Proyecto OWASP de documentación: la guía de pruebas para sistemas de inteligencia artificial.
 - **Cuándo elegirlo:** Casos: planificar una evaluación de seguridad de un chatbot con LLM; verificar controles de un pipeline de entrenamiento.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, Gemfile; API de IA: no.
@@ -311,7 +311,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### SkillSpector (`skillspector`)
 
-- **Repo:** https://github.com/NVIDIA/SkillSpector · Apache-2.0 · nivel 1 · 74/100
+- **Repo:** https://github.com/NVIDIA/SkillSpector · Apache-2.0 · nivel 1 · 70/100
 - **Qué es:** Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Según su README, forma parte de la canalización NVIDIA Verified Skills, que analiza, evalúa y firma skills antes de publicarlas.
 - **Cuándo elegirlo:** Casos: Examinar una skill antes de incorporarla al agente; Añadir un escaneo de skills a una revisión de cambios.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Git, uv y Make;  entorno Bash compatible para la ruta seleccionada; hardware prerequisites; API de IA: opcional; Python, Git, uv y Make; entorno Bash compatible para la ruta seleccionada.
@@ -333,25 +333,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `claude-code` [20/terminal], `antigravity-awesome-skills` [2/catalogos], `cybersecurity-skills`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Un escaneo limpio no garantiza que una skill sea segura. Se corrige API obligatoria y se mueve a seguridad. codex_cli está deshabilitado como proveedor; Codex como cliente MCP es otra ruta.
 
-### Cybersecurity Skills (comunidad) (`cybersecurity-skills`)
-
-- **Repo:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
-- **Cuándo elegirlo:** Casos: Organizar una revisión de configuración; Preparar un ejercicio de respuesta defensiva.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramientas de la skill elegida; entorno propio de práctica; hardware prerequisites; API de IA: no; Agente compatible; herramientas de la skill elegida; entorno propio de práctica.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md
-
-  ```bash
-  # Option 1: npx (recommended)
-  npx skills add mukul975/Anthropic-Cybersecurity-Skills
-  ```
-- **Primera prueba propuesta (no ejecutada):** Elige una skill de revisión defensiva y comprueba sus requisitos antes de usarla en un proyecto pequeño Éxito: Puedes identificar entradas, herramientas, evidencias y límites del procedimiento
-- **Combina con:** `claude-code` [20/terminal], `skillspector`, `promptfoo` [23/observabilidad]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita. Colección comunitaria, no un producto oficial de Anthropic; los marcos citados orientan la clasificación y no certifican resultados.
-
 ### security-audit-skill (`security-audit-skill`)
 
-- **Repo:** https://github.com/cloudflare/security-audit-skill · MIT · nivel 2 · 59/100
+- **Repo:** https://github.com/cloudflare/security-audit-skill · MIT · nivel 2 · 64/100
 - **Qué es:** Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
 - **Cuándo elegirlo:** Casos: Organizar una revisión de código autorizada; Evaluar la calidad de hallazgos generados por un agente.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con herramientas y subagentes paralelos; proyecto propio de prueba; hardware prerequisites; API de IA: no; Agente con herramientas y subagentes paralelos; proyecto propio de prueba.
@@ -364,6 +348,22 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Solicita una revisión de una app pequeña propia y separa candidatos de hallazgos validados Éxito: Cada hallazgo tiene ubicación, evidencia, impacto y veredicto revisable
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `semgrep` [16/defensa]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Úsalo solo contra sistemas propios o con autorización escrita. El formato Agent Skills es portable; el workflow completo requiere las capacidades de herramientas y subagentes indicadas por el autor.
+
+### Cybersecurity Skills (comunidad) (`cybersecurity-skills`)
+
+- **Repo:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills · Apache-2.0 · nivel 1 · 60/100
+- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
+- **Cuándo elegirlo:** Casos: Organizar una revisión de configuración; Preparar un ejercicio de respuesta defensiva.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramientas de la skill elegida; entorno propio de práctica; hardware prerequisites; API de IA: no; Agente compatible; herramientas de la skill elegida; entorno propio de práctica.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md
+
+  ```bash
+  # Option 1: npx (recommended)
+  npx skills add mukul975/Anthropic-Cybersecurity-Skills
+  ```
+- **Primera prueba propuesta (no ejecutada):** Elige una skill de revisión defensiva y comprueba sus requisitos antes de usarla en un proyecto pequeño Éxito: Puedes identificar entradas, herramientas, evidencias y límites del procedimiento
+- **Combina con:** `claude-code` [20/terminal], `skillspector`, `promptfoo` [23/observabilidad]
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita. Colección comunitaria, no un producto oficial de Anthropic; los marcos citados orientan la clasificación y no certifican resultados.
 
 ### Defending Code Reference Harness (`defending-code-reference-harness`)
 
@@ -382,20 +382,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `claude-code` [20/terminal], `semgrep` [16/defensa], `strix` [16/agentes]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Úsalo solo contra sistemas propios o con autorización escrita. El CLI autónomo y las skills son rutas distintas; el sandbox usa dependencias adicionales y no se configura solo por clonar.
 
-### Hayabusa (`hayabusa`)
-
-- **Repo:** https://github.com/Yamato-Security/hayabusa · AGPL-3.0 · nivel 3 · 63/100
-- **Qué es:** DFIR timeline/rules (AGPL) de Yamato Security.
-- **Cuándo elegirlo:** Casos: triar logs de un endpoint Windows de lab; buscar técnicas ATT&CK en evtx.
-- **Requisitos:** nivel 3: preparación sencilla, dominio especializado; Rust, Cargo.toml; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Yamato-Security/hayabusa/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga el release firmado y ejecuta Hayabusa sobre un evtx de lab. Éxito: Tabla de hits Sigma.
-- **Combina con:** `sigma` [16/deteccion], `velociraptor`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
-
 ### Velociraptor (`velociraptor`)
 
-- **Repo:** https://github.com/Velocidex/velociraptor · AGPL-3.0 · nivel 4 · 63/100
+- **Repo:** https://github.com/Velocidex/velociraptor · AGPL-3.0 · nivel 4 · 64/100
 - **Qué es:** Plataforma AGPL de Velocidex para respuesta a incidentes y caza en endpoints.
 - **Cuándo elegirlo:** Casos: recolectar evidencias de un endpoint comprometido en lab; lanzar un hunt de IOCs en una flota de prueba.
 - **Requisitos:** nivel 4: preparación difícil, dominio especializado; Go, Makefile, go.mod; API de IA: no.
@@ -403,6 +392,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Descarga el release desde GitHub y sigue docs.velociraptor.app para levantar servidor y cliente de lab. Éxito: La UI muestra el cliente online listo para una recolección.
 - **Combina con:** `wazuh` [16/deteccion], `osquery` [16/deteccion], `volatility3`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
+### Hayabusa (`hayabusa`)
+
+- **Repo:** https://github.com/Yamato-Security/hayabusa · AGPL-3.0 · nivel 3 · 57/100
+- **Qué es:** DFIR timeline/rules (AGPL) de Yamato Security.
+- **Cuándo elegirlo:** Casos: triar logs de un endpoint Windows de lab; buscar técnicas ATT&CK en evtx.
+- **Requisitos:** nivel 3: preparación sencilla, dominio especializado; Rust, Cargo.toml; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Yamato-Security/hayabusa/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga el release firmado y ejecuta Hayabusa sobre un evtx de lab. Éxito: Tabla de hits Sigma.
+- **Combina con:** `sigma` [16/deteccion], `velociraptor`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
 ### Volatility 3 (`volatility3`)
 
@@ -415,16 +415,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `velociraptor`, `yara` [16/reversing], `wireshark` [16/pruebas]
 - **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
-### Autopsy (`autopsy`)
-
-- **Repo:** https://github.com/sleuthkit/autopsy · — · nivel 3 · 38/100
-- **Qué es:** GUI forense (Apache-2.0 en LICENSE-2.0.txt; API sin SPDX).
-- **Cuándo elegirlo:** Casos: abrir un caso forense de lab; generar timeline de un disco de prueba.
-- **Requisitos:** nivel 3: preparación media, dominio especializado; Java; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/autopsy/blob/develop/README.txt
-- **Primera prueba propuesta (no ejecutada):** Instala el paquete Windows desde el sitio oficial o sigue README.txt y abre un caso de lab. Éxito: UI de Autopsy con el disco cargado.
-- **Combina con:** `hayabusa`, `wazuh` [16/deteccion], `sleuthkit`
-
 ### The Sleuth Kit (`sleuthkit`)
 
 - **Repo:** https://github.com/sleuthkit/sleuthkit · — · nivel 3 · 38/100
@@ -435,9 +425,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Compila/instala según INSTALL.txt y ejecuta `fls` sobre una imagen de laboratorio. Éxito: Listas inodos/nombres de fichero.
 - **Combina con:** `velociraptor`, `volatility3`, `autopsy`
 
+### Autopsy (`autopsy`)
+
+- **Repo:** https://github.com/sleuthkit/autopsy · — · nivel 3 · 37/100
+- **Qué es:** GUI forense (Apache-2.0 en LICENSE-2.0.txt; API sin SPDX).
+- **Cuándo elegirlo:** Casos: abrir un caso forense de lab; generar timeline de un disco de prueba.
+- **Requisitos:** nivel 3: preparación media, dominio especializado; Java; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/autopsy/blob/develop/README.txt
+- **Primera prueba propuesta (no ejecutada):** Instala el paquete Windows desde el sitio oficial o sigue README.txt y abre un caso de lab. Éxito: UI de Autopsy con el disco cargado.
+- **Combina con:** `hayabusa`, `wazuh` [16/deteccion], `sleuthkit`
+
 ### OpenCTI (`opencti`)
 
-- **Repo:** https://github.com/OpenCTI-Platform/opencti · Apache-2.0 (Community) + licencia Enterprise · nivel 3 · 75/100
+- **Repo:** https://github.com/OpenCTI-Platform/opencti · Apache-2.0 (Community) + licencia Enterprise · nivel 3 · 73/100
 - **Qué es:** Plataforma de threat intel de Filigran. Open-core: Community Edition Apache-2.0; Enterprise Edition (playbooks, SSO por UI, IA/NLP, PIR, auditoría) con licencia de pago.
 - **Cuándo elegirlo:** Casos: modelar una campaña APT con relaciones STIX; centralizar feeds y casos de amenaza del SOC.
 - **Requisitos:** nivel 3: Docker Compose con varios servicios (Elastic, Redis, RabbitMQ); TypeScript, package.json; API de IA: no.
@@ -448,7 +448,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### MISP (`misp`)
 
-- **Repo:** https://github.com/MISP/MISP · AGPL-3.0 · nivel 3 · 51/100
+- **Repo:** https://github.com/MISP/MISP · AGPL-3.0 · nivel 3 · 54/100
 - **Qué es:** Proyecto AGPL de compartir información de amenazas usado por CERTs y SOCs.
 - **Cuándo elegirlo:** Casos: compartir IOCs de un incidente interno con un partner; ingerir un feed OSINT y enriquecer alertas del SIEM.
 - **Requisitos:** nivel 3: plataforma de inteligencia con Docker; requiere curar feeds; PHP, requirements.txt; API de IA: no.

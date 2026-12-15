@@ -12,15 +12,15 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; requiere clave de API
 
-**Puntuación de calidad** 50/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.
+Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.
 
 ## ¿Qué hace?
 
-Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.
+Dirige cada solicitud al proveedor configurado y permite revisar la ruta, aplicar presupuestos y definir reintentos.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido..
 
-**Qué comprobar:** Puedes identificar el proveedor utilizado en la respuesta o el registro de prueba..
+**Qué comprobar:** Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada. | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
+| necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida | esperas que la pasarela incluya el coste del modelo al que envías la solicitud |
 
-**Limitaciones:** Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

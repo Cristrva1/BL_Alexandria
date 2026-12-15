@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** MIT (código) + CC0-1.0 (prompts). Fuente: [LICENSE](https://github.com/f/prompts.chat/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -48,8 +48,8 @@ Grupo **Colecciones de prompts**: prompts.chat ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 69 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
-| 2 | [Fabric](fabric.md) | 63 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
+| 1 | **prompts.chat** (esta ficha) ⭐ recomendado | 67 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
+| 2 | [Fabric](fabric.md) | 64 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
 
 ## Acceso, coste y equipo
 

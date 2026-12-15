@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `umami` | Analítica web y de producto respetuosa con la privacidad, sin cookies… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
-| `posthog` | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 72 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `umami` | Analítica web y de producto respetuosa con la privacidad, sin cookies… | 1 Básico | 71 | MIT (OSI permisiva) | recomendado |
+| `posthog` | Plataforma de product analytics y eventos para entender el comportamiento de… | 3 Avanzado | 70 | MIT + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `matomo` | Alternativa open source a Google Analytics con control total de los datos. | 2 Intermedio | 61 | GPL-3.0 (OSI copyleft) | alternativa |
 | `plausible` | Analítica web ligera, sin cookies y centrada en la privacidad, en la nube o… | 2 Intermedio | 60 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `matomo` | Alternativa open source a Google Analytics con control total de los datos. | 2 Intermedio | 58 | GPL-3.0 (OSI copyleft) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Umami (`umami`)
 
-- **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 74/100 · recomendado en «Analítica web auto-hospedada»
+- **Repo:** https://github.com/umami-software/umami · MIT · nivel 1 · 71/100 · recomendado en «Analítica web auto-hospedada»
 - **Qué es:** Umami, plataforma open source de analítica web y de producto centrada en la privacidad, de Umami Software. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Medir visitas de una web; Comparar campañas mediante eventos propios.
 - **Requisitos:** nivel 1: preparación sencilla; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env; hardware prerequisites; API de IA: no; Node >=20.19; pnpm; PostgreSQL >=12.14; configuración .env.
@@ -42,12 +42,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Añade el script a una página propia de prueba y genera un evento ficticio Éxito: El panel recibe la visita y el evento del sitio correcto
 - **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
-- **Alternativas:** `plausible`, `matomo`
+- **Alternativas:** `matomo`, `plausible`
 - **Riesgos y avisos:** Alternativas (elige una): plausible, matomo. Configura DATABASE_URL y APP_SECRET antes de build; cambia la contraseña inicial cuando lo solicite.
 
 ### posthog (`posthog`)
 
-- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 72/100
+- **Repo:** https://github.com/PostHog/posthog · MIT + licencia Enterprise (ee/) · nivel 3 · 70/100
 - **Qué es:** PostHog, plataforma de analítica de producto y capa de datos para producto y agentes. Licencia MIT salvo la carpeta `ee` (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Entender abandono en un flujo de registro; Revisar errores y sesiones de una app.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta y región de datos; SDK o snippet; cliente MCP opcional; hardware prerequisites; API de IA: opcional; Cuenta y región de datos; SDK o snippet; cliente MCP opcional.
@@ -55,6 +55,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Registra un evento ficticio y construye un embudo de dos pasos en un proyecto de prueba Éxito: Puedes ver cada evento y cómo se calcula el embudo
 - **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `metabase` [10/bi], `claude-seo` [27/dominio], `marketingskills` [27/dominio], `mautic` [18/marketing]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El autoalojamiento «hobby» no es para producción. El MCP remoto documenta Claude Code y Codex y enruta por región; empieza consultando datos antes de permitir cambios.
+
+### Matomo (`matomo`)
+
+- **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 61/100 · alternativa en «Analítica web auto-hospedada»
+- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
+- **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
+- **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/
+- **Primera prueba propuesta (no ejecutada):** Añade seguimiento a una página propia y verifica una visita y un objetivo ficticio Éxito: El informe identifica las acciones de la visita de prueba
+- **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
+- **Alternativas:** `umami`, `plausible`
+- **Riesgos y avisos:** Alternativas (elige una): umami, plausible. Ajusta seguimiento y privacidad a tu implementación; instalar Matomo no configura automáticamente todas las políticas del sitio.
 
 ### Plausible Analytics (`plausible`)
 
@@ -67,18 +79,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `grafana` [10/bi], `supabase` [22/infraestructura]
 - **Alternativas:** `umami`, `matomo`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): umami, matomo. Para self-hosting sigue el repositorio Community Edition enlazado, no asumas que clonar analytics completa el despliegue.
-
-### Matomo (`matomo`)
-
-- **Repo:** https://github.com/matomo-org/matomo · GPL-3.0 · nivel 2 · 58/100 · alternativa en «Analítica web auto-hospedada»
-- **Qué es:** Matomo (antes Piwik), plataforma de analítica web libre y autoalojable. Licencia GPL-3.0 o posterior. Según su README, se usa en más de 1,4 millones de sitios.
-- **Cuándo elegirlo:** Casos: Gestionar analítica en servidor propio; Crear informes de comportamiento de una web.
-- **Requisitos:** nivel 2: preparación media; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad; hardware prerequisites; API de IA: no; Servidor PHP y MySQL compatibles; web de prueba; configuración de privacidad.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/matomo-org/matomo .` — fuente: https://matomo.org/faq/how-to-install/faq_18271/
-- **Primera prueba propuesta (no ejecutada):** Añade seguimiento a una página propia y verifica una visita y un objetivo ficticio Éxito: El informe identifica las acciones de la visita de prueba
-- **Combina con:** `metabase` [10/bi], `grafana` [10/bi], `activepieces` [1/motores]
-- **Alternativas:** `umami`, `plausible`
-- **Riesgos y avisos:** Alternativas (elige una): umami, plausible. Ajusta seguimiento y privacidad a tu implementación; instalar Matomo no configura automáticamente todas las políticas del sitio.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

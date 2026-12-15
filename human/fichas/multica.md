@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 55/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Apache-2.0 con condiciones adicionales. Licencia Multica: Apache-2.0 sujeta a las condiciones de la parte I. Fuente: [LICENSE](https://github.com/multica-ai/multica/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -49,8 +49,8 @@ Grupo **Paneles para coordinar equipos de agentes**: multica ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [paperclip](paperclip.md) ⭐ recomendado | 67 | Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio. |
-| 2 | **multica** (esta ficha) | 56 | Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso. |
+| 1 | [paperclip](paperclip.md) ⭐ recomendado | 68 | Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio. |
+| 2 | **multica** (esta ficha) | 55 | Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso. |
 
 ## Acceso, coste y equipo
 

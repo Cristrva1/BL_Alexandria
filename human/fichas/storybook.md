@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://storybook.js.org/docs/wr
 
 **Nivel:** 2 Intermedio — se añade a un proyecto frontend existente · corregido a mano
 
-**Puntuación de calidad** 80/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 80/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

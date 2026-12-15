@@ -20,11 +20,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 |---|---|---|---:|---|---|
 | `pangolin` | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y… | 3 Avanzado | 72 | NOASSERTION → open-core según el texto | sin grupo |
 | `headscale` | Implementación abierta y autoalojada del servidor de control de Tailscale para… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | recomendado |
+| `netbird` | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 64 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
 | `wg-easy` | Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR… | 2 Intermedio | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `netbird` | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 63 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
-| `frp` | Proxy inverso rápido para exponer servidores locales detrás de NAT o… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `frp` | Proxy inverso rápido para exponer servidores locales detrás de NAT o… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `masterdnsvpn` | Implementación en Go de un túnel que transporta tráfico TCP mediante consultas… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
-| `tailcat` | Conecta dos equipos propios para el intercambio temporal de datos mediante un… | 2 Intermedio | 51 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `tailcat` | Conecta dos equipos propios para el intercambio temporal de datos mediante un… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -52,6 +52,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `netbird`
 - **Riesgos y avisos:** Alternativas (elige una): netbird. No es un producto oficial de Tailscale.
 
+### NetBird (`netbird`)
+
+- **Repo:** https://github.com/netbirdio/netbird · BSD-3-Clause + AGPL-3.0 (management, signal, relay) · nivel 2 · 64/100 · alternativa en «Redes privadas tipo mesh (WireGuard)»
+- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.
+- **Cuándo elegirlo:** Casos: conectar servidores y equipos remotos sin abrir puertos; dar acceso a la red interna con SSO y políticas por grupo.
+- **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://pkgs.netbird.io/install.sh | sh` — fuente: https://docs.netbird.io/get-started/install/linux
+- **Primera prueba propuesta (no ejecutada):** Sigue la guía de autoalojamiento rápido de NetBird en un VPS y conecta dos dispositivos con el cliente. Éxito: Ambos dispositivos aparecen en el panel y se alcanzan por la red privada.
+- **Combina con:** `grafana` [10/bi], `uptime-kuma` [22/infraestructura], `coolify` [22/infraestructura]
+- **Alternativas:** `headscale`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): headscale.
+
 ### WireGuard Easy (`wg-easy`)
 
 - **Repo:** https://github.com/wg-easy/wg-easy · AGPL-3.0 · nivel 2 · 64/100
@@ -63,21 +75,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `grafana` [10/bi], `caddy` [22/infraestructura], `pi-hole` [15/privacidad], `portainer` [22/infraestructura]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Para redes malladas con muchos nodos, headscale o netbird encajan mejor.
 
-### NetBird (`netbird`)
-
-- **Repo:** https://github.com/netbirdio/netbird · BSD-3-Clause + AGPL-3.0 (management, signal, relay) · nivel 2 · 63/100 · alternativa en «Redes privadas tipo mesh (WireGuard)»
-- **Qué es:** Plataforma de red de código abierto de NetBird GmbH. El repositorio es BSD-3-Clause salvo management/, signal/ y relay/, que son AGPL-3.0. Ofrece nube de pago.
-- **Cuándo elegirlo:** Casos: conectar servidores y equipos remotos sin abrir puertos; dar acceso a la red interna con SSO y políticas por grupo.
-- **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -fsSL https://pkgs.netbird.io/install.sh | sh` — fuente: https://docs.netbird.io/get-started/install/linux
-- **Primera prueba propuesta (no ejecutada):** Sigue la guía de autoalojamiento rápido de NetBird en un VPS y conecta dos dispositivos con el cliente. Éxito: Ambos dispositivos aparecen en el panel y se alcanzan por la red privada.
-- **Combina con:** `grafana` [10/bi], `uptime-kuma` [22/infraestructura], `coolify` [22/infraestructura]
-- **Alternativas:** `headscale`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): headscale.
-
 ### frp (`frp`)
 
-- **Repo:** https://github.com/fatedier/frp · Apache-2.0 · nivel 2 · 59/100
+- **Repo:** https://github.com/fatedier/frp · Apache-2.0 · nivel 2 · 62/100
 - **Qué es:** Proxy inverso de código abierto (Apache-2.0) creado por fatedier. El README anuncia una arquitectura v2 en desarrollo.
 - **Cuándo elegirlo:** Casos: acceder por SSH a un equipo de casa detrás de NAT; publicar temporalmente un servicio web local usando tu propio VPS.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Tailcat (`tailcat`)
 
-- **Repo:** https://github.com/tailscale/tailcat · BSD-3-Clause · nivel 2 · 51/100
+- **Repo:** https://github.com/tailscale/tailcat · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Una herramienta experimental de terminal para unir dos extremos bajo control de la misma persona.
 - **Cuándo elegirlo:** Casos: Enviar una línea de texto ficticio entre dos equipos propios.; Comprobar si un laboratorio de red local consigue una conexión directa o vía relé.
 - **Requisitos:** nivel 2: preparación media; Go, Makefile, go.mod; hardware prerequisites; API de IA: no; Dos equipos propios, una distribución compatible y conectividad entre los extremos o a través del relé..

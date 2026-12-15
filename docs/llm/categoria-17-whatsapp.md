@@ -18,14 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `openwa` | Gateway autoalojado de WhatsApp con API, panel de sesiones y servidor MCP HTTP… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
-| `whatsapp-web-js` | Librería Node.js que automatiza WhatsApp controlando WhatsApp Web en un… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | recomendado |
-| `baileys` | Librería TypeScript que habla el protocolo de WhatsApp Web por WebSocket, sin… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
-| `waha` | API REST de WhatsApp en un contenedor Docker, con varios motores y panel web. | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `evolution-api` | API REST para automatizar WhatsApp y otros canales desde tus aplicaciones, con… | 3 Avanzado | 54 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
-| `whatsmeow` | Biblioteca de Go para interactuar con el protocolo multidispositivo de WhatsApp… | 2 Intermedio | 49 | MPL-2.0 (OSI copyleft) | alternativa |
-| `signal-cli` | Interfaz de línea de comandos y API (JSON-RPC y D-Bus) no oficial para… | 2 Intermedio | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `whatsapp-agentkit` | Instrucciones y scripts que guían a Claude Code para construir un bot de… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
+| `openwa` | Gateway autoalojado de WhatsApp con API, panel de sesiones y servidor MCP HTTP… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
+| `whatsapp-web-js` | Librería Node.js que automatiza WhatsApp controlando WhatsApp Web en un… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | recomendado |
+| `baileys` | Librería TypeScript que habla el protocolo de WhatsApp Web por WebSocket, sin… | 2 Intermedio | 63 | MIT (sin licencia detectada) | alternativa |
+| `waha` | API REST de WhatsApp en un contenedor Docker, con varios motores y panel web. | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | alternativa |
+| `evolution-api` | API REST para automatizar WhatsApp y otros canales desde tus aplicaciones, con… | 3 Avanzado | 57 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
+| `whatsmeow` | Biblioteca de Go para interactuar con el protocolo multidispositivo de WhatsApp… | 2 Intermedio | 47 | MPL-2.0 (OSI copyleft) | alternativa |
+| `signal-cli` | Interfaz de línea de comandos y API (JSON-RPC y D-Bus) no oficial para… | 2 Intermedio | 46 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `whatsapp-agentkit` | Instrucciones y scripts que guían a Claude Code para construir un bot de… | 2 Intermedio | 40 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenWA (`openwa`)
 
-- **Repo:** https://github.com/rmyndharis/OpenWA · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/rmyndharis/OpenWA · MIT · nivel 2 · 71/100
 - **Qué es:** Gateway de API de WhatsApp de código abierto (MIT) y autoalojado, creado en 2026 y con versiones muy frecuentes. Es un proyecto comunitario no oficial que se conecta a WhatsApp mediante clientes de ingeniería inversa, no mediante la Cloud…
 - **Cuándo elegirlo:** Casos: Prototipar una integración de mensajería; Consultar estados desde un agente MCP.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Docker; cuenta y número propios; configuración de autenticación y persistencia; hardware prerequisites; API de IA: no; Docker; cuenta y número propios; configuración de autenticación y persistencia.
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsapp-web.js (`whatsapp-web-js`)
 
-- **Repo:** https://github.com/wwebjs/whatsapp-web.js · Apache-2.0 · nivel 2 · 69/100 · recomendado en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/wwebjs/whatsapp-web.js · Apache-2.0 · nivel 2 · 68/100 · recomendado en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería Node.js de código abierto (Apache 2.0) para interactuar con WhatsApp Web y construir una API de WhatsApp propia. Es un proyecto comunitario no oficial, activo desde 2019 y con versiones frecuentes (serie 1.34 en 2026).
 - **Cuándo elegirlo:** Casos: Estudiar un bot de atención en laboratorio; Conectar eventos WhatsApp Web a una app propia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js; Chrome o Chromium; cuenta y número propios de prueba; sesión WhatsApp Web; hardware prerequisites; API de IA: no; Node.js; Chrome o Chromium; cuenta y número propios de prueba; sesión WhatsApp Web.
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Baileys (`baileys`)
 
-- **Repo:** https://github.com/WhiskeySockets/Baileys · MIT · nivel 2 · 67/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/WhiskeySockets/Baileys · MIT · nivel 2 · 63/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería de código abierto (MIT) en TypeScript para interactuar con la API de WhatsApp Web mediante WebSockets, mantenida por la comunidad WhiskeySockets.
 - **Cuándo elegirlo:** Casos: Aprender el flujo multidispositivo; Conectar eventos de una cuenta propia a una app.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node y TypeScript compatibles; sesión y almacenamiento de credenciales; cuenta de prueba; hardware prerequisites; API de IA: no; Node y TypeScript compatibles; sesión y almacenamiento de credenciales; cuenta de prueba.
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### WAHA (`waha`)
 
-- **Repo:** https://github.com/devlikeapro/waha · Apache-2.0 · nivel 1 · 62/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/devlikeapro/waha · Apache-2.0 · nivel 1 · 61/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** WAHA («WhatsApp HTTP API») es una API REST de WhatsApp que instalas en tu propio servidor, de devlike.pro, con licencia Apache 2.0. Desde la versión 2026.6 las funciones de la antigua edición «Plus» están incluidas en la imagen principal.
 - **Cuándo elegirlo:** Casos: Prototipar un webhook de mensajería; Evaluar un gateway HTTP para una app propia.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; cuenta propia de prueba; configuración de auth y volumen según guía; hardware prerequisites; API de IA: no; Docker; cuenta propia de prueba; configuración de auth y volumen según guía.
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### evolution-api (`evolution-api`)
 
-- **Repo:** https://github.com/evolution-foundation/evolution-api · Apache-2.0 con condiciones adicionales · nivel 3 · 54/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/evolution-foundation/evolution-api · Apache-2.0 con condiciones adicionales · nivel 3 · 57/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Evolution API, API REST para WhatsApp y mensajería multicanal, mantenida por Evolution Foundation. Licencia Apache-2.0 con condiciones adicionales: conservar el logo y el copyright en los componentes frontend y avisar del uso, incluso en…
 - **Cuándo elegirlo:** Casos: Conectar atención de WhatsApp a una app; Recibir eventos en una automatización de prueba.
 - **Requisitos:** nivel 3: preparación pesada; Docker o Node; PostgreSQL y Redis según ruta; canal y credenciales; cuenta de prueba; hardware prerequisites; API de IA: opcional; Docker o Node; PostgreSQL y Redis según ruta; canal y credenciales; cuenta de prueba.
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsmeow (`whatsmeow`)
 
-- **Repo:** https://github.com/tulir/whatsmeow · MPL-2.0 · nivel 2 · 49/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/tulir/whatsmeow · MPL-2.0 · nivel 2 · 47/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería de Go para la API multidispositivo de WhatsApp Web, creada por Tulir Asokan (autor de los puentes mautrix) con licencia MPL-2.0. Es un proyecto activo sin versiones etiquetadas; el soporte comunitario se hace en una sala de Matrix…
 - **Cuándo elegirlo:** Casos: Construir una integración de eventos en Go; Estudiar almacenamiento de sesiones WhatsApp Web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Go; almacenamiento de sesión; cuenta propia de prueba; hardware prerequisites; API de IA: no; Go; almacenamiento de sesión; cuenta propia de prueba.
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### signal-cli (`signal-cli`)
 
-- **Repo:** https://github.com/AsamK/signal-cli · GPL-3.0 · nivel 2 · 47/100
+- **Repo:** https://github.com/AsamK/signal-cli · GPL-3.0 · nivel 2 · 46/100
 - **Qué es:** Cliente no oficial de código abierto (GPL-3.0) mantenido por AsamK. Maduro y activo; sigue los cambios del protocolo de Signal.
 - **Cuándo elegirlo:** Casos: enviar avisos de un servidor a tu móvil por Signal; conectar un asistente o bot a Signal mediante su API JSON-RPC.
 - **Requisitos:** nivel 2: preparación media; Java; API de IA: no.
@@ -127,14 +127,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsapp-agentkit (`whatsapp-agentkit`)
 
-- **Repo:** https://github.com/Hainrixz/whatsapp-agentkit · MIT · nivel 2 · 41/100
+- **Repo:** https://github.com/soyenriquerocha/whatsapp-agentkit · MIT · nivel 2 · 40/100
 - **Qué es:** Kit de código abierto (MIT), escrito en español para builders de Latinoamérica, que usa Claude Code para crear un agente de WhatsApp que atiende a clientes. Es un proyecto pequeño y reciente (2026) sin versiones publicadas.
 - **Cuándo elegirlo:** Casos: Preparar un asistente de preguntas frecuentes; Diseñar una consulta de horarios en un número de prueba.
 - **Requisitos:** nivel 2: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP), requiere clave de API; Claude Code; Python >=3.11; clave Anthropic; Zernio o Meta Cloud API; negocio ficticio para ensayo; hardware prerequisites; API de IA: sí; Claude Code; Python >=3.11; clave Anthropic; Zernio o Meta Cloud API; negocio ficticio para ensayo.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/whatsapp-agentkit/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/soyenriquerocha/whatsapp-agentkit/blob/main/README.md
 
   ```bash
-  git clone https://github.com/Hainrixz/whatsapp-agentkit.git
+  git clone https://github.com/soyenriquerocha/whatsapp-agentkit.git
   cd whatsapp-agentkit
   bash start.sh
   ```

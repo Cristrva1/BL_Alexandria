@@ -1,6 +1,6 @@
 [🏠 Inicio](../README.md) › [🕷️ Navegadores y automatización web](../categorias/32-navegadores-automatizacion-web.md) › Navegadores y servidores de ejecución
 
-# 📚 Camoufox
+# 📚 Camoucat (antes Camoufox)
 
 > Navegador basado en Firefox para scraping y agentes que genera una identidad de dispositivo coherente en cada arranque y se controla con Playwright.
 
@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 49/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 50/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,7 +34,7 @@ Parchea el código de Firefox y usa el protocolo Juggler en un mundo aislado par
 | [crawlee-python](crawlee-python.md) | Crawlee para Python documenta un ejemplo de PlaywrightCrawler con Camoufox. | Instala `crawlee[playwright]` y Camoufox; después pasa Camoufox como navegador del crawler. |
 | [crawlee](crawlee.md) | Crawlee para Node.js incluye una guía para evitar bloqueos usando Camoufox con su PlaywrightCrawler. | Instala `camoufox` y Crawlee; después configura el lanzador de Camoufox en el crawler. |
 
-Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v158.0.1-beta.41 (2026-10-29) · licencia declarada MPL-2.0 (consultado el 2026-11-16).
+Estado en GitHub: activo · último push 2026-12-14 · última versión publicada v158.0.1-beta.41 (2026-10-29) · licencia declarada MPL-2.0 (consultado el 2026-12-14).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/daijro/camoufox/blob/main/README.md) · [2](https://crawlee.dev/python/docs/examples/playwright-crawler-with-camoufox) · [3](https://github.com/apify/crawlee/blob/master/docs/guides/avoid-blocking-camoufox.ts)</sub>
 
@@ -74,11 +74,11 @@ pip install -U "camoufox[geoip]"
 
 Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto.
 
-[Instrucciones originales de instalación](https://github.com/daijro/camoufox/blob/main/README.md)
+[Instrucciones originales de instalación](https://github.com/daijro/camoucat/blob/main/README.md)
 
 **Si necesitas ayuda paso a paso**, copia este encargo en tu asistente:
 
-> Quiero usar Camoufox para mi objetivo y necesito pasos guiados. Lee https://github.com/daijro/camoufox/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
+> Quiero usar Camoucat (antes Camoufox) para mi objetivo y necesito pasos guiados. Lee https://github.com/daijro/camoucat/blob/main/README.md. Pregunta mi sistema operativo, comprueba cuenta, costes y dependencias y guíame una acción a la vez hasta una primera prueba pequeña. Distingue tu ayuda para instalar del acceso al modelo que usará la aplicación.
 
 ## Tu primera prueba
 
@@ -99,7 +99,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: automatizar navegación en sitios propios o autorizados que bloquean navegadores headless; probar cómo responde tu web a distintas huellas de navegador | buscas una aplicación lista y no quieres preparar un proyecto de código |
 
-**Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Proyecto en desarrollo, no recomendado para producción estable. Falsear huellas para evadir detección puede violar los términos de servicio de los sitios.
+**Limitaciones:** El proyecto cambió de nombre a Camoucat. La documentación anterior se refiere a Camoufox. Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Proyecto en desarrollo, no recomendado para producción estable. Falsear huellas para evadir detección puede violar los términos de servicio de los sitios.
 
 ## Stack y modelos
 
@@ -109,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Enlaces
 
-- 🐙 GitHub: [daijro/camoufox](https://github.com/daijro/camoufox)
+- 🐙 GitHub: [daijro/camoucat](https://github.com/daijro/camoucat)
 - 🌐 Web: <https://camoufox.com>
 
 ## Fuentes y alcance de revisión
@@ -118,7 +118,7 @@ Acceso revisado el 2026-11-16. Lectura de documentación; no prueba de instalaci
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
-- [Fuente 1](https://github.com/daijro/camoufox/blob/main/README.md)
+- [Fuente 1](https://github.com/daijro/camoucat/blob/main/README.md)
 
 ---
 

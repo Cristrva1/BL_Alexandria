@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,10 +47,10 @@ Grupo **Bibliotecas de componentes React**: Chakra UI ocupa la posición 4 de 6 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Ant Design](ant-design.md) ⭐ recomendado | 77 | Si construyes paneles empresariales densos en datos. |
-| 2 | [ui](ui.md) | 73 | Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui). |
-| 3 | [Material UI](mui.md) | 70 | Si quieres componentes React que sigan Material Design de Google. |
+| 2 | [ui](ui.md) | 75 | Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui). |
+| 3 | [Material UI](mui.md) | 71 | Si quieres componentes React que sigan Material Design de Google. |
 | 4 | **Chakra UI** (esta ficha) | 64 | Si priorizas accesibilidad y estilos por props. |
-| 5 | [heroui](heroui.md) | 62 | Si quieres componentes bonitos sobre Tailwind (antes NextUI). |
+| 5 | [heroui](heroui.md) | 59 | Si quieres componentes bonitos sobre Tailwind (antes NextUI). |
 | 6 | [Mantine](mantine.md) | 58 | Si quieres componentes y hooks completos con buena documentación y poca configuración. |
 
 ## Acceso, coste y equipo

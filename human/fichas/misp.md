@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 6.7k | AGPL-3.0 | PHP | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** hard
+**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — plataforma de inteligencia con Docker; requiere curar feeds · corregido a mano
 
-**Puntuación de calidad** 51/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -108,7 +108,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** PHP, requirements.txt
 - **Etiquetas:** `security` `ti` `soc`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

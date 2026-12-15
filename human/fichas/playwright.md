@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 79/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -39,7 +39,7 @@ Se instala con `npm init playwright@latest` (pruebas), `npm i playwright` (libre
 
 Repos que lo citan en sus combinaciones sin que figuren arriba (22). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[ai-website-cloner-template](ai-website-cloner-template.md) · [Camoufox](camoufox.md) · [crawlee-python](crawlee-python.md) · [diagram-design](diagram-design.md) · [Gemini Computer Use (preview)](computer-use-preview.md) · [Lighthouse](lighthouse.md) · [Lightweight Charts](lightweight-charts.md) · [llm-scraper](llm-scraper.md) · [Locust](locust.md) · [mitmproxy](mitmproxy.md) · [OpenManus](openmanus.md) · [Scrapegraph-ai](scrapegraph-ai.md) · [scrapy](scrapy.md) · [screenshot-to-code](screenshot-to-code.md) · [Skyvern](skyvern.md) · [Slidev](slidev.md) · [Steel Browser](steel-browser.md) · [Storybook](storybook.md) · [Trigger.dev](trigger-dev.md) · [UI SDK (Vercel)](ui-sdk.md) · [Vitest](vitest.md) · [ZAP (Zed Attack Proxy)](zaproxy.md)
+[ai-website-cloner-template](ai-website-cloner-template.md) · [Camoucat (antes Camoufox)](camoufox.md) · [crawlee-python](crawlee-python.md) · [diagram-design](diagram-design.md) · [Gemini Computer Use (preview)](computer-use-preview.md) · [Lighthouse](lighthouse.md) · [Lightweight Charts](lightweight-charts.md) · [llm-scraper](llm-scraper.md) · [Locust](locust.md) · [mitmproxy](mitmproxy.md) · [OpenManus](openmanus.md) · [Scrapegraph-ai](scrapegraph-ai.md) · [scrapy](scrapy.md) · [screenshot-to-code](screenshot-to-code.md) · [Skyvern](skyvern.md) · [Slidev](slidev.md) · [Steel Browser](steel-browser.md) · [Storybook](storybook.md) · [Trigger.dev](trigger-dev.md) · [UI SDK (Vercel)](ui-sdk.md) · [Vitest](vitest.md) · [ZAP (Zed Attack Proxy)](zaproxy.md)
 
 **Notas:** Alternativas (elige una): puppeteer, selenium.
 
@@ -54,10 +54,10 @@ Grupo **Automatización de navegador y pruebas E2E**: playwright ocupa la posici
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **playwright** (esta ficha) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API. |
-| 2 | [Puppeteer](puppeteer.md) | 72 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
-| 3 | [Cypress](cypress.md) | 65 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
-| 4 | [WebdriverIO](webdriverio.md) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |
-| 5 | [Selenium](selenium.md) | 60 | Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes. |
+| 2 | [Puppeteer](puppeteer.md) | 73 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
+| 3 | [Cypress](cypress.md) | 66 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
+| 4 | [Selenium](selenium.md) | 60 | Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes. |
+| 5 | [WebdriverIO](webdriverio.md) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |
 
 ## Acceso, coste y equipo
 

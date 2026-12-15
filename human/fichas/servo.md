@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 38.5k | MPL-2.0 | Rust | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil; necesita GPU
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Motores de navegador independientes**: Servo ocupa la posición 2 de 2 (
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Ladybird](ladybird.md) ⭐ recomendado | 72 | Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario. |
-| 2 | **Servo** (esta ficha) | 58 | Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación. |
+| 2 | **Servo** (esta ficha) | 59 | Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación. |
 
 ## Acceso, coste y equipo
 
@@ -110,7 +110,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Rust, Cargo.toml, pyproject.toml
 - **Etiquetas:** `browser` `engine` `rust` `embedding`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

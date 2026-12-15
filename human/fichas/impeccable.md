@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Skills de diseño de interfaces para agentes**: impeccable ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [ui-ux-pro-max-skill](ui-ux-pro-max-skill.md) ⭐ recomendado | 73 | Si quieres una skill con bases de estilos, paletas y tipografías para generar UI. |
-| 2 | [taste-skill](taste-skill.md) | 70 | Si quieres que el agente evite el aspecto genérico en las interfaces. |
-| 3 | **impeccable** (esta ficha) | 63 | Si quieres vocabulario y playbooks de diseño con detector y hooks. |
+| 1 | [ui-ux-pro-max-skill](ui-ux-pro-max-skill.md) ⭐ recomendado | 74 | Si quieres una skill con bases de estilos, paletas y tipografías para generar UI. |
+| 2 | [taste-skill](taste-skill.md) | 69 | Si quieres que el agente evite el aspecto genérico en las interfaces. |
+| 3 | **impeccable** (esta ficha) | 60 | Si quieres vocabulario y playbooks de diseño con detector y hooks. |
 | 4 | [hallmark](hallmark.md) | 50 | Si quieres decisiones visuales más concretas y coherentes al construir interfaces. |
 
 ## Acceso, coste y equipo

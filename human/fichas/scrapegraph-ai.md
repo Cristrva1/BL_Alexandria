@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,7 +48,7 @@ Grupo **Scraping guiado por LLM**: Scrapegraph-ai ocupa la posición 1 de 3 (rec
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Scrapegraph-ai** (esta ficha) ⭐ recomendado | 70 | Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página. |
-| 2 | [Maxun](maxun.md) | 70 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
+| 2 | [Maxun](maxun.md) | 69 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
 | 3 | [llm-scraper](llm-scraper.md) | 44 | Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti. |
 
 ## Acceso, coste y equipo

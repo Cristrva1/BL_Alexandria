@@ -208,10 +208,10 @@ Seguir la instalación original: https://github.com/zilliztech/claude-context/bl
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar archivos relacionados con la autenticación en un proyecto de ejemplo.; Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función.
-**Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP
+**Elige si:** conoces el comportamiento que buscas pero no el archivo ni el nombre de la función
+**Evita si:** solo necesitas localizar un nombre exacto y prefieres evitar la creación de un índice vectorial
 **Primera prueba propuesta:** Configura un índice de prueba sobre código público e intenta encontrar una función conocida.
-**Qué comprobar:** La búsqueda devuelve el archivo y fragmento esperado, y puedes comprobar el proveedor de embeddings utilizado.
+**Qué comprobar:** El resultado apunta al archivo y al fragmento de prueba esperados, y puedes identificar dónde se calcularon los vectores.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `context7`
@@ -388,10 +388,10 @@ Seguir la instalación original: https://homeassistant-ai.github.io/ha-mcp/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Consultar qué sensores aparecen en el demo.; Revisar como borrador la automatización de una luz virtual.
-**Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP
+**Elige si:** ya utilizas Home Assistant y quieres empezar con una consulta de solo lectura
+**Evita si:** no puedes restringir los permisos de la conexión o proteger su credencial
 **Primera prueba propuesta:** Inicia con el demo y pide una consulta sin cambios sobre una entidad ficticia.
-**Qué comprobar:** La herramienta devuelve el estado de la entidad sin accionar dispositivos.
+**Qué comprobar:** La respuesta identifica el sensor ficticio y su estado sin cambiar ninguna entidad.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `home-assistant`
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** LGPL-3.0 (un archivo MIT). Solo src/edge_tts/srt_composer.py es MIT. Fuente: [LICENSE](https://github.com/rany2/edge-tts/blob/master/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -49,8 +49,8 @@ Grupo **TTS ligero y rápido**: edge-tts ocupa la posición 1 de 3 (recomendado)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **edge-tts** (esta ficha) ⭐ recomendado | 60 | Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse. |
-| 2 | [LuxTTS](luxtts.md) | 53 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
+| 1 | **edge-tts** (esta ficha) ⭐ recomendado | 62 | Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse. |
+| 2 | [LuxTTS](luxtts.md) | 52 | Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor). |
 | 3 | [Kokoro](kokoro.md) | 49 | Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera. |
 
 ## Acceso, coste y equipo

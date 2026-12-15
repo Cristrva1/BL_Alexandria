@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — un contenedor; requiere HTTPS y copias de seguridad · corregido a mano
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,7 +53,7 @@ Grupo **Gestores de contraseñas**: vaultwarden ocupa la posición 1 de 2 (recom
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **vaultwarden** (esta ficha) ⭐ recomendado | 68 | Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio. |
-| 2 | [KeePassXC](keepassxc.md) | 55 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
+| 2 | [KeePassXC](keepassxc.md) | 54 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
 
 ## Acceso, coste y equipo
 

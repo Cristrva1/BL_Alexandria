@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 75/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,12 +48,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Crawlers que entregan contenido listo para LLM**: firecrawl ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Crawlers que entregan contenido listo para LLM**: firecrawl ocupa la posición 1 de 3 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [crawl4ai](crawl4ai.md) ⭐ recomendado | 72 | Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago. |
-| 2 | **firecrawl** (esta ficha) | 71 | Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0. |
+| 1 | **firecrawl** (esta ficha) ⭐ recomendado | 75 | Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0. |
+| 2 | [crawl4ai](crawl4ai.md) | 69 | Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago. |
 | 3 | [Jina Reader](jina-reader.md) | 52 | Si solo necesitas convertir una URL suelta en Markdown sin instalar nada, anteponiendo r.jina.ai a la dirección. |
 
 ## Acceso, coste y equipo

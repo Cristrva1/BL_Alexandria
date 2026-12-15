@@ -19,17 +19,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `omnivoice-studio` | App local de voz con modelos descargables, edición AGPL y una oferta comercial… | 2 Intermedio | 76 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `gpt-sovits` | Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y… | 2 Intermedio | 69 | MIT (OSI permisiva) | recomendado |
+| `gpt-sovits` | Herramientas locales de TTS y adaptación de voz con pocos ejemplos; calidad y… | 2 Intermedio | 71 | MIT (OSI permisiva) | recomendado |
 | `voxcpm` | VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `elevenlabs-python` | SDK oficial de Python para la API de pago de ElevenLabs: voz sintética… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
-| `f5-tts` | Síntesis de voz con clonación a partir de pocos segundos de audio de… | 3 Avanzado | 64 | MIT (OSI permisiva) | alternativa |
-| `fish-speech` | Herramientas y modelos de voz Fish Audio con licencias Community o Research… | 3 Avanzado | 63 | Fish Audio Community License 1.0 (no OSI) (source-available) | alternativa |
+| `f5-tts` | Síntesis de voz con clonación a partir de pocos segundos de audio de… | 3 Avanzado | 66 | MIT (OSI permisiva) | alternativa |
+| `elevenlabs-python` | SDK oficial de Python para la API de pago de ElevenLabs: voz sintética… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `cosyvoice` | Modelo de voz multilingüe del equipo Qwen con inferencia, entrenamiento y… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `vibevoice` | Familia de modelos de voz de Microsoft con herramientas para generación y… | 3 Avanzado | 61 | MIT (OSI permisiva) | sin grupo |
-| `edge-tts` | Biblioteca y CLI de Python para sintetizar voz con el servicio en línea usado… | 2 Intermedio | 60 | LGPL-3.0 (un archivo MIT) (OSI copyleft) | recomendado |
+| `edge-tts` | Biblioteca y CLI de Python para sintetizar voz con el servicio en línea usado… | 2 Intermedio | 62 | LGPL-3.0 (un archivo MIT) (OSI copyleft) | recomendado |
+| `fish-speech` | Herramientas y modelos de voz Fish Audio con licencias Community o Research… | 3 Avanzado | 60 | Fish Audio Community License 1.0 (no OSI) (source-available) | alternativa |
+| `vibevoice` | Familia de modelos de voz de Microsoft con herramientas para generación y… | 3 Avanzado | 59 | MIT (OSI permisiva) | sin grupo |
 | `rvc` | Interfaz y herramientas para convertir una grabación a otra voz mediante… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `index-tts` | Sistema de TTS zero-shot de nivel industrial, controlable en duración y emoción. | 2 Intermedio | 56 | bilibili Model Use License (source-available) | alternativa |
-| `luxtts` | Modelo de texto a voz con herramientas para sintetizar y adaptar voces en una… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | alternativa |
+| `index-tts` | Sistema de TTS zero-shot de nivel industrial, controlable en duración y emoción. | 2 Intermedio | 52 | bilibili Model Use License (source-available) | alternativa |
+| `luxtts` | Modelo de texto a voz con herramientas para sintetizar y adaptar voces en una… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `kokoro` | Modelo y biblioteca de texto a voz para generar narración localmente con… | 2 Intermedio | 49 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GPT-SoVITS (`gpt-sovits`)
 
-- **Repo:** https://github.com/bilibili/GPT-SoVITS · MIT · nivel 2 · 69/100 · recomendado en «Clonación de voz y TTS multilingüe»
+- **Repo:** https://github.com/bilibili/GPT-SoVITS · MIT · nivel 2 · 71/100 · recomendado en «Clonación de voz y TTS multilingüe»
 - **Qué es:** GPT-SoVITS, WebUI de TTS y conversión de voz con pocos ejemplos, creada por @RVC-Boss y alojada desde noviembre de 2026 en la organización bilibili (bilibili/GPT-SoVITS). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar una voz para contenido propio; Estudiar adaptación con pocos ejemplos.
 - **Requisitos:** nivel 2: preparación media; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea; hardware prerequisites; API de IA: no; Conda; Python 3.10; PyTorch compatible; modelos; audio con permiso; GPU según tarea.
@@ -65,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Sintetiza una frase corta con una voz autorizada y compara inteligibilidad antes de entrenar Éxito: Puedes revisar referencia, modelo y resultado
 - **Combina con:** `rvc`, `ffmpeg` [12/edicion], `whisperx` [29/stt], `videolingo` [12/edicion]
-- **Alternativas:** `f5-tts`, `fish-speech`, `cosyvoice`, `index-tts`
+- **Alternativas:** `f5-tts`, `cosyvoice`, `fish-speech`, `index-tts`
 - **Riesgos y avisos:** Alternativas (elige una): fish-speech. Riesgo de suplantación de voz: usa voces con consentimiento. El lema de un minuto describe few-shot y no una garantía de calidad con cualquier grabación o idioma.
 
 ### VoxCPM (`voxcpm`)
@@ -79,9 +79,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vllm` [23/serving], `pipecat` [29/voz-agentes], `ffmpeg` [12/edicion]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Riesgo de suplantación por la clonación de voz. La ruta principal y on-device usan requisitos diferentes; velocidad y naturalidad son resultados que deben comprobarse con tu idioma y equipo.
 
+### F5-TTS (`f5-tts`)
+
+- **Repo:** https://github.com/SWivid/F5-TTS · MIT · nivel 3 · 66/100 · alternativa en «Clonación de voz y TTS multilingüe»
+- **Qué es:** Proyecto de investigación de código abierto (código MIT) del equipo SWivid, publicado con su artículo en arXiv. Los pesos preentrenados son CC-BY-NC. Activo (modelo base v1 en marzo de 2025).
+- **Cuándo elegirlo:** Casos: generar narración con tu propia voz a partir de una muestra corta; prototipar voces para un proyecto de investigación sin uso comercial. Evítalo si no tienes el hardware o no aceptas la licencia de los pesos.
+- **Requisitos:** nivel 3: preparación media, necesita GPU; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install f5-tts` — fuente: https://github.com/SWivid/F5-TTS/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala PyTorch y `pip install f5-tts`; ejecuta `f5-tts_infer-gradio` y genera audio con una referencia de tu voz. Éxito: Obtienes un audio con el texto leído imitando la voz de referencia.
+- **Combina con:** `pytorch` [24/entrenamiento], `ffmpeg` [12/edicion], `gradio` [25/apps]
+- **Alternativas:** `gpt-sovits`, `cosyvoice`, `fish-speech`, `index-tts`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativa de Fish Speech y CosyVoice para clonación de voz; revisa siempre la licencia de los pesos antes de usos comerciales.
+
 ### ElevenLabs (SDK de Python) (`elevenlabs-python`)
 
-- **Repo:** https://github.com/elevenlabs/elevenlabs-python · MIT · nivel 2 · 66/100
+- **Repo:** https://github.com/elevenlabs/elevenlabs-python · MIT · nivel 2 · 64/100
 - **Qué es:** SDK oficial de Python para la API de ElevenLabs (organización elevenlabs), generado con Fern y con licencia MIT. El cliente es libre, pero el servicio es de pago por uso. Versión v2.78.0 (noviembre de 2026), activo.
 - **Cuándo elegirlo:** Casos: Generar una locución para un video; Prototipar un agente de voz conectado a la API.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él, requiere clave de API; Python, pyproject.toml, requirements.txt; API de IA: sí; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -89,34 +101,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Convierte una frase corta a voz con una voz predefinida Éxito: Obtienes un MP3 reproducible y el consumo aparece en tu cuenta
 - **Combina con:** `openmontage` [30/skills-video], `pipecat` [29/voz-agentes], `livekit-agents` [29/voz-agentes], `video-use` [30/skills-video], `remotion-superpowers` [30/skills-video], `ten-framework` [29/voz-agentes]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. La clonación de voz exige el consentimiento de la persona. Vigila el consumo de créditos: el SDK no limita el gasto.
-
-### F5-TTS (`f5-tts`)
-
-- **Repo:** https://github.com/SWivid/F5-TTS · MIT · nivel 3 · 64/100 · alternativa en «Clonación de voz y TTS multilingüe»
-- **Qué es:** Proyecto de investigación de código abierto (código MIT) del equipo SWivid, publicado con su artículo en arXiv. Los pesos preentrenados son CC-BY-NC. Activo (modelo base v1 en marzo de 2025).
-- **Cuándo elegirlo:** Casos: generar narración con tu propia voz a partir de una muestra corta; prototipar voces para un proyecto de investigación sin uso comercial. Evítalo si no tienes el hardware o no aceptas la licencia de los pesos.
-- **Requisitos:** nivel 3: preparación media, necesita GPU; Python, Dockerfile, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install f5-tts` — fuente: https://github.com/SWivid/F5-TTS/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala PyTorch y `pip install f5-tts`; ejecuta `f5-tts_infer-gradio` y genera audio con una referencia de tu voz. Éxito: Obtienes un audio con el texto leído imitando la voz de referencia.
-- **Combina con:** `pytorch` [24/entrenamiento], `ffmpeg` [12/edicion], `gradio` [25/apps]
-- **Alternativas:** `gpt-sovits`, `fish-speech`, `cosyvoice`, `index-tts`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativa de Fish Speech y CosyVoice para clonación de voz; revisa siempre la licencia de los pesos antes de usos comerciales.
-
-### Fish Speech (`fish-speech`)
-
-- **Repo:** https://github.com/fishaudio/fish-speech · Fish Audio Community License 1.0 (no OSI) · nivel 3 · 63/100 · alternativa en «Clonación de voz y TTS multilingüe»
-- **Qué es:** Fish Speech, herramientas y modelos de voz de Fish Audio. El código y los pesos usan la «Fish Audio Community License»; los pesos S2-Pro usan la Fish Audio Research License (GitHub muestra NOASSERTION).
-- **Cuándo elegirlo:** Casos: Estudiar generación expresiva; Preparar una prueba de voz multilingüe.
-- **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados; hardware prerequisites; API de IA: no; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/fishaudio/fish-speech/blob/main/docs/en/install.md
-
-  ```bash
-  docker run --gpus device=0 -v ./checkpoints:/app/checkpoints -e LLAMA_CHECKPOINT_PATH=checkpoints/drama-3 -p 8080:8080 fishaudio/fish-speech:server-cuda
-  ```
-- **Primera prueba propuesta (no ejecutada):** Elige Drama 3 o S2-Pro y prueba una frase corta después de revisar sus condiciones Éxito: Puedes distinguir la variante y su licencia
-- **Combina con:** `pipecat` [29/voz-agentes], `ffmpeg` [12/edicion], `whisperx` [29/stt]
-- **Alternativas:** `gpt-sovits`, `f5-tts`, `cosyvoice`, `index-tts`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): cosyvoice, gpt-sovits. Licencia no OSI: revisa los términos. La disponibilidad del código no equivale a Apache o MIT ni a un servicio API gratuito; sigue la guía de la variante elegida.
 
 ### CosyVoice (`cosyvoice`)
 
@@ -137,20 +121,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `gpt-sovits`, `f5-tts`, `fish-speech`, `index-tts`
 - **Riesgos y avisos:** Alternativas (elige una): fish-speech, index-tts. El proyecto pertenece a FunAudioLLM; variantes de vLLM requieren entornos específicos y no conviene mezclar todas las dependencias en uno.
 
-### VibeVoice (`vibevoice`)
-
-- **Repo:** https://github.com/microsoft/VibeVoice · MIT · nivel 3 · 61/100
-- **Qué es:** VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. En septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
-- **Cuándo elegirlo:** Casos: Estudiar transcripción por hablantes; Probar generación de voz.
-- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Modelo y guía específicos; Python y GPU según variante; audio autorizado; hardware prerequisites; API de IA: no; Modelo y guía específicos; Python y GPU según variante; audio autorizado.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/VibeVoice.git` — fuente: https://github.com/microsoft/VibeVoice/blob/main/docs/setup_gradio_demo.md
-- **Primera prueba propuesta (no ejecutada):** Transcribe un audio propio corto con VibeVoice-ASR o genera una frase con VibeVoice-Realtime-0.5B siguiendo su guía Éxito: Obtienes el texto o el audio y sabes qué variante del modelo usaste
-- **Combina con:** `transformers` [24/entrenamiento], `open-notebook` [8/notebooklm], `pipecat` [29/voz-agentes], `ten-framework` [29/voz-agentes]
-- **Riesgos y avisos:** Sin alternativas declaradas. Partes del TTS deshabilitadas por uso indebido. Es una familia que incluye ASR, streaming y TTS; el README raíz remite a guías separadas y no tiene un único instalador universal.
-
 ### edge-tts (`edge-tts`)
 
-- **Repo:** https://github.com/rany2/edge-tts · LGPL-3.0 (un archivo MIT) · nivel 2 · 60/100 · recomendado en «TTS ligero y rápido»
+- **Repo:** https://github.com/rany2/edge-tts · LGPL-3.0 (un archivo MIT) · nivel 2 · 62/100 · recomendado en «TTS ligero y rápido»
 - **Qué es:** edge-tts, módulo Python y CLI no oficial para usar el servicio TTS en línea de Microsoft Edge, de @rany2. Licencia LGPL-3.0, salvo un archivo bajo MIT (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Preparar una voz de prueba online; Explorar voces disponibles.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y pipx; internet; texto no sensible; hardware prerequisites; API de IA: no; Python y pipx; internet; texto no sensible.
@@ -159,6 +132,33 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `moviepy` [30/motores], `whisper` [29/stt], `ffmpeg` [12/edicion], `short-video-factory` [12/generativo]
 - **Alternativas:** `luxtts`, `kokoro`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): kokoro. Servicio no oficial: riesgo de términos de uso y disponibilidad. No es inferencia local aunque el script se ejecute en tu PC; la biblioteca es independiente y el servicio puede cambiar sus condiciones o interfaz.
+
+### Fish Speech (`fish-speech`)
+
+- **Repo:** https://github.com/fishaudio/fish-speech · Fish Audio Community License 1.0 (no OSI) · nivel 3 · 60/100 · alternativa en «Clonación de voz y TTS multilingüe»
+- **Qué es:** Fish Speech, herramientas y modelos de voz de Fish Audio. El código y los pesos usan la «Fish Audio Community License»; los pesos S2-Pro usan la Fish Audio Research License (GitHub muestra NOASSERTION).
+- **Cuándo elegirlo:** Casos: Estudiar generación expresiva; Preparar una prueba de voz multilingüe.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados; hardware prerequisites; API de IA: no; Entorno y GPU compatibles; modelo con licencia aplicable; texto y voz autorizados.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/fishaudio/fish-speech/blob/main/docs/en/install.md
+
+  ```bash
+  docker run --gpus device=0 -v ./checkpoints:/app/checkpoints -e LLAMA_CHECKPOINT_PATH=checkpoints/drama-3 -p 8080:8080 fishaudio/fish-speech:server-cuda
+  ```
+- **Primera prueba propuesta (no ejecutada):** Elige Drama 3 o S2-Pro y prueba una frase corta después de revisar sus condiciones Éxito: Puedes distinguir la variante y su licencia
+- **Combina con:** `pipecat` [29/voz-agentes], `ffmpeg` [12/edicion], `whisperx` [29/stt]
+- **Alternativas:** `gpt-sovits`, `f5-tts`, `cosyvoice`, `index-tts`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): cosyvoice, gpt-sovits. Licencia no OSI: revisa los términos. La disponibilidad del código no equivale a Apache o MIT ni a un servicio API gratuito; sigue la guía de la variante elegida.
+
+### VibeVoice (`vibevoice`)
+
+- **Repo:** https://github.com/microsoft/VibeVoice · MIT · nivel 3 · 59/100
+- **Qué es:** VibeVoice, familia de modelos de voz open source de Microsoft (TTS y ASR). Licencia MIT. En septiembre de 2025 Microsoft desactivó el código de VibeVoice-TTS-1.5B tras detectar usos indebidos.
+- **Cuándo elegirlo:** Casos: Estudiar transcripción por hablantes; Probar generación de voz.
+- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Modelo y guía específicos; Python y GPU según variante; audio autorizado; hardware prerequisites; API de IA: no; Modelo y guía específicos; Python y GPU según variante; audio autorizado.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/microsoft/VibeVoice.git` — fuente: https://github.com/microsoft/VibeVoice/blob/main/docs/setup_gradio_demo.md
+- **Primera prueba propuesta (no ejecutada):** Transcribe un audio propio corto con VibeVoice-ASR o genera una frase con VibeVoice-Realtime-0.5B siguiendo su guía Éxito: Obtienes el texto o el audio y sabes qué variante del modelo usaste
+- **Combina con:** `transformers` [24/entrenamiento], `open-notebook` [8/notebooklm], `pipecat` [29/voz-agentes], `ten-framework` [29/voz-agentes]
+- **Riesgos y avisos:** Sin alternativas declaradas. Partes del TTS deshabilitadas por uso indebido. Es una familia que incluye ASR, streaming y TTS; el README raíz remite a guías separadas y no tiene un único instalador universal.
 
 ### RVC WebUI (`rvc`)
 
@@ -179,7 +179,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### IndexTTS (`index-tts`)
 
-- **Repo:** https://github.com/index-tts/index-tts · bilibili Model Use License · nivel 2 · 56/100 · alternativa en «Clonación de voz y TTS multilingüe»
+- **Repo:** https://github.com/index-tts/index-tts · bilibili Model Use License · nivel 2 · 52/100 · alternativa en «Clonación de voz y TTS multilingüe»
 - **Qué es:** IndexTTS, sistema de TTS zero-shot «de nivel industrial» con control de duración y emoción, de bilibili (organización index-tts). Usa el «bilibili Model Use License Agreement» propio (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Prototipar narración con duración controlada; Estudiar expresión de voz.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; uv; entorno compatible; pesos; GPU según configuración; audio autorizado; hardware prerequisites; API de IA: no; uv; entorno compatible; pesos; GPU según configuración; audio autorizado.
@@ -192,12 +192,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Sintetiza una frase con duración acotada y comprueba pronunciación y tiempo real obtenido Éxito: Puedes identificar controles que afectaron al resultado
 - **Combina con:** `whisperx` [29/stt], `ffmpeg` [12/edicion], `pipecat` [29/voz-agentes]
-- **Alternativas:** `gpt-sovits`, `f5-tts`, `fish-speech`, `cosyvoice`
+- **Alternativas:** `gpt-sovits`, `f5-tts`, `cosyvoice`, `fish-speech`
 - **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): cosyvoice. Licencia no OSI; riesgo de suplantación de voz. Industrial-level es una descripción del autor y no una certificación; algunos controles emocionales requieren activar el módulo específico.
 
 ### LuxTTS (`luxtts`)
 
-- **Repo:** https://github.com/ysharma3501/LuxTTS · Apache-2.0 · nivel 2 · 53/100 · alternativa en «TTS ligero y rápido»
+- **Repo:** https://github.com/ysharma3501/LuxTTS · Apache-2.0 · nivel 2 · 52/100 · alternativa en «TTS ligero y rápido»
 - **Qué es:** LuxTTS, modelo TTS ligero basado en ZipVoice para clonar voces, de @ysharma3501. Licencia Apache-2.0 para modelo y código. Se creó en enero de 2026 y no cambia desde junio de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una narración local; Explorar adaptación de voz consentida.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dependencias; modelo; equipo; voz con permiso; hardware prerequisites; API de IA: no; Python; dependencias; modelo; equipo; voz con permiso.

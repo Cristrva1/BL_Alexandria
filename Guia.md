@@ -139,7 +139,7 @@ Motores de flujos (Activepieces, Windmill, Node-RED, Huginn, Kestra, Trigger.dev
 **Qué es:** Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres ejecutar trabajos en segundo plano y puedes mantener el intermediario y los procesos trabajadores — **Evita si:** solo necesitas llamar a una función a cierta hora dentro de un programa Python<br>
 **Más:** [ficha completa](human/fichas/celery.md) · [GitHub](https://github.com/celery/celery)
 
 #### 🧩 activepieces
@@ -408,17 +408,17 @@ gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 📂 catálogo/recurso · Setup 🟢 fácil · ⭐ 37.2k<br>
 **Qué es:** Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
-**Arranque:** [Instrucciones originales](https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md); no se deduce un paquete por el nombre.<br>
+**Arranque:** [Instrucciones originales](https://github.com/VoltAgent/claude-code-skills/blob/main/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [Gemini CLI](human/fichas/gemini-cli.md) · [SkillSpector](human/fichas/skillspector.md) · [awesome-agents](human/fichas/awesome-agents.md)<br>
-**Más:** [ficha completa](human/fichas/awesome-agent-skills.md) · [GitHub](https://github.com/VoltAgent/awesome-agent-skills)
+**Más:** [ficha completa](human/fichas/awesome-agent-skills.md) · [GitHub](https://github.com/VoltAgent/claude-code-skills)
 
 #### 📂 Claude Code Templates
 **Etiquetas:** Ejecución 🏠 local · Rol 📂 catálogo/recurso · Setup 🟡 medio · ⭐ 34.1k<br>
 **Qué es:** Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://www.aitmpl.com); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar dos plantillas de revisión de UI.; Encontrar un componente y revisar su procedencia antes de importarlo — **Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta<br>
+**Elige si:** quieres comparar plantillas de distintas fuentes antes de incorporar una — **Evita si:** necesitas una colección con permisos y licencias ya aprobados para tu equipo<br>
 **Más:** [ficha completa](human/fichas/claude-code-templates.md) · [GitHub](https://github.com/davila7/claude-code-templates)
 
 #### 📂 Awesome Claude Code Subagents
@@ -426,7 +426,7 @@ gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --
 **Qué es:** Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/VoltAgent/awesome-claude-code-subagents/blob/ed74d115b7fb7026a22a4f816a8e3250f425e3b4/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar el perfil de un revisor de accesibilidad y uno de documentación.; Identificar las herramientas declaradas por una plantilla antes de copiarla — **Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta<br>
+**Elige si:** quieres decidir qué tareas delegar y revisar los permisos que pide cada especialista — **Evita si:** necesitas perfiles ya validados para un cliente diferente de Claude Code<br>
 **Más:** [ficha completa](human/fichas/awesome-claude-code-subagents.md) · [GitHub](https://github.com/VoltAgent/awesome-claude-code-subagents)
 
 #### 🎨 skills
@@ -605,7 +605,7 @@ claude plugin install egm@egm` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/shadcn/improve/blob/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** quieres que un modelo analice el código y otro implemente los cambios tras tu revisión — **Evita si:** necesitas aplicar correcciones directamente sin revisar un plan intermedio<br>
 **Más:** [ficha completa](human/fichas/shadcn-improve.md) · [GitHub](https://github.com/shadcn/improve)
 
 #### 🧠 claude-token-efficient
@@ -660,7 +660,7 @@ cp claude-token-efficient/profiles/CLAUDE.coding.md your-project/CLAUDE.md` (com
 **Qué es:** Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://humansmd.dev/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** repites las mismas preferencias al abrir sesiones en clientes compatibles — **Evita si:** necesitas imponer permisos de acceso mediante una política técnica<br>
 **Más:** [ficha completa](human/fichas/humans-md-plugins.md) · [GitHub](https://github.com/cmdai-hq/humans-md-plugins)
 
 ---
@@ -891,7 +891,7 @@ uv add openai-agents` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://docs.aurelio.ai/docs/semantic-router/v1/get-started/introduction); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** ya conoces las categorías de entrada y puedes aportar frases que las distingan — **Evita si:** esperas una respuesta completa al usuario después de clasificar la consulta<br>
 **Más:** [ficha completa](human/fichas/semantic-router.md) · [GitHub](https://github.com/aurelio-labs/semantic-router)
 
 #### 🕸️ awesome-LangGraph
@@ -946,7 +946,7 @@ uv add openai-agents` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Arranque:** [Instrucciones originales](https://eve.dev/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar un agente de preguntas sobre una tarea ficticia.; Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres mantener las reglas y funciones de un agente junto al código de un proyecto — **Evita si:** necesitas un chat listo para usar sin configurar un proveedor de modelos<br>
 **Más:** [ficha completa](human/fichas/eve.md) · [GitHub](https://github.com/vercel/eve)
 
 #### 🟦 LangGraph.js
@@ -1150,7 +1150,7 @@ crawl4ai-setup        # installs the browser, once` (comprobar los pasos complet
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npx crawlee create my-crawler` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [playwright](human/fichas/playwright.md) · [defuddle](human/fichas/defuddle.md) · [llm-scraper](human/fichas/llm-scraper.md) · [awesome-web-scraping](human/fichas/awesome-web-scraping.md) · [Camoufox](human/fichas/camoufox.md)<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [defuddle](human/fichas/defuddle.md) · [llm-scraper](human/fichas/llm-scraper.md) · [awesome-web-scraping](human/fichas/awesome-web-scraping.md) · [Camoucat (antes Camoufox)](human/fichas/camoufox.md)<br>
 **Más:** [ficha completa](human/fichas/crawlee.md) · [GitHub](https://github.com/apify/crawlee)
 
 #### 📚 Colly
@@ -1196,7 +1196,7 @@ crawl4ai-setup        # installs the browser, once` (comprobar los pasos complet
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `python -m pip install 'crawlee[all]'` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [playwright](human/fichas/playwright.md) · [Scrapegraph-ai](human/fichas/scrapegraph-ai.md) · [Qdrant](human/fichas/qdrant.md) · [FlareSolverr](human/fichas/flaresolverr.md) · [Camoufox](human/fichas/camoufox.md)<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [Scrapegraph-ai](human/fichas/scrapegraph-ai.md) · [Qdrant](human/fichas/qdrant.md) · [FlareSolverr](human/fichas/flaresolverr.md) · [Camoucat (antes Camoufox)](human/fichas/camoufox.md)<br>
 **Más:** [ficha completa](human/fichas/crawlee-python.md) · [GitHub](https://github.com/apify/crawlee-python)
 
 #### 🕷️ awesome-web-scraping
@@ -1550,7 +1550,7 @@ uvx mcp-for-blender setup` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.<br>
 **Acceso:** API de IA necesaria · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/zilliztech/claude-context/blob/64a87f9b31b0c983f731c91242322562ffd91c7d/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar archivos relacionados con la autenticación en un proyecto de ejemplo.; Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función — **Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP<br>
+**Elige si:** conoces el comportamiento que buscas pero no el archivo ni el nombre de la función — **Evita si:** solo necesitas localizar un nombre exacto y prefieres evitar la creación de un índice vectorial<br>
 **Más:** [ficha completa](human/fichas/claude-context.md) · [GitHub](https://github.com/zilliztech/claude-context)
 
 #### 🧩 GhidraMCP
@@ -1576,7 +1576,7 @@ uvx mcp-for-blender setup` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://homeassistant-ai.github.io/ha-mcp/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Consultar qué sensores aparecen en el demo.; Revisar como borrador la automatización de una luz virtual — **Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP<br>
+**Elige si:** ya utilizas Home Assistant y quieres empezar con una consulta de solo lectura — **Evita si:** no puedes restringir los permisos de la conexión o proteger su credencial<br>
 **Combina con:** [Home Assistant](human/fichas/home-assistant.md)<br>
 **Más:** [ficha completa](human/fichas/ha-mcp.md) · [GitHub](https://github.com/homeassistant-ai/ha-mcp)
 
@@ -1875,7 +1875,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 **Qué es:** Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://docs.chonkie.ai); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Dividir un manual por bloques para una búsqueda posterior.; Comparar fragmentos por tamaño fijo con los de una estrategia semántica — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** estás decidiendo cómo dividir un manual antes de indexarlo — **Evita si:** ya tienes los fragmentos y solo necesitas ordenarlos por relevancia para una consulta<br>
 **Más:** [ficha completa](human/fichas/chonkie.md) · [GitHub](https://github.com/feyninc/chonkie)
 
 #### 📚 agentic-rag-for-dummies
@@ -1957,7 +1957,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 **Qué es:** Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/FlagOpen/FlagEmbedding/blob/897baa67c0ffddbfccf4e6776ff55310d67809d4/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar el párrafo más relevante en un manual ficticio.; Comparar el orden de tres documentos antes y después de un reranker — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** tienes varios pasajes candidatos y necesitas decidir cuál responde mejor a una pregunta — **Evita si:** solo quieres dividir un documento en bloques sin cargar un modelo<br>
 **Más:** [ficha completa](human/fichas/flagembedding.md) · [GitHub](https://github.com/FlagOpen/FlagEmbedding)
 
 #### 📚 LanceDB
@@ -2243,7 +2243,7 @@ pip install openai` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://npkill.js.org); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** quieres revisar qué carpetas de dependencias ocupan más espacio en un proyecto de prueba — **Evita si:** necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles<br>
 **Más:** [ficha completa](human/fichas/npkill.md) · [GitHub](https://github.com/voidcosmos/npkill)
 
 #### 📚 APScheduler
@@ -2251,7 +2251,7 @@ pip install openai` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://apscheduler.readthedocs.io/en/3.x/userguide.html); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** tu aplicación sigue en ejecución y necesita activar una función a una hora concreta — **Evita si:** necesitas repartir los trabajos entre procesos que consumen una cola<br>
 **Más:** [ficha completa](human/fichas/apscheduler.md) · [GitHub](https://github.com/agronholm/apscheduler)
 
 #### 📚 Requests Cache
@@ -2259,7 +2259,7 @@ pip install openai` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://requests-cache.readthedocs.io/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local — **Evita si:** cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente<br>
 **Más:** [ficha completa](human/fichas/requests-cache.md) · [GitHub](https://github.com/requests-cache/requests-cache)
 
 #### 📚 PyBreaker
@@ -2267,7 +2267,7 @@ pip install openai` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/danielfm/pybreaker/blob/2b0b965fcfc7705ca9a776c614ea6cb3ec3fe783/README.rst); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** una dependencia falla repetidamente y necesitas dejar de llamarla por un tiempo — **Evita si:** buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud<br>
 **Más:** [ficha completa](human/fichas/pybreaker.md) · [GitHub](https://github.com/danielfm/pybreaker)
 
 #### 📚 Hishel
@@ -2275,7 +2275,7 @@ pip install openai` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://hishel.com); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché — **Evita si:** el cliente que utilizas carece de un adaptador compatible<br>
 **Más:** [ficha completa](human/fichas/hishel.md) · [GitHub](https://github.com/karpetrosyan/hishel)
 
 ---
@@ -2430,7 +2430,7 @@ Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza
 **Qué es:** Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/wici-ai/inferssd/blob/910afae91c3c2578f890df7ffd9a1e55b6237680/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto — **Evita si:** no quieres preparar modelos, dependencias y hardware propios<br>
+**Elige si:** un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD — **Evita si:** buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco<br>
 **Más:** [ficha completa](human/fichas/inferssd.md) · [GitHub](https://github.com/wici-ai/inferssd)
 
 ### Interfaces de chat auto-hospedadas
@@ -2573,7 +2573,7 @@ docker compose up -d --build` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta — **Evita si:** necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo<br>
 **Más:** [ficha completa](human/fichas/claude-second-brain.md) · [GitHub](https://github.com/jessepinkman9900/claude-second-brain)
 
 ### NotebookLM: alternativas y clientes
@@ -2753,7 +2753,7 @@ Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la ba
 **Qué es:** Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/meta/astryx/blob/19b4b421ec4f81c7c09709e5e1b91a672240817e/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado — **Evita si:** buscas una aplicación completa sin preparar una página ni integrar componentes<br>
 **Más:** [ficha completa](human/fichas/astryx.md) · [GitHub](https://github.com/meta/astryx)
 
 #### 📚 Mantine
@@ -4172,7 +4172,7 @@ vibe-trading` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/yangyuan-zhen/PolyWeather/blob/d3a02039208f88860cbe02e0846a8a23783b220a/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** quieres comprobar si dos conjuntos de datos se refieren a la misma zona y fecha — **Evita si:** buscas una recomendación de operación basada en una previsión<br>
 **Más:** [ficha completa](human/fichas/polyweather.md) · [GitHub](https://github.com/yangyuan-zhen/PolyWeather)
 
 ### Modelos y backtesting cuantitativo
@@ -4275,7 +4275,7 @@ pip install -e .` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://evan-kolberg.github.io/prediction-market-backtesting/license/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** quieres contrastar dos supuestos de una simulación sobre el mismo historial — **Evita si:** buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros<br>
 **Más:** [ficha completa](human/fichas/prediction-market-backtesting.md) · [GitHub](https://github.com/evan-kolberg/prediction-market-backtesting)
 
 ### Bots y conexiones a exchanges
@@ -4660,7 +4660,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Más:** [ficha completa](human/fichas/adguardhome.md) · [GitHub](https://github.com/AdguardTeam/AdGuardHome)
 
 #### ⚙️ Keycloak
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 37.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 37.9k<br>
 **Qué es:** IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/keycloak/keycloak/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -4669,7 +4669,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Más:** [ficha completa](human/fichas/keycloak.md) · [GitHub](https://github.com/keycloak/keycloak)
 
 #### ⚙️ HashiCorp Vault
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 36.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 36.5k<br>
 **Qué es:** Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. BSL 1.1 desde 1.15+ (IBM); no es OSI open source puro.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/hashicorp/vault/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -4687,7 +4687,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Más:** [ficha completa](human/fichas/keepassxc.md) · [GitHub](https://github.com/keepassxreboot/keepassxc)
 
 #### ⚙️ authentik
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 26.4k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 26.4k<br>
 **Qué es:** IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker compose up -d` (comprobar los pasos completos en la ficha).<br>
@@ -4877,7 +4877,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Qué es:** Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/dmunozv04/iSponsorBlockTV/blob/6a73a2d9e590f0cc7684036ca8fbf26812ceca0a/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** quieres omitir introducciones ya identificadas en un televisor que puedes emparejar — **Evita si:** necesitas detectar segmentos que todavía nadie ha marcado<br>
 **Más:** [ficha completa](human/fichas/isponsorblocktv.md) · [GitHub](https://github.com/dmunozv04/iSponsorBlockTV)
 
 #### 📂 40-questions
@@ -5330,7 +5330,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 **Más:** [ficha completa](human/fichas/aircrack-ng.md) · [GitHub](https://github.com/aircrack-ng/aircrack-ng)
 
 #### 🖥️ AFL++
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 6.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 6.9k<br>
 **Qué es:** Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker pull aflplusplus/aflplusplus` (comprobar los pasos completos en la ficha).<br>
@@ -5339,7 +5339,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 **Más:** [ficha completa](human/fichas/aflplusplus.md) · [GitHub](https://github.com/AFLplusplus/AFLplusplus)
 
 #### 🖥️ syzkaller
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 6.4k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 6.4k<br>
 **Qué es:** Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran escala; infraestructura pesada.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/google/syzkaller` (comprobar los pasos completos en la ficha).<br>
@@ -5395,7 +5395,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/wrongsecrets.md) · [GitHub](https://github.com/OWASP/wrongsecrets)
 
 #### 🖥️ OWASP secureCodeBox
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 994<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 994<br>
 **Qué es:** Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en Kubernetes para automatizar análisis continuos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `helm --namespace securecodebox-system upgrade --install --create-namespace securecodebox-operator oci://ghcr.io/securecodebox/helm/operator` (comprobar los pasos completos en la ficha).<br>
@@ -5507,7 +5507,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/peass-ng.md) · [GitHub](https://github.com/peass-ng/PEASS-ng)
 
 #### 🖥️ Evilginx2
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 15.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 15.9k<br>
 **Qué es:** Proxy de phishing que captura credenciales y cookies de sesión (bypass MFA) en simulaciones de ingeniería social autorizadas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/kgretzky/evilginx2/blob/master/README.md); no se deduce un paquete por el nombre.<br>
@@ -5534,7 +5534,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/atomic-red-team.md) · [GitHub](https://github.com/redcanaryco/atomic-red-team)
 
 #### 🖥️ Sliver
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 12.3k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 12.3k<br>
 **Qué es:** Framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y canales mTLS/WireGuard/HTTP/DNS.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `curl https://sliver.sh/install|sudo bash` (comprobar los pasos completos en la ficha).<br>
@@ -5543,7 +5543,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/sliver.md) · [GitHub](https://github.com/BishopFox/sliver)
 
 #### 🖥️ CALDERA
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 7.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 7.5k<br>
 **Qué es:** Framework Apache de emulación de adversario automatizado: agentes, adversarios ATT&CK y operaciones controladas desde web.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker run -p 8888:8888 ghcr.io/apache/caldera:latest` (comprobar los pasos completos en la ficha).<br>
@@ -5552,7 +5552,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/caldera.md) · [GitHub](https://github.com/apache/caldera)
 
 #### 🖥️ Empire
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 5.4k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 5.4k<br>
 **Qué es:** Framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/BC-SECURITY/Empire.git` (comprobar los pasos completos en la ficha).<br>
@@ -5570,7 +5570,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/ligolo-ng.md) · [GitHub](https://github.com/nicocha30/ligolo-ng)
 
 #### 🖥️ Mythic
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 4.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 4.9k<br>
 **Qué es:** Framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/its-a-feature/Mythic/blob/master/README.md); no se deduce un paquete por el nombre.<br>
@@ -5599,7 +5599,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/impacket.md) · [GitHub](https://github.com/fortra/impacket)
 
 #### 📂 GOAD
-**Etiquetas:** Ejecución 🏠 local · Rol 📂 catálogo/recurso · Setup hard · ⭐ 8.6k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 📂 catálogo/recurso · Setup 🟠 difícil · ⭐ 8.6k<br>
 **Qué es:** Lab Active Directory vulnerable (Orange Cyberdefense) para practicar ataques AD en VMs locales aisladas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/Orange-Cyberdefense/GOAD/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -5700,7 +5700,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/sigma.md) · [GitHub](https://github.com/SigmaHQ/sigma)
 
 #### 🧩 ModSecurity
-**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup hard · ⭐ 9.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟠 difícil · ⭐ 9.9k<br>
 **Qué es:** Motor WAF de código abierto (libmodsecurity v3) que inspecciona peticiones HTTP con reglas SecLang como el OWASP Core Rule Set.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/owasp-modsecurity/ModSecurity ModSecurity` (comprobar los pasos completos en la ficha).<br>
@@ -5709,7 +5709,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/modsecurity.md) · [GitHub](https://github.com/owasp-modsecurity/ModSecurity)
 
 #### 🖥️ Zeek
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 8.2k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 8.2k<br>
 **Qué es:** Analizador de tráfico de red (ex Bro): telemetría rica de protocolos para caza de amenazas y forense de red.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone --recursive https://github.com/zeek/zeek` (comprobar los pasos completos en la ficha).<br>
@@ -5718,7 +5718,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/zeek.md) · [GitHub](https://github.com/zeek/zeek)
 
 #### 🖥️ Arkime
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 7.6k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 7.6k<br>
 **Qué es:** Captura e indexación de PCAP a escala (ex Moloch) con UI de búsqueda para NSM/forense de red.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/arkime/arkime` (comprobar los pasos completos en la ficha).<br>
@@ -5727,7 +5727,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/arkime.md) · [GitHub](https://github.com/arkime/arkime)
 
 #### 🖥️ Suricata
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 6.9k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 6.9k<br>
 **Qué es:** IDS/IPS y motor de inspección de tráfico de red de referencia (OISF): firmas, protocolos y captura a alta velocidad.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/OISF/suricata/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -5736,7 +5736,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/suricata.md) · [GitHub](https://github.com/OISF/suricata)
 
 #### 🖥️ Security Onion
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 5k<br>
 **Qué es:** Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y sensores; pesada en recursos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/Security-Onion-Solutions/securityonion/blob/3/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -5772,7 +5772,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/detection-rules.md) · [GitHub](https://github.com/elastic/detection-rules)
 
 #### 🖥️ Shuffle
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 2.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 2.5k<br>
 **Qué es:** SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de seguridad vía workflows.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker compose up -d opensearch backend` (comprobar los pasos completos en la ficha).<br>
@@ -5836,7 +5836,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/syft.md) · [GitHub](https://github.com/anchore/syft)
 
 #### 🖥️ Falco
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 9.6k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 9.6k<br>
 **Qué es:** Runtime security para contenedores y Linux: reglas que alertan sobre syscalls anómalas en nodos y clústeres Kubernetes.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/falcosecurity/falco/blob/master/README.md); no se deduce un paquete por el nombre.<br>
@@ -6304,7 +6304,7 @@ claude` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/volatility3.md) · [GitHub](https://github.com/volatilityfoundation/volatility3)
 
 #### 🖥️ Velociraptor
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 4.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 4.5k<br>
 **Qué es:** EDR/IR open source para recolección forense a escala: consultas VQL sobre endpoints Windows, Linux y macOS.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/Velocidex/velociraptor.git` (comprobar los pasos completos en la ficha).<br>
@@ -6342,7 +6342,7 @@ claude` (comprobar los pasos completos en la ficha).<br>
 ### Inteligencia de amenazas
 
 #### ⚙️ OpenCTI
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 10.4k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 10.4k<br>
 **Qué es:** Plataforma de threat intel orientada a grafos (Filigran): Community Edition Apache-2.0; Enterprise añade playbooks, SSO, IA y más bajo licencia EE.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `sudo docker compose up -d` (comprobar los pasos completos en la ficha).<br>
@@ -6351,7 +6351,7 @@ claude` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/opencti.md) · [GitHub](https://github.com/OpenCTI-Platform/opencti)
 
 #### ⚙️ MISP
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 6.7k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 6.7k<br>
 **Qué es:** Plataforma de intercambio de threat intelligence: eventos, IOCs, taxonomías y sincronización entre organizaciones.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/MISP/MISP/blob/2.5/README.md); no se deduce un paquete por el nombre.<br>
@@ -6459,12 +6459,12 @@ docker compose -f docker-compose.dev.yml up -d
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 567<br>
 **Qué es:** Instrucciones y scripts que guían a Claude Code para construir un bot de WhatsApp; el bot resultante necesita sus propios proveedores y credenciales.<br>
 **Acceso:** API de IA necesaria · El coste depende del proveedor o la ruta<br>
-**Comando documentado:** `git clone https://github.com/Hainrixz/whatsapp-agentkit.git
+**Comando documentado:** `git clone https://github.com/soyenriquerocha/whatsapp-agentkit.git
 cd whatsapp-agentkit
 bash start.sh` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar un asistente de preguntas frecuentes; Diseñar una consulta de horarios en un número de prueba — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [chatwoot](human/fichas/chatwoot.md) · [coolify](human/fichas/coolify.md)<br>
-**Más:** [ficha completa](human/fichas/whatsapp-agentkit.md) · [GitHub](https://github.com/Hainrixz/whatsapp-agentkit)
+**Más:** [ficha completa](human/fichas/whatsapp-agentkit.md) · [GitHub](https://github.com/soyenriquerocha/whatsapp-agentkit)
 
 ### Chatbots y asistentes conversacionales
 
@@ -6525,7 +6525,7 @@ bash start.sh` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/mattermost.md) · [GitHub](https://github.com/mattermost/mattermost)
 
 #### ⚙️ Zulip
-**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup hard · ⭐ 26.2k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol ⚙️ plataforma · Setup 🟠 difícil · ⭐ 26.2k<br>
 **Qué es:** Chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install zulip` (comprobar los pasos completos en la ficha).<br>
@@ -7435,7 +7435,7 @@ deeptutor start    # starts backend + frontend` (comprobar los pasos completos e
 **Qué es:** Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/open-jarvis/OpenJarvis/releases); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios — **Evita si:** necesitas una herramienta estable y auditada para datos sensibles<br>
+**Elige si:** quieres probar primero una conversación con un modelo local y decidir después qué servicios conectar — **Evita si:** necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores<br>
 **Más:** [ficha completa](human/fichas/openjarvis.md) · [GitHub](https://github.com/open-jarvis/OpenJarvis)
 
 #### 🖥️ OpenBot
@@ -8003,7 +8003,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Arranque:** [Instrucciones originales](https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
+**Elige si:** necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida — **Evita si:** esperas que la pasarela incluya el coste del modelo al que envías la solicitud<br>
 **Más:** [ficha completa](human/fichas/portkey-gateway.md) · [GitHub](https://github.com/Portkey-AI/gateway)
 
 #### ⚙️ Xinference
@@ -8066,7 +8066,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://gptcache.readthedocs.io); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** recibes distintas formulaciones de una misma pregunta y puedes medir cuándo sería incorrecto reutilizar la respuesta — **Evita si:** un cambio pequeño de fecha, usuario o contexto modifica la respuesta correcta<br>
 **Más:** [ficha completa](human/fichas/gptcache.md) · [GitHub](https://github.com/zilliztech/GPTCache)
 
 #### 📚 LLMLingua
@@ -8074,7 +8074,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://llmlingua.com/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Elige si:** tu entrada es larga y puedes comprobar si tras comprimirla se conservan instrucciones esenciales — **Evita si:** cada palabra del texto original debe llegar intacta al modelo<br>
 **Más:** [ficha completa](human/fichas/llmlingua.md) · [GitHub](https://github.com/microsoft/LLMLingua)
 
 #### 📚 HarnessMinusMinus
@@ -8558,7 +8558,7 @@ Motores de consulta, tablas, notebooks y aplicaciones de datos. Empieza por un a
 **Más:** [ficha completa](human/fichas/pandas.md) · [GitHub](https://github.com/pandas-dev/pandas)
 
 #### 🧩 Apache Spark
-**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup hard · ⭐ 44.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟠 difícil · ⭐ 44.5k<br>
 **Qué es:** Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y DataFrames, streaming, machine learning (MLlib) y API de pandas sobre Spark.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/apache/spark/blob/master/README.md); no se deduce un paquete por el nombre.<br>
@@ -8958,7 +8958,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://open-reality.io/mcp); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo — **Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP<br>
+**Elige si:** quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena — **Evita si:** solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js<br>
 **Más:** [ficha completa](human/fichas/openreality.md) · [GitHub](https://github.com/reality-opened/openreality)
 
 #### 📂 awesome-cad
@@ -8975,13 +8975,13 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/cpppppp7/video2threejs/blob/4c3869e2e4338283c32c56dc9f371fef371dd447/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla — **Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta<br>
+**Elige si:** quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales — **Evita si:** necesitas convertir automáticamente cualquier video en una escena 3D<br>
 **Más:** [ficha completa](human/fichas/video2threejs.md) · [GitHub](https://github.com/cpppppp7/video2threejs)
 
 ### Física y simulación
 
 #### 📚 Genesis World
-**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup hard · ⭐ 30.2k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟠 difícil · ⭐ 30.2k<br>
 **Qué es:** Plataforma de simulación para IA física y robótica con motor multifísica unificado (rígidos, FEM, MPM, fluidos), render fotorrealista y paralelismo masivo en GPU.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install genesis-world` (comprobar los pasos completos en la ficha).<br>
@@ -9030,7 +9030,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/NVlabs/motionbricks/blob/54fc563aeaaf819a753d72cc9fdc6713989cdd43/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales — **Evita si:** no quieres preparar modelos, dependencias y hardware propios<br>
+**Elige si:** quieres estudiar el paso entre dos poses de un personaje en una escena de prueba — **Evita si:** necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado<br>
 **Más:** [ficha completa](human/fichas/motionbricks.md) · [GitHub](https://github.com/NVlabs/motionbricks)
 
 #### 🎨 Robotics for Antigravity
@@ -9038,7 +9038,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.<br>
 **Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/google-deepmind/robotics-antigravity-plugin/blob/3dde33820355c70fe8d8e33e42707cdcb742ceb4/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio — **Evita si:** tu objetivo es controlar directamente un dispositivo físico<br>
 **Más:** [ficha completa](human/fichas/robotics-antigravity-plugin.md) · [GitHub](https://github.com/google-deepmind/robotics-antigravity-plugin)
 
 ---
@@ -9267,11 +9267,11 @@ cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/` (comp
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 24<br>
 **Qué es:** Plugin de dirección de arte para Claude Code: prepara fotos de producto, UGC y anuncios con proveedores de imagen o video.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
-**Comando documentado:** `/plugin marketplace add Hainrixz/creative-architect
+**Comando documentado:** `/plugin marketplace add soyenriquerocha/creative-architect
 /plugin install creative-architect@creative-architect` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una foto de producto; Planificar un anuncio UGC — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [HyperFrames](human/fichas/hyperframes.md) · [remotion](human/fichas/remotion.md)<br>
-**Más:** [ficha completa](human/fichas/creative-architect.md) · [GitHub](https://github.com/Hainrixz/creative-architect)
+**Más:** [ficha completa](human/fichas/creative-architect.md) · [GitHub](https://github.com/soyenriquerocha/creative-architect)
 
 ### Escritura y calidad de texto
 
@@ -9349,7 +9349,7 @@ claude plugin install financial-analysis@claude-for-financial-services` (comprob
 **Qué es:** Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://claude.com/plugins); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** buscas un procedimiento de ventas o soporte que puedas probar con información ficticia — **Evita si:** necesitas consultar un sistema interno cuyo conector aún no tienes autorizado<br>
 **Más:** [ficha completa](human/fichas/knowledge-work-plugins.md) · [GitHub](https://github.com/anthropics/knowledge-work-plugins)
 
 #### 🎨 claude-seo
@@ -9368,7 +9368,7 @@ claude plugin install financial-analysis@claude-for-financial-services` (comprob
 **Qué es:** Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/AgriciDaniel/claude-ads/blob/fc3908e786c318776df89a3a098333da377364be/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** quieres revisar un informe de campaña antes de decidir qué cambios autorizar — **Evita si:** esperas que un informe por sí solo modifique anuncios o presupuestos<br>
 **Más:** [ficha completa](human/fichas/claude-ads.md) · [GitHub](https://github.com/AgriciDaniel/claude-ads)
 
 #### 🎨 skills
@@ -9425,7 +9425,7 @@ cd arcads-claude-code` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/Shopify/Shopify-AI-Toolkit/blob/0388268a61051d1e8400996a58b0e3590c1e1500/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** estás creando un tema o una aplicación y necesitas contrastar una decisión con la documentación de Shopify — **Evita si:** quieres operar una tienda real sin configurar sus cuentas y permisos<br>
 **Más:** [ficha completa](human/fichas/shopify-ai-toolkit.md) · [GitHub](https://github.com/Shopify/Shopify-AI-Toolkit)
 
 ---
@@ -9550,7 +9550,7 @@ pip install -e .` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/mediapipe.md) · [GitHub](https://github.com/google-ai-edge/mediapipe)
 
 #### 📚 Detectron2
-**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup hard · ⭐ 35k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟠 difícil · ⭐ 35k<br>
 **Qué es:** Biblioteca de Meta AI para detección de objetos y segmentación (instancias, panóptica, keypoints) sobre PyTorch, con un zoo de modelos preentrenados.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `python -m pip install 'git+https://github.com/facebookresearch/detectron2.git'` (comprobar los pasos completos en la ficha).<br>
@@ -9938,7 +9938,7 @@ pipecat init` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/livekit-agents.md) · [GitHub](https://github.com/livekit/agents)
 
 #### 📚 TEN Framework
-**Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup hard · ⭐ 11.2k<br>
+**Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup 🟠 difícil · ⭐ 11.2k<br>
 **Qué es:** Framework para agentes de voz conversacionales en tiempo real, con grafo de extensiones (ASR, LLM, TTS, VAD, turnos), diseñador visual y ejemplos listos.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Comando documentado:** `docker compose up -d` (comprobar los pasos completos en la ficha).<br>
@@ -9982,7 +9982,7 @@ uv run acestep` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/ace-step-1-5.md) · [GitHub](https://github.com/ACE-Music/ACE-Step-1.5)
 
 #### 🧩 YuE2
-**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup hard · ⭐ 13.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟠 difícil · ⭐ 13.5k<br>
 **Qué es:** Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/multimodal-art-projection/YuE.git` (comprobar los pasos completos en la ficha).<br>
@@ -10229,7 +10229,7 @@ claude plugin install lemo-opuscar@lemolab` (comprobar los pasos completos en la
 **Qué es:** Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/kajisho5/ffmpeg-skill/blob/c559cb5fcbfbb37b8a48165b0c49e6bdfa674883/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Recortar un anuncio de prueba a quince segundos.; Reencuadrar una toma propia para formato vertical — **Evita si:** no usas un agente compatible con skills<br>
+**Elige si:** necesitas repetir un recorte o reencuadre y revisar los parámetros usados — **Evita si:** buscas generar imágenes nuevas en lugar de transformar un archivo existente<br>
 **Combina con:** [FFmpeg](human/fichas/ffmpeg.md)<br>
 **Más:** [ficha completa](human/fichas/ffmpeg-skill.md) · [GitHub](https://github.com/kajisho5/ffmpeg-skill)
 
@@ -10314,7 +10314,7 @@ codex plugin add remotion-superpowers@remotion-superpowers` (comprobar los pasos
 **Qué es:** Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/heygen-com/hyperframes-launches/blob/d7ac35069d74a3a437780579b3b7fe2f3eeace5f/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena — **Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta<br>
+**Elige si:** quieres estudiar cómo se coordinan textos y gráficos en un lanzamiento — **Evita si:** buscas materiales audiovisuales con autorización general de reutilización<br>
 **Combina con:** [HyperFrames](human/fichas/hyperframes.md)<br>
 **Más:** [ficha completa](human/fichas/hyperframes-launches.md) · [GitHub](https://github.com/heygen-com/hyperframes-launches)
 
@@ -10665,7 +10665,7 @@ playwright-cli --help` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/lightpanda.md) · [GitHub](https://github.com/lightpanda-io/browser)
 
 #### 🖥️ Ladybird
-**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup hard · ⭐ 67.2k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🖥️ app · Setup 🟠 difícil · ⭐ 67.2k<br>
 **Qué es:** Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Chromium, WebKit ni Gecko; aún en pre-alfa.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/LadybirdBrowser/ladybird/blob/master/README.md); no se deduce un paquete por el nombre.<br>
@@ -10674,7 +10674,7 @@ playwright-cli --help` (comprobar los pasos completos en la ficha).<br>
 **Más:** [ficha completa](human/fichas/ladybird.md) · [GitHub](https://github.com/LadybirdBrowser/ladybird)
 
 #### 🧩 Servo
-**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup hard · ⭐ 38.5k<br>
+**Etiquetas:** Ejecución 🏠 local · Rol 🧩 motor/runtime · Setup 🟠 difícil · ⭐ 38.5k<br>
 **Qué es:** Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; prototipo de la Linux Foundation Europe.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/servo/servo/blob/main/README.md); no se deduce un paquete por el nombre.<br>
@@ -10682,21 +10682,21 @@ playwright-cli --help` (comprobar los pasos completos en la ficha).<br>
 **Combina con:** [Selenium](human/fichas/selenium.md) · [WebdriverIO](human/fichas/webdriverio.md) · [mitmproxy](human/fichas/mitmproxy.md)<br>
 **Más:** [ficha completa](human/fichas/servo.md) · [GitHub](https://github.com/servo/servo)
 
-#### 📚 Camoufox
+#### 📚 Camoucat (antes Camoufox)
 **Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 13.3k<br>
 **Qué es:** Navegador basado en Firefox para scraping y agentes que genera una identidad de dispositivo coherente en cada arranque y se controla con Playwright.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `pip install -U "camoufox[geoip]"` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: automatizar navegación en sitios propios o autorizados que bloquean navegadores headless; probar cómo responde tu web a distintas huellas de navegador — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
 **Combina con:** [playwright](human/fichas/playwright.md) · [crawlee-python](human/fichas/crawlee-python.md) · [crawlee](human/fichas/crawlee.md)<br>
-**Más:** [ficha completa](human/fichas/camoufox.md) · [GitHub](https://github.com/daijro/camoufox)
+**Más:** [ficha completa](human/fichas/camoufox.md) · [GitHub](https://github.com/daijro/camoucat)
 
 #### 🧩 Kitesurf
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 🧩 motor/runtime · Setup 🔴 pesado · ⭐ 2.6k<br>
 **Qué es:** Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://kitesurf.dev/); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado — **Evita si:** no quieres preparar modelos, dependencias y hardware propios<br>
+**Elige si:** quieres detectar diferencias al representar una página sencilla en un entorno de prueba — **Evita si:** necesitas garantizar que todas las páginas se verán igual que en un navegador de producción<br>
 **Más:** [ficha completa](human/fichas/kitesurf.md) · [GitHub](https://github.com/cloudflare/kitesurf)
 
 ### Directorios y recursos de navegador

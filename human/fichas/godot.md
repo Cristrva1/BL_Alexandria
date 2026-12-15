@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — instalación simple, pero crear juegos exige aprender el motor y GDScript · corregido a mano
 
-**Puntuación de calidad** 77/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 78/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Motores de videojuegos**: Godot Engine ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Godot Engine** (esta ficha) ⭐ recomendado | 77 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
+| 1 | **Godot Engine** (esta ficha) ⭐ recomendado | 78 | Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas. |
 | 2 | [Bevy](bevy.md) | 66 | Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS. |
 
 ## Acceso, coste y equipo

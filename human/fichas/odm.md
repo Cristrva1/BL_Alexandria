@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Fotogrametría con drones**: ODM ocupa la posición 2 de 2 (alternativa)
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [WebODM](webodm.md) ⭐ recomendado | 61 | Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal. |
-| 2 | **ODM** (esta ficha) | 58 | Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores. |
+| 2 | **ODM** (esta ficha) | 57 | Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores. |
 
 ## Acceso, coste y equipo
 

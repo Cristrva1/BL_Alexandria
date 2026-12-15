@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP); requiere programar con él
 
-**Puntuación de calidad** 41/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 40/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.
+Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.
 
 ## ¿Qué hace?
 
-Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.
+Relaciona una pregunta con las notas de la bóveda y ayuda a mantener sus referencias y contenido.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo..
 
-**Qué comprobar:** El asistente encuentra la nota relevante y muestra qué documento utilizó..
+**Qué comprobar:** De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta | necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo |
 
-**Limitaciones:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

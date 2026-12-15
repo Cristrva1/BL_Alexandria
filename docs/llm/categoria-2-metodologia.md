@@ -19,24 +19,24 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `spec-kit` | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | 1 Básico | 76 | MIT (OSI permisiva) | recomendado |
-| `ponytail` | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
-| `ecc` | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `ponytail` | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
+| `ecc` | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 68 | MIT (OSI permisiva) | recomendado |
 | `elephant-goldfish-model` | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `skills` | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 68 | MIT (OSI permisiva) | sin grupo |
+| `gstack` | Conjunto de skills y herramientas para organizar planificación, implementación… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
 | `book-to-skill` | Herramientas para convertir un libro técnico en PDF en una skill que un agente… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `gstack` | Conjunto de skills y herramientas para organizar planificación, implementación… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `agent-skills` | Colección de Addy Osmani con skills de ingeniería para especificar, planificar… | 1 Básico | 61 | MIT (OSI permisiva) | alternativa |
-| `skills` | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
-| `bmad-method` | Metodología ágil con agentes especializados (analista, PM, arquitecto, dev)… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
-| `superpowers` | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
+| `agent-skills` | Colección de Addy Osmani con skills de ingeniería para especificar, planificar… | 1 Básico | 60 | MIT (OSI permisiva) | alternativa |
+| `bmad-method` | Metodología ágil con agentes especializados (analista, PM, arquitecto, dev)… | 1 Básico | 59 | MIT (OSI permisiva) | alternativa |
 | `codex-plugin-cc` | Plugin oficial de OpenAI para usar Codex desde Claude Code en revisiones y… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `superpowers` | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 56 | MIT (OSI permisiva) | alternativa |
 | `openclaw-agent-skills` | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 | `claude-token-efficient` | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
 | `andrej-karpathy-skills` | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
-| `shadcn-improve` | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 45 | MIT (OSI permisiva) | sin grupo |
+| `shadcn-improve` | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
 | `agent-toolkit` | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code… | 1 Básico | 43 | MIT (OSI permisiva) | sin grupo |
-| `humans-md-plugins` | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `grok-plugin-claude-code` | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 34 | MIT (OSI permisiva) | sin grupo |
-| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
+| `humans-md-plugins` | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 33 | — (sin licencia detectada) | sin grupo |
+| `grok-plugin-claude-code` | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 33 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Ponytail (`ponytail`)
 
-- **Repo:** https://github.com/DietrichGebert/ponytail · MIT · nivel 1 · 73/100
+- **Repo:** https://github.com/DietrichGebert/ponytail · MIT · nivel 1 · 71/100
 - **Qué es:** Skill de DietrichGebert (MIT) que hace que el agente escriba solo el código necesario. Sus benchmarks son del propio proyecto.
 - **Cuándo elegirlo:** Casos: Revisar deuda técnica y detectar código que se puede eliminar; Evaluar alternativas sencillas antes de crear una abstracción nueva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible;  proyecto donde comparar un cambio pequeño; hardware prerequisites; API de IA: no; Agente compatible; proyecto donde comparar un cambio pequeño.
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ECC (`ecc`)
 
-- **Repo:** https://github.com/affaan-m/ECC · MIT · nivel 2 · 70/100 · recomendado en «Metodologías y harness para agentes de código»
+- **Repo:** https://github.com/affaan-m/ECC · MIT · nivel 2 · 68/100 · recomendado en «Metodologías y harness para agentes de código»
 - **Qué es:** ECC, de affaan-m, se presenta como un «sistema operativo de harness» para agentes (MIT). Es open core: el producto ECC Pro es una GitHub App de pago para repositorios privados. Tiene un solo mantenedor financiado por patrocinadores.
 - **Cuándo elegirlo:** Casos: Configurar convenciones, skills y comprobaciones para un equipo; Probar una mejora de contexto sin activar todos los componentes.
 - **Requisitos:** nivel 2: preparación pesada, se instala dentro de un agente (skill, plugin o MCP); Node.js compatible;  Git y cliente que elegirá el instalador; hardware prerequisites; API de IA: no; Node.js compatible; Git y cliente que elegirá el instalador.
@@ -99,6 +99,35 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `spec-kit`
 - **Riesgos y avisos:** El repositorio de Google declara que no es un producto con soporte oficial; cada host tiene una guía propia.
 
+### skills (`skills`)
+
+- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 68/100
+- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
+- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
+- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
+- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
+- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
+
+### gstack (`gstack`)
+
+- **Repo:** https://github.com/garrytan/gstack · MIT · nivel 2 · 66/100 · alternativa en «Metodologías y harness para agentes de código»
+- **Qué es:** «Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Ofrece un canal estable de versiones.
+- **Cuándo elegirlo:** Casos: Preparar una revisión de producto antes de implementar; Abrir un navegador de prueba para revisar una interfaz propia.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Git, Bun y cliente autenticado;  en Windows revisar Git Bash o WSL y Node.js; hardware prerequisites; API de IA: no; Git, Bun y cliente autenticado; en Windows revisar Git Bash o WSL y Node.js.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/garrytan/gstack/blob/main/README.md
+
+  ```bash
+  git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack
+  cd ~/gstack && ./setup --host auto      # or: ./setup --host codex
+  ./setup --status                         # one row per install: host, tier, scope, version, path
+  ```
+- **Primera prueba propuesta (no ejecutada):** Consulta el estado de instalación y prueba una revisión o planificación sobre un cambio pequeño Éxito: El estado indica el host y puedes revisar el resultado de la skill elegida
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `opencode` [20/terminal]
+- **Alternativas:** `ecc`, `agent-skills`, `superpowers`
+- **Riesgos y avisos:** Alternativas (elige una): superpowers, ecc. Los hosts Codex y Antigravity aparecen como experimentales y con comprobaciones advisory; no se equiparan a la ruta completa de Claude Code.
+
 ### book-to-skill (`book-to-skill`)
 
 - **Repo:** https://github.com/virgiliojr94/book-to-skill · MIT · nivel 2 · 64/100
@@ -115,27 +144,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `docling` [13/conversion], `claude-code` [20/terminal], `hermes-agent` [21/asistentes]
 - **Riesgos y avisos:** Convierte solo libros cuyos derechos tengas: la skill generada contiene el contenido del libro. La portabilidad corresponde al estándar Agent Skills; empieza con material propio y revisa qué contenido puede redistribuirse.
 
-### gstack (`gstack`)
-
-- **Repo:** https://github.com/garrytan/gstack · MIT · nivel 2 · 64/100 · alternativa en «Metodologías y harness para agentes de código»
-- **Qué es:** «Fábrica de software» de código abierto (MIT) de Garry Tan, presidente y CEO de Y Combinator, que convierte Claude Code y otros agentes en un equipo de ingeniería virtual. Ofrece un canal estable de versiones.
-- **Cuándo elegirlo:** Casos: Preparar una revisión de producto antes de implementar; Abrir un navegador de prueba para revisar una interfaz propia.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Git, Bun y cliente autenticado;  en Windows revisar Git Bash o WSL y Node.js; hardware prerequisites; API de IA: no; Git, Bun y cliente autenticado; en Windows revisar Git Bash o WSL y Node.js.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/garrytan/gstack/blob/main/README.md
-
-  ```bash
-  git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack
-  cd ~/gstack && ./setup --host auto      # or: ./setup --host codex
-  ./setup --status                         # one row per install: host, tier, scope, version, path
-  ```
-- **Primera prueba propuesta (no ejecutada):** Consulta el estado de instalación y prueba una revisión o planificación sobre un cambio pequeño Éxito: El estado indica el host y puedes revisar el resultado de la skill elegida
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `opencode` [20/terminal]
-- **Alternativas:** `ecc`, `agent-skills`, `superpowers`
-- **Riesgos y avisos:** Alternativas (elige una): superpowers, ecc. Los hosts Codex y Antigravity aparecen como experimentales y con comprobaciones advisory; no se equiparan a la ruta completa de Claude Code.
-
 ### Agent Skills (Addy Osmani) (`agent-skills`)
 
-- **Repo:** https://github.com/addyosmani/agent-skills · MIT · nivel 1 · 61/100 · alternativa en «Metodologías y harness para agentes de código»
+- **Repo:** https://github.com/addyosmani/agent-skills · MIT · nivel 1 · 60/100 · alternativa en «Metodologías y harness para agentes de código»
 - **Qué es:** Skills de ingeniería de Addy Osmani (MIT) para agentes de código, centradas en procesos de nivel producción. Activas (0.6.19).
 - **Cuándo elegirlo:** Casos: Preparar una especificación antes de escribir una funcionalidad; Revisar un diff con criterios de calidad y pruebas.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node.js y un agente compatible;  instalar solo las skills necesarias; hardware prerequisites; API de IA: no; Node.js y un agente compatible; instalar solo las skills necesarias.
@@ -150,20 +161,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ecc`, `gstack`, `superpowers`
 - **Riesgos y avisos:** Alternativa (elige una): superpowers. Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos….
 
-### skills (`skills`)
-
-- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 61/100
-- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
-- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
-- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
-- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
-- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
-
 ### BMAD Method (`bmad-method`)
 
-- **Repo:** https://github.com/bmad-code-org/BMAD-METHOD · MIT · nivel 1 · 57/100 · alternativa en «Desarrollo guiado por especificaciones»
+- **Repo:** https://github.com/bmad-code-org/BMAD-METHOD · MIT · nivel 1 · 59/100 · alternativa en «Desarrollo guiado por especificaciones»
 - **Qué es:** BMad Method es un marco de «desarrollo ágil dirigido por IA» de bmad-code-org. El README declara licencia MIT, aunque GitHub la marca como NOASSERTION.
 - **Cuándo elegirlo:** Casos: Convertir una idea de producto en un primer cambio acotado; Revisar requisitos y decisiones antes de implementar una función.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node.js, Git y uv;  cliente compatible con Agent Skills; hardware prerequisites; API de IA: no; Node.js, Git y uv; cliente compatible con Agent Skills.
@@ -177,18 +177,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `skillspector` [16/skills]
 - **Alternativas:** `spec-kit`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): spec-kit. Usa la v6.12 si necesitas estabilidad. El README distingue la versión estable del preview V7. Los comandos seleccionados son del preview: pueden cambiar y no deben mezclarse con la guía estable.
-
-### superpowers (`superpowers`)
-
-- **Repo:** https://github.com/obra/superpowers · MIT · nivel 1 · 57/100 · alternativa en «Metodologías y harness para agentes de código»
-- **Qué es:** Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Prime Radiant ofrece soporte comercial.
-- **Cuándo elegirlo:** Casos: Dividir una funcionalidad en tareas que se puedan verificar; Trabajar con pruebas y revisión antes de cerrar un cambio.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Cliente compatible;  proyecto pequeño o carpeta de prueba; hardware prerequisites; API de IA: no; Cliente compatible; proyecto pequeño o carpeta de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `/plugin install superpowers@claude-plugins-official` — fuente: https://github.com/obra/superpowers/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Describe una mejora sencilla y revisa la fase de definición y planificación Éxito: El agente muestra una propuesta acotada antes de cambiar archivos
-- **Combina con:** `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `gemini-cli` [20/terminal], `hermes-agent` [21/asistentes], `claude-code` [20/terminal]
-- **Alternativas:** `ecc`, `gstack`, `agent-skills`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): agent-skills, ecc, gstack. Se quitaron awesome-claude-code y agent-toolkit porque no hay integración. Claude Code, Codex y Antigravity tienen rutas de instalación propias en el README.
 
 ### codex-plugin-cc (`codex-plugin-cc`)
 
@@ -206,6 +194,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pide revisar un diff pequeño mediante el comando del plugin y examina su informe Éxito: La delegación devuelve una revisión atribuible al proceso de Codex
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `grok-plugin-claude-code`
 - **Riesgos y avisos:** No es una skill que se instala dentro de Codex: es un puente desde Claude Code hacia el CLI de Codex.
+
+### superpowers (`superpowers`)
+
+- **Repo:** https://github.com/obra/superpowers · MIT · nivel 1 · 56/100 · alternativa en «Metodologías y harness para agentes de código»
+- **Qué es:** Metodología completa de desarrollo para agentes de código de Jesse Vincent y Prime Radiant (MIT), basada en skills combinables. Prime Radiant ofrece soporte comercial.
+- **Cuándo elegirlo:** Casos: Dividir una funcionalidad en tareas que se puedan verificar; Trabajar con pruebas y revisión antes de cerrar un cambio.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Cliente compatible;  proyecto pequeño o carpeta de prueba; hardware prerequisites; API de IA: no; Cliente compatible; proyecto pequeño o carpeta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `/plugin install superpowers@claude-plugins-official` — fuente: https://github.com/obra/superpowers/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Describe una mejora sencilla y revisa la fase de definición y planificación Éxito: El agente muestra una propuesta acotada antes de cambiar archivos
+- **Combina con:** `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `gemini-cli` [20/terminal], `hermes-agent` [21/asistentes], `claude-code` [20/terminal]
+- **Alternativas:** `ecc`, `gstack`, `agent-skills`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): agent-skills, ecc, gstack. Se quitaron awesome-claude-code y agent-toolkit porque no hay integración. Claude Code, Codex y Antigravity tienen rutas de instalación propias en el README.
 
 ### OpenClaw Agent Skills (`openclaw-agent-skills`)
 
@@ -252,13 +252,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Improve de shadcn (`shadcn-improve`)
 
-- **Repo:** https://github.com/shadcn/improve · MIT · nivel 2 · 45/100
-- **Qué es:** Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.
-- **Cuándo elegirlo:** Casos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables. Evítalo si no usas un agente compatible con skills.
+- **Repo:** https://github.com/shadcn/improve · MIT · nivel 2 · 46/100
+- **Qué es:** Un método para convertir una revisión de código en un plan que otra sesión de trabajo pueda aplicar.
+- **Cuándo elegirlo:** Quieres que un modelo analice el código y otro implemente los cambios tras tu revisión. Evítalo si necesitas aplicar correcciones directamente sin revisar un plan intermedio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); API de IA: no; Un agente con soporte de skills y un repositorio desechable o una copia de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/shadcn/improve/blob/cac56e1ebd3c279aa9153616cfeac7b174ab90f9/README.md
-- **Primera prueba propuesta (no ejecutada):** Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios. Éxito: El plan nombra archivos, cambios propuestos y una forma de comprobarlos.
-- **Riesgos y avisos:** Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo.
+- **Primera prueba propuesta (no ejecutada):** Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios. Éxito: El plan identifica los archivos, la corrección y su prueba, y el módulo conserva el contenido original.
+- **Riesgos y avisos:** Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo. La revisión fue documental.
 
 ### agent-toolkit (`agent-toolkit`)
 
@@ -273,17 +273,28 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### HUMANS.md Plugins (`humans-md-plugins`)
 
-- **Repo:** https://github.com/cmdai-hq/humans-md-plugins · Apache-2.0 · nivel 2 · 43/100
-- **Qué es:** Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.
-- **Cuándo elegirlo:** Casos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles. Evítalo si no usas un agente compatible con skills.
+- **Repo:** https://github.com/cmdai-hq/humans-md-plugins · Apache-2.0 · nivel 2 · 42/100
+- **Qué es:** Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.
+- **Cuándo elegirlo:** Repites las mismas preferencias al abrir sesiones en clientes compatibles. Evítalo si necesitas imponer permisos de acceso mediante una política técnica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); JavaScript, package.json; API de IA: no; Node.js 22.18 o posterior según el README, un anfitrión compatible y perfil de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://humansmd.dev/
-- **Primera prueba propuesta (no ejecutada):** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión. Éxito: El agente puede leer y explicar esa preferencia sin cargar notas reales.
-- **Riesgos y avisos:** El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles.
+- **Primera prueba propuesta (no ejecutada):** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión. Éxito: Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.
+- **Riesgos y avisos:** El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. La revisión fue documental.
+
+### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
+
+- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 33/100
+- **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
+- **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Estudia un hook sencillo de sesión y adapta una comprobación en una carpeta de prueba Éxito: El hook produce el evento o registro esperado al activar esa fase de la sesión
+- **Combina con:** `claude-code` [20/terminal], `ecc`, `claude-code-router` [23/serving]
+- **Riesgos y avisos:** Sin licencia: úsalo como referencia didáctica. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
 
 ### grok-plugin-claude-code (`grok-plugin-claude-code`)
 
-- **Repo:** https://github.com/zachdunn/grok-plugin-claude-code · MIT · nivel 1 · 34/100
+- **Repo:** https://github.com/zachdunn/grok-plugin-claude-code · MIT · nivel 1 · 33/100
 - **Qué es:** Plugin no oficial de zachdunn (MIT) para Claude Code que delega tareas en Grok CLI de xAI. Versión v0.2.0; último cambio en junio de 2026.
 - **Cuándo elegirlo:** Casos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: unconfirmed; Claude Code; Grok CLI instalado y autenticado; Node.js.
@@ -296,17 +307,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Ejecuta la comprobación setup del plugin antes de delegar una tarea de prueba Éxito: El diagnóstico confirma que puede localizar y utilizar el CLI de Grok
 - **Combina con:** `claude-code` [20/terminal], `codex-plugin-cc`, `codex` [20/terminal]
 - **Riesgos y avisos:** Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README.
-
-### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
-
-- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 32/100
-- **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
-- **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Estudia un hook sencillo de sesión y adapta una comprobación en una carpeta de prueba Éxito: El hook produce el evento o registro esperado al activar esa fase de la sesión
-- **Combina con:** `claude-code` [20/terminal], `ecc`, `claude-code-router` [23/serving]
-- **Riesgos y avisos:** Sin licencia: úsalo como referencia didáctica. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

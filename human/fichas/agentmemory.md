@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **Memoria persistente para agentes de código**: agentmemory ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [claude-mem](claude-mem.md) ⭐ recomendado | 74 | Si usas Claude Code y quieres que recuerde sesiones anteriores sin configurar nada más. |
-| 2 | [Engram](engram.md) | 62 | Si quieres memoria para agentes en un único binario Go con SQLite, sin servicios extra. |
-| 3 | **agentmemory** (esta ficha) | 52 | Si alternas entre varios agentes de código y quieres una memoria compartida entre ellos. |
+| 1 | [claude-mem](claude-mem.md) ⭐ recomendado | 76 | Si usas Claude Code y quieres que recuerde sesiones anteriores sin configurar nada más. |
+| 2 | [Engram](engram.md) | 59 | Si quieres memoria para agentes en un único binario Go con SQLite, sin servicios extra. |
+| 3 | **agentmemory** (esta ficha) | 54 | Si alternas entre varios agentes de código y quieres una memoria compartida entre ellos. |
 
 ## Acceso, coste y equipo
 

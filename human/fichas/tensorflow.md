@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — pip install; usarlo exige conocimientos de ML · corregido a mano
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,9 +49,9 @@ Grupo **Frameworks de deep learning**: tensorflow ocupa la posición 1 de 3 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **tensorflow** (esta ficha) ⭐ recomendado | 79 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
+| 1 | **tensorflow** (esta ficha) ⭐ recomendado | 77 | Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow. |
 | 2 | [PyTorch](pytorch.md) | 77 | Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general. |
-| 3 | [JAX](jax.md) | 64 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
+| 3 | [JAX](jax.md) | 67 | Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU. |
 
 ## Acceso, coste y equipo
 

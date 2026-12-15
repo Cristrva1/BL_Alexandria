@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,8 +48,8 @@ Grupo **Aprender LLM desde cero**: LLM Course ocupa la posición 2 de 2 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [LLMs from Scratch](llms-from-scratch.md) ⭐ recomendado | 71 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
-| 2 | **LLM Course** (esta ficha) | 53 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
+| 1 | [LLMs from Scratch](llms-from-scratch.md) ⭐ recomendado | 74 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
+| 2 | **LLM Course** (esta ficha) | 52 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
 
 ## Acceso, coste y equipo
 

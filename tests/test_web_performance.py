@@ -62,6 +62,7 @@ def test_catalog_budget_and_detail_integrity(site):
 
 
 @pytest.mark.parametrize("portable", [False, True])
+@pytest.mark.serie
 def test_mobile_home_search_back_and_direct_detail(site, server, portable):
     index = (site / "index.html").as_uri() if portable else server
     canonical = json.loads((site / "catalog.json").read_bytes())
@@ -104,6 +105,7 @@ def test_mobile_home_search_back_and_direct_detail(site, server, portable):
             browser.close()
 
 
+@pytest.mark.serie
 def test_failed_part_is_retried_without_mixing_versions(site, server):
     canonical = json.loads((site / "catalog.json").read_bytes())
     first = canonical["repos"][0]

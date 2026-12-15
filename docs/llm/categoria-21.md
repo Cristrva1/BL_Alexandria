@@ -19,21 +19,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `openclaw` | asistentes | Asistente personal de IA que corre en tus dispositivos y te atiende por… | 2 Intermedio | 83 | MIT (OSI permisiva) | recomendado |
-| `hermes-agent` | asistentes | Asistente de Nous Research con memoria, skills y herramientas; usa proveedores… | 2 Intermedio | 74 | MIT (OSI permisiva) | alternativa |
+| `hermes-agent` | asistentes | Asistente de Nous Research con memoria, skills y herramientas; usa proveedores… | 2 Intermedio | 77 | MIT (OSI permisiva) | alternativa |
+| `ruflo` | asistentes | Harness multiagente en Rust para Claude Code y Codex que coordina 100+ agentes… | 3 Avanzado | 73 | MIT (OSI permisiva) | sin grupo |
 | `deeptutor` | asistentes | Sistema de tutoría con agentes que personaliza el aprendizaje a partir de tus… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `ruflo` | asistentes | Harness multiagente en Rust para Claude Code y Codex que coordina 100+ agentes… | 3 Avanzado | 71 | MIT (OSI permisiva) | sin grupo |
-| `paperclip` | asistentes | Servidor y panel para organizar equipos de agentes con objetivos, tareas… | 3 Avanzado | 67 | MIT (OSI permisiva) | recomendado |
+| `paperclip` | asistentes | Servidor y panel para organizar equipos de agentes con objetivos, tareas… | 3 Avanzado | 68 | MIT (OSI permisiva) | recomendado |
 | `openbot` | asistentes | Espacio autoalojable de CopilotKit para compañeros de IA con navegador propio… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
-| `openjarvis` | asistentes | Crea un asistente personal con chat y flujos que pueden usar modelos locales… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `multica` | asistentes | Workspace para asignar y revisar trabajo de agentes de código mediante sus CLI… | 2 Intermedio | 56 | Apache-2.0 con condiciones adicionales (open-core) | alternativa |
-| `agentes-chat` | asistentes | Espacio de trabajo autoalojado con canales, mensajes y agentes de IA que… | 2 Intermedio | 49 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `hello-halo` | asistentes | Asistente de escritorio con manejo de archivos, navegador y rutas de acceso con… | 1 Básico | 49 | MIT con términos adicionales (OSI permisiva) | sin grupo |
-| `mercury-agent` | asistentes | Agente personal 24/7 con permisos estrictos, presupuesto de tokens y acceso por… | 1 Básico | 49 | MIT (OSI permisiva) | alternativa |
+| `openjarvis` | asistentes | Crea un asistente personal con chat y flujos que pueden usar modelos locales… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `multica` | asistentes | Workspace para asignar y revisar trabajo de agentes de código mediante sus CLI… | 2 Intermedio | 55 | Apache-2.0 con condiciones adicionales (open-core) | alternativa |
+| `agentes-chat` | asistentes | Espacio de trabajo autoalojado con canales, mensajes y agentes de IA que… | 2 Intermedio | 50 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `hello-halo` | asistentes | Asistente de escritorio con manejo de archivos, navegador y rutas de acceso con… | 1 Básico | 47 | MIT con términos adicionales (OSI permisiva) | sin grupo |
+| `mercury-agent` | asistentes | Agente personal 24/7 con permisos estrictos, presupuesto de tokens y acceso por… | 1 Básico | 47 | MIT (OSI permisiva) | alternativa |
 | `social-media-agent` | asistentes | Agente de LangChain que convierte enlaces en publicaciones para redes sociales… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
 | `deer-flow` | research | Super-agente open-source que orquesta sub-agentes, memoria y sandboxes con… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `gpt-researcher` | research | Agente autónomo que investiga en línea y consolida reportes citados y… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | recomendado |
+| `gpt-researcher` | research | Agente autónomo que investiga en línea y consolida reportes citados y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | recomendado |
 | `storm` | research | Sistema de Stanford que investiga un tema en la web y escribe un informe largo… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
-| `local-deep-research` | research | Agente de investigación que combina buscadores, documentos y modelos locales o… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `local-deep-research` | research | Agente de investigación que combina buscadores, documentos y modelos locales o… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `autoresearch` | research | Experimento para iterar sobre entrenamiento de nanochat con un agente de código… | 3 Avanzado | 45 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -54,7 +54,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### hermes-agent (`hermes-agent`)
 
-- **Repo:** https://github.com/NousResearch/hermes-agent · MIT · nivel 2 · 74/100 · alternativa en «Asistentes personales autónomos»
+- **Repo:** https://github.com/NousResearch/hermes-agent · MIT · nivel 2 · 77/100 · alternativa en «Asistentes personales autónomos»
 - **Qué es:** Hermes Agent, agente de Nous Research que se mejora a sí mismo. Licencia MIT. Tiene versión de escritorio.
 - **Cuándo elegirlo:** Casos: Evaluar memoria de un asistente; Comparar un modelo local con Nous Portal.
 - **Requisitos:** nivel 2: preparación media; Equipo compatible; proveedor o endpoint local; perfil de prueba; hardware prerequisites; API de IA: opcional; Equipo compatible; proveedor o endpoint local; perfil de prueba.
@@ -63,6 +63,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `nemoclaw` [22/infra], `ollama` [8/motores], `ecc` [2/metodologia]
 - **Alternativas:** `openclaw`, `mercury-agent`
 - **Riesgos y avisos:** Alternativas (elige una): openclaw, mercury-agent. Importar ajustes e historial de Claude Code no equivale a usar su plan como motor; las herramientas de búsqueda, voz e imagen tienen proveedores separados.
+
+### ruflo (`ruflo`)
+
+- **Repo:** https://github.com/ruvnet/ruflo · MIT · nivel 3 · 73/100
+- **Qué es:** Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Está activo y su README tiene un tono promocional (swarms, federación, ruOS).
+- **Cuándo elegirlo:** Casos: Coordinar tareas de código; Estudiar memoria compartida entre agentes.
+- **Requisitos:** nivel 3: preparación pesada; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes; hardware prerequisites; API de IA: opcional; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx ruflo@latest init` — fuente: https://github.com/ruvnet/ruflo/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Inicializa una carpeta de prueba y examina los agentes, hooks y configuración añadidos antes de encargar trabajo Éxito: Puedes identificar los archivos creados y herramientas MCP disponibles
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `opencode` [20/terminal]
+- **Riesgos y avisos:** Sin alternativas declaradas. Se quita mem0 de las combinaciones porque ruflo trae su propia memoria. Cuidado con las afirmaciones de marketing. Claude Code tiene integración de proyecto; otros clientes usan el servidor MCP estándar y no heredan necesariamente sus hooks ni todas las funciones.
 
 ### DeepTutor (`deeptutor`)
 
@@ -83,20 +94,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `open-notebook`
 - **Riesgos y avisos:** Alternativas (elige una): open-notebook. Documenta consultas a Claude Code, Codex y Antigravity; la conexión del agente, la generación principal y los embeddings son configuraciones diferentes.
 
-### ruflo (`ruflo`)
-
-- **Repo:** https://github.com/ruvnet/ruflo · MIT · nivel 3 · 71/100
-- **Qué es:** Ruflo, meta-harness de agentes para Claude Code y Codex, de @ruvnet. Licencia MIT. Está activo y su README tiene un tono promocional (swarms, federación, ruOS).
-- **Cuándo elegirlo:** Casos: Coordinar tareas de código; Estudiar memoria compartida entre agentes.
-- **Requisitos:** nivel 3: preparación pesada; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes; hardware prerequisites; API de IA: opcional; Node; carpeta de proyecto; Claude Code o cliente MCP; modelo para agentes.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx ruflo@latest init` — fuente: https://github.com/ruvnet/ruflo/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Inicializa una carpeta de prueba y examina los agentes, hooks y configuración añadidos antes de encargar trabajo Éxito: Puedes identificar los archivos creados y herramientas MCP disponibles
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `opencode` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Se quita mem0 de las combinaciones porque ruflo trae su propia memoria. Cuidado con las afirmaciones de marketing. Claude Code tiene integración de proyecto; otros clientes usan el servidor MCP estándar y no heredan necesariamente sus hooks ni todas las funciones.
-
 ### paperclip (`paperclip`)
 
-- **Repo:** https://github.com/paperclipai/paperclip · MIT · nivel 3 · 67/100 · recomendado en «Paneles para coordinar equipos de agentes»
+- **Repo:** https://github.com/paperclipai/paperclip · MIT · nivel 3 · 68/100 · recomendado en «Paneles para coordinar equipos de agentes»
 - **Qué es:** Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026; hay lista de espera para un servicio cloud.
 - **Cuándo elegirlo:** Casos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla.
 - **Requisitos:** nivel 3: preparación pesada; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba.
@@ -119,17 +119,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenJarvis (`openjarvis`)
 
-- **Repo:** https://github.com/open-jarvis/OpenJarvis · Apache-2.0 · nivel 2 · 58/100
-- **Qué es:** Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.
-- **Cuándo elegirlo:** Casos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
+- **Repo:** https://github.com/open-jarvis/OpenJarvis · Apache-2.0 · nivel 2 · 57/100
+- **Qué es:** Un asistente personal configurable con chat, memoria y conectores opcionales.
+- **Cuándo elegirlo:** Quieres probar primero una conversación con un modelo local y decidir después qué servicios conectar. Evítalo si necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores.
 - **Requisitos:** nivel 2: preparación media; Python, Makefile, pyproject.toml; API de IA: opcional; Distribución oficial para tu sistema, memoria para el modelo inicial y espacio para pesos; Node.js 22+ si usas la interfaz desde el código..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/open-jarvis/OpenJarvis/releases
-- **Primera prueba propuesta (no ejecutada):** Elige una distribución oficial y empieza con el chat básico sin conectores. Éxito: El modelo configurado responde a una pregunta y puedes identificar si la ruta usada fue local.
+- **Primera prueba propuesta (no ejecutada):** Elige una distribución oficial y empieza con el chat básico sin conectores. Éxito: El chat responde a una pregunta de prueba y puedes comprobar qué motor atendió la consulta sin activar conectores.
 - **Riesgos y avisos:** Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos.
 
 ### multica (`multica`)
 
-- **Repo:** https://github.com/multica-ai/multica · Apache-2.0 con condiciones adicionales · nivel 2 · 56/100 · alternativa en «Paneles para coordinar equipos de agentes»
+- **Repo:** https://github.com/multica-ai/multica · Apache-2.0 con condiciones adicionales · nivel 2 · 55/100 · alternativa en «Paneles para coordinar equipos de agentes»
 - **Qué es:** Multica, workspace para asignar trabajo a agentes de programación como si fueran compañeros de equipo, de multica-ai, escrito en Go. Es source-available: «Multica License», Apache-2.0 con condiciones adicionales sobre servicios alojados…
 - **Cuándo elegirlo:** Casos: Organizar trabajo entre agentes; Revisar entregas en un espacio compartido.
 - **Requisitos:** nivel 2: preparación media; Un CLI de agente instalado y autenticado; Docker si autoalojas servidor; hardware prerequisites; API de IA: opcional; Un CLI de agente instalado y autenticado; Docker si autoalojas servidor.
@@ -141,7 +141,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### agentes-chat (`agentes-chat`)
 
-- **Repo:** https://github.com/agentes-chat/agentes-chat · AGPL-3.0 · nivel 2 · 49/100
+- **Repo:** https://github.com/agentes-chat/agentes-chat · AGPL-3.0 · nivel 2 · 50/100
 - **Qué es:** agentes.chat, alternativa autoalojada a Slack donde trabajan juntos personas y agentes de IA, de Codari Global, LLC. Licencia AGPL-3.0, con licencia comercial y CLA. Es muy reciente (creado en noviembre de 2026) y tiene app de escritorio.
 - **Cuándo elegirlo:** Casos: Evaluar un espacio de colaboración con agentes; Organizar consultas en canales.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker Compose y PostgreSQL; proveedor o computadora conectada; equipo de prueba; hardware prerequisites; API de IA: opcional; Docker Compose y PostgreSQL; proveedor o computadora conectada; equipo de prueba.
@@ -152,7 +152,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### hello-halo (`hello-halo`)
 
-- **Repo:** https://github.com/openkursar/hello-halo · MIT con términos adicionales · nivel 1 · 49/100
+- **Repo:** https://github.com/openkursar/hello-halo · MIT con términos adicionales · nivel 1 · 47/100
 - **Qué es:** Halo AI Workstation, estación de trabajo de IA de escritorio open source, de OpenKursar. El LICENSE es MIT (GitHub muestra NOASSERTION). Última versión: v3.0.5 (1 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar un asistente de escritorio; Revisar tareas de código visualmente.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación para tu sistema; cuenta o proveedor compatible; carpeta de prueba; hardware prerequisites; API de IA: opcional; Aplicación para tu sistema; cuenta o proveedor compatible; carpeta de prueba.
@@ -163,7 +163,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Mercury Agent (`mercury-agent`)
 
-- **Repo:** https://github.com/cosmicstack-labs/mercury-agent · MIT · nivel 1 · 49/100 · alternativa en «Asistentes personales autónomos»
+- **Repo:** https://github.com/cosmicstack-labs/mercury-agent · MIT · nivel 1 · 47/100 · alternativa en «Asistentes personales autónomos»
 - **Qué es:** Mercury, agente personal open source «con alma» (personalidad escrita por el usuario), de cosmicstack-labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Probar un asistente persistente; Estudiar presupuestos de tokens.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22 o posterior; proveedor u Ollama/LM Studio; perfil de prueba; hardware prerequisites; API de IA: opcional; Node 22 o posterior; proveedor u Ollama/LM Studio; perfil de prueba.
@@ -209,7 +209,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### gpt-researcher (`gpt-researcher`)
 
-- **Repo:** https://github.com/assafelovic/gpt-researcher · Apache-2.0 · nivel 2 · 61/100 · recomendado en «Agentes de investigación autónoma»
+- **Repo:** https://github.com/assafelovic/gpt-researcher · Apache-2.0 · nivel 2 · 65/100 · recomendado en «Agentes de investigación autónoma»
 - **Qué es:** GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Existe desde 2023; última versión: v3.8.0 (9 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Preparar un informe de mercado con fuentes; Investigar documentación técnica.
 - **Requisitos:** nivel 2: preparación media; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta; hardware prerequisites; API de IA: opcional; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta.
@@ -242,7 +242,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### local-deep-research (`local-deep-research`)
 
-- **Repo:** https://github.com/LearningCircuit/local-deep-research · MIT · nivel 2 · 55/100 · alternativa en «Agentes de investigación autónoma»
+- **Repo:** https://github.com/LearningCircuit/local-deep-research · MIT · nivel 2 · 54/100 · alternativa en «Agentes de investigación autónoma»
 - **Qué es:** Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una…
 - **Cuándo elegirlo:** Casos: Consultar documentos privados; Preparar una revisión bibliográfica.
 - **Requisitos:** nivel 2: preparación media; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo; hardware prerequisites; API de IA: opcional; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo.

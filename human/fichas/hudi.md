@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 50/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 50/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Formatos de tabla para data lakes**: hudi ocupa la posición 3 de 3 (alt
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Delta Lake](delta-lake.md) ⭐ recomendado | 61 | Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema. |
+| 1 | [Delta Lake](delta-lake.md) ⭐ recomendado | 64 | Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema. |
 | 2 | [Apache Iceberg](apache-iceberg.md) | 61 | Si partes de cero y quieres un formato de tabla abierto que puedan leer y escribir varios motores a la vez. |
 | 3 | **hudi** (esta ficha) | 50 | Si recibes altas, cambios y borrados frecuentes de registros y necesitas ingestión incremental sobre el lago. |
 

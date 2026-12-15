@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 47/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.
+Un conjunto de herramientas y guías de Shopify para asistentes de desarrollo.
 
 ## ¿Qué hace?
 
-Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.
+Ayuda a consultar cómo se estructura una sección de tema o cómo preparar una consulta de catálogo para una tienda de desarrollo.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación..
 
-**Qué comprobar:** El asistente enlaza la guía de Shopify o devuelve la estructura esperada para el ejemplo..
+**Qué comprobar:** Puedes seguir el enlace a la documentación o comparar la estructura propuesta con el ejemplo de Shopify..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo. | no usas un agente compatible con skills |
+| estás creando un tema o una aplicación y necesitas contrastar una decisión con la documentación de Shopify | quieres operar una tienda real sin configurar sus cuentas y permisos |
 
-**Limitaciones:** El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

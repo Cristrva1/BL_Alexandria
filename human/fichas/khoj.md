@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 49/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 49/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Workspaces privados con documentos y chat**: Khoj ocupa la posición 3 d
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AnythingLLM](anything-llm.md) ⭐ recomendado | 79 | Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas. |
+| 1 | [AnythingLLM](anything-llm.md) ⭐ recomendado | 78 | Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas. |
 | 2 | [PrivateGPT](private-gpt.md) | 68 | Si vas a integrar en una aplicación propia una API privada de documentos y RAG sobre modelos locales, más que usar una app terminada. |
 | 3 | **Khoj** (esta ficha) | 49 | Si quieres un segundo cerebro personal que responda desde tus notas y la web y ejecute tareas automáticas. |
 

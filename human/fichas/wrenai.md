@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0). Fuente: [LICENSE](https://github.com/Canner/WrenAI/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

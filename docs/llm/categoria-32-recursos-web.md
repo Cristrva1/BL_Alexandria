@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `awesome-chrome-devtools` | Directorio de herramientas, clientes y recursos del ecosistema de Chrome… | 1 Básico | 43 | CC0-1.0 (OSI permisiva) | sin grupo |
+| `awesome-chrome-devtools` | Directorio de herramientas, clientes y recursos del ecosistema de Chrome… | 1 Básico | 44 | CC0-1.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -26,7 +26,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-chrome-devtools (`awesome-chrome-devtools`)
 
-- **Repo:** https://github.com/ChromeDevTools/awesome-chrome-devtools · CC0-1.0 · nivel 1 · 43/100
+- **Repo:** https://github.com/ChromeDevTools/awesome-chrome-devtools · CC0-1.0 · nivel 1 · 44/100
 - **Qué es:** Awesome Chrome DevTools, lista curada de herramientas y recursos del ecosistema Chrome DevTools y del protocolo CDP, mantenida en la organización ChromeDevTools. Licencia CC0-1.0. Existe desde 2016.
 - **Cuándo elegirlo:** Casos: Encontrar una herramienta de depuración; Explorar clientes de DevTools Protocol.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; necesidad de depuración o automatización; hardware prerequisites; API de IA: no; Navegador; necesidad de depuración o automatización.

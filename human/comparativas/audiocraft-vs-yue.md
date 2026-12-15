@@ -12,7 +12,7 @@
 | API de IA | Sin clave propia de API de IA en la ruta básica | Sin clave propia de API de IA en la ruta básica |
 | Coste | El coste depende del proveedor o la ruta | Sin pago a un modelo en la ruta básica |
 | Modelos locales | Modelos locales documentados | Modelos locales documentados |
-| Setup | 🟡 medio | hard |
+| Setup | 🟡 medio | 🟠 difícil |
 | Licencia | MIT | Apache-2.0 |
 | Instalación | `python -m pip install -U audiocraft` | `git clone https://github.com/multimodal-art-projection/YuE.git` |
 

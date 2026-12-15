@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 45/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 46/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.
+Un método para convertir una revisión de código en un plan que otra sesión de trabajo pueda aplicar.
 
 ## ¿Qué hace?
 
-Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.
+Separa el diagnóstico y las correcciones propuestas para que una persona revise los archivos afectados y las pruebas previstas.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios..
 
-**Qué comprobar:** El plan nombra archivos, cambios propuestos y una forma de comprobarlos..
+**Qué comprobar:** El plan identifica los archivos, la corrección y su prueba, y el módulo conserva el contenido original..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables. | no usas un agente compatible con skills |
+| quieres que un modelo analice el código y otro implemente los cambios tras tu revisión | necesitas aplicar correcciones directamente sin revisar un plan intermedio |
 
-**Limitaciones:** Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

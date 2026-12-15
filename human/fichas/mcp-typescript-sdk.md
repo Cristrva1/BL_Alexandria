@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** Apache-2.0 (en transición desde MIT). Documentación bajo CC-BY-4.0. Fuente: [LICENSE](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -48,7 +48,7 @@ Grupo **SDKs de MCP en TypeScript**: MCP TypeScript SDK ocupa la posición 2 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [mcp-use](mcp-use.md) ⭐ recomendado | 64 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
+| 1 | [mcp-use](mcp-use.md) ⭐ recomendado | 63 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
 | 2 | **MCP TypeScript SDK** (esta ficha) | 60 | Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo

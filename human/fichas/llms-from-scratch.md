@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 74/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** Apache-2.0. Fuente: [LICENSE](https://github.com/rasbt/LLMs-from-scratch/blob/main/LICENSE.txt). GitHub la marca como NOASSERTION.
 
@@ -50,8 +50,8 @@ Grupo **Aprender LLM desde cero**: LLMs from Scratch ocupa la posición 1 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **LLMs from Scratch** (esta ficha) ⭐ recomendado | 71 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
-| 2 | [LLM Course](llm-course.md) | 53 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
+| 1 | **LLMs from Scratch** (esta ficha) ⭐ recomendado | 74 | Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch. |
+| 2 | [LLM Course](llm-course.md) | 52 | Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab. |
 
 ## Acceso, coste y equipo
 

@@ -109,5 +109,5 @@ def render_handbook(root: Path) -> Path:
             lines += [f"Referencia oficial: [{prompt['reference']['title']}]({prompt['reference']['url']}) · {prompt['reference']['checked_at']}.", '']
     output = Path(root) / 'human' / 'MANUAL_IA.md'
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text('\n'.join(lines), encoding='utf-8')
+    output.write_text('\n'.join(lines), encoding='utf-8', newline='\n')
     return output

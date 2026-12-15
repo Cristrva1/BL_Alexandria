@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 43/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 42/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.
+Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.
 
 ## ¿Qué hace?
 
-Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.
+Incorpora al comienzo de la sesión indicaciones como pedir permiso antes de editar una configuración.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Crea un perfil con una sola preferencia ficticia y abre una nueva sesión..
 
-**Qué comprobar:** El agente puede leer y explicar esa preferencia sin cargar notas reales..
+**Qué comprobar:** Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles. | no usas un agente compatible con skills |
+| repites las mismas preferencias al abrir sesiones en clientes compatibles | necesitas imponer permisos de acceso mediante una política técnica |
 
-**Limitaciones:** El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

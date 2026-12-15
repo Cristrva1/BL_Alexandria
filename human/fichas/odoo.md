@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** LGPL-3.0. La edición Enterprise no está en este repositorio. Fuente: [LICENSE](https://github.com/odoo/odoo/blob/20.0/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -48,9 +48,9 @@ Grupo **CRM y ERP auto-hospedados**: Odoo ocupa la posición 3 de 5 (alternativa
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [twenty-main](twenty-main.md) ⭐ recomendado | 75 | Si quieres un CRM moderno tipo Salesforce/HubSpot, auto-hospedado. |
-| 2 | [ERPNext](erpnext.md) | 74 | Si quieres un ERP 100 % abierto para manufactura, contabilidad y RR. HH. |
-| 3 | **Odoo** (esta ficha) | 66 | Si quieres un ERP completo y modular (contabilidad, inventario, CRM) con gran ecosistema. |
+| 1 | [twenty-main](twenty-main.md) ⭐ recomendado | 79 | Si quieres un CRM moderno tipo Salesforce/HubSpot, auto-hospedado. |
+| 2 | [ERPNext](erpnext.md) | 72 | Si quieres un ERP 100 % abierto para manufactura, contabilidad y RR. HH. |
+| 3 | **Odoo** (esta ficha) | 65 | Si quieres un ERP completo y modular (contabilidad, inventario, CRM) con gran ecosistema. |
 | 4 | [EspoCRM](espocrm.md) | 53 | Si quieres un CRM ligero y personalizable en PHP. |
 | 5 | [SuiteCRM](suitecrm.md) | 45 | Si vienes de SugarCRM o necesitas un CRM clásico con muchos módulos. |
 

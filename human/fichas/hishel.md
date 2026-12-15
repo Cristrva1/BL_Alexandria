@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.
+Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.
 
 ## ¿Qué hace?
 
-Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.
+Decide qué respuestas guardar y cuándo puede reutilizarlas según las reglas HTTP de expiración.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía..
 
-**Qué comprobar:** La segunda consulta se sirve de la caché cuando las reglas lo permiten..
+**Qué comprobar:** Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché | el cliente que utilizas carece de un adaptador compatible |
 
-**Limitaciones:** No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Un servidor puede impedir la reutilización de una respuesta con sus reglas de caché. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

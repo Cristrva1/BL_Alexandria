@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 79/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + licencia Enterprise (ee/). Fuente: [LICENSE](https://github.com/langfuse/langfuse/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -56,9 +56,9 @@ Grupo **Observabilidad y trazas de LLM**: langfuse ocupa la posición 1 de 5 (re
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **langfuse** (esta ficha) ⭐ recomendado | 79 | Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable. |
-| 2 | [Opik](opik.md) | 75 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
-| 3 | [MLflow](mlflow.md) | 70 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
-| 4 | [Phoenix](phoenix.md) | 53 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |
+| 2 | [Opik](opik.md) | 72 | Si quieres trazas y evaluación de LLM con integración en pruebas. |
+| 3 | [MLflow](mlflow.md) | 71 | Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM. |
+| 4 | [Phoenix](phoenix.md) | 54 | Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks. |
 | 5 | [Helicone](helicone.md) | 50 | Si quieres observabilidad como proxy con solo cambiar la URL base. |
 
 ## Acceso, coste y equipo
@@ -161,6 +161,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/langfuse/langfuse/blob/main/README.md)
+- [Fuente 2](https://langfuse.com/docs/demo)
 
 ---
 

@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `tailwindcss` | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 76 | MIT (OSI permisiva) | sin grupo |
-| `daisyui` | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
+| `tailwindcss` | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
+| `daisyui` | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `normalize.css` | Hoja de estilos que normaliza los defaults entre navegadores para partir de una… | 2 Intermedio | 49 | MIT (OSI permisiva) | sin grupo |
-| `flexoki` | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 45 | MIT (OSI permisiva) | sin grupo |
+| `flexoki` | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 46 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tailwindcss (`tailwindcss`)
 
-- **Repo:** https://github.com/tailwindlabs/tailwindcss · MIT · nivel 2 · 76/100
+- **Repo:** https://github.com/tailwindlabs/tailwindcss · MIT · nivel 2 · 78/100
 - **Qué es:** Framework CSS utility-first (MIT) de Tailwind Labs.
 - **Cuándo elegirlo:** Casos: Diseñar un formulario responsive; Definir colores y espaciado consistentes.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto Vite u otra integración elegida; Node; hardware prerequisites; API de IA: no; Proyecto Vite u otra integración elegida; Node.
@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### daisyUI (`daisyui`)
 
-- **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 65/100
+- **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 61/100
 - **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.
 - **Cuándo elegirlo:** Casos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto con Tailwind compatible; Node y gestor de paquetes; hardware prerequisites; API de IA: no; Proyecto con Tailwind compatible; Node y gestor de paquetes.
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### flexoki (`flexoki`)
 
-- **Repo:** https://github.com/kepano/flexoki · MIT · nivel 1 · 45/100
+- **Repo:** https://github.com/kepano/flexoki · MIT · nivel 1 · 46/100
 - **Qué es:** Esquema de color (MIT) de @kepano (stephango.com, también autor del tema Minimal de Obsidian) pensado para leer y escribir en pantallas, inspirado en tintas de imprenta y tonos de papel. Versión 2.0.0; último push en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Definir una paleta para una app de notas; Crear un tema de editor.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor con un tema compatible; hardware prerequisites; API de IA: no; Navegador o editor con un tema compatible.

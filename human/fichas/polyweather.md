@@ -22,11 +22,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/yangyuan-zhen
 
 ## ¿Qué es?
 
-Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.
+Una interfaz de análisis que reúne previsiones meteorológicas y datos de mercados relacionados con el clima.
 
 ## ¿Qué hace?
 
-Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.
+Permite cotejar una previsión con el contrato correspondiente al mismo lugar y periodo.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Abre una vista de datos de prueba y compara fechas de previsión y mercado..
 
-**Qué comprobar:** Puedes identificar la fuente, zona y fecha de los datos mostrados..
+**Qué comprobar:** Puedes señalar la fuente, la ubicación y la fecha de cada dato y comprobar si los periodos coinciden..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones. | necesitas una instalación sin cuentas ni dependencias adicionales |
+| quieres comprobar si dos conjuntos de datos se refieren a la misma zona y fecha | buscas una recomendación de operación basada en una previsión |
 
-**Limitaciones:** La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0. Una previsión de otra zona o de otra fecha no sirve para comparar el mismo evento. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

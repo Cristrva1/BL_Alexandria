@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.
+Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.
 
 ## ¿Qué hace?
 
-Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.
+Permite cambiar el aspecto de botones y campos desde un tema común y comprobarlos juntos en una página.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba..
 
-**Qué comprobar:** Los componentes aparecen con el tema aplicado y puedes navegar con teclado..
+**Qué comprobar:** El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado | buscas una aplicación completa sin preparar una página ni integrar componentes |
 
-**Limitaciones:** La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado. La versión publicada es 0.7.17: la API puede cambiar entre versiones, así que fija la versión en tu proyecto. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado. La versión publicada es 0.7.17: la API puede cambiar entre versiones, así que fija la versión en tu proyecto. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

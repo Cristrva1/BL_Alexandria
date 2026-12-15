@@ -12,7 +12,7 @@
 
 **Nivel:** 4 Experto — preparación pesada; requiere programar con él; dominio especializado
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

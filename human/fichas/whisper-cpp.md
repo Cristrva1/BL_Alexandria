@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -56,8 +56,8 @@ Grupo **Transcripción con Whisper**: whisper.cpp ocupa la posición 1 de 3 (rec
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **whisper.cpp** (esta ficha) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
-| 2 | [faster-whisper](faster-whisper.md) | 67 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
-| 3 | [whisper](whisper.md) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
+| 2 | [faster-whisper](faster-whisper.md) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 3 | [whisper](whisper.md) | 62 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo
 
@@ -149,6 +149,8 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/ggml-org/whisper.cpp/blob/master/README.md)
+- [Fuente 2](https://ggml.ai/whisper.cpp/)
+- [Fuente 3](https://github.com/ggml-org/whisper.cpp#memory-usage)
 
 ---
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; varios servicios con Docker Compose
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 61/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **De diseño o captura a código**: screenshot-to-code ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **screenshot-to-code** (esta ficha) ⭐ recomendado | 63 | Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue. |
-| 2 | [Stitch SDK](stitch-sdk.md) | 49 | Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código. |
+| 1 | **screenshot-to-code** (esta ficha) ⭐ recomendado | 61 | Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue. |
+| 2 | [Stitch SDK](stitch-sdk.md) | 50 | Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código. |
 
 ## Acceso, coste y equipo
 

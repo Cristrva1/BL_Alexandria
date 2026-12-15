@@ -22,11 +22,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/feyninc/chonk
 
 ## ¿Qué es?
 
-Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.
+Una biblioteca para preparar documentos extensos antes de incorporarlos a un índice de búsqueda.
 
 ## ¿Qué hace?
 
-Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.
+Corta el texto en bloques según su tamaño o contenido y permite revisar dónde termina un fragmento y empieza el siguiente.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Instala la variante básica y divide dos párrafos de prueba con una estrategia simple..
 
-**Qué comprobar:** Obtienes fragmentos cuyo contenido y tamaño se pueden comprobar..
+**Qué comprobar:** Puedes localizar el comienzo y el final de cada fragmento en los dos párrafos y comprobar su tamaño..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Dividir un manual por bloques para una búsqueda posterior.; Comparar fragmentos por tamaño fijo con los de una estrategia semántica. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| estás decidiendo cómo dividir un manual antes de indexarlo | ya tienes los fragmentos y solo necesitas ordenarlos por relevancia para una consulta |
 
-**Limitaciones:** El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios. Un corte por tamaño puede separar una frase del párrafo que le da sentido. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

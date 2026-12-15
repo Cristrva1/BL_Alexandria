@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** MIT. Las marcas BMad están registradas; la licencia no cubre su uso. Fuente: [LICENSE](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -49,7 +49,7 @@ Grupo **Desarrollo guiado por especificaciones**: BMAD Method ocupa la posición
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Spec Kit](spec-kit.md) ⭐ recomendado | 76 | Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente. |
-| 2 | **BMAD Method** (esta ficha) | 57 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
+| 2 | **BMAD Method** (esta ficha) | 59 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
 
 ## Acceso, coste y equipo
 

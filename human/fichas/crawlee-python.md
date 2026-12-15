@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,7 +34,7 @@ Se instala con `pip install 'crawlee[all]'` y `playwright install` para los nave
 | [Scrapegraph-ai](scrapegraph-ai.md) | Extraer datos con LLM a partir de las páginas recogidas. (combinación por arquitectura) | Recoge con Crawlee y pasa el HTML a ScrapeGraphAI. |
 | [Qdrant](qdrant.md) | Indexar el contenido rastreado para RAG. (combinación por arquitectura) | Trocea y vectoriza los resultados y guárdalos en Qdrant. |
 | [FlareSolverr](flaresolverr.md) | Combinación recíproca: FlareSolverr lo enlaza como «Un crawler HTTP de Crawlee puede obtener de FlareSolverr las cookies de un sitio autorizado antes de continuar (combinación por arquitectura)». | Orden indicado desde FlareSolverr: Despliega FlareSolverr; después usa sus cookies en las peticiones de Crawlee. |
-| [Camoufox](camoufox.md) | Combinación recíproca: Camoufox lo enlaza como «Crawlee para Python documenta un ejemplo de PlaywrightCrawler con Camoufox». | Orden indicado desde Camoufox: Instala `crawlee[playwright]` y Camoufox; después pasa Camoufox como navegador del crawler. |
+| [Camoucat (antes Camoufox)](camoufox.md) | Combinación recíproca: Camoufox lo enlaza como «Crawlee para Python documenta un ejemplo de PlaywrightCrawler con Camoufox». | Orden indicado desde Camoufox: Instala `crawlee[playwright]` y Camoufox; después pasa Camoufox como navegador del crawler. |
 
 **Notas:** Sin alternativas declaradas. Se quita la combinación con scrapy por ser frameworks equivalentes. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales.
 
@@ -44,12 +44,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Crawlee (Node.js y Python)**: crawlee-python ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Crawlee (Node.js y Python)**: crawlee-python ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **crawlee-python** (esta ficha) ⭐ recomendado | 66 | Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos. |
-| 2 | [crawlee](crawlee.md) | 65 | Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee. |
+| 1 | [crawlee](crawlee.md) ⭐ recomendado | 67 | Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee. |
+| 2 | **crawlee-python** (esta ficha) | 65 | Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos. |
 
 ## Acceso, coste y equipo
 

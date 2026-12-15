@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 78/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Editores visuales de diseño con IA**: open-design ocupa la posición 1 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **open-design** (esta ficha) ⭐ recomendado | 78 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
-| 2 | [Onlook](onlook.md) | 53 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
+| 1 | **open-design** (esta ficha) ⭐ recomendado | 76 | Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo. |
+| 2 | [Onlook](onlook.md) | 59 | Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real. |
 
 ## Acceso, coste y equipo
 

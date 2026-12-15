@@ -86,10 +86,10 @@ Seguir la instalación original: https://github.com/kajisho5/ffmpeg-skill/blob/c
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Recortar un anuncio de prueba a quince segundos.; Reencuadrar una toma propia para formato vertical.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** necesitas repetir un recorte o reencuadre y revisar los parámetros usados
+**Evita si:** buscas generar imágenes nuevas en lugar de transformar un archivo existente
 **Primera prueba propuesta:** Comprueba los filtros, prepara un clip propio y prueba un recorte con un archivo de salida nuevo.
-**Qué comprobar:** El archivo resultante tiene la duración esperada y el original sigue intacto.
+**Qué comprobar:** La duración del archivo exportado coincide con el tramo elegido y el archivo original conserva su duración.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `ffmpeg`
 
@@ -177,10 +177,10 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena.
-**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Elige si:** quieres estudiar cómo se coordinan textos y gráficos en un lanzamiento
+**Evita si:** buscas materiales audiovisuales con autorización general de reutilización
 **Primera prueba propuesta:** Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto.
-**Qué comprobar:** Puedes describir qué archivo controla la escena y qué elementos son recursos externos.
+**Qué comprobar:** Puedes localizar el archivo que controla la transición y distinguir el código de los recursos audiovisuales.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `hyperframes`
 

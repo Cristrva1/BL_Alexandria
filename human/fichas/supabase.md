@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 76/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,7 +53,7 @@ Grupo **Backends como servicio auto-hospedados**: supabase ocupa la posición 1 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **supabase** (esta ficha) ⭐ recomendado | 76 | Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor. |
-| 2 | [Appwrite](appwrite.md) | 72 | Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados. |
+| 2 | [Appwrite](appwrite.md) | 73 | Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados. |
 
 ## Acceso, coste y equipo
 

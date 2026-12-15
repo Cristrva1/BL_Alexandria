@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 48/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Skills para redes sociales**: linkedin-agent-skill ocupa la posición 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [instagram-agent-skill](instagram-agent-skill.md) ⭐ recomendado | 55 | Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram. |
+| 1 | [instagram-agent-skill](instagram-agent-skill.md) ⭐ recomendado | 56 | Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram. |
 | 2 | **linkedin-agent-skill** (esta ficha) | 48 | Si preparas publicaciones y comentarios para LinkedIn y los publicas a mano. |
 
 ## Acceso, coste y equipo

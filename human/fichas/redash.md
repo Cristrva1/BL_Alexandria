@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **BI y dashboards**: Redash ocupa la posición 3 de 3 (alternativa). Orden
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Apache Superset](superset.md) ⭐ recomendado | 82 | Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo. |
-| 2 | [metabase](metabase.md) | 67 | Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles. |
+| 1 | [Apache Superset](superset.md) ⭐ recomendado | 84 | Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo. |
+| 2 | [metabase](metabase.md) | 66 | Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles. |
 | 3 | **Redash** (esta ficha) | 58 | Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles. |
 
 ## Acceso, coste y equipo

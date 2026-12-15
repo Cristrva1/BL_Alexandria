@@ -87,10 +87,10 @@ Seguir la instalación original: https://docs.chonkie.ai
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Dividir un manual por bloques para una búsqueda posterior.; Comparar fragmentos por tamaño fijo con los de una estrategia semántica.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** estás decidiendo cómo dividir un manual antes de indexarlo
+**Evita si:** ya tienes los fragmentos y solo necesitas ordenarlos por relevancia para una consulta
 **Primera prueba propuesta:** Instala la variante básica y divide dos párrafos de prueba con una estrategia simple.
-**Qué comprobar:** Obtienes fragmentos cuyo contenido y tamaño se pueden comprobar.
+**Qué comprobar:** Puedes localizar el comienzo y el final de cada fragmento en los dos párrafos y comprobar su tamaño.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `chroma`
@@ -301,10 +301,10 @@ Seguir la instalación original: https://github.com/FlagOpen/FlagEmbedding/blob/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar el párrafo más relevante en un manual ficticio.; Comparar el orden de tres documentos antes y después de un reranker.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** tienes varios pasajes candidatos y necesitas decidir cuál responde mejor a una pregunta
+**Evita si:** solo quieres dividir un documento en bloques sin cargar un modelo
 **Primera prueba propuesta:** Selecciona un modelo local pequeño en la guía y compara una consulta con tres frases.
-**Qué comprobar:** La salida contiene puntuaciones o vectores y permite ordenar las frases de prueba.
+**Qué comprobar:** Puedes ordenar las tres frases por su relación con la consulta e identificar cuál queda primero.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `graphiti`

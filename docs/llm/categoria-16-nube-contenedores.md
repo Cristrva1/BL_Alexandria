@@ -18,32 +18,21 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `osv-scanner` | Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de… | 1 Básico | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `trivy` | Escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC… | 1 Básico | 79 | Apache-2.0 (OSI permisiva) | recomendado |
-| `falco` | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `checkov` | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `prowler` | Auditoría multi-cloud open source (AWS, Azure, GCP…) de configuración y marcos… | 2 Intermedio | 71 | Apache-2.0 (open-core) | sin grupo |
-| `syft` | Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | recomendado |
+| `osv-scanner` | Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de… | 1 Básico | 77 | Apache-2.0 (OSI permisiva) | recomendado |
+| `checkov` | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `falco` | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cosign` | Firma y verificación de contenedores y artefactos (Sigstore): clave o keyless… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `prowler` | Auditoría multi-cloud open source (AWS, Azure, GCP…) de configuración y marcos… | 2 Intermedio | 70 | Apache-2.0 (open-core) | sin grupo |
+| `syft` | Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grype` | Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `kube-bench` | Comprueba un clúster Kubernetes contra el CIS Kubernetes Benchmark y reporta… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `scubagear` | Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra… | 2 Intermedio | 53 | CC0-1.0 (OSI permisiva) | sin grupo |
-| `pacu` | Framework de explotación AWS (Rhino Security Labs) para auditorías ofensivas en… | 2 Intermedio | 51 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `kube-bench` | Comprueba un clúster Kubernetes contra el CIS Kubernetes Benchmark y reporta… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `scubagear` | Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra… | 2 Intermedio | 56 | CC0-1.0 (OSI permisiva) | sin grupo |
+| `pacu` | Framework de explotación AWS (Rhino Security Labs) para auditorías ofensivas en… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
-
-### OSV-Scanner (`osv-scanner`)
-
-- **Repo:** https://github.com/google/osv-scanner · Apache-2.0 · nivel 1 · 79/100 · recomendado en «Análisis de dependencias vulnerables (SCA)»
-- **Qué es:** Scanner OSV de Google.
-- **Cuándo elegirlo:** Casos: escanear lockfiles en CI; revisar una imagen de lab.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` — fuente: https://github.com/google/osv-scanner/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` y escanea un repo propio. Éxito: Listas vulnerabilidades OSV.
-- **Combina con:** `trivy`, `grype`
-- **Alternativas:** `dependency-check`, `dep-scan`
 
 ### Trivy (`trivy`)
 
@@ -57,19 +46,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `grype`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. La base de vulnerabilidades se descarga de registros públicos; en entornos aislados hay que preparar una réplica.
 
-### Falco (`falco`)
+### OSV-Scanner (`osv-scanner`)
 
-- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 75/100
-- **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
-- **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
-- **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/falcosecurity/falco/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue https://falco.org/docs/getting-started e instala Falco en un nodo o clúster de laboratorio. Éxito: Al provocar un evento de prueba ves la alerta correspondiente.
-- **Combina con:** `trivy`, `wazuh` [16/deteccion], `crowdsec` [16/deteccion], `grype`
+- **Repo:** https://github.com/google/osv-scanner · Apache-2.0 · nivel 1 · 77/100 · recomendado en «Análisis de dependencias vulnerables (SCA)»
+- **Qué es:** Scanner OSV de Google.
+- **Cuándo elegirlo:** Casos: escanear lockfiles en CI; revisar una imagen de lab.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` — fuente: https://github.com/google/osv-scanner/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` y escanea un repo propio. Éxito: Listas vulnerabilidades OSV.
+- **Combina con:** `trivy`, `grype`
+- **Alternativas:** `dep-scan`, `dependency-check`
 
 ### Checkov (`checkov`)
 
-- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 74/100
+- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 75/100
 - **Qué es:** Escáner de IaC open source de Bridgecrew/Prisma Cloud para detectar misconfigs antes del despliegue.
 - **Cuándo elegirlo:** Casos: revisar un módulo Terraform antes del apply; bloquear un manifiesto K8s con privilegios excesivos en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, setup.py; API de IA: no.
@@ -77,27 +67,15 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip3 install checkov` y ejecuta `checkov -d .` en un repo IaC propio. Éxito: Obtienes checks fallidos con archivo y línea.
 - **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`
 
-### Prowler (`prowler`)
+### Falco (`falco`)
 
-- **Repo:** https://github.com/prowler-cloud/prowler · Apache-2.0 · nivel 2 · 71/100
-- **Qué es:** Auditoría de seguridad multi-cloud de Prowler. Open-core: CLI/SDK Apache-2.0 gratuitos; Prowler Cloud y Private Cloud son de pago.
-- **Cuándo elegirlo:** Casos: auditar cuentas AWS de laboratorio contra CIS; generar un informe de posture antes de un ejercicio interno.
-- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install prowler` — fuente: https://github.com/prowler-cloud/prowler/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install prowler` y ejecuta `prowler aws` con credenciales de una cuenta de prueba. Éxito: Obtienes findings con severidad y referencias de cumplimiento.
-- **Combina con:** `trivy`, `semgrep` [16/defensa], `lynis` [16/defensa], `checkov`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
-
-### Syft (`syft`)
-
-- **Repo:** https://github.com/anchore/syft · Apache-2.0 · nivel 1 · 71/100 · recomendado en «Generadores de SBOM»
-- **Qué es:** Generador SBOM de Anchore.
-- **Cuándo elegirlo:** Casos: generar SBOM de una imagen propia; adjuntar SBOM al artefacto de CI.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` — fuente: https://github.com/anchore/syft/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` y ejecuta `syft <imagen>`. Éxito: Obtienes el SBOM.
-- **Combina con:** `grype`, `trivy`
-- **Alternativas:** `cdxgen`
+- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 73/100
+- **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
+- **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
+- **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/falcosecurity/falco/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Sigue https://falco.org/docs/getting-started e instala Falco en un nodo o clúster de laboratorio. Éxito: Al provocar un evento de prueba ves la alerta correspondiente.
+- **Combina con:** `trivy`, `wazuh` [16/deteccion], `crowdsec` [16/deteccion], `grype`
 
 ### Cosign (`cosign`)
 
@@ -108,6 +86,28 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/sigstore/cosign` — fuente: https://github.com/sigstore/cosign/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala Cosign (release o `go install`) y firma una imagen de lab. Éxito: La verificación confirma la firma.
 - **Combina con:** `trivy`, `syft`
+
+### Prowler (`prowler`)
+
+- **Repo:** https://github.com/prowler-cloud/prowler · Apache-2.0 · nivel 2 · 70/100
+- **Qué es:** Auditoría de seguridad multi-cloud de Prowler. Open-core: CLI/SDK Apache-2.0 gratuitos; Prowler Cloud y Private Cloud son de pago.
+- **Cuándo elegirlo:** Casos: auditar cuentas AWS de laboratorio contra CIS; generar un informe de posture antes de un ejercicio interno.
+- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install prowler` — fuente: https://github.com/prowler-cloud/prowler/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install prowler` y ejecuta `prowler aws` con credenciales de una cuenta de prueba. Éxito: Obtienes findings con severidad y referencias de cumplimiento.
+- **Combina con:** `trivy`, `semgrep` [16/defensa], `lynis` [16/defensa], `checkov`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
+
+### Syft (`syft`)
+
+- **Repo:** https://github.com/anchore/syft · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Generadores de SBOM»
+- **Qué es:** Generador SBOM de Anchore.
+- **Cuándo elegirlo:** Casos: generar SBOM de una imagen propia; adjuntar SBOM al artefacto de CI.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` — fuente: https://github.com/anchore/syft/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` y ejecuta `syft <imagen>`. Éxito: Obtienes el SBOM.
+- **Combina con:** `grype`, `trivy`
+- **Alternativas:** `cdxgen`
 
 ### Grype (`grype`)
 
@@ -122,7 +122,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### kube-bench (`kube-bench`)
 
-- **Repo:** https://github.com/aquasecurity/kube-bench · Apache-2.0 · nivel 2 · 56/100
+- **Repo:** https://github.com/aquasecurity/kube-bench · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Auditor CIS K8s de Aqua Security.
 - **Cuándo elegirlo:** Casos: auditar un clúster de lab tras el deploy; integrar CIS check en el pipeline.
 - **Requisitos:** nivel 2: preparación media; Go, Dockerfile, go.mod; API de IA: no.
@@ -132,7 +132,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ScubaGear (`scubagear`)
 
-- **Repo:** https://github.com/cisagov/ScubaGear · CC0-1.0 · nivel 2 · 53/100
+- **Repo:** https://github.com/cisagov/ScubaGear · CC0-1.0 · nivel 2 · 56/100
 - **Qué es:** Herramienta CISA (CC0-1.0) para posture M365.
 - **Cuándo elegirlo:** Casos: auditar un tenant M365 de lab; preparar evidencia BOD 25-01.
 - **Requisitos:** nivel 2: preparación media; PowerShell; API de IA: no.
@@ -142,7 +142,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Pacu (`pacu`)
 
-- **Repo:** https://github.com/RhinoSecurityLabs/pacu · BSD-3-Clause · nivel 2 · 51/100
+- **Repo:** https://github.com/RhinoSecurityLabs/pacu · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Framework ofensivo AWS.
 - **Cuándo elegirlo:** Casos: enumerar privilegios de una cuenta sandbox; simular escalada IAM en lab.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, pyproject.toml; API de IA: no.

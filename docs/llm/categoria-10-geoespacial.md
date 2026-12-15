@@ -18,15 +18,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `leaflet` | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de… | 2 Intermedio | 71 | BSD-2-Clause (OSI permisiva) | recomendado |
-| `deck.gl` | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
-| `kepler.gl` | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 70 | MIT (OSI permisiva) | sin grupo |
-| `maplibre` | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 68 | BSD-3-Clause (OSI permisiva) | alternativa |
-| `qgis` | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 66 | GPL-2.0 (OSI copyleft) | sin grupo |
+| `leaflet` | Biblioteca JavaScript ligera para mapas web interactivos: unos 40 kB, capas de… | 2 Intermedio | 73 | BSD-2-Clause (OSI permisiva) | recomendado |
+| `deck.gl` | Framework de visualización en WebGL2/WebGPU para grandes conjuntos de datos… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
+| `kepler.gl` | Herramienta web de exploración visual de grandes datos geográficos sin código… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
+| `maplibre` | Biblioteca abierta de mapas vectoriales interactivos en el navegador con… | 2 Intermedio | 66 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `qgis` | Sistema de información geográfica libre y multiplataforma: gestión de datos… | 1 Básico | 65 | GPL-2.0 (OSI copyleft) | sin grupo |
 | `webodm` | Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el… | 3 Avanzado | 61 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `odm` | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `globalbuildingatlas` | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 35 | MIT + Commons Clause (source-available) | sin grupo |
-| `natural-earth-vector` | Descarga capas vectoriales de dominio público para crear mapas de países… | 1 Básico | 31 | Dominio público (Natural Earth) (sin licencia detectada) | sin grupo |
+| `odm` | Herramientas para convertir fotografías aéreas en mapas, nubes de puntos… | 2 Intermedio | 57 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `globalbuildingatlas` | Dataset global y código de procesamiento de edificios con polígonos, alturas y… | 1 Básico | 36 | MIT + Commons Clause (source-available) | sin grupo |
+| `natural-earth-vector` | Descarga capas vectoriales de dominio público para crear mapas de países… | 1 Básico | 30 | Dominio público (Natural Earth) (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Leaflet (`leaflet`)
 
-- **Repo:** https://github.com/Leaflet/Leaflet · BSD-2-Clause · nivel 2 · 71/100 · recomendado en «Mapas web interactivos»
+- **Repo:** https://github.com/Leaflet/Leaflet · BSD-2-Clause · nivel 2 · 73/100 · recomendado en «Mapas web interactivos»
 - **Qué es:** Biblioteca de código abierto (BSD-2-Clause) creada en 2010 por Volodymyr Agafonkin y mantenida por la comunidad Leaflet. La biblioteca de mapas web interactivos más extendida; muy madura.
 - **Cuándo elegirlo:** Casos: añadir un mapa con marcadores y popups a una web; publicar datos GeoJSON propios sobre un mapa base de OpenStreetMap.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; JavaScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### deck.gl (`deck.gl`)
 
-- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/visgl/deck.gl · MIT · nivel 2 · 72/100
 - **Qué es:** Framework de visualización de código abierto (MIT) del grupo vis.gl de la OpenJS Foundation, creado originalmente en Uber. Maduro y activo.
 - **Cuándo elegirlo:** Casos: visualizar millones de puntos geográficos con interacción fluida; crear mapas 3D de densidad o rutas en una web o cuaderno.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### kepler.gl (`kepler.gl`)
 
-- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 70/100
+- **Repo:** https://github.com/keplergl/kepler.gl · MIT · nivel 1 · 72/100
 - **Qué es:** Aplicación de análisis geoespacial de código abierto (MIT), creada en Uber y hoy proyecto de la OpenJS Foundation dentro del ecosistema vis.gl. Activa.
 - **Cuándo elegirlo:** Casos: explorar millones de viajes o eventos geolocalizados en el navegador; incrustar un explorador de mapas en una aplicación React o en un cuaderno.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
@@ -68,7 +68,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MapLibre GL JS (`maplibre`)
 
-- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 68/100 · alternativa en «Mapas web interactivos»
+- **Repo:** https://github.com/maplibre/maplibre-gl-js · BSD-3-Clause · nivel 2 · 66/100 · alternativa en «Mapas web interactivos»
 - **Qué es:** Biblioteca de código abierto (BSD-3-Clause) de la organización MapLibre, creada como fork de mapbox-gl-js cuando este pasó a una licencia no libre en diciembre de 2020. Madura y con amplio respaldo.
 - **Cuándo elegirlo:** Casos: publicar mapas vectoriales con estilo propio sin depender de un proveedor; crear mapas 3D con edificios y terreno en una web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### QGIS (`qgis`)
 
-- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 66/100
+- **Repo:** https://github.com/qgis/QGIS · GPL-2.0 · nivel 1 · 65/100
 - **Qué es:** SIG de escritorio de código abierto (GPL-2.0 o posterior) desarrollado por la comunidad QGIS y miembro de OSGeo. Muy maduro, con versiones LTR y regulares.
 - **Cuándo elegirlo:** Casos: preparar y analizar capas geográficas para un estudio o mapa impreso; publicar servicios de mapas WMS/WFS con QGIS Server.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt, requirements.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ODM (`odm`)
 
-- **Repo:** https://github.com/OpenDroneMap/ODM · AGPL-3.0 · nivel 2 · 58/100 · alternativa en «Fotogrametría con drones»
+- **Repo:** https://github.com/OpenDroneMap/ODM · AGPL-3.0 · nivel 2 · 57/100 · alternativa en «Fotogrametría con drones»
 - **Qué es:** ODM (OpenDroneMap), kit de línea de comandos para procesar imágenes aéreas de drones. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un mapa a partir de fotos de dron; Producir una nube de puntos para inspección.
 - **Requisitos:** nivel 2: preparación media; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote; hardware prerequisites; API de IA: no; Docker; fotografías aéreas propias con solapamiento; RAM y disco según lote.
@@ -120,7 +120,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GlobalBuildingAtlas (`globalbuildingatlas`)
 
-- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 35/100
+- **Repo:** https://github.com/zhu-xlab/GlobalBuildingAtlas · MIT + Commons Clause · nivel 1 · 36/100
 - **Qué es:** GlobalBuildingAtlas, dataset global de edificios en nivel de detalle LoD1 (polígonos, alturas y modelos 3D) del grupo zhu-xlab (TUM). Tiene licencias mixtas: polígonos ODbL más polígonos, LoD1 y mapas de altura CC BY-NC 4.0 (GitHub muestra…
 - **Cuándo elegirlo:** Casos: Explorar edificios en un GIS; Preparar una escena urbana de prueba.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa; hardware prerequisites; API de IA: no; Navegador o GIS; espacio de descarga; zona pequeña; licencia de la capa.
@@ -131,7 +131,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Natural Earth Vector (`natural-earth-vector`)
 
-- **Repo:** https://github.com/nvkelso/natural-earth-vector · Dominio público (Natural Earth) · nivel 1 · 31/100
+- **Repo:** https://github.com/nvkelso/natural-earth-vector · Dominio público (Natural Earth) · nivel 1 · 30/100
 - **Qué es:** Colección de archivos cartográficos vectoriales para mapas generales.
 - **Cuándo elegirlo:** Casos: Preparar la capa de países de un mapa de referencia a escala mundial.; Crear una lámina educativa y resaltar México sin partir de una captura de pantalla. Evítalo si Si buscas una interfaz para dibujar o publicar mapas, abre los datos en un visor o biblioteca cartográfica.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Dockerfile, Makefile; API de IA: no; Navegador y editor o visor de GeoJSON..

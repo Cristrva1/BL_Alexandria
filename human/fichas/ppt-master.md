@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Generación de presentaciones con IA**: ppt-master ocupa la posición 1 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **ppt-master** (esta ficha) ⭐ recomendado | 69 | Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable. |
-| 2 | [Presenton](presenton.md) | 60 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
+| 2 | [Presenton](presenton.md) | 58 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
 
 ## Acceso, coste y equipo
 

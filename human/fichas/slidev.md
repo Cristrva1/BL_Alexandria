@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 73/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 73/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -55,8 +55,8 @@ Grupo **Presentaciones desde Markdown**: Slidev ocupa la posición 1 de 3 (recom
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Slidev** (esta ficha) ⭐ recomendado | 73 | Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado. |
-| 2 | [reveal.js](reveal-js.md) | 59 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
-| 3 | [Marp](marp.md) | 47 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
+| 2 | [reveal.js](reveal-js.md) | 60 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
+| 3 | [Marp](marp.md) | 49 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
 
 ## Acceso, coste y equipo
 
@@ -150,6 +150,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/slidevjs/slidev/blob/main/README.md)
+- [Fuente 2](https://sli.dev/guide/)
 
 ---
 

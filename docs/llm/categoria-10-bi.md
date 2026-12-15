@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `superset` | Plataforma de exploración y visualización de datos de Apache, alternativa… | 2 Intermedio | 82 | Apache-2.0 (OSI permisiva) | recomendado |
+| `superset` | Plataforma de exploración y visualización de datos de Apache, alternativa… | 2 Intermedio | 84 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grafana` | Plataforma de visualización y observabilidad para métricas, logs y trazas de… | 2 Intermedio | 80 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `auto-ontology` | Redacta una ontología de negocio a partir de tus bases de datos y la ofrece a… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `metabase` | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 67 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
+| `metabase` | Herramienta de dashboards y BI para explorar métricas de negocio conectando… | 2 Intermedio | 66 | AGPL-3.0 + licencia comercial (enterprise/) (open-core) | alternativa |
 | `evidence` | BI como código: informes y visualizaciones interactivas escritos en SQL y… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
 | `redash` | Herramienta para consultar cualquier fuente de datos con SQL, visualizar y… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | alternativa |
 | `wrenai` | BI generativo: convierte preguntas en SQL fiable a través de una capa semántica… | 2 Intermedio | 56 | Multilicencia por ruta (Apache-2.0, AGPL-3.0, CC-BY-4.0) (OSI copyleft) | sin grupo |
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Apache Superset (`superset`)
 
-- **Repo:** https://github.com/apache/superset · Apache-2.0 · nivel 2 · 82/100 · recomendado en «BI y dashboards»
+- **Repo:** https://github.com/apache/superset · Apache-2.0 · nivel 2 · 84/100 · recomendado en «BI y dashboards»
 - **Qué es:** Apache Superset, aplicación web de BI de la Apache Software Foundation. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explorar métricas de una base SQL; Compartir un dashboard interno.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios; hardware prerequisites; API de IA: no; Entorno del quickstart; motor SQL; driver de conexión; datos ficticios.
@@ -67,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### metabase (`metabase`)
 
-- **Repo:** https://github.com/metabase/metabase · AGPL-3.0 + licencia comercial (enterprise/) · nivel 2 · 67/100 · alternativa en «BI y dashboards»
+- **Repo:** https://github.com/metabase/metabase · AGPL-3.0 + licencia comercial (enterprise/) · nivel 2 · 66/100 · alternativa en «BI y dashboards»
 - **Qué es:** Metabase, herramienta open source de BI y paneles. La edición open source es AGPL y el repo incluye también código de las ediciones comerciales (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar ventas sin escribir cada consulta SQL; Compartir un informe operativo.
 - **Requisitos:** nivel 2: preparación media; Ruta Docker o Java según guía; base de prueba; usuario de lectura; hardware prerequisites; API de IA: no; Ruta Docker o Java según guía; base de prueba; usuario de lectura.

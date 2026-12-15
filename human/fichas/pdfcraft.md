@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/PDFCraftTool/
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 55/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,7 +53,7 @@ Grupo **Suites de herramientas PDF**: pdfcraft ocupa la posición 2 de 2 (altern
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Stirling-PDF](stirling-pdf.md) ⭐ recomendado | 76 | Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API. |
-| 2 | **pdfcraft** (esta ficha) | 54 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
+| 2 | **pdfcraft** (esta ficha) | 55 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
 
 ## Acceso, coste y equipo
 

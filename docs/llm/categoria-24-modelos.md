@@ -21,10 +21,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `laya` | Motor de decisiones que clasifica texto o selecciona opciones mediante modelos… | 3 Avanzado | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `timesfm` | Modelos preentrenados de Google para pronóstico de series temporales; las… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `deepseek-v3` | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código… | 3 Avanzado | 67 | MIT (OSI permisiva) | sin grupo |
-| `cosmos` | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 60 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
+| `cosmos` | Plataforma de "world foundation models" de NVIDIA para IA física y embodiment… | 3 Avanzado | 63 | OpenMDW-1.1 (OSI permisiva) | sin grupo |
 | `kev` | Clasifica textos o responde preguntas de opción múltiple sobre un documento con… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `gemma` | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `nemotron` | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 44 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `gemma` | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos… | 3 Avanzado | 51 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `nemotron` | Centro de recursos de NVIDIA para la familia de modelos abiertos Nemotron… | 1 Básico | 46 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kimi-k2-7-code` | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos… | 3 Avanzado | 34 | Modified MIT; revisar condiciones (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cosmos (`cosmos`)
 
-- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 60/100
+- **Repo:** https://github.com/NVIDIA/cosmos · OpenMDW-1.1 · nivel 3 · 63/100
 - **Qué es:** NVIDIA Cosmos, plataforma de modelos fundacionales de mundo (world foundation models) para IA física: robótica, vehículos autónomos, industria y más. Código y modelos con licencia OpenMDW-1.1 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Explorar datos sintéticos para robótica; Estudiar generación de escenas físicas.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura; hardware prerequisites; API de IA: opcional; GPU compatible; entorno de la receta; acceso aprobado a pesos restringidos; token HF de lectura.
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Gemma (biblioteca JAX) (`gemma`)
 
-- **Repo:** https://github.com/google-deepmind/gemma · Apache-2.0 · nivel 3 · 52/100
+- **Repo:** https://github.com/google-deepmind/gemma · Apache-2.0 · nivel 3 · 51/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de Google DeepMind para la familia Gemma. Activa, con documentación en gemma-llm.readthedocs.io.
 - **Cuándo elegirlo:** Casos: chatear con un modelo Gemma en Python con JAX; ajustar Gemma con LoRA en GPU o TPU.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Nemotron (NVIDIA) (`nemotron`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 44/100
+- **Repo:** https://github.com/NVIDIA-NeMo/Nemotron · Apache-2.0 · nivel 1 · 46/100
 - **Qué es:** Repositorio para desarrolladores de NVIDIA Nemotron, familia de modelos abiertos para IA agéntica: recetas de entrenamiento, guías de despliegue y ejemplos. Licencia Apache-2.0 (los pesos tienen sus propias licencias).
 - **Cuándo elegirlo:** Casos: Explorar modelos abiertos de NVIDIA; Preparar un pipeline guiado de adaptación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin; hardware prerequisites; API de IA: opcional; Navegador; modelo o receta elegida; GPU según tarea; Claude Code solo para plugin.

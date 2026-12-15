@@ -136,6 +136,7 @@ def test_scan_only_is_labelled_and_cannot_bypass_a_partial_catalog(tmp_path):
         recommend(tmp_path, "sample")
 
 
+@pytest.mark.serie
 def test_malformed_links_and_blocked_storage_in_portable_chromium(tmp_path):
     build_site(ROOT, tmp_path)
     index = (tmp_path / "index.html").as_uri()

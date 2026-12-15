@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `x64dbg` | Depurador de Windows para inspeccionar programas en ejecución y estudiar… | 3 Avanzado | 69 | GPL-3.0 (texto modificado) (OSI copyleft) | sin grupo |
-| `pwndbg` | Mejoras para GDB/LLDB orientadas a exploit-dev: heap, ROPgadget, contexto de… | 3 Avanzado | 66 | MIT (OSI permisiva) | sin grupo |
-| `raddebugger` | Depurador gráfico nativo para inspeccionar procesos, código y memoria durante… | 3 Avanzado | 61 | MIT (OSI permisiva) | sin grupo |
-| `dnspy` | Depurador y editor de ensamblados .NET para inspeccionar y analizar… | 3 Avanzado | 51 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `x64dbg` | Depurador de Windows para inspeccionar programas en ejecución y estudiar… | 3 Avanzado | 70 | GPL-3.0 (texto modificado) (OSI copyleft) | sin grupo |
+| `pwndbg` | Mejoras para GDB/LLDB orientadas a exploit-dev: heap, ROPgadget, contexto de… | 3 Avanzado | 65 | MIT (OSI permisiva) | sin grupo |
+| `raddebugger` | Depurador gráfico nativo para inspeccionar procesos, código y memoria durante… | 3 Avanzado | 60 | MIT (OSI permisiva) | sin grupo |
+| `dnspy` | Depurador y editor de ensamblados .NET para inspeccionar y analizar… | 3 Avanzado | 52 | GPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### x64dbg (`x64dbg`)
 
-- **Repo:** https://github.com/x64dbg/x64dbg · GPL-3.0 (texto modificado) · nivel 3 · 69/100
+- **Repo:** https://github.com/x64dbg/x64dbg · GPL-3.0 (texto modificado) · nivel 3 · 70/100
 - **Qué es:** Depurador binario open source para Windows orientado a análisis de malware e ingeniería inversa de ejecutables sin código fuente, con @mrexodia entre sus autores según los créditos. Licencia GPL-3.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender depuración en Windows; Investigar un fallo reproducible de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows; distribución oficial; ejecutable de práctica propio; hardware prerequisites; API de IA: no; Windows; distribución oficial; ejecutable de práctica propio.
@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pwndbg (`pwndbg`)
 
-- **Repo:** https://github.com/pwndbg/pwndbg · MIT · nivel 3 · 66/100
+- **Repo:** https://github.com/pwndbg/pwndbg · MIT · nivel 3 · 65/100
 - **Qué es:** Plugin GDB/LLDB para pwn.
 - **Cuándo elegirlo:** Casos: depurar un binario vulnerable de lab; inspeccionar heap tras un overflow.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### raddebugger (`raddebugger`)
 
-- **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 61/100
+- **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 60/100
 - **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.
 - **Cuándo elegirlo:** Casos: Aprender depuración nativa; Inspeccionar un fallo de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba; hardware prerequisites; API de IA: no; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba.
@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### dnSpyEx (`dnspy`)
 
-- **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 51/100
+- **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 52/100
 - **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar estructura de una app .NET; Depurar un programa propio sin proyecto fuente completo.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba; hardware prerequisites; API de IA: no; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba.

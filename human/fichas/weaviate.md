@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -43,17 +43,17 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Bases y librerías vectoriales**: Weaviate ocupa la posición 5 de 7 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Bases y librerías vectoriales**: Weaviate ocupa la posición 3 de 7 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Milvus](milvus.md) ⭐ recomendado | 78 | Si necesitas escala de miles de millones de vectores y despliegue distribuido. |
-| 2 | [Qdrant](qdrant.md) | 66 | Si buscas un servidor vectorial rápido en Rust con filtros ricos y buena experiencia local. |
-| 3 | [Chroma](chroma.md) | 64 | Si quieres empezar en minutos con una base vectorial embebida para prototipos de RAG. |
-| 4 | [LanceDB](lancedb.md) | 62 | Si quieres una base vectorial embebida sobre archivos, sin servidor. |
-| 5 | **Weaviate** (esta ficha) | 59 | Si quieres búsqueda híbrida (vectorial + palabras) y módulos de vectorización integrados. |
-| 6 | [Faiss](faiss.md) | 57 | Si necesitas una librería de búsqueda de similitud dentro de tu código, en CPU o GPU. |
-| 7 | [pgvector](pgvector.md) | 57 | Si ya usas PostgreSQL y quieres vectores en la misma base. |
+| 1 | [Milvus](milvus.md) ⭐ recomendado | 76 | Si necesitas escala de miles de millones de vectores y despliegue distribuido. |
+| 2 | [Chroma](chroma.md) | 66 | Si quieres empezar en minutos con una base vectorial embebida para prototipos de RAG. |
+| 3 | **Weaviate** (esta ficha) | 64 | Si quieres búsqueda híbrida (vectorial + palabras) y módulos de vectorización integrados. |
+| 4 | [LanceDB](lancedb.md) | 63 | Si quieres una base vectorial embebida sobre archivos, sin servidor. |
+| 5 | [Qdrant](qdrant.md) | 63 | Si buscas un servidor vectorial rápido en Rust con filtros ricos y buena experiencia local. |
+| 6 | [pgvector](pgvector.md) | 61 | Si ya usas PostgreSQL y quieres vectores en la misma base. |
+| 7 | [Faiss](faiss.md) | 56 | Si necesitas una librería de búsqueda de similitud dentro de tu código, en CPU o GPU. |
 
 ## Acceso, coste y equipo
 

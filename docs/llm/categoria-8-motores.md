@@ -18,20 +18,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ollama` | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
-| `llama-cpp` | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 78 | MIT (OSI permisiva) | alternativa |
+| `ollama` | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 84 | MIT (OSI permisiva) | recomendado |
+| `llama-cpp` | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 79 | MIT (OSI permisiva) | alternativa |
 | `localai` | Servidor de IA local compatible con la API de OpenAI para texto, imagen, voz y… | 2 Intermedio | 72 | MIT (OSI permisiva) | alternativa |
-| `exo` | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `magnitude` | Motor de inferencia local que adapta su ejecución al hardware y ofrece… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `magnitude` | Motor de inferencia local que adapta su ejecución al hardware y ofrece… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `exo` | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `llmfit` | Inspector de hardware que estima qué modelos de lenguaje y cuantizaciones caben… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
-| `transformers.js` | Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `freetoken` | Herramientas para servir modelos de IA en hardware local mediante las rutas de… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `transformers.js` | Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `freetoken` | Herramientas para servir modelos de IA en hardware local mediante las rutas de… | 3 Avanzado | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `mlc-llm` | Motor universal de despliegue de LLM con compilación de ML: ejecuta modelos en… | 3 Avanzado | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `mlx-lm` | Paquete de Apple para generar texto y afinar LLM en Apple Silicon con MLX… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
+| `mlx-lm` | Paquete de Apple para generar texto y afinar LLM en Apple Silicon con MLX… | 3 Avanzado | 54 | MIT (OSI permisiva) | sin grupo |
 | `llamafile` | Distribuye y ejecuta un LLM como un solo archivo ejecutable en cualquier… | 1 Básico | 53 | Apache-2.0 (OSI permisiva) | alternativa |
 | `airllm` | Biblioteca para ejecutar modelos de lenguaje en hardware limitado mediante… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `inferssd` | Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `koboldcpp` | Ejecutable único basado en llama.cpp para correr modelos GGUF en local con… | 3 Avanzado | 47 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `koboldcpp` | Ejecutable único basado en llama.cpp para correr modelos GGUF en local con… | 3 Avanzado | 46 | AGPL-3.0 (OSI copyleft) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -39,7 +39,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Ollama (`ollama`)
 
-- **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 85/100 · recomendado en «Motores para correr LLM en local»
+- **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 84/100 · recomendado en «Motores para correr LLM en local»
 - **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
 - **Cuándo elegirlo:** Casos: Probar un LLM local; Conectar un modelo local a Codex CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial para tu sistema; RAM y disco adecuados al modelo; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; RAM y disco adecuados al modelo.
@@ -51,7 +51,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### llama.cpp (`llama-cpp`)
 
-- **Repo:** https://github.com/ggml-org/llama.cpp · MIT · nivel 2 · 78/100 · alternativa en «Motores para correr LLM en local»
+- **Repo:** https://github.com/ggml-org/llama.cpp · MIT · nivel 2 · 79/100 · alternativa en «Motores para correr LLM en local»
 - **Qué es:** Motor de inferencia de LLM y modelos de visión (VLM) en C/C++, mantenido por la organización ggml-org sobre la biblioteca de tensores ggml. Licencia MIT, desarrollo diario desde 2023 y primera versión 1.0.0 publicada en noviembre de 2026…
 - **Cuándo elegirlo:** Casos: Servir un modelo en CPU; Comparar cuantizaciones de un mismo modelo.
 - **Requisitos:** nivel 2: preparación media; Binario o compilación para tu sistema; modelo GGUF; memoria suficiente; hardware prerequisites; API de IA: no; Binario o compilación para tu sistema; modelo GGUF; memoria suficiente.
@@ -73,20 +73,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ollama`, `llama-cpp`, `llamafile`, `koboldcpp`
 - **Riesgos y avisos:** Alternativas (elige una como motor principal): ollama, llama-cpp. No necesitar GPU no garantiza buen rendimiento en cualquier modelo; compatibilidad de API no confirma integración completa con cada agente.
 
-### exo (`exo`)
-
-- **Repo:** https://github.com/exo-explore/exo · Apache-2.0 · nivel 2 · 67/100
-- **Qué es:** Software de código abierto (Apache 2.0) de exo labs para ejecutar modelos de frontera en local uniendo varios dispositivos en un clúster de IA. Activo, con app de macOS y versiones frecuentes (v1.0.71 como última release publicada).
-- **Cuándo elegirlo:** Casos: Compartir memoria entre equipos compatibles; Experimentar con inferencia distribuida local.
-- **Requisitos:** nivel 2: preparación media; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo; hardware prerequisites; API de IA: no; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask exo` — fuente: https://github.com/exo-explore/exo/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Empieza en un Mac y añade un segundo equipo compatible antes de repartir un modelo Éxito: El panel muestra los dispositivos y la distribución de trabajo
-- **Combina con:** `open-webui` [8/chats], `librechat` [8/chats], `litellm` [23/serving], `mlx-lm`
-- **Riesgos y avisos:** Todos los nodos deben ejecutar la misma versión de exo. El rendimiento en Linux (solo CPU) no es comparable con el de Apple Silicon. La app macOS y la ejecución desde fuentes tienen requisitos distintos; Windows no está confirmado en la ruta revisada.
-
 ### magnitude (`magnitude`)
 
-- **Repo:** https://github.com/magnitudedev/magnitude · Apache-2.0 · nivel 3 · 63/100
+- **Repo:** https://github.com/magnitudedev/magnitude · Apache-2.0 · nivel 3 · 69/100
 - **Qué es:** Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Tiene app de escritorio y CLI.
 - **Cuándo elegirlo:** Casos: Servir un modelo local a Codex; Comparar backends de inferencia en tu equipo.
 - **Requisitos:** nivel 3: preparación pesada; Sistema y acelerador compatibles; pesos; espacio de caché para optimización; hardware prerequisites; API de IA: no; Sistema y acelerador compatibles; pesos; espacio de caché para optimización.
@@ -94,6 +83,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Prueba un modelo pequeño y registra la latencia antes y después del ajuste de kernels Éxito: Puedes comparar rendimiento en la misma máquina y con el mismo modelo
 - **Combina con:** `hermes-agent` [21/asistentes], `codex` [20/terminal], `opencode` [20/terminal]
 - **Riesgos y avisos:** En modo servidor remoto protege el acceso: en local no valida claves. El README documenta conexión a Claude Code y Codex; su cifra de velocidad es un benchmark del autor, no una garantía universal.
+
+### exo (`exo`)
+
+- **Repo:** https://github.com/exo-explore/exo · Apache-2.0 · nivel 2 · 66/100
+- **Qué es:** Software de código abierto (Apache 2.0) de exo labs para ejecutar modelos de frontera en local uniendo varios dispositivos en un clúster de IA. Activo, con app de macOS y versiones frecuentes (v1.0.71 como última release publicada).
+- **Cuándo elegirlo:** Casos: Compartir memoria entre equipos compatibles; Experimentar con inferencia distribuida local.
+- **Requisitos:** nivel 2: preparación media; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo; hardware prerequisites; API de IA: no; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask exo` — fuente: https://github.com/exo-explore/exo/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Empieza en un Mac y añade un segundo equipo compatible antes de repartir un modelo Éxito: El panel muestra los dispositivos y la distribución de trabajo
+- **Combina con:** `open-webui` [8/chats], `librechat` [8/chats], `litellm` [23/serving], `mlx-lm`
+- **Riesgos y avisos:** Todos los nodos deben ejecutar la misma versión de exo. El rendimiento en Linux (solo CPU) no es comparable con el de Apple Silicon. La app macOS y la ejecución desde fuentes tienen requisitos distintos; Windows no está confirmado en la ruta revisada.
 
 ### llmfit (`llmfit`)
 
@@ -108,7 +108,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### transformers.js (`transformers.js`)
 
-- **Repo:** https://github.com/huggingface/transformers.js · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/huggingface/transformers.js · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.
 - **Cuándo elegirlo:** Casos: Clasificar texto en el navegador; Procesar audio o imágenes sin servidor de modelos externo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial; hardware prerequisites; API de IA: no; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial.
@@ -119,7 +119,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FreeToken (`freetoken`)
 
-- **Repo:** https://github.com/FlashML-org/FreeToken · Apache-2.0 · nivel 3 · 58/100
+- **Repo:** https://github.com/FlashML-org/FreeToken · Apache-2.0 · nivel 3 · 57/100
 - **Qué es:** Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Experimentar con inferencia de modelos MoE; Evaluar un backend de aceleración local.
 - **Requisitos:** nivel 3: preparación pesada; Python y uv; acelerador compatible; pesos y espacio según modelo; hardware prerequisites; API de IA: no; Python y uv; acelerador compatible; pesos y espacio según modelo.
@@ -141,7 +141,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MLX LM (`mlx-lm`)
 
-- **Repo:** https://github.com/ml-explore/mlx-lm · MIT · nivel 3 · 56/100
+- **Repo:** https://github.com/ml-explore/mlx-lm · MIT · nivel 3 · 54/100
 - **Qué es:** Paquete de código abierto (MIT) del equipo ml-explore de Apple, construido sobre el framework MLX. Activo; requiere un Mac con Apple Silicon.
 - **Cuándo elegirlo:** Casos: ejecutar un LLM local optimizado en un Mac con chip Apple; afinar un modelo con LoRA en un Mac sin GPU NVIDIA. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación sencilla, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -176,16 +176,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### InferSSD (`inferssd`)
 
 - **Repo:** https://github.com/wici-ai/inferssd · Apache-2.0 · nivel 3 · 52/100
-- **Qué es:** Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.
-- **Cuándo elegirlo:** Casos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
+- **Qué es:** Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.
+- **Cuándo elegirlo:** Un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD. Evítalo si buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco.
 - **Requisitos:** nivel 3: preparación pesada; C++, CMakeLists.txt; hardware model_dependent; API de IA: no; SSD y un modelo MoE compatible; backend de sistema y GPU según las guías de la variante..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wici-ai/inferssd/blob/910afae91c3c2578f890df7ffd9a1e55b6237680/README.md
-- **Primera prueba propuesta (no ejecutada):** Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta. Éxito: Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo.
-- **Riesgos y avisos:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado.
+- **Primera prueba propuesta (no ejecutada):** Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta. Éxito: Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo.
+- **Riesgos y avisos:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. La revisión fue documental.
 
 ### KoboldCpp (`koboldcpp`)
 
-- **Repo:** https://github.com/LostRuins/koboldcpp · AGPL-3.0 · nivel 3 · 47/100 · alternativa en «Motores para correr LLM en local»
+- **Repo:** https://github.com/LostRuins/koboldcpp · AGPL-3.0 · nivel 3 · 46/100 · alternativa en «Motores para correr LLM en local»
 - **Qué es:** Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp.
 - **Cuándo elegirlo:** Casos: chatear o escribir historias con un modelo local sin instalar dependencias; dar a otras apps una API local compatible con OpenAI u Ollama. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación sencilla, necesita GPU; C++, CMakeLists.txt, requirements.txt; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..

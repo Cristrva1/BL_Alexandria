@@ -19,8 +19,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `actual` | App de finanzas personales local-first basada en presupuesto por sobres, con… | 2 Intermedio | 73 | MIT (OSI permisiva) | recomendado |
-| `ai-job-search` | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `cleanyourtv` | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
+| `ai-job-search` | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `cleanyourtv` | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `ghostfolio` | Software abierto de gestión de patrimonio para seguir acciones, ETF y… | 2 Intermedio | 67 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `openproject` | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su… | 3 Avanzado | 65 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `firefly-iii` | Gestor autoalojado de finanzas personales con contabilidad de doble entrada… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ai-job-search (`ai-job-search`)
 
-- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 72/100
+- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
 - **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cleanyourtv (`cleanyourtv`)
 
-- **Repo:** https://github.com/Gathin23/cleanyourtv · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/Gathin23/cleanyourtv · MIT · nivel 2 · 72/100
 - **Qué es:** Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION.
 - **Cuándo elegirlo:** Casos: Revisar apps preinstaladas de una TV propia; Planificar un launcher sin perder funciones necesarias.
 - **Requisitos:** nivel 2: preparación media; TV propia Android/Google TV; misma red; ADB autorizado; Python; JDK 17–22 y Android SDK para launcher; hardware prerequisites; API de IA: no; TV propia Android/Google TV; misma red; ADB autorizado; Python; JDK 17–22 y Android SDK para launcher.
@@ -125,12 +125,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### iSponsorBlockTV (`isponsorblocktv`)
 
 - **Repo:** https://github.com/dmunozv04/iSponsorBlockTV · GPL-3.0 · nivel 1 · 46/100
-- **Qué es:** Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.
-- **Cuándo elegirlo:** Casos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba.
+- **Qué es:** Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.
+- **Cuándo elegirlo:** Quieres omitir introducciones ya identificadas en un televisor que puedes emparejar. Evítalo si necesitas detectar segmentos que todavía nadie ha marcado.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Python, Dockerfile, docker-compose.yml, pyproject.toml, requirements.txt; API de IA: no; Dispositivo compatible con YouTube en TV y un equipo en esa red para alojar el cliente..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/dmunozv04/iSponsorBlockTV/blob/6a73a2d9e590f0cc7684036ca8fbf26812ceca0a/README.md
-- **Primera prueba propuesta (no ejecutada):** Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía. Éxito: Un video con un segmento etiquetado lo salta según la configuración.
-- **Riesgos y avisos:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad.
+- **Primera prueba propuesta (no ejecutada):** Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía. Éxito: En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada.
+- **Riesgos y avisos:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. La revisión fue documental.
 
 ### 40-questions (`40-questions`)
 

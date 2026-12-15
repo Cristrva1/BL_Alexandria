@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 75/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,8 +52,8 @@ Grupo **SDKs de MCP en Python**: FastMCP ocupa la posición 1 de 2 (recomendado)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **FastMCP** (esta ficha) ⭐ recomendado | 74 | Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas. |
-| 2 | [MCP Python SDK](mcp-python-sdk.md) | 62 | Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP. |
+| 1 | **FastMCP** (esta ficha) ⭐ recomendado | 75 | Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas. |
+| 2 | [MCP Python SDK](mcp-python-sdk.md) | 63 | Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo
 

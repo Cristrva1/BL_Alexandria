@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -50,7 +50,7 @@ Grupo **Proxies inversos con HTTPS automático**: Traefik Proxy ocupa la posici�
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Caddy](caddy.md) ⭐ recomendado | 70 | Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile. |
-| 2 | **Traefik Proxy** (esta ficha) | 70 | Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo. |
+| 2 | **Traefik Proxy** (esta ficha) | 69 | Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — servidor web: hay que escribir un Caddyfile · corregido a mano
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -56,7 +56,7 @@ Grupo **Proxies inversos con HTTPS automático**: Caddy ocupa la posición 1 de 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Caddy** (esta ficha) ⭐ recomendado | 70 | Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile. |
-| 2 | [Traefik Proxy](traefik.md) | 70 | Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo. |
+| 2 | [Traefik Proxy](traefik.md) | 69 | Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo. |
 
 ## Acceso, coste y equipo
 

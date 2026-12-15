@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Chat de equipo auto-hospedado**: Rocket.Chat ocupa la posición 1 de 3 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Rocket.Chat** (esta ficha) ⭐ recomendado | 75 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
-| 2 | [Mattermost](mattermost.md) | 71 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
-| 3 | [Zulip](zulip.md) | 63 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
+| 1 | **Rocket.Chat** (esta ficha) ⭐ recomendado | 77 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
+| 2 | [Mattermost](mattermost.md) | 72 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
+| 3 | [Zulip](zulip.md) | 64 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
 
 ## Acceso, coste y equipo
 

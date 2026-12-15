@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/tldraw/tldraw
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** tldraw license (no OSI). Source-available; tldraw ofrece licencias comerciales alternativas. Revisa las condiciones de uso en producción. Fuente: [LICENSE](https://github.com/tldraw/tldraw/blob/main/LICENSE.md). GitHub la marca como NOASSERTION.
 
@@ -54,7 +54,7 @@ Grupo **Pizarras y diagramas a mano alzada**: tldraw ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Excalidraw](excalidraw.md) ⭐ recomendado | 70 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
+| 1 | [Excalidraw](excalidraw.md) ⭐ recomendado | 69 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
 | 2 | **tldraw** (esta ficha) | 54 | Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción. |
 
 ## Acceso, coste y equipo

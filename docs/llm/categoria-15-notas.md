@@ -18,24 +18,24 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `memos` | App de notas rápidas autoalojada con línea temporal personal, Markdown… | 1 Básico | 82 | MIT (OSI permisiva) | sin grupo |
-| `siyuan` | Espacio de conocimiento por bloques, local-first y autoalojable, con… | 1 Básico | 79 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `karakeep` | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones… | 2 Intermedio | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `trilium` | App de notas jerárquicas para bases de conocimiento grandes: clonado de notas… | 1 Básico | 65 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `appflowy` | Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones… | 1 Básico | 64 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `obsidian-skills` | Skills para que un agente trabaje con Obsidian y sus formatos de notas, bases… | 2 Intermedio | 63 | MIT (OSI permisiva) | sin grupo |
+| `memos` | App de notas rápidas autoalojada con línea temporal personal, Markdown… | 1 Básico | 80 | MIT (OSI permisiva) | sin grupo |
+| `siyuan` | Espacio de conocimiento por bloques, local-first y autoalojable, con… | 1 Básico | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `karakeep` | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones… | 2 Intermedio | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `obsidian-skills` | Skills para que un agente trabaje con Obsidian y sus formatos de notas, bases… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
+| `trilium` | App de notas jerárquicas para bases de conocimiento grandes: clonado de notas… | 1 Básico | 64 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `appflowy` | Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `obsidian-second-brain` | Sistema de memoria y notas en Markdown para compartir contexto de trabajo entre… | 2 Intermedio | 62 | MIT (OSI permisiva) | recomendado |
-| `claude-obsidian` | Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `obsidian-releases` | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | — (sin licencia detectada) | sin grupo |
+| `claude-obsidian` | Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
+| `joplin` | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `logseq` | Plataforma de gestión del conocimiento local-first en forma de esquema, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `joplin` | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `obsidian-clipper` | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-importer` | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-clipper` | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-importer` | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-sample-plugin` | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 53 | 0BSD (OSI permisiva) | sin grupo |
+| `jsoncanvas` | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 | `kepano-obsidian` | Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
-| `jsoncanvas` | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-sample-plugin` | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 50 | 0BSD (OSI permisiva) | sin grupo |
 | `anytype-ts` | Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en… | 1 Básico | 48 | Any Source Available License 1.0 (no OSI) (source-available) | alternativa |
-| `obsidian-minimal` | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-minimal` | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-help` | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Memos (`memos`)
 
-- **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 82/100
+- **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 80/100
 - **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.
 - **Cuándo elegirlo:** Casos: registrar ideas y notas breves del día en tu propio servidor; conectar tus notas con scripts o agentes mediante su API o MCP.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
@@ -55,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SiYuan (`siyuan`)
 
-- **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 79/100 · recomendado en «Notas y bases de conocimiento personales»
+- **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 75/100 · recomendado en «Notas y bases de conocimiento personales»
 - **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal con referencias entre bloques; autoalojar un espacio de notas accesible desde el navegador.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile; API de IA: opcional.
@@ -71,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### karakeep (`karakeep`)
 
-- **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 69/100
+- **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 68/100
 - **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Organizar una biblioteca de enlaces; Clasificar artículos con un modelo local.
 - **Requisitos:** nivel 2: Docker Compose documentado; Docker; volumen persistente; modelo solo para etiquetado AI; hardware prerequisites; API de IA: opcional; Docker; volumen persistente; modelo solo para etiquetado AI.
@@ -80,33 +80,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `claude-code` [20/terminal], `archivebox` [4/busqueda]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Sin alternativas declaradas en el catálogo. Antes llamado Hoarder; parte de la documentación antigua usa ese nombre. Antes Hoarder; el modo de lectura offline no significa que un proveedor AI remoto procese localmente los artículos.
 
-### Trilium Notes (`trilium`)
-
-- **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 65/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
-- **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la release de escritorio o el servidor Docker, crea un árbol de notas y clona una nota en dos ramas. Éxito: La nota clonada aparece en ambas ramas y los cambios se reflejan en las dos.
-- **Combina con:** `coolify` [22/infraestructura], `claude-code` [20/terminal], `pandoc` [13/conversion]
-- **Alternativas:** `siyuan`, `logseq`, `joplin`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, siyuan, logseq.
-
-### AppFlowy (`appflowy`)
-
-- **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 64/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
-- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
-- **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
-- **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
-- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
-- **Alternativas:** `anytype-ts`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
-
 ### obsidian-skills (`obsidian-skills`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 63/100
+- **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 65/100
 - **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Guiar un agente para trabajar con notas; Crear bases y lienzos en formatos Obsidian.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten; hardware prerequisites; API de IA: no; Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten.
@@ -119,6 +95,30 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pide crear una nota y un JSON Canvas de prueba y revisa ambos archivos Éxito: Los formatos se abren correctamente y sus enlaces son válidos
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `jsoncanvas`, `defuddle` [4/crawlers]
 - **Riesgos y avisos:** Sin alternativas declaradas. Se sustituye la combinación con obsidian-releases por integraciones documentadas. El formato es portable; funciones que llaman el CLI necesitan Obsidian y la versión de CLI correspondiente.
+
+### Trilium Notes (`trilium`)
+
+- **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 64/100 · alternativa en «Notas y bases de conocimiento personales»
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
+- **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la release de escritorio o el servidor Docker, crea un árbol de notas y clona una nota en dos ramas. Éxito: La nota clonada aparece en ambas ramas y los cambios se reflejan en las dos.
+- **Combina con:** `coolify` [22/infraestructura], `claude-code` [20/terminal], `pandoc` [13/conversion]
+- **Alternativas:** `siyuan`, `logseq`, `joplin`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, siyuan, logseq.
+
+### AppFlowy (`appflowy`)
+
+- **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 63/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
+- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
+- **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
+- **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
+- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
+- **Alternativas:** `anytype-ts`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
 
 ### obsidian-second-brain (`obsidian-second-brain`)
 
@@ -137,9 +137,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `claude-obsidian`
 - **Riesgos y avisos:** Alternativas (elige una): claude-obsidian. No armes el agente en segundo plano sin revisar qué puede escribir. Los comandos y hooks no son iguales en todos los clientes; los agentes de fondo son opt-in y no deben confundirse con memoria pasiva.
 
+### Obsidian: distribución y extensiones (`obsidian-releases`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
+- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
+- **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Identifica una release oficial y revisa compatibilidad de un plugin antes de usarlo Éxito: Puedes reconocer versión de app y versión mínima del complemento
+- **Combina con:** `obsidian-sample-plugin`, `obsidian-minimal`, `obsidian-importer`
+- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
+
 ### claude-obsidian (`claude-obsidian`)
 
-- **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 60/100 · alternativa en «Obsidian como segundo cerebro para agentes»
+- **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 59/100 · alternativa en «Obsidian como segundo cerebro para agentes»
 - **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 - **Cuándo elegirlo:** Casos: Organizar apuntes por conceptos; Consultar decisiones desde una bóveda.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba; hardware prerequisites; API de IA: no; Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba.
@@ -154,16 +165,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `obsidian-second-brain`
 - **Riesgos y avisos:** Alternativas (elige una): obsidian-second-brain. Claude Code tiene el plugin completo; otros clientes usan skills y adaptaciones; prueba primero una copia de la bóveda.
 
-### Obsidian: distribución y extensiones (`obsidian-releases`)
+### Joplin (`joplin`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
-- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
-- **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Identifica una release oficial y revisa compatibilidad de un plugin antes de usarlo Éxito: Puedes reconocer versión de app y versión mínima del complemento
-- **Combina con:** `obsidian-sample-plugin`, `obsidian-minimal`, `obsidian-importer`
-- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
+- **Repo:** https://github.com/laurent22/joplin · AGPL-3.0 · nivel 1 · 59/100 · alternativa en «Notas y bases de conocimiento personales»
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0 según el archivo de licencia) creada por Laurent Cozic. Muy madura, con ingresos por Joplin Cloud y donaciones.
+- **Cuándo elegirlo:** Casos: sustituir Evernote importando tus notas a una app abierta; mantener notas cifradas sincronizadas entre el móvil y el ordenador.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/laurent22/joplin/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Joplin, crea una libreta con notas y configura la sincronización con una carpeta o WebDAV de prueba. Éxito: Las notas aparecen en un segundo dispositivo tras sincronizar.
+- **Combina con:** `nextcloud-server` [15/archivos], `syncthing` [15/archivos], `pandoc` [13/conversion]
+- **Alternativas:** `siyuan`, `trilium`, `logseq`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
 
 ### Logseq (`logseq`)
 
@@ -177,21 +189,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `siyuan`, `trilium`, `joplin`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, trilium, siyuan. La migración a la versión con base de datos puede cambiar el formato de almacenamiento.
 
-### Joplin (`joplin`)
-
-- **Repo:** https://github.com/laurent22/joplin · AGPL-3.0 · nivel 1 · 58/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0 según el archivo de licencia) creada por Laurent Cozic. Muy madura, con ingresos por Joplin Cloud y donaciones.
-- **Cuándo elegirlo:** Casos: sustituir Evernote importando tus notas a una app abierta; mantener notas cifradas sincronizadas entre el móvil y el ordenador.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/laurent22/joplin/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Joplin, crea una libreta con notas y configura la sincronización con una carpeta o WebDAV de prueba. Éxito: Las notas aparecen en un segundo dispositivo tras sincronizar.
-- **Combina con:** `nextcloud-server` [15/archivos], `syncthing` [15/archivos], `pandoc` [13/conversion]
-- **Alternativas:** `siyuan`, `trilium`, `logseq`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
-
 ### obsidian-clipper (`obsidian-clipper`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 58/100
+- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 59/100
 - **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
 - **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
@@ -202,7 +202,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-importer (`obsidian-importer`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
+- **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 56/100
 - **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo.
 - **Cuándo elegirlo:** Casos: Migrar una muestra desde otra app; Verificar un formato de exportación antes de migrar.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Obsidian; plugin Importer; exportación de prueba del formato admitido; hardware prerequisites; API de IA: no; Obsidian; plugin Importer; exportación de prueba del formato admitido.
@@ -210,6 +210,28 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Importa dos notas ficticias a una bóveda nueva y revisa enlaces y adjuntos Éxito: Puedes comparar las notas de origen y destino sin mezclar toda tu colección
 - **Combina con:** `obsidian-help`, `obsidian-releases`, `markitdown` [13/conversion]
 - **Riesgos y avisos:** Sin alternativas declaradas. Los comandos npm son para desarrollar el plugin; usa el flujo de instalación de Obsidian para importaciones normales.
+
+### obsidian-sample-plugin (`obsidian-sample-plugin`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 53/100
+- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
+- **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Copia la plantilla a un proyecto propio y añade un comando que muestre un mensaje ficticio Éxito: El comando aparece y funciona en la bóveda de desarrollo
+- **Combina con:** `obsidian-releases`, `obsidian-skills`, `claude-code` [20/terminal]
+- **Riesgos y avisos:** Sin alternativas declaradas. Es una plantilla para desarrolladores; no ofrece una función de usuario final con solo instalarla como plugin.
+
+### jsoncanvas (`jsoncanvas`)
+
+- **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 52/100
+- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
+- **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
+- **Primera prueba propuesta (no ejecutada):** Lee el esquema y crea un lienzo de dos notas conectadas usando una app compatible Éxito: Puedes abrir el archivo y reconocer nodos y conexión en JSON
+- **Combina con:** `obsidian-skills`, `claude-code` [20/terminal], `obsidian-help`
+- **Riesgos y avisos:** Sin alternativas declaradas. Es un formato, no un editor de canvas listo para instalar.
 
 ### kepano-obsidian (`kepano-obsidian`)
 
@@ -221,28 +243,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre una copia de la plantilla y añade una nota con dos enlaces a temas propios Éxito: Puedes reconocer qué convenciones te sirven sin alterar tu bóveda habitual
 - **Combina con:** `obsidian-minimal`, `obsidian-clipper`, `obsidian-skills`, `40-questions` [15/personal]
 - **Riesgos y avisos:** Sin alternativas declaradas. Es un ejemplo personal que el autor propone adaptar, no una metodología obligatoria ni la aplicación Obsidian completa.
-
-### jsoncanvas (`jsoncanvas`)
-
-- **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 50/100
-- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
-- **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
-- **Primera prueba propuesta (no ejecutada):** Lee el esquema y crea un lienzo de dos notas conectadas usando una app compatible Éxito: Puedes abrir el archivo y reconocer nodos y conexión en JSON
-- **Combina con:** `obsidian-skills`, `claude-code` [20/terminal], `obsidian-help`
-- **Riesgos y avisos:** Sin alternativas declaradas. Es un formato, no un editor de canvas listo para instalar.
-
-### obsidian-sample-plugin (`obsidian-sample-plugin`)
-
-- **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 50/100
-- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
-- **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Copia la plantilla a un proyecto propio y añade un comando que muestre un mensaje ficticio Éxito: El comando aparece y funciona en la bóveda de desarrollo
-- **Combina con:** `obsidian-releases`, `obsidian-skills`, `claude-code` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Es una plantilla para desarrolladores; no ofrece una función de usuario final con solo instalarla como plugin.
 
 ### Anytype Desktop (`anytype-ts`)
 
@@ -258,7 +258,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-minimal (`obsidian-minimal`)
 
-- **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 48/100
+- **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 47/100
 - **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es un tema maduro y activo.
 - **Cuándo elegirlo:** Casos: Ajustar tipografía de una bóveda; Crear una interfaz de notas con menos distracciones.
 - **Requisitos:** nivel 1: preparación sencilla; Obsidian; tema Minimal; complementos solo si deseas sus opciones; hardware prerequisites; API de IA: no; Obsidian; tema Minimal; complementos solo si deseas sus opciones.

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -131,6 +131,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 3](https://github.com/chidiwilliams/buzz/releases)
 - [Fuente 4](https://pypi.org/project/buzz-captions/1.4.5/)
 - [Fuente 5](https://github.com/chidiwilliams/buzz/blob/main/LICENSE)
+- [Fuente 6](https://github.com/chidiwilliams/buzz)
 
 ---
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,8 +48,8 @@ Grupo **Animación web en JavaScript**: Anime.js ocupa la posición 2 de 3 (alte
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [motion](motion.md) ⭐ recomendado | 77 | Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas. |
-| 2 | **Anime.js** (esta ficha) | 61 | Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera. |
-| 3 | [GSAP](gsap.md) | 55 | Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI. |
+| 2 | **Anime.js** (esta ficha) | 63 | Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera. |
+| 3 | [GSAP](gsap.md) | 53 | Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI. |
 
 ## Acceso, coste y equipo
 

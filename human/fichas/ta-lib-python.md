@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 61/100 · métricas del 2026-12-11 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-11 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

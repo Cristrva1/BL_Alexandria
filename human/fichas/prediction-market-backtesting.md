@@ -22,11 +22,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/evan-kolberg/
 
 ## ¿Qué es?
 
-Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.
+Una colección de ejemplos y componentes para simular estrategias en mercados de predicción.
 
 ## ¿Qué hace?
 
-Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.
+Reproduce eventos históricos y permite comparar qué cambia al variar el periodo de prueba o las comisiones supuestas.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading..
 
-**Qué comprobar:** Obtienes un resultado reproducible para el conjunto de datos utilizado..
+**Qué comprobar:** Al repetir la simulación puedes identificar el periodo, los datos y los supuestos que produjeron el resultado..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres contrastar dos supuestos de una simulación sobre el mismo historial | buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros |
 
-**Limitaciones:** Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir. Cambiar las comisiones o el periodo puede alterar el resultado de la simulación. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

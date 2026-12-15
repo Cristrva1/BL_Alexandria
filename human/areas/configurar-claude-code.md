@@ -438,7 +438,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [Context7](https://github.com/upstash/context7/blob/master/README.md), revisado el 2026-11-15.
 - [craft-anything](https://github.com/storytold/craft-anything/blob/main/README.md), revisado el 2026-11-15.
 - [crawl4ai](https://github.com/unclecode/crawl4ai/blob/main/README.md), revisado el 2026-11-15.
-- [Creative Architect](https://github.com/Hainrixz/creative-architect/blob/main/README.md), revisado el 2026-11-15.
+- [Creative Architect](https://github.com/soyenriquerocha/creative-architect/blob/main/README.md), revisado el 2026-12-14.
 - [crewAI](https://github.com/crewAIInc/crewAI/blob/main/README.md), revisado el 2026-11-15.
 - [Cybersecurity Skills (comunidad)](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md), revisado el 2026-11-15.
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/README.md), revisado el 2026-11-15.
@@ -610,7 +610,7 @@ Adaptadores del proyecto para modelos,sesiones o servicios; revisa qué función
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft/blob/main/README.md), revisado el 2026-11-15.
 - [video-use](https://github.com/browser-use/video-use/blob/main/README.md), revisado el 2026-11-15.
 - [WanGP](https://github.com/deepbeepmeep/WanGP/blob/main/README.md), revisado el 2026-11-15.
-- [whatsapp-agentkit](https://github.com/Hainrixz/whatsapp-agentkit/blob/main/README.md), revisado el 2026-11-15.
+- [whatsapp-agentkit](https://github.com/soyenriquerocha/whatsapp-agentkit/blob/main/README.md), revisado el 2026-12-14.
 - [Windmill](https://github.com/windmill-labs/windmill/blob/main/README.md), revisado el 2026-11-15.
 - [WrenAI](https://github.com/Canner/WrenAI/blob/main/README.md), revisado el 2026-11-15.
 - [wshobson/agents](https://github.com/wshobson/agents/blob/main/README.md), revisado el 2026-11-15.

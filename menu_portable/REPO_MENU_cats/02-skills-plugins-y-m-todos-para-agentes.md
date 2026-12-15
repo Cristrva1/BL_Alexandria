@@ -206,7 +206,7 @@ role=directory · exec=hybrid · setup=easy · mcp=False · prov=— · tags=ski
 - Modelos locales: La función básica no necesita un modelo. El catálogo declara varios clientes, pero la compatibilidad y licencia se revisan por skill, no para todo el directorio en bloque
 - Coste: El coste depende del proveedor o la ruta. Leer la lista no necesita API; cada skill y sus servicios pueden consumir agente, infraestructura o APIs
 - Equipo: Preparación según la ruta elegida. Navegador;  identificar el cliente donde usarás el recurso elegido
-**Repo:** https://github.com/VoltAgent/awesome-agent-skills
+**Repo:** https://github.com/VoltAgent/claude-code-skills
 
 **Instalación** [?]:
 
@@ -307,10 +307,10 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar el perfil de un revisor de accesibilidad y uno de documentación.; Identificar las herramientas declaradas por una plantilla antes de copiarla.
-**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Elige si:** quieres decidir qué tareas delegar y revisar los permisos que pide cada especialista
+**Evita si:** necesitas perfiles ya validados para un cliente diferente de Claude Code
 **Primera prueba propuesta:** Abre dos perfiles de una categoría y compara instrucciones, permisos y alcance.
-**Qué comprobar:** Puedes explicar qué haría cada perfil y cuál se ajusta a una tarea pequeña.
+**Qué comprobar:** Puedes nombrar una tarea y una herramienta de cada perfil, y explicar cuál elegirías para tu ejemplo.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `awesome-claude-skills`
@@ -489,10 +489,10 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar dos plantillas de revisión de UI.; Encontrar un componente y revisar su procedencia antes de importarlo.
-**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Elige si:** quieres comparar plantillas de distintas fuentes antes de incorporar una
+**Evita si:** necesitas una colección con permisos y licencias ya aprobados para tu equipo
 **Primera prueba propuesta:** Navega el catálogo y revisa los archivos y la licencia de una sola skill.
-**Qué comprobar:** Puedes explicar qué instalaría y detectar si añade scripts o conexiones.
+**Qué comprobar:** Puedes enumerar los archivos de la plantilla, localizar su licencia e indicar si ejecutaría scripts o abriría conexiones.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `claude-plugins-official`
@@ -802,10 +802,10 @@ Seguir la instalación original: https://humansmd.dev/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** repites las mismas preferencias al abrir sesiones en clientes compatibles
+**Evita si:** necesitas imponer permisos de acceso mediante una política técnica
 **Primera prueba propuesta:** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión.
-**Qué comprobar:** El agente puede leer y explicar esa preferencia sin cargar notas reales.
+**Qué comprobar:** Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `openclaw-agent-skills`
@@ -923,10 +923,10 @@ Seguir la instalación original: https://github.com/shadcn/improve/blob/cac56e1e
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** quieres que un modelo analice el código y otro implemente los cambios tras tu revisión
+**Evita si:** necesitas aplicar correcciones directamente sin revisar un plan intermedio
 **Primera prueba propuesta:** Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios.
-**Qué comprobar:** El plan nombra archivos, cambios propuestos y una forma de comprobarlos.
+**Qué comprobar:** El plan identifica los archivos, la corrección y su prueba, y el módulo conserva el contenido original.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `skills`

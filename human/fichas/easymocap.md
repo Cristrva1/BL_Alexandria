@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 38/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 36/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Project Registration License v1.0. Licencia con obligación de registrar el proyecto que la usa; revisa sus condiciones. Fuente: [LICENSE](https://github.com/zju3dv/EasyMocap/blob/master/LICENSE). GitHub la marca como NOASSERTION.
 

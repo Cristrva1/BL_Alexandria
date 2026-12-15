@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** Apache-2.0. Fuente: [LICENSE](https://github.com/vercel/ai/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -56,9 +56,9 @@ Grupo **Frameworks de agentes en TypeScript**: AI SDK (Vercel) ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AI SDK (Vercel)** (esta ficha) ⭐ recomendado | 68 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
-| 2 | [Mastra](mastra.md) | 65 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
-| 3 | [LangGraph.js](langgraphjs.md) | 60 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
+| 1 | **AI SDK (Vercel)** (esta ficha) ⭐ recomendado | 67 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
+| 2 | [Mastra](mastra.md) | 67 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
+| 3 | [LangGraph.js](langgraphjs.md) | 59 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
 
 ## Acceso, coste y equipo
 

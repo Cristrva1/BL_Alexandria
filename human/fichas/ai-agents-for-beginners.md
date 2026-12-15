@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Cursos de Microsoft para principiantes**: AI Agents for Beginners ocupa 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AI Agents for Beginners** (esta ficha) ⭐ recomendado | 65 | Si ya tienes los fundamentos y quieres un curso centrado en construir agentes. |
-| 2 | [Generative AI for Beginners](generative-ai-for-beginners.md) | 65 | Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto. |
+| 1 | **AI Agents for Beginners** (esta ficha) ⭐ recomendado | 67 | Si ya tienes los fundamentos y quieres un curso centrado en construir agentes. |
+| 2 | [Generative AI for Beginners](generative-ai-for-beginners.md) | 64 | Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto. |
 
 ## Acceso, coste y equipo
 

@@ -60,6 +60,7 @@ def test_bounded_external_tool(tmp_path):
     assert run_tool(["alexandria-missing-tool-synthetic"], tmp_path) == (Outcome.MISSING, b"")
 
 
+@pytest.mark.serie
 def test_timeout_and_incomplete_artifact_preserve_previous(tmp_path, monkeypatch):
     output = tmp_path / "artifact.xml"
     output.write_bytes(b"previous")

@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 35k | Apache-2.0 | Python | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 📚 librería/SDK · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 📚 librería/SDK · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil; requiere programar con él; necesita GPU
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -107,7 +107,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Python, setup.py
 - **Etiquetas:** `vision` `pytorch` `detection` `segmentation`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

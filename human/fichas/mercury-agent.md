@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 49/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 47/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Asistentes personales autónomos**: Mercury Agent ocupa la posición 3 d
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [OpenClaw](openclaw.md) ⭐ recomendado | 83 | Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales. |
-| 2 | [hermes-agent](hermes-agent.md) | 74 | Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local. |
-| 3 | **Mercury Agent** (esta ficha) | 49 | Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar. |
+| 2 | [hermes-agent](hermes-agent.md) | 77 | Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local. |
+| 3 | **Mercury Agent** (esta ficha) | 47 | Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar. |
 
 ## Acceso, coste y equipo
 

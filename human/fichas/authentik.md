@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 26.4k | MIT + licencia Enterprise (authentik/enterprise/) | Python | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** hard
+**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — proveedor de identidad con Docker Compose y flujos a configurar · corregido a mano
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + licencia Enterprise (authentik/enterprise/). website/ bajo CC BY-SA 4.0; enterprise/ con licencia propia. Fuente: [LICENSE](https://github.com/goauthentik/authentik/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -41,12 +41,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Proveedores de identidad y SSO**: authentik ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Proveedores de identidad y SSO**: authentik ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Keycloak](keycloak.md) ⭐ recomendado | 68 | Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa. |
-| 2 | **authentik** (esta ficha) | 68 | Si prefieres diseñar los flujos de acceso de forma visual desde su panel. |
+| 1 | **authentik** (esta ficha) ⭐ recomendado | 68 | Si prefieres diseñar los flujos de acceso de forma visual desde su panel. |
+| 2 | [Keycloak](keycloak.md) | 67 | Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa. |
 
 ## Acceso, coste y equipo
 
@@ -117,7 +117,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Python, Cargo.toml, Makefile, go.mod, package.json, pyproject.toml
 - **Etiquetas:** `idp` `sso`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

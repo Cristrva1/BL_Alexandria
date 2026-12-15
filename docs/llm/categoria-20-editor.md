@@ -18,9 +18,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `cline` | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | recomendado |
+| `cline` | Agente de código autónomo para VS Code y JetBrains, también como CLI y SDK, con… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | recomendado |
+| `openidea` | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `zed` | Editor de código de alto rendimiento y multijugador, de los creadores de Atom y… | 1 Básico | 64 | GPL-3.0 (Apache-2.0 en componentes marcados) (OSI permisiva) | sin grupo |
-| `openidea` | Entorno de desarrollo con editor, depurador, Git y herramientas para trabajar… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kilocode` | Agente de código abierto para VS Code, JetBrains y la terminal, con modelos de… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `opencursor` | Extensión abierta de VS Code con chat de agente, búsqueda semántica… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
 
@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Cline (`cline`)
 
-- **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Agentes de código en el editor»
+- **Repo:** https://github.com/cline/cline · Apache-2.0 · nivel 1 · 64/100 · recomendado en «Agentes de código en el editor»
 - **Qué es:** Cline, agente de programación open source para IDE, terminal y escritorio, de Cline Bot Inc. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Explicar un error de código; Comparar una propuesta antes de editar.
 - **Requisitos:** nivel 1: preparación sencilla; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node para CLI o editor compatible; proveedor o Ollama; proyecto de prueba.
@@ -39,6 +39,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `context7` [5/servidores], `playwright-mcp` [5/servidores], `omniroute` [23/serving], `awesome-mcp-clients` [5/directorios]
 - **Alternativas:** `kilocode`, `aider`
 - **Riesgos y avisos:** Alternativas (elige una): aider. Cline es su propio agente; soportar modelos Claude u OpenAI no equivale a usar una suscripción de Claude Code o Codex.
+
+### openidea (`openidea`)
+
+- **Repo:** https://github.com/l0ng-ai/openidea · Apache-2.0 · nivel 1 · 64/100
+- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026).
+- **Cuándo elegirlo:** Casos: Explorar código con atajos tipo IntelliJ; Probar un editor nativo con plugins.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador para tu sistema; proyecto pequeño; hardware prerequisites; API de IA: no; Instalador para tu sistema; proyecto pequeño.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/l0ng-ai/openidea/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre un proyecto de ejemplo y usa buscar en todo para localizar una función Éxito: Puedes navegar al archivo y reconocer sus referencias
+- **Combina con:** `opencode` [20/terminal], `claude-code` [20/terminal], `aider` [20/terminal]
+- **Riesgos y avisos:** Sin alternativas declaradas. Proyecto muy joven: conviene vigilar su madurez. Es un IDE independiente en Rust y la API de plugins está en preview; los benchmarks del autor no son una garantía de igual rendimiento en tu equipo.
 
 ### Zed (`zed`)
 
@@ -50,17 +61,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Descarga Zed para tu sistema, abre un proyecto y configura un agente externo como Gemini CLI. Éxito: El agente responde en el panel de Zed y propone cambios en el proyecto.
 - **Combina con:** `claude-code` [20/terminal], `gemini-cli` [20/terminal], `codex` [20/terminal], `qwen-code` [20/terminal]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. No hay otro editor completo en el catálogo; cline y kilocode son extensiones para VS Code.
-
-### openidea (`openidea`)
-
-- **Repo:** https://github.com/l0ng-ai/openidea · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** OpenIDEA, IDE nativo con núcleo en Rust que reproduce la forma de trabajar de IntelliJ IDEA, de l0ng-ai. Licencia Apache-2.0; no está afiliado a JetBrains. Es muy reciente (creado en octubre de 2026).
-- **Cuándo elegirlo:** Casos: Explorar código con atajos tipo IntelliJ; Probar un editor nativo con plugins.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador para tu sistema; proyecto pequeño; hardware prerequisites; API de IA: no; Instalador para tu sistema; proyecto pequeño.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/l0ng-ai/openidea/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre un proyecto de ejemplo y usa buscar en todo para localizar una función Éxito: Puedes navegar al archivo y reconocer sus referencias
-- **Combina con:** `opencode` [20/terminal], `claude-code` [20/terminal], `aider` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Proyecto muy joven: conviene vigilar su madurez. Es un IDE independiente en Rust y la API de plugins está en preview; los benchmarks del autor no son una garantía de igual rendimiento en tu equipo.
 
 ### Kilo Code (`kilocode`)
 

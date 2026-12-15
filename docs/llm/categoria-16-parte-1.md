@@ -41,20 +41,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `radare2`, `rizin`
 - **Riesgos y avisos:** Alternativas (elige una): radare2. Úsalo solo con software y sistemas que tengas derecho a analizar. Descarga el ZIP de release Ghidra; los archivos Source Code no son la distribución lista para ejecutar.
 
-### ILSpy (`ilspy`)
-
-- **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 69/100
-- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
-- **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
-- **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre una biblioteca propia y navega por un método y sus referencias Éxito: Puedes distinguir metadatos y C# descompilado
-- **Combina con:** `dnspy` [16/depuracion], `claude-code` [20/terminal], `imhex`
-- **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. Es un descompilador; el resultado reconstruido puede diferir de la fuente original.
-
 ### radare2 (`radare2`)
 
-- **Repo:** https://github.com/radareorg/radare2 · LGPL-3.0 (partes GPL) · nivel 3 · 69/100 · alternativa en «Ingeniería inversa y desensambladores»
+- **Repo:** https://github.com/radareorg/radare2 · LGPL-3.0 (partes GPL) · nivel 3 · 68/100 · alternativa en «Ingeniería inversa y desensambladores»
 - **Qué es:** Framework libre de ingeniería inversa para línea de comandos (r2), reescritura completa de radare. Licencia LGPL-3.0, aunque cada plugin puede tener la suya (GitHub muestra NOASSERTION; `r2 -Lj` lista las licencias).
 - **Cuándo elegirlo:** Casos: Inspeccionar un archivo ELF propio; Estudiar instrucciones de un programa de laboratorio.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Release o compilación compatible; binario propio de práctica; hardware prerequisites; API de IA: no; Release o compilación compatible; binario propio de práctica.
@@ -63,6 +52,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `frida`, `claude-code` [20/terminal], `imhex`, `yara`
 - **Alternativas:** `ghidra`, `rizin`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): rizin, ghidra. Úsalo solo con software y sistemas que tengas derecho a analizar. El ecosistema permite depuración y escritura; para empezar limita la prueba a lectura estática.
+
+### ILSpy (`ilspy`)
+
+- **Repo:** https://github.com/icsharpcode/ILSpy · MIT · nivel 2 · 67/100
+- **Qué es:** Navegador y decompilador de ensamblados.NET open source y multiplataforma, del equipo icsharpcode. Licencia MIT. Su motor se publica como paquete NuGet (ICSharpCode.Decompiler).
+- **Cuándo elegirlo:** Casos: Comprender una dependencia .NET; Estudiar cómo se representa código compilado.
+- **Requisitos:** nivel 2: app de escritorio; hay que saber leer código .NET; App o ilspycmd del sistema; ensamblado .NET de práctica; hardware prerequisites; API de IA: no; App o ilspycmd del sistema; ensamblado .NET de práctica.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/icsharpcode/ILSpy/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre una biblioteca propia y navega por un método y sus referencias Éxito: Puedes distinguir metadatos y C# descompilado
+- **Combina con:** `dnspy` [16/depuracion], `claude-code` [20/terminal], `imhex`
+- **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. Es un descompilador; el resultado reconstruido puede diferir de la fuente original.
 
 ### Apktool (`apktool`)
 
@@ -75,20 +75,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `jadx`, `frida`, `mitmproxy` [16/pruebas], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. No reconstruye el código Java original ni certifica el comportamiento de toda la aplicación.
 
-### ImHex (`imhex`)
-
-- **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 64/100
-- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
-- **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
-- **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
-- **Primera prueba propuesta (no ejecutada):** Abre un archivo propio pequeño y aplica un patrón conocido para interpretar su cabecera Éxito: Los campos interpretados coinciden con los bytes del archivo
-- **Combina con:** `ghidra`, `radare2`, `x64dbg` [16/depuracion]
-- **Riesgos y avisos:** Sin alternativas declaradas. Un patrón ayuda a interpretar bytes y no demuestra por sí solo que toda estructura inferida sea correcta.
-
 ### jadx (`jadx`)
 
-- **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 64/100
+- **Repo:** https://github.com/skylot/jadx · Apache-2.0 · nivel 2 · 65/100
 - **Qué es:** Decompilador de Dex a Java con herramientas de línea de comandos y GUI, de @skylot. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Estudiar una app Android propia; Documentar recursos y referencias de un APK.
 - **Requisitos:** nivel 2: app con interfaz gráfica; hay que saber leer código Java; Java y release apropiada; APK o DEX propio; hardware prerequisites; API de IA: no; Java y release apropiada; APK o DEX propio.
@@ -96,6 +85,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Abre una app Android de prueba y navega por una clase y sus recursos Éxito: Puedes identificar métodos y líneas que no se reconstruyen correctamente
 - **Combina con:** `frida`, `apktool`, `ghidra`, `rea` [16/agentes], `mastg` [16/referencias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsalo solo con software y sistemas que tengas derecho a analizar. El Java reconstruido no es necesariamente el código original ni compila de nuevo sin cambios.
+
+### ImHex (`imhex`)
+
+- **Repo:** https://github.com/WerWolv/ImHex · GPL-2.0 · nivel 2 · 63/100
+- **Qué es:** Editor hexadecimal para ingenieros inversos y programadores, creado por @WerWolv. La mayor parte es GPL-2.0-only, con partes en LGPL-2.1 (librerías y plugins).
+- **Cuándo elegirlo:** Casos: Estudiar un formato de archivo; Comparar dos versiones de una estructura binaria.
+- **Requisitos:** nivel 2: editor hexadecimal con instalador; Release compatible; GPU OpenGL 3.0; archivo binario de prueba; hardware prerequisites; API de IA: no; Release compatible; GPU OpenGL 3.0; archivo binario de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `choco install imhex` — fuente: https://github.com/WerWolv/ImHex/blob/master/INSTALL.md
+- **Primera prueba propuesta (no ejecutada):** Abre un archivo propio pequeño y aplica un patrón conocido para interpretar su cabecera Éxito: Los campos interpretados coinciden con los bytes del archivo
+- **Combina con:** `ghidra`, `radare2`, `x64dbg` [16/depuracion]
+- **Riesgos y avisos:** Sin alternativas declaradas. Un patrón ayuda a interpretar bytes y no demuestra por sí solo que toda estructura inferida sea correcta.
 
 ### capa (`capa`)
 
@@ -120,7 +120,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### YARA (`yara`)
 
-- **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 54/100
+- **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 55/100
 - **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
 - **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
@@ -142,7 +142,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### x64dbg (`x64dbg`)
 
-- **Repo:** https://github.com/x64dbg/x64dbg · GPL-3.0 (texto modificado) · nivel 3 · 69/100
+- **Repo:** https://github.com/x64dbg/x64dbg · GPL-3.0 (texto modificado) · nivel 3 · 70/100
 - **Qué es:** Depurador binario open source para Windows orientado a análisis de malware e ingeniería inversa de ejecutables sin código fuente, con @mrexodia entre sus autores según los créditos. Licencia GPL-3.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Aprender depuración en Windows; Investigar un fallo reproducible de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows; distribución oficial; ejecutable de práctica propio; hardware prerequisites; API de IA: no; Windows; distribución oficial; ejecutable de práctica propio.
@@ -153,7 +153,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### pwndbg (`pwndbg`)
 
-- **Repo:** https://github.com/pwndbg/pwndbg · MIT · nivel 3 · 66/100
+- **Repo:** https://github.com/pwndbg/pwndbg · MIT · nivel 3 · 65/100
 - **Qué es:** Plugin GDB/LLDB para pwn.
 - **Cuándo elegirlo:** Casos: depurar un binario vulnerable de lab; inspeccionar heap tras un overflow.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.
@@ -163,7 +163,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### raddebugger (`raddebugger`)
 
-- **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 61/100
+- **Repo:** https://github.com/EpicGames/raddebugger · MIT · nivel 3 · 60/100
 - **Qué es:** RAD Debugger, depurador gráfico nativo de Epic Games (equipo RAD), junto con el RAD Linker y herramientas de información de depuración. Licencia MIT. Según su README, el depurador está en fase alfa.
 - **Cuándo elegirlo:** Casos: Aprender depuración nativa; Inspeccionar un fallo de una app propia.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba; hardware prerequisites; API de IA: no; Windows x64 o Linux temprano; build o release; programa y símbolos de prueba.
@@ -174,7 +174,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### dnSpyEx (`dnspy`)
 
-- **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 51/100
+- **Repo:** https://github.com/dnSpyEx/dnSpy · GPL-3.0 · nivel 3 · 52/100
 - **Qué es:** dnSpyEx, continuación no oficial del proyecto dnSpy (archivado): depurador y editor de ensamblados.NET. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Estudiar estructura de una app .NET; Depurar un programa propio sin proyecto fuente completo.
 - **Requisitos:** nivel 3: preparación sencilla, app o instalador listo para usar, dominio especializado; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba; hardware prerequisites; API de IA: no; Distribución dnSpyEx compatible; ensamblado .NET propio de prueba.
@@ -219,7 +219,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Juice Shop (`juice-shop`)
 
-- **Repo:** https://github.com/juice-shop/juice-shop · MIT · nivel 1 · 74/100 · recomendado en «Aplicaciones web vulnerables para practicar»
+- **Repo:** https://github.com/juice-shop/juice-shop · MIT · nivel 1 · 75/100 · recomendado en «Aplicaciones web vulnerables para practicar»
 - **Qué es:** Lab web vulnerable OWASP (MIT).
 - **Cuándo elegirlo:** Casos: practicar OWASP Top 10 en local; validar un scanner contra retos conocidos.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile, package.json; API de IA: no.
@@ -277,7 +277,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### pwntools (`pwntools`)
 
-- **Repo:** https://github.com/Gallopsled/pwntools · MIT (partes GPL-2.0 y BSD) · nivel 2 · 68/100
+- **Repo:** https://github.com/Gallopsled/pwntools · MIT (partes GPL-2.0 y BSD) · nivel 2 · 70/100
 - **Qué es:** Framework CTF/exploit-dev (MIT mayoritario).
 - **Cuándo elegirlo:** Casos: escribir un exploit de un challenge CTF; automatizar I/O con un servicio de lab.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -286,9 +286,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `pwndbg` [16/depuracion], `ghidra` [16/reversing]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
+### bettercap (`bettercap`)
+
+- **Repo:** https://github.com/bettercap/bettercap · GPL-3.0 · nivel 2 · 67/100
+- **Qué es:** Framework de ataques de red (GPL-3).
+- **Cuándo elegirlo:** Casos: MITM ARP en un lab aislado; inspeccionar tráfico HTTP de prueba.
+- **Requisitos:** nivel 2: preparación media; Go, Dockerfile, Makefile, go.mod; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/bettercap/bettercap/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala bettercap (release/Docker) en un lab aislado y lanza un módulo de descubrimiento. Éxito: Ves hosts/tráfico del segmento autorizado.
+- **Combina con:** `wireshark`, `responder` [16/ad-interno]
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
 ### ffuf (`ffuf`)
 
-- **Repo:** https://github.com/ffuf/ffuf · MIT · nivel 1 · 66/100 · recomendado en «Fuzzing de rutas y contenido web»
+- **Repo:** https://github.com/ffuf/ffuf · MIT · nivel 1 · 65/100 · recomendado en «Fuzzing de rutas y contenido web»
 - **Qué es:** Fuzzer web de código abierto (MIT) creado por Joona Hoikkala (joohoi). Maduro; ritmo de cambios moderado (último push en septiembre de 2026).
 - **Cuándo elegirlo:** Casos: descubrir rutas o archivos olvidados en tu aplicación web; probar parámetros GET y POST en una auditoría autorizada.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
@@ -300,7 +311,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### AFL++ (`aflplusplus`)
 
-- **Repo:** https://github.com/AFLplusplus/AFLplusplus · AGPL-3.0 · nivel 4 · 65/100
+- **Repo:** https://github.com/AFLplusplus/AFLplusplus · AGPL-3.0 · nivel 4 · 64/100
 - **Qué es:** Fuzzer AFL++ (AGPL).
 - **Cuándo elegirlo:** Casos: fuzzear un parser interno; regresión de seguridad en CI de un proyecto propio.
 - **Requisitos:** nivel 4: preparación difícil; C, Dockerfile, Makefile; API de IA: no.
@@ -309,20 +320,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `semgrep` [16/defensa], `pwntools`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
-### bettercap (`bettercap`)
-
-- **Repo:** https://github.com/bettercap/bettercap · GPL-3.0 · nivel 2 · 64/100
-- **Qué es:** Framework de ataques de red (GPL-3).
-- **Cuándo elegirlo:** Casos: MITM ARP en un lab aislado; inspeccionar tráfico HTTP de prueba.
-- **Requisitos:** nivel 2: preparación media; Go, Dockerfile, Makefile, go.mod; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/bettercap/bettercap/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala bettercap (release/Docker) en un lab aislado y lanza un módulo de descubrimiento. Éxito: Ves hosts/tráfico del segmento autorizado.
-- **Combina con:** `wireshark`, `responder` [16/ad-interno]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
-
 ### hashcat (`hashcat`)
 
-- **Repo:** https://github.com/hashcat/hashcat · MIT · nivel 2 · 62/100 · recomendado en «Cracking de contraseñas»
+- **Repo:** https://github.com/hashcat/hashcat · MIT · nivel 2 · 63/100 · recomendado en «Cracking de contraseñas»
 - **Qué es:** Herramienta de recuperación de contraseñas de código abierto (MIT) del proyecto hashcat, creada por Jens Steube.
 - **Cuándo elegirlo:** Casos: auditar la fortaleza de las contraseñas de tu organización a partir de hashes autorizados; recuperar la contraseña de un archivo propio olvidado.
 - **Requisitos:** nivel 2: preparación media; C; API de IA: no.
@@ -334,7 +334,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP WrongSecrets (`wrongsecrets`)
 
-- **Repo:** https://github.com/OWASP/wrongsecrets · AGPL-3.0 · nivel 1 · 62/100
+- **Repo:** https://github.com/OWASP/wrongsecrets · AGPL-3.0 · nivel 1 · 61/100
 - **Qué es:** Proyecto OWASP de formación centrado en errores de gestión de secretos.
 - **Cuándo elegirlo:** Casos: enseñar a detectar secretos filtrados en imágenes de contenedor; practicar la gestión de secretos en Kubernetes.
 - **Requisitos:** nivel 1: preparación sencilla; HTML, Dockerfile, package.json, pom.xml; API de IA: no.
@@ -345,7 +345,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Nettacker (`nettacker`)
 
-- **Repo:** https://github.com/OWASP/Nettacker · Apache-2.0 · nivel 1 · 61/100
+- **Repo:** https://github.com/OWASP/Nettacker · Apache-2.0 · nivel 1 · 60/100
 - **Qué es:** Proyecto OWASP de pruebas de penetración automatizadas y recopilación de información.
 - **Cuándo elegirlo:** Casos: inventariar puertos y servicios de una red de laboratorio; detectar cambios en la superficie expuesta entre dos escaneos autorizados.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml; API de IA: no.
@@ -368,7 +368,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### feroxbuster (`feroxbuster`)
 
-- **Repo:** https://github.com/epi052/feroxbuster · MIT · nivel 1 · 58/100 · alternativa en «Fuzzing de rutas y contenido web»
+- **Repo:** https://github.com/epi052/feroxbuster · MIT · nivel 1 · 57/100 · alternativa en «Fuzzing de rutas y contenido web»
 - **Qué es:** Content discovery en Rust.
 - **Cuándo elegirlo:** Casos: recursión de directorios en un lab Juice Shop; comparar cobertura con Gobuster.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile, Makefile; API de IA: no.
@@ -380,25 +380,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP secureCodeBox (`securecodebox`)
 
-- **Repo:** https://github.com/secureCodeBox/secureCodeBox · Apache-2.0 · nivel 4 · 58/100
+- **Repo:** https://github.com/secureCodeBox/secureCodeBox · Apache-2.0 · nivel 4 · 57/100
 - **Qué es:** Proyecto OWASP para automatizar y orquestar escáneres de seguridad en Kubernetes.
 - **Cuándo elegirlo:** Casos: programar escaneos periódicos de un entorno de staging autorizado; enviar resultados de varios escáneres a DefectDojo.
 - **Requisitos:** nivel 4: preparación difícil, despliegue con Kubernetes/Helm; Go; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `helm --namespace securecodebox-system upgrade --install --create-namespace securecodebox-operator oci://ghcr.io/securecodebox/helm/operator` — fuente: https://www.securecodebox.io/docs/getting-started/installation
 - **Primera prueba propuesta (no ejecutada):** Instala el operador con Helm según la guía de instalación oficial en un clúster de pruebas. Éxito: El operador queda listo para lanzar un escaneo de ejemplo.
 - **Combina con:** `defectdojo` [16/defensa], `nuclei`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
-
-### WebGoat (`webgoat`)
-
-- **Repo:** https://github.com/WebGoat/WebGoat · GPL-2.0-or-later · nivel 1 · 58/100 · alternativa en «Aplicaciones web vulnerables para practicar»
-- **Qué es:** Proyecto OWASP de formación: una aplicación web con vulnerabilidades intencionadas y lecciones para explotarlas y corregirlas.
-- **Cuándo elegirlo:** Casos: practicar inyección SQL y XSS siguiendo lecciones paso a paso; formar a desarrolladores en errores comunes de seguridad web.
-- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, pom.xml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker run -it -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 webgoat/webgoat` — fuente: https://github.com/WebGoat/WebGoat/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker oficial ligada a 127.0.0.1 como indica el README y abre WebGoat en el navegador. Éxito: Accedes a las lecciones y completas la primera.
-- **Combina con:** `zaproxy`, `caido`, `wstg` [16/referencias]
-- **Alternativas:** `juice-shop`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
 ### Gobuster (`gobuster`)
@@ -413,9 +401,55 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `ffuf`, `dirsearch`, `feroxbuster`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
 
+### John the Ripper (jumbo) (`john`)
+
+- **Repo:** https://github.com/openwall/john · GPL-2.0 (con partes bajo otras licencias) · nivel 2 · 55/100 · alternativa en «Cracking de contraseñas»
+- **Qué es:** Crackeador de contraseñas de Openwall (Solar Designer); esta es la versión jumbo con aportes de la comunidad. Licencia GPL-2.0 con archivos bajo licencias más permisivas (ver doc/LICENSE).
+- **Cuándo elegirlo:** Casos: auditar contraseñas débiles a partir de hashes autorizados; extraer el hash de un archivo cifrado propio para recuperarlo.
+- **Requisitos:** nivel 2: preparación media; C; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/openwall/john/blob/bleeding-jumbo/README.md
+- **Primera prueba propuesta (no ejecutada):** Compila John desde `src/` según doc/INSTALL o usa los paquetes de john-packages y ejecuta `john --test`. Éxito: John muestra la velocidad de los formatos soportados en tu equipo.
+- **Combina con:** `metasploit` [16/explotacion-c2], `wireshark`, `bloodhound` [16/ad-interno]
+- **Alternativas:** `hashcat`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Alternativas (elige una): hashcat.
+
+### syzkaller (`syzkaller`)
+
+- **Repo:** https://github.com/google/syzkaller · Apache-2.0 · nivel 4 · 55/100
+- **Qué es:** Kernel fuzzer de Google (Apache-2.0).
+- **Cuándo elegirlo:** Casos: fuzzear un driver out-of-tree en lab; reproducir un crash de kernel reportado.
+- **Requisitos:** nivel 4: preparación difícil; Go, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/google/syzkaller` — fuente: https://github.com/google/syzkaller/blob/master/docs/linux/setup.md
+- **Primera prueba propuesta (no ejecutada):** Sigue docs/setup.md en un entorno con VMs dedicadas. Éxito: Manager e instancias fuzzando.
+- **Combina con:** `aflplusplus`, `radare2` [16/reversing]
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+
+### WebGoat (`webgoat`)
+
+- **Repo:** https://github.com/WebGoat/WebGoat · GPL-2.0-or-later · nivel 1 · 55/100 · alternativa en «Aplicaciones web vulnerables para practicar»
+- **Qué es:** Proyecto OWASP de formación: una aplicación web con vulnerabilidades intencionadas y lecciones para explotarlas y corregirlas.
+- **Cuándo elegirlo:** Casos: practicar inyección SQL y XSS siguiendo lecciones paso a paso; formar a desarrolladores en errores comunes de seguridad web.
+- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, pom.xml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker run -it -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 webgoat/webgoat` — fuente: https://github.com/WebGoat/WebGoat/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker oficial ligada a 127.0.0.1 como indica el README y abre WebGoat en el navegador. Éxito: Accedes a las lecciones y completas la primera.
+- **Combina con:** `zaproxy`, `caido`, `wstg` [16/referencias]
+- **Alternativas:** `juice-shop`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
+### WPScan (`wpscan`)
+
+- **Repo:** https://github.com/wpscanteam/wpscan · WPScan Public Source License (no OSI) · nivel 2 · 53/100
+- **Qué es:** Escáner de WordPress (WPScan Public Source License, source-available con cláusula comercial). La base de vulnerabilidades depende de la API de wpscan.com: 25 peticiones/día gratis; Enterprise de pago.
+- **Cuándo elegirlo:** Casos: auditar un WordPress de staging propio; enumerar plugins desactualizados.
+- **Requisitos:** nivel 2: preparación media; Ruby, Dockerfile, Gemfile; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `gem install wpscan` — fuente: https://github.com/wpscanteam/wpscan/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `gem install wpscan` o Docker y escanea un WP de lab con `--api-token` si tienes. Éxito: Informe de usuarios/plugins/vulns según cuota API.
+- **Combina con:** `nuclei`, `ffuf`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
 ### OWASP OWTF (`owtf`)
 
-- **Repo:** https://github.com/owtf/owtf · BSD-3-Clause · nivel 2 · 56/100
+- **Repo:** https://github.com/owtf/owtf · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Proyecto insignia de OWASP: un framework de pruebas ofensivas web orientado a la WSTG y PTES.
 - **Cuándo elegirlo:** Casos: coordinar varias herramientas en un pentest web autorizado; seguir casos de la WSTG con una sola interfaz.
 - **Requisitos:** nivel 2: preparación media; Python, Makefile, pyproject.toml, setup.py; API de IA: no.
@@ -430,32 +464,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `wstg` [16/referencias]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
 
-### syzkaller (`syzkaller`)
-
-- **Repo:** https://github.com/google/syzkaller · Apache-2.0 · nivel 4 · 55/100
-- **Qué es:** Kernel fuzzer de Google (Apache-2.0).
-- **Cuándo elegirlo:** Casos: fuzzear un driver out-of-tree en lab; reproducir un crash de kernel reportado.
-- **Requisitos:** nivel 4: preparación difícil; Go, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/google/syzkaller` — fuente: https://github.com/google/syzkaller/blob/master/docs/linux/setup.md
-- **Primera prueba propuesta (no ejecutada):** Sigue docs/setup.md en un entorno con VMs dedicadas. Éxito: Manager e instancias fuzzando.
-- **Combina con:** `aflplusplus`, `radare2` [16/reversing]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
-
-### John the Ripper (jumbo) (`john`)
-
-- **Repo:** https://github.com/openwall/john · GPL-2.0 (con partes bajo otras licencias) · nivel 2 · 54/100 · alternativa en «Cracking de contraseñas»
-- **Qué es:** Crackeador de contraseñas de Openwall (Solar Designer); esta es la versión jumbo con aportes de la comunidad. Licencia GPL-2.0 con archivos bajo licencias más permisivas (ver doc/LICENSE).
-- **Cuándo elegirlo:** Casos: auditar contraseñas débiles a partir de hashes autorizados; extraer el hash de un archivo cifrado propio para recuperarlo.
-- **Requisitos:** nivel 2: preparación media; C; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/openwall/john/blob/bleeding-jumbo/README.md
-- **Primera prueba propuesta (no ejecutada):** Compila John desde `src/` según doc/INSTALL o usa los paquetes de john-packages y ejecuta `john --test`. Éxito: John muestra la velocidad de los formatos soportados en tu equipo.
-- **Combina con:** `metasploit` [16/explotacion-c2], `wireshark`, `bloodhound` [16/ad-interno]
-- **Alternativas:** `hashcat`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Alternativas (elige una): hashcat.
-
 ### Aircrack-ng (`aircrack-ng`)
 
-- **Repo:** https://github.com/aircrack-ng/aircrack-ng · GPL-2.0 · nivel 2 · 52/100
+- **Repo:** https://github.com/aircrack-ng/aircrack-ng · GPL-2.0 · nivel 2 · 51/100
 - **Qué es:** Suite Wi-Fi auditing (GPL-2).
 - **Cuándo elegirlo:** Casos: auditar la Wi-Fi corporativa de lab; comprobar fortaleza de un PSK de prueba.
 - **Requisitos:** nivel 2: preparación media; C, Dockerfile; API de IA: no.
@@ -463,17 +474,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Instala el paquete o compila según aircrack-ng.org y captura en un AP de laboratorio. Éxito: Handshake/PSK según el ejercicio.
 - **Combina con:** `hashcat`, `wireshark`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
-
-### WPScan (`wpscan`)
-
-- **Repo:** https://github.com/wpscanteam/wpscan · WPScan Public Source License (no OSI) · nivel 2 · 52/100
-- **Qué es:** Escáner de WordPress (WPScan Public Source License, source-available con cláusula comercial). La base de vulnerabilidades depende de la API de wpscan.com: 25 peticiones/día gratis; Enterprise de pago.
-- **Cuándo elegirlo:** Casos: auditar un WordPress de staging propio; enumerar plugins desactualizados.
-- **Requisitos:** nivel 2: preparación media; Ruby, Dockerfile, Gemfile; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `gem install wpscan` — fuente: https://github.com/wpscanteam/wpscan/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `gem install wpscan` o Docker y escanea un WP de lab con `--api-token` si tienes. Éxito: Informe de usuarios/plugins/vulns según cuota API.
-- **Combina con:** `nuclei`, `ffuf`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
 ### OWASP crAPI (`crapi`)
 
@@ -511,7 +511,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### subfinder (`subfinder`)
 
-- **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 77/100
+- **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 76/100
 - **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery.
 - **Cuándo elegirlo:** Casos: inventariar los subdominios públicos de tu propia organización; preparar el alcance de un programa de bug bounty.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
@@ -522,7 +522,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Naabu (`naabu`)
 
-- **Repo:** https://github.com/projectdiscovery/naabu · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/projectdiscovery/naabu · MIT · nivel 1 · 69/100
 - **Qué es:** Escáner de puertos del ecosistema ProjectDiscovery, complemento de Nmap y Nuclei.
 - **Cuándo elegirlo:** Casos: enumerar puertos abiertos de un segmento de laboratorio; combinar resultados con Nmap para fingerprint de servicios.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
@@ -542,6 +542,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `nmap`, `subfinder`, `nuclei` [16/pruebas], `httpx`, `naabu`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
+### dnsx (`dnsx`)
+
+- **Repo:** https://github.com/projectdiscovery/dnsx · MIT · nivel 1 · 60/100
+- **Qué es:** Herramienta DNS del ecosistema ProjectDiscovery.
+- **Cuándo elegirlo:** Casos: resolver un listado de FQDN de lab; detectar wildcards antes de escanear.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` — fuente: https://github.com/projectdiscovery/dnsx/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` y resuelve hosts de lab. Éxito: Obtienes registros DNS por host.
+- **Combina con:** `subfinder`, `httpx`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+
 ### interactsh (`interactsh`)
 
 - **Repo:** https://github.com/projectdiscovery/interactsh · MIT · nivel 2 · 60/100
@@ -555,7 +566,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Nmap (`nmap`)
 
-- **Repo:** https://github.com/nmap/nmap · NPSL (no OSI) · nivel 1 · 60/100
+- **Repo:** https://github.com/nmap/nmap · NPSL (no OSI) · nivel 1 · 59/100
 - **Qué es:** Escáner de red creado por Gordon Lyon (Fyodor) en 1997; el repositorio de GitHub es un espejo del SVN oficial. Licencia propia (Nmap Public Source License) que permite el uso libre a usuarios finales y ofrece licencia comercial para…
 - **Cuándo elegirlo:** Casos: inventariar los equipos y puertos abiertos de tu red doméstica; comprobar qué servicios expone un servidor propio.
 - **Requisitos:** nivel 1: preparación sencilla; C; API de IA: no.
@@ -563,17 +574,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Instala Nmap desde nmap.org o tu gestor de paquetes y escanea tu propio equipo con `nmap localhost`. Éxito: Obtienes la lista de puertos abiertos y los servicios detectados.
 - **Combina con:** `metasploit` [16/explotacion-c2], `nuclei` [16/pruebas], `wireshark` [16/pruebas]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Escanear redes ajenas sin permiso puede ser delito o violar contratos de proveedores de internet o cloud.
-
-### dnsx (`dnsx`)
-
-- **Repo:** https://github.com/projectdiscovery/dnsx · MIT · nivel 1 · 59/100
-- **Qué es:** Herramienta DNS del ecosistema ProjectDiscovery.
-- **Cuándo elegirlo:** Casos: resolver un listado de FQDN de lab; detectar wildcards antes de escanear.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` — fuente: https://github.com/projectdiscovery/dnsx/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` y resuelve hosts de lab. Éxito: Obtienes registros DNS por host.
-- **Combina con:** `subfinder`, `httpx`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
 
 ### RustScan (`rustscan`)
 
@@ -588,7 +588,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### masscan (`masscan`)
 
-- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 51/100
+- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 52/100
 - **Qué es:** Port scanner asíncrono de Robert David Graham.
 - **Cuándo elegirlo:** Casos: barrer un rango RFC1918 de lab; validar exposición de un /24 propio.
 - **Requisitos:** nivel 2: preparación media; C, Makefile; API de IA: no.
@@ -599,7 +599,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Metasploit Framework (`metasploit`)
 
-- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 73/100
+- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 75/100
 - **Qué es:** Framework de explotación de código abierto (licencia de estilo BSD; ver COPYING) de Rapid7 y la comunidad. Estándar del sector desde hace más de 15 años; Rapid7 vende Metasploit Pro aparte.
 - **Cuándo elegirlo:** Casos: validar en un laboratorio si una vulnerabilidad conocida es explotable; practicar post-explotación y escalada en máquinas vulnerables de entrenamiento.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Ruby, Dockerfile, Gemfile, docker-compose.yml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **RAG con grafos e índices de conocimiento**: PageIndex ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [RAGFlow](ragflow.md) ⭐ recomendado | 82 | Si quieres un motor de RAG completo con comprensión profunda de documentos e interfaz. |
-| 2 | [LightRAG](lightrag.md) | 66 | Si quieres RAG con grafo de conocimiento ligero y rápido de indexar. |
-| 3 | **PageIndex** (esta ficha) | 60 | Si quieres RAG sin vectores que razona sobre la tabla de contenidos de documentos largos. |
+| 1 | [RAGFlow](ragflow.md) ⭐ recomendado | 80 | Si quieres un motor de RAG completo con comprensión profunda de documentos e interfaz. |
+| 2 | [LightRAG](lightrag.md) | 71 | Si quieres RAG con grafo de conocimiento ligero y rápido de indexar. |
+| 3 | **PageIndex** (esta ficha) | 58 | Si quieres RAG sin vectores que razona sobre la tabla de contenidos de documentos largos. |
 | 4 | [graphrag](graphrag.md) | 55 | Si necesitas la metodología GraphRAG de Microsoft para preguntas globales sobre un corpus. |
 
 ## Acceso, coste y equipo

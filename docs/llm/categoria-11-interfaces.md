@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 |---|---|---|---:|---|---|
 | `comfyui` | Motor local para crear pipelines de generación de imagen y video con IA… | 3 Avanzado | 80 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `invokeai` | Suite profesional y unificada para Stable Diffusion que combina una UI web… | 3 Avanzado | 73 | Apache-2.0 (OSI permisiva) | recomendado |
-| `krita-ai-diffusion` | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 55 | GPL-3.0 (OSI copyleft) | alternativa |
+| `krita-ai-diffusion` | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 57 | GPL-3.0 (OSI copyleft) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Krita AI Diffusion (`krita-ai-diffusion`)
 
-- **Repo:** https://github.com/Acly/krita-ai-diffusion · GPL-3.0 · nivel 2 · 55/100 · alternativa en «Interfaces de creación de imágenes»
+- **Repo:** https://github.com/Acly/krita-ai-diffusion · GPL-3.0 · nivel 2 · 57/100 · alternativa en «Interfaces de creación de imágenes»
 - **Qué es:** Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Completar un fondo en una ilustración; Usar un boceto para guiar una imagen.
 - **Requisitos:** nivel 2: preparación media; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local; hardware prerequisites; API de IA: opcional; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local.

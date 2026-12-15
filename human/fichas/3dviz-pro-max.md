@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 51/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -44,12 +44,12 @@ Estado en GitHub: activo · último push 2026-09-11 · licencia declarada MIT (c
 
 ## Ver similares
 
-Grupo **Skills de visualización 3D**: 3dviz-pro-max ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Skills de visualización 3D**: 3dviz-pro-max ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **3dviz-pro-max** (esta ficha) ⭐ recomendado | 53 | Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web. |
-| 2 | [threejs-skills](threejs-skills.md) | 53 | Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual. |
+| 1 | [threejs-skills](threejs-skills.md) ⭐ recomendado | 52 | Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual. |
+| 2 | **3dviz-pro-max** (esta ficha) | 51 | Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web. |
 
 ## Acceso, coste y equipo
 

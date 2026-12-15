@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Crawlers que entregan contenido listo para LLM**: Jina Reader ocupa la p
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [crawl4ai](crawl4ai.md) ⭐ recomendado | 72 | Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago. |
-| 2 | [firecrawl](firecrawl.md) | 71 | Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0. |
+| 1 | [firecrawl](firecrawl.md) ⭐ recomendado | 75 | Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0. |
+| 2 | [crawl4ai](crawl4ai.md) | 69 | Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago. |
 | 3 | **Jina Reader** (esta ficha) | 52 | Si solo necesitas convertir una URL suelta en Markdown sin instalar nada, anteponiendo r.jina.ai a la dirección. |
 
 ## Acceso, coste y equipo

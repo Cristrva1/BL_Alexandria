@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -43,15 +43,15 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Automatización de navegador y pruebas E2E**: WebdriverIO ocupa la posición 4 de 5 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Automatización de navegador y pruebas E2E**: WebdriverIO ocupa la posición 5 de 5 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [playwright](playwright.md) ⭐ recomendado | 79 | Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API. |
-| 2 | [Puppeteer](puppeteer.md) | 72 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
-| 3 | [Cypress](cypress.md) | 65 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
-| 4 | **WebdriverIO** (esta ficha) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |
-| 5 | [Selenium](selenium.md) | 60 | Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes. |
+| 2 | [Puppeteer](puppeteer.md) | 73 | Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas. |
+| 3 | [Cypress](cypress.md) | 66 | Si haces pruebas de componentes y E2E de frontend dentro del navegador. |
+| 4 | [Selenium](selenium.md) | 60 | Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes. |
+| 5 | **WebdriverIO** (esta ficha) | 60 | Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js. |
 
 ## Acceso, coste y equipo
 

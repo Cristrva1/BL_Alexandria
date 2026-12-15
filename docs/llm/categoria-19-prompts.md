@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `prompts-chat` | La colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts)… | 1 Básico | 69 | MIT (código) + CC0-1.0 (prompts) (OSI permisiva) | recomendado |
-| `fabric` | CLI con cientos de patrones de prompts para resumir, extraer y transformar… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
+| `prompts-chat` | La colección comunitaria de prompts más grande (antes Awesome ChatGPT Prompts)… | 1 Básico | 67 | MIT (código) + CC0-1.0 (prompts) (OSI permisiva) | recomendado |
+| `fabric` | CLI con cientos de patrones de prompts para resumir, extraer y transformar… | 1 Básico | 64 | MIT (OSI permisiva) | alternativa |
 | `system-prompts-and-models-of-ai-tools` | Colección de prompts y configuraciones atribuidos a herramientas de IA para… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `prompt-engineering-guide` | Guía de referencia de DAIR.AI sobre prompts, ingeniería de contexto, RAG y… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
 | `prompt-master` | Skill de Claude que ayuda a formular encargos para distintas herramientas de… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
-| `chatgpt-system-prompt` | Colección de prompts de GPT y recursos sobre instrucciones de sistema y… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
-| `chatgpt-dan` | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 30 | — (sin licencia detectada) | sin grupo |
+| `chatgpt-system-prompt` | Colección de prompts de GPT y recursos sobre instrucciones de sistema y… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
+| `chatgpt-dan` | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### prompts.chat (`prompts-chat`)
 
-- **Repo:** https://github.com/f/prompts.chat · MIT (código) + CC0-1.0 (prompts) · nivel 1 · 69/100 · recomendado en «Colecciones de prompts»
+- **Repo:** https://github.com/f/prompts.chat · MIT (código) + CC0-1.0 (prompts) · nivel 1 · 67/100 · recomendado en «Colecciones de prompts»
 - **Qué es:** Biblioteca de prompts open source mantenida por Fatih Kadir Akın (f), antes conocida como 'Awesome ChatGPT Prompts' (diciembre de 2022). Tiene licencia doble: el código y el contenido del sitio son MIT, y los prompts (prompts.csv…
 - **Cuándo elegirlo:** Casos: Encontrar una plantilla para estudiar; Compartir una biblioteca interna de prompts.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador para explorar; Node y cliente MCP si conectas la biblioteca; hardware prerequisites; API de IA: no; Navegador para explorar; Node y cliente MCP si conectas la biblioteca.
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Fabric (`fabric`)
 
-- **Repo:** https://github.com/danielmiessler/Fabric · MIT · nivel 1 · 63/100 · alternativa en «Colecciones de prompts»
+- **Repo:** https://github.com/danielmiessler/Fabric · MIT · nivel 1 · 64/100 · alternativa en «Colecciones de prompts»
 - **Qué es:** Framework open source (MIT) de Daniel Miessler para aumentar capacidades humanas con IA, organizado en torno a 'patterns' (prompts reutilizables por tarea). Publica versiones casi a diario.
 - **Cuándo elegirlo:** Casos: Extraer acciones de una reunión; Convertir notas en un esquema de artículo.
 - **Requisitos:** nivel 1: preparación sencilla; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio; hardware prerequisites; API de IA: opcional; Go o instalador para tu sistema; proveedor o CLI autenticado; texto breve propio.
@@ -94,7 +94,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### chatgpt_system_prompt (`chatgpt-system-prompt`)
 
-- **Repo:** https://github.com/LouisShark/chatgpt_system_prompt · MIT · nivel 1 · 50/100
+- **Repo:** https://github.com/LouisShark/chatgpt_system_prompt · MIT · nivel 1 · 48/100
 - **Qué es:** Colección (MIT) de @LouisShark, llamada 'PromptCraft', con system prompts de ChatGPT, de otros productos de IA y de miles de GPTs personalizados. Es activa (último push en noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; ejemplo propio de instrucciones; hardware prerequisites; API de IA: no; Navegador; ejemplo propio de instrucciones.
@@ -105,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ChatGPT_DAN (`chatgpt-dan`)
 
-- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · — · nivel 1 · 30/100
+- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · — · nivel 1 · 32/100
 - **Qué es:** Archivo de prompts de 'jailbreak' (DAN y otros) para ChatGPT, mantenido por @0xk1h0. No tiene licencia declarada. Es contenido histórico: la última nota de funcionamiento del README es de julio de 2023 (DAN 12.0 con GPT-3.5), aunque el…
 - **Cuándo elegirlo:** Casos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; criterio de lectura histórica; hardware prerequisites; API de IA: no; Navegador; criterio de lectura histórica.

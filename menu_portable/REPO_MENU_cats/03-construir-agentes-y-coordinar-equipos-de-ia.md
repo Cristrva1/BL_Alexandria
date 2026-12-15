@@ -464,10 +464,10 @@ Seguir la instalación original: https://eve.dev/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar un agente de preguntas sobre una tarea ficticia.; Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres mantener las reglas y funciones de un agente junto al código de un proyecto
+**Evita si:** necesitas un chat listo para usar sin configurar un proveedor de modelos
 **Primera prueba propuesta:** Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio.
-**Qué comprobar:** La interfaz de terminal inicia y responde con el proveedor elegido.
+**Qué comprobar:** La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `haystack`
@@ -1040,10 +1040,10 @@ Seguir la instalación original: https://docs.aurelio.ai/docs/semantic-router/v1
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** ya conoces las categorías de entrada y puedes aportar frases que las distingan
+**Evita si:** esperas una respuesta completa al usuario después de clasificar la consulta
 **Primera prueba propuesta:** Crea dos rutas con frases ficticias y usa un codificador local documentado.
-**Qué comprobar:** Frases similares llegan a la ruta esperada y puedes revisar las que no encajan.
+**Qué comprobar:** Una pregunta nueva sobre facturas y otra sobre un fallo técnico llegan a sus respectivas rutas.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `sim`

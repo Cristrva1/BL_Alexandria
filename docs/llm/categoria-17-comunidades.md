@@ -18,12 +18,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `rocket-chat` | Plataforma de comunicación autoalojable para equipos y atención al cliente, con… | 2 Intermedio | 75 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
-| `mattermost` | Plataforma de colaboración autoalojada y open core, alternativa a Slack: chat… | 2 Intermedio | 71 | AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise (open-core) | alternativa |
-| `fluxer` | Aplicación de mensajería instantánea y llamadas de voz para comunidades, con… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `rocket-chat` | Plataforma de comunicación autoalojable para equipos y atención al cliente, con… | 2 Intermedio | 77 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
+| `mattermost` | Plataforma de colaboración autoalojada y open core, alternativa a Slack: chat… | 2 Intermedio | 72 | AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise (open-core) | alternativa |
 | `element-web` | Cliente web Matrix (Element): chats, salas y cifrado E2E contra un homeserver… | 2 Intermedio | 66 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `zulip` | Chat de equipo open source con hilos por tema: combina lo mejor del email y del… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | alternativa |
-| `synapse` | Servidor doméstico de Matrix de referencia, mantenido por Element: chat… | 3 Avanzado | 59 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `fluxer` | Aplicación de mensajería instantánea y llamadas de voz para comunidades, con… | 2 Intermedio | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `zulip` | Chat de equipo open source con hilos por tema: combina lo mejor del email y del… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `synapse` | Servidor doméstico de Matrix de referencia, mantenido por Element: chat… | 3 Avanzado | 60 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Rocket.Chat (`rocket-chat`)
 
-- **Repo:** https://github.com/RocketChat/Rocket.Chat · MIT + licencia Enterprise (ee/) · nivel 2 · 75/100 · recomendado en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/RocketChat/Rocket.Chat · MIT + licencia Enterprise (ee/) · nivel 2 · 77/100 · recomendado en «Chat de equipo auto-hospedado»
 - **Qué es:** Plataforma de comunicación de Rocket.Chat Technologies. El núcleo es MIT y las carpetas ee/ tienen licencia Enterprise propia. Muy madura; usada por grandes organizaciones.
 - **Cuándo elegirlo:** Casos: sustituir Slack o Teams por un chat de equipo en tu servidor; atender clientes de varios canales desde una bandeja compartida.
 - **Requisitos:** nivel 2: preparación media; TypeScript, package.json; API de IA: no.
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Mattermost (`mattermost`)
 
-- **Repo:** https://github.com/mattermost/mattermost · AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise · nivel 2 · 71/100 · alternativa en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/mattermost/mattermost · AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise · nivel 2 · 72/100 · alternativa en «Chat de equipo auto-hospedado»
 - **Qué es:** Plataforma de colaboración open core de Mattermost, Inc. El código fuente se licencia bajo AGPL-3.0 o licencia comercial; los binarios oficiales, bajo MIT; hay ediciones de pago. Muy madura.
 - **Cuándo elegirlo:** Casos: montar un chat de equipo privado en tu infraestructura; integrar alertas de CI o monitorización en canales del equipo.
 - **Requisitos:** nivel 2: preparación media; TypeScript; API de IA: no.
@@ -52,17 +52,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura], `openproject` [15/personal]
 - **Alternativas:** `rocket-chat`, `zulip`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): rocket-chat.
-
-### fluxer (`fluxer`)
-
-- **Repo:** https://github.com/fluxerapp/fluxer · AGPL-3.0 · nivel 2 · 70/100
-- **Qué es:** Aplicación de mensajería instantánea y llamadas de voz (VoIP) gratuita y de código abierto para amigos, grupos y comunidades, con licencia AGPL-3.0 o posterior.
-- **Cuándo elegirlo:** Casos: Organizar conversación de una comunidad; Probar una interfaz de mensajería y VoIP propia.
-- **Requisitos:** nivel 2: preparación media; Cliente o servidor elegido; micrófono para voz; cuenta de prueba; hardware prerequisites; API de IA: no; Cliente o servidor elegido; micrófono para voz; cuenta de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `flatpak install https://pkgs.fluxer.com/flatpak/fluxer.flatpakref` — fuente: https://github.com/fluxerapp/fluxer/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una comunidad de ensayo y comprueba permisos de un canal y una llamada de prueba Éxito: Puedes distinguir miembros, canales y permisos configurados
-- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio. Es una plataforma comunitaria independiente, no una integración WhatsApp; por eso cambia de subcategoría.
 
 ### Element Web (`element-web`)
 
@@ -75,9 +64,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `synapse`, `mattermost`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
+### fluxer (`fluxer`)
+
+- **Repo:** https://github.com/fluxerapp/fluxer · AGPL-3.0 · nivel 2 · 65/100
+- **Qué es:** Aplicación de mensajería instantánea y llamadas de voz (VoIP) gratuita y de código abierto para amigos, grupos y comunidades, con licencia AGPL-3.0 o posterior.
+- **Cuándo elegirlo:** Casos: Organizar conversación de una comunidad; Probar una interfaz de mensajería y VoIP propia.
+- **Requisitos:** nivel 2: preparación media; Cliente o servidor elegido; micrófono para voz; cuenta de prueba; hardware prerequisites; API de IA: no; Cliente o servidor elegido; micrófono para voz; cuenta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `flatpak install https://pkgs.fluxer.com/flatpak/fluxer.flatpakref` — fuente: https://github.com/fluxerapp/fluxer/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una comunidad de ensayo y comprueba permisos de un canal y una llamada de prueba Éxito: Puedes distinguir miembros, canales y permisos configurados
+- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio. Es una plataforma comunitaria independiente, no una integración WhatsApp; por eso cambia de subcategoría.
+
 ### Zulip (`zulip`)
 
-- **Repo:** https://github.com/zulip/zulip · Apache-2.0 · nivel 3 · 63/100 · alternativa en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/zulip/zulip · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Chat de equipo auto-hospedado»
 - **Qué es:** Team chat Apache-2.0 con topic threading.
 - **Cuándo elegirlo:** Casos: chat interno con hilos por ticket; comunidad open source autoalojada.
 - **Requisitos:** nivel 3: servidor de chat con instalador propio y varios servicios; Python, package.json, pyproject.toml; API de IA: no.
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Synapse (`synapse`)
 
-- **Repo:** https://github.com/element-hq/synapse · AGPL-3.0 · nivel 3 · 59/100
+- **Repo:** https://github.com/element-hq/synapse · AGPL-3.0 · nivel 3 · 60/100
 - **Qué es:** Implementación de servidor de Matrix de código abierto (AGPL-3.0, o licencia comercial de Element) mantenida por Element. Muy madura.
 - **Cuándo elegirlo:** Casos: alojar tu propio servidor de chat federado para un grupo o comunidad; conectar usuarios con otros servidores Matrix manteniendo tus datos.
 - **Requisitos:** nivel 3: preparación pesada; Python, Cargo.toml, pyproject.toml; API de IA: no.

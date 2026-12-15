@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.
+Un asistente personal configurable con chat, memoria y conectores opcionales.
 
 ## ¿Qué hace?
 
-Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.
+Permite conversar con un modelo elegido y añadir después búsqueda de documentos o acceso a otros servicios.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Elige una distribución oficial y empieza con el chat básico sin conectores..
 
-**Qué comprobar:** El modelo configurado responde a una pregunta y puedes identificar si la ruta usada fue local..
+**Qué comprobar:** El chat responde a una pregunta de prueba y puedes comprobar qué motor atendió la consulta sin activar conectores..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios. | necesitas una herramienta estable y auditada para datos sensibles |
+| quieres probar primero una conversación con un modelo local y decidir después qué servicios conectar | necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores |
 
-**Limitaciones:** Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

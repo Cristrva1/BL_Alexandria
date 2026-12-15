@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación sencilla; requiere programar con él; dominio especializado
 
-**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 75/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

@@ -18,15 +18,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `llms-from-scratch` | Código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | recomendado |
-| `ml-for-beginners` | Curso gratuito de Microsoft de 12 semanas y 26 lecciones de machine learning… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
+| `llms-from-scratch` | Código del libro de Sebastian Raschka para implementar un LLM tipo ChatGPT en… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | recomendado |
+| `ml-for-beginners` | Curso gratuito de Microsoft de 12 semanas y 26 lecciones de machine learning… | 1 Básico | 68 | MIT (OSI permisiva) | sin grupo |
 | `nanochat` | Pipeline full-stack mínimo de Andrej Karpathy para entrenar un "ChatGPT" de… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
-| `annotated-dl-papers` | Más de 60 implementaciones sencillas en PyTorch de papers de deep learning con… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `train-llm-from-scratch` | Tutorial y código de PyTorch para construir y entrenar un modelo de lenguaje… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `awesome-machine-learning` | Directorio de frameworks, bibliotecas y recursos de machine learning organizado… | 1 Básico | 55 | CC0-1.0 (texto incompleto en LICENSE) (OSI permisiva) | sin grupo |
-| `llm-course` | Curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender… | 1 Básico | 53 | Apache-2.0 (OSI permisiva) | alternativa |
+| `train-llm-from-scratch` | Tutorial y código de PyTorch para construir y entrenar un modelo de lenguaje… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
+| `annotated-dl-papers` | Más de 60 implementaciones sencillas en PyTorch de papers de deep learning con… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
+| `awesome-machine-learning` | Directorio de frameworks, bibliotecas y recursos de machine learning organizado… | 1 Básico | 54 | CC0-1.0 (texto incompleto en LICENSE) (OSI permisiva) | sin grupo |
+| `llm-course` | Curso gratuito de Maxime Labonne con rutas y notebooks de Colab para aprender… | 1 Básico | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `llm.c` | Implementación de entrenamiento de LLMs en C/CUDA puro de Andrej Karpathy, sin… | 3 Avanzado | 49 | MIT (OSI permisiva) | sin grupo |
-| `how-to-train-your-gpt` | Guía/tutorial práctico para entrenar un GPT paso a paso, pensado como material… | 1 Básico | 45 | MIT (OSI permisiva) | sin grupo |
+| `how-to-train-your-gpt` | Guía/tutorial práctico para entrenar un GPT paso a paso, pensado como material… | 1 Básico | 42 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -34,7 +34,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LLMs from Scratch (`llms-from-scratch`)
 
-- **Repo:** https://github.com/rasbt/LLMs-from-scratch · Apache-2.0 · nivel 1 · 71/100 · recomendado en «Aprender LLM desde cero»
+- **Repo:** https://github.com/rasbt/LLMs-from-scratch · Apache-2.0 · nivel 1 · 74/100 · recomendado en «Aprender LLM desde cero»
 - **Qué es:** Repositorio oficial del código del libro 'Build a Large Language Model (From Scratch)' de Sebastian Raschka (Manning). El LICENSE es Apache-2.0, aunque GitHub lo marca NOASSERTION.
 - **Cuándo elegirlo:** Casos: Aprender cómo funciona un Transformer; Estudiar ajuste de instrucciones.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; entorno PyTorch; nociones de programación; equipo según capítulo; hardware prerequisites; API de IA: opcional; Python; entorno PyTorch; nociones de programación; equipo según capítulo.
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ML for Beginners (`ml-for-beginners`)
 
-- **Repo:** https://github.com/microsoft/ML-For-Beginners · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/microsoft/ML-For-Beginners · MIT · nivel 1 · 68/100
 - **Qué es:** Currículo educativo de código abierto (MIT) de Microsoft (serie «for Beginners»). Incluye traducciones automáticas.
 - **Cuándo elegirlo:** Casos: aprender regresión, clasificación y clustering desde cero; preparar un temario de ML clásico para una clase.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Jupyter Notebook, package.json; API de IA: no.
@@ -66,20 +66,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `pytorch` [24/entrenamiento], `llms-from-scratch`, `llm.c`, `autoresearch` [21/research], `how-to-train-your-gpt`, `train-llm-from-scratch`
 - **Riesgos y avisos:** Sin alternativas declaradas. Coste real: alquilar 8×H100 durante horas. El lema de cien dólares depende del benchmark, hardware y tarifas del autor; no es el coste garantizado de cualquier entrenamiento ni una configuración de….
 
-### labml.ai Annotated Paper Implementations (`annotated-dl-papers`)
-
-- **Repo:** https://github.com/labmlai/annotated_deep_learning_paper_implementations · MIT · nivel 1 · 59/100
-- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).
-- **Cuándo elegirlo:** Casos: entender un mecanismo como la atención o RoPE leyendo código comentado; reutilizar una implementación de referencia como punto de partida para experimentos.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, requirements.txt, setup.py; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install labml-nn` — fuente: https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/master/readme.md
-- **Primera prueba propuesta (no ejecutada):** Abre en nn.labml.ai la implementación de atención multi-cabeza y lee el código con sus notas. Éxito: Ves el código de PyTorch con la explicación de cada paso al lado.
-- **Combina con:** `pytorch` [24/entrenamiento], `claude-code` [20/terminal], `llms-from-scratch`
-- **Riesgos y avisos:** Son implementaciones didácticas, no optimizadas para producción.
-
 ### train-llm-from-scratch (`train-llm-from-scratch`)
 
-- **Repo:** https://github.com/FareedKhan-dev/train-llm-from-scratch · MIT · nivel 1 · 59/100
+- **Repo:** https://github.com/FareedKhan-dev/train-llm-from-scratch · MIT · nivel 1 · 61/100
 - **Qué es:** Tutorial y código (MIT) de @FareedKhan-dev para entrenar un modelo de lenguaje desde cero en PyTorch puro. Empezó como tutorial de preentrenamiento y hoy cubre hasta modelos alineados de estilo razonador.
 - **Cuándo elegirlo:** Casos: Comprender la preparación de un corpus; Explorar un entrenamiento pequeño controlado.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python y PyTorch; datos pequeños; CPU o GPU según escala; hardware prerequisites; API de IA: no; Python y PyTorch; datos pequeños; CPU o GPU según escala.
@@ -94,9 +83,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `pytorch` [24/entrenamiento], `trl` [24/entrenamiento], `nanochat`
 - **Riesgos y avisos:** Sin alternativas declaradas. Los extras train, ui, docs y all son alternativas; empezar por un corpus pequeño evita confundir la demostración con entrenar un modelo grande.
 
+### labml.ai Annotated Paper Implementations (`annotated-dl-papers`)
+
+- **Repo:** https://github.com/labmlai/annotated_deep_learning_paper_implementations · MIT · nivel 1 · 58/100
+- **Qué es:** Colección educativa de código abierto (MIT) de labml.ai (Varuna Jayasiri y colaboradores).
+- **Cuándo elegirlo:** Casos: entender un mecanismo como la atención o RoPE leyendo código comentado; reutilizar una implementación de referencia como punto de partida para experimentos.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, requirements.txt, setup.py; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install labml-nn` — fuente: https://github.com/labmlai/annotated_deep_learning_paper_implementations/blob/master/readme.md
+- **Primera prueba propuesta (no ejecutada):** Abre en nn.labml.ai la implementación de atención multi-cabeza y lee el código con sus notas. Éxito: Ves el código de PyTorch con la explicación de cada paso al lado.
+- **Combina con:** `pytorch` [24/entrenamiento], `claude-code` [20/terminal], `llms-from-scratch`
+- **Riesgos y avisos:** Son implementaciones didácticas, no optimizadas para producción.
+
 ### awesome-machine-learning (`awesome-machine-learning`)
 
-- **Repo:** https://github.com/josephmisiti/awesome-machine-learning · CC0-1.0 (texto incompleto en LICENSE) · nivel 1 · 55/100
+- **Repo:** https://github.com/josephmisiti/awesome-machine-learning · CC0-1.0 (texto incompleto en LICENSE) · nivel 1 · 54/100
 - **Qué es:** Lista curada clásica de frameworks, bibliotecas y software de machine learning organizada por lenguaje, mantenida por Joseph Misiti e inspirada en awesome-php. GitHub marca su licencia como NOASSERTION.
 - **Cuándo elegirlo:** Casos: Descubrir bibliotecas de clasificación; Encontrar herramientas de visión por lenguaje.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje y problema de interés; hardware prerequisites; API de IA: no; Navegador; lenguaje y problema de interés.
@@ -107,7 +107,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LLM Course (`llm-course`)
 
-- **Repo:** https://github.com/mlabonne/llm-course · Apache-2.0 · nivel 1 · 53/100 · alternativa en «Aprender LLM desde cero»
+- **Repo:** https://github.com/mlabonne/llm-course · Apache-2.0 · nivel 1 · 52/100 · alternativa en «Aprender LLM desde cero»
 - **Qué es:** Curso gratuito (Apache-2.0) de Maxime Labonne para aprender LLMs, con rutas de estudio y notebooks de Colab. El autor coescribió el libro 'LLM Engineer's Handbook' basado en este curso. Último push en febrero de 2026.
 - **Cuándo elegirlo:** Casos: Crear un plan de aprendizaje de LLM; Estudiar cuantización GGUF.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Python y cómputo al practicar; hardware prerequisites; API de IA: opcional; Navegador; Python y cómputo al practicar.
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### how-to-train-your-gpt (`how-to-train-your-gpt`)
 
-- **Repo:** https://github.com/raiyanyahya/how-to-train-your-gpt · MIT · nivel 1 · 45/100
+- **Repo:** https://github.com/raiyanyahya/how-to-train-your-gpt · MIT · nivel 1 · 42/100
 - **Qué es:** Libro de texto interactivo (MIT) de @raiyanyahya para construir, entrenar y ejecutar un modelo de lenguaje moderno desde cero. El autor declara que lo escribió para aprender y que usó IA para entender y verificar conceptos, así que…
 - **Cuándo elegirlo:** Casos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento; hardware prerequisites; API de IA: no; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento.

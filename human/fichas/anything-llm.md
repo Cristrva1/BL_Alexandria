@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 78/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -55,7 +55,7 @@ Grupo **Workspaces privados con documentos y chat**: AnythingLLM ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AnythingLLM** (esta ficha) ⭐ recomendado | 79 | Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas. |
+| 1 | **AnythingLLM** (esta ficha) ⭐ recomendado | 78 | Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas. |
 | 2 | [PrivateGPT](private-gpt.md) | 68 | Si vas a integrar en una aplicación propia una API privada de documentos y RAG sobre modelos locales, más que usar una app terminada. |
 | 3 | [Khoj](khoj.md) | 49 | Si quieres un segundo cerebro personal que responda desde tus notas y la web y ejecute tareas automáticas. |
 
@@ -145,6 +145,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md)
+- [Fuente 2](https://docs.anythingllm.com/installation-desktop/system-requirements)
 
 ---
 
