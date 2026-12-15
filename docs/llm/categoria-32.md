@@ -1,6 +1,6 @@
 # Alexandría para agentes · Navegadores y automatización web
 
-Categoría 32 completa (20 repos, 4 subcategorías). Generado el 2026-12-14 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 32 completa (21 repos, 4 subcategorías). Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=32 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -24,6 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 | `selenium` | bibliotecas | Framework veterano de automatización de navegadores con soporte para casi todos… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `webdriverio` | bibliotecas | Framework de automatización de navegadores y apps móviles para Node.js basado… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `flaresolverr` | bibliotecas | Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un… | 1 Básico | 53 | MIT (OSI permisiva) | sin grupo |
+| `e2e` | bibliotecas | Framework de TypeScript para probar apps web y móviles con comprobaciones… | 2 Intermedio | — | Apache-2.0 | sin grupo |
 | `browser-use` | agentes-web | Librería Python para que los LLM usen un navegador real y actúen en páginas sin… | 2 Intermedio | 75 | MIT (OSI permisiva) | recomendado |
 | `agent-browser` | agentes-web | CLI de navegador de Vercel que entrega árboles de accesibilidad y referencias… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | recomendado |
 | `stagehand` | agentes-web | SDK de Browserbase para automatizar el navegador mezclando código con acciones… | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
@@ -57,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Escribe un test que abra una página local y compruebe un título Éxito: Puedes distinguir fallo de aserción y fallo de arranque del navegador
 - **Combina con:** `playwright-mcp` [5/servidores], `playwright-cli` [32/agentes-web], `lightpanda` [32/motores-web], `crawlee` [4/crawlers]
-- **Alternativas:** `puppeteer`, `cypress`, `selenium`, `webdriverio`
+- **Alternativas:** `puppeteer`, `cypress`, `selenium`, `webdriverio`, `e2e`
 - **Riesgos y avisos:** Alternativas (elige una): puppeteer, selenium. El MCP es el proyecto compañero playwright-mcp y el CLI otra superficie; instala la ruta adecuada en lugar de confundir biblioteca, skill y servidor.
 
 ### Puppeteer (`puppeteer`)
@@ -105,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/webdriverio/webdriverio/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** En un proyecto ejecuta el asistente `npm init wdio@latest .` y lanza la prueba de ejemplo. Éxito: Ves el navegador abrirse y la prueba pasar en la terminal.
 - **Combina con:** `claude-code` [20/terminal], `steel-browser` [32/agentes-web], `ladybird` [32/motores-web], `servo` [32/motores-web]
-- **Alternativas:** `playwright`, `puppeteer`, `cypress`, `selenium`
+- **Alternativas:** `playwright`, `puppeteer`, `cypress`, `selenium`, `e2e`
 - **Riesgos y avisos:** Alternativa de Cypress, Playwright, Selenium y Puppeteer; destaca por usar protocolos estándar y cubrir apps móviles.
 
 ### FlareSolverr (`flaresolverr`)
@@ -117,6 +118,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --restart unless-stopped ghcr.io/flaresolverr/flaresolverr:latest` — fuente: https://github.com/FlareSolverr/FlareSolverr/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta el contenedor con Docker y envía un POST a `http://localhost:8191/v1` con `cmd: request.get` y una URL autorizada. Éxito: Obtienes el HTML de la página y las cookies de la sesión.
 - **Combina con:** `selenium`, `scrapy` [4/crawlers], `crawlee-python` [4/crawlers]
+
+### e2e (`e2e`)
+
+- **Repo:** https://github.com/e2e-inc/e2e · Apache-2.0 · nivel 2 · —/100
+- **Qué es:** Un framework de TypeScript para recorrer una aplicación y comprobar el resultado que recibe la persona usuaria.
+- **Cuándo elegirlo:** Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, Cargo.toml, package.json; hardware prerequisites; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `npx e2e init` — fuente: https://github.com/e2e-inc/e2e/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta la prueba inicial en una app web local, seleccionando Skip for now al configurar el modelo. Éxito: La terminal indica que pasó la comprobación del contenido visible de la portada.
+- **Combina con:** `storybook` [9/componentes], `ollama` [8/motores], `codex` [20/terminal]
+- **Alternativas:** `playwright`, `webdriverio`
 
 ### browser-use (`browser-use`)
 

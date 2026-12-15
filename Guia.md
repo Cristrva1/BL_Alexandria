@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **989 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **990 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -43,7 +43,7 @@ Las **989 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 29 | [🎬 Audio, transcripción, voz y música](#-29-audio-transcripción-voz-y-música) | 35 | Transcripción, síntesis, clonación de voz, agentes de audio y música. Compara idioma, latencia, procesamiento local y servicios externos según la tarea concreta. |
 | 30 | [🎬 Video con código y agentes creativos](#-30-video-con-código-y-agentes-creativos) | 25 | Herramientas y skills para escenas, motion graphics y montaje programático. Distingue el renderizado del video de la generación de sus imágenes o voces, que puede necesitar otros proveedores. |
 | 31 | [📄 Presentaciones, diagramas y explicación visual](#-31-presentaciones-diagramas-y-explicación-visual) | 12 | Presentaciones, diagramas y documentación visual. Elige entre editar una pieza, escribir su estructura o generarla con un agente; revisa cómo se exporta antes de empezar. |
-| 32 | [🕷️ Navegadores y automatización web](#️-32-navegadores-y-automatización-web) | 20 | Navegadores, librerías de pruebas y agentes que interactúan con sitios web. Para leer páginas estáticas consulta extracción web; para operar una interfaz empieza por estas herramientas. |
+| 32 | [🕷️ Navegadores y automatización web](#️-32-navegadores-y-automatización-web) | 21 | Navegadores, librerías de pruebas y agentes que interactúan con sitios web. Para leer páginas estáticas consulta extracción web; para operar una interfaz empieza por estas herramientas. |
 
 ## 🧪 Recetas de integración
 
@@ -2709,7 +2709,7 @@ Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la ba
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/storybookjs/storybook/blob/next/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: documentar el sistema de diseño de un producto con ejemplos interactivos; probar estados límite de componentes sin montar toda la aplicación — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
-**Combina con:** [playwright](human/fichas/playwright.md) · [tailwindcss](human/fichas/tailwindcss.md) · [Mantine](human/fichas/mantine.md) · [Chakra UI](human/fichas/chakra-ui.md) · [Cypress](human/fichas/cypress.md)<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [tailwindcss](human/fichas/tailwindcss.md) · [Mantine](human/fichas/mantine.md) · [Chakra UI](human/fichas/chakra-ui.md) · [Cypress](human/fichas/cypress.md) · [e2e](human/fichas/e2e.md)<br>
 **Más:** [ficha completa](human/fichas/storybook.md) · [GitHub](https://github.com/storybookjs/storybook)
 
 #### 🧱 React Bits
@@ -10487,7 +10487,7 @@ Presentaciones, diagramas y documentación visual. Elige entre editar una pieza,
 
 Navegadores, librerías de pruebas y agentes que interactúan con sitios web. Para leer páginas estáticas consulta extracción web; para operar una interfaz empieza por estas herramientas.
 
-**⚖️ ¿Cuál elegir? — playwright, Puppeteer, Cypress, Selenium, WebdriverIO**
+**⚖️ ¿Cuál elegir? — playwright, Puppeteer, Cypress, Selenium, e2e, WebdriverIO**
 
 | Repo | Elígelo si… | Evítalo si… |
 |---|---|---|
@@ -10495,6 +10495,7 @@ Navegadores, librerías de pruebas y agentes que interactúan con sitios web. Pa
 | [Puppeteer](human/fichas/puppeteer.md) | Tu objetivo encaja con estos ejemplos: Automatizar una captura; Extraer datos de una página propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [Cypress](human/fichas/cypress.md) | Tu objetivo encaja con estos ejemplos: probar los flujos críticos de una web (registro, compra) en cada cambio; probar componentes de React, Vue o Angular de forma aislada | buscas una aplicación lista y no quieres preparar un proyecto de código |
 | [Selenium](human/fichas/selenium.md) | Tu objetivo encaja con estos ejemplos: Automatizar pruebas funcionales; Comparar comportamiento entre navegadores | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| [e2e](human/fichas/e2e.md) | Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO | buscas una aplicación lista y no quieres preparar un proyecto de código |
 | [WebdriverIO](human/fichas/webdriverio.md) | Tu objetivo encaja con estos ejemplos: probar una web en varios navegadores reales con protocolos estándar; automatizar pruebas de apps iOS y Android con Appium | buscas una aplicación lista y no quieres preparar un proyecto de código |
 
 **⚖️ ¿Cuál elegir? — Stagehand, browser-use, Skyvern, Browser Harness**
@@ -10567,6 +10568,15 @@ npx playwright install` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** necesitas identificar esta dependencia en el inventario de un sistema existente — **Evita si:** buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada<br>
 **Combina con:** [Selenium](human/fichas/selenium.md) · [scrapy](human/fichas/scrapy.md) · [crawlee-python](human/fichas/crawlee-python.md)<br>
 **Más:** [ficha completa](human/fichas/flaresolverr.md) · [GitHub](https://github.com/FlareSolverr/FlareSolverr)
+
+#### 📚 e2e
+**Etiquetas:** Ejecución 🔀 híbrido · MCP 🔌 · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 15.1k<br>
+**Qué es:** Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA.<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
+**Comando documentado:** `npx e2e init` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Combina con:** [Storybook](human/fichas/storybook.md) · [Ollama](human/fichas/ollama.md) · [Codex CLI](human/fichas/codex.md)<br>
+**Más:** [ficha completa](human/fichas/e2e.md) · [GitHub](https://github.com/e2e-inc/e2e)
 
 #### 📚 WebdriverIO
 **Etiquetas:** Ejecución 🏠 local · MCP 🔌 · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 9.9k<br>

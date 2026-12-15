@@ -1,0 +1,50 @@
+{
+  "lote": "drive-2026-12-15",
+  "checked_at": "2026-12-15",
+  "added": [
+    {
+      "id": "e2e",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "e2e-inc/e2e",
+      "github_id": 1308631234,
+      "stars": 15115,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15",
+      "archived": false,
+      "topics": [
+        "agentic-testing",
+        "ai-testing",
+        "automation-testing",
+        "e2e",
+        "e2e-testing",
+        "end-to-end-testing",
+        "mobile",
+        "mobile-testing",
+        "playwright",
+        "qa",
+        "test-automation",
+        "testing",
+        "testing-framework",
+        "testing-tools",
+        "ui-testing",
+        "web"
+      ],
+      "homepage": "https://e2e.com",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Next generation e2e testing framework for web and mobile apps."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "storybook": [
+      "e2e"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

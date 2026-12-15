@@ -3,7 +3,7 @@
 Esta biblioteca es un menú curado de repos de IA y automatización, con datos completos para cada uno. Este archivo te dice cómo elegir los repos correctos **gastando el mínimo de tokens**. Es corto, así que léelo entero y luego abre solo lo que necesites.
 
 <!-- BL:STATS -->
-**989 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
+**990 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
 <!-- /BL:STATS -->
 
 ---
@@ -109,7 +109,7 @@ Las secciones técnicas siguientes conservan sus números y rutas. La lógica co
 | 29 | 🎬 Audio, transcripción, voz y música | 35 | Transcripción (voz a texto), Síntesis y clonación de voz, Agentes de voz en tiempo real, Música y audio generativo, Procesamiento y limpieza de audio | `human/categorias/29-audio-voz-musica.md` |
 | 30 | 🎬 Video con código y agentes creativos | 25 | Motores de video y escenas por código, Skills y métodos de producción audiovisual, Aplicaciones y flujos de producción | `human/categorias/30-video-codigo-agentes.md` |
 | 31 | 📄 Presentaciones, diagramas y explicación visual | 12 | Presentaciones, Diagramas y documentación | `human/categorias/31-presentaciones-diagramas.md` |
-| 32 | 🕷️ Navegadores y automatización web | 20 | Automatización y pruebas por código, Herramientas de navegación para agentes, Navegadores y servidores de ejecución, Directorios y recursos de navegador | `human/categorias/32-navegadores-automatizacion-web.md` |
+| 32 | 🕷️ Navegadores y automatización web | 21 | Automatización y pruebas por código, Herramientas de navegación para agentes, Navegadores y servidores de ejecución, Directorios y recursos de navegador | `human/categorias/32-navegadores-automatizacion-web.md` |
 <!-- /BL:AGENT_CATEGORIES -->
 
 ## 🔗 Recetas

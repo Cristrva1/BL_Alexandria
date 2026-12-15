@@ -33,6 +33,12 @@
      "motivo": "Combinación recíproca: Cypress lo enlaza como «La documentación de Storybook explica cómo reutilizar historias de componentes en pruebas end-to-end con Cypress».",
      "orden_instalacion": "Orden indicado desde Cypress: Publica o arranca Storybook; después visita las historias desde las pruebas de Cypress.",
      "reciproca_de": "cypress"
+    },
+    {
+     "id": "e2e",
+     "motivo": "Combinación recíproca: e2e lo enlaza como «Ofrece pantallas de componentes de prueba que el navegador puede abrir y comprobar».",
+     "orden_instalacion": "Orden indicado desde e2e: sin orden específico",
+     "reciproca_de": "e2e"
     }
    ],
    "notas": "Añade peso de dependencias al proyecto; mantenlo como dependencia de desarrollo.",

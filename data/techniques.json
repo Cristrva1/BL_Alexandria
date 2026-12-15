@@ -2659,6 +2659,7 @@
       "steps": [
         "Lista tus segmentos de cliente y el problema principal de cada uno.",
         "Crea un anuncio por segmento con un mensaje explícito para esa persona.",
+        "Antes de abrir Ads Manager, elige qué tiene que hacer la persona en cada anuncio. Para dar a conocer una panadería, esboza un video breve del lugar. Para orientar a quien ya la conoce, prepara una pieza que responda una pregunta frecuente. Para pedidos, muestra cómo hacerlos. Escribe una métrica útil al lado de cada boceto y compara el objetivo que ofrece Meta para esa acción.",
         "Comprueba en Ads Manager si tu cuenta muestra un indicador de diversidad creativa; los nombres de columnas y menús cambian según la cuenta.",
         "Si un conjunto marca diversidad baja, añade variantes visualmente distintas."
       ],
@@ -2676,6 +2677,10 @@
         {
           "title": "Meta for Business: diversificación creativa",
           "url": "https://business.meta.com/news/demystifying-creative-diversification/"
+        },
+        {
+          "title": "Meta para empresas, objetivos de campaña",
+          "url": "https://business-auth.facebook.com/business/ads/ad-objectives"
         }
       ],
       "commands": []
@@ -4102,6 +4107,33 @@
         }
       ],
       "commands": []
+    },
+    {
+      "id": "seo-local-perfil-de-negocio",
+      "title": "Revisar cómo aparece tu negocio en Google Maps",
+      "area": "marketing",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "Comprueba que tu ficha en Maps muestra datos útiles y vigentes antes de invertir en publicidad o contratar servicios de posicionamiento.",
+      "steps": [
+        "Busca el negocio en Google Maps y abre su ficha. Anota si el teléfono, los horarios, el enlace web y la categoría coinciden con la información del negocio.",
+        "Si administras el negocio, abre el Perfil de Empresa y revisa si está verificado. Corrige primero un dato que cambiaría la decisión de un cliente, como el horario del sábado.",
+        "Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto."
+      ],
+      "why": "Una ficha coherente ayuda a decidir si visitar o contactar el negocio y facilita corregir datos que Google puede mostrar en Maps y en la búsqueda.",
+      "caution": "La posición en búsquedas locales puede cambiar por relevancia, distancia y notoriedad. Confirma las políticas de Google antes de editar un perfil.",
+      "tools": [
+        "Perfil de Empresa en Google",
+        "Google Maps"
+      ],
+      "github": [],
+      "commands": [],
+      "sources": [
+        {
+          "title": "Ayuda de Google, mejorar el posicionamiento local",
+          "url": "https://support.google.com/business/answer/7091?hl=es"
+        }
+      ]
     }
   ],
   "sites": [

@@ -1,0 +1,45 @@
+{
+ "batch": "altas-drive-2026-12-15",
+ "checked_at": "2026-12-15",
+ "method": "Revisión de la versión publicada, el arranque sin modelo, los permisos y los resultados de pruebas del mantenedor.",
+ "repos": {
+  "e2e": {
+   "que_es": "Un framework de TypeScript para recorrer una aplicación y comprobar el resultado que recibe la persona usuaria.",
+   "que_hace": "Prueba flujos como abrir una página, enviar un formulario de demostración o navegar por una app móvil en un simulador.",
+   "como_lo_hace": "Localiza controles y verifica estados con comprobaciones escritas en código. Los pasos opcionales del agente pueden grabar acciones verificadas para repetirlas.",
+   "combina_con": [
+    {
+     "id": "storybook",
+     "motivo": "Ofrece pantallas de componentes de prueba que el navegador puede abrir y comprobar."
+    },
+    {
+     "id": "ollama",
+     "motivo": "Puede servir un modelo local para añadir pasos de agente a las pruebas."
+    },
+    {
+     "id": "codex",
+     "motivo": "Puede preparar y revisar pruebas y ejecutar pasos del agente mediante el adaptador ACP documentado."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/e2e-inc/e2e/blob/main/README.md",
+    "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/quickstart.mdx",
+    "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/subscriptions.mdx",
+    "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/models.mdx",
+    "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/security.mdx",
+    "https://github.com/e2e-inc/e2e/releases/tag/e2e%400.26.1",
+    "https://github.com/e2e-inc/e2e/actions/runs/49170670040",
+    "https://github.com/e2e-inc/e2e/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "e2e-inc/e2e",
+    "archived": false,
+    "pushed_at": "2026-12-15",
+    "license": "Apache-2.0",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-15",
+    "latest_release": "@e2e-dev/core@0.26.1 (2026-12-02)"
+   }
+  }
+ }
+}

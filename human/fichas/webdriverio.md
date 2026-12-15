@@ -124,6 +124,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 | [playwright](playwright.md) | 100k | Framework de Microsoft para automatización y testing de navegadores Chromium, Firefox y WebKit, con una sola API multiplataforma y soporte multi-lenguaje. |
 | [Selenium](selenium.md) | 34.6k | Framework veterano de automatización de navegadores con soporte para casi todos los lenguajes. |
 | [Puppeteer](puppeteer.md) | 95.8k | Librería de Google para controlar Chrome y Firefox desde Node.js. |
+| [e2e](e2e.md) | 15.1k | Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA. |
 
 ## Enlaces
 

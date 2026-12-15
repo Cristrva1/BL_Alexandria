@@ -411,15 +411,16 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [Browser Harness](fichas/browser-harness.md) | [Playwright MCP](fichas/playwright-mcp.md), [Chrome DevTools MCP](fichas/chrome-devtools-mcp.md), [browser-use](fichas/browser-use.md) |
 | [browser-use](fichas/browser-use.md) | [Gemini Computer Use (preview)](fichas/computer-use-preview.md), [Stagehand](fichas/stagehand.md), [Skyvern](fichas/skyvern.md), [Playwright MCP](fichas/playwright-mcp.md), [Browser Harness](fichas/browser-harness.md) |
 | [Cypress](fichas/cypress.md) | [WebdriverIO](fichas/webdriverio.md), [playwright](fichas/playwright.md), [Selenium](fichas/selenium.md), [Puppeteer](fichas/puppeteer.md) |
+| [e2e](fichas/e2e.md) | [playwright](fichas/playwright.md), [WebdriverIO](fichas/webdriverio.md) |
 | [Ladybird](fichas/ladybird.md) | [Servo](fichas/servo.md) |
-| [playwright](fichas/playwright.md) | [Puppeteer](fichas/puppeteer.md), [Selenium](fichas/selenium.md), [Cypress](fichas/cypress.md), [WebdriverIO](fichas/webdriverio.md) |
+| [playwright](fichas/playwright.md) | [Puppeteer](fichas/puppeteer.md), [Selenium](fichas/selenium.md), [Cypress](fichas/cypress.md), [WebdriverIO](fichas/webdriverio.md), [e2e](fichas/e2e.md) |
 | [playwright-cli](fichas/playwright-cli.md) | [agent-browser](fichas/agent-browser.md) |
 | [Puppeteer](fichas/puppeteer.md) | [playwright](fichas/playwright.md), [Selenium](fichas/selenium.md), [Cypress](fichas/cypress.md), [WebdriverIO](fichas/webdriverio.md) |
 | [Selenium](fichas/selenium.md) | [playwright](fichas/playwright.md), [Puppeteer](fichas/puppeteer.md), [Cypress](fichas/cypress.md), [WebdriverIO](fichas/webdriverio.md) |
 | [Servo](fichas/servo.md) | [Ladybird](fichas/ladybird.md) |
 | [Skyvern](fichas/skyvern.md) | [browser-use](fichas/browser-use.md), [Stagehand](fichas/stagehand.md), [Gemini Computer Use (preview)](fichas/computer-use-preview.md) |
 | [Stagehand](fichas/stagehand.md) | [browser-use](fichas/browser-use.md), [Skyvern](fichas/skyvern.md) |
-| [WebdriverIO](fichas/webdriverio.md) | [Cypress](fichas/cypress.md), [playwright](fichas/playwright.md), [Selenium](fichas/selenium.md), [Puppeteer](fichas/puppeteer.md) |
+| [WebdriverIO](fichas/webdriverio.md) | [Cypress](fichas/cypress.md), [playwright](fichas/playwright.md), [Selenium](fichas/selenium.md), [Puppeteer](fichas/puppeteer.md), [e2e](fichas/e2e.md) |
 
 Ver también [⚖️ Comparativas](comparativas/README.md).
 

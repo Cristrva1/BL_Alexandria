@@ -4,7 +4,7 @@
 
 Navegadores, librerías de pruebas y agentes que interactúan con sitios web. Para leer páginas estáticas consulta extracción web; para operar una interfaz empieza por estas herramientas.
 
-20 repos · 4 secciones
+21 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -17,7 +17,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Automatización y pruebas por código](#automatización-y-pruebas-por-código) — 6 repos
+- [Automatización y pruebas por código](#automatización-y-pruebas-por-código) — 7 repos
 - [Herramientas de navegación para agentes](#herramientas-de-navegación-para-agentes) — 8 repos
 - [Navegadores y servidores de ejecución](#navegadores-y-servidores-de-ejecución) — 5 repos
 - [Directorios y recursos de navegador](#directorios-y-recursos-de-navegador) — 1 repos
@@ -31,6 +31,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Cypress](../fichas/cypress.md) | Framework de pruebas end-to-end y de componentes para todo lo que corre en un navegador, con ejecución interactiva, recarga en vivo y depuración paso a paso. | Tu objetivo encaja con estos ejemplos: probar los flujos críticos de una web (registro, compra) en cada cambio; probar componentes de React, Vue o Angular de forma aislada | Sin clave propia de API de IA en la ruta básica |
 | [Selenium](../fichas/selenium.md) | Framework veterano de automatización de navegadores con soporte para casi todos los lenguajes. | Tu objetivo encaja con estos ejemplos: Automatizar pruebas funcionales; Comparar comportamiento entre navegadores | Sin clave propia de API de IA en la ruta básica |
 | [FlareSolverr](../fichas/flaresolverr.md) | Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un Chrome automatizado y devuelve el HTML y las cookies para otros clientes HTTP. | necesitas identificar esta dependencia en el inventario de un sistema existente | Sin clave propia de API de IA en la ruta básica |
+| [e2e](../fichas/e2e.md) | Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA. | Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO. | API de IA opcional |
 | [WebdriverIO](../fichas/webdriverio.md) | Framework de automatización de navegadores y apps móviles para Node.js basado en WebDriver, WebDriver BiDi y Appium, con servidor MCP para asistentes de IA. | Tu objetivo encaja con estos ejemplos: probar una web en varios navegadores reales con protocolos estándar; automatizar pruebas de apps iOS y Android con Appium | Sin clave propia de API de IA en la ruta básica |
 
 ## Herramientas de navegación para agentes

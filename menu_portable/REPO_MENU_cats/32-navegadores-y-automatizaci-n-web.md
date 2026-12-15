@@ -188,6 +188,37 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `storybook`, `claude-code`, `ffmpeg`
 **Alternativas (elige una):** `webdriverio`, `playwright`, `selenium`, `puppeteer`
 
+## `e2e`
+role=library · exec=hybrid · setup=medium · mcp=True · prov=— · tags=e2e,testing,android,ios,playwright
+
+**Qué es:** Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA.
+**Stack:** TypeScript, Cargo.toml, package.json
+**Acceso y costes:**
+- API de IA: API de IA opcional. La prueba inicial con controles y comprobaciones exactas funciona sin clave ni modelo. Los pasos con IA pueden consumir la API que configures.
+- Claude Code: Integración documentada por el proyecto
+- Codex: Integración documentada por el proyecto
+- Antigravity: Compatibilidad por confirmar
+- Modelos locales: Modelos locales documentados. La guía de modelos de la versión revisada documenta la conexión a un servidor compatible con OpenAI y describe el ajuste para Ollama.
+- Coste: El coste depende del proveedor o la ruta. El código es Apache-2.0. Una prueba web local se puede preparar sin comprar software. El proveedor de IA, los dispositivos alojados y el soporte pueden tener coste.
+- Equipo: Preparación según la ruta elegida. Para web, Node.js compatible y navegador. Usa WSL en Windows. Para iOS, macOS con Xcode y simulador. Para Android, Android SDK y emulador.
+**Repo:** https://github.com/e2e-inc/e2e
+
+**Instalación** [+]:
+
+```
+npx e2e init
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Ejecuta la prueba inicial en una app web local, seleccionando Skip for now al configurar el modelo.
+**Qué comprobar:** La terminal indica que pasó la comprobación del contenido visible de la portada.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `storybook`, `ollama`, `codex`
+**Alternativas (elige una):** `playwright`, `webdriverio`
+
 ## `flaresolverr`
 role=platform · exec=local · setup=easy · mcp=False · prov=— · tags=scraping,proxy,cloudflare,docker
 
@@ -368,7 +399,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes distinguir fallo de aserción y fallo de arranque del navegador
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `playwright-mcp`, `playwright-cli`, `lightpanda`, `crawlee`
-**Alternativas (elige una):** `puppeteer`, `selenium`, `cypress`, `webdriverio`
+**Alternativas (elige una):** `puppeteer`, `selenium`, `cypress`, `webdriverio`, `e2e`
 
 ## `playwright-cli`
 role=skill · exec=hybrid · setup=easy · mcp=False · prov=— · tags=browser,typescript
@@ -616,4 +647,4 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Qué comprobar:** Ves el navegador abrirse y la prueba pasar en la terminal.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `steel-browser`, `ladybird`, `servo`
-**Alternativas (elige una):** `cypress`, `playwright`, `selenium`, `puppeteer`
+**Alternativas (elige una):** `cypress`, `playwright`, `selenium`, `puppeteer`, `e2e`

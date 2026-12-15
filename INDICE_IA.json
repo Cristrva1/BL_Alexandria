@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 989 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 990 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -1123,7 +1123,7 @@
      "title": "Directorios y recursos de navegador"
     }
    ],
-   "count": 20
+   "count": 21
   }
  ],
  "recipes": [
@@ -7640,7 +7640,8 @@
     "puppeteer",
     "selenium",
     "cypress",
-    "webdriverio"
+    "webdriverio",
+    "e2e"
    ],
    "doc": "human/fichas/playwright.md",
    "github_id": 221981891,
@@ -34742,7 +34743,8 @@
     "cypress",
     "playwright",
     "selenium",
-    "puppeteer"
+    "puppeteer",
+    "e2e"
    ],
    "doc": "human/fichas/webdriverio.md",
    "github_id": 2296970,
@@ -41944,6 +41946,51 @@
    ],
    "puntuacion": 52,
    "complejidad": 1
+  },
+  {
+   "id": "e2e",
+   "name": "e2e",
+   "cat": 32,
+   "sub": "bibliotecas",
+   "role": "library",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": true,
+   "prov": [],
+   "tags": [
+    "e2e",
+    "testing",
+    "android",
+    "ios",
+    "playwright"
+   ],
+   "stars": 15115,
+   "gh": "e2e-inc/e2e",
+   "lib": false,
+   "pick": false,
+   "one": "Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA.",
+   "alt": [
+    "playwright",
+    "webdriverio"
+   ],
+   "doc": "human/fichas/e2e.md",
+   "github_id": 1308631234,
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-15",
+   "github_checked": "2026-12-15",
+   "goals": [
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex",
+    "local_model",
+    "api"
+   ],
+   "complejidad": 2
   }
  ],
  "discovery": {

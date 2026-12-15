@@ -41,6 +41,7 @@ Se añade a un proyecto con su CLI de inicialización (`npm create storybook@lat
 | [Mantine](mantine.md) | Mantine documenta una guía para usar sus componentes y temas dentro de Storybook. | Instala Mantine; después sigue su guía de Storybook para el proveedor de tema. |
 | [Chakra UI](chakra-ui.md) | Las stories de componentes Chakra se envuelven en su proveedor de tema mediante un decorador de Storybook (combinación por arquitectura). | Instala Chakra UI; después añade el decorador con su Provider en preview. |
 | [Cypress](cypress.md) | Combinación recíproca: Cypress lo enlaza como «La documentación de Storybook explica cómo reutilizar historias de componentes en pruebas end-to-end con Cypress». | Orden indicado desde Cypress: Publica o arranca Storybook; después visita las historias desde las pruebas de Cypress. |
+| [e2e](e2e.md) | Combinación recíproca: e2e lo enlaza como «Ofrece pantallas de componentes de prueba que el navegador puede abrir y comprobar». | Orden indicado desde e2e: sin orden específico |
 
 **Notas:** Añade peso de dependencias al proyecto; mantenlo como dependencia de desarrollo.
 

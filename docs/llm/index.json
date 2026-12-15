@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -306,8 +306,8 @@
    "titulo": "Componentes, iconos y sistemas de diseño",
    "repos": 15,
    "archivo": "categoria-9-componentes.md",
-   "caracteres": 25158,
-   "tokens_estimados": 7189
+   "caracteres": 25182,
+   "tokens_estimados": 7195
   },
   {
    "cat": 9,
@@ -342,8 +342,8 @@
    "titulo": "Diseñar y construir interfaces web",
    "repos": 33,
    "archivo": "categoria-9.md",
-   "caracteres": 54152,
-   "tokens_estimados": 15473
+   "caracteres": 54176,
+   "tokens_estimados": 15479
   },
   {
    "cat": 10,
@@ -1347,10 +1347,10 @@
    "cat": 32,
    "sub": "bibliotecas",
    "titulo": "Automatización y pruebas por código",
-   "repos": 6,
+   "repos": 7,
    "archivo": "categoria-32-bibliotecas.md",
-   "caracteres": 12239,
-   "tokens_estimados": 3497
+   "caracteres": 13567,
+   "tokens_estimados": 3877
   },
   {
    "cat": 32,
@@ -1383,10 +1383,10 @@
    "cat": 32,
    "sub": null,
    "titulo": "Navegadores y automatización web",
-   "repos": 20,
+   "repos": 21,
    "archivo": "categoria-32.md",
-   "caracteres": 34573,
-   "tokens_estimados": 9879
+   "caracteres": 35915,
+   "tokens_estimados": 10262
   }
  ]
 }

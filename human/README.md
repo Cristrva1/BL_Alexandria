@@ -1,6 +1,6 @@
 # Biblioteca de Alexandría
 
-989 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
+990 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
 
 ## Empieza por tu pregunta
 
@@ -23,13 +23,13 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 
 | Área | Subcategorías | Repos únicos |
 |---|---|---:|
-| [Frontend y creación de páginas web](areas/frontend.md) | Crear páginas con editores visuales, Componentes, iconos y estilos, Interfaces y páginas con IA, Skills de diseño y UX, Animación e interacción web, Probar y publicar una web, Datos del frontend, Componentes aislados y pruebas de interfaz, Lienzos interactivos, Referencias y prototipado web | 75 |
+| [Frontend y creación de páginas web](areas/frontend.md) | Crear páginas con editores visuales, Componentes, iconos y estilos, Interfaces y páginas con IA, Skills de diseño y UX, Animación e interacción web, Probar y publicar una web, Datos del frontend, Componentes aislados y pruebas de interfaz, Lienzos interactivos, Referencias y prototipado web | 76 |
 | [Ciberseguridad](areas/ciberseguridad.md) | Auditoría y análisis con IA, Ingeniería inversa y binarios, Depuración e inspección, Tráfico, pruebas y protección, Pruebas de intrusión autorizadas, Detección y respuesta, Nube, contenedores e IaC, Credenciales y privacidad, Aprender ciberseguridad, Respuesta a incidentes y forense, Inteligencia de amenazas, Revisar código y dependencias propias, Inventario de red local | 155 |
 | [Producción audiovisual](areas/audiovisual.md) | Video: edición, grabación y subtítulos, Video: generación con IA, Video: código y motion graphics, Voz: narración, síntesis y clonación, Transcripción: audio a texto, Audio: limpieza, música y sonido, Voz: agentes en tiempo real, Imagen: generación y edición, Avatares, rostros y personajes, Modelado y animación 3D, Física y simulación, Preproducción y reencuadre, Conversión de voz, Animación 2D cuadro a cuadro | 126 |
 | [Trading, inversión y finanzas](areas/trading.md) | Investigar mercados con IA, Estrategias y backtesting, Bots, exchanges y conexiones, Aprendizaje y simulaciones | 28 |
 | [Automatización, negocios y marketing](areas/automatizacion.md) | Automatización y flujos, WhatsApp y pasarelas de mensajería, CRM, ventas y soporte, Email, campañas y redes sociales, Skills de marketing, SEO y contenido, Aplicaciones internas sin código, Reservas y citas, Constructores de conversaciones, Comunidades,chat y llamadas, Encuestas y feedback, Pasarelas y transporte de mensajes | 63 |
 | [Marketing y Redes Sociales](areas/marketing-redes-sociales.md) | Estrategia, copy y conversión, Gestión y publicación en redes sociales, Tendencias, audiencias y competencia, SEO y buscadores con IA, Email, newsletters y campañas, Contenido visual, videos y anuncios, Analítica web y conversión | 24 |
-| [Agentes de IA, investigación y navegación](areas/agentes.md) | Frameworks y equipos de agentes, Constructores visuales de agentes, Asistentes personales y autónomos, Investigación con fuentes, Scraping y extracción web, Navegadores y automatización web, MCP: conectar herramientas, Ejecución de navegadores, Diagnóstico de MCP, Directorios de frameworks y APIs | 131 |
+| [Agentes de IA, investigación y navegación](areas/agentes.md) | Frameworks y equipos de agentes, Constructores visuales de agentes, Asistentes personales y autónomos, Investigación con fuentes, Scraping y extracción web, Navegadores y automatización web, MCP: conectar herramientas, Ejecución de navegadores, Diagnóstico de MCP, Directorios de frameworks y APIs | 132 |
 | [IA local, modelos y entrenamiento](areas/ia-local.md) | Chats y asistentes privados, Motores para modelos locales, Modelos abiertos y pesos, Entrenamiento y ajuste fino, Inferencia, servidores y gateways, Elegir equipo y modelo, Experimentos de entrenamiento | 72 |
 | [Documentos, presentaciones y conocimiento](areas/documentos.md) | PDF y conversión de documentos, OCR y documentos escaneados, Presentaciones y diapositivas, Diagramas y documentación visual, Preguntar a documentos y buscar conocimiento, Memoria y contexto para agentes, Lectura y archivo de PDF, Traducción de texto y documentos, Aprender a preparar una búsqueda documental | 70 |
 | [Datos, dashboards y analítica](areas/datos.md) | Consulta y procesamiento de datos, Notebooks y aplicaciones de datos, Dashboards y BI, Gráficos y visualización, Analítica web y de producto, Aprender análisis de datos, Datos y capas geoespaciales, Clasificación y salidas estructuradas | 44 |
@@ -76,7 +76,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | 29 | [🎬 Audio, transcripción, voz y música](categorias/29-audio-voz-musica.md) | 35 | [whisper.cpp](fichas/whisper-cpp.md), [Kokoro](fichas/kokoro.md), [Pipecat](fichas/pipecat.md), [AudioCraft](fichas/audiocraft.md) |
 | 30 | [🎬 Video con código y agentes creativos](categorias/30-video-codigo-agentes.md) | 25 | [HyperFrames](fichas/hyperframes.md), [MoviePy](fichas/moviepy.md), [Remotion Agent Skills](fichas/skills-remotion.md) |
 | 31 | [📄 Presentaciones, diagramas y explicación visual](categorias/31-presentaciones-diagramas.md) | 12 | [Slidev](fichas/slidev.md), [Mermaid](fichas/mermaid.md) |
-| 32 | [🕷️ Navegadores y automatización web](categorias/32-navegadores-automatizacion-web.md) | 20 | [Stagehand](fichas/stagehand.md), [Lightpanda](fichas/lightpanda.md) |
+| 32 | [🕷️ Navegadores y automatización web](categorias/32-navegadores-automatizacion-web.md) | 21 | [Stagehand](fichas/stagehand.md), [Lightpanda](fichas/lightpanda.md) |
 
 ## Construye un flujo completo
 
