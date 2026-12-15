@@ -23,7 +23,7 @@ jobs:
     env:
       BASE: ${{ github.event.repository.default_branch }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
@@ -41,8 +41,10 @@ jobs:
             git switch -c "$BRANCH"
           fi
 
-      - uses: astral-sh/setup-uv@v5
-      - run: uv sync --frozen
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
+      # --locked falla si uv.lock no corresponde a pyproject.toml; los pasos
+      # siguientes usan --frozen sobre ese entorno ya comprobado.
+      - run: uv sync --locked
       - name: Recalcular métricas y puntuación
         env:
           GH_TOKEN: ${{ secrets.METRICAS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -59,8 +61,8 @@ jobs:
           uv run --frozen repo-intelligence guide build
           uv run --frozen repo-intelligence menu export
           uv run --frozen repo-intelligence web build
-          uv run --frozen pytest -q
           uv run --frozen playwright install --with-deps chromium
+          uv run --frozen pytest -q
           uv run --frozen python scripts/verificar_fichas.py
 
       - name: Proponer la actualización
