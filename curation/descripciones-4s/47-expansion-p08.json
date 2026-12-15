@@ -87,12 +87,15 @@
      "orden_instalacion": "Instala dbt en el entorno de Airflow; después crea un DAG que ejecute `dbt build`."
     }
    ],
-   "notas": "Los adaptadores comunitarios (dbt-duckdb, dbt-clickhouse, dbt-spark) se documentan para dbt v1; su soporte en v2 no se ha verificado [DATO NO VERIFICADO: compatibilidad de adaptadores con v2]. La orquestación con Airflow es una combinación por arquitectura (Cosmos es un proyecto externo).",
+   "notas": "La tabla de dbt v2 indica disponibilidad general de DuckDB en la interfaz de terminal, versión preliminar pública de Apache Spark en esa misma interfaz y fase beta para ClickHouse. Son estados de los conectores de v2. No acreditan compatibilidad directa de los paquetes de Python de v1. Cosmos es un proyecto externo para la integración con Airflow.",
    "fuentes": [
     "https://github.com/dbt-labs/dbt/blob/main/README.md",
     "https://docs.getdbt.com/docs/core/connect-data-platform/duckdb-setup",
     "https://github.com/ClickHouse/dbt-clickhouse",
-    "https://docs.dagster.io/integrations/libraries/dbt"
+    "https://docs.dagster.io/integrations/libraries/dbt",
+    "https://github.com/dbt-labs/dbt/blob/519d929ddbb8bea0a642916eb89b5ad891a51dd3/README.md#L9-L10",
+    "https://docs.getdbt.com/docs/supported-data-platforms",
+    "https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2"
    ],
    "github": {
     "name_with_owner": "dbt-labs/dbt",

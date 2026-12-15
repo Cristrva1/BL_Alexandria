@@ -261,9 +261,11 @@
      "orden_instalacion": "Independientes."
     }
    ],
-   "notas": "El servidor MCP es un servicio alojado de terceros [DATO NO VERIFICADO: política de datos].",
+   "notas": "La política de privacidad del servicio indica que el cliente de IA envía al servidor MCP alojado las entradas autorizadas, que pueden incluir fragmentos de código, consultas y direcciones web. Las revisiones de páginas públicas también generan una solicitud al sitio de destino. Revisa las políticas del servicio y de tu cliente antes de compartir contenido.",
    "fuentes": [
-    "https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md"
+    "https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md",
+    "https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/README.md#L25",
+    "https://frontendchecklist.io/privacy"
    ],
    "github": {
     "name_with_owner": "thedaviddias/Front-End-Checklist",

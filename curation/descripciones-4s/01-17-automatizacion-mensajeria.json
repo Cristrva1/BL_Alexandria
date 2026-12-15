@@ -634,7 +634,7 @@
   "appsmith": {
    "que_es": "Plataforma low-code de código abierto (Apache 2.0) para desarrollar, desplegar y mantener aplicaciones internas, de Appsmith Inc. Se usa en su nube o autoalojada y publica versiones con frecuencia.",
    "que_hace": "Permite construir dashboards, paneles de administración, vistas «customer 360», automatización de TI y herramientas de gestión de servicios conectando bases de datos y APIs con componentes visuales y JavaScript. Ofrece plantillas y un portal comunitario, y presenta Appsmith Agents para integrar modelos de IA con datos privados dentro de las herramientas del equipo.",
-   "como_lo_hace": "Se instala principalmente con Docker (imagen `appsmith/appsmith-ce`) o Kubernetes siguiendo sus guías; también puede usarse Appsmith Cloud. GitHub muestra un monorepo con TypeScript y JavaScript en el frontend y Java en el backend. Las apps se conectan a fuentes como PostgreSQL mediante consultas configuradas en el editor [DATO NO VERIFICADO: base de datos interna que usa la imagen].",
+   "como_lo_hace": "El editor conecta las aplicaciones con sus fuentes de datos mediante consultas. El despliegue predeterminado de Docker incluye MongoDB, Redis y PostgreSQL en el contenedor de Appsmith. Estos servicios internos cumplen una función distinta de las bases de datos que el usuario conecta a cada aplicación.",
    "combina_con": [
     {
      "id": "supabase",
@@ -657,7 +657,10 @@
     "https://github.com/appsmithorg/appsmith/blob/release/README.md",
     "https://docs.appsmith.com/connect-data/reference/querying-postgres",
     "https://docs.appsmith.com/advanced-concepts/version-control-with-git",
-    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key"
+    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key",
+    "https://docs.appsmith.com/getting-started/setup/installation-guides/docker",
+    "https://docs.appsmith.com/getting-started/setup/deployment-architecture",
+    "https://github.com/appsmithorg/appsmith/blob/b43b85f799954b352b0a06a55bc78bdd918e767c/deploy/docker/base.dockerfile#L71"
    ],
    "github": {
     "name_with_owner": "appsmithorg/appsmith",

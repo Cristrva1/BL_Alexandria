@@ -3458,7 +3458,7 @@
    "source_archived": false,
    "que_es": "Suite de aplicaciones de negocio web de código abierto de Odoo S.A. La edición comunitaria del repositorio se publica bajo LGPL v3 y convive con una edición Enterprise de pago; es un proyecto maduro (desde 2004) con desarrollo diario y ramas por versión.",
    "que_hace": "Incluye apps de CRM, creador de sitios web, eCommerce, inventario, proyectos, facturación y contabilidad, punto de venta, recursos humanos, marketing y fabricación. Cada app funciona sola, pero al instalar varias se integran en un ERP completo. Casos típicos: gestión comercial y de inventario de pymes, facturación y tienda en línea conectadas.",
-   "como_lo_hace": "Es una aplicación web en Python con un framework propio de módulos («addons») sobre PostgreSQL; la documentación de instalación desde código indica PostgreSQL 13 o superior. Se instala con paquetes, desde el código fuente o en Docker según la guía oficial, o se usa Odoo Online. Expone una API externa (XML-RPC/JSON-RPC) que usan integraciones de terceros, como la pieza `odoo` de Activepieces [DATO NO VERIFICADO: protocolo exacto según versión].",
+   "como_lo_hace": "La aplicación web usa módulos de Python sobre PostgreSQL. La guía de instalación desde código de Odoo 20 exige PostgreSQL 16 o posterior. Para esa edición, Odoo documenta JSON-2 como reemplazo de las interfaces externas XML-RPC y JSON-RPC en desuso. Antes de seleccionar una integración de terceros, confirma qué protocolo admite su versión concreta.",
    "combina_con": [
     {
      "id": "activepieces",
@@ -3481,7 +3481,10 @@
     "https://github.com/odoo/odoo/blob/20.0/README.md",
     "https://github.com/odoo/odoo/blob/20.0/LICENSE",
     "https://www.odoo.com/documentation/19.0/administration/on_premise/source.html",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo",
+    "https://github.com/odoo/odoo/blob/1bcd3d7dd296bb72b02d5f07f97d026e1feaeb6d/odoo/release.py#L15",
+    "https://www.odoo.com/documentation/20.0/administration/on_premise/source.html",
+    "https://www.odoo.com/documentation/20.0/developer/reference/external_api.html"
    ],
    "descripcion_revision": {
     "batch": "02-crm-ventas-marketing",
@@ -3705,7 +3708,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
+   "que_es": "CRM de Twenty orientado a equipos técnicos que gestionan el despliegue y las versiones junto con su código. El archivo de licencia asigna AGPLv3 al grueso del proyecto, condiciones comerciales a los archivos marcados @license Enterprise y MIT a determinados paquetes identificados en sus propios manifiestos y licencias.",
    "que_hace": "Gestiona empresas, personas, oportunidades y tareas con objetos, campos y vistas personalizables. Permite crear «apps» propias con objetos, vistas, agentes y funciones lógicas definidas como código y publicarlas en tu espacio de trabajo. Se usa en la nube de Twenty o autoalojado.",
    "como_lo_hace": "Backend NestJS en TypeScript con BullMQ, PostgreSQL y Redis, y frontend en React. Las apps se crean con la CLI (`npm install -g twenty`, `twenty app init`, `twenty app publish`) y el SDK `twenty-sdk`; hay skills oficiales para agentes de código instalables con `npx skills add`. El autoalojamiento se hace con Docker Compose según su documentación.",
    "combina_con": [
@@ -3739,7 +3742,8 @@
    "descripcion_fuentes": [
     "https://github.com/twentyhq/twenty/blob/main/README.md",
     "https://docs.twenty.com/developers/self-host/capabilities/docker-compose",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty",
+    "https://github.com/twentyhq/twenty/blob/a47d3e424219191e8efb46b09eb17097f17d706b/LICENSE#L1-L9"
    ],
    "descripcion_revision": {
     "batch": "02-crm-ventas-marketing",
@@ -4385,7 +4389,7 @@
    "source_archived": false,
    "que_es": "Infraestructura de comunicación de código abierto para productos y agentes, de Novu. Sigue un modelo «open core»: el núcleo es abierto y la carpeta `enterprise` requiere licencia comercial; publica versiones con frecuencia.",
    "que_hace": "Envía notificaciones por bandeja in-app, email, SMS, push y chat con una sola API, con flujos, resúmenes («digests») y un componente de bandeja incrustable. Su capa ACI (Agent Communication Infrastructure) conecta cualquier agente que ya tengas (Claude, AI SDK, LangGraph o propio) a Slack, Microsoft Teams, Telegram, WhatsApp, email o una bandeja in-app, normalizando los mensajes entrantes y devolviendo las respuestas con hilos, reacciones y formato por canal.",
-   "como_lo_hace": "Es un monorepo en TypeScript con API, panel de administración y SDK (incluido `@novu/framework` y componentes para React). Unifica proveedores por canal (por ejemplo SendGrid para email) detrás de un modelo de conversación único. Se usa en Novu Cloud o autoalojado [DATO NO VERIFICADO: requisitos de infraestructura del autoalojamiento, no descritos en el README].",
+   "como_lo_hace": "Organiza la API, el panel y las bibliotecas de TypeScript en un repositorio común. En el ejemplo de alojamiento propio de la edición comunitaria, Docker Compose define Redis, MongoDB, la API, un proceso de trabajo, el servicio de conexiones en tiempo real y el panel. Las necesidades de capacidad dependen del volumen y del entorno.",
    "combina_con": [
     {
      "id": "vercel-ai",
@@ -4406,7 +4410,8 @@
    "descripcion_fuentes": [
     "https://github.com/novuhq/novu/blob/next/README.md",
     "https://docs.novu.co/platform/quickstart/react",
-    "https://docs.novu.co/platform/integrations/email/sendgrid"
+    "https://docs.novu.co/platform/integrations/email/sendgrid",
+    "https://github.com/novuhq/novu/blob/c4e31bdd700db94da934be9ac5383a62ec6b7fe0/docker/community/docker-compose.yml"
    ],
    "descripcion_revision": {
     "batch": "02-crm-ventas-marketing",
@@ -4773,9 +4778,9 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y publica versiones activas (7.2 en 2026); también existen pruebas alojadas por terceros.",
+   "que_es": "Plataforma de automatización de marketing para gestionar contactos, segmentos y campañas. El archivo de licencia de Mautic permite elegir la versión 3 de la GPL o una versión posterior.",
    "que_hace": "Crea campañas de marketing integradas y multicanal con segmentación y automatización configurable, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.",
-   "como_lo_hace": "Es una aplicación PHP que se instala con Composer siguiendo la documentación de línea de comandos (o descargando el paquete), con requisitos y versiones soportadas publicados en su documentación; el repositorio incluye configuración DDEV para desarrollo local. Necesita un servidor web con PHP y una base de datos MySQL/MariaDB [DATO NO VERIFICADO: versiones exactas] y tareas cron para procesar segmentos y campañas.",
+   "como_lo_hace": "Mautic funciona en un servidor web con PHP y una base de datos. Para la serie 7, la página de versiones indica PHP 8.2 a 8.5 y un mínimo de MySQL 8.4 o MariaDB 10.11.0. Los segmentos y campañas se procesan mediante tareas programadas. Los requisitos pueden cambiar entre versiones principales.",
    "combina_con": [
     {
      "id": "activepieces",
@@ -4796,7 +4801,10 @@
    "descripcion_notas": "Se solapa con listmonk en envío masivo de email; usa uno como canal principal de boletines.",
    "descripcion_fuentes": [
     "https://github.com/mautic/mautic/blob/7.x/README.md",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic",
+    "https://github.com/mautic/mautic/blob/1beda9a7e7a0134912a953c281fcc329cbefa215/LICENSE.txt#L5-L8",
+    "https://mautic.org/releases/",
+    "https://mautic.org/mautic-requirements/"
    ],
    "descripcion_revision": {
     "batch": "02-crm-ventas-marketing",
@@ -5480,7 +5488,7 @@
    "source_archived": false,
    "que_es": "Plataforma low-code de código abierto (Apache 2.0) para desarrollar, desplegar y mantener aplicaciones internas, de Appsmith Inc. Se usa en su nube o autoalojada y publica versiones con frecuencia.",
    "que_hace": "Permite construir dashboards, paneles de administración, vistas «customer 360», automatización de TI y herramientas de gestión de servicios conectando bases de datos y APIs con componentes visuales y JavaScript. Ofrece plantillas y un portal comunitario, y presenta Appsmith Agents para integrar modelos de IA con datos privados dentro de las herramientas del equipo.",
-   "como_lo_hace": "Se instala principalmente con Docker (imagen `appsmith/appsmith-ce`) o Kubernetes siguiendo sus guías; también puede usarse Appsmith Cloud. GitHub muestra un monorepo con TypeScript y JavaScript en el frontend y Java en el backend. Las apps se conectan a fuentes como PostgreSQL mediante consultas configuradas en el editor [DATO NO VERIFICADO: base de datos interna que usa la imagen].",
+   "como_lo_hace": "El editor conecta las aplicaciones con sus fuentes de datos mediante consultas. El despliegue predeterminado de Docker incluye MongoDB, Redis y PostgreSQL en el contenedor de Appsmith. Estos servicios internos cumplen una función distinta de las bases de datos que el usuario conecta a cada aplicación.",
    "combina_con": [
     {
      "id": "supabase",
@@ -5503,7 +5511,10 @@
     "https://github.com/appsmithorg/appsmith/blob/release/README.md",
     "https://docs.appsmith.com/connect-data/reference/querying-postgres",
     "https://docs.appsmith.com/advanced-concepts/version-control-with-git",
-    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key"
+    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key",
+    "https://docs.appsmith.com/getting-started/setup/installation-guides/docker",
+    "https://docs.appsmith.com/getting-started/setup/deployment-architecture",
+    "https://github.com/appsmithorg/appsmith/blob/b43b85f799954b352b0a06a55bc78bdd918e767c/deploy/docker/base.dockerfile#L71"
    ],
    "descripcion_revision": {
     "batch": "01-automatizacion-mensajeria",
@@ -9877,7 +9888,7 @@
    },
    "source_archived": false,
    "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.",
-   "que_hace": "Reescribe borradores eliminando las marcas de escritura de IA descritas en la guía «Signs of AI writing» de Wikipedia: entusiasmo vacío, emojis, fórmulas y estructuras repetidas. Se invoca con `/humanizer`. Edita para lectores humanos, no para burlar detectores de IA; según su README, en una prueba ciega los jueces prefirieron su versión 16 de 16 veces [DATO NO VERIFICADO: prueba del propio proyecto].",
+   "que_hace": "Revisa borradores para reducir fórmulas repetidas, entusiasmo vacío y otros rasgos señalados por la guía de estilo que utiliza el proyecto. El README cita una comparación comunitaria a ciegas en la que evaluadores de IA prefirieron una reescritura anterior en 16 de 16 comparaciones. Todos los jueces pertenecían a una misma familia de modelos. El resultado no establece una preferencia de lectores humanos.",
    "como_lo_hace": "Es un conjunto de instrucciones para agentes (formato skill). Se instala como plugin de Claude Code (`/plugin marketplace add blader/humanizer`, requiere Claude Code 2.1.142+) o con `npx skills add blader/humanizer --global --agent claude-code` o `--agent codex`.",
    "combina_con": [
     {
@@ -9903,7 +9914,8 @@
    ],
    "descripcion_notas": "Alternativa (elige una): stop-slop.",
    "descripcion_fuentes": [
-    "https://github.com/blader/humanizer/blob/main/README.md"
+    "https://github.com/blader/humanizer/blob/main/README.md",
+    "https://github.com/blader/humanizer/blob/a7d8ee075f06e624024beac0d4485b179a5e16ab/README.md#L246"
    ],
    "descripcion_revision": {
     "batch": "08-skills-escritura-dominio",
@@ -11524,7 +11536,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Skill para Claude (MIT) de nidhinjs que redacta prompts optimizados para otras herramientas de IA. Es un proyecto individual y reciente (último push en octubre de 2026), sin releases. Promete ahorrar créditos y tokens [DATO NO VERIFICADO: sin medición independiente].",
+   "que_es": "Una habilidad de Claude para redactar instrucciones adaptadas a distintas herramientas de IA. El autor propone evitar repeticiones y muestra estimaciones de tokens. Los ejemplos no establecen un ahorro de créditos reproducible para otras tareas o proveedores.",
    "que_hace": "A partir de lo que el usuario quiere, pregunta lo que falta y genera un prompt adaptado a la herramienta de destino: ChatGPT, Claude Code, Cursor, Midjourney, ComfyUI, Ollama y otras. Aplica reglas por tipo de herramienta (por ejemplo, incluir system prompt para un Modelfile de Ollama) para evitar ciclos de re-prompting.",
    "como_lo_hace": "Es un SKILL.md con referencias. La instalación recomendada es subir el ZIP en claude.ai (Customize → Skills); la alternativa es clonarlo en `~/.claude/skills/prompt-master` para Claude Code, opción que el propio autor desaconseja. No ejecuta código ni requiere claves adicionales.",
    "combina_con": [
@@ -11546,7 +11558,10 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas. Combinación anterior con andrej-karpathy-skills eliminada: sin relación documentada.",
    "descripcion_fuentes": [
-    "https://github.com/nidhinjs/prompt-master/blob/main/README.md"
+    "https://github.com/nidhinjs/prompt-master/blob/main/README.md",
+    "https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L5",
+    "https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L110",
+    "https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L191"
    ],
    "descripcion_revision": {
     "batch": "14-aprendizaje-prompts-parte-1",
@@ -25040,7 +25055,7 @@
    },
    "source_archived": false,
    "que_es": "Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).",
-   "que_hace": "Parte de material semilla (noticias, borradores de políticas, señales financieras o incluso novelas) y de una petición en lenguaje natural. Construye un grafo de conocimiento (GraphRAG) con memoria individual y colectiva, genera miles de agentes con personalidad y simula su interacción. Devuelve un informe de predicción y un 'mundo digital' con el que se puede interactuar. La validez predictiva de estas simulaciones no está demostrada [DATO NO VERIFICADO: no se encontró evaluación independiente].",
+   "que_hace": "Convierte material de referencia, como noticias o borradores de políticas, en un escenario con agentes simulados. Produce un informe y un entorno interactivo para explorar hipótesis. Aunque el proyecto presenta sus resultados como predicciones, la documentación revisada no establece su precisión frente a acontecimientos reales.",
    "como_lo_hace": "El backend está en Python (3.11–3.12, con uv) y el frontend en Node.js 18+. También hay despliegue con Docker. Necesita una API de LLM compatible con el SDK de OpenAI (recomiendan qwen-plus de Alibaba Bailian) y una clave de Zep Cloud para la memoria en grafo. Las simulaciones grandes consumen muchas llamadas al LLM, así que conviene vigilar el coste.",
    "combina_con": [
     {
@@ -25068,7 +25083,8 @@
    "descripcion_notas": "Sin alternativas declaradas. Combinación anterior con openevolve eliminada: sin relación técnica documentada. Licencia AGPL-3.0: ofrecerlo como servicio en red obliga a publicar las modificaciones.",
    "descripcion_fuentes": [
     "https://github.com/666ghj/MiroFish/blob/main/README.md",
-    "https://github.com/camel-ai/oasis"
+    "https://github.com/camel-ai/oasis",
+    "https://github.com/666ghj/MiroFish/blob/7657031ac01184afe2cb220f5ee3545573b5e843/README.md#L29-L41"
    ],
    "descripcion_revision": {
     "batch": "13-frameworks-agentes-parte-2",
@@ -36425,7 +36441,7 @@
    },
    "source_archived": false,
    "mcp": true,
-   "que_es": "Motor de memoria y contexto para IA de Supermemory, que se define como laboratorio de investigación. El repositorio es MIT (servidor en versión 0.0.x) y el servicio principal es una API alojada; afirma ser el n.º 1 en LongMemEval, LoCoMo y ConvoMem [DATO NO VERIFICADO: benchmarks propios].",
+   "que_es": "Motor de memoria y contexto para aplicaciones de IA con una API alojada. El proyecto afirma ocupar el primer lugar en LongMemEval, LoCoMo y ConvoMem. Esa clasificación procede de su propia presentación de resultados y no se reprodujo de manera independiente.",
    "que_hace": "Aprende de las conversaciones, extrae hechos, mantiene perfiles de usuario (unos 50 ms por llamada), gestiona actualizaciones y contradicciones y olvida información caducada. Combina RAG y memoria en una sola consulta, sincroniza Google Drive, Gmail, Notion, OneDrive y GitHub, y extrae contenido de PDF, imágenes (OCR), video (transcripción) y código. Da memoria persistente a Claude Code, Cursor, Codex y OpenCode mediante plugins o MCP.",
    "como_lo_hace": "Ofrece una API única con SDK, un servidor MCP alojado (`https://mcp.supermemory.ai/mcp`, código abierto) y una versión local de un solo binario (`npx supermemory local` o script de instalación) que en el primer arranque prepara su motor de grafos embebido, embeddings locales y una clave de API. Admite cualquier modelo o funcionar sin conexión con Ollama.",
    "combina_con": [
@@ -36447,7 +36463,9 @@
    ],
    "descripcion_notas": "Alternativas (elige una): mem0, agentmemory. Con el MCP alojado los datos se procesan en sus servidores.",
    "descripcion_fuentes": [
-    "https://github.com/supermemoryai/supermemory/blob/main/README.md"
+    "https://github.com/supermemoryai/supermemory/blob/main/README.md",
+    "https://github.com/supermemoryai/supermemory/blob/2f6e019ffb79e0d9911d59ab319a4c9ed666c2f8/README.md#L32-L39",
+    "https://github.com/supermemoryai/supermemory/blob/2f6e019ffb79e0d9911d59ab319a4c9ed666c2f8/README.md#L375-L379"
    ],
    "descripcion_revision": {
     "batch": "05-memoria-agentes",
@@ -50982,7 +51000,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo.",
+   "que_es": "Plataforma de agentes de LobeHub, antes Lobe Chat. La licencia comunitaria se basa en Apache 2.0 con condiciones adicionales. El texto distingue el uso comercial del programa sin modificar del desarrollo y distribución de obras derivadas, para los que exige una licencia comercial.",
    "que_hace": "Añade agentes a los chats que el equipo ya usa; estos asumen trabajo por su cuenta y mejoran con el tiempo. Ofrece un marketplace de agentes, servidores MCP y skills que puedes añadir o publicar, guías para más de 40 proveedores de modelos y modelos locales, y autenticación con Better Auth y SSO.",
    "como_lo_hace": "Aplicación full-stack en TypeScript (Next.js con SPA de Vite, Bun en desarrollo). El Docker Compose recomendado levanta LobeHub con PostgreSQL, Redis, almacenamiento RustFS, búsqueda SearXNG y el gateway de agentes, accesible en el puerto 3210; funciona en Linux, macOS o Windows con WSL 2. También se despliega en Vercel con una base PostgreSQL, almacenamiento compatible con S3 y secretos.",
    "combina_con": [
@@ -51004,7 +51022,9 @@
    ],
    "descripcion_notas": "Alternativas (elige una): open-webui, librechat, cherry-studio. SearXNG ya viene en su Compose; no instales otro aparte.",
    "descripcion_fuentes": [
-    "https://github.com/lobehub/lobehub/blob/canary/README.md"
+    "https://github.com/lobehub/lobehub/blob/canary/README.md",
+    "https://github.com/lobehub/lobehub/blob/a426d8be4bcc10bf6eeb87d5ed977d45e716ccd6/LICENSE#L7-L15",
+    "https://github.com/lobehub/lobehub/blob/a426d8be4bcc10bf6eeb87d5ed977d45e716ccd6/README.md#L437"
    ],
    "descripcion_revision": {
     "batch": "03-llm-local-parte-1",
@@ -51770,7 +51790,7 @@
    "source_archived": false,
    "que_es": "Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.",
    "que_hace": "Unifica en una interfaz OpenAI, Azure, Anthropic, AWS Bedrock, Google/Vertex y cualquier API compatible con OpenAI (Ollama, groq, Mistral, together.ai y otros) mediante endpoints personalizados. Incluye agentes con herramientas y MCP, artefactos, intérprete de código, búsqueda de archivos, generación de imágenes, búsqueda en conversaciones y, en la v0.8.8, una API de gestión de agentes (beta), espacios de trabajo adjuntos (muy experimental) con controles de aprobación de código, visor de trazas y exportación por OpenTelemetry con identidad de trazas para Langfuse.",
-   "como_lo_hace": "Aplicación Node.js/React configurada con `librechat.yaml`. El Docker Compose del repositorio levanta la API con MongoDB, Meilisearch para búsqueda, PostgreSQL con pgvector y un servicio RAG API para archivos; la interfaz suele quedar en el puerto 3080 [DATO NO VERIFICADO: puerto por defecto, tomado de la documentación].",
+   "como_lo_hace": "Aplicación de Node.js y React configurable mediante librechat.yaml. Su ejemplo de Docker Compose incluye MongoDB, Meilisearch, una base vectorial y una API para buscar en documentos. El ejemplo de configuración fija PORT en 3080 y Compose toma el puerto de esa variable, por lo que puede cambiar en cada instalación.",
    "combina_con": [
     {
      "id": "litellm",
@@ -51809,7 +51829,9 @@
    "descripcion_notas": "Alternativas (elige una): open-webui, lobehub. Meilisearch, pgvector y RAG API ya vienen en su Compose.",
    "descripcion_fuentes": [
     "https://github.com/LibreChat-AI/LibreChat/blob/main/README.md",
-    "https://github.com/LibreChat-AI/LibreChat/blob/main/docker-compose.yml"
+    "https://github.com/LibreChat-AI/LibreChat/blob/main/docker-compose.yml",
+    "https://github.com/LibreChat-AI/LibreChat/blob/e431522b4d414f09855f7e915a8396336e574f6f/docker-compose.yml",
+    "https://github.com/LibreChat-AI/LibreChat/blob/e431522b4d414f09855f7e915a8396336e574f6f/.env.example#L15"
    ],
    "descripcion_revision": {
     "batch": "03-llm-local-parte-1",
@@ -52702,7 +52724,7 @@
    "source_archived": false,
    "que_es": "Aplicación de IA personal («segundo cerebro») de código abierto (AGPL-3.0) y autoalojable de Khoj, que escala de un uso individual en el dispositivo a IA empresarial. Ofrece app en la nube, autoalojamiento y opciones Enterprise; su última versión es una beta de la 2.0, con actividad menor desde agosto de 2026 mientras el equipo impulsa Pipali.",
    "que_hace": "Chatea con LLM locales o en línea (llama, qwen, gemma, mistral, gpt, claude, gemini, deepseek), responde desde internet y desde tus documentos (PDF, Markdown, org-mode, Word, Notion, imágenes) y ofrece búsqueda semántica. Permite crear agentes con conocimiento, personalidad, modelo y herramientas propios, automatizar investigaciones con boletines y notificaciones, generar imágenes y usar voz. Se accede desde el navegador, Obsidian, Emacs, escritorio, móvil o WhatsApp.",
-   "como_lo_hace": "Aplicación Python con clientes en TypeScript, Emacs Lisp y Java (Android). El autoalojamiento se hace con Docker y Docker Compose según su documentación; los modelos locales se conectan vía Ollama u otros servidores compatibles con OpenAI y hay guía para usar LiteLLM [DATO NO VERIFICADO: base de datos y puertos, no descritos en el README].",
+   "como_lo_hace": "La configuración de Docker Compose del proyecto utiliza PostgreSQL 15 con la extensión pgvector para búsquedas vectoriales y publica el servidor en el puerto 42110. Esos valores corresponden al ejemplo revisado y pueden variar en otra instalación.",
    "combina_con": [
     {
      "id": "ollama",
@@ -52725,7 +52747,9 @@
     "https://github.com/khoj-ai/khoj/blob/master/README.md",
     "https://docs.khoj.dev/advanced/ollama",
     "https://docs.khoj.dev/advanced/litellm",
-    "https://docs.khoj.dev/clients/obsidian"
+    "https://docs.khoj.dev/clients/obsidian",
+    "https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L2-L10",
+    "https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L40-L54"
    ],
    "descripcion_revision": {
     "batch": "04-llm-local-parte-2",
@@ -54736,7 +54760,7 @@
    "mcp": true,
    "que_es": "Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.",
    "que_hace": "Ofrece animaciones de texto, fondos, componentes interactivos y efectos para webs llamativas, cada uno con demo en vivo y controles. Cada componente viene en cuatro variantes: JavaScript o TypeScript, con CSS o con Tailwind. Tiene servidor MCP y herramientas para que un agente elija e instale componentes.",
-   "como_lo_hace": "Los componentes se copian al proyecto manualmente o con CLIs de registro (shadcn o jsrepo, según la documentación de instalación). Algunas animaciones dependen de bibliotecas como GSAP o Motion [DATO NO VERIFICADO: dependencias por componente]. Hay que revisar el rendimiento y la accesibilidad: muchas animaciones son pesadas en móviles.",
+   "como_lo_hace": "Cada componente se integra en el proyecto con sus propias dependencias. Por ejemplo, AnimatedContent importa GSAP y ScrollTrigger, mientras que BlurText importa Motion para React. Conviene revisar las importaciones del componente elegido y comprobar su rendimiento y accesibilidad en el dispositivo de destino.",
    "combina_con": [
     {
      "id": "ui",
@@ -54758,7 +54782,9 @@
    "descripcion_fuentes": [
     "https://github.com/DavidHDev/react-bits/blob/main/README.md",
     "https://reactbits.dev/get-started/mcp",
-    "https://github.com/DavidHDev/react-bits/blob/HEAD/LICENSE.md"
+    "https://github.com/DavidHDev/react-bits/blob/HEAD/LICENSE.md",
+    "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/Animations/AnimatedContent/AnimatedContent.jsx#L4-L7",
+    "https://github.com/DavidHDev/react-bits/blob/c58b18c20c0ef0e22a22b01fec3ae2ff59f5d5e3/src/content/TextAnimations/BlurText/BlurText.jsx#L3"
    ],
    "descripcion_revision": {
     "batch": "16-ui-componentes-estilos",
@@ -86593,7 +86619,7 @@
    "source_archived": false,
    "que_es": "Biblioteca open source (Apache-2.0) para integrar LLMs en aplicaciones Java y de la JVM. Pese al nombre, es un proyecto independiente de LangChain Inc. Es madura y activa (1.23.0) y se publica en Maven Central.",
    "que_hace": "Ofrece APIs unificadas para más de 20 proveedores de LLM y más de 30 almacenes de embeddings, así que se puede cambiar de uno a otro sin reescribir código. Incluye un toolbox que va de plantillas de prompt, memoria de chat y function calling a patrones de alto nivel como agentes y RAG. Aporta 'AI Services' declarativos con interfaces y anotaciones, y soporte de MCP.",
-   "como_lo_hace": "Dependencias Maven o Gradle (`dev.langchain4j:*`), un módulo por proveedor o almacén. Tiene integraciones de primera clase con Quarkus (quarkus-langchain4j), Spring Boot y Helidon. Requiere un JDK moderno; la versión mínima concreta está en la documentación [DATO NO VERIFICADO: no figura en el README].",
+   "como_lo_hace": "La biblioteca se incorpora a un proyecto Java mediante módulos de Maven o Gradle según el proveedor y el almacén elegidos. El README indica Java 17 o posterior. Comprueba además la versión que exige el framework de tu aplicación.",
    "combina_con": [
     {
      "id": "ollama",
@@ -86623,7 +86649,9 @@
     "https://docs.langchain4j.dev/integrations/embedding-stores/qdrant",
     "https://docs.langchain4j.dev/integrations/embedding-stores/pgvector",
     "https://docs.langchain4j.dev/integrations/embedding-stores/milvus",
-    "https://docs.langchain4j.dev/tutorials/mcp"
+    "https://docs.langchain4j.dev/tutorials/mcp",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L27",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L157"
    ],
    "descripcion_revision": {
     "batch": "13-frameworks-agentes-parte-2",
@@ -91327,9 +91355,11 @@
      "orden_instalacion": "Independientes."
     }
    ],
-   "descripcion_notas": "El servidor MCP es un servicio alojado de terceros [DATO NO VERIFICADO: política de datos].",
+   "descripcion_notas": "La política de privacidad del servicio indica que el cliente de IA envía al servidor MCP alojado las entradas autorizadas, que pueden incluir fragmentos de código, consultas y direcciones web. Las revisiones de páginas públicas también generan una solicitud al sitio de destino. Revisa las políticas del servicio y de tu cliente antes de compartir contenido.",
    "descripcion_fuentes": [
-    "https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md"
+    "https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md",
+    "https://github.com/thedaviddias/Front-End-Checklist/blob/4bab469fa87246679a299596e619e730a174e1f9/README.md#L25",
+    "https://frontendchecklist.io/privacy"
    ],
    "descripcion_revision": {
     "batch": "09-skills-diseno-web",
@@ -94376,7 +94406,7 @@
     "installation_tested": false
    },
    "source_archived": false,
-   "que_es": "Colección (MIT) de @LouisShark, llamada 'PromptCraft', con system prompts de ChatGPT, de otros productos de IA y de miles de GPTs personalizados. Es activa (último push en noviembre de 2026). Buena parte del contenido se obtuvo por extracción de prompts ajenos, lo que plantea dudas legales y éticas [DATO NO VERIFICADO: estatus de derechos de cada prompt].",
+   "que_es": "PromptCraft reúne instrucciones atribuidas a ChatGPT, otros productos y asistentes personalizados. La licencia MIT declarada por el repositorio no acredita por sí sola la procedencia, autenticidad o autorización de cada texto externo. Comprueba la fuente original antes de reutilizarlo.",
    "que_hace": "Ofrece un índice (TOC.md) para buscar GPTs y sus instrucciones, una guía para obtener system prompts y archivos de conocimiento, y una guía de seguridad para proteger las instrucciones de un GPT propio. Su valor educativo está en ver cómo se redactan instrucciones de sistema reales y cómo se defienden.",
    "como_lo_hace": "Markdown organizado por GPT y producto, sin código ni instalación. Se consulta en GitHub o se clona para buscar localmente.",
    "combina_con": [
@@ -94404,7 +94434,9 @@
    ],
    "descripcion_notas": "Sin alternativas declaradas.",
    "descripcion_fuentes": [
-    "https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md"
+    "https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md",
+    "https://github.com/LouisShark/chatgpt_system_prompt/blob/9f6274a26eccebcd279ba2ae3f03bc2658632a31/README.md#L1-L6",
+    "https://github.com/LouisShark/chatgpt_system_prompt/blob/9f6274a26eccebcd279ba2ae3f03bc2658632a31/LICENSE"
    ],
    "descripcion_revision": {
     "batch": "15-aprendizaje-prompts-parte-2",
@@ -125849,7 +125881,7 @@
    },
    "source_archived": false,
    "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.",
-   "que_hace": "Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.",
+   "que_hace": "Organiza un libro en un índice, marcos de decisión y archivos de capítulo para consultar solo el material pertinente. La tabla de rendimiento estima que cargar dos libros completos consumiría, respectivamente, 24 y 35 veces los tokens de una consulta dirigida de unos 5.000 tokens. El autor aclara que los textos de origen no están publicados. Estas cifras dependen de la muestra y no incluyen el coste total de conversión.",
    "como_lo_hace": "Combina un extractor determinista en Python (documento → texto limpio y metadatos) con un generador guiado por especificación que sigue el agente. Para PDF usa pdftotext (poppler) en textos y Docling para contenido técnico con tablas, código o fórmulas; `extract.py --check` muestra qué extractores hay. Se instala con `npx skills add virgiliojr94/book-to-skill` en Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode y otros.",
    "combina_con": [
     {
@@ -125870,7 +125902,9 @@
    ],
    "descripcion_notas": "Convierte solo libros cuyos derechos tengas: la skill generada contiene el contenido del libro.",
    "descripcion_fuentes": [
-    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md"
+    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/docs/performance.md#L48-L68",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/README.md#L112"
    ],
    "descripcion_revision": {
     "batch": "11-skills-plugins-parte-2",
@@ -126040,7 +126074,7 @@
    },
    "source_archived": false,
    "que_es": "Base de datos de contexto de código abierto (AGPLv3) para agentes de IA, de Volcengine (ByteDance). Tiene un servicio alojado por Volcengine y un Studio web.",
-   "que_hace": "Organiza conocimiento, memoria y skills de un agente como un sistema de archivos virtual bajo `viking://`, que el agente recorre como carpetas. Limita la búsqueda semántica a un subárbol, genera resúmenes por directorio (L0) y vistas generales (L1) antes del contenido completo (L2), y archiva cada sesión extrayendo memorias en Markdown editables. Según su benchmark eleva la precisión en LoCoMo de OpenClaw, Hermes y Claude Code [DATO NO VERIFICADO: benchmark propio].",
+   "que_hace": "Organiza documentos, memoria y habilidades en un sistema virtual de carpetas. La búsqueda puede consultar un resumen breve, una vista general y finalmente el contenido completo. El proyecto comunica mejoras en LoCoMo con OpenClaw, Hermes y Claude Code. La magnitud de cada mejora depende de la configuración de la evaluación y no se reprodujo en esta revisión.",
    "como_lo_hace": "Servidor Python 3.10+ instalado con `uv tool install openviking` y configurado con `openviking-server init`, que escribe `~/.openviking/ov.conf` y admite Volcengine, OpenAI, Codex OAuth, Kimi, GLM y Ollama local. Incluye CLI `ov`, un instalador de plugin de memoria para Claude Code, Codex, Cursor, TRAE, OpenCode y otros, y Web Studio autoalojable.",
    "combina_con": [
     {
@@ -126061,7 +126095,12 @@
    ],
    "descripcion_notas": "La AGPLv3 obliga a publicar cambios si ofreces el servicio modificado a terceros.",
    "descripcion_fuentes": [
-    "https://github.com/volcengine/OpenViking/blob/main/README.md"
+    "https://github.com/volcengine/OpenViking/blob/main/README.md",
+    "https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/benchmark/README.md#L58-L66",
+    "https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L61",
+    "https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L91-L99",
+    "https://github.com/volcengine/OpenViking/blob/6e5464f9cf3a5f13f9c8a87643c574587b4bd03e/README.md#L125",
+    "https://blog.openviking.ai/post/openviking-benchmark-results/"
    ],
    "descripcion_revision": {
     "batch": "05-memoria-agentes",
@@ -128463,7 +128502,7 @@
    },
    "source_archived": false,
    "que_es": "Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.",
-   "que_hace": "Dice reunir 818 skills en 34 dominios, mapeadas a seis marcos como MITRE ATT&CK v19.1 y ATLAS, para más de 26 plataformas de agentes [DATO NO VERIFICADO sobre la calidad de cada skill]. Cubre defensa, respuesta a incidentes, seguridad de IA (red teaming de LLM, inyección de prompts, seguridad MCP) y técnicas ofensivas y de doble uso (C2, phishing simulado, explotación). El README exige uso autorizado y legal.",
+   "que_hace": "El autor declara 818 habilidades en 34 ámbitos, con correspondencias a seis marcos y más de 26 plataformas. El catálogo recoge esos recuentos como descripción del inventario. No se evaluó la calidad ni la seguridad de cada habilidad. La ficha se limita a referencias defensivas, como detección y respuesta a incidentes en entornos autorizados.",
    "como_lo_hace": "Son carpetas `SKILL.md` que se instalan con `npx skills add mukul975/Anthropic-Cybersecurity-Skills` o copiándolas al directorio de skills del agente. Algunas skills invocan herramientas externas que hay que instalar aparte.",
    "combina_con": [
     {
@@ -128485,7 +128524,8 @@
    "descripcion_notas": "Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita.",
    "descripcion_fuentes": [
     "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md",
-    "https://attack.mitre.org/"
+    "https://attack.mitre.org/",
+    "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/87435c9b130524649ac81fbc06a886d074600ba5/README.md#L13-L26"
    ],
    "descripcion_revision": {
     "batch": "21-seguridad-reversing-parte-2",
@@ -162451,12 +162491,15 @@
      "orden_instalacion": "Instala dbt en el entorno de Airflow; después crea un DAG que ejecute `dbt build`."
     }
    ],
-   "descripcion_notas": "Los adaptadores comunitarios (dbt-duckdb, dbt-clickhouse, dbt-spark) se documentan para dbt v1; su soporte en v2 no se ha verificado [DATO NO VERIFICADO: compatibilidad de adaptadores con v2]. La orquestación con Airflow es una combinación por arquitectura (Cosmos es un proyecto externo).",
+   "descripcion_notas": "La tabla de dbt v2 indica disponibilidad general de DuckDB en la interfaz de terminal, versión preliminar pública de Apache Spark en esa misma interfaz y fase beta para ClickHouse. Son estados de los conectores de v2. No acreditan compatibilidad directa de los paquetes de Python de v1. Cosmos es un proyecto externo para la integración con Airflow.",
    "descripcion_fuentes": [
     "https://github.com/dbt-labs/dbt/blob/main/README.md",
     "https://docs.getdbt.com/docs/core/connect-data-platform/duckdb-setup",
     "https://github.com/ClickHouse/dbt-clickhouse",
-    "https://docs.dagster.io/integrations/libraries/dbt"
+    "https://docs.dagster.io/integrations/libraries/dbt",
+    "https://github.com/dbt-labs/dbt/blob/519d929ddbb8bea0a642916eb89b5ad891a51dd3/README.md#L9-L10",
+    "https://docs.getdbt.com/docs/supported-data-platforms",
+    "https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2"
    ],
    "descripcion_revision": {
     "batch": "47-expansion-p08",
@@ -168197,10 +168240,12 @@
      "orden_instalacion": "Genera el audio con YuE2; después ábrelo en Audacity para editarlo."
     }
    ],
-   "descripcion_notas": "Alternativa abierta de ACE-Step 1.5 y AudioCraft (MusicGen). El README dice que YuE2 compite con Suno v5/v6 en WildSongBench [DATO NO VERIFICADO: benchmark del propio equipo].",
+   "descripcion_notas": "El equipo de YuE2 compara su modelo con Suno en WildSongBench usando 192 instrucciones. Una de las configuraciones selecciona el mejor de ocho resultados. Esa cifra pertenece al protocolo del equipo y no permite anticipar la calidad de una generación individual.",
    "descripcion_fuentes": [
     "https://github.com/multimodal-art-projection/YuE/blob/main/README.md",
-    "https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE"
+    "https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE",
+    "https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L65-L71",
+    "https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L211-L222"
    ],
    "descripcion_revision": {
     "batch": "47-expansion-p09",

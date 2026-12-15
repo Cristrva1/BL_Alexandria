@@ -455,7 +455,7 @@
   },
   "book-to-skill": {
    "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.",
-   "que_hace": "Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.",
+   "que_hace": "Organiza un libro en un índice, marcos de decisión y archivos de capítulo para consultar solo el material pertinente. La tabla de rendimiento estima que cargar dos libros completos consumiría, respectivamente, 24 y 35 veces los tokens de una consulta dirigida de unos 5.000 tokens. El autor aclara que los textos de origen no están publicados. Estas cifras dependen de la muestra y no incluyen el coste total de conversión.",
    "como_lo_hace": "Combina un extractor determinista en Python (documento → texto limpio y metadatos) con un generador guiado por especificación que sigue el agente. Para PDF usa pdftotext (poppler) en textos y Docling para contenido técnico con tablas, código o fórmulas; `extract.py --check` muestra qué extractores hay. Se instala con `npx skills add virgiliojr94/book-to-skill` en Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode y otros.",
    "combina_con": [
     {
@@ -476,7 +476,9 @@
    ],
    "notas": "Convierte solo libros cuyos derechos tengas: la skill generada contiene el contenido del libro.",
    "fuentes": [
-    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md"
+    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/docs/performance.md#L48-L68",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/README.md#L112"
    ],
    "github": {
     "name_with_owner": "virgiliojr94/book-to-skill",
