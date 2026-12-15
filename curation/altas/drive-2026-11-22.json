@@ -276,13 +276,16 @@
     ]
    },
    "url": "https://github.com/AgriciDaniel/claude-ads/blob/fc3908e786c318776df89a3a098333da377364be/README.md",
-   "caveat": "Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra.",
+   "caveat": "Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra. Un CSV incompleto solo permite evaluar las métricas que incluye.",
    "note": "Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra.",
    "try": [
     "Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas.",
-    "El informe separa hallazgos, evidencia y datos que faltan."
+    "Para cada hallazgo puedes localizar la métrica que lo respalda o el dato que falta para confirmarlo."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conjunto de instrucciones de auditoría publicitaria para Claude Code.",
+   "que_hace": "Ordena las incidencias de una campaña por plataforma y prioridad, y señala qué cifras respaldan cada observación.",
+   "avoid": "esperas que un informe por sí solo modifique anuncios o presupuestos"
   },
   {
    "gh": "agronholm/apscheduler",
@@ -326,13 +329,16 @@
     ]
    },
    "url": "https://apscheduler.readthedocs.io/en/3.x/userguide.html",
-   "caveat": "Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto.",
+   "caveat": "Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto. Los horarios de la prueba en memoria se pierden al cerrar el proceso.",
    "note": "Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto.",
    "try": [
     "Sigue la guía 3.x y programa una función de prueba que imprima la hora.",
-    "La función se ejecuta en el intervalo elegido y deja una marca visible."
+    "El registro muestra dos horas consecutivas separadas por el intervalo elegido, con el almacén en memoria."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un planificador de tareas que se integra en un programa Python.",
+   "que_hace": "Llama a una función una vez, a intervalos regulares o según un calendario. Por ejemplo, puede actualizar un dato cada minuto.",
+   "avoid": "necesitas repartir los trabajos entre procesos que consumen una cola"
   },
   {
    "gh": "anthropics/knowledge-work-plugins",
@@ -380,9 +386,12 @@
    "note": "El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado.",
    "try": [
     "Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia.",
-    "Claude devuelve objetivos y preguntas sin conectarse a sistemas reales."
+    "El resumen distingue los objetivos de la reunión y las preguntas pendientes sobre la empresa ficticia."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una colección de complementos para Claude organizada por funciones de trabajo, como ventas y soporte.",
+   "que_hace": "Ayuda a preparar preguntas para una reunión, clasificar solicitudes de ayuda o revisar una tabla con las instrucciones del área elegida.",
+   "avoid": "necesitas consultar un sistema interno cuyo conector aún no tienes autorizado"
   },
   {
    "gh": "aurelio-labs/semantic-router",
@@ -428,13 +437,16 @@
     ]
    },
    "url": "https://docs.aurelio.ai/docs/semantic-router/v1/get-started/introduction",
-   "caveat": "El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas.",
+   "caveat": "El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas. Una frase ambigua puede parecerse a ejemplos de dos rutas. Comprueba esos casos por separado.",
    "note": "El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas.",
    "try": [
     "Crea dos rutas con frases ficticias y usa un codificador local documentado.",
-    "Frases similares llegan a la ruta esperada y puedes revisar las que no encajan."
+    "Una pregunta nueva sobre facturas y otra sobre un fallo técnico llegan a sus respectivas rutas."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una biblioteca que clasifica mensajes según la intención expresada en ejemplos.",
+   "que_hace": "Asigna una consulta a una ruta, como facturación o asistencia técnica, aunque cambien las palabras de la petición.",
+   "avoid": "esperas una respuesta completa al usuario después de clasificar la consulta"
   },
   {
    "gh": "celery/celery",
@@ -478,13 +490,16 @@
     ]
    },
    "url": "https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html",
-   "caveat": "Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia.",
+   "caveat": "Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia. Para la prueba deben estar disponibles tanto la cola como un proceso trabajador.",
    "note": "Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia.",
    "try": [
     "Completa el tutorial con una tarea que sume dos números y un intermediario local.",
-    "El proceso trabajador recibe la tarea y el resultado contiene la suma esperada."
+    "El registro del trabajador muestra la tarea de suma y el resultado coincide con el cálculo manual."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una cola de tareas para aplicaciones Python con procesos dedicados a ejecutar los trabajos.",
+   "que_hace": "Permite que una aplicación encargue una miniatura o un informe a otro proceso y siga atendiendo solicitudes.",
+   "avoid": "solo necesitas llamar a una función a cierta hora dentro de un programa Python"
   },
   {
    "gh": "cloudflare/kitesurf",
@@ -527,13 +542,16 @@
     ]
    },
    "url": "https://kitesurf.dev/",
-   "caveat": "El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta.",
+   "caveat": "El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta. Una captura correcta de una página estática no demuestra compatibilidad con toda la web.",
    "note": "El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta.",
    "try": [
     "Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies.",
-    "Se obtiene una captura o HTML del ejemplo y puedes compararlo con tu navegador."
+    "Puedes colocar la captura o el HTML junto a la página original y comprobar si aparecen los mismos elementos."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un motor experimental de renderizado web con ejemplos locales y para Cloudflare Workers.",
+   "que_hace": "Produce una captura o el HTML de una página de prueba para comparar el resultado con el de otro navegador.",
+   "avoid": "necesitas garantizar que todas las páginas se verán igual que en un navegador de producción"
   },
   {
    "gh": "cmdai-hq/humans-md-plugins",
@@ -581,9 +599,12 @@
    "note": "El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles.",
    "try": [
     "Crea un perfil con una sola preferencia ficticia y abre una nueva sesión.",
-    "El agente puede leer y explicar esa preferencia sin cargar notas reales."
+    "Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.",
+   "que_hace": "Incorpora al comienzo de la sesión indicaciones como pedir permiso antes de editar una configuración.",
+   "avoid": "necesitas imponer permisos de acceso mediante una política técnica"
   },
   {
    "gh": "cpppppp7/video2threejs",
@@ -626,13 +647,16 @@
     ]
    },
    "url": "https://github.com/cpppppp7/video2threejs/blob/4c3869e2e4338283c32c56dc9f371fef371dd447/README.md",
-   "caveat": "Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip.",
+   "caveat": "Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. El caso muestra los ajustes de una toma concreta.",
    "note": "Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip.",
    "try": [
     "Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia.",
-    "Puedes identificar una diferencia visible y el principio que la guía usa para reducirla."
+    "Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.",
+   "que_hace": "Muestra qué ajustes de cámara, geometría e iluminación acercan la vista tridimensional al encuadre original.",
+   "avoid": "necesitas convertir automáticamente cualquier video en una escena 3D"
   },
   {
    "gh": "danielfm/pybreaker",
@@ -678,9 +702,12 @@
    "note": "Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera.",
    "try": [
     "Configura un ejemplo con una función local que falle repetidamente.",
-    "El interruptor abre y deja de invocar la función hasta el periodo de recuperación."
+    "El contador de llamadas a la función deja de aumentar durante la pausa y vuelve a cambiar al intentar la recuperación."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una biblioteca de Python que interrumpe temporalmente las llamadas a un servicio que falla.",
+   "que_hace": "Tras alcanzar el límite de fallos, bloquea nuevas llamadas durante una pausa y deja pasar una prueba de recuperación.",
+   "avoid": "buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud"
   },
   {
    "gh": "davila7/claude-code-templates",
@@ -729,9 +756,12 @@
    "note": "Se ficha como referencia. Para su CLI, la publicación 1.29.7 es posterior a la corrección de GHSA-79wm-x847-7cvg; revisa también los otros avisos y cada componente.",
    "try": [
     "Navega el catálogo y revisa los archivos y la licencia de una sola skill.",
-    "Puedes explicar qué instalaría y detectar si añade scripts o conexiones."
+    "Puedes enumerar los archivos de la plantilla, localizar su licencia e indicar si ejecutaría scripts o abriría conexiones."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un catálogo de componentes configurables para Claude Code, con agentes, instrucciones y acciones automáticas.",
+   "que_hace": "Ayuda a localizar una plantilla y examinar qué archivos, scripts o conexiones añadiría a un proyecto.",
+   "avoid": "necesitas una colección con permisos y licencias ya aprobados para tu equipo"
   },
   {
    "gh": "dmunozv04/iSponsorBlockTV",
@@ -776,9 +806,12 @@
    "note": "Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad.",
    "try": [
     "Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía.",
-    "Un video con un segmento etiquetado lo salta según la configuración."
+    "En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.",
+   "que_hace": "Salta partes de un video que la comunidad ha marcado y que coinciden con las categorías elegidas.",
+   "avoid": "necesitas detectar segmentos que todavía nadie ha marcado"
   },
   {
    "gh": "evan-kolberg/prediction-market-backtesting",
@@ -821,13 +854,16 @@
     ]
    },
    "url": "https://evan-kolberg.github.io/prediction-market-backtesting/license/",
-   "caveat": "Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir.",
+   "caveat": "Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir. Cambiar las comisiones o el periodo puede alterar el resultado de la simulación.",
    "note": "Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir.",
    "try": [
     "Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading.",
-    "Obtienes un resultado reproducible para el conjunto de datos utilizado."
+    "Al repetir la simulación puedes identificar el periodo, los datos y los supuestos que produjeron el resultado."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una colección de ejemplos y componentes para simular estrategias en mercados de predicción.",
+   "que_hace": "Reproduce eventos históricos y permite comparar qué cambia al variar el periodo de prueba o las comisiones supuestas.",
+   "avoid": "buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros"
   },
   {
    "gh": "feyninc/chonkie",
@@ -871,13 +907,16 @@
     ]
    },
    "url": "https://docs.chonkie.ai",
-   "caveat": "El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios.",
+   "caveat": "El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios. Un corte por tamaño puede separar una frase del párrafo que le da sentido.",
    "note": "El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios.",
    "try": [
     "Instala la variante básica y divide dos párrafos de prueba con una estrategia simple.",
-    "Obtienes fragmentos cuyo contenido y tamaño se pueden comprobar."
+    "Puedes localizar el comienzo y el final de cada fragmento en los dos párrafos y comprobar su tamaño."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una biblioteca para preparar documentos extensos antes de incorporarlos a un índice de búsqueda.",
+   "que_hace": "Corta el texto en bloques según su tamaño o contenido y permite revisar dónde termina un fragmento y empieza el siguiente.",
+   "avoid": "ya tienes los fragmentos y solo necesitas ordenarlos por relevancia para una consulta"
   },
   {
    "gh": "FlagOpen/FlagEmbedding",
@@ -921,13 +960,16 @@
     ]
    },
    "url": "https://github.com/FlagOpen/FlagEmbedding/blob/897baa67c0ffddbfccf4e6776ff55310d67809d4/README.md",
-   "caveat": "El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local.",
+   "caveat": "El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local. La clasificación solo compara los documentos que le entregues.",
    "note": "El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local.",
    "try": [
     "Selecciona un modelo local pequeño en la guía y compara una consulta con tres frases.",
-    "La salida contiene puntuaciones o vectores y permite ordenar las frases de prueba."
+    "Puedes ordenar las tres frases por su relación con la consulta e identificar cuál queda primero."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conjunto de herramientas para trabajar con modelos BGE de representación y clasificación de textos.",
+   "que_hace": "Convierte frases en vectores o puntúa la relación de una consulta con cada documento para reordenar los resultados.",
+   "avoid": "solo quieres dividir un documento en bloques sin cargar un modelo"
   },
   {
    "gh": "google-deepmind/robotics-antigravity-plugin",
@@ -974,9 +1016,12 @@
    "note": "Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware.",
    "try": [
     "Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo.",
-    "Se observa el comportamiento de la escena virtual y queda un resultado que puedes comparar."
+    "Puedes identificar la posición inicial y final de un objeto de la escena sin conectar un dispositivo físico."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un complemento de Antigravity con instrucciones para ejercicios de robótica en simuladores como MuJoCo.",
+   "que_hace": "Guía la preparación de una escena virtual y la observación de cambios en la posición o el recorrido de un objeto.",
+   "avoid": "tu objetivo es controlar directamente un dispositivo físico"
   },
   {
    "gh": "heygen-com/hyperframes-launches",
@@ -1023,9 +1068,12 @@
    "note": "El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte.",
    "try": [
     "Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto.",
-    "Puedes describir qué archivo controla la escena y qué elementos son recursos externos."
+    "Puedes localizar el archivo que controla la transición y distinguir el código de los recursos audiovisuales."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una colección de proyectos de video de lanzamiento de HeyGen escritos con HyperFrames.",
+   "que_hace": "Permite seguir una transición desde el código de la escena hasta los textos, imágenes y sonidos que intervienen.",
+   "avoid": "buscas materiales audiovisuales con autorización general de reutilización"
   },
   {
    "gh": "homeassistant-ai/ha-mcp",
@@ -1075,9 +1123,12 @@
    "note": "Hay avisos públicos: el release revisado v9.2.0 es posterior a los pisos publicados para el paquete. Mantén endpoint y token privados y prueba con permisos mínimos.",
    "try": [
     "Inicia con el demo y pide una consulta sin cambios sobre una entidad ficticia.",
-    "La herramienta devuelve el estado de la entidad sin accionar dispositivos."
+    "La respuesta identifica el sensor ficticio y su estado sin cambiar ninguna entidad."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conector MCP que da a un asistente acceso autorizado a Home Assistant.",
+   "que_hace": "Permite preguntar por el estado de un sensor y preparar una automatización con las entidades disponibles.",
+   "avoid": "no puedes restringir los permisos de la conexión o proteger su credencial"
   },
   {
    "gh": "jessepinkman9900/claude-second-brain",
@@ -1125,9 +1176,12 @@
    "note": "El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local.",
    "try": [
     "Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo.",
-    "El asistente encuentra la nota relevante y muestra qué documento utilizó."
+    "De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.",
+   "que_hace": "Relaciona una pregunta con las notas de la bóveda y ayuda a mantener sus referencias y contenido.",
+   "avoid": "necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo"
   },
   {
    "gh": "kajisho5/ffmpeg-skill",
@@ -1174,9 +1228,12 @@
    "note": "FFmpeg no necesita una API de modelo. Subtítulos, plugins y ejecución del agente pueden tener requisitos y cobros aparte.",
    "try": [
     "Comprueba los filtros, prepara un clip propio y prueba un recorte con un archivo de salida nuevo.",
-    "El archivo resultante tiene la duración esperada y el original sigue intacto."
+    "La duración del archivo exportado coincide con el tramo elegido y el archivo original conserva su duración."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conjunto de instrucciones y herramientas para que un agente edite audio y video con FFmpeg local.",
+   "que_hace": "Recorta un clip, cambia su encuadre o ajusta el volumen y guarda el resultado en un archivo nuevo.",
+   "avoid": "buscas generar imágenes nuevas en lugar de transformar un archivo existente"
   },
   {
    "gh": "karpetrosyan/hishel",
@@ -1219,13 +1276,16 @@
     ]
    },
    "url": "https://hishel.com",
-   "caveat": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.",
+   "caveat": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Un servidor puede impedir la reutilización de una respuesta con sus reglas de caché.",
    "note": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.",
    "try": [
     "Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.",
-    "La segunda consulta se sirve de la caché cuando las reglas lo permiten."
+    "Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.",
+   "que_hace": "Decide qué respuestas guardar y cuándo puede reutilizarlas según las reglas HTTP de expiración.",
+   "avoid": "el cliente que utilizas carece de un adaptador compatible"
   },
   {
    "gh": "meta/astryx",
@@ -1271,9 +1331,12 @@
    "note": "La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado.",
    "try": [
     "Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba.",
-    "Los componentes aparecen con el tema aplicado y puedes navegar con teclado."
+    "El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.",
+   "que_hace": "Permite cambiar el aspecto de botones y campos desde un tema común y comprobarlos juntos en una página.",
+   "avoid": "buscas una aplicación completa sin preparar una página ni integrar componentes"
   },
   {
    "gh": "microsoft/LLMLingua",
@@ -1322,9 +1385,12 @@
    "note": "Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente.",
    "try": [
     "Comprime un texto público breve con un modelo local pequeño del proyecto.",
-    "Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas."
+    "Puedes comparar el número de tokens antes y después e identificar si se conservó una restricción importante."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una herramienta de compresión de instrucciones y contexto para modelos de lenguaje.",
+   "que_hace": "Crea una versión abreviada del texto para comparar el ahorro de tokens con la información que se perdió.",
+   "avoid": "cada palabra del texto original debe llegar intacta al modelo"
   },
   {
    "gh": "NVlabs/motionbricks",
@@ -1373,9 +1439,12 @@
    "note": "El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir.",
    "try": [
     "Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados.",
-    "Ves el movimiento entre las poses y puedes revisar cambios de trayectoria."
+    "La escena muestra la transición entre las poses elegidas y puedes seguir la trayectoria del personaje."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un proyecto de investigación sobre animación de personajes mediante modelos de movimiento.",
+   "que_hace": "Genera los movimientos intermedios entre poses y permite observar cómo cambia la trayectoria al variar una meta.",
+   "avoid": "necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado"
   },
   {
    "gh": "open-jarvis/OpenJarvis",
@@ -1423,9 +1492,12 @@
    "note": "Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos.",
    "try": [
     "Elige una distribución oficial y empieza con el chat básico sin conectores.",
-    "El modelo configurado responde a una pregunta y puedes identificar si la ruta usada fue local."
+    "El chat responde a una pregunta de prueba y puedes comprobar qué motor atendió la consulta sin activar conectores."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un asistente personal configurable con chat, memoria y conectores opcionales.",
+   "que_hace": "Permite conversar con un modelo elegido y añadir después búsqueda de documentos o acceso a otros servicios.",
+   "avoid": "necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores"
   },
   {
    "gh": "Portkey-AI/gateway",
@@ -1472,9 +1544,12 @@
    "note": "Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente.",
    "try": [
     "Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido.",
-    "Puedes identificar el proveedor utilizado en la respuesta o el registro de prueba."
+    "Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.",
+   "que_hace": "Dirige cada solicitud al proveedor configurado y permite revisar la ruta, aplicar presupuestos y definir reintentos.",
+   "avoid": "esperas que la pasarela incluya el coste del modelo al que envías la solicitud"
   },
   {
    "gh": "reality-opened/openreality",
@@ -1522,9 +1597,12 @@
    "note": "Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector.",
    "try": [
     "Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado.",
-    "Puedes abrir la escena o consultar un elemento sin compartir datos privados."
+    "Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.",
+   "que_hace": "Procesa vistas de un objeto o entorno grabado en video para que puedas explorar la escena o consultar un elemento.",
+   "avoid": "solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js"
   },
   {
    "gh": "requests-cache/requests-cache",
@@ -1567,13 +1645,16 @@
     ]
    },
    "url": "https://requests-cache.readthedocs.io/",
-   "caveat": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada.",
+   "caveat": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Durante el periodo de validez, una copia local puede quedar desactualizada.",
    "note": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada.",
    "try": [
     "Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.",
-    "La primera lectura consulta el servidor y la siguiente puede reutilizar la respuesta guardada."
+    "Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.",
+   "que_hace": "Reutiliza una descarga anterior mientras siga vigente, por ejemplo al consultar varias veces un catálogo público.",
+   "avoid": "cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente"
   },
   {
    "gh": "shadcn/improve",
@@ -1620,9 +1701,12 @@
    "note": "Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo.",
    "try": [
     "Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios.",
-    "El plan nombra archivos, cambios propuestos y una forma de comprobarlos."
+    "El plan identifica los archivos, la corrección y su prueba, y el módulo conserva el contenido original."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un método para convertir una revisión de código en un plan que otra sesión de trabajo pueda aplicar.",
+   "que_hace": "Separa el diagnóstico y las correcciones propuestas para que una persona revise los archivos afectados y las pruebas previstas.",
+   "avoid": "necesitas aplicar correcciones directamente sin revisar un plan intermedio"
   },
   {
    "gh": "Shopify/Shopify-AI-Toolkit",
@@ -1669,9 +1753,12 @@
    "note": "El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados.",
    "try": [
     "Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación.",
-    "El asistente enlaza la guía de Shopify o devuelve la estructura esperada para el ejemplo."
+    "Puedes seguir el enlace a la documentación o comparar la estructura propuesta con el ejemplo de Shopify."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conjunto de herramientas y guías de Shopify para asistentes de desarrollo.",
+   "que_hace": "Ayuda a consultar cómo se estructura una sección de tema o cómo preparar una consulta de catálogo para una tienda de desarrollo.",
+   "avoid": "quieres operar una tienda real sin configurar sus cuentas y permisos"
   },
   {
    "gh": "vercel/eve",
@@ -1719,9 +1806,12 @@
    "note": "La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve.",
    "try": [
     "Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio.",
-    "La interfaz de terminal inicia y responde con el proveedor elegido."
+    "La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.",
+   "que_hace": "Permite modificar el comportamiento del agente y revisar en Git qué instrucciones cambiaron entre versiones.",
+   "avoid": "necesitas un chat listo para usar sin configurar un proveedor de modelos"
   },
   {
    "gh": "VoltAgent/awesome-claude-code-subagents",
@@ -1768,9 +1858,12 @@
    "note": "Es una colección comunitaria. Revisar cada perfil y sus herramientas antes de instalar; no asumir compatibilidad con otros clientes.",
    "try": [
     "Abre dos perfiles de una categoría y compara instrucciones, permisos y alcance.",
-    "Puedes explicar qué haría cada perfil y cuál se ajusta a una tarea pequeña."
+    "Puedes nombrar una tarea y una herramienta de cada perfil, y explicar cuál elegirías para tu ejemplo."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un directorio comunitario de perfiles especializados para delegar tareas en Claude Code.",
+   "que_hace": "Permite comparar qué instrucciones y herramientas recibe cada perfil antes de incorporarlo a un proyecto.",
+   "avoid": "necesitas perfiles ya validados para un cliente diferente de Claude Code"
   },
   {
    "gh": "wici-ai/inferssd",
@@ -1819,9 +1912,12 @@
    "note": "No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado.",
    "try": [
     "Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta.",
-    "Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo."
+    "Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.",
+   "que_hace": "Lee desde el disco los bloques de pesos que necesita durante la generación para reducir la memoria ocupada a la vez.",
+   "avoid": "buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco"
   },
   {
    "gh": "yangyuan-zhen/PolyWeather",
@@ -1863,13 +1959,16 @@
     ]
    },
    "url": "https://github.com/yangyuan-zhen/PolyWeather/blob/d3a02039208f88860cbe02e0846a8a23783b220a/README.md",
-   "caveat": "La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0.",
+   "caveat": "La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0. Una previsión de otra zona o de otra fecha no sirve para comparar el mismo evento.",
    "note": "La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0.",
    "try": [
     "Abre una vista de datos de prueba y compara fechas de previsión y mercado.",
-    "Puedes identificar la fuente, zona y fecha de los datos mostrados."
+    "Puedes señalar la fuente, la ubicación y la fecha de cada dato y comprobar si los periodos coinciden."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una interfaz de análisis que reúne previsiones meteorológicas y datos de mercados relacionados con el clima.",
+   "que_hace": "Permite cotejar una previsión con el contrato correspondiente al mismo lugar y periodo.",
+   "avoid": "buscas una recomendación de operación basada en una previsión"
   },
   {
    "gh": "zilliztech/claude-context",
@@ -1916,9 +2015,12 @@
    "note": "Los embeddings y almacenamiento pueden ser servicios externos. La cuenta del cliente no cubre esos cargos; no enviar código sensible sin revisar destino y retención.",
    "try": [
     "Configura un índice de prueba sobre código público e intenta encontrar una función conocida.",
-    "La búsqueda devuelve el archivo y fragmento esperado, y puedes comprobar el proveedor de embeddings utilizado."
+    "El resultado apunta al archivo y al fragmento de prueba esperados, y puedes identificar dónde se calcularon los vectores."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Un conector MCP de búsqueda semántica para proyectos de software.",
+   "que_hace": "Recupera fragmentos de código relacionados con la función descrita en una pregunta aunque desconozcas su nombre exacto.",
+   "avoid": "solo necesitas localizar un nombre exacto y prefieres evitar la creación de un índice vectorial"
   },
   {
    "gh": "zilliztech/GPTCache",
@@ -1962,13 +2064,16 @@
     ]
    },
    "url": "https://gptcache.readthedocs.io",
-   "caveat": "Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas.",
+   "caveat": "Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas. Dos preguntas casi idénticas pueden necesitar respuestas distintas si cambia una fecha o una cifra.",
    "note": "Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas.",
    "try": [
     "Configura el ejemplo en un entorno aislado y manda dos consultas de ejemplo similares.",
-    "Puedes observar cuándo se reutiliza una respuesta y cuándo se vuelve a calcular."
+    "Puedes distinguir qué pregunta reutilizó una respuesta y cuál requirió un cálculo nuevo, y revisar si la decisión fue adecuada."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una caché semántica de preguntas y respuestas para aplicaciones con modelos de lenguaje.",
+   "que_hace": "Decide si una pregunta se parece lo suficiente a otra anterior como para reutilizar la respuesta guardada.",
+   "avoid": "un cambio pequeño de fecha, usuario o contexto modifica la respuesta correcta"
   },
   {
    "gh": "voidcosmos/npkill",
@@ -2012,13 +2117,16 @@
     ]
    },
    "url": "https://npkill.js.org",
-   "caveat": "Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba.",
+   "caveat": "Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba. El tamaño de una carpeta no indica si es seguro borrarla.",
    "note": "Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba.",
    "try": [
     "Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones.",
-    "Ves una lista de candidatos y los archivos del ejemplo siguen presentes."
+    "La simulación muestra las rutas y tamaños de las carpetas candidatas, y los archivos de prueba siguen en su sitio."
    ],
-   "alt": []
+   "alt": [],
+   "que_es": "Una herramienta de terminal para localizar carpetas generadas durante el desarrollo y revisar el espacio que ocupan.",
+   "que_hace": "Muestra la ruta y el tamaño de directorios como node_modules para que decidas cuáles conviene conservar.",
+   "avoid": "necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles"
   }
  ]
 }

@@ -193250,9 +193250,9 @@
     "Preparar un informe a partir de un CSV de métricas inventadas."
    ],
    "stack": "Python, pyproject.toml, requirements.txt",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres revisar un informe de campaña antes de decidir qué cambios autorizar",
+   "avoid_if": "esperas que un informe por sí solo modifique anuncios o presupuestos",
+   "limits": "Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra. Un CSV incompleto solo permite evaluar las métricas que incluye. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/AgriciDaniel/claude-ads",
@@ -193311,7 +193311,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "fc3908e786c318776df89a3a098333da377364be"
    },
-   "why": "Usos propuestos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas..",
+   "why": "Una auditoría con métricas ficticias ayuda a distinguir qué conclusiones respalda el CSV y qué información conviene pedir al equipo.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -193326,7 +193326,7 @@
    ],
    "first_try": {
     "action": "Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas.",
-    "success": "El informe separa hallazgos, evidencia y datos que faltan.",
+    "success": "Para cada hallazgo puedes localizar la métrica que lo respalda o el dato que falta para confirmarlo.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -193354,8 +193354,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.",
-   "que_hace": "Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.",
+   "que_es": "Un conjunto de instrucciones de auditoría publicitaria para Claude Code.",
+   "que_hace": "Ordena las incidencias de una campaña por plataforma y prioridad, y señala qué cifras respaldan cada observación.",
    "como_lo_hace": "Contrasta métricas con reglas por plataforma y conserva un informe con lo que pudo comprobar.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -193418,9 +193418,9 @@
     "Programar un recordatorio interno una vez al día."
    ],
    "stack": "Python, docker-compose.yml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "tu aplicación sigue en ejecución y necesita activar una función a una hora concreta",
+   "avoid_if": "necesitas repartir los trabajos entre procesos que consumen una cola",
+   "limits": "Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto. Los horarios de la prueba en memoria se pierden al cerrar el proceso. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/agronholm/apscheduler",
@@ -193481,7 +193481,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "a37e6c970419a29588818dd91bd2052776849b2b"
    },
-   "why": "Usos propuestos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día..",
+   "why": "Un programa que actualiza un dato cada minuto puede mantener ese horario en el mismo proceso que usa el dato.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -193496,7 +193496,7 @@
    ],
    "first_try": {
     "action": "Sigue la guía 3.x y programa una función de prueba que imprima la hora.",
-    "success": "La función se ejecuta en el intervalo elegido y deja una marca visible.",
+    "success": "El registro muestra dos horas consecutivas separadas por el intervalo elegido, con el almacén en memoria.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -193524,8 +193524,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.",
-   "que_hace": "Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.",
+   "que_es": "Un planificador de tareas que se integra en un programa Python.",
+   "que_hace": "Llama a una función una vez, a intervalos regulares o según un calendario. Por ejemplo, puede actualizar un dato cada minuto.",
    "como_lo_hace": "Un planificador conserva los disparadores y llama a funciones cuando llega su hora.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -193587,9 +193587,9 @@
     "Clasificar tres tickets inventados sin abrir un CRM."
    ],
    "stack": "Python",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "buscas un procedimiento de ventas o soporte que puedas probar con información ficticia",
+   "avoid_if": "necesitas consultar un sistema interno cuyo conector aún no tienes autorizado",
+   "limits": "El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/anthropics/knowledge-work-plugins",
@@ -193649,7 +193649,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "0e0fcacddcc892eb92a1b7873ff9d68159c47571"
    },
-   "why": "Usos propuestos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM..",
+   "why": "Preparar una reunión con una empresa ficticia permite revisar las preguntas de ventas antes de dar acceso al CRM.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -193664,7 +193664,7 @@
    ],
    "first_try": {
     "action": "Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia.",
-    "success": "Claude devuelve objetivos y preguntas sin conectarse a sistemas reales.",
+    "success": "El resumen distingue los objetivos de la reunión y las preguntas pendientes sobre la empresa ficticia.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -193692,8 +193692,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.",
-   "que_hace": "Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.",
+   "que_es": "Una colección de complementos para Claude organizada por funciones de trabajo, como ventas y soporte.",
+   "que_hace": "Ayuda a preparar preguntas para una reunión, clasificar solicitudes de ayuda o revisar una tabla con las instrucciones del área elegida.",
    "como_lo_hace": "Cada plugin agrupa instrucciones, comandos y conectores relacionados con el trabajo.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -193756,9 +193756,9 @@
     "Separar solicitudes sobre facturación de solicitudes de soporte."
    ],
    "stack": "Python, Makefile, compose.yaml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "ya conoces las categorías de entrada y puedes aportar frases que las distingan",
+   "avoid_if": "esperas una respuesta completa al usuario después de clasificar la consulta",
+   "limits": "El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas. Una frase ambigua puede parecerse a ejemplos de dos rutas. Comprueba esos casos por separado. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/aurelio-labs/semantic-router",
@@ -193819,7 +193819,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "168d9381b0311f4be048db03603a86f7ccfce451"
    },
-   "why": "Usos propuestos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte..",
+   "why": "Dos personas pueden describir el mismo problema de facturación con palabras distintas. Los ejemplos ayudan a dirigir ambas solicitudes al mismo equipo.",
    "models": "La ruta local o básica no necesita una clave de LLM alojado. Las modalidades remotas se configuran aparte.",
    "source_archived": false,
    "practical_examples": [
@@ -193834,7 +193834,7 @@
    ],
    "first_try": {
     "action": "Crea dos rutas con frases ficticias y usa un codificador local documentado.",
-    "success": "Frases similares llegan a la ruta esperada y puedes revisar las que no encajan.",
+    "success": "Una pregunta nueva sobre facturas y otra sobre un fallo técnico llegan a sus respectivas rutas.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -193862,8 +193862,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.",
-   "que_hace": "Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.",
+   "que_es": "Una biblioteca que clasifica mensajes según la intención expresada en ejemplos.",
+   "que_hace": "Asigna una consulta a una ruta, como facturación o asistencia técnica, aunque cambien las palabras de la petición.",
    "como_lo_hace": "Compara la representación de la consulta con frases que ilustran cada intención.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -193928,9 +193928,9 @@
     "Generar un informe de ejemplo en una cola distinta a la interfaz web."
    ],
    "stack": "Python, Makefile, pyproject.toml, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres ejecutar trabajos en segundo plano y puedes mantener el intermediario y los procesos trabajadores",
+   "avoid_if": "solo necesitas llamar a una función a cierta hora dentro de un programa Python",
+   "limits": "Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia. Para la prueba deben estar disponibles tanto la cola como un proceso trabajador. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/celery/celery",
@@ -193990,7 +193990,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "29b14de6d95de5aa9032ca2c364e23b8979e8642"
    },
-   "why": "Usos propuestos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web..",
+   "why": "Al encargar la creación de una miniatura a otro proceso, la interfaz puede seguir atendiendo solicitudes mientras se procesa la imagen.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -194005,7 +194005,7 @@
    ],
    "first_try": {
     "action": "Completa el tutorial con una tarea que sume dos números y un intermediario local.",
-    "success": "El proceso trabajador recibe la tarea y el resultado contiene la suma esperada.",
+    "success": "El registro del trabajador muestra la tarea de suma y el resultado coincide con el cálculo manual.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194033,8 +194033,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.",
-   "que_hace": "Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.",
+   "que_es": "Una cola de tareas para aplicaciones Python con procesos dedicados a ejecutar los trabajos.",
+   "que_hace": "Permite que una aplicación encargue una miniatura o un informe a otro proceso y siga atendiendo solicitudes.",
    "como_lo_hace": "El intermediario entrega mensajes a los trabajadores, que consumen la cola fuera del proceso de la aplicación.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194095,9 +194095,9 @@
     "Comparar cómo se renderiza un componente en un entorno aislado."
    ],
    "stack": "TypeScript, Cargo.toml, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado.",
-   "avoid_if": "no quieres preparar modelos, dependencias y hardware propios",
-   "limits": "El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres detectar diferencias al representar una página sencilla en un entorno de prueba",
+   "avoid_if": "necesitas garantizar que todas las páginas se verán igual que en un navegador de producción",
+   "limits": "El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta. Una captura correcta de una página estática no demuestra compatibilidad con toda la web. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/cloudflare/kitesurf",
@@ -194157,7 +194157,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "9295cc263b0a74fb17048462504c16bdcf363589"
    },
-   "why": "Usos propuestos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado..",
+   "why": "Comparar una captura local con la vista de tu navegador permite detectar qué elementos de la página necesitan una revisión.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -194172,7 +194172,7 @@
    ],
    "first_try": {
     "action": "Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies.",
-    "success": "Se obtiene una captura o HTML del ejemplo y puedes compararlo con tu navegador.",
+    "success": "Puedes colocar la captura o el HTML junto a la página original y comprobar si aparecen los mismos elementos.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194200,8 +194200,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.",
-   "que_hace": "Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.",
+   "que_es": "Un motor experimental de renderizado web con ejemplos locales y para Cloudflare Workers.",
+   "que_hace": "Produce una captura o el HTML de una página de prueba para comparar el resultado con el de otro navegador.",
    "como_lo_hace": "El motor renderiza páginas en un entorno experimental, con rutas separadas para la prueba local y Workers.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194263,9 +194263,9 @@
     "Reutilizar preferencias de comunicación entre dos clientes compatibles."
    ],
    "stack": "JavaScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "repites las mismas preferencias al abrir sesiones en clientes compatibles",
+   "avoid_if": "necesitas imponer permisos de acceso mediante una política técnica",
+   "limits": "El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/cmdai-hq/humans-md-plugins",
@@ -194325,7 +194325,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "fab03e3c81544d418349b6c477049e31ab9bed1b"
    },
-   "why": "Usos propuestos: Pedir que el agente avise antes de modificar archivos de configuración.; Reutilizar preferencias de comunicación entre dos clientes compatibles..",
+   "why": "Una preferencia escrita una vez, como pedir un aviso antes de editar archivos, puede acompañarte entre sesiones compatibles.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -194340,7 +194340,7 @@
    ],
    "first_try": {
     "action": "Crea un perfil con una sola preferencia ficticia y abre una nueva sesión.",
-    "success": "El agente puede leer y explicar esa preferencia sin cargar notas reales.",
+    "success": "Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194368,8 +194368,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.",
-   "que_hace": "Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.",
+   "que_es": "Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.",
+   "que_hace": "Incorpora al comienzo de la sesión indicaciones como pedir permiso antes de editar una configuración.",
    "como_lo_hace": "El plugin lee el archivo de preferencias y añade su contenido al contexto de una sesión.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194433,9 +194433,9 @@
     "Estudiar cómo combinar geometría y textura en una recreación sencilla."
    ],
    "stack": "JavaScript",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla.",
-   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
-   "limits": "Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales",
+   "avoid_if": "necesitas convertir automáticamente cualquier video en una escena 3D",
+   "limits": "Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. El caso muestra los ajustes de una toma concreta. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/cpppppp7/video2threejs",
@@ -194494,7 +194494,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "4c3869e2e4338283c32c56dc9f371fef371dd447"
    },
-   "why": "Usos propuestos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla..",
+   "why": "Ajustar primero la cámara permite comprobar cuánto del parecido con la toma original depende del encuadre.",
    "models": "Consultar el material no necesita una clave de IA. Los ejemplos y extensiones se evalúan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -194509,7 +194509,7 @@
    ],
    "first_try": {
     "action": "Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia.",
-    "success": "Puedes identificar una diferencia visible y el principio que la guía usa para reducirla.",
+    "success": "Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194537,8 +194537,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.",
-   "que_hace": "Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.",
+   "que_es": "Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.",
+   "que_hace": "Muestra qué ajustes de cámara, geometría e iluminación acercan la vista tridimensional al encuadre original.",
    "como_lo_hace": "Descompone la referencia en geometría, cámara, luz y recursos que luego se ajustan por separado.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194610,9 +194610,9 @@
     "Probar cómo se recupera un cliente tras una caída ficticia."
    ],
    "stack": "Python, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "una dependencia falla repetidamente y necesitas dejar de llamarla por un tiempo",
+   "avoid_if": "buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud",
+   "limits": "Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/danielfm/pybreaker",
@@ -194671,7 +194671,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "2b0b965fcfc7705ca9a776c614ea6cb3ec3fe783"
    },
-   "why": "Usos propuestos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia..",
+   "why": "Durante una caída, suspender las llamadas evita que cada nuevo trabajo vuelva a consultar de inmediato el mismo servicio.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -194686,7 +194686,7 @@
    ],
    "first_try": {
     "action": "Configura un ejemplo con una función local que falle repetidamente.",
-    "success": "El interruptor abre y deja de invocar la función hasta el periodo de recuperación.",
+    "success": "El contador de llamadas a la función deja de aumentar durante la pausa y vuelve a cambiar al intentar la recuperación.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194714,8 +194714,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.",
-   "que_hace": "Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.",
+   "que_es": "Una biblioteca de Python que interrumpe temporalmente las llamadas a un servicio que falla.",
+   "que_hace": "Tras alcanzar el límite de fallos, bloquea nuevas llamadas durante una pausa y deja pasar una prueba de recuperación.",
    "como_lo_hace": "Cuenta fallos y controla cuándo se dejan pasar nuevas llamadas y cuándo se comprueba la recuperación.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194775,9 +194775,9 @@
     "Encontrar un componente y revisar su procedencia antes de importarlo."
    ],
    "stack": "Python, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar dos plantillas de revisión de UI.; Encontrar un componente y revisar su procedencia antes de importarlo.",
-   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
-   "limits": "Se ficha como referencia. Para su CLI, la publicación 1.29.7 es posterior a la corrección de GHSA-79wm-x847-7cvg; revisa también los otros avisos y cada componente. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres comparar plantillas de distintas fuentes antes de incorporar una",
+   "avoid_if": "necesitas una colección con permisos y licencias ya aprobados para tu equipo",
+   "limits": "Se ficha como referencia. Para su CLI, la publicación 1.29.7 es posterior a la corrección de GHSA-79wm-x847-7cvg; revisa también los otros avisos y cada componente. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/davila7/claude-code-templates",
@@ -194838,7 +194838,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "44fd6fda16f51e5accdde254d5f530fb45de7390"
    },
-   "why": "Usos propuestos: Comparar dos plantillas de revisión de UI.; Encontrar un componente y revisar su procedencia antes de importarlo..",
+   "why": "Antes de importar una plantilla de revisión de interfaces puedes compararla con otra y revisar qué permisos requiere cada una.",
    "models": "Consultar el material no necesita una clave de IA. Los ejemplos y extensiones se evalúan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -194853,7 +194853,7 @@
    ],
    "first_try": {
     "action": "Navega el catálogo y revisa los archivos y la licencia de una sola skill.",
-    "success": "Puedes explicar qué instalaría y detectar si añade scripts o conexiones.",
+    "success": "Puedes enumerar los archivos de la plantilla, localizar su licencia e indicar si ejecutaría scripts o abriría conexiones.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -194881,8 +194881,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.",
-   "que_hace": "Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.",
+   "que_es": "Un catálogo de componentes configurables para Claude Code, con agentes, instrucciones y acciones automáticas.",
+   "que_hace": "Ayuda a localizar una plantilla y examinar qué archivos, scripts o conexiones añadiría a un proyecto.",
    "como_lo_hace": "Indexa recursos de distintas fuentes y los organiza como componentes instalables.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -194955,9 +194955,9 @@
     "Configurar solo las categorías que quieres omitir en un televisor de prueba."
    ],
    "stack": "Python, Dockerfile, docker-compose.yml, pyproject.toml, requirements.txt",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba.",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
-   "limits": "Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres omitir introducciones ya identificadas en un televisor que puedes emparejar",
+   "avoid_if": "necesitas detectar segmentos que todavía nadie ha marcado",
+   "limits": "Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/dmunozv04/iSponsorBlockTV",
@@ -195017,7 +195017,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "6a73a2d9e590f0cc7684036ca8fbf26812ceca0a"
    },
-   "why": "Usos propuestos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba..",
+   "why": "Si solo quieres saltar introducciones, elegir esa categoría permite conservar los demás segmentos marcados.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -195032,7 +195032,7 @@
    ],
    "first_try": {
     "action": "Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía.",
-    "success": "Un video con un segmento etiquetado lo salta según la configuración.",
+    "success": "En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195060,8 +195060,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.",
-   "que_hace": "Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.",
+   "que_es": "Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.",
+   "que_hace": "Salta partes de un video que la comunidad ha marcado y que coinciden con las categorías elegidas.",
    "como_lo_hace": "El cliente consulta los segmentos de SponsorBlock y controla la reproducción en el dispositivo emparejado.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -195124,9 +195124,9 @@
     "Medir cómo cambia una simulación si mueves el intervalo de prueba."
    ],
    "stack": "Python, Cargo.toml, Makefile",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres contrastar dos supuestos de una simulación sobre el mismo historial",
+   "avoid_if": "buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros",
+   "limits": "Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir. Cambiar las comisiones o el periodo puede alterar el resultado de la simulación. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/evan-kolberg/prediction-market-backtesting",
@@ -195186,7 +195186,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "c76e77af00ef53472a9da8f66dae7fdd2d3e5928"
    },
-   "why": "Usos propuestos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba..",
+   "why": "Repetir una simulación con dos comisiones distintas ayuda a aislar el efecto de ese supuesto en el resultado histórico.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -195201,7 +195201,7 @@
    ],
    "first_try": {
     "action": "Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading.",
-    "success": "Obtienes un resultado reproducible para el conjunto de datos utilizado.",
+    "success": "Al repetir la simulación puedes identificar el periodo, los datos y los supuestos que produjeron el resultado.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195229,8 +195229,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.",
-   "que_hace": "Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.",
+   "que_es": "Una colección de ejemplos y componentes para simular estrategias en mercados de predicción.",
+   "que_hace": "Reproduce eventos históricos y permite comparar qué cambia al variar el periodo de prueba o las comisiones supuestas.",
    "como_lo_hace": "Convierte datos históricos en eventos que el simulador usa para evaluar una estrategia.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -195301,9 +195301,9 @@
     "Comparar fragmentos por tamaño fijo con los de una estrategia semántica."
    ],
    "stack": "Python, Dockerfile, docker-compose.yml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Dividir un manual por bloques para una búsqueda posterior.; Comparar fragmentos por tamaño fijo con los de una estrategia semántica.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "estás decidiendo cómo dividir un manual antes de indexarlo",
+   "avoid_if": "ya tienes los fragmentos y solo necesitas ordenarlos por relevancia para una consulta",
+   "limits": "El corte básico no necesita IA. Algunos fragmentadores, modelos o la API alojada tienen dependencias, credenciales y costes propios. Un corte por tamaño puede separar una frase del párrafo que le da sentido. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/feyninc/chonkie",
@@ -195363,7 +195363,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "664454b689d68614bcfc0b1d57fc2a28b5862825"
    },
-   "why": "Usos propuestos: Dividir un manual por bloques para una búsqueda posterior.; Comparar fragmentos por tamaño fijo con los de una estrategia semántica..",
+   "why": "Comparar dos tipos de corte sobre un manual permite ver cuál conserva una explicación junto a su ejemplo.",
    "models": "La ruta local o básica no necesita una clave de LLM alojado. Las modalidades remotas se configuran aparte.",
    "source_archived": false,
    "practical_examples": [
@@ -195378,7 +195378,7 @@
    ],
    "first_try": {
     "action": "Instala la variante básica y divide dos párrafos de prueba con una estrategia simple.",
-    "success": "Obtienes fragmentos cuyo contenido y tamaño se pueden comprobar.",
+    "success": "Puedes localizar el comienzo y el final de cada fragmento en los dos párrafos y comprobar su tamaño.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195406,8 +195406,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.",
-   "que_hace": "Divide textos largos en fragmentos para indexarlos o recuperarlos, con estrategias simples y opciones basadas en modelos.",
+   "que_es": "Una biblioteca para preparar documentos extensos antes de incorporarlos a un índice de búsqueda.",
+   "que_hace": "Corta el texto en bloques según su tamaño o contenido y permite revisar dónde termina un fragmento y empieza el siguiente.",
    "como_lo_hace": "Sus fragmentadores dividen texto por tamaño o señales semánticas para facilitar el índice posterior.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -195480,9 +195480,9 @@
     "Comparar el orden de tres documentos antes y después de un reranker."
    ],
    "stack": "Python, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar el párrafo más relevante en un manual ficticio.; Comparar el orden de tres documentos antes y después de un reranker.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "tienes varios pasajes candidatos y necesitas decidir cuál responde mejor a una pregunta",
+   "avoid_if": "solo quieres dividir un documento en bloques sin cargar un modelo",
+   "limits": "El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local. La clasificación solo compara los documentos que le entregues. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/FlagOpen/FlagEmbedding",
@@ -195541,7 +195541,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "897baa67c0ffddbfccf4e6776ff55310d67809d4"
    },
-   "why": "Usos propuestos: Encontrar el párrafo más relevante en un manual ficticio.; Comparar el orden de tres documentos antes y después de un reranker..",
+   "why": "Si ya recuperaste tres párrafos de un manual, puedes comprobar si el modelo coloca primero el que responde a tu pregunta.",
    "models": "Modelos BGE compatibles.",
    "source_archived": false,
    "practical_examples": [
@@ -195556,7 +195556,7 @@
    ],
    "first_try": {
     "action": "Selecciona un modelo local pequeño en la guía y compara una consulta con tres frases.",
-    "success": "La salida contiene puntuaciones o vectores y permite ordenar las frases de prueba.",
+    "success": "Puedes ordenar las tres frases por su relación con la consulta e identificar cuál queda primero.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195584,8 +195584,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.",
-   "que_hace": "Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.",
+   "que_es": "Un conjunto de herramientas para trabajar con modelos BGE de representación y clasificación de textos.",
+   "que_hace": "Convierte frases en vectores o puntúa la relación de una consulta con cada documento para reordenar los resultados.",
    "como_lo_hace": "Un modelo convierte textos en vectores o asigna puntuaciones a pares de consulta y documento.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -195656,9 +195656,9 @@
     "Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo."
    ],
    "stack": "Python",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio",
+   "avoid_if": "tu objetivo es controlar directamente un dispositivo físico",
+   "limits": "Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/google-deepmind/robotics-antigravity-plugin",
@@ -195717,7 +195717,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "3dde33820355c70fe8d8e33e42707cdcb742ceb4"
    },
-   "why": "Usos propuestos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo..",
+   "why": "Mover un objeto en una escena virtual permite observar cómo cambia el recorrido sin preparar un dispositivo físico.",
    "models": "La simulación y las skills se preparan aparte de las funciones que llamen a Gemini API.",
    "source_archived": false,
    "practical_examples": [
@@ -195732,7 +195732,7 @@
    ],
    "first_try": {
     "action": "Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo.",
-    "success": "Se observa el comportamiento de la escena virtual y queda un resultado que puedes comparar.",
+    "success": "Puedes identificar la posición inicial y final de un objeto de la escena sin conectar un dispositivo físico.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195760,8 +195760,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.",
-   "que_hace": "Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.",
+   "que_es": "Un complemento de Antigravity con instrucciones para ejercicios de robótica en simuladores como MuJoCo.",
+   "que_hace": "Guía la preparación de una escena virtual y la observación de cambios en la posición o el recorrido de un objeto.",
    "como_lo_hace": "Las skills guían al asistente en el uso de simuladores y herramientas definidas para cada ejercicio.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -195823,9 +195823,9 @@
     "Tomar de referencia la organización de textos y gráficos de una escena."
    ],
    "stack": "HTML",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena.",
-   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
-   "limits": "El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres estudiar cómo se coordinan textos y gráficos en un lanzamiento",
+   "avoid_if": "buscas materiales audiovisuales con autorización general de reutilización",
+   "limits": "El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [
     "hyperframes"
    ],
@@ -195886,7 +195886,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "d7ac35069d74a3a437780579b3b7fe2f3eeace5f"
    },
-   "why": "Usos propuestos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena..",
+   "why": "Seguir una sola transición en el código permite estudiar cómo se coordinan un cambio de texto y la entrada de un gráfico.",
    "models": "Consultar el material no necesita una clave de IA. Los ejemplos y extensiones se evalúan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -195901,7 +195901,7 @@
    ],
    "first_try": {
     "action": "Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto.",
-    "success": "Puedes describir qué archivo controla la escena y qué elementos son recursos externos.",
+    "success": "Puedes localizar el archivo que controla la transición y distinguir el código de los recursos audiovisuales.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -195929,8 +195929,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.",
-   "que_hace": "Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.",
+   "que_es": "Una colección de proyectos de video de lanzamiento de HeyGen escritos con HyperFrames.",
+   "que_hace": "Permite seguir una transición desde el código de la escena hasta los textos, imágenes y sonidos que intervienen.",
    "como_lo_hace": "Cada carpeta conserva la composición y los recursos con los que se construyó el video.",
    "combina_con": [
     {
@@ -196006,9 +196006,9 @@
     "Revisar como borrador la automatización de una luz virtual."
    ],
    "stack": "Python, Dockerfile, docker-compose.yml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Consultar qué sensores aparecen en el demo.; Revisar como borrador la automatización de una luz virtual.",
-   "avoid_if": "necesitas un producto autónomo y esta pieza requiere un cliente MCP",
-   "limits": "Hay avisos públicos: el release revisado v9.2.0 es posterior a los pisos publicados para el paquete. Mantén endpoint y token privados y prueba con permisos mínimos. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "ya utilizas Home Assistant y quieres empezar con una consulta de solo lectura",
+   "avoid_if": "no puedes restringir los permisos de la conexión o proteger su credencial",
+   "limits": "Hay avisos públicos: el release revisado v9.2.0 es posterior a los pisos publicados para el paquete. Mantén endpoint y token privados y prueba con permisos mínimos. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [
     "home-assistant"
    ],
@@ -196071,7 +196071,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "d068d1218983a369d8082ec923c14445cd462393"
    },
-   "why": "Usos propuestos: Consultar qué sensores aparecen en el demo.; Revisar como borrador la automatización de una luz virtual..",
+   "why": "Consultar un sensor de demostración permite revisar qué información ve el asistente antes de autorizar cambios en casa.",
    "models": "El servidor MCP no llama a un LLM por sí solo. Usa un cliente compatible, con modelo local o remoto, para controlarlo.",
    "source_archived": false,
    "practical_examples": [
@@ -196086,7 +196086,7 @@
    ],
    "first_try": {
     "action": "Inicia con el demo y pide una consulta sin cambios sobre una entidad ficticia.",
-    "success": "La herramienta devuelve el estado de la entidad sin accionar dispositivos.",
+    "success": "La respuesta identifica el sensor ficticio y su estado sin cambiar ninguna entidad.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196114,8 +196114,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.",
-   "que_hace": "Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.",
+   "que_es": "Un conector MCP que da a un asistente acceso autorizado a Home Assistant.",
+   "que_hace": "Permite preguntar por el estado de un sensor y preparar una automatización con las entidades disponibles.",
    "como_lo_hace": "El conector presenta entidades y acciones como herramientas MCP con el alcance de la conexión.",
    "combina_con": [
     {
@@ -196185,9 +196185,9 @@
     "Buscar referencias locales a un tema en una bóveda de demostración."
    ],
    "stack": "JavaScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta",
+   "avoid_if": "necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo",
+   "limits": "El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/jessepinkman9900/claude-second-brain",
@@ -196246,7 +196246,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "599f55ad50afceb9eae4f31746aa37274087d239"
    },
-   "why": "Usos propuestos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración..",
+   "why": "La referencia al archivo de origen permite comprobar si la respuesta coincide con lo que escribiste en la nota.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -196261,7 +196261,7 @@
    ],
    "first_try": {
     "action": "Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo.",
-    "success": "El asistente encuentra la nota relevante y muestra qué documento utilizó.",
+    "success": "De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196289,8 +196289,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.",
-   "que_hace": "Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.",
+   "que_es": "Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.",
+   "que_hace": "Relaciona una pregunta con las notas de la bóveda y ayuda a mantener sus referencias y contenido.",
    "como_lo_hace": "Combina notas versionadas, búsqueda local y skills que dan contexto a Claude Code.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -196353,9 +196353,9 @@
     "Reencuadrar una toma propia para formato vertical."
    ],
    "stack": "Python, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Recortar un anuncio de prueba a quince segundos.; Reencuadrar una toma propia para formato vertical.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "FFmpeg no necesita una API de modelo. Subtítulos, plugins y ejecución del agente pueden tener requisitos y cobros aparte. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "necesitas repetir un recorte o reencuadre y revisar los parámetros usados",
+   "avoid_if": "buscas generar imágenes nuevas en lugar de transformar un archivo existente",
+   "limits": "FFmpeg no necesita una API de modelo. Subtítulos, plugins y ejecución del agente pueden tener requisitos y cobros aparte. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [
     "ffmpeg"
    ],
@@ -196416,7 +196416,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "c559cb5fcbfbb37b8a48165b0c49e6bdfa674883"
    },
-   "why": "Usos propuestos: Recortar un anuncio de prueba a quince segundos.; Reencuadrar una toma propia para formato vertical..",
+   "why": "Conservar los parámetros de un recorte facilita repetir la misma duración al preparar otra versión de un anuncio.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -196431,7 +196431,7 @@
    ],
    "first_try": {
     "action": "Comprueba los filtros, prepara un clip propio y prueba un recorte con un archivo de salida nuevo.",
-    "success": "El archivo resultante tiene la duración esperada y el original sigue intacto.",
+    "success": "La duración del archivo exportado coincide con el tramo elegido y el archivo original conserva su duración.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196459,8 +196459,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.",
-   "que_hace": "Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.",
+   "que_es": "Un conjunto de instrucciones y herramientas para que un agente edite audio y video con FFmpeg local.",
+   "que_hace": "Recorta un clip, cambia su encuadre o ajusta el volumen y guarda el resultado en un archivo nuevo.",
    "como_lo_hace": "Ejecuta operaciones de video y audio mediante herramientas que convierten parámetros en llamadas a FFmpeg.",
    "combina_con": [
     {
@@ -196525,9 +196525,9 @@
     "Probar una política de expiración con respuestas de un servidor local."
    ],
    "stack": "Python, package.json, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché",
+   "avoid_if": "el cliente que utilizas carece de un adaptador compatible",
+   "limits": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Un servidor puede impedir la reutilización de una respuesta con sus reglas de caché. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/karpetrosyan/hishel",
@@ -196587,7 +196587,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "a2afd91ad34c25f2ace1e1b804e9d7bcbd1e2724"
    },
-   "why": "Usos propuestos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local..",
+   "why": "Un servidor local permite variar la caducidad de una respuesta y observar cuándo vuelve a recibir peticiones.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -196602,7 +196602,7 @@
    ],
    "first_try": {
     "action": "Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.",
-    "success": "La segunda consulta se sirve de la caché cuando las reglas lo permiten.",
+    "success": "Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196630,8 +196630,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.",
-   "que_hace": "Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.",
+   "que_es": "Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.",
+   "que_hace": "Decide qué respuestas guardar y cuándo puede reutilizarlas según las reglas HTTP de expiración.",
    "como_lo_hace": "Aplica reglas de caché HTTP y escribe las respuestas elegibles en el almacenamiento configurado.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -196694,9 +196694,9 @@
     "Probar un tema neutro y después ajustar tipografía y color."
    ],
    "stack": "TypeScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado. La versión publicada es 0.7.17: la API puede cambiar entre versiones, así que fija la versión en tu proyecto. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado",
+   "avoid_if": "buscas una aplicación completa sin preparar una página ni integrar componentes",
+   "limits": "La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado. La versión publicada es 0.7.17: la API puede cambiar entre versiones, así que fija la versión en tu proyecto. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/meta/astryx",
@@ -196755,7 +196755,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "19b4b421ec4f81c7c09709e5e1b91a672240817e"
    },
-   "why": "Usos propuestos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color..",
+   "why": "Cambiar la tipografía en un tema compartido permite comprobar de una vez el efecto sobre distintos controles del formulario.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -196770,7 +196770,7 @@
    ],
    "first_try": {
     "action": "Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba.",
-    "success": "Los componentes aparecen con el tema aplicado y puedes navegar con teclado.",
+    "success": "El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196798,8 +196798,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.",
-   "que_hace": "Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.",
+   "que_es": "Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.",
+   "que_hace": "Permite cambiar el aspecto de botones y campos desde un tema común y comprobarlos juntos en una página.",
    "como_lo_hace": "Los componentes usan temas y estilos que puedes configurar de forma compartida.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -196864,9 +196864,9 @@
     "Medir tokens ahorrados y revisar si mantuvo una restricción importante."
    ],
    "stack": "Python, Makefile, pyproject.toml, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "tu entrada es larga y puedes comprobar si tras comprimirla se conservan instrucciones esenciales",
+   "avoid_if": "cada palabra del texto original debe llegar intacta al modelo",
+   "limits": "Menos tokens no garantiza la misma calidad; si después llamas a un LLM remoto, su tarifa es independiente. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/microsoft/LLMLingua",
@@ -196926,7 +196926,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "01b9e9481d7395e1e83a48df4a062b11f6304325"
    },
-   "why": "Usos propuestos: Comparar un prompt largo con su versión comprimida.; Medir tokens ahorrados y revisar si mantuvo una restricción importante..",
+   "why": "El recuento de tokens cobra sentido al comprobar también si la versión breve conserva una restricción importante.",
    "models": "Modelos de compresión LLMLingua.",
    "source_archived": false,
    "practical_examples": [
@@ -196941,7 +196941,7 @@
    ],
    "first_try": {
     "action": "Comprime un texto público breve con un modelo local pequeño del proyecto.",
-    "success": "Obtienes dos textos y puedes comparar tamaño, instrucciones conservadas y pérdidas.",
+    "success": "Puedes comparar el número de tokens antes y después e identificar si se conservó una restricción importante.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -196969,8 +196969,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.",
-   "que_hace": "Acorta texto de entrada para modelos de lenguaje y permite medir cuánto contexto conservas antes de enviar el prompt.",
+   "que_es": "Una herramienta de compresión de instrucciones y contexto para modelos de lenguaje.",
+   "que_hace": "Crea una versión abreviada del texto para comparar el ahorro de tokens con la información que se perdió.",
    "como_lo_hace": "El compresor usa un modelo local para conservar términos relevantes y retirar partes menos útiles.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197033,9 +197033,9 @@
     "Comparar un giro de personaje con dos recorridos virtuales."
    ],
    "stack": "Python, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales.",
-   "avoid_if": "no quieres preparar modelos, dependencias y hardware propios",
-   "limits": "El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres estudiar el paso entre dos poses de un personaje en una escena de prueba",
+   "avoid_if": "necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado",
+   "limits": "El código, los modelos y los movimientos de ejemplo tienen licencias diferentes; revisa la tabla del README antes de usar o redistribuir. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/NVlabs/motionbricks",
@@ -197094,7 +197094,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "54fc563aeaaf819a753d72cc9fdc6713989cdd43"
    },
-   "why": "Usos propuestos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales..",
+   "why": "Comparar dos recorridos entre las mismas poses ayuda a elegir cómo debería girar el personaje.",
    "models": "Pesos de MotionBricks con licencia propia.",
    "source_archived": false,
    "practical_examples": [
@@ -197109,7 +197109,7 @@
    ],
    "first_try": {
     "action": "Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados.",
-    "success": "Ves el movimiento entre las poses y puedes revisar cambios de trayectoria.",
+    "success": "La escena muestra la transición entre las poses elegidas y puedes seguir la trayectoria del personaje.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197137,8 +197137,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.",
-   "que_hace": "Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración.",
+   "que_es": "Un proyecto de investigación sobre animación de personajes mediante modelos de movimiento.",
+   "que_hace": "Genera los movimientos intermedios entre poses y permite observar cómo cambia la trayectoria al variar una meta.",
    "como_lo_hace": "Un modelo latente genera movimiento entre metas y combina primitivas según la demostración.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197200,9 +197200,9 @@
     "Probar búsqueda sobre un pequeño conjunto de documentos ficticios."
    ],
    "stack": "Python, Makefile, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios.",
-   "avoid_if": "necesitas una herramienta estable y auditada para datos sensibles",
-   "limits": "Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres probar primero una conversación con un modelo local y decidir después qué servicios conectar",
+   "avoid_if": "necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores",
+   "limits": "Evita pegar instaladores remotos directamente en la terminal. Revisar por separado las funciones que leen cuentas o envían datos externos. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/open-jarvis/OpenJarvis",
@@ -197262,7 +197262,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "c05ebe99e524a269a08d017ce3730a436ab4c46b"
    },
-   "why": "Usos propuestos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios..",
+   "why": "Empezar con el modelo descargado y los conectores apagados permite comprobar qué consultas puede atender por sí solo.",
    "models": "Modelos compatibles con el motor seleccionado.",
    "source_archived": false,
    "practical_examples": [
@@ -197277,7 +197277,7 @@
    ],
    "first_try": {
     "action": "Elige una distribución oficial y empieza con el chat básico sin conectores.",
-    "success": "El modelo configurado responde a una pregunta y puedes identificar si la ruta usada fue local.",
+    "success": "El chat responde a una pregunta de prueba y puedes comprobar qué motor atendió la consulta sin activar conectores.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197305,8 +197305,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.",
-   "que_hace": "Crea un asistente personal con chat y flujos que pueden usar modelos locales, con conectores opcionales para tus servicios.",
+   "que_es": "Un asistente personal configurable con chat, memoria y conectores opcionales.",
+   "que_hace": "Permite conversar con un modelo elegido y añadir después búsqueda de documentos o acceso a otros servicios.",
    "como_lo_hace": "El asistente combina motores de inferencia con perfiles de conversación y, si los habilitas, herramientas y memoria.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197368,9 +197368,9 @@
     "Comparar dos rutas ante un error simulado sin enviar información privada."
    ],
    "stack": "TypeScript, Dockerfile, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada.",
-   "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
-   "limits": "Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida",
+   "avoid_if": "esperas que la pasarela incluya el coste del modelo al que envías la solicitud",
+   "limits": "Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/Portkey-AI/gateway",
@@ -197430,7 +197430,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "669825cbe89ee51569918b8f78a9db486fd69dd4"
    },
-   "why": "Usos propuestos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada..",
+   "why": "Un error simulado permite revisar qué ruta sigue la petición y cuánto tarda cada proveedor en responder.",
    "models": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
    "source_archived": false,
    "practical_examples": [
@@ -197445,7 +197445,7 @@
    ],
    "first_try": {
     "action": "Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido.",
-    "success": "Puedes identificar el proveedor utilizado en la respuesta o el registro de prueba.",
+    "success": "Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197473,8 +197473,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.",
-   "que_hace": "Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.",
+   "que_es": "Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.",
+   "que_hace": "Dirige cada solicitud al proveedor configurado y permite revisar la ruta, aplicar presupuestos y definir reintentos.",
    "como_lo_hace": "La pasarela decide a qué backend enviar cada solicitud y puede aplicar presupuestos y reglas de reintento.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197537,9 +197537,9 @@
     "Comprobar la representación 3D de un elemento de una escena de ejemplo."
    ],
    "stack": "Python",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo.",
-   "avoid_if": "necesitas un producto autónomo y esta pieza requiere un cliente MCP",
-   "limits": "Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena",
+   "avoid_if": "solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js",
+   "limits": "Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/reality-opened/openreality",
@@ -197599,7 +197599,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "86f545d1ff1c9191cedc3e85dbae9b65fec29ced"
    },
-   "why": "Usos propuestos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo..",
+   "why": "Una escena de ejemplo permite comprobar qué se puede consultar desde el asistente antes de procesar grabaciones propias.",
    "models": "El cliente MCP utiliza su modelo; el backend necesita cómputo para reconstruir la escena, que puede alojarse en equipo propio.",
    "source_archived": false,
    "practical_examples": [
@@ -197614,7 +197614,7 @@
    ],
    "first_try": {
     "action": "Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado.",
-    "success": "Puedes abrir la escena o consultar un elemento sin compartir datos privados.",
+    "success": "Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197642,8 +197642,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.",
-   "que_hace": "Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.",
+   "que_es": "Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.",
+   "que_hace": "Procesa vistas de un objeto o entorno grabado en video para que puedas explorar la escena o consultar un elemento.",
    "como_lo_hace": "Un motor de reconstrucción procesa video y el conector expone operaciones de consulta sobre la escena.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197708,9 +197708,9 @@
     "Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor."
    ],
    "stack": "Python, docker-compose.yml, pyproject.toml",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local",
+   "avoid_if": "cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente",
+   "limits": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Durante el periodo de validez, una copia local puede quedar desactualizada. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/requests-cache/requests-cache",
@@ -197770,7 +197770,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "b6dedd798c231aecd5f13e1010a9373cea81528a"
    },
-   "why": "Usos propuestos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor..",
+   "why": "Contar las peticiones que recibe el servidor permite medir cuántas descargas evita realmente una sesión.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -197785,7 +197785,7 @@
    ],
    "first_try": {
     "action": "Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.",
-    "success": "La primera lectura consulta el servidor y la siguiente puede reutilizar la respuesta guardada.",
+    "success": "Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197813,8 +197813,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.",
-   "que_hace": "Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.",
+   "que_es": "Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.",
+   "que_hace": "Reutiliza una descarga anterior mientras siga vigente, por ejemplo al consultar varias veces un catálogo público.",
    "como_lo_hace": "Un adaptador guarda respuestas y las reutiliza mientras sean válidas según la política elegida.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -197877,9 +197877,9 @@
     "Convertir un diagnóstico de rendimiento en tareas verificables."
    ],
    "stack": "",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres que un modelo analice el código y otro implemente los cambios tras tu revisión",
+   "avoid_if": "necesitas aplicar correcciones directamente sin revisar un plan intermedio",
+   "limits": "Los modelos se pagan o limitan por el anfitrión; el proyecto no incluye un modelo ni promete ahorro fijo. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/shadcn/improve",
@@ -197938,7 +197938,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9"
    },
-   "why": "Usos propuestos: Separar el análisis de un formulario y su corrección.; Convertir un diagnóstico de rendimiento en tareas verificables..",
+   "why": "Un plan con archivos y pruebas concretas permite discutir el diagnóstico antes de que alguien modifique el formulario.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -197953,7 +197953,7 @@
    ],
    "first_try": {
     "action": "Revisa un módulo pequeño con la skill y solicita solo el plan, sin aplicar cambios.",
-    "success": "El plan nombra archivos, cambios propuestos y una forma de comprobarlos.",
+    "success": "El plan identifica los archivos, la corrección y su prueba, y el módulo conserva el contenido original.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -197981,8 +197981,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.",
-   "que_hace": "Organiza una auditoría de código en un plan que un modelo diferente puede implementar después de una revisión humana.",
+   "que_es": "Un método para convertir una revisión de código en un plan que otra sesión de trabajo pueda aplicar.",
+   "que_hace": "Separa el diagnóstico y las correcciones propuestas para que una persona revise los archivos afectados y las pruebas previstas.",
    "como_lo_hace": "Da un método para separar diagnóstico, plan e implementación y transferir el plan entre sesiones.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198044,9 +198044,9 @@
     "Preparar una consulta de catálogo para una tienda de desarrollo."
    ],
    "stack": "JavaScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo.",
-   "avoid_if": "no usas un agente compatible con skills",
-   "limits": "El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "estás creando un tema o una aplicación y necesitas contrastar una decisión con la documentación de Shopify",
+   "avoid_if": "quieres operar una tienda real sin configurar sus cuentas y permisos",
+   "limits": "El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/Shopify/Shopify-AI-Toolkit",
@@ -198105,7 +198105,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "0388268a61051d1e8400996a58b0e3590c1e1500"
    },
-   "why": "Usos propuestos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo..",
+   "why": "Cuando una sección de tema se comporta de forma inesperada, conviene contrastar su estructura con un ejemplo del fabricante.",
    "models": "El componente se usa dentro del agente. El modelo y los conectores externos se contratan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -198120,7 +198120,7 @@
    ],
    "first_try": {
     "action": "Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación.",
-    "success": "El asistente enlaza la guía de Shopify o devuelve la estructura esperada para el ejemplo.",
+    "success": "Puedes seguir el enlace a la documentación o comparar la estructura propuesta con el ejemplo de Shopify.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198148,8 +198148,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.",
-   "que_hace": "Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.",
+   "que_es": "Un conjunto de herramientas y guías de Shopify para asistentes de desarrollo.",
+   "que_hace": "Ayuda a consultar cómo se estructura una sección de tema o cómo preparar una consulta de catálogo para una tienda de desarrollo.",
    "como_lo_hace": "El plugin reúne skills y herramientas que consultan la documentación y APIs de Shopify.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198212,9 +198212,9 @@
     "Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones."
    ],
    "stack": "TypeScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Probar un agente de preguntas sobre una tarea ficticia.; Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres mantener las reglas y funciones de un agente junto al código de un proyecto",
+   "avoid_if": "necesitas un chat listo para usar sin configurar un proveedor de modelos",
+   "limits": "La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/vercel/eve",
@@ -198274,7 +198274,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "5c52fbff40d90e55ef1aa27daa467c298479b374"
    },
-   "why": "Usos propuestos: Probar un agente de preguntas sobre una tarea ficticia.; Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones..",
+   "why": "El historial de Git permite relacionar una diferencia en las respuestas del agente con un cambio concreto de instrucciones.",
    "models": "La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.",
    "source_archived": false,
    "practical_examples": [
@@ -198289,7 +198289,7 @@
    ],
    "first_try": {
     "action": "Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio.",
-    "success": "La interfaz de terminal inicia y responde con el proveedor elegido.",
+    "success": "La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198317,8 +198317,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.",
-   "que_hace": "Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.",
+   "que_es": "Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.",
+   "que_hace": "Permite modificar el comportamiento del agente y revisar en Git qué instrucciones cambiaron entre versiones.",
    "como_lo_hace": "Organiza cada agente en archivos que definen instrucciones, estado, herramientas y funciones.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198382,9 +198382,9 @@
     "Identificar las herramientas declaradas por una plantilla antes de copiarla."
    ],
    "stack": "Shell",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Comparar el perfil de un revisor de accesibilidad y uno de documentación.; Identificar las herramientas declaradas por una plantilla antes de copiarla.",
-   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
-   "limits": "Es una colección comunitaria. Revisar cada perfil y sus herramientas antes de instalar; no asumir compatibilidad con otros clientes. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres decidir qué tareas delegar y revisar los permisos que pide cada especialista",
+   "avoid_if": "necesitas perfiles ya validados para un cliente diferente de Claude Code",
+   "limits": "Es una colección comunitaria. Revisar cada perfil y sus herramientas antes de instalar; no asumir compatibilidad con otros clientes. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
@@ -198443,7 +198443,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "ed74d115b7fb7026a22a4f816a8e3250f425e3b4"
    },
-   "why": "Usos propuestos: Comparar el perfil de un revisor de accesibilidad y uno de documentación.; Identificar las herramientas declaradas por una plantilla antes de copiarla..",
+   "why": "Comparar un revisor de accesibilidad y otro de documentación ayuda a decidir qué especialidad y qué permisos requiere una tarea.",
    "models": "Consultar el material no necesita una clave de IA. Los ejemplos y extensiones se evalúan por separado.",
    "source_archived": false,
    "practical_examples": [
@@ -198458,7 +198458,7 @@
    ],
    "first_try": {
     "action": "Abre dos perfiles de una categoría y compara instrucciones, permisos y alcance.",
-    "success": "Puedes explicar qué haría cada perfil y cuál se ajusta a una tarea pequeña.",
+    "success": "Puedes nombrar una tarea y una herramienta de cada perfil, y explicar cuál elegirías para tu ejemplo.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198486,8 +198486,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.",
-   "que_hace": "Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.",
+   "que_es": "Un directorio comunitario de perfiles especializados para delegar tareas en Claude Code.",
+   "que_hace": "Permite comparar qué instrucciones y herramientas recibe cada perfil antes de incorporarlo a un proyecto.",
    "como_lo_hace": "Cada perfil describe una especialidad, instrucciones y herramientas que Claude puede delegar.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198558,9 +198558,9 @@
     "Comparar tiempos de respuesta con dos tamaños de contexto."
    ],
    "stack": "C++, CMakeLists.txt",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto.",
-   "avoid_if": "no quieres preparar modelos, dependencias y hardware propios",
-   "limits": "No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD",
+   "avoid_if": "buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco",
+   "limits": "No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/wici-ai/inferssd",
@@ -198619,7 +198619,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "910afae91c3c2578f890df7ffd9a1e55b6237680"
    },
-   "why": "Usos propuestos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto..",
+   "why": "Medir memoria y latencia con dos tamaños de contexto permite valorar si el equipo responde con suficiente rapidez para tu tarea.",
    "models": "Modelos MoE compatibles.",
    "source_archived": false,
    "practical_examples": [
@@ -198634,7 +198634,7 @@
    ],
    "first_try": {
     "action": "Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta.",
-    "success": "Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo.",
+    "success": "Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198662,8 +198662,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.",
-   "que_hace": "Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.",
+   "que_es": "Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.",
+   "que_hace": "Lee desde el disco los bloques de pesos que necesita durante la generación para reducir la memoria ocupada a la vez.",
    "como_lo_hace": "Mantiene activos los pesos necesarios y lee desde SSD partes del modelo MoE cuando las solicita la inferencia.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198725,9 +198725,9 @@
     "Comparar dos lugares con datos públicos sin abrir operaciones."
    ],
    "stack": "Python, Dockerfile, docker-compose.yml, pyproject.toml, requirements.txt",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones.",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
-   "limits": "La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres comprobar si dos conjuntos de datos se refieren a la misma zona y fecha",
+   "avoid_if": "buscas una recomendación de operación basada en una previsión",
+   "limits": "La ficha se limita al análisis; datos, servicios externos y condiciones comerciales se revisan por separado. El código indicado es AGPL-3.0. Una previsión de otra zona o de otra fecha no sirve para comparar el mismo evento. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/yangyuan-zhen/PolyWeather",
@@ -198786,7 +198786,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "d3a02039208f88860cbe02e0846a8a23783b220a"
    },
-   "why": "Usos propuestos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones..",
+   "why": "Alinear ubicación y fecha evita comparar por error el pronóstico de una localidad con un contrato de otra.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -198801,7 +198801,7 @@
    ],
    "first_try": {
     "action": "Abre una vista de datos de prueba y compara fechas de previsión y mercado.",
-    "success": "Puedes identificar la fuente, zona y fecha de los datos mostrados.",
+    "success": "Puedes señalar la fuente, la ubicación y la fecha de cada dato y comprobar si los periodos coinciden.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -198829,8 +198829,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.",
-   "que_hace": "Reúne datos meteorológicos y de mercados de predicción para explorar cómo las previsiones afectan a contratos relacionados con el clima.",
+   "que_es": "Una interfaz de análisis que reúne previsiones meteorológicas y datos de mercados relacionados con el clima.",
+   "que_hace": "Permite cotejar una previsión con el contrato correspondiente al mismo lugar y periodo.",
    "como_lo_hace": "Alinea datos de clima y mercados por ubicación y fecha para compararlos en una misma interfaz.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -198901,9 +198901,9 @@
     "Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función."
    ],
    "stack": "TypeScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Encontrar archivos relacionados con la autenticación en un proyecto de ejemplo.; Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función.",
-   "avoid_if": "necesitas un producto autónomo y esta pieza requiere un cliente MCP",
-   "limits": "Los embeddings y almacenamiento pueden ser servicios externos. La cuenta del cliente no cubre esos cargos; no enviar código sensible sin revisar destino y retención. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "conoces el comportamiento que buscas pero no el archivo ni el nombre de la función",
+   "avoid_if": "solo necesitas localizar un nombre exacto y prefieres evitar la creación de un índice vectorial",
+   "limits": "Los embeddings y almacenamiento pueden ser servicios externos. La cuenta del cliente no cubre esos cargos; no enviar código sensible sin revisar destino y retención. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/zilliztech/claude-context",
@@ -198962,7 +198962,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "64a87f9b31b0c983f731c91242322562ffd91c7d"
    },
-   "why": "Usos propuestos: Encontrar archivos relacionados con la autenticación en un proyecto de ejemplo.; Indexar una biblioteca ficticia y comprobar qué resultado devuelve por función..",
+   "why": "Una descripción de cómo se inicia sesión puede llevarte al archivo de autenticación aunque desconozcas el nombre de la función.",
    "models": "El arranque revisado configura una clave de OpenAI para embeddings y una base Milvus o Zilliz. No se afirmó otra ruta en la ficha.",
    "source_archived": false,
    "practical_examples": [
@@ -198977,7 +198977,7 @@
    ],
    "first_try": {
     "action": "Configura un índice de prueba sobre código público e intenta encontrar una función conocida.",
-    "success": "La búsqueda devuelve el archivo y fragmento esperado, y puedes comprobar el proveedor de embeddings utilizado.",
+    "success": "El resultado apunta al archivo y al fragmento de prueba esperados, y puedes identificar dónde se calcularon los vectores.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -199005,8 +199005,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.",
-   "que_hace": "Permite que asistentes busquen funciones y conceptos por significado en una base de código a través de un conector MCP.",
+   "que_es": "Un conector MCP de búsqueda semántica para proyectos de software.",
+   "que_hace": "Recupera fragmentos de código relacionados con la función descrita en una pregunta aunque desconozcas su nombre exacto.",
    "como_lo_hace": "Fragmenta e indexa el código en una base vectorial para recuperar resultados por similitud.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -199069,9 +199069,9 @@
     "Comparar falsos aciertos de caché con dos preguntas casi iguales."
    ],
    "stack": "Python, Makefile, requirements.txt, setup.py",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales.",
-   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
-   "limits": "Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "recibes distintas formulaciones de una misma pregunta y puedes medir cuándo sería incorrecto reutilizar la respuesta",
+   "avoid_if": "un cambio pequeño de fecha, usuario o contexto modifica la respuesta correcta",
+   "limits": "Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas. Dos preguntas casi idénticas pueden necesitar respuestas distintas si cambia una fecha o una cifra. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/zilliztech/GPTCache",
@@ -199131,7 +199131,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "a74ac654473f7bf4109118e8576945161616e17a"
    },
-   "why": "Usos propuestos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales..",
+   "why": "Cambiar una fecha en dos preguntas casi idénticas ayuda a detectar si la caché reutiliza respuestas que deberían ser distintas.",
    "models": "La ruta local o básica no necesita una clave de LLM alojado. Las modalidades remotas se configuran aparte.",
    "source_archived": false,
    "practical_examples": [
@@ -199146,7 +199146,7 @@
    ],
    "first_try": {
     "action": "Configura el ejemplo en un entorno aislado y manda dos consultas de ejemplo similares.",
-    "success": "Puedes observar cuándo se reutiliza una respuesta y cuándo se vuelve a calcular.",
+    "success": "Puedes distinguir qué pregunta reutilizó una respuesta y cuál requirió un cálculo nuevo, y revisar si la decisión fue adecuada.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -199174,8 +199174,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.",
-   "que_hace": "Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.",
+   "que_es": "Una caché semántica de preguntas y respuestas para aplicaciones con modelos de lenguaje.",
+   "que_hace": "Decide si una pregunta se parece lo suficiente a otra anterior como para reutilizar la respuesta guardada.",
    "como_lo_hace": "Compara representaciones de las preguntas para decidir si conserva o vuelve a calcular una respuesta.",
    "combina_con": [],
    "descripcion_fuentes": [
@@ -199238,9 +199238,9 @@
     "Revisar sin borrar los residuos de un directorio de pruebas."
    ],
    "stack": "TypeScript, package.json",
-   "choose_if": "Tu objetivo encaja con estos ejemplos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas.",
-   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
-   "limits": "Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba. Revisión documental; no acredita binarios ni una instalación probada.",
+   "choose_if": "quieres revisar qué carpetas de dependencias ocupan más espacio en un proyecto de prueba",
+   "avoid_if": "necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles",
+   "limits": "Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba. El tamaño de una carpeta no indica si es seguro borrarla. La revisión fue documental. No se probaron la instalación ni los binarios.",
    "combines_with": [],
    "alternatives": [],
    "repo": "https://github.com/voidcosmos/npkill",
@@ -199301,7 +199301,7 @@
     "collection": "altas-drive-2026-11-22",
     "commit_sha": "ca908483869c51ccf81dcde05a717c165b053785"
    },
-   "why": "Usos propuestos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas..",
+   "why": "Revisar el espacio ocupado por las dependencias de cada proyecto ayuda a decidir dónde merece la pena investigar antes de borrar.",
    "models": "La primera prueba descrita no llama a un modelo generativo ni exige una clave de IA.",
    "source_archived": false,
    "practical_examples": [
@@ -199316,7 +199316,7 @@
    ],
    "first_try": {
     "action": "Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones.",
-    "success": "Ves una lista de candidatos y los archivos del ejemplo siguen presentes.",
+    "success": "La simulación muestra las rutas y tamaños de las carpetas candidatas, y los archivos de prueba siguen en su sitio.",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
@@ -199344,8 +199344,8 @@
     "installation_tested": false
    },
    "nivel": "ligero",
-   "que_es": "Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.",
-   "que_hace": "Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.",
+   "que_es": "Una herramienta de terminal para localizar carpetas generadas durante el desarrollo y revisar el espacio que ocupan.",
+   "que_hace": "Muestra la ruta y el tamaño de directorios como node_modules para que decidas cuáles conviene conservar.",
    "como_lo_hace": "Escanea rutas según perfiles de desarrollo y muestra el espacio de cada candidato antes del borrado.",
    "combina_con": [],
    "descripcion_fuentes": [
