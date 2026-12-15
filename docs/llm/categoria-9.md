@@ -1,6 +1,6 @@
 # Alexandría para agentes · Diseñar y construir interfaces web
 
-Categoría 9 completa (33 repos, 4 subcategorías). Generado el 2026-12-14 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 completa (33 repos, 4 subcategorías). Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: se añade a un proyecto frontend existente; TypeScript, package.json; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/storybookjs/storybook/blob/next/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta el comando de inicialización de Storybook en un proyecto web de prueba y abre el servidor local. Éxito: Aparecen las stories de ejemplo y puedes cambiar sus props desde el panel de controles.
-- **Combina con:** `playwright` [32/bibliotecas], `tailwindcss` [9/estilos], `mantine`, `chakra-ui`, `cypress` [32/bibliotecas]
+- **Combina con:** `playwright` [32/bibliotecas], `tailwindcss` [9/estilos], `mantine`, `chakra-ui`, `cypress` [32/bibliotecas], `e2e` [32/bibliotecas]
 - **Riesgos y avisos:** Añade peso de dependencias al proyecto; mantenlo como dependencia de desarrollo.
 
 ### Ant Design (`ant-design`)

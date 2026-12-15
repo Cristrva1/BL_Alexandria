@@ -172,7 +172,7 @@
     {
       "num": 32,
       "title": "Navegadores y automatización web",
-      "count": 20
+      "count": 21
     }
   ],
   "recipes": [
@@ -1672,6 +1672,7 @@
             "coolify",
             "cypress",
             "dokploy",
+            "e2e",
             "playwright",
             "playwright-mcp",
             "portainer",
@@ -1682,7 +1683,7 @@
             "uptime-kuma",
             "webdriverio"
           ],
-          "count": 15
+          "count": 16
         },
         {
           "id": "web-datos",
@@ -1793,6 +1794,7 @@
         "design-dna",
         "design.md",
         "dokploy",
+        "e2e",
         "excalidraw",
         "flexoki",
         "front-end-checklist",
@@ -1852,7 +1854,7 @@
         "webgl-noise",
         "zdog"
       ],
-      "count": 75
+      "count": 76
     },
     {
       "id": "ciberseguridad",
@@ -4277,6 +4279,7 @@
             "camoufox",
             "computer-use-preview",
             "cypress",
+            "e2e",
             "flaresolverr",
             "kitesurf",
             "ladybird",
@@ -4292,7 +4295,7 @@
             "steel-browser",
             "webdriverio"
           ],
-          "count": 21
+          "count": 22
         },
         {
           "id": "agentes-mcp",
@@ -4462,6 +4465,7 @@
         "defuddle",
         "dify",
         "dspy",
+        "e2e",
         "eve",
         "fastmcp",
         "figma-context-mcp",
@@ -4550,7 +4554,7 @@
         "webdriverio",
         "yt-dlp"
       ],
-      "count": 131
+      "count": 132
     },
     {
       "id": "ia-local",
@@ -46348,7 +46352,8 @@
         "tailwindcss",
         "mantine",
         "chakra-ui",
-        "cypress"
+        "cypress",
+        "e2e"
       ],
       "alt": []
     },
@@ -132372,6 +132377,140 @@
       ]
     },
     {
+      "id": "e2e",
+      "name": "e2e",
+      "cat": 32,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": null,
+      "grupo": null,
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "e2e",
+        "testing",
+        "android",
+        "ios",
+        "playwright"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "local_model",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "project_integration",
+        "codex": "project_integration",
+        "antigravity": "unconfirmed",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Prueba local con comprobaciones exactas en e2e 0.26.1. Pasos con agente, simuladores y servicios alojados son configuraciones adicionales.",
+        "api_note": "La prueba inicial con controles y comprobaciones exactas funciona sin clave ni modelo. Los pasos con IA pueden consumir la API que configures.",
+        "subscription_note": "La versión revisada documenta Claude Code y Codex con adaptadores ACP y la sesión de cada cliente. La documentación general menciona Antigravity, cuya disponibilidad en la versión revisada queda por confirmar.",
+        "local_note": "La guía de modelos de la versión revisada documenta la conexión a un servidor compatible con OpenAI y describe el ajuste para Ollama.",
+        "cost_note": "El código es Apache-2.0. Una prueba web local se puede preparar sin comprar software. El proveedor de IA, los dispositivos alojados y el soporte pueden tener coste.",
+        "hardware_note": "Para web, Node.js compatible y navegador. Usa WSL en Windows. Para iOS, macOS con Xcode y simulador. Para Android, Android SDK y emulador.",
+        "checked_at": "2026-12-15",
+        "review": "documented",
+        "sources": [
+          "https://github.com/e2e-inc/e2e/blob/main/README.md",
+          "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/quickstart.mdx",
+          "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/subscriptions.mdx",
+          "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/models.mdx",
+          "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/security.mdx",
+          "https://e2e.com/docs/subscriptions",
+          "https://e2e.com/privacy",
+          "https://github.com/e2e-inc/e2e/actions/runs/49170670040",
+          "https://github.com/e2e-inc/e2e/security/advisories",
+          "https://www.npmjs.com/package/e2e/v/0.26.1"
+        ],
+        "mode": "software",
+        "source_blob_sha": "ed75010b7d6be7d29388879d6d98dc61c0ba1492"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre una copia de tu app web de prueba y entra a su carpeta desde una terminal. Instala Node.js 24.8 o posterior, o Node.js 22 a partir de 22.22.3. En Windows, usa WSL.",
+          "Ejecuta el comando de inicio. Selecciona Web y Skip for now para preparar pruebas sin IA. Revisa los cambios que muestra el asistente antes de aceptarlos.",
+          "Inicia la aplicación y confirma que su dirección coincide con la del archivo e2e.config.ts. Ejecuta npx e2e run desde la misma carpeta.",
+          "Abre el resultado y comprueba que el ejemplo detecta el contenido de la portada. Cambia la comprobación para buscar un encabezado real de tu página de prueba y vuelve a ejecutarla."
+        ],
+        "command": "npx e2e init",
+        "command_status": "documented",
+        "entry_url": "https://github.com/e2e-inc/e2e/blob/26eb3231f29b0015bdc1725f648b30086868677d/docs/quickstart.mdx",
+        "source": "https://github.com/e2e-inc/e2e/blob/main/README.md",
+        "checked_at": "2026-12-15",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Ejecuta la prueba inicial en una app web local, seleccionando Skip for now al configurar el modelo.",
+        "success": "La terminal indica que pasó la comprobación del contenido visible de la portada.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Verificar que un formulario local de demostración muestra un mensaje de confirmación después de enviarlo con datos ficticios.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar que una aplicación Android de ejemplo abre la pantalla esperada en un emulador.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-15",
+        "source": "https://github.com/e2e-inc/e2e/blob/main/README.md",
+        "source_blob_sha": "ed75010b7d6be7d29388879d6d98dc61c0ba1492",
+        "previous_category": [
+          32,
+          "bibliotecas"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se revisó e2e 0.26.1 y los pasos npx e2e init y npx e2e run contra el README y la guía oficial. El CI público del mantenedor ejecutó ejemplos web, Android e iOS. Primera prueba propuesta en Alexandría.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA.",
+      "desc": "Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA.",
+      "stack": "TypeScript, Cargo.toml, package.json",
+      "repo": "https://github.com/e2e-inc/e2e",
+      "install": "npx e2e init",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "storybook",
+        "ollama",
+        "codex"
+      ],
+      "alt": [
+        "playwright",
+        "webdriverio"
+      ]
+    },
+    {
       "id": "flaresolverr",
       "name": "FlareSolverr",
       "cat": 32,
@@ -133085,7 +133224,8 @@
         "puppeteer",
         "selenium",
         "cypress",
-        "webdriverio"
+        "webdriverio",
+        "e2e"
       ]
     },
     {
@@ -134087,7 +134227,8 @@
         "cypress",
         "playwright",
         "selenium",
-        "puppeteer"
+        "puppeteer",
+        "e2e"
       ]
     }
   ]

@@ -1586,14 +1586,15 @@ La entrega de anuncios de Meta depende mucho del creativo. Dale piezas variadas 
 
 1. Lista tus segmentos de cliente y el problema principal de cada uno.
 2. Crea un anuncio por segmento con un mensaje explícito para esa persona.
-3. Comprueba en Ads Manager si tu cuenta muestra un indicador de diversidad creativa; los nombres de columnas y menús cambian según la cuenta.
-4. Si un conjunto marca diversidad baja, añade variantes visualmente distintas.
+3. Antes de abrir Ads Manager, elige qué tiene que hacer la persona en cada anuncio. Para dar a conocer una panadería, esboza un video breve del lugar. Para orientar a quien ya la conoce, prepara una pieza que responda una pregunta frecuente. Para pedidos, muestra cómo hacerlos. Escribe una métrica útil al lado de cada boceto y compara el objetivo que ofrece Meta para esa acción.
+4. Comprueba en Ads Manager si tu cuenta muestra un indicador de diversidad creativa; los nombres de columnas y menús cambian según la cuenta.
+5. Si un conjunto marca diversidad baja, añade variantes visualmente distintas.
 
 **Por qué ayuda:** La variedad ayuda al sistema a emparejar cada pieza con quien la necesita y retrasa la fatiga creativa.
 
 **Antes de usarla:** Meta describe Andromeda en su blog de ingeniería y recomienda diversificar creativos; los nombres de menús y métricas, como un indicador de diversidad creativa, dependen de la cuenta y no se verificaron.
 
-Fuentes: [Meta Engineering: Andromeda, el motor de recuperación de anuncios](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) · [Meta for Business: diversificación creativa](https://business.meta.com/news/demystifying-creative-diversification/)
+Fuentes: [Meta Engineering: Andromeda, el motor de recuperación de anuncios](https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/) · [Meta for Business: diversificación creativa](https://business.meta.com/news/demystifying-creative-diversification/) · [Meta para empresas, objetivos de campaña](https://business-auth.facebook.com/business/ads/ad-objectives)
 
 ### Responder rápido a los leads y darles seguimiento automático
 
@@ -1780,6 +1781,22 @@ Escribe cuatro frases para atraer atención, sostener interés, mostrar un benef
 **Antes de usarla:** No atribuyas resultados ni plazos que tu ejemplo no pueda demostrar. Puedes practicar con un borrador local.
 
 Fuentes: [Mailchimp, modelo AIDA y sus cuatro etapas](https://mailchimp.com/resources/aida-model/)
+
+### Revisar cómo aparece tu negocio en Google Maps
+
+*Técnica · nivel inicial*
+
+Comprueba que tu ficha en Maps muestra datos útiles y vigentes antes de invertir en publicidad o contratar servicios de posicionamiento.
+
+1. Busca el negocio en Google Maps y abre su ficha. Anota si el teléfono, los horarios, el enlace web y la categoría coinciden con la información del negocio.
+2. Si administras el negocio, abre el Perfil de Empresa y revisa si está verificado. Corrige primero un dato que cambiaría la decisión de un cliente, como el horario del sábado.
+3. Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto.
+
+**Por qué ayuda:** Una ficha coherente ayuda a decidir si visitar o contactar el negocio y facilita corregir datos que Google puede mostrar en Maps y en la búsqueda.
+
+**Antes de usarla:** La posición en búsquedas locales puede cambiar por relevancia, distancia y notoriedad. Confirma las políticas de Google antes de editar un perfil.
+
+Fuentes: [Ayuda de Google, mejorar el posicionamiento local](https://support.google.com/business/answer/7091?hl=es)
 
 
 ## 💼 Negocio, inmobiliario y finanzas

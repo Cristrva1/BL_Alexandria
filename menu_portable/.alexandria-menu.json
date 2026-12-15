@@ -1,8 +1,8 @@
 {
   "files": {
-    "REPO_AREAS.md": "26279838:efa77360:baefd66e:97e24047:25fe36ae:666f051e:fbac4a03:5572ecd9",
-    "REPO_MENU.md": "2d42f2f4:f4e4ede6:0559b99a:a4bcce18:6e44fb3f:89ecb136:35ef92c6:47be1675",
-    "REPO_MENU_DATA.json": "699ee7fd:39893cdd:c3aead27:19a759b8:83b0c93e:176a6a9e:3243ad1e:203dcd79",
+    "REPO_AREAS.md": "1a732d48:1a319640:d2e7371f:ae85295a:62b254bc:e0c21131:45b41083:30d24706",
+    "REPO_MENU.md": "15a03566:69c39200:2603279d:e65fbc89:2c3abee1:70a80e98:c7c2ca5e:b445632b",
+    "REPO_MENU_DATA.json": "be71ea2a:ffbb11a4:87d69212:4543db19:a737919c:6609266b:a6ecab03:4bd1797d",
     "REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md": "8fb0376f:1d4900e3:843a0348:c1b4701d:5d7c18eb:82e1a4ba:1ccff6eb:cac7fd4b",
     "REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md": "7c5097f0:6a41ed99:35458f19:6bf33042:811e8176:cdd9788a:b42d24d1:fa7313b4",
     "REPO_MENU_cats/03-construir-agentes-y-coordinar-equipos-de-ia.md": "a54f75ad:b0214144:f2977095:887d4fcc:8cc08d97:f268b400:e556f4d0:60c9813a",
@@ -11,7 +11,7 @@
     "REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md": "cb57ef3a:cc9d266b:208f66fc:80d18f72:fc6c703a:ec4597f9:1d0944f1:b1a6203e",
     "REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md": "c32d7981:793d651f:2726ed00:c7c9fde9:f885da8c:5c2c89e7:a807d8b0:2d97d9c1",
     "REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md": "5b41ed26:d950f457:65a25164:4088194e:2f55d34f:da0b090d:9f43a8a0:78b5b69d",
-    "REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md": "73dcd383:862f0d36:fe9c49bc:e6fff46e:142024ff:d3c785ee:41234dc1:df5be7d6",
+    "REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md": "9a730672:e4efd850:efa84c35:9593c3ca:ca8926e4:b86777d8:43719142:f33c737e",
     "REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md": "4f0290ac:e924a254:72595737:b1eae740:30ce987f:d7ee63a7:fad59949:453cf651",
     "REPO_MENU_cats/11-generar-y-editar-im-genes-con-ia.md": "30a0f533:37541243:0ab87095:f207ba99:5f269554:a1a2a611:6b92a4c4:35e44f5d",
     "REPO_MENU_cats/12-editar-grabar-y-generar-video.md": "4873a6df:021dbccf:1dc7a797:edc9937b:366b143c:30541f0b:1b0a179c:8c4ff2e5",
@@ -34,7 +34,7 @@
     "REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md": "82b66ad9:62b3990b:69e008c2:a67bd243:5a446896:0b0013cb:eb27d840:273b16ed",
     "REPO_MENU_cats/30-video-con-c-digo-y-agentes-creativos.md": "36de55f5:a55abb31:1fd5dff2:0cd95009:281b8a5c:0db9c85a:b5ea7d08:4fdf7490",
     "REPO_MENU_cats/31-presentaciones-diagramas-y-explicaci-n-visual.md": "f3bd77cf:75140f13:90b2353a:a74682a1:c32e38c0:bf8067fb:b54e8865:5b25a0d6",
-    "REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md": "91d5eada:19e94e7f:82d3dc47:f231411e:51886748:7e2c2298:086744af:3dc04632"
+    "REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md": "b67bfb7c:18dae069:609a872e:19a478a6:10aca7f4:cc983c58:6dd9efef:1eea4480"
   },
   "version": 1
 }

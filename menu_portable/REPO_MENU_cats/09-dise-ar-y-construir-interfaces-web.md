@@ -831,7 +831,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Ejecuta el comando de inicialización de Storybook en un proyecto web de prueba y abre el servidor local.
 **Qué comprobar:** Aparecen las stories de ejemplo y puedes cambiar sus props desde el panel de controles.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `playwright`, `tailwindcss`, `mantine`, `chakra-ui`, `cypress`
+**Combina con:** `playwright`, `tailwindcss`, `mantine`, `chakra-ui`, `cypress`, `e2e`
 
 ## `swr`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=ui,typescript

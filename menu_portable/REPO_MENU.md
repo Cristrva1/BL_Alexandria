@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-14 · 989 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-15 · 990 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **989 repos** de IA y
+proyecto concreto. Tienes un menú curado de **990 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -1304,7 +1304,7 @@ Detalle: `REPO_MENU_cats/31-presentaciones-diagramas-y-explicaci-n-visual.md`
 - `reveal.js` [L|loc|E|+] — Framework veterano para crear presentaciones (slides) en HTML, con transiciones, temas, fragmentos y modo orad — tags: slides,javascript — alt: slidev,marp
 - `slidev` [A|loc|E|+] — Presentaciones para desarrolladores escritas en Markdown, con código en vivo y componentes Vue. — tags: slides,typescript — alt: marp,reveal.js
 
-### 32. Navegadores y automatización web (20)
+### 32. Navegadores y automatización web (21)
 Detalle: `REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md`
 
 - `agent-browser` [A|loc|E|+] — CLI de navegador de Vercel que entrega árboles de accesibilidad y referencias de elementos para agentes. — tags: navegador,rust — alt: playwright-cli
@@ -1313,12 +1313,13 @@ Detalle: `REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md`
 - `browser-use` [L|hyb|M|+] — Librería Python para que los LLM usen un navegador real y actúen en páginas sin selectores fijos. — tags: automation,browser,python — alt: computer-use-preview,stagehand,skyvern,playwright-mcp,browser-harness
 - `camoufox` [L|loc|M|+] — Navegador basado en Firefox para scraping y agentes que genera una identidad de dispositivo coherente en cada — tags: browser,scraping,firefox,playwright
 - `cypress` [L|loc|E|+] — Framework de pruebas end-to-end y de componentes para todo lo que corre en un navegador, con ejecución interac — tags: testing,e2e,javascript,browser — alt: webdriverio,playwright,selenium,puppeteer
+- `e2e` [L|hyb|M|+] — Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados p — tags: e2e,testing,android,ios,playwright — alt: playwright,webdriverio
 - `flaresolverr` [P|loc|E|+] — Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un Chrome automatizado y devuelve el — tags: scraping,proxy,cloudflare,docker
 - `kitesurf` [R|hyb|H|?] — Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramienta
 - `ladybird` [A|loc|D|?] — Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Ch — tags: browser,engine,cpp,independent — alt: servo
 - `lightpanda` [R|loc|E|+] — Navegador headless escrito en Zig para IA y automatización, mucho más ligero que Chrome. — tags: browser,scraping
 - `nanobrowser` [A|hyb|E|+] — Extensión de Chrome con un agente de IA que navega, hace clic y rellena formularios en tu propio navegador, co — tags: browser,agent,chrome,extension
-- `playwright` [L|hyb|M|+] — Framework de Microsoft para automatización y testing de navegadores Chromium, Firefox y WebKit, con una sola A — tags: automation,browser,typescript — alt: puppeteer,selenium,cypress,webdriverio
+- `playwright` [L|hyb|M|+] — Framework de Microsoft para automatización y testing de navegadores Chromium, Firefox y WebKit, con una sola A — tags: automation,browser,typescript — alt: puppeteer,selenium,cypress,webdriverio,e2e
 - `playwright-cli` [S|hyb|E|+] — Interfaz CLI de Playwright expuesta como SKILLs para agentes de código, que les deja automatizar el navegador — tags: browser,typescript — alt: agent-browser
 - `puppeteer` [L|loc|E|+] — Librería de Google para controlar Chrome y Firefox desde Node.js. — tags: browser,scraping,typescript — alt: playwright,selenium,cypress,webdriverio
 - `selenium` [L|loc|M|?] — Framework veterano de automatización de navegadores con soporte para casi todos los lenguajes. — tags: browser,java,python — alt: playwright,puppeteer,cypress,webdriverio
@@ -1326,7 +1327,7 @@ Detalle: `REPO_MENU_cats/32-navegadores-y-automatizaci-n-web.md`
 - `skyvern` [P|hyb|M|+] — Automatiza flujos en el navegador con LLM y visión, sin selectores frágiles. — tags: browser,automation,python — prov: openai,anthropic — alt: browser-use,stagehand,computer-use-preview
 - `stagehand` [L|hyb|E|+] — SDK de Browserbase para automatizar el navegador mezclando código con acciones en lenguaje natural. — tags: browser,agents,typescript — prov: openai,anthropic — alt: browser-use,skyvern
 - `steel-browser` [P|loc|M|+] — API de navegador autoalojable para agentes y apps: sesiones de Chrome con cookies, proxies, extensiones y repe — tags: browser,api,agents,docker
-- `webdriverio` [L|loc|M|?] — Framework de automatización de navegadores y apps móviles para Node.js basado en WebDriver, WebDriver BiDi y A — tags: testing,e2e,webdriver,mobile — alt: cypress,playwright,selenium,puppeteer
+- `webdriverio` [L|loc|M|?] — Framework de automatización de navegadores y apps móviles para Node.js basado en WebDriver, WebDriver BiDi y A — tags: testing,e2e,webdriver,mobile — alt: cypress,playwright,selenium,puppeteer,e2e
 
 ---
 

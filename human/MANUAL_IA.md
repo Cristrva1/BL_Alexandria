@@ -253,7 +253,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 
 **Cuenta y compatibilidad:** ChatGPT y API son métodos de acceso distintos. Para instrucciones duraderas usa AGENTS.md; las opciones del cliente se configuran según su superficie.
 
-**Costes:** El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación.
+**Costes:** El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación. Skydive comparte la cuota con ChatGPT Work y Codex donde está disponible. En su lanzamiento requería ChatGPT para macOS y un plan Pro en las regiones habilitadas o Business Premium.
 
 ### Mejoras después de la primera prueba
 
@@ -305,6 +305,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [Entornos de Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) · 2026-12-05
 - [OpenAI, modelos disponibles y selección en Codex CLI](https://learn.chatgpt.com/docs/models) · 2026-12-14
 - [OpenAI, despliegue de GPT-6.3 Astra por superficie](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) · 2026-12-14
+- [OpenAI, disponibilidad inicial de Skydive](https://openai.com/index/meet-skydive/) · 2026-12-15
+- [Ayuda de OpenAI, cuota de Skydive compartida con Codex y ChatGPT Work](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) · 2026-12-15
 
 <a id="claude-code"></a>
 
@@ -5054,3 +5056,15 @@ Ejecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidenc
 **Resultado esperado:** Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.
 
 Idea de partida: [Martin Fowler, refactorizar mediante cambios pequeños que conservan el comportamiento](https://refactoring.com/). Texto reescrito por Alexandría.
+
+### Preparar entrevistas antes de invertir en una idea
+
+Antes de invertir en una idea de negocio y cuando puedas hablar con algunas personas que podrían usarla.
+
+```text
+Mi idea es [idea]. Me interesa entender cómo [tipo de cliente] resuelve hoy [problema]. Mi suposición es [hipótesis]. Ayúdame a preparar una entrevista de 15 minutos. Formula cinco preguntas abiertas sobre la última vez que la persona tuvo ese problema, cómo lo resolvió y qué le costó en tiempo o esfuerzo. Señala cuáles podrían inducir una respuesta y corrígelas. Propón una tabla para anotar hechos observados, citas anónimas y dudas. Deja vacíos los resultados para completarlos con entrevistas reales.
+```
+
+**Resultado esperado:** Un guion de cinco preguntas y una tabla vacía para registrar experiencias reales.
+
+Idea de partida: [GOV.UK Service Manual, entrevistas a usuarios](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews). Texto reescrito por Alexandría.

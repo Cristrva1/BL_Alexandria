@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**989 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**990 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -39,7 +39,7 @@
 29. [🎬 Audio, transcripción, voz y música](#-29-audio-transcripción-voz-y-música) — 35
 30. [🎬 Video con código y agentes creativos](#-30-video-con-código-y-agentes-creativos) — 25
 31. [📄 Presentaciones, diagramas y explicación visual](#-31-presentaciones-diagramas-y-explicación-visual) — 12
-32. [🕷️ Navegadores y automatización web](#️-32-navegadores-y-automatización-web) — 20
+32. [🕷️ Navegadores y automatización web](#️-32-navegadores-y-automatización-web) — 21
 ## 🤖 1. Automatizar procesos y crear herramientas internas
 
 _Motores de flujos (Activepieces, Windmill, Node-RED, Huginn, Kestra, Trigger.dev) y apps internas sin código (NocoDB, ToolJet, Appsmith, Budibase). Elige primero el motor del proceso y conecta después datos, canales y modelos; para WhatsApp y atención al cliente se combinan con Evolution API, Dify y Chatwoot._ → [página de la categoría](human/categorias/01-automatizaci-n-mensajer-a-crm.md)
@@ -1716,6 +1716,7 @@ _Navegadores, librerías de pruebas y agentes que interactúan con sitios web. P
 | [Cypress](human/fichas/cypress.md) | Framework de pruebas end-to-end y de componentes para todo lo que corre en un navegador, con ejecución interactiva, recarga en vivo y depuración paso a paso. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [Selenium](human/fichas/selenium.md) | Framework veterano de automatización de navegadores con soporte para casi todos los lenguajes. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [FlareSolverr](human/fichas/flaresolverr.md) | Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un Chrome automatizado y devuelve el HTML y las cookies para otros clientes HTTP. | Sin clave propia de API de IA en la ruta básica | ⚙️ plataforma | 🟢 fácil |
+| [e2e](human/fichas/e2e.md) | Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [WebdriverIO](human/fichas/webdriverio.md) | Framework de automatización de navegadores y apps móviles para Node.js basado en WebDriver, WebDriver BiDi y Appium, con servidor MCP para asistentes de IA. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 
 ### Herramientas de navegación para agentes
