@@ -1,0 +1,5 @@
+# Las publicaciones y fuentes de texto se reproducen con LF en todos los sistemas.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary

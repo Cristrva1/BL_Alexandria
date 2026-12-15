@@ -1,21 +1,15 @@
 from __future__ import annotations
 
-import subprocess
 from pathlib import Path
+
+from repo_intelligence.tools.process import Outcome, run_tool
 
 
 def git(repo: Path, *args: str) -> str:
-    result = subprocess.run(
-        ["git", *args],
-        cwd=repo,
-        check=False,
-        text=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
-    if result.returncode != 0:
+    status, output = run_tool(["git", *args], repo)
+    if status != Outcome.OK:
         return ""
-    return result.stdout.strip()
+    return output.decode("utf8", errors="replace").strip()
 
 
 def is_git_repo(path: Path) -> bool:
@@ -33,7 +27,8 @@ def branch(repo: Path) -> str | None:
 
 
 def dirty(repo: Path) -> bool:
-    return bool(git(repo, "status", "--porcelain"))
+    status, output = run_tool(["git", "status", "--porcelain"], repo)
+    return status != Outcome.OK or bool(output.strip())
 
 
 def remotes(repo: Path) -> list[str]:

@@ -26,6 +26,8 @@ from repo_intelligence.core.taxonomy import build_areas, goal_memberships
 from repo_intelligence.core.catalog import is_public_repo, read_indices
 from pathlib import Path
 
+from repo_intelligence.core.publication import MENU, staged_publication
+
 # ---------------------------------------------------------------------------
 # Documented entry commands
 # ---------------------------------------------------------------------------
@@ -60,7 +62,7 @@ _ROLE_ICON = {
     "skill": "S", "directory": "D", "app": "A",
 }
 _EXEC_ICON = {"local": "loc", "cloud": "cld", "hybrid": "hyb"}
-_SETUP_ICON = {"easy": "E", "medium": "M", "heavy": "H"}
+_SETUP_ICON = {"easy": "E", "medium": "M", "heavy": "H", "hard": "D"}
 _CONF_ICON = {"ok": "+", "verify": "~", "clone": "?"}
 _TOOL_LABEL = {
     "claude-code": "Claude Code",
@@ -174,15 +176,7 @@ def export_menu(project_root: Path, output_dir: Path | None = None) -> dict:
         r["_install_conf"] = conf
         r["_install_note"] = note
 
-    out = output_dir or (project_root / "menu_portable")
-    cats_dir = out / "REPO_MENU_cats"
-    if out.exists():
-        # Clear previous cats but keep the dir.
-        for f in cats_dir.glob("*.md"):
-            f.unlink()
-    out.mkdir(parents=True, exist_ok=True)
-    cats_dir.mkdir(parents=True, exist_ok=True)
-
+    destination = output_dir or (project_root / "menu_portable")
     # Group repos by category number. cat=0 means uncategorized.
     by_cat: dict[int, list[dict]] = {}
     for rid, r in merged.items():
@@ -192,23 +186,26 @@ def export_menu(project_root: Path, output_dir: Path | None = None) -> dict:
 
     cat_meta = {c["num"]: c for c in categories}
 
-    _write_entry(out, scan, merged, by_cat, cat_meta, recipes, model_guidance)
-    _write_category_files(cats_dir, by_cat, cat_meta)
-    _write_json_mirror(out, scan, merged, by_cat, cat_meta, recipes, model_guidance)
-    areas=build_areas(scan,[r for r in merged.values() if int(r.get("cat") or 0)>0 and not r.get("alias_of")])
-    if areas:
-        tech=[c for c in categories if int(c.get("num") or 0)>0]
-        lines=["# Categorías y subcategorías prácticas", "", f"{sum(len(a['topics']) for a in areas)} subcategorías prácticas en {len(areas)} áreas. El índice técnico tiene {len(tech)} categorías y {sum(len(c.get('subs', [])) for c in tech)} subcategorías técnicas.", "", "Mapa portable por tareas. Cada id conserva su ficha en REPO_MENU_DATA.json y su sección técnica en REPO_MENU_cats/.", "", "Los recuentos por área pueden solaparse: no equivalen a proyectos distintos.", ""]
-        for area in areas:
-            lines += ["## "+area["title"], "", area["description"], ""]
-            for topic in area["topics"]:
-                lines += ["### "+topic["title"], "", topic["description"], "", ", ".join("`"+rid+"`" for rid in topic["repo_ids"]), ""]
-        (out/"REPO_AREAS.md").write_text("\n".join(lines),encoding="utf8")
-        entry=out/"REPO_MENU.md"
-        entry.write_text(entry.read_text(encoding="utf8").replace("\n", "\n\n[Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).\n",1),encoding="utf8")
+    with staged_publication(destination, MENU) as out:
+        cats_dir = out / "REPO_MENU_cats"
+        cats_dir.mkdir()
+        _write_entry(out, scan, merged, by_cat, cat_meta, recipes, model_guidance)
+        _write_category_files(cats_dir, by_cat, cat_meta)
+        _write_json_mirror(out, scan, merged, by_cat, cat_meta, recipes, model_guidance)
+        areas=build_areas(scan,[r for r in merged.values() if int(r.get("cat") or 0)>0 and not r.get("alias_of")])
+        if areas:
+            tech=[c for c in categories if int(c.get("num") or 0)>0]
+            lines=["# Categorías y subcategorías prácticas", "", f"{sum(len(a['topics']) for a in areas)} subcategorías prácticas en {len(areas)} áreas. El índice técnico tiene {len(tech)} categorías y {sum(len(c.get('subs', [])) for c in tech)} subcategorías técnicas.", "", "Mapa portable por tareas. Cada id conserva su ficha en REPO_MENU_DATA.json y su sección técnica en REPO_MENU_cats/.", "", "Los recuentos por área pueden solaparse: no equivalen a proyectos distintos.", ""]
+            for area in areas:
+                lines += ["## "+area["title"], "", area["description"], ""]
+                for topic in area["topics"]:
+                    lines += ["### "+topic["title"], "", topic["description"], "", ", ".join("`"+rid+"`" for rid in topic["repo_ids"]), ""]
+            (out/"REPO_AREAS.md").write_text("\n".join(lines),encoding="utf8", newline="\n")
+            entry=out/"REPO_MENU.md"
+            entry.write_text(entry.read_text(encoding="utf8").replace("\n", "\n\n[Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).\n",1),encoding="utf8", newline="\n")
 
     return {
-        "output_dir": str(out),
+        "output_dir": str(destination),
         "repos": len(merged),
         "categories": len([c for c in by_cat if c != 0]),
         "files": 1 + len([c for c in by_cat if c != 0]) + 1 + bool(areas),
@@ -266,7 +263,7 @@ def _write_entry(out: Path, scan: dict, merged: dict, by_cat: dict,
     lines.append("")
     lines.append("LEYENDA de columnas del índice:")
     lines.append("`role`: P=plataforma R=runtime L=librería S=skill D=catálogo A=app")
-    lines.append("`exec`: loc=local cld=cloud hyb=híbrido · `setup`: E=easy M=medium H=heavy")
+    lines.append("`exec`: loc=local cld=cloud hyb=híbrido · `setup`: E=easy M=medium H=heavy D=difícil (hard)")
     lines.append("`inst`: +=documentado ~=revisar ?=consultar fuente")
     lines.append("`tags` / `prov` / `tools` (`agent_tools`): solo si el repo los declara")
     lines.append("`alt`: repos sustitutos (elige uno)")
@@ -351,7 +348,7 @@ def _write_entry(out: Path, scan: dict, merged: dict, by_cat: dict,
     lines.append("> La revisión es documental. Ni el comando ni la primera prueba se ejecutaron en los proyectos de terceros.")
     lines.append("")
 
-    (out / "REPO_MENU.md").write_text("\n".join(lines), encoding="utf-8")
+    (out / "REPO_MENU.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 
 def _compact_line(r: dict) -> str:
@@ -397,7 +394,7 @@ def _write_category_files(cats_dir: Path, by_cat: dict, cat_meta: dict) -> None:
         for r in repos:
             lines.append(_detail_block(r))
             lines.append("")
-        (cats_dir / f"{num:02d}-{slug}.md").write_text("\n".join(lines), encoding="utf-8")
+        (cats_dir / f"{num:02d}-{slug}.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 
 def _detail_block(r: dict) -> str:
@@ -524,5 +521,5 @@ def _write_json_mirror(out: Path, scan: dict, merged: dict, by_cat: dict,
         ],
     }
     (out / "REPO_MENU_DATA.json").write_text(
-        json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
     )

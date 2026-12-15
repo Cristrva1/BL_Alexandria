@@ -1,10 +1,7 @@
-from __future__ import annotations
-
-import subprocess
 from pathlib import Path
 
+from repo_intelligence.tools.process import Outcome, produce_artifact
 
-def pack_repo(repo: Path, output: Path) -> int:
-    output.parent.mkdir(parents=True, exist_ok=True)
-    result = subprocess.run(["repomix", "--output", str(output)], cwd=repo, check=False)
-    return result.returncode
+
+def pack_repo(repo: Path, output: Path) -> Outcome:
+    return produce_artifact(output, lambda path: ["repomix", "--output", str(path)], repo)

@@ -1,13 +1,11 @@
-from __future__ import annotations
-
-import subprocess
 from pathlib import Path
 
+from repo_intelligence.tools.process import Outcome, run_tool
 
-def analyze_repo(repo: Path, force: bool = False) -> int:
+
+def analyze_repo(repo: Path, force: bool = False) -> Outcome:
     args = ["gitnexus", "analyze"]
     if force:
         args.append("--force")
     args.append(".")
-    result = subprocess.run(args, cwd=repo, check=False)
-    return result.returncode
+    return run_tool(args, repo)[0]

@@ -4,7 +4,8 @@ Uso:
     uv run python scripts/validar_biblioteca_drive.py <copia_local_de_la_biblioteca>
         [--corridas-desde AAAA-MM-DD] [--terminos-privados archivo.txt] [--json informe.json]
 
-Sale con código 1 si hay errores. Los avisos no bloquean.
+Sale con código 1 si hay errores. Las coincidencias privadas pasan a private_review
+y quedan fuera de to_review hasta corregir y validar de nuevo.
 """
 from __future__ import annotations
 
@@ -76,6 +77,7 @@ class Ficha:
     meta: dict
     body: str
     fences_closed: bool = True
+    public_lines: list[str] = field(default_factory=list, repr=False)
 
 
 @dataclass
@@ -85,6 +87,7 @@ class Report:
     fichas: list = field(default_factory=list)
     stats: dict = field(default_factory=dict)
     to_review: list = field(default_factory=list)
+    private_review: list = field(default_factory=list)
 
     def err(self, where, msg):
         self.errors.append(f"{where}: {msg}")
@@ -119,10 +122,11 @@ def parse_meta(block_lines):
             continue
         key, sep, value = raw.partition(":")
         if not sep:
-            meta.setdefault("_malformed", []).append(raw)
+            meta["_malformed"] = True
             continue
         key = key.strip()
-        meta[key] = value.strip()
+        if key in KEYS:
+            meta[key] = value.strip()
         order.append(key)
     meta["_order"] = order
     return meta
@@ -148,9 +152,12 @@ def parse_file(path: Path, rel: str, rep: Report):
     for idx, (n, line) in enumerate(heads):
         m = HEAD_RE.match(line)
         if not m:
-            rep.err(f"{rel}:{n}", f"encabezado de ficha inválido: {line[:80]!r}")
+            rep.err(f"{rel}:{n}", "encabezado de ficha inválido")
             continue
         fid = m.group(1)
+        if not ID_RE.fullmatch(fid):
+            rep.err(f"{rel}:{n}", "ID con formato inválido")
+            continue
         headings.append((fid, n))
         end = heads[idx + 1][0] - 1 if idx + 1 < len(heads) else len(lines)
         chunk = lines[n:end]
@@ -168,8 +175,11 @@ def parse_file(path: Path, rel: str, rep: Report):
             rep.err(f"{rel}:{n} {fid}", "falta el cierre ``` del bloque ficha")
         meta = parse_meta(chunk[j + 1:k])
         body = "\n".join(chunk[k + 1:])
+        public_end = next((i for i, (_, value, fenced) in enumerate(marked[n + k:end], n + k)
+                           if not fenced and value.strip().startswith("**Notas privadas:**")), end)
         fichas.append(Ficha(fid, m.group(2).strip(), rel, n, meta, body,
-                            fences_closed=k < len(chunk) and not open_ficha_fence))
+                            fences_closed=k < len(chunk) and not open_ficha_fence,
+                            public_lines=lines[n - 1:public_end]))
     return fichas, headings
 
 
@@ -182,29 +192,29 @@ def check_ficha(f: Ficha, rep: Report, private_terms):
     if missing:
         rep.err(where, "faltan claves: " + ", ".join(missing))
     if meta.get("_malformed"):
-        rep.err(where, f"líneas sin 'clave: valor' en el bloque: {meta['_malformed'][:2]}")
+        rep.err(where, "líneas sin 'clave: valor' en el bloque")
     extra = [k for k in meta["_order"] if k not in KEYS]
     if extra:
-        rep.warn(where, "claves desconocidas: " + ", ".join(extra))
+        rep.warn(where, f"claves desconocidas: {len(extra)}")
     if meta.get("id") and meta["id"] != f.id:
-        rep.err(where, f"el id del bloque ({meta['id']}) no coincide con el encabezado")
+        rep.err(where, "el id del bloque no coincide con el encabezado")
     for key, allowed in ALLOWED.items():
         if key in meta and meta[key] not in allowed:
-            rep.err(where, f"{key}={meta[key]!r} no es un valor permitido")
+            rep.err(where, f"{key} no es un valor permitido")
     for r in meta.get("riesgo", "").split():
         if r not in RIESGOS:
-            rep.err(where, f"riesgo {r!r} no permitido")
+            rep.err(where, "riesgo no permitido")
     for key in ("publicado", "capturado"):
         v = meta.get(key, "")
         if v and not DATE_RE.match(v):
-            rep.err(where, f"{key}={v!r} no es AAAA-MM-DD")
+            rep.err(where, f"{key} no es AAAA-MM-DD")
     if not meta.get("capturado") and not meta.get("legado"):
         rep.err(where, "falta 'capturado' en una ficha nueva")
     fuente = meta.get("fuente", "")
     if fuente:
         derived = id_from_url(fuente)
         if derived and derived != f.id:
-            rep.err(where, f"el ID no corresponde a la fuente (debería ser {derived})")
+            rep.err(where, "el ID no corresponde a la fuente")
         if not derived and not f.id.startswith("MSG-"):
             rep.warn(where, "no se puede derivar un ID de la fuente")
     elif not f.id.startswith("MSG-"):
@@ -212,24 +222,28 @@ def check_ficha(f: Ficha, rep: Report, private_terms):
     repos = meta.get("repos", "").split()
     for r in repos:
         if not REPO_RE.match(r):
-            rep.err(where, f"repo {r!r} no tiene forma owner/repo")
+            rep.err(where, "repo no tiene forma owner/repo")
     for u in meta.get("enlaces", "").split() + meta.get("fuentes_extra", "").split():
         if not u.startswith("http"):
-            rep.err(where, f"enlace {u!r} no es una URL")
+            rep.err(where, "enlace no es una URL")
     declared = {r.lower() for r in repos}
     in_body = {f"{o}/{re.sub(r'.git$', '', n)}".lower().rstrip(".")
-               for o, n in GH_URL_RE.findall(f.body) if o.lower() not in GH_RESERVED}
+               for o, n in GH_URL_RE.findall(f.body.split("**Notas privadas:**")[0]) if o.lower() not in GH_RESERVED}
     undeclared = sorted(in_body - declared)
     if undeclared:
-        rep.warn(where, "repos en el texto que faltan en 'repos': " + ", ".join(undeclared[:5]))
+        rep.warn(where, f"repos en el texto que faltan en 'repos': {len(undeclared)}")
     if STATUS_RE.search(f.body):
         rep.warn(where, "el texto marca estados de Alexandría (lo lleva Codex)")
-    if private_terms:
-        public_part = f.body.split("**Notas privadas:**")[0]
-        hits = [t for t in private_terms
-                if re.search(rf"(?<![\w]){re.escape(t)}(?![\w])", public_part, re.IGNORECASE)]
-        if hits:
-            rep.warn(where, "términos privados fuera de 'Notas privadas': " + ", ".join(hits[:3]))
+    count = 0
+    for offset, line in enumerate(f.public_lines):
+        for pattern in private_terms:
+            for match in pattern.finditer(line):
+                if not count:
+                    position = f"{f.line + offset}:{match.start() + 1}"
+                count += 1
+    if count:
+        rep.warn(where, f"PRIV-01 términos privados fuera de 'Notas privadas': {count}, primera posición {position}")
+    return bool(count)
 
 
 def parse_run(path: Path, rel: str, rep: Report):
@@ -251,21 +265,32 @@ def parse_run(path: Path, rel: str, rep: Report):
     return rows
 
 
+def _counts(values, allowed):
+    return dict(Counter(value if value in allowed else "inválido" for value in values))
+
+
 def build_stats(fichas, per_cat, repo_owners, run_rows):
     return {
         "fichas": len(fichas),
         "por_categoria": dict(sorted(per_cat.items())),
-        "responsable": dict(Counter(f.meta.get("responsable", "") for f in fichas)),
-        "contenido": dict(Counter(f.meta.get("contenido", "") for f in fichas)),
-        "riesgo": dict(Counter(r for f in fichas for r in f.meta.get("riesgo", "").split())),
+        "responsable": _counts((f.meta.get("responsable") for f in fichas), ALLOWED["responsable"]),
+        "contenido": _counts((f.meta.get("contenido") for f in fichas), ALLOWED["contenido"]),
+        "riesgo": _counts((r for f in fichas for r in f.meta.get("riesgo", "").split()), RIESGOS),
         "repos_unicos": len(repo_owners),
         "repos_en_varias_fichas": sum(len(owners) > 1 for owners in repo_owners.values()),
-        "corridas": dict(Counter(r["decision"] for r in run_rows)),
+        "corridas": _counts((r["decision"] for r in run_rows), DECISIONES),
     }
 
 
 def validate(root: Path, since: str | None = None, private_terms=()):
     rep = Report()
+    terms = sorted({t.strip() for t in private_terms if t.strip()}, key=len, reverse=True)
+    patterns = [re.compile(rf"(?<!\w){re.escape(term)}(?!\w)", re.I) for term in terms]
+    redact = re.compile("|".join(map(re.escape, terms)), re.I) if terms else None
+
+    def safe(value):
+        return redact.sub("[…]", value) if redact and isinstance(value, str) else value
+
     for name in ("00_LEEME_PROTOCOLO.md", "00_INDICE.md"):
         if not (root / name).is_file():
             rep.err(name, "falta en la raíz")
@@ -289,9 +314,11 @@ def validate(root: Path, since: str | None = None, private_terms=()):
         fichas.extend(found)
         per_cat["/".join(parts[:2])] += len(found)
     valid_by_ref = {}
+    restricted = set()
     for f in fichas:
         before = len(rep.errors)
-        check_ficha(f, rep, private_terms)
+        if check_ficha(f, rep, patterns):
+            restricted.add((f.id, f.file))
         valid_by_ref[f.id, f.file] = f.fences_closed and len(rep.errors) == before
     duplicate_ids = set()
     for fid, locations in locations_by_id.items():
@@ -321,26 +348,37 @@ def validate(root: Path, since: str | None = None, private_terms=()):
                 before = len(rep.errors)
                 valid_ficha = True
                 if decision not in DECISIONES:
-                    rep.err(where, f"decisión {decision!r} no permitida")
+                    rep.err(where, "decisión no permitida")
                 if fid and not ID_RE.match(fid):
-                    rep.err(where, f"ID {fid!r} con formato inválido")
+                    rep.err(where, "ID con formato inválido")
                 if decision in ("nueva", "fusion"):
-                    target = root / archivo if archivo else None
                     ref = (fid, archivo)
-                    if not target or not target.is_file():
-                        rep.err(where, f"{fid}: el archivo {archivo!r} no existe")
-                    elif ref not in valid_by_ref:
-                        rep.err(where, f"{fid}: no aparece en {archivo}")
+                    if ref not in valid_by_ref:
+                        rep.err(where, "el archivo no existe o no contiene la ficha indicada")
                     else:
                         valid_ficha = valid_by_ref[ref] and fid not in duplicate_ids
                 run_rows.append({"run": rel, "id": fid, "decision": decision, "archivo": archivo,
                                  "estado": state, "valida": valid_ficha and len(rep.errors) == before})
     if since:
-        rep.to_review = [r for r in run_rows if Path(r["run"]).name[:10] >= since
-                         and r["decision"] in ("nueva", "fusion") and r["estado"] == "estado: terminada"
-                         and r["valida"]]
+        for row in run_rows:
+            if (Path(row["run"]).name[:10] >= since and row["decision"] in ("nueva", "fusion")
+                    and row["estado"] == "estado: terminada" and row["valida"]):
+                sanitized = {key: safe(value) for key, value in row.items()}
+                if (row["id"], row["archivo"]) in restricted or sanitized != row:
+                    rep.private_review.append(sanitized)
+                else:
+                    rep.to_review.append(row)
+    rep.errors = [safe(error) for error in rep.errors]
+    rep.warnings = [safe(warning) for warning in rep.warnings]
     rep.fichas = fichas
     rep.stats = build_stats(fichas, per_cat, repo_owners, run_rows)
+    if redact:
+        for category, counts in rep.stats.items():
+            if isinstance(counts, dict):
+                sanitized_counts = Counter()
+                for key, count in counts.items():
+                    sanitized_counts[safe(key)] += count
+                rep.stats[category] = dict(sanitized_counts)
     return rep
 
 
@@ -359,7 +397,11 @@ def main(argv=None):
         rep.err("--terminos-privados", "el archivo falta o no se puede leer como UTF-8")
     else:
         terms = [line.strip() for line in lines if line.strip()]
-        rep = validate(args.root, args.since, terms)
+        try:
+            rep = validate(args.root, args.since, terms)
+        except (OSError, UnicodeError):
+            rep = Report(stats=build_stats((), {}, {}, ()))
+            rep.err("biblioteca", "no se puede leer la copia en UTF-8")
     print(json.dumps(rep.stats, ensure_ascii=False, indent=1))
     print(f"\nErrores: {len(rep.errors)} · Avisos: {len(rep.warnings)}")
     for e in rep.errors[:50]:
@@ -367,11 +409,15 @@ def main(argv=None):
     for w in rep.warnings[:30]:
         print("  aviso", w)
     if args.since:
-        print(f"\nFichas a revisar desde {args.since}: {len(rep.to_review)}")
+        print(f"\nFichas a revisar: {len(rep.to_review)} · Revisión privada: {len(rep.private_review)}")
     if args.json:
-        args.json.write_text(json.dumps({
-            "stats": rep.stats, "errors": rep.errors, "warnings": rep.warnings, "to_review": rep.to_review,
-        }, ensure_ascii=False, indent=1), encoding="utf-8")
+        report = {"stats": rep.stats, "errors": rep.errors, "warnings": rep.warnings,
+                  "to_review": rep.to_review, "private_review": rep.private_review}
+        try:
+            args.json.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+        except OSError:
+            print("ERROR: no se pudo escribir el informe")
+            return 1
     return 1 if rep.errors else 0
 
 
