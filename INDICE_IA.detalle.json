@@ -509,7 +509,8 @@
     "review": "documented",
     "sources": [
      "https://github.com/activepieces/activepieces/blob/main/README.md",
-     "https://www.activepieces.com/docs/mcp/overview"
+     "https://www.activepieces.com/docs/mcp/overview",
+     "https://www.activepieces.com/blog/activepieces-tutorial-for-building-your-first-workflow"
     ],
     "source_blob_sha": "a0b8adff34d2909d02480a2ed61a13b4e87a2ce4",
     "antigravity": "connector"
@@ -532,7 +533,16 @@
     "command_status": "documented",
     "source": "https://github.com/activepieces/activepieces/blob/main/docs/install/options/docker.mdx",
     "note": "Comando copiado literalmente de la documentación del repositorio (sección «Install»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-11-16",
+    "browser_url": "https://cloud.activepieces.com/sign-up",
+    "browser_source": "https://www.activepieces.com/blog/activepieces-tutorial-for-building-your-first-workflow",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "Necesitas una cuenta de Activepieces Cloud. Comprueba los límites del plan. Deja la primera prueba en borrador, sin conectar servicios ni activar envíos.",
+    "browser_first_try": {
+     "action": "En Flows, crea un flujo de prueba y elige el evento que debería iniciarlo. Déjalo sin publicar",
+     "success": "El editor muestra el primer bloque y permite añadir el siguiente paso",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Crea un flujo con un disparador de prueba y una acción de texto",
    "first_try": {
@@ -20565,7 +20575,8 @@
     "review": "documented",
     "sources": [
      "https://github.com/simstudioai/sim/blob/main/README.md",
-     "https://antigravity.google/docs/ide-mcp"
+     "https://antigravity.google/docs/ide-mcp",
+     "https://docs.sim.ai/chat/workflows"
     ],
     "source_blob_sha": "34285fdc9b221385f4b04cc57ba3fe8ee0a65840",
     "antigravity": "connector"
@@ -20590,7 +20601,16 @@
     "command_status": "documented",
     "source": "https://github.com/simstudioai/sim/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "browser_url": "https://www.sim.ai/login",
+    "browser_source": "https://docs.sim.ai/chat/workflows",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "Sim solicita una cuenta y permisos para el espacio de trabajo. La generación con IA puede consumir créditos. Revisa el plan antes de empezar.",
+    "browser_first_try": {
+     "action": "En un espacio de prueba, pide un borrador de flujo que clasifique un texto ficticio en dos categorías sin conectar aplicaciones ni publicarlo",
+     "success": "El editor muestra los pasos y las conexiones del flujo para revisarlos antes de ejecutarlo",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Construye un flujo visual que recibe texto, lo resume y registra la salida",
    "first_try": {
@@ -40797,7 +40817,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/langfuse/langfuse/blob/main/README.md"
+     "https://github.com/langfuse/langfuse/blob/main/README.md",
+     "https://langfuse.com/docs/demo"
     ],
     "source_blob_sha": "bd8a1cf07920249a10cca128aa0349559b3b0443",
     "antigravity": "connector"
@@ -40822,7 +40843,16 @@
     "command_status": "documented",
     "source": "https://github.com/langfuse/langfuse/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "browser_url": "https://langfuse.com/cloud/demo",
+    "browser_source": "https://langfuse.com/docs/demo",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "La demostración es compartida y puede pedir inicio de sesión. Revisa solo los ejemplos que ofrece el proyecto. No introduzcas datos privados ni claves.",
+    "browser_first_try": {
+     "action": "En la demostración, abre una ejecución de ejemplo e identifica una llamada al modelo",
+     "success": "Puedes distinguir los pasos de la ejecución y consultar cuánto duró la llamada",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Registra una llamada de prueba y abre su traza para revisar entrada, salida y duración",
    "first_try": {
@@ -48035,7 +48065,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/duckdb/duckdb/blob/main/README.md"
+     "https://github.com/duckdb/duckdb/blob/main/README.md",
+     "https://duckdb.org/2021/10/29/duckdb-wasm"
     ],
     "source_blob_sha": "f9cd154ac7c41b49784cc66e659d60412d468fce",
     "antigravity": "not_documented"
@@ -48057,7 +48088,16 @@
     "command_status": "readme",
     "source": "https://duckdb.org/docs/installation/",
     "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-11-16",
+    "browser_url": "https://shell.duckdb.org/",
+    "browser_source": "https://duckdb.org/2021/10/29/duckdb-wasm",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "La consola ejecuta DuckDB con WebAssembly en el navegador. La consulta de ejemplo no necesita cuenta, servidor de datos ni archivos.",
+    "browser_first_try": {
+     "action": "Escribe SELECT 2 + 3 AS total; en la consola y pulsa Intro",
+     "success": "La consulta devuelve una fila con el valor 5 en la columna total",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Abre un CSV ficticio y consulta el total de registros y una suma por categoría",
    "first_try": {
@@ -48908,7 +48948,8 @@
     "sources": [
      "https://github.com/ollama/ollama/blob/main/README.md",
      "https://docs.ollama.com/integrations/claude-code",
-     "https://docs.ollama.com/integrations/codex"
+     "https://docs.ollama.com/integrations/codex",
+     "https://docs.ollama.com/faq"
     ],
     "source_blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
     "antigravity": "not_documented"
@@ -48932,7 +48973,13 @@
     "command_status": "documented",
     "source": "https://github.com/ollama/ollama/blob/main/README.md",
     "note": "Comando copiado literalmente de el README (sección «Python»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-11-16",
+    "local_requirements": {
+     "source": "https://docs.ollama.com/faq",
+     "checked_at": "2026-12-14",
+     "note": "La ejecución puede usar solo CPU. Una vez cargado el modelo, revisa en ollama ps si se aloja por completo en la memoria del sistema o se reparte con la GPU.",
+     "cpu_supported": true
+    }
    },
    "first_step": "Descarga un modelo pequeño y formula una pregunta antes de conectarlo a un agente",
    "first_try": {
@@ -50550,10 +50597,19 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/janhq/jan/blob/main/README.md"
+     "https://github.com/janhq/jan/blob/main/README.md",
+     "https://docs.jan.ai/desktop/troubleshooting",
+     "https://www.jan.ai/post/offline-chatgpt-alternative"
     ],
     "source_blob_sha": "3df69d83a5c522ac6ff3b3ecedabca8186d12e4a",
-    "antigravity": "not_documented"
+    "antigravity": "not_documented",
+    "offline": {
+     "status": "verified",
+     "source": "https://www.jan.ai/post/offline-chatgpt-alternative",
+     "checked_at": "2026-12-14",
+     "scope": "Chat de escritorio con un modelo local ya descargado. No incluye proveedores remotos, búsqueda web ni herramientas externas.",
+     "verification": "documentation"
+    }
    },
    "getting_started": {
     "kind": "source",
@@ -50575,7 +50631,13 @@
     "command_status": "documented",
     "source": "https://github.com/janhq/jan/blob/main/README.md",
     "note": "Comando copiado literalmente de el README (sección «Run with Make»); revisado el 2026-11-16, no ejecutado por Alexandría. Adapta rutas, puertos y variables a tu entorno y sigue el resto de la guía original.",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-11-16",
+    "local_requirements": {
+     "source": "https://docs.jan.ai/desktop/troubleshooting",
+     "checked_at": "2026-12-14",
+     "note": "Jan recomienda elegir un modelo que ocupe menos del 80 % de la RAM disponible. En un equipo de 8 GB orienta a modelos de menos de 6 GB. Comprueba la compatibilidad del procesador.",
+     "model_memory_fraction_below": 0.8
+    }
    },
    "first_step": "Desde la app descarga un modelo pequeño y prueba una conversación local",
    "first_try": {
@@ -51886,7 +51948,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md"
+     "https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md",
+     "https://docs.anythingllm.com/installation-desktop/system-requirements"
     ],
     "source_blob_sha": "0623b8f086924fb2330207984728c0cccf690452",
     "antigravity": "not_documented"
@@ -51910,7 +51973,14 @@
     "command_status": "readme",
     "source": "https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md",
     "note": "Sin comando de instalación literal en el README ni en la documentación revisada el 2026-11-16: ver README oficial. No se deduce ningún comando por el nombre del repo.",
-    "checked_at": "2026-11-16"
+    "checked_at": "2026-11-16",
+    "local_requirements": {
+     "source": "https://docs.anythingllm.com/installation-desktop/system-requirements",
+     "checked_at": "2026-12-14",
+     "note": "La guía de escritorio recomienda 16 GB de RAM y una CPU de ocho núcleos para la experiencia básica. El modelo y el procesamiento de documentos cambian el consumo.",
+     "recommended_ram_gb": 16,
+     "recommended_cpu_cores": 8
+    }
    },
    "first_step": "Crea un workspace con un PDF corto y consulta un dato presente en él",
    "first_try": {
@@ -64522,7 +64592,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/streamlit/streamlit/blob/develop/README.md"
+     "https://github.com/streamlit/streamlit/blob/develop/README.md",
+     "https://docs.streamlit.io/get-started/installation/streamlit-playground"
     ],
     "source_blob_sha": "538fbc83c14f80cfd58fdcaf866573dd8a7b93d7",
     "antigravity": "host"
@@ -64547,7 +64618,16 @@
     "command_status": "documented",
     "source": "https://github.com/streamlit/streamlit/blob/develop/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "browser_url": "https://streamlit.io/playground",
+    "browser_source": "https://docs.streamlit.io/get-started/installation/streamlit-playground",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "La versión de prueba tiene funciones limitadas y requiere un navegador de computadora. No está indicada para móvil o tableta. Puedes probar el editor sin desplegar una aplicación ni conectar cuentas externas.",
+    "browser_first_try": {
+     "action": "En el editor del Playground añade la línea st.write(2 + 3) y ejecuta el ejemplo",
+     "success": "La vista previa muestra el número 5",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Crea una app con un control y una tabla de ejemplo y comprueba que la interacción actualiza la vista",
    "first_try": {
@@ -65323,7 +65403,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md"
+     "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md",
+     "https://docs.comfy.org/installation/system_requirements"
     ],
     "source_blob_sha": "27bb751186bec902e59a61c0e1869f704144de72",
     "antigravity": "not_documented"
@@ -65348,7 +65429,15 @@
     "command_status": "documented",
     "source": "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "local_requirements": {
+     "source": "https://docs.comfy.org/installation/system_requirements",
+     "checked_at": "2026-12-14",
+     "note": "La edición portátil de Windows ofrece una ruta en CPU, más lenta. Comprueba el modelo y la memoria que necesita antes de descargarlo. La ruta en CPU no garantiza que quepa en tu equipo.",
+     "cpu_only_os": [
+      "windows"
+     ]
+    }
    },
    "first_step": "Carga un workflow mínimo y conecta modelo, prompt, sampler y guardado",
    "first_try": {
@@ -68374,7 +68463,9 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/ggml-org/whisper.cpp/blob/master/README.md"
+     "https://github.com/ggml-org/whisper.cpp/blob/master/README.md",
+     "https://ggml.ai/whisper.cpp/",
+     "https://github.com/ggml-org/whisper.cpp#memory-usage"
     ],
     "source_blob_sha": "2717ce978e086bc492b76f1a0a1737b31f530966",
     "antigravity": "not_documented"
@@ -68399,7 +68490,27 @@
     "command_status": "documented",
     "source": "https://github.com/ggml-org/whisper.cpp/blob/master/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "browser_url": "https://ggml.ai/whisper.cpp/",
+    "browser_source": "https://ggml.ai/whisper.cpp/",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "La demostración descarga un modelo y usa el navegador para transcribir. Necesitas compatibilidad con WebAssembly SIMD. Puedes probar el audio de ejemplo sin usar el micrófono ni registrar una cuenta.",
+    "browser_first_try": {
+     "action": "Elige un modelo pequeño en inglés, carga la muestra jfk.wav y pulsa Transcribe",
+     "success": "Aparece texto en inglés que corresponde al audio de muestra",
+     "execution": "proposed_not_executed"
+    },
+    "local_requirements": {
+     "source": "https://github.com/ggml-org/whisper.cpp#memory-usage",
+     "checked_at": "2026-12-14",
+     "note": "El autor admite CPU y estima unos 388 MB de memoria para el modelo base, con 142 MiB en disco. Reserva espacio adicional para el sistema, los archivos y la aplicación.",
+     "cpu_only_os": [
+      "windows",
+      "mac_arm",
+      "mac_intel",
+      "linux"
+     ]
+    }
    },
    "first_step": "Transcribe una grabación propia corta y compara nombres y números con el audio",
    "first_try": {
@@ -68828,7 +68939,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/SYSTRAN/faster-whisper/blob/master/README.md"
+     "https://github.com/SYSTRAN/faster-whisper/blob/master/README.md",
+     "https://github.com/SYSTRAN/faster-whisper#small-model-on-cpu"
     ],
     "source_blob_sha": "e4e7c6f33eedca15e01c7cd93b3aca512d961ec0",
     "antigravity": "not_documented"
@@ -68854,7 +68966,13 @@
     "command_status": "documented",
     "source": "https://github.com/SYSTRAN/faster-whisper/blob/master/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "local_requirements": {
+     "source": "https://github.com/SYSTRAN/faster-whisper#small-model-on-cpu",
+     "checked_at": "2026-12-14",
+     "note": "En la prueba publicada con el modelo small y precisión int8, la ejecución en CPU usó 1477 MB de RAM. Es una medición de referencia que cambia con el modelo y el lote.",
+     "cpu_supported": true
+    }
    },
    "first_step": "Transcribe un clip corto con una configuración adecuada al equipo y compara salida y tiempo",
    "first_try": {
@@ -80110,7 +80228,8 @@
     "checked_at": "2026-11-15",
     "review": "documented",
     "sources": [
-     "https://github.com/slidevjs/slidev/blob/main/README.md"
+     "https://github.com/slidevjs/slidev/blob/main/README.md",
+     "https://sli.dev/guide/"
     ],
     "source_blob_sha": "abb4ce972da9a25eda5e30dd5bfc587cddf7b7fd",
     "antigravity": "not_documented"
@@ -80135,7 +80254,16 @@
     "command_status": "documented",
     "source": "https://github.com/slidevjs/slidev/blob/main/README.md",
     "note": "Instalación revisada en documentos; no ejecutada por Alexandría. Los comandos conservan la sintaxis del autor: adapta la activación del entorno y las variables a tu sistema.",
-    "checked_at": "2026-11-15"
+    "checked_at": "2026-11-15",
+    "browser_url": "https://sli.dev/new",
+    "browser_source": "https://sli.dev/guide/",
+    "browser_checked_at": "2026-12-14",
+    "browser_note": "El ejemplo se abre en StackBlitz. Usa un navegador de escritorio compatible y conexión a internet. Comprueba los requisitos de cuenta antes de guardar o compartir.",
+    "browser_first_try": {
+     "action": "En el archivo slides.md de ejemplo, cambia el título de la primera diapositiva",
+     "success": "La vista previa muestra el título nuevo sin instalar Slidev",
+     "execution": "proposed_not_executed"
+    }
    },
    "first_step": "Crea tres diapositivas Markdown y modifica una antes de exportar",
    "first_try": {
@@ -192546,10 +192674,18 @@
      "https://flathub.org/apps/io.github.chidiwilliams.Buzz",
      "https://github.com/chidiwilliams/buzz/releases",
      "https://pypi.org/project/buzz-captions/1.4.5/",
-     "https://github.com/chidiwilliams/buzz/blob/main/LICENSE"
+     "https://github.com/chidiwilliams/buzz/blob/main/LICENSE",
+     "https://github.com/chidiwilliams/buzz"
     ],
     "mode": "software",
-    "source_blob_sha": "09b838c1f0e2d3a58a43ac38012b1ab7faa264ec"
+    "source_blob_sha": "09b838c1f0e2d3a58a43ac38012b1ab7faa264ec",
+    "offline": {
+     "status": "verified",
+     "source": "https://github.com/chidiwilliams/buzz",
+     "checked_at": "2026-12-14",
+     "scope": "Transcripción en el equipo de un archivo de audio local tras instalar Buzz y descargar el modelo de Whisper. No incluye vídeos enlazados, API ni complementos conectados.",
+     "verification": "documentation"
+    }
    },
    "getting_started": {
     "kind": "source",

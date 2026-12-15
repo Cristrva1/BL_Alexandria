@@ -3152,7 +3152,9 @@
    "doc": "human/fichas/novu.md",
    "github_id": 400215964,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
@@ -3186,7 +3188,9 @@
    "doc": "human/fichas/listmonk.md",
    "github_id": 193833307,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
@@ -3220,7 +3224,9 @@
    "github_id": 12204147,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
@@ -5424,7 +5430,9 @@
    "github_id": 676672661,
    "starred_by": "Cristrva1",
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -5464,7 +5472,9 @@
    "github_id": 552661142,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5504,7 +5514,9 @@
    "github_id": 710601088,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5593,7 +5605,9 @@
    "doc": "human/fichas/agno.md",
    "github_id": 488641606,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5636,7 +5650,9 @@
    "doc": "human/fichas/dspy.md",
    "github_id": 587050620,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5675,7 +5691,9 @@
    "github_id": 1027384981,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5759,7 +5777,9 @@
    "doc": "human/fichas/smolagents.md",
    "github_id": 898968194,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5801,7 +5821,9 @@
    "doc": "human/fichas/haystack.md",
    "github_id": 221654678,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5845,7 +5867,9 @@
    "doc": "human/fichas/adk-python.md",
    "github_id": 958830659,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
@@ -5887,7 +5911,9 @@
    "doc": "human/fichas/pydantic-ai.md",
    "github_id": 818331198,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5922,7 +5948,9 @@
    "doc": "human/fichas/ag2.md",
    "github_id": 886912514,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -6086,7 +6114,9 @@
    "doc": "human/fichas/agent-framework.md",
    "github_id": 974445592,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6126,7 +6156,9 @@
    "github_id": 741100585,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -6170,7 +6202,9 @@
    "doc": "human/fichas/sim.md",
    "github_id": 912559512,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6214,7 +6248,9 @@
    "doc": "human/fichas/autogpt.md",
    "github_id": 614765452,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6300,7 +6336,9 @@
    "github_id": 599320067,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6389,7 +6427,9 @@
    "github_id": 1024554267,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "codex",
@@ -6427,7 +6467,9 @@
    "github_id": 995029641,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6472,7 +6514,9 @@
    "github_id": 1124219907,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "estudiar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6512,7 +6556,9 @@
    "github_id": 1133707766,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6553,7 +6599,9 @@
    "github_id": 1215974868,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -6796,7 +6844,9 @@
    "doc": "human/fichas/e2b.md",
    "github_id": 609539715,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api"
    ],
@@ -6833,7 +6883,9 @@
    "github_id": 1182547092,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
@@ -6917,7 +6969,9 @@
    "github_id": 978411532,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "api"
    ],
@@ -6986,7 +7040,9 @@
    "github_id": 1104332987,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
@@ -7019,7 +7075,9 @@
    "github_id": 1102157650,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
@@ -7053,7 +7111,9 @@
    "github_id": 984096689,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -7491,7 +7551,9 @@
    "doc": "human/fichas/stagehand.md",
    "github_id": 776908852,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -7535,7 +7597,9 @@
    "github_id": 881458615,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7623,7 +7687,9 @@
    "doc": "human/fichas/puppeteer.md",
    "github_id": 90796663,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7659,7 +7725,9 @@
    "doc": "human/fichas/lightpanda.md",
    "github_id": 598667202,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7702,7 +7770,9 @@
    "doc": "human/fichas/selenium.md",
    "github_id": 7613257,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api"
    ],
@@ -7743,7 +7813,9 @@
    "doc": "human/fichas/skyvern.md",
    "github_id": 764723738,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -7784,7 +7856,9 @@
    "github_id": 1213049020,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7823,7 +7897,9 @@
    "github_id": 273562379,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -8098,7 +8174,9 @@
    "doc": "human/fichas/yt-dlp.md",
    "github_id": 307260205,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "video"
+   ],
    "routes": [
     "no_api"
    ],
@@ -8131,7 +8209,9 @@
    "doc": "human/fichas/instaloader.md",
    "github_id": 61200117,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "investigar"
+   ],
    "routes": [
     "no_api"
    ],
@@ -8968,7 +9048,9 @@
    "github_id": 656099147,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -9006,7 +9088,9 @@
    "github_id": 1201656210,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9052,7 +9136,9 @@
    "doc": "human/fichas/cognee.md",
    "github_id": 679343504,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9098,7 +9184,9 @@
    "doc": "human/fichas/graphiti.md",
    "github_id": 840056306,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -9139,7 +9227,9 @@
    "doc": "human/fichas/supermemory.md",
    "github_id": 764287615,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -9230,7 +9320,9 @@
    "doc": "human/fichas/letta.md",
    "github_id": 1082960574,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -9726,7 +9818,9 @@
    "github_id": 599547518,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -9766,7 +9860,9 @@
    "github_id": 671269505,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9807,7 +9903,9 @@
    "doc": "human/fichas/sglang.md",
    "github_id": 740303686,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -9845,7 +9943,9 @@
    "github_id": 1129940957,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9892,7 +9992,9 @@
    "doc": "human/fichas/promptfoo.md",
    "github_id": 633927609,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -9935,7 +10037,9 @@
    "github_id": 642497346,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9977,7 +10081,9 @@
    "doc": "human/fichas/mlflow.md",
    "github_id": 136202695,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10015,7 +10121,9 @@
    "github_id": 100401612,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api"
    ],
@@ -10051,7 +10159,9 @@
    "doc": "human/fichas/opik.md",
    "github_id": 638951438,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10094,7 +10204,9 @@
    "doc": "human/fichas/deepeval.md",
    "github_id": 676829188,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -10135,7 +10247,9 @@
    "doc": "human/fichas/ragas.md",
    "github_id": 637924634,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
@@ -10172,7 +10286,9 @@
    "doc": "human/fichas/phoenix.md",
    "github_id": 564072810,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10212,7 +10328,9 @@
    "github_id": 629494390,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
@@ -10657,7 +10775,9 @@
    "github_id": 725205304,
    "starred_by": "Cristrva1",
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10695,7 +10815,9 @@
    "doc": "human/fichas/transformers.md",
    "github_id": 155220641,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10731,7 +10853,9 @@
    "doc": "human/fichas/pytorch.md",
    "github_id": 65600975,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10770,7 +10894,9 @@
    "doc": "human/fichas/llama-factory.md",
    "github_id": 646410686,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10804,7 +10930,9 @@
    "doc": "human/fichas/peft.md",
    "github_id": 570384908,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10837,7 +10965,9 @@
    "doc": "human/fichas/trl.md",
    "github_id": 250510075,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -11060,7 +11190,9 @@
    "github_id": 793784055,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "datos"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -11095,7 +11227,9 @@
    "doc": "human/fichas/deepseek-v3.md",
    "github_id": 908531752,
    "added_at": "2026-11-15",
-   "goals": [],
+   "goals": [
+    "local"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -11129,7 +11263,9 @@
    "github_id": 910176789,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "3d"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -11202,7 +11338,9 @@
    "doc": "human/fichas/cli.md",
    "github_id": 212613049,
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api"
    ],
@@ -11235,7 +11373,9 @@
    "github_id": 307213173,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
@@ -15754,7 +15894,9 @@
    "doc": "human/fichas/livekit-agents.md",
    "github_id": 707441527,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -16608,7 +16750,9 @@
    "doc": "human/fichas/audiocraft.md",
    "github_id": 650945129,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "musica"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -18317,7 +18461,9 @@
    "doc": "human/fichas/agent-desktop.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18353,7 +18499,9 @@
    "doc": "human/fichas/hermes-agent-self-evolution.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "skills"
+   ],
    "routes": [
     "claude",
     "api"
@@ -18485,7 +18633,9 @@
    "doc": "human/fichas/metagpt.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -18571,7 +18721,9 @@
    "doc": "human/fichas/nodeterm.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18664,7 +18816,9 @@
    "doc": "human/fichas/paperclip.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18701,7 +18855,9 @@
    "doc": "human/fichas/social-media-agent.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "api"
    ],
@@ -18736,7 +18892,9 @@
    "doc": "human/fichas/agent-browser.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -19025,7 +19183,9 @@
    "doc": "human/fichas/rtk.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "skills"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -19068,7 +19228,9 @@
    "doc": "human/fichas/tensorrt-llm.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -19268,7 +19430,9 @@
    "doc": "human/fichas/tensorflow.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -19351,7 +19515,9 @@
    "doc": "human/fichas/warp.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "3d"
+   ],
    "routes": [
     "no_api"
    ],
@@ -20012,7 +20178,9 @@
    "doc": "human/fichas/ace-step-1-5.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "musica"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -20470,7 +20638,9 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 49,
    "complejidad": 2
@@ -20625,7 +20795,9 @@
     "codex",
     "antigravity"
    ],
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "source_archived": false,
    "puntuacion": 72,
    "complejidad": 2
@@ -20774,7 +20946,9 @@
     "claude",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 57,
    "complejidad": 2
@@ -21082,7 +21256,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 61,
    "complejidad": 1
@@ -21280,7 +21456,9 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
    "puntuacion": 75,
    "complejidad": 3,
@@ -21867,7 +22045,9 @@
     "claude",
     "codex"
    ],
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "source_archived": false,
    "puntuacion": 48,
    "complejidad": 2
@@ -22184,7 +22364,9 @@
     "codex",
     "antigravity"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 70,
    "complejidad": 2
@@ -22910,7 +23092,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 58,
    "complejidad": 1
@@ -23836,7 +24020,9 @@
     "no_api",
     "claude"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
    "puntuacion": 51,
    "complejidad": 2
@@ -24218,7 +24404,9 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
    "puntuacion": 55,
    "complejidad": 3,
@@ -24259,7 +24447,9 @@
     "antigravity",
     "local_model"
    ],
-   "goals": [],
+   "goals": [
+    "datos"
+   ],
    "source_archived": false,
    "puntuacion": 70,
    "complejidad": 3
@@ -24413,7 +24603,9 @@
     "no_api",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "aprender"
+   ],
    "source_archived": false,
    "puntuacion": 36,
    "complejidad": 2
@@ -24914,7 +25106,9 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 49,
    "complejidad": 1
@@ -25363,7 +25557,9 @@
     "claude",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 47,
    "complejidad": 2
@@ -25592,7 +25788,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 72,
    "complejidad": 1
@@ -25712,7 +25910,9 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "estudiar"
+   ],
    "source_archived": false,
    "puntuacion": 72,
    "complejidad": 2
@@ -25746,7 +25946,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 49,
    "complejidad": 2
@@ -26064,7 +26266,9 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 69,
    "complejidad": 3
@@ -26442,7 +26646,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 48,
    "complejidad": 2
@@ -39259,7 +39465,9 @@
    "license": "GPL-3.0",
    "added_at": "2026-11-22",
    "github_checked": "2026-11-22",
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "nivel": "ligero",
    "routes": [
@@ -41752,6 +41960,7 @@
      16,
      17,
      20,
+     21,
      22,
      23,
      24,
@@ -41801,6 +42010,7 @@
      15,
      17,
      18,
+     22,
      25,
      29,
      32
@@ -42043,6 +42253,7 @@
      "moviepy"
     ],
     "categories": [
+     4,
      12,
      26,
      27,
@@ -42078,7 +42289,8 @@
      "whisper-cpp",
      "faster-whisper",
      "whisperx",
-     "whisper"
+     "whisper",
+     "buzz"
     ],
     "categories": [
      12,
@@ -42251,7 +42463,8 @@
      "superset",
      "streamlit",
      "redash",
-     "gradio"
+     "gradio",
+     "duckdb"
     ],
     "categories": [
      10,
@@ -42344,10 +42557,12 @@
     ],
     "categories": [
      2,
+     3,
      7,
      16,
      19,
      20,
+     23,
      27,
      30
     ],
@@ -42565,6 +42780,7 @@
     ],
     "categories": [
      5,
+     24,
      26,
      27
     ],
@@ -42578,6 +42794,223 @@
     "outcome": "Una escena de prueba visible o renderizada",
     "bring": "Una escena mínima y recursos con licencia compatible",
     "decision": "¿Necesitas un editor visual, una librería o controlar un editor con un agente?",
+    "recipe_ids": []
+   },
+   {
+    "id": "agentes",
+    "title": "Crear y coordinar agentes de IA",
+    "description": "Definir tareas, dar memoria a los agentes y decidir cuándo deben pedir intervención humana.",
+    "starters": [
+     "langgraph",
+     "crewai",
+     "langflow"
+    ],
+    "guided": [
+     "langgraph",
+     "crewai",
+     "langflow",
+     "sim",
+     "pydantic-ai"
+    ],
+    "categories": [
+     3,
+     6,
+     21,
+     22,
+     29
+    ],
+    "keywords": [
+     "crear agentes",
+     "construir agentes",
+     "crear un agente",
+     "orquestar agentes",
+     "multiagente",
+     "equipo de agentes",
+     "memoria para agentes"
+    ],
+    "outcome": "Un agente que completa una tarea pequeña y se detiene a pedir revisión",
+    "bring": "Una entrada de ejemplo y un criterio para dar el trabajo por terminado",
+    "decision": "¿Prefieres conectar bloques visuales o programar cada paso?",
+    "recipe_ids": []
+   },
+   {
+    "id": "operar-modelos",
+    "title": "Servir, medir y evaluar modelos",
+    "description": "Revisar el uso de un modelo, comparar resultados y controlar los recursos de una aplicación de IA.",
+    "starters": [
+     "langfuse",
+     "mlflow",
+     "litellm"
+    ],
+    "guided": [
+     "langfuse",
+     "mlflow",
+     "litellm",
+     "opik",
+     "phoenix"
+    ],
+    "categories": [
+     3,
+     7,
+     23
+    ],
+    "keywords": [
+     "observabilidad",
+     "evaluar modelos",
+     "servir modelos",
+     "evaluar prompts",
+     "coste de modelos",
+     "inferencia de modelos",
+     "pasarela de modelos"
+    ],
+    "outcome": "Un registro con la entrada de prueba, el resultado y su duración",
+    "bring": "Una petición ficticia y una respuesta que consideres correcta",
+    "decision": "¿Necesitas servir el modelo, inspeccionar una ejecución o comparar la calidad de varias respuestas?",
+    "recipe_ids": []
+   },
+   {
+    "id": "entrenar",
+    "title": "Entrenar o adaptar un modelo",
+    "description": "Empezar con un ejemplo de aprendizaje automático y comparar sus resultados antes y después de un ajuste.",
+    "starters": [
+     "pytorch",
+     "transformers",
+     "peft"
+    ],
+    "guided": [
+     "pytorch",
+     "transformers",
+     "peft",
+     "unsloth",
+     "tensorflow"
+    ],
+    "categories": [
+     24
+    ],
+    "keywords": [
+     "entrenar un modelo",
+     "entrenar modelos",
+     "ajustar un modelo",
+     "fine tuning",
+     "fine-tuning",
+     "aprendizaje automatico"
+    ],
+    "outcome": "Dos resultados comparables en ejemplos que el modelo no usó para entrenar",
+    "bring": "Un conjunto pequeño de ejemplos de uso autorizado y un equipo con recursos suficientes",
+    "decision": "¿Puedes ajustar un modelo preentrenado o necesitas entrenar uno desde el principio?",
+    "recipe_ids": []
+   },
+   {
+    "id": "musica",
+    "title": "Generar música y efectos de sonido",
+    "description": "Probar ideas musicales y crear fragmentos de audio a partir de indicaciones.",
+    "starters": [
+     "ace-step-1.5",
+     "yue"
+    ],
+    "guided": [
+     "ace-step-1.5",
+     "yue"
+    ],
+    "categories": [
+     29
+    ],
+    "keywords": [
+     "generar musica",
+     "componer musica",
+     "crear musica",
+     "efectos de sonido",
+     "musica generativa"
+    ],
+    "outcome": "Un fragmento de audio corto que puedas escuchar y revisar",
+    "bring": "Una descripción del ritmo, los instrumentos y la duración",
+    "decision": "¿Quieres una canción o sonidos para acompañar otra pieza?",
+    "recipe_ids": []
+   },
+   {
+    "id": "equipo",
+    "title": "Organizar archivos, cuentas y dispositivos",
+    "description": "Sincronizar archivos, gestionar credenciales o revisar la configuración de tus dispositivos.",
+    "starters": [
+     "syncthing",
+     "bitwarden-clients",
+     "optimizerduck"
+    ],
+    "guided": [
+     "syncthing",
+     "bitwarden-clients",
+     "optimizerduck"
+    ],
+    "categories": [
+     15
+    ],
+    "keywords": [
+     "sincronizar archivos",
+     "gestionar contrasenas",
+     "gestor de contrasenas",
+     "administrar dispositivos",
+     "organizar archivos"
+    ],
+    "outcome": "Una prueba acotada de sincronización, gestión de cuentas o revisión de ajustes",
+    "bring": "Archivos ficticios o un equipo de prueba que puedas restaurar",
+    "decision": "¿Vas a organizar archivos, gestionar cuentas o revisar ajustes de un equipo?",
+    "recipe_ids": []
+   },
+   {
+    "id": "campanas",
+    "title": "Preparar campañas y notificaciones",
+    "description": "Preparar boletines, publicaciones y avisos sin enviar mensajes a destinatarios reales.",
+    "starters": [
+     "listmonk",
+     "mautic",
+     "novu"
+    ],
+    "guided": [
+     "listmonk",
+     "mautic",
+     "novu"
+    ],
+    "categories": [
+     18,
+     21
+    ],
+    "keywords": [
+     "campana de correo",
+     "boletin",
+     "newsletter",
+     "notificaciones",
+     "campanas de marketing"
+    ],
+    "outcome": "Un borrador con un destinatario ficticio y una vista previa revisada",
+    "bring": "Un texto de ejemplo y una audiencia ficticia",
+    "decision": "¿Necesitas una campaña editorial o un aviso que responda a un evento?",
+    "recipe_ids": []
+   },
+   {
+    "id": "estudiar",
+    "title": "Estudiar un tema con ayuda de IA",
+    "description": "Preparar explicaciones, ejercicios o una clase a partir de un tema o material de estudio.",
+    "starters": [
+     "deeptutor",
+     "openmaic"
+    ],
+    "guided": [
+     "deeptutor",
+     "openmaic"
+    ],
+    "categories": [
+     15,
+     21
+    ],
+    "keywords": [
+     "preparar una clase",
+     "estudiar un tema",
+     "tutor de ia",
+     "tutoria personalizada"
+    ],
+    "outcome": "Una actividad con una pregunta y una solución que puedas contrastar",
+    "bring": "Un concepto y una fuente que puedas utilizar como referencia",
+    "decision": "¿Buscas ayuda para estudiar a tu ritmo o necesitas preparar una clase?",
     "recipe_ids": []
    }
   ],
@@ -50604,7 +51037,8 @@
      "imagenes",
      "presentaciones",
      "diagramas",
-     "3d"
+     "3d",
+     "musica"
     ]
    },
    {
@@ -50615,7 +51049,10 @@
      "web",
      "mcp",
      "skills",
-     "aprender"
+     "aprender",
+     "agentes",
+     "operar-modelos",
+     "entrenar"
     ]
    },
    {
@@ -50625,7 +51062,8 @@
      "automatizar",
      "whatsapp",
      "datos",
-     "finanzas"
+     "finanzas",
+     "campanas"
     ]
    },
    {
@@ -50634,7 +51072,8 @@
     "goals": [
      "documentos",
      "investigar",
-     "notas"
+     "notas",
+     "estudiar"
     ]
    },
    {
@@ -50643,7 +51082,8 @@
     "goals": [
      "local",
      "servicios",
-     "seguridad"
+     "seguridad",
+     "equipo"
     ]
    }
   ],
