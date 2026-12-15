@@ -19,11 +19,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `playwright` | Framework de Microsoft para automatización y testing de navegadores Chromium… | 2 Intermedio | 79 | Apache-2.0 (OSI permisiva) | recomendado |
-| `puppeteer` | Librería de Google para controlar Chrome y Firefox desde Node.js. | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | alternativa |
-| `cypress` | Framework de pruebas end-to-end y de componentes para todo lo que corre en un… | 2 Intermedio | 65 | MIT (OSI permisiva) | alternativa |
+| `puppeteer` | Librería de Google para controlar Chrome y Firefox desde Node.js. | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | alternativa |
+| `cypress` | Framework de pruebas end-to-end y de componentes para todo lo que corre en un… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
 | `selenium` | Framework veterano de automatización de navegadores con soporte para casi todos… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `webdriverio` | Framework de automatización de navegadores y apps móviles para Node.js basado… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
-| `flaresolverr` | Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
+| `flaresolverr` | Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un… | 1 Básico | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -43,31 +43,31 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Escribe un test que abra una página local y compruebe un título Éxito: Puedes distinguir fallo de aserción y fallo de arranque del navegador
 - **Combina con:** `playwright-mcp` [5/servidores], `playwright-cli` [32/agentes-web], `lightpanda` [32/motores-web], `crawlee` [4/crawlers]
-- **Alternativas:** `puppeteer`, `cypress`, `webdriverio`, `selenium`
+- **Alternativas:** `puppeteer`, `cypress`, `selenium`, `webdriverio`
 - **Riesgos y avisos:** Alternativas (elige una): puppeteer, selenium. El MCP es el proyecto compañero playwright-mcp y el CLI otra superficie; instala la ruta adecuada en lugar de confundir biblioteca, skill y servidor.
 
 ### Puppeteer (`puppeteer`)
 
-- **Repo:** https://github.com/puppeteer/puppeteer · Apache-2.0 · nivel 2 · 72/100 · alternativa en «Automatización de navegador y pruebas E2E»
+- **Repo:** https://github.com/puppeteer/puppeteer · Apache-2.0 · nivel 2 · 73/100 · alternativa en «Automatización de navegador y pruebas E2E»
 - **Qué es:** Puppeteer, librería JavaScript para controlar Chrome o Firefox mediante el protocolo DevTools o WebDriver BiDi, mantenida por el equipo de Chrome. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Automatizar una captura; Extraer datos de una página propia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba; hardware prerequisites; API de IA: no; Node; Chrome compatible o navegador propio con puppeteer-core; página de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i puppeteer # Downloads compatible Chrome during installation.` — fuente: https://github.com/puppeteer/puppeteer/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre una página de prueba y consulta su título o captura antes de añadir interacciones Éxito: Puedes comprobar navegador y salida obtenida
 - **Combina con:** `lightpanda` [32/motores-web], `chrome-devtools-mcp` [5/servidores], `awesome-chrome-devtools` [32/recursos-web], `nanobrowser` [32/agentes-web], `steel-browser` [32/agentes-web]
-- **Alternativas:** `playwright`, `cypress`, `webdriverio`, `selenium`
+- **Alternativas:** `playwright`, `cypress`, `selenium`, `webdriverio`
 - **Riesgos y avisos:** Alternativas (elige una): playwright, selenium. Puppeteer descarga Chrome y puppeteer-core no; el MCP recomendado es chrome-devtools-mcp, un proyecto compañero que se configura aparte.
 
 ### Cypress (`cypress`)
 
-- **Repo:** https://github.com/cypress-io/cypress · MIT · nivel 2 · 65/100 · alternativa en «Automatización de navegador y pruebas E2E»
+- **Repo:** https://github.com/cypress-io/cypress · MIT · nivel 2 · 66/100 · alternativa en «Automatización de navegador y pruebas E2E»
 - **Qué es:** Framework de código abierto (MIT) de Cypress.io para pruebas de front-end. La empresa ofrece Cypress Cloud como servicio comercial.
 - **Cuándo elegirlo:** Casos: probar los flujos críticos de una web (registro, compra) en cada cambio; probar componentes de React, Vue o Angular de forma aislada.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, docker-compose.yml, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install cypress --save-dev` — fuente: https://github.com/cypress-io/cypress/blob/develop/README.md
 - **Primera prueba propuesta (no ejecutada):** En un proyecto web ejecuta `npm install cypress --save-dev` y `npx cypress open`; crea una prueba de ejemplo. Éxito: Ves la prueba ejecutándose paso a paso en el navegador.
 - **Combina con:** `storybook` [9/componentes], `claude-code` [20/terminal], `ffmpeg` [12/edicion]
-- **Alternativas:** `playwright`, `puppeteer`, `webdriverio`, `selenium`
+- **Alternativas:** `playwright`, `puppeteer`, `selenium`, `webdriverio`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
 
 ### Selenium (`selenium`)
@@ -96,7 +96,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FlareSolverr (`flaresolverr`)
 
-- **Repo:** https://github.com/FlareSolverr/FlareSolverr · MIT · nivel 1 · 55/100
+- **Repo:** https://github.com/FlareSolverr/FlareSolverr · MIT · nivel 1 · 53/100
 - **Qué es:** Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), que se usa junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.
 - **Cuándo elegirlo:** Casos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP….
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, package.json, requirements.txt; API de IA: no.

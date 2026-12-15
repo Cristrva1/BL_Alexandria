@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.
+Una caché semántica de preguntas y respuestas para aplicaciones con modelos de lenguaje.
 
 ## ¿Qué hace?
 
-Reutiliza respuestas de consultas parecidas a un modelo mediante una caché semántica con reglas de comparación configurables.
+Decide si una pregunta se parece lo suficiente a otra anterior como para reutilizar la respuesta guardada.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Configura el ejemplo en un entorno aislado y manda dos consultas de ejemplo similares..
 
-**Qué comprobar:** Puedes observar cuándo se reutiliza una respuesta y cuándo se vuelve a calcular..
+**Qué comprobar:** Puedes distinguir qué pregunta reutilizó una respuesta y cuál requirió un cálculo nuevo, y revisar si la decisión fue adecuada..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Evitar recalcular preguntas repetidas en un prototipo.; Comparar falsos aciertos de caché con dos preguntas casi iguales. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| recibes distintas formulaciones de una misma pregunta y puedes medir cuándo sería incorrecto reutilizar la respuesta | un cambio pequeño de fecha, usuario o contexto modifica la respuesta correcta |
 
-**Limitaciones:** Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Los ejemplos con OpenAI requieren su clave. No compartas entradas y respuestas privadas entre usuarios de distintas cuentas. Dos preguntas casi idénticas pueden necesitar respuestas distintas si cambia una fecha o una cifra. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

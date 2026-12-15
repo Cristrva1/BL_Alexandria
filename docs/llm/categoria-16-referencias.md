@@ -24,15 +24,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `seclists` | Colección OWASP de wordlists y payloads (dirs, users, passwords, fuzzing) de… | 1 Básico | 66 | MIT (OSI permisiva) | recomendado |
 | `payloadsallthethings` | Enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida… | 1 Básico | 63 | MIT (OSI permisiva) | alternativa |
 | `hacktricks` | Wiki práctica de pentest y privilege escalation (book.hacktricks.xyz) con… | 1 Básico | 61 | — (sin licencia detectada) | sin grupo |
-| `awesome-reverse-engineering` | Directorio de herramientas y recursos para aprender análisis de binarios… | 1 Básico | 56 | CC0-1.0 (OSI permisiva) | sin grupo |
+| `awesome-reverse-engineering` | Directorio de herramientas y recursos para aprender análisis de binarios… | 1 Básico | 60 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `masvs` | Estándar OWASP de verificación de seguridad de aplicaciones móviles: controles… | 1 Básico | 56 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `asvs` | Estándar OWASP de verificación de seguridad de aplicaciones: requisitos… | 1 Básico | 53 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `owasp-top10` | Documento de concienciación de OWASP con los diez riesgos más críticos en… | 1 Básico | 53 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
+| `asvs` | Estándar OWASP de verificación de seguridad de aplicaciones: requisitos… | 1 Básico | 54 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
+| `owasp-top10` | Documento de concienciación de OWASP con los diez riesgos más críticos en… | 1 Básico | 54 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-llm-top10` | Top 10 de riesgos de seguridad en aplicaciones con LLM y GenAI (inyección de… | 1 Básico | 52 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `aisvs` | Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos… | 1 Básico | 51 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
+| `aisvs` | Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos… | 1 Básico | 50 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-devguide` | Guía OWASP para desarrolladores: principios de seguridad, requisitos, diseño… | 1 Básico | 50 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `owasp-api-security` | Top 10 de OWASP sobre riesgos de seguridad en API: autorización a nivel de… | 1 Básico | 47 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
-| `owasp-ai-testing-guide` | Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA… | 1 Básico | 38 | CC-BY-SA-4.0 (sin licencia detectada) | sin grupo |
+| `owasp-ai-testing-guide` | Metodología OWASP para evaluar la seguridad y fiabilidad de sistemas de IA… | 1 Básico | 36 | CC-BY-SA-4.0 (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-reverse-engineering (`awesome-reverse-engineering`)
 
-- **Repo:** https://github.com/morluto/awesome-reverse-engineering · CC0-1.0 · nivel 1 · 56/100
+- **Repo:** https://github.com/morluto/awesome-reverse-engineering · CC0-1.0 · nivel 1 · 60/100
 - **Qué es:** Lista curada de herramientas y recursos de ingeniería inversa para binarios, aplicaciones, firmware, formatos y protocolos, de @morluto (los creadores de REA). Licencia CC0-1.0. Creada en octubre de 2026, presenta REA al inicio de la lista.
 - **Cuándo elegirlo:** Casos: Buscar un analizador de ELF; Encontrar material introductorio de ensamblador.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; plataforma y formato de interés; hardware prerequisites; API de IA: no; Navegador; plataforma y formato de interés.
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OWASP ASVS (`asvs`)
 
-- **Repo:** https://github.com/OWASP/ASVS · CC-BY-SA-4.0 · nivel 1 · 53/100
+- **Repo:** https://github.com/OWASP/ASVS · CC-BY-SA-4.0 · nivel 1 · 54/100
 - **Qué es:** Proyecto insignia de OWASP: el estándar de verificación de seguridad de aplicaciones web.
 - **Cuándo elegirlo:** Casos: definir los requisitos de seguridad de un proyecto según su nivel de riesgo; usar los requisitos como lista de verificación en una auditoría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Makefile; API de IA: no.
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OWASP Top 10 (`owasp-top10`)
 
-- **Repo:** https://github.com/OWASP/Top10 · CC-BY-SA-4.0 · nivel 1 · 53/100
+- **Repo:** https://github.com/OWASP/Top10 · CC-BY-SA-4.0 · nivel 1 · 54/100
 - **Qué es:** Proyecto insignia de OWASP: el documento de referencia sobre los riesgos de seguridad más críticos en aplicaciones web.
 - **Cuándo elegirlo:** Casos: formar a un equipo de desarrollo en los riesgos web más comunes; priorizar una revisión de código por categorías de riesgo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML, Makefile, package.json, requirements.txt; API de IA: no.
@@ -155,7 +155,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OWASP AISVS (`aisvs`)
 
-- **Repo:** https://github.com/OWASP/AISVS · CC-BY-SA-4.0 · nivel 1 · 51/100
+- **Repo:** https://github.com/OWASP/AISVS · CC-BY-SA-4.0 · nivel 1 · 50/100
 - **Qué es:** Proyecto OWASP: el estándar de verificación de seguridad para sistemas de inteligencia artificial.
 - **Cuándo elegirlo:** Casos: definir requisitos de seguridad para una aplicación con LLM y agentes; auditar controles de un pipeline de ML.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; API de IA: no.
@@ -186,7 +186,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OWASP AI Testing Guide (`owasp-ai-testing-guide`)
 
-- **Repo:** https://github.com/OWASP/www-project-ai-testing-guide · CC-BY-SA-4.0 · nivel 1 · 38/100
+- **Repo:** https://github.com/OWASP/www-project-ai-testing-guide · CC-BY-SA-4.0 · nivel 1 · 36/100
 - **Qué es:** Proyecto OWASP de documentación: la guía de pruebas para sistemas de inteligencia artificial.
 - **Cuándo elegirlo:** Casos: planificar una evaluación de seguridad de un chatbot con LLM; verificar controles de un pipeline de entrenamiento.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, Gemfile; API de IA: no.

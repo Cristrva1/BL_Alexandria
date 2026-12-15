@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.
+Una biblioteca que clasifica mensajes según la intención expresada en ejemplos.
 
 ## ¿Qué hace?
 
-Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.
+Asigna una consulta a una ruta, como facturación o asistencia técnica, aunque cambien las palabras de la petición.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Crea dos rutas con frases ficticias y usa un codificador local documentado..
 
-**Qué comprobar:** Frases similares llegan a la ruta esperada y puedes revisar las que no encajan..
+**Qué comprobar:** Una pregunta nueva sobre facturas y otra sobre un fallo técnico llegan a sus respectivas rutas..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| ya conoces las categorías de entrada y puedes aportar frases que las distingan | esperas una respuesta completa al usuario después de clasificar la consulta |
 
-**Limitaciones:** El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas. Una frase ambigua puede parecerse a ejemplos de dos rutas. Comprueba esos casos por separado. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

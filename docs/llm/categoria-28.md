@@ -24,8 +24,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `insightface` | rostros | Proyecto de análisis facial 2D y 3D: detección, reconocimiento y alineación. | 2 Intermedio | 54 | — (sin licencia detectada) | sin grupo |
 | `liveportrait` | rostros | Sistema eficiente para animar retratos estáticos, transfiriendo el movimiento… | 3 Avanzado | 50 | MIT (source-available) | sin grupo |
 | `ultralytics` | vision | Modelos YOLO para detección, segmentación, clasificación y pose, fáciles de… | 2 Intermedio | 88 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `supervision` | vision | Herramientas reutilizables de Roboflow para visión: anotar, contar, rastrear y… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
-| `mediapipe` | vision | Herramientas de aprendizaje automático para tareas de visión y procesamiento de… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `supervision` | vision | Herramientas reutilizables de Roboflow para visión: anotar, contar, rastrear y… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
+| `mediapipe` | vision | Herramientas de aprendizaje automático para tareas de visión y procesamiento de… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `kornia` | vision | Biblioteca de visión por computador para incorporar geometría, transformaciones… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `opencv` | vision | La librería de visión por computadora de referencia, con miles de algoritmos. | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `label-studio` | vision | Herramienta de etiquetado de datos multi-tipo: imágenes, texto, audio y video. | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | recomendado |
@@ -34,11 +34,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `dlib` | vision | Toolkit C++ con bindings de Python para aprendizaje automático y visión… | 3 Avanzado | 60 | BSL-1.0 (OSI permisiva) | sin grupo |
 | `tfjs-models` | vision | Colección de modelos preparados para TensorFlow.js que permite integrar tareas… | 3 Avanzado | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `mmpose` | vision | Herramientas y modelos de estimación de pose, incluidos RTMPose y otras… | 3 Avanzado | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `sam3` | vision | Tercera versión de Segment Anything de Meta: detecta, segmenta y sigue en… | 3 Avanzado | 52 | SAM License (source-available) | sin grupo |
-| `openpose` | vision | Sistema de estimación de pose para detectar puntos del cuerpo, manos, rostro y… | 3 Avanzado | 48 | Licencia académica no comercial (source-available) | sin grupo |
-| `4d-humans` | vision | Implementación de investigación para reconstruir y seguir personas en 3D a… | 3 Avanzado | 47 | MIT (OSI permisiva) | sin grupo |
+| `sam3` | vision | Tercera versión de Segment Anything de Meta: detecta, segmenta y sigue en… | 3 Avanzado | 53 | SAM License (source-available) | sin grupo |
+| `openpose` | vision | Sistema de estimación de pose para detectar puntos del cuerpo, manos, rostro y… | 3 Avanzado | 49 | Licencia académica no comercial (source-available) | sin grupo |
+| `4d-humans` | vision | Implementación de investigación para reconstruir y seguir personas en 3D a… | 3 Avanzado | 48 | MIT (OSI permisiva) | sin grupo |
 | `wham` | vision | Implementación de investigación para reconstruir movimiento humano… | 3 Avanzado | 42 | MIT (OSI permisiva) | sin grupo |
-| `easymocap` | vision | Herramientas y ejemplos para capturar y reconstruir movimiento humano a partir… | 3 Avanzado | 38 | Project Registration License v1.0 (source-available) | sin grupo |
+| `easymocap` | vision | Herramientas y ejemplos para capturar y reconstruir movimiento humano a partir… | 3 Avanzado | 36 | Project Registration License v1.0 (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -123,7 +123,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### supervision (`supervision`)
 
-- **Repo:** https://github.com/roboflow/supervision · MIT · nivel 2 · 78/100
+- **Repo:** https://github.com/roboflow/supervision · MIT · nivel 2 · 80/100
 - **Qué es:** supervision, herramientas reutilizables de visión por computador de Roboflow. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Visualizar detecciones; Contar cruces en un video de prueba.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; imagen y detecciones de prueba; modelo aparte si lo ejecutas; hardware prerequisites; API de IA: opcional; Python; imagen y detecciones de prueba; modelo aparte si lo ejecutas.
@@ -134,7 +134,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### mediapipe (`mediapipe`)
 
-- **Repo:** https://github.com/google-ai-edge/mediapipe · Apache-2.0 · nivel 2 · 76/100
+- **Repo:** https://github.com/google-ai-edge/mediapipe · Apache-2.0 · nivel 2 · 75/100
 - **Qué es:** MediaPipe, framework de Google AI Edge para ML en dispositivo. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Crear una interacción con manos; Prototipar visión en dispositivo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Plataforma y SDK elegidos; modelo de tarea; imagen o clip de prueba; hardware prerequisites; API de IA: no; Plataforma y SDK elegidos; modelo de tarea; imagen o clip de prueba.
@@ -240,7 +240,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SAM 3 (`sam3`)
 
-- **Repo:** https://github.com/facebookresearch/sam3 · SAM License · nivel 3 · 52/100
+- **Repo:** https://github.com/facebookresearch/sam3 · SAM License · nivel 3 · 53/100
 - **Qué es:** SAM 3 (Segment Anything with Concepts), modelo de Meta Superintelligence Labs para detectar, segmentar y seguir objetos en imágenes y vídeo a partir de conceptos. Licencia «SAM License» propia (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Recortar todas las personas o productos de una foto con una frase; Seguir un objeto descrito con texto a lo largo de un video. Evítalo si No tienes una GPU NVIDIA compatible o necesitas una licencia permisiva como Apache; revisa los límites antes de elegirlo.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python 3.12 o superior; PyTorch 2.7 o superior; GPU con CUDA 12.6 o superior; cuenta de Hugging Face con acceso aprobado a los pesos; hardware gpu; API de IA: no; Python 3.12 o superior; PyTorch 2.7 o superior; GPU con CUDA 12.6 o superior; acceso aprobado a los pesos en Hugging Face.
@@ -257,7 +257,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### openpose (`openpose`)
 
-- **Repo:** https://github.com/CMU-Perceptual-Computing-Lab/openpose · Licencia académica no comercial · nivel 3 · 48/100
+- **Repo:** https://github.com/CMU-Perceptual-Computing-Lab/openpose · Licencia académica no comercial · nivel 3 · 49/100
 - **Qué es:** OpenPose, sistema de CMU que fue el primero en detectar en tiempo real keypoints de cuerpo, manos, cara y pies de varias personas. Licencia académica, gratuita solo para uso no comercial (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo.
 - **Requisitos:** nivel 3: preparación pesada; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada; hardware prerequisites; API de IA: no; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada.
@@ -268,7 +268,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### 4D-Humans (`4d-humans`)
 
-- **Repo:** https://github.com/shubham-goel/4D-Humans · MIT · nivel 3 · 47/100
+- **Repo:** https://github.com/shubham-goel/4D-Humans · MIT · nivel 3 · 48/100
 - **Qué es:** 4DHumans (HMR 2.0), implementación del artículo «Humans in 4D: Reconstructing and Tracking Humans with Transformers» (UC Berkeley). Licencia MIT. Es código de investigación sin cambios desde febrero de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar reconstrucción humana 3D; Explorar seguimiento en un clip corto.
 - **Requisitos:** nivel 3: preparación pesada; Conda; checkpoint; modelo SMPL neutral con acceso y licencia; equipo adecuado; hardware prerequisites; API de IA: no; Conda; checkpoint; modelo SMPL neutral con acceso y licencia; equipo adecuado.
@@ -297,7 +297,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### EasyMocap (`easymocap`)
 
-- **Repo:** https://github.com/zju3dv/EasyMocap · Project Registration License v1.0 · nivel 3 · 38/100
+- **Repo:** https://github.com/zju3dv/EasyMocap · Project Registration License v1.0 · nivel 3 · 36/100
 - **Qué es:** EasyMocap, toolbox open source de captura de movimiento sin marcadores y síntesis de nuevas vistas desde vídeo RGB, del grupo ZJU3DV (Universidad de Zhejiang).
 - **Cuándo elegirlo:** Casos: Estudiar captura multicámara; Explorar reconstrucción de movimiento.
 - **Requisitos:** nivel 3: preparación pesada; Entorno de la demo; cámaras y calibración según método; modelos corporales autorizados; hardware prerequisites; API de IA: no; Entorno de la demo; cámaras y calibración según método; modelos corporales autorizados.

@@ -18,15 +18,15 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/davila7/claud
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.
+Un catálogo de componentes configurables para Claude Code, con agentes, instrucciones y acciones automáticas.
 
 ## ¿Qué hace?
 
-Reúne componentes para Claude Code con buscador, entre ellos skills, agentes, hooks y configuraciones de herramientas.
+Ayuda a localizar una plantilla y examinar qué archivos, scripts o conexiones añadiría a un proyecto.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Navega el catálogo y revisa los archivos y la licencia de una sola skill..
 
-**Qué comprobar:** Puedes explicar qué instalaría y detectar si añade scripts o conexiones..
+**Qué comprobar:** Puedes enumerar los archivos de la plantilla, localizar su licencia e indicar si ejecutaría scripts o abriría conexiones..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar dos plantillas de revisión de UI.; Encontrar un componente y revisar su procedencia antes de importarlo. | necesitas una aplicación lista para ejecutar en lugar de material de consulta |
+| quieres comparar plantillas de distintas fuentes antes de incorporar una | necesitas una colección con permisos y licencias ya aprobados para tu equipo |
 
-**Limitaciones:** Se ficha como referencia. Para su CLI, la publicación 1.29.7 es posterior a la corrección de GHSA-79wm-x847-7cvg; revisa también los otros avisos y cada componente. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Se ficha como referencia. Para su CLI, la publicación 1.29.7 es posterior a la corrección de GHSA-79wm-x847-7cvg; revisa también los otros avisos y cada componente. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

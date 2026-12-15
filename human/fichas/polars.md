@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -50,13 +50,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Procesamiento de datos tabulares**: Polars ocupa la posición 3 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Procesamiento de datos tabulares**: Polars ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [pandas](pandas.md) ⭐ recomendado | 77 | Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema. |
-| 2 | [DuckDB](duckdb.md) | 67 | Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos. |
-| 3 | **Polars** (esta ficha) | 67 | Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python. |
+| 1 | [pandas](pandas.md) ⭐ recomendado | 76 | Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema. |
+| 2 | **Polars** (esta ficha) | 68 | Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python. |
+| 3 | [DuckDB](duckdb.md) | 68 | Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos. |
 
 ## Acceso, coste y equipo
 

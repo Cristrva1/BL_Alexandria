@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.
+Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.
 
 ## ¿Qué hace?
 
-Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.
+Lee desde el disco los bloques de pesos que necesita durante la generación para reducir la memoria ocupada a la vez.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta..
 
-**Qué comprobar:** Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo..
+**Qué comprobar:** Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto. | no quieres preparar modelos, dependencias y hardware propios |
+| un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD | buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco |
 
-**Limitaciones:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

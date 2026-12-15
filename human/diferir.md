@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**106 repos.**
+**135 repos.**
 
 ## ⏳ Diferir
 
@@ -55,13 +55,35 @@ _Pesado: solo si llega a finalista._
 | [Home Assistant](fichas/home-assistant.md) | 🗂️ Organizar notas, archivos y servicios personales | Motor de Home Assistant para conectar dispositivos y automatizar acciones del hogar con control local. |
 | [vaultwarden](fichas/vaultwarden.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructura propia. |
 | [AdGuardHome](fichas/adguardhome.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor DNS para filtrar anuncios y rastreadores de los dispositivos de una red desde una configuración central. |
+| [Keycloak](fichas/keycloak.md) | 🗂️ Organizar notas, archivos y servicios personales | IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin amplio en Java. |
 | [server](fichas/nextcloud-server.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor de Nextcloud para almacenar y compartir archivos, contactos y calendarios en infraestructura propia. |
 | [Frigate NVR](fichas/frigate.md) | 🗂️ Organizar notas, archivos y servicios personales | Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo real para cámaras IP, integrado con Home Assistant. |
+| [HashiCorp Vault](fichas/vault.md) | 🗂️ Organizar notas, archivos y servicios personales | Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. BSL 1.1 desde 1.15+ (IBM); no es OSI open source puro. |
 | [karakeep](fichas/karakeep.md) | 🗂️ Organizar notas, archivos y servicios personales | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones opcionales de clasificación mediante IA. |
+| [authentik](fichas/authentik.md) | 🗂️ Organizar notas, archivos y servicios personales | IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2, SAML, LDAP y flujos visuales. |
 | [OpenProject Community](fichas/openproject.md) | 🗂️ Organizar notas, archivos y servicios personales | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su secuencia en un diagrama de Gantt autoalojado. |
 | [audiobookshelf](fichas/audiobookshelf.md) | 🗂️ Organizar notas, archivos y servicios personales | Servidor personal para organizar audiolibros y podcasts, escuchar contenido y conservar el progreso de reproducción. |
 | [Wazuh](fichas/wazuh.md) | 🔍 Analizar software y comprobar su seguridad | Plataforma de seguridad abierta con SIEM y XDR: agentes en los equipos, detección de intrusiones, integridad de archivos, vulnerabilidades y cumplimiento. |
+| [Evilginx2](fichas/evilginx2.md) | 🔍 Analizar software y comprobar su seguridad | Proxy de phishing que captura credenciales y cookies de sesión (bypass MFA) en simulaciones de ingeniería social autorizadas. |
+| [Sliver](fichas/sliver.md) | 🔍 Analizar software y comprobar su seguridad | Framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y canales mTLS/WireGuard/HTTP/DNS. |
+| [OpenCTI](fichas/opencti.md) | 🔍 Analizar software y comprobar su seguridad | Plataforma de threat intel orientada a grafos (Filigran): Community Edition Apache-2.0; Enterprise añade playbooks, SSO, IA y más bajo licencia EE. |
+| [ModSecurity](fichas/modsecurity.md) | 🔍 Analizar software y comprobar su seguridad | Motor WAF de código abierto (libmodsecurity v3) que inspecciona peticiones HTTP con reglas SecLang como el OWASP Core Rule Set. |
+| [Falco](fichas/falco.md) | 🔍 Analizar software y comprobar su seguridad | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls anómalas en nodos y clústeres Kubernetes. |
+| [Zeek](fichas/zeek.md) | 🔍 Analizar software y comprobar su seguridad | Analizador de tráfico de red (ex Bro): telemetría rica de protocolos para caza de amenazas y forense de red. |
+| [Arkime](fichas/arkime.md) | 🔍 Analizar software y comprobar su seguridad | Captura e indexación de PCAP a escala (ex Moloch) con UI de búsqueda para NSM/forense de red. |
+| [CALDERA](fichas/caldera.md) | 🔍 Analizar software y comprobar su seguridad | Framework Apache de emulación de adversario automatizado: agentes, adversarios ATT&CK y operaciones controladas desde web. |
+| [Suricata](fichas/suricata.md) | 🔍 Analizar software y comprobar su seguridad | IDS/IPS y motor de inspección de tráfico de red de referencia (OISF): firmas, protocolos y captura a alta velocidad. |
+| [AFL++](fichas/aflplusplus.md) | 🔍 Analizar software y comprobar su seguridad | Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado. |
+| [MISP](fichas/misp.md) | 🔍 Analizar software y comprobar su seguridad | Plataforma de intercambio de threat intelligence: eventos, IOCs, taxonomías y sincronización entre organizaciones. |
+| [syzkaller](fichas/syzkaller.md) | 🔍 Analizar software y comprobar su seguridad | Fuzzer de kernels (Linux y otros) de Google: encuentra bugs de syscall a gran escala; infraestructura pesada. |
+| [Empire](fichas/empire.md) | 🔍 Analizar software y comprobar su seguridad | Framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados. |
+| [Security Onion](fichas/securityonion.md) | 🔍 Analizar software y comprobar su seguridad | Distribución SOC completa (Suricata/Zeek/Elastic…) para laboratorios y sensores; pesada en recursos. |
+| [Mythic](fichas/mythic.md) | 🔍 Analizar software y comprobar su seguridad | Framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli. |
+| [Velociraptor](fichas/velociraptor.md) | 🔍 Analizar software y comprobar su seguridad | EDR/IR open source para recolección forense a escala: consultas VQL sobre endpoints Windows, Linux y macOS. |
+| [Shuffle](fichas/shuffle.md) | 🔍 Analizar software y comprobar su seguridad | SOAR open source (AGPL): automatiza playbooks de respuesta conectando tools de seguridad vía workflows. |
 | [Pi.Alert](fichas/pi-alert-leiweibau.md) | 🔍 Analizar software y comprobar su seguridad | Lleva un inventario de dispositivos de una red propia y avisa cuando aparece uno nuevo o deja de responder uno conocido. |
+| [OWASP secureCodeBox](fichas/securecodebox.md) | 🔍 Analizar software y comprobar su seguridad | Orquesta escáneres de seguridad (Nmap, ZAP, Nuclei, Trivy y otros) en Kubernetes para automatizar análisis continuos. |
+| [Zulip](fichas/zulip.md) | 🤖 WhatsApp, mensajería y chatbots | Chat de equipo open source con hilos por tema: combina lo mejor del email y del chat para trabajo remoto. |
 | [Synapse](fichas/synapse.md) | 🤖 WhatsApp, mensajería y chatbots | Servidor doméstico de Matrix de referencia, mantenido por Element: chat federado, abierto e interoperable que puedes alojar tú mismo. |
 | [twenty-main](fichas/twenty-main.md) | 🤖 CRM, ventas y marketing | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna a Salesforce/HubSpot que modelas con tus propios objetos, campos y relaciones. |
 | [Odoo](fichas/odoo.md) | 🤖 CRM, ventas y marketing | Suite ERP y CRM de código abierto con módulos de ventas, inventario, contabilidad y web. |
@@ -101,10 +123,13 @@ _Pesado: solo si llega a finalista._
 | [OpenRLHF](fichas/openrlhf.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO, REINFORCE++, GRPO, RLOO y entrenamiento asíncrono. |
 | [Gemma (biblioteca JAX)](fichas/gemma.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Biblioteca oficial de Google DeepMind para usar y ajustar los modelos de pesos abiertos Gemma en JAX: muestreo, multimodal, LoRA y ajuste fino. |
 | [Kimi K2.7 Code](fichas/kimi-k2-7-code.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Modelo de Moonshot AI orientado a programación y uso de herramientas; sus pesos oficiales se publican en Hugging Face. |
+| [Apache Spark](fichas/spark.md) | 🧑‍💻 Procesar datos y trabajar con notebooks | Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y DataFrames, streaming, machine learning (MLlib) y API de pandas sobre Spark. |
 | [hudi](fichas/hudi.md) | 🧑‍💻 Procesar datos y trabajar con notebooks | Plataforma lakehouse de Apache para ingestión incremental y gestión de tablas sobre almacenamiento de datos. |
+| [Genesis World](fichas/genesis-world.md) | 🎨 Animación, gráficos y creación 3D | Plataforma de simulación para IA física y robótica con motor multifísica unificado (rígidos, FEM, MPM, fluidos), render fotorrealista y paralelismo masivo en GPU. |
 | [warp](fichas/warp.md) | 🎨 Animación, gráficos y creación 3D | Framework de NVIDIA para kernels y simulación física en CPU o GPU; no es un modelo ni un terminal. |
 | [MotionBricks](fichas/motionbricks.md) | 🎨 Animación, gráficos y creación 3D | Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración. |
 | [Deep-Live-Cam](fichas/deep-live-cam.md) | 🖼️ Visión artificial, rostros y percepción | Herramienta de face swap y deepfake en tiempo real a partir de una sola imagen, aplicable a webcam o video. |
+| [Detectron2](fichas/detectron2.md) | 🖼️ Visión artificial, rostros y percepción | Biblioteca de Meta AI para detección de objetos y segmentación (instancias, panóptica, keypoints) sobre PyTorch, con un zoo de modelos preentrenados. |
 | [openpose](fichas/openpose.md) | 🖼️ Visión artificial, rostros y percepción | Sistema de estimación de pose para detectar puntos del cuerpo, manos, rostro y pies en imágenes o video. |
 | [LivePortrait](fichas/liveportrait.md) | 🖼️ Visión artificial, rostros y percepción | Sistema eficiente para animar retratos estáticos, transfiriendo el movimiento facial de un video de referencia a una sola imagen de origen (humanos, pero también mascotas). |
 | [tfjs-models](fichas/tfjs-models.md) | 🖼️ Visión artificial, rostros y percepción | Colección de modelos preparados para TensorFlow.js que permite integrar tareas de aprendizaje automático en aplicaciones. |
@@ -117,6 +142,10 @@ _Pesado: solo si llega a finalista._
 | [VoxCPM](fichas/voxcpm.md) | 🎬 Audio, transcripción, voz y música | VoxCPM2: modelos y herramientas locales de TTS multilingüe, diseño y adaptación de voz. |
 | [NeMo Speech](fichas/nemo.md) | 🎬 Audio, transcripción, voz y música | Framework actual de NVIDIA para reconocimiento, síntesis y modelos de voz con recetas de inferencia y entrenamiento. |
 | [ACE-Step-1.5](fichas/ace-step-1-5.md) | 🎬 Audio, transcripción, voz y música | Modelo y herramientas para generar música localmente a partir de instrucciones, con distintas variantes de tamaño. |
+| [YuE2](fichas/yue.md) | 🎬 Audio, transcripción, voz y música | Modelo abierto de generación de canciones completas (voz y acompañamiento) a partir de letra y estilo, con partitura editable, covers y una skill para agentes. |
+| [TEN Framework](fichas/ten-framework.md) | 🎬 Audio, transcripción, voz y música | Framework para agentes de voz conversacionales en tiempo real, con grafo de extensiones (ASR, LLM, TTS, VAD, turnos), diseñador visual y ejemplos listos. |
+| [Ladybird](fichas/ladybird.md) | 🕷️ Navegadores y automatización web | Navegador web realmente independiente con motor propio (LibWeb y LibJS) basado en estándares, sin código de Chromium, WebKit ni Gecko; aún en pre-alfa. |
+| [Servo](fichas/servo.md) | 🕷️ Navegadores y automatización web | Motor de navegador escrito en Rust, ligero y paralelo, pensado para incrustar tecnologías web en aplicaciones; prototipo de la Linux Foundation Europe. |
 | [Kitesurf](fichas/kitesurf.md) | 🕷️ Navegadores y automatización web | Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles. |
 
 ---

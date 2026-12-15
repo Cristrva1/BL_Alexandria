@@ -19,19 +19,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `motion` | Librería de animación declarativa para React/JS (antes Framer Motion) que añade… | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
-| `react-three-fiber` | Renderer de React para three.js que expresa escenas 3D como componentes… | 2 Intermedio | 76 | MIT (OSI permisiva) | sin grupo |
-| `pixijs` | Motor de renderizado 2D para la web sobre WebGL y WebGPU, muy rápido, para… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `react-three-fiber` | Renderer de React para three.js que expresa escenas 3D como componentes… | 2 Intermedio | 77 | MIT (OSI permisiva) | sin grupo |
+| `pixijs` | Motor de renderizado 2D para la web sobre WebGL y WebGPU, muy rápido, para… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `three.js` | Biblioteca JavaScript para escenas 3D interactivas con renderizadores WebGL y… | 3 Avanzado | 70 | MIT (OSI permisiva) | recomendado |
 | `babylonjs` | Motor 3D completo para la web de Microsoft y la comunidad, con física… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | alternativa |
 | `playcanvas` | Motor gráfico web de código abierto sobre WebGPU y WebGL2 para apps, juegos y… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
 | `pixelfx` | Colección de efectos de pixel art hechos con código y una skill para ayudar a… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `animejs` | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
-| `regl` | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `gsap` | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 55 | — (sin licencia detectada) | alternativa |
+| `animejs` | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `regl` | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `gsap` | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 53 | — (sin licencia detectada) | alternativa |
 | `scenejs` | Biblioteca JavaScript para crear y controlar animaciones mediante líneas de… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
 | `pencil` | Aplicación para crear animación 2D dibujada a mano mediante herramientas de… | 1 Básico | 48 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `zdog` | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 47 | — (sin licencia detectada) | sin grupo |
 | `webgl-noise` | Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
+| `zdog` | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 46 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### react-three-fiber (`react-three-fiber`)
 
-- **Repo:** https://github.com/pmndrs/react-three-fiber · MIT · nivel 2 · 76/100
+- **Repo:** https://github.com/pmndrs/react-three-fiber · MIT · nivel 2 · 77/100
 - **Qué es:** react-three-fiber (@react-three/fiber), renderer de React para three.js, de pmndrs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Crear un configurador 3D; Construir una escena React interactiva.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React; Three.js; versiones compatibles; navegador; hardware prerequisites; API de IA: no; React; Three.js; versiones compatibles; navegador.
@@ -67,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PixiJS (`pixijs`)
 
-- **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 73/100
+- **Repo:** https://github.com/pixijs/pixijs · MIT · nivel 2 · 72/100
 - **Qué es:** Biblioteca de código abierto (MIT) para gráficos 2D en la web, útil para juegos y experiencias interactivas en navegador. Admite WebGPU desde la v8.
 - **Cuándo elegirlo:** Casos: crear un juego 2D o una experiencia interactiva para navegador; dibujar miles de elementos animados en una visualización web.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -125,7 +125,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Anime.js (`animejs`)
 
-- **Repo:** https://github.com/juliangarnier/anime · MIT · nivel 2 · 61/100 · alternativa en «Animación web en JavaScript»
+- **Repo:** https://github.com/juliangarnier/anime · MIT · nivel 2 · 63/100 · alternativa en «Animación web en JavaScript»
 - **Qué es:** Anime.js, motor de animación JavaScript ligero, de @juliangarnier. Licencia MIT. Se financia con patrocinios.
 - **Cuándo elegirlo:** Casos: Mostrar una transición de estado; Animar un SVG sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto JavaScript; DOM o SVG de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; DOM o SVG de prueba.
@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### regl (`regl`)
 
-- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 57/100
 - **Qué es:** regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar visualización acelerada; Aprender render funcional.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto WebGL; nociones de shaders; hardware prerequisites; API de IA: no; Node; proyecto WebGL; nociones de shaders.
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### GSAP (`gsap`)
 
-- **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 55/100 · alternativa en «Animación web en JavaScript»
+- **Repo:** https://github.com/greensock/GSAP · — · nivel 2 · 53/100 · alternativa en «Animación web en JavaScript»
 - **Qué es:** GSAP (GreenSock Animation Platform), librería de animación JavaScript independiente del framework, propiedad de Webflow. Usa la licencia propia «Standard No Charge» (vigente desde el 30 de abril de 2025): gratuita también para uso…
 - **Cuándo elegirlo:** Casos: Sincronizar una transición compleja; Animar un diagrama explicativo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto JavaScript; elementos de prueba; hardware prerequisites; API de IA: no; Proyecto JavaScript; elementos de prueba.
@@ -180,17 +180,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ffmpeg` [12/edicion], `blender` [26/creacion-3d], `pixelfx`
 - **Riesgos y avisos:** Sin alternativas declaradas. Pencil2D es un editor de animación 2D tradicional; no debe confundirse con herramientas IA o editores de UI que comparten nombre.
 
-### zdog (`zdog`)
-
-- **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 47/100
-- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
-- **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una ilustración pequeña y cambia su rotación para observar la profundidad aparente Éxito: Puedes reconocer las formas y su orden
-- **Combina con:** `animejs`, `gsap`, `three.js`, `scenejs`
-- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
-
 ### webgl-noise (`webgl-noise`)
 
 - **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 46/100
@@ -201,6 +190,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Integra una función de ruido y cambia su escala para observar el patrón Éxito: Puedes reconocer un patrón procedural sin cargar una textura
 - **Combina con:** `three.js`, `regl`, `react-three-fiber`
 - **Riesgos y avisos:** Sin alternativas declaradas. El autor remite a su clon stegu/webgl-noise para mantenimiento; es código de shader y no una aplicación generativa de IA.
+
+### zdog (`zdog`)
+
+- **Repo:** https://github.com/metafizzy/zdog · — · nivel 2 · 46/100
+- **Qué es:** Zdog, motor pseudo-3D «redondo, plano y amigable para diseñadores», de Metafizzy. El README indica licencia MIT, pero GitHub no detecta archivo de licencia.
+- **Cuándo elegirlo:** Casos: Diseñar un icono pseudo-3D; Preparar una ilustración interactiva.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Página de prueba; JavaScript; canvas o SVG; hardware prerequisites; API de IA: no; Página de prueba; JavaScript; canvas o SVG.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install zdog` — fuente: https://github.com/metafizzy/zdog/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una ilustración pequeña y cambia su rotación para observar la profundidad aparente Éxito: Puedes reconocer las formas y su orden
+- **Combina con:** `animejs`, `gsap`, `three.js`, `scenejs`
+- **Riesgos y avisos:** Sin alternativas declaradas. Inactivo. Es pseudo-3D para ilustraciones simples y no un motor de modelado o render físicamente basado.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

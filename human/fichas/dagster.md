@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,12 +49,12 @@ Grupo **Orquestadores de workflows de datos y tareas**: Dagster ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Apache Airflow](airflow.md) ⭐ recomendado | 81 | Si necesitas el estándar de la industria para pipelines por lotes con un ecosistema enorme de operadores. |
-| 2 | [Kestra](kestra.md) | 81 | Si prefieres definir flujos en YAML con interfaz web y disparadores por eventos. |
-| 3 | [Prefect](prefect.md) | 69 | Si quieres convertir funciones Python en flujos observables con muy poco código. |
-| 4 | [Trigger.dev](trigger-dev.md) | 68 | Si trabajas en TypeScript y quieres tareas de fondo largas sin gestionar colas. |
+| 1 | [Apache Airflow](airflow.md) ⭐ recomendado | 80 | Si necesitas el estándar de la industria para pipelines por lotes con un ecosistema enorme de operadores. |
+| 2 | [Kestra](kestra.md) | 80 | Si prefieres definir flujos en YAML con interfaz web y disparadores por eventos. |
+| 3 | [Prefect](prefect.md) | 71 | Si quieres convertir funciones Python en flujos observables con muy poco código. |
+| 4 | [Trigger.dev](trigger-dev.md) | 67 | Si trabajas en TypeScript y quieres tareas de fondo largas sin gestionar colas. |
 | 5 | [Windmill](windmill.md) | 62 | Si quieres scripts en varios lenguajes convertidos en flujos y apps internas rápidas. |
-| 6 | **Dagster** (esta ficha) | 57 | Si piensas en activos de datos (tablas, modelos) con linaje y pruebas. |
+| 6 | **Dagster** (esta ficha) | 56 | Si piensas en activos de datos (tablas, modelos) con linaje y pruebas. |
 
 ## Acceso, coste y equipo
 

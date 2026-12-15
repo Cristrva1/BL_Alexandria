@@ -20,37 +20,37 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 |---|---|---|---|---:|---|---|
 | `storybook` | componentes | Taller de frontend para construir, documentar y probar componentes y páginas de… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
 | `ant-design` | componentes | Lenguaje de diseño empresarial y librería de componentes React de Ant Group. | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
+| `ui` | componentes | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives… | 2 Intermedio | 75 | MIT (OSI permisiva) | alternativa |
 | `tanstack-query` | componentes | Biblioteca para obtener, cachear, sincronizar y actualizar datos del servidor… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
-| `ui` | componentes | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives… | 2 Intermedio | 73 | MIT (OSI permisiva) | alternativa |
 | `astryx` | componentes | Añade a una web componentes y temas de un sistema de diseño que puedes adaptar… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `mui` | componentes | Librería de componentes React completa que implementa Material Design de Google. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
+| `mui` | componentes | Librería de componentes React completa que implementa Material Design de Google. | 2 Intermedio | 71 | MIT (OSI permisiva) | alternativa |
 | `lucide` | componentes | Librería de más de 1500 iconos SVG consistentes, con paquetes para React, Vue y… | 2 Intermedio | 65 | ISC (OSI permisiva) | sin grupo |
 | `chakra-ui` | componentes | Sistema de componentes React accesibles para crear productos y sistemas de… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `heroui` | componentes | Librería de componentes React accesibles y lista para producción (React Aria +… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `react-bits` | componentes | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 59 | MIT + Commons Clause (source-available) | recomendado |
+| `heroui` | componentes | Librería de componentes React accesibles y lista para producción (React Aria +… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `swr` | componentes | Librería de data fetching para React (stale-while-revalidate) que sirve datos… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
-| `konva` | componentes | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `mantine` | componentes | Biblioteca de componentes React completa con más de 100 componentes, hooks… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
-| `radix-primitives` | componentes | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
-| `magicui` | componentes | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
-| `tailwindcss` | estilos | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 76 | MIT (OSI permisiva) | sin grupo |
-| `daisyui` | estilos | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
+| `konva` | componentes | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `react-bits` | componentes | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 57 | MIT + Commons Clause (source-available) | recomendado |
+| `magicui` | componentes | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `radix-primitives` | componentes | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `tailwindcss` | estilos | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
+| `daisyui` | estilos | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `normalize.css` | estilos | Hoja de estilos que normaliza los defaults entre navegadores para partir de una… | 2 Intermedio | 49 | MIT (OSI permisiva) | sin grupo |
-| `flexoki` | estilos | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 45 | MIT (OSI permisiva) | sin grupo |
-| `open-design` | diseno | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 78 | Apache-2.0 (OSI permisiva) | recomendado |
-| `excalidraw` | diseno | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
-| `penpot` | diseno | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 68 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `plasmic` | diseno | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `flexoki` | estilos | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 46 | MIT (OSI permisiva) | sin grupo |
+| `open-design` | diseno | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | recomendado |
+| `excalidraw` | diseno | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
+| `penpot` | diseno | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 67 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `onlook` | diseno | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `tldraw` | diseno | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
-| `onlook` | diseno | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 53 | Apache-2.0 (OSI permisiva) | alternativa |
-| `copilotkit` | ia-ui | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 69 | MIT (OSI permisiva) | recomendado |
+| `plasmic` | diseno | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `copilotkit` | ia-ui | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `ui-sdk` | ia-ui | Colección de comportamientos y recursos para que agentes construyan interfaces… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ai-website-cloner-template` | ia-ui | Plantilla para que un agente de código estudie una web de referencia y prepare… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `screenshot-to-code` | ia-ui | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
-| `assistant-ui` | ia-ui | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 62 | MIT (OSI permisiva) | alternativa |
-| `ui-sdk` | ia-ui | Colección de comportamientos y recursos para que agentes construyan interfaces… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `json-render` | ia-ui | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `openui` | ia-ui | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
-| `stitch-sdk` | ia-ui | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 49 | Apache-2.0 (OSI permisiva) | alternativa |
+| `assistant-ui` | ia-ui | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
+| `openui` | ia-ui | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
+| `screenshot-to-code` | ia-ui | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 61 | MIT (OSI permisiva) | recomendado |
+| `json-render` | ia-ui | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `stitch-sdk` | ia-ui | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -79,6 +79,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ui`, `mui`, `chakra-ui`, `heroui`, `mantine`
 - **Riesgos y avisos:** Alternativas (elige una): mui, ui. Es una biblioteca React con su sistema visual; no se instala como una app final ni como agente de IA.
 
+### ui (`ui`)
+
+- **Repo:** https://github.com/shadcn-ui/ui · MIT · nivel 2 · 75/100 · alternativa en «Bibliotecas de componentes React»
+- **Qué es:** shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
+- **Cuándo elegirlo:** Casos: Construir un formulario con componentes propios; Crear un sistema de interfaz con código modificable.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto React compatible; Node; gestor de paquetes; configuración del framework; hardware prerequisites; API de IA: no; Proyecto React compatible; Node; gestor de paquetes; configuración del framework.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://ui.shadcn.com/docs/installation
+- **Primera prueba propuesta (no ejecutada):** Añade una tarjeta con botón y modifica sus estilos desde el código copiado al proyecto Éxito: Ves el componente y puedes localizar su archivo editable
+- **Combina con:** `tailwindcss` [9/estilos], `radix-primitives`, `lucide`, `magicui`, `claude-code` [20/terminal]
+- **Alternativas:** `ant-design`, `mui`, `chakra-ui`, `heroui`, `mantine`, `daisyui`
+- **Riesgos y avisos:** Alternativas (elige una): mui, ant-design, daisyui. Combinación anterior con plasmic eliminada: sin integración documentada. El MCP oficial permite consultar e instalar componentes desde los clientes; el componente sigue siendo código de tu aplicación.
+
 ### TanStack Query (`tanstack-query`)
 
 - **Repo:** https://github.com/TanStack/query · MIT · nivel 2 · 74/100 · recomendado en «Obtención de datos en React»
@@ -91,31 +103,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `swr`
 - **Riesgos y avisos:** Alternativa (elige una): swr. Gestiona datos del servidor, no estado global de cliente.
 
-### ui (`ui`)
-
-- **Repo:** https://github.com/shadcn-ui/ui · MIT · nivel 2 · 73/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
-- **Cuándo elegirlo:** Casos: Construir un formulario con componentes propios; Crear un sistema de interfaz con código modificable.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto React compatible; Node; gestor de paquetes; configuración del framework; hardware prerequisites; API de IA: no; Proyecto React compatible; Node; gestor de paquetes; configuración del framework.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://ui.shadcn.com/docs/installation
-- **Primera prueba propuesta (no ejecutada):** Añade una tarjeta con botón y modifica sus estilos desde el código copiado al proyecto Éxito: Ves el componente y puedes localizar su archivo editable
-- **Combina con:** `tailwindcss` [9/estilos], `radix-primitives`, `lucide`, `magicui`, `claude-code` [20/terminal]
-- **Alternativas:** `ant-design`, `mui`, `chakra-ui`, `heroui`, `mantine`, `daisyui`
-- **Riesgos y avisos:** Alternativas (elige una): mui, ant-design, daisyui. Combinación anterior con plasmic eliminada: sin integración documentada. El MCP oficial permite consultar e instalar componentes desde los clientes; el componente sigue siendo código de tu aplicación.
-
 ### Astryx (`astryx`)
 
 - **Repo:** https://github.com/meta/astryx · MIT · nivel 2 · 72/100
-- **Qué es:** Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.
-- **Cuándo elegirlo:** Casos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color.
+- **Qué es:** Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.
+- **Cuándo elegirlo:** Quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado. Evítalo si buscas una aplicación completa sin preparar una página ni integrar componentes.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Proyecto web con React 19 o posterior y StyleX 0.19, como pide el paquete @astryxdesign/core..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/meta/astryx/blob/19b4b421ec4f81c7c09709e5e1b91a672240817e/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba. Éxito: Los componentes aparecen con el tema aplicado y puedes navegar con teclado.
+- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba. Éxito: El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado.
 - **Riesgos y avisos:** La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado.
 
 ### Material UI (`mui`)
 
-- **Repo:** https://github.com/mui/material-ui · MIT · nivel 2 · 70/100 · alternativa en «Bibliotecas de componentes React»
+- **Repo:** https://github.com/mui/material-ui · MIT · nivel 2 · 71/100 · alternativa en «Bibliotecas de componentes React»
 - **Qué es:** Material UI es una biblioteca completa de componentes React (MIT) con una implementación independiente de Material Design de Google, desarrollada por MUI. Es muy madura (v9.5.0, más de una década de desarrollo).
 - **Cuándo elegirlo:** Casos: Crear un dashboard Material Design; Construir una pantalla de ajustes.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React y React DOM compatibles; Node; Emotion en ruta por defecto; hardware prerequisites; API de IA: no; React y React DOM compatibles; Node; Emotion en ruta por defecto.
@@ -150,7 +150,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### heroui (`heroui`)
 
-- **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Bibliotecas de componentes React»
+- **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 59/100 · alternativa en «Bibliotecas de componentes React»
 - **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.
 - **Cuándo elegirlo:** Casos: Construir formularios accesibles; Crear una interfaz con temas compartidos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Tailwind CSS v4 y configuración según guía; Node; hardware prerequisites; API de IA: no; React; Tailwind CSS v4 y configuración según guía; Node.
@@ -159,18 +159,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `tailwindcss` [9/estilos], `claude-code` [20/terminal], `swr`, `echarts` [10/graficos]
 - **Alternativas:** `ant-design`, `ui`, `mui`, `chakra-ui`, `mantine`
 - **Riesgos y avisos:** Alternativas (elige una): mui. Antes NextUI; el README actual usa paquetes styles y react; MCP y llms.txt son rutas auxiliares para agentes.
-
-### React Bits (`react-bits`)
-
-- **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 59/100 · recomendado en «Componentes animados para React»
-- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
-- **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala un único componente SplitText en una página de prueba y comprueba su lectura sin animación Éxito: El texto sigue siendo legible y puedes ajustar duración y estilos
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `claude-code` [20/terminal]
-- **Alternativas:** `magicui`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): magicui. Licencia con Commons Clause: revísala antes de uso comercial que implique revender los componentes. MCP funciona mediante el registro shadcn; no todas las variantes JS, TS, CSS y Tailwind tienen las mismas dependencias.
 
 ### swr (`swr`)
 
@@ -184,17 +172,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `tanstack-query`
 - **Riesgos y avisos:** Alternativa (elige una): tanstack-query. Es una herramienta de obtención y caché de datos, no una librería de botones ni un backend.
 
-### konva (`konva`)
-
-- **Repo:** https://github.com/konvajs/konva · MIT · nivel 2 · 58/100
-- **Qué es:** Framework open source de canvas 2D (MIT, sin clave de licencia) para gráficos interactivos en la web, mantenido por @lavrton. Nació como fork de KineticJS, de ahí que GitHub marque la licencia como NOASSERTION. Es maduro y activo (10.9.1).
-- **Cuándo elegirlo:** Casos: Construir un editor de anotaciones; Crear un pequeño diagrama interactivo.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; wrapper si usas React u otro framework; hardware prerequisites; API de IA: no; Node; proyecto web; wrapper si usas React u otro framework.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install konva` — fuente: https://github.com/konvajs/konva/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Dibuja un rectángulo arrastrable y exporta el canvas a imagen Éxito: Puedes mover la forma y abrir la exportación
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`
-- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Si buscas una pizarra ya hecha, considera excalidraw o tldraw. El renderizado de servidor necesita un backend canvas adicional; no instales esas dependencias si solo lo usas en el navegador.
-
 ### Mantine (`mantine`)
 
 - **Repo:** https://github.com/mantinedev/mantine · MIT · nivel 2 · 58/100 · alternativa en «Bibliotecas de componentes React»
@@ -207,20 +184,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ant-design`, `ui`, `mui`, `chakra-ui`, `heroui`
 - **Riesgos y avisos:** Alternativas (elige una): chakra-ui, mui.
 
-### Radix Primitives (`radix-primitives`)
+### konva (`konva`)
 
-- **Repo:** https://github.com/radix-ui/primitives · MIT · nivel 2 · 54/100
-- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
-- **Cuándo elegirlo:** Casos: Construir un menú accesible; Crear un sistema de diseño sin estilos impuestos.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; estilos propios; hardware prerequisites; API de IA: no; React; Node; estilos propios.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.radix-ui.com/primitives/docs/overview/getting-started
-- **Primera prueba propuesta (no ejecutada):** Construye el popover de inicio y prueba abrir, cerrar y devolver foco con teclado Éxito: El foco y el estado del popover se comportan como esperas
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`, `normalize.css` [9/estilos]
-- **Riesgos y avisos:** Sin alternativas declaradas. Los comandos pnpm del README preparan el repositorio de contribución; para usarlo sigue la instalación de la primitiva en la guía.
+- **Repo:** https://github.com/konvajs/konva · MIT · nivel 2 · 57/100
+- **Qué es:** Framework open source de canvas 2D (MIT, sin clave de licencia) para gráficos interactivos en la web, mantenido por @lavrton. Nació como fork de KineticJS, de ahí que GitHub marque la licencia como NOASSERTION. Es maduro y activo (10.9.1).
+- **Cuándo elegirlo:** Casos: Construir un editor de anotaciones; Crear un pequeño diagrama interactivo.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; wrapper si usas React u otro framework; hardware prerequisites; API de IA: no; Node; proyecto web; wrapper si usas React u otro framework.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install konva` — fuente: https://github.com/konvajs/konva/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Dibuja un rectángulo arrastrable y exporta el canvas a imagen Éxito: Puedes mover la forma y abrir la exportación
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`
+- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Si buscas una pizarra ya hecha, considera excalidraw o tldraw. El renderizado de servidor necesita un backend canvas adicional; no instales esas dependencias si solo lo usas en el navegador.
+
+### React Bits (`react-bits`)
+
+- **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 57/100 · recomendado en «Componentes animados para React»
+- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
+- **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala un único componente SplitText en una página de prueba y comprueba su lectura sin animación Éxito: El texto sigue siendo legible y puedes ajustar duración y estilos
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `claude-code` [20/terminal]
+- **Alternativas:** `magicui`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): magicui. Licencia con Commons Clause: revísala antes de uso comercial que implique revender los componentes. MCP funciona mediante el registro shadcn; no todas las variantes JS, TS, CSS y Tailwind tienen las mismas dependencias.
 
 ### magicui (`magicui`)
 
-- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 53/100 · alternativa en «Componentes animados para React»
+- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 55/100 · alternativa en «Componentes animados para React»
 - **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.
@@ -230,9 +219,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `react-bits`
 - **Riesgos y avisos:** Alternativas (elige una): react-bits. El repositorio de componentes publica MIT. Magic UI Pro aplica sus propios términos a sus secciones y plantillas de pago.
 
+### Radix Primitives (`radix-primitives`)
+
+- **Repo:** https://github.com/radix-ui/primitives · MIT · nivel 2 · 53/100
+- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
+- **Cuándo elegirlo:** Casos: Construir un menú accesible; Crear un sistema de diseño sin estilos impuestos.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; estilos propios; hardware prerequisites; API de IA: no; React; Node; estilos propios.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.radix-ui.com/primitives/docs/overview/getting-started
+- **Primera prueba propuesta (no ejecutada):** Construye el popover de inicio y prueba abrir, cerrar y devolver foco con teclado Éxito: El foco y el estado del popover se comportan como esperas
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`, `normalize.css` [9/estilos]
+- **Riesgos y avisos:** Sin alternativas declaradas. Los comandos pnpm del README preparan el repositorio de contribución; para usarlo sigue la instalación de la primitiva en la guía.
+
 ### tailwindcss (`tailwindcss`)
 
-- **Repo:** https://github.com/tailwindlabs/tailwindcss · MIT · nivel 2 · 76/100
+- **Repo:** https://github.com/tailwindlabs/tailwindcss · MIT · nivel 2 · 78/100
 - **Qué es:** Framework CSS utility-first (MIT) de Tailwind Labs.
 - **Cuándo elegirlo:** Casos: Diseñar un formulario responsive; Definir colores y espaciado consistentes.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto Vite u otra integración elegida; Node; hardware prerequisites; API de IA: no; Proyecto Vite u otra integración elegida; Node.
@@ -243,7 +243,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### daisyUI (`daisyui`)
 
-- **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 65/100
+- **Repo:** https://github.com/saadeghi/daisyui · MIT · nivel 2 · 61/100
 - **Qué es:** Biblioteca de componentes para Tailwind CSS (MIT) de @saadeghi.
 - **Cuándo elegirlo:** Casos: Diseñar una web con clases semánticas; Añadir temas a un panel sencillo.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto con Tailwind compatible; Node y gestor de paquetes; hardware prerequisites; API de IA: no; Proyecto con Tailwind compatible; Node y gestor de paquetes.
@@ -266,7 +266,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### flexoki (`flexoki`)
 
-- **Repo:** https://github.com/kepano/flexoki · MIT · nivel 1 · 45/100
+- **Repo:** https://github.com/kepano/flexoki · MIT · nivel 1 · 46/100
 - **Qué es:** Esquema de color (MIT) de @kepano (stephango.com, también autor del tema Minimal de Obsidian) pensado para leer y escribir en pantallas, inspirado en tintas de imprenta y tonos de papel. Versión 2.0.0; último push en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Definir una paleta para una app de notas; Crear un tema de editor.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor con un tema compatible; hardware prerequisites; API de IA: no; Navegador o editor con un tema compatible.
@@ -277,7 +277,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### open-design (`open-design`)
 
-- **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 78/100 · recomendado en «Editores visuales de diseño con IA»
+- **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 76/100 · recomendado en «Editores visuales de diseño con IA»
 - **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Creado en abril de 2026. Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
 - **Cuándo elegirlo:** Casos: Prototipar un dashboard; Iterar una interfaz con feedback de equipo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows; hardware prerequisites; API de IA: opcional; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows.
@@ -298,7 +298,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Excalidraw (`excalidraw`)
 
-- **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 70/100 · recomendado en «Pizarras y diagramas a mano alzada»
+- **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 69/100 · recomendado en «Pizarras y diagramas a mano alzada»
 - **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Tiene una versión comercial, Excalidraw+, con funciones para equipos.
 - **Cuándo elegirlo:** Casos: Explicar un flujo a un equipo; Bocetar una interfaz antes de construirla.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador para la app; React solo si integras el componente; hardware prerequisites; API de IA: no; Navegador para la app; React solo si integras el componente.
@@ -310,7 +310,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### penpot (`penpot`)
 
-- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 68/100
+- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 67/100
 - **Qué es:** Plataforma open source de diseño y prototipado colaborativo (MPL-2.0) para equipos de producto, pensada para autoalojarse. Es madura y activa (2.19.1). Tiene un plan de pago, Penpot Enterprise, para organizaciones.
 - **Cuándo elegirlo:** Casos: Diseñar una interfaz antes de programarla; Colaborar en un sistema de diseño.
 - **Requisitos:** nivel 3: preparación pesada; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes; hardware prerequisites; API de IA: no; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes.
@@ -319,16 +319,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `excalidraw`, `tailwindcss` [9/estilos]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas en el catálogo (Figma no es open source). Combinación anterior con plasmic eliminada: sin integración documentada. MCP puede leer y modificar el workspace mediante su plugin; es opcional para diseñar manualmente.
 
-### plasmic (`plasmic`)
+### Onlook (`onlook`)
 
-- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 54/100
-- **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
-- **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
-- **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install @plasmicapp/loader-nextjs` — fuente: https://github.com/plasmicapp/plasmic/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Diseña una sección de prueba y cárgala desde la aplicación conectada Éxito: Ves el contenido visual y puedes inspeccionar la integración en el código
-- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `supabase` [22/infraestructura]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Licencia AGPL en `platform/`: revisa obligaciones si la modificas y la ofreces como servicio. El loader-nextjs no instala todo Studio; el código fuera de platform es MIT y platform usa AGPL.
+- **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 1 · 59/100 · alternativa en «Editores visuales de diseño con IA»
+- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
+- **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
+- **Alternativas:** `open-design`
+- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
 
 ### tldraw (`tldraw`)
 
@@ -342,21 +343,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `excalidraw`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): excalidraw. Licencia: requiere clave para producción. No requiere modelo; no confundas el ejemplo de pizarra con una aplicación terminada con permisos y persistencia.
 
-### Onlook (`onlook`)
+### plasmic (`plasmic`)
 
-- **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 1 · 53/100 · alternativa en «Editores visuales de diseño con IA»
-- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
-- **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
-- **Alternativas:** `open-design`
-- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
+- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 53/100
+- **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
+- **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
+- **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install @plasmicapp/loader-nextjs` — fuente: https://github.com/plasmicapp/plasmic/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Diseña una sección de prueba y cárgala desde la aplicación conectada Éxito: Ves el contenido visual y puedes inspeccionar la integración en el código
+- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `supabase` [22/infraestructura]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Licencia AGPL en `platform/`: revisa obligaciones si la modificas y la ofreces como servicio. El loader-nextjs no instala todo Studio; el código fuera de platform es MIT y platform usa AGPL.
 
 ### CopilotKit (`copilotkit`)
 
-- **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 69/100 · recomendado en «Componentes de chat y copilotos para React»
+- **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 70/100 · recomendado en «Componentes de chat y copilotos para React»
 - **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje…
 - **Cuándo elegirlo:** Casos: Añadir asistencia contextual a una app; Mostrar componentes generados a partir de respuestas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework compatible; backend de agente; proveedor del modelo; hardware prerequisites; API de IA: depends; Node; framework compatible; backend de agente; proveedor del modelo.
@@ -365,6 +365,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `langgraph` [3/py], `mastra` [3/ts], `agent-framework` [3/ts], `crewai` [3/py], `openbot` [21/asistentes]
 - **Alternativas:** `assistant-ui`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): assistant-ui. El prompt de onboarding ayuda a un agente a instalar; no demuestra que el plan de Claude Code o Codex ejecute el backend del producto.
+
+### UI SDK (Vercel) (`ui-sdk`)
+
+- **Repo:** https://github.com/vercel-labs/ui · Apache-2.0 · nivel 2 · 65/100
+- **Qué es:** Biblioteca de comportamientos de interfaz (Apache-2.0) de Vercel Labs, pensada para que agentes de IA construyan componentes. Está en **beta** y no tiene releases.
+- **Cuándo elegirlo:** Casos: Crear componentes con comportamientos reutilizables; Guiar a un agente con patrones de interfaz.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Framework compatible; Node; skill opcional para el agente; hardware prerequisites; API de IA: no; Framework compatible; Node; skill opcional para el agente.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install @ui-sdk/react @ui-sdk/core` — fuente: https://github.com/vercel-labs/ui/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Construye una primitiva con comportamiento de foco y prueba abrir y cerrar su contenido Éxito: Puedes verificar recuperación de foco y estados interactivos
+- **Combina con:** `claude-code` [20/terminal], `tailwindcss` [9/estilos], `playwright` [32/bibliotecas]
+- **Riesgos y avisos:** Sin alternativas declaradas. Beta. Está en beta; instala el adaptador correcto para React, Vue, Svelte, Solid o web y revisa cambios de API.
 
 ### ai-website-cloner-template (`ai-website-cloner-template`)
 
@@ -377,21 +388,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `ui` [9/componentes], `playwright` [32/bibliotecas]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsala solo con sitios propios o con permiso. La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity.
 
-### screenshot-to-code (`screenshot-to-code`)
-
-- **Repo:** https://github.com/abi/screenshot-to-code · MIT · nivel 2 · 63/100 · recomendado en «De diseño o captura a código»
-- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
-- **Cuándo elegirlo:** Casos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview; hardware prerequisites; API de IA: depends; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d --build` — fuente: https://github.com/abi/screenshot-to-code/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Carga una captura de una interfaz propia mínima y compara el HTML generado con ella Éxito: Puedes revisar código y vista previa y señalar diferencias
-- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `playwright` [32/bibliotecas]
-- **Alternativas:** `stitch-sdk`
-- **Riesgos y avisos:** Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
-
 ### assistant-ui (`assistant-ui`)
 
-- **Repo:** https://github.com/assistant-ui/assistant-ui · MIT · nivel 2 · 62/100 · alternativa en «Componentes de chat y copilotos para React»
+- **Repo:** https://github.com/assistant-ui/assistant-ui · MIT · nivel 2 · 64/100 · alternativa en «Componentes de chat y copilotos para React»
 - **Qué es:** Biblioteca open source TypeScript/React (MIT) para construir experiencias de chat con IA de calidad de producción. Es activa (assistant-ui@0.0.135, aún 0.x).
 - **Cuándo elegirlo:** Casos: Construir un chat para una app; Añadir herramientas y adjuntos a una conversación.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React y TypeScript; Node; runtime y proveedor; hardware prerequisites; API de IA: depends; React y TypeScript; Node; runtime y proveedor.
@@ -401,20 +400,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `copilotkit`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): copilotkit. Es la interfaz del chat; necesitas configurar el backend y no basta con instalar el paquete React.
 
-### UI SDK (Vercel) (`ui-sdk`)
+### OpenUI (`openui`)
 
-- **Repo:** https://github.com/vercel-labs/ui · Apache-2.0 · nivel 2 · 60/100
-- **Qué es:** Biblioteca de comportamientos de interfaz (Apache-2.0) de Vercel Labs, pensada para que agentes de IA construyan componentes. Está en **beta** y no tiene releases.
-- **Cuándo elegirlo:** Casos: Crear componentes con comportamientos reutilizables; Guiar a un agente con patrones de interfaz.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Framework compatible; Node; skill opcional para el agente; hardware prerequisites; API de IA: no; Framework compatible; Node; skill opcional para el agente.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install @ui-sdk/react @ui-sdk/core` — fuente: https://github.com/vercel-labs/ui/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Construye una primitiva con comportamiento de foco y prueba abrir y cerrar su contenido Éxito: Puedes verificar recuperación de foco y estados interactivos
-- **Combina con:** `claude-code` [20/terminal], `tailwindcss` [9/estilos], `playwright` [32/bibliotecas]
-- **Riesgos y avisos:** Sin alternativas declaradas. Beta. Está en beta; instala el adaptador correcto para React, Vue, Svelte, Solid o web y revisa cambios de API.
+- **Repo:** https://github.com/thesysdev/openui · MIT · nivel 2 · 62/100
+- **Qué es:** Framework de UI generativa (MIT) de Thesys, construido en torno a OpenUI Lang, un lenguaje compacto y pensado para streaming. Es activo (@openuidev/server@0.4.3) y reciente.
+- **Cuándo elegirlo:** Casos: Crear respuestas de chat con interfaz; Construir formularios generados y acotados.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework elegido; backend y modelo; catálogo de componentes; hardware prerequisites; API de IA: depends; Node; framework elegido; backend y modelo; catálogo de componentes.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx @openuidev/cli@latest create --name genui-chat-app` — fuente: https://github.com/thesysdev/openui/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Define una tarjeta permitida y pide al modelo una respuesta que la utilice Éxito: El renderer muestra solo componentes del catálogo esperado
+- **Combina con:** `langgraph` [3/py], `langchain` [3/py], `copilotkit`
+- **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: json-render, copilotkit (A2UI). La skill sirve para construir y depurar; su portabilidad no implica que la app use la suscripción del agente para inferencia.
+
+### screenshot-to-code (`screenshot-to-code`)
+
+- **Repo:** https://github.com/abi/screenshot-to-code · MIT · nivel 2 · 61/100 · recomendado en «De diseño o captura a código»
+- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
+- **Cuándo elegirlo:** Casos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura.
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview; hardware prerequisites; API de IA: depends; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d --build` — fuente: https://github.com/abi/screenshot-to-code/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Carga una captura de una interfaz propia mínima y compara el HTML generado con ella Éxito: Puedes revisar código y vista previa y señalar diferencias
+- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `playwright` [32/bibliotecas]
+- **Alternativas:** `stitch-sdk`
+- **Riesgos y avisos:** Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
 
 ### json-render (`json-render`)
 
-- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 59/100
+- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 55/100
 - **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.
@@ -428,20 +439,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ui` [9/componentes], `remotion` [30/motores], `vercel-ai` [3/ts]
 - **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: openui, copilotkit (A2UI). La integración MCP Apps necesita soporte de UI en el cliente; no equivale a soporte universal de todos los agentes MCP.
 
-### OpenUI (`openui`)
-
-- **Repo:** https://github.com/thesysdev/openui · MIT · nivel 2 · 59/100
-- **Qué es:** Framework de UI generativa (MIT) de Thesys, construido en torno a OpenUI Lang, un lenguaje compacto y pensado para streaming. Es activo (@openuidev/server@0.4.3) y reciente.
-- **Cuándo elegirlo:** Casos: Crear respuestas de chat con interfaz; Construir formularios generados y acotados.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework elegido; backend y modelo; catálogo de componentes; hardware prerequisites; API de IA: depends; Node; framework elegido; backend y modelo; catálogo de componentes.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx @openuidev/cli@latest create --name genui-chat-app` — fuente: https://github.com/thesysdev/openui/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Define una tarjeta permitida y pide al modelo una respuesta que la utilice Éxito: El renderer muestra solo componentes del catálogo esperado
-- **Combina con:** `langgraph` [3/py], `langchain` [3/py], `copilotkit`
-- **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: json-render, copilotkit (A2UI). La skill sirve para construir y depurar; su portabilidad no implica que la app use la suscripción del agente para inferencia.
-
 ### Stitch SDK (`stitch-sdk`)
 
-- **Repo:** https://github.com/google-labs-code/stitch-sdk · Apache-2.0 · nivel 2 · 49/100 · alternativa en «De diseño o captura a código»
+- **Repo:** https://github.com/google-labs-code/stitch-sdk · Apache-2.0 · nivel 2 · 50/100 · alternativa en «De diseño o captura a código»
 - **Qué es:** SDK oficial de Google Labs (Apache-2.0) para Google Stitch, el servicio de diseño de interfaces con IA. Permite generar pantallas de UI desde texto y extraer su HTML y capturas de forma programática. Está en una fase muy temprana (v0.1.1).
 - **Cuándo elegirlo:** Casos: Automatizar borradores de UI; Conectar herramientas Stitch a un agente mediante proxy MCP.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él, requiere clave de API; Node.js; clave Stitch u OAuth con proyecto; servicio Stitch; hardware prerequisites; API de IA: sí; Node.js; clave Stitch u OAuth con proyecto; servicio Stitch.

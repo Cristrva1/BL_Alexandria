@@ -18,25 +18,40 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `vllm` | Motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
-| `tensorrt-llm` | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `tensorrt-llm` | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `vllm` | Motor de inferencia y servicio de LLM de alto rendimiento y uso eficiente de… | 3 Avanzado | 78 | Apache-2.0 (OSI permisiva) | recomendado |
+| `omniroute` | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 77 | MIT (OSI permisiva) | recomendado |
 | `ray` | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `litellm` | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola… | 2 Intermedio | 75 | MIT + licencia Enterprise (litellm/enterprise/) (open-core) | recomendado |
-| `omniroute` | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 75 | MIT (OSI permisiva) | alternativa |
-| `sglang` | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `xinference` | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `litellm` | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola… | 2 Intermedio | 73 | MIT + licencia Enterprise (litellm/enterprise/) (open-core) | alternativa |
+| `sglang` | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | 3 Avanzado | 70 | Apache-2.0 (OSI permisiva) | alternativa |
+| `xinference` | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gpustack` | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bentoml` | Framework Python para convertir modelos y pipelines de IA en APIs de… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-code-router` | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes… | 3 Avanzado | 55 | MIT (OSI permisiva) | alternativa |
-| `portkey-gateway` | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela… | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
+| `claude-code-router` | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes… | 3 Avanzado | 54 | MIT (OSI permisiva) | alternativa |
+| `portkey-gateway` | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela… | 3 Avanzado | 52 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
 
+### TensorRT-LLM (`tensorrt-llm`)
+
+- **Repo:** https://github.com/NVIDIA/TensorRT-LLM · Apache-2.0 · nivel 3 · 78/100
+- **Qué es:** TensorRT LLM, la librería de NVIDIA para optimizar inferencia de LLM y modelos de generación visual en GPU NVIDIA. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
+- **Cuándo elegirlo:** Casos: Optimizar inferencia en GPU propia; Estudiar kernels y runtimes de NVIDIA.
+- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado; hardware prerequisites; API de IA: no; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/deployment-guide/deployment-guide-for-glm-5-on-trtllm.md
+
+  ```bash
+  docker run --rm -it --ipc=host --gpus all -p 8000:8000 -v "$HOST_MODELS_DIR":/models --name tensorrt_llm nvcr.io/nvidia/tensorrt-llm/release:1.3.0rc25 /bin/bash
+  ```
+- **Primera prueba propuesta (no ejecutada):** Comprueba la matriz de hardware y ejecuta el ejemplo mínimo de inferencia antes de optimizar Éxito: Puedes relacionar motor, modelo y configuración de memoria
+- **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`
+- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA. Es infraestructura especializada y no una instalación universal para cualquier portátil o GPU.
+
 ### vLLM (`vllm`)
 
-- **Repo:** https://github.com/vllm-project/vllm · Apache-2.0 · nivel 3 · 79/100 · recomendado en «Servidores de inferencia de alto rendimiento»
+- **Repo:** https://github.com/vllm-project/vllm · Apache-2.0 · nivel 3 · 78/100 · recomendado en «Servidores de inferencia de alto rendimiento»
 - **Qué es:** vLLM, motor de inferencia y servicio de LLM nacido en el Sky Computing Lab de UC Berkeley y mantenido por una comunidad amplia. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Servir un modelo propio; Estudiar rendimiento de inferencia.
 - **Requisitos:** nivel 3: preparación pesada; uv y Python compatibles; hardware soportado; pesos y memoria del modelo; hardware prerequisites; API de IA: no; uv y Python compatibles; hardware soportado; pesos y memoria del modelo.
@@ -51,20 +66,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `sglang`
 - **Riesgos y avisos:** Alternativas (elige una): sglang. Es un motor de serving y no una app de chat; confirma la matriz de hardware y versión antes de instalar.
 
-### TensorRT-LLM (`tensorrt-llm`)
+### OmniRoute (`omniroute`)
 
-- **Repo:** https://github.com/NVIDIA/TensorRT-LLM · Apache-2.0 · nivel 3 · 77/100
-- **Qué es:** TensorRT LLM, la librería de NVIDIA para optimizar inferencia de LLM y modelos de generación visual en GPU NVIDIA. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
-- **Cuándo elegirlo:** Casos: Optimizar inferencia en GPU propia; Estudiar kernels y runtimes de NVIDIA.
-- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado; hardware prerequisites; API de IA: no; GPU NVIDIA compatible; CUDA y dependencias según versión; modelo soportado.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/deployment-guide/deployment-guide-for-glm-5-on-trtllm.md
-
-  ```bash
-  docker run --rm -it --ipc=host --gpus all -p 8000:8000 -v "$HOST_MODELS_DIR":/models --name tensorrt_llm nvcr.io/nvidia/tensorrt-llm/release:1.3.0rc25 /bin/bash
-  ```
-- **Primera prueba propuesta (no ejecutada):** Comprueba la matriz de hardware y ejecuta el ejemplo mínimo de inferencia antes de optimizar Éxito: Puedes relacionar motor, modelo y configuración de memoria
-- **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`
-- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA. Es infraestructura especializada y no una instalación universal para cualquier portátil o GPU.
+- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 77/100 · recomendado en «Pasarelas y routers de proveedores LLM»
+- **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
+- **Cuándo elegirlo:** Casos: Centralizar proveedores de un agente; Comparar rutas y límites de consumo.
+- **Requisitos:** nivel 3: preparación pesada; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional; hardware prerequisites; API de IA: opcional; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install -g omniroute` — fuente: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md
+- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor autorizado y revisa una petición breve antes de activar rotación, fallback o compresión Éxito: Puedes identificar qué cuenta y modelo atendieron la petición
+- **Combina con:** `claude-code` [20/terminal], `cline` [20/editor], `ollama` [8/motores]
+- **Alternativas:** `litellm`, `claude-code-router`
+- **Riesgos y avisos:** Alternativas (elige una): claude-code-router, litellm. Combinar cuentas gratuitas puede incumplir las condiciones de algunos proveedores; el MITM implica…. Documenta Claude Code, Codex y un adaptador Antigravity; OAuth y automatización de terceros dependen de permisos y términos de cada proveedor.
 
 ### Ray (`ray`)
 
@@ -79,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### litellm (`litellm`)
 
-- **Repo:** https://github.com/BerriAI/litellm · MIT + licencia Enterprise (litellm/enterprise/) · nivel 2 · 75/100 · recomendado en «Pasarelas y routers de proveedores LLM»
+- **Repo:** https://github.com/BerriAI/litellm · MIT + licencia Enterprise (litellm/enterprise/) · nivel 2 · 73/100 · alternativa en «Pasarelas y routers de proveedores LLM»
 - **Qué es:** LiteLLM, gateway de IA y SDK de Python de BerriAI que unifica el acceso a más de 100 proveedores de LLM con el formato de OpenAI. El código es MIT, salvo `litellm/enterprise/`, que tiene licencia comercial (por eso GitHub muestra…
 - **Cuándo elegirlo:** Casos: Unificar llamadas a varios modelos; Enrutar un agente por un gateway propio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; proveedor o endpoint local; presupuesto de prueba; hardware prerequisites; API de IA: opcional; Python y uv; proveedor o endpoint local; presupuesto de prueba.
@@ -89,21 +101,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `omniroute`, `claude-code-router`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): omniroute, claude-code-router. Incidente de cadena de suministro de marzo de 2026 (PYSEC-2026-2): si instalaste 1.82.7 o 1.82.8, rota…. Documenta harnesses de Claude Code y Codex en el SDK; pasar por el gateway no incorpora suscripciones ni elimina diferencias entre protocolos.
 
-### OmniRoute (`omniroute`)
-
-- **Repo:** https://github.com/cheaper-inference/OmniRoute · MIT · nivel 3 · 75/100 · alternativa en «Pasarelas y routers de proveedores LLM»
-- **Qué es:** OmniRoute, pasarela local de IA gratuita creada por @diegosouzapw. Licencia MIT. Publica versiones casi a diario.
-- **Cuándo elegirlo:** Casos: Centralizar proveedores de un agente; Comparar rutas y límites de consumo.
-- **Requisitos:** nivel 3: preparación pesada; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional; hardware prerequisites; API de IA: opcional; Node o distribución compatible; cuentas de proveedores o backend local; agente opcional.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install -g omniroute` — fuente: https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md
-- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor autorizado y revisa una petición breve antes de activar rotación, fallback o compresión Éxito: Puedes identificar qué cuenta y modelo atendieron la petición
-- **Combina con:** `claude-code` [20/terminal], `cline` [20/editor], `ollama` [8/motores]
-- **Alternativas:** `litellm`, `claude-code-router`
-- **Riesgos y avisos:** Alternativas (elige una): claude-code-router, litellm. Combinar cuentas gratuitas puede incumplir las condiciones de algunos proveedores; el MITM implica…. Documenta Claude Code, Codex y un adaptador Antigravity; OAuth y automatización de terceros dependen de permisos y términos de cada proveedor.
-
 ### SGLang (`sglang`)
 
-- **Repo:** https://github.com/sgl-project/sglang · Apache-2.0 · nivel 3 · 68/100 · alternativa en «Servidores de inferencia de alto rendimiento»
+- **Repo:** https://github.com/sgl-project/sglang · Apache-2.0 · nivel 3 · 70/100 · alternativa en «Servidores de inferencia de alto rendimiento»
 - **Qué es:** SGLang, framework de inferencia para modelos de lenguaje, visión-lenguaje y difusión, de la comunidad sgl-project (LMSYS). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Servir un modelo para una aplicación; Estudiar inferencia multimodal.
 - **Requisitos:** nivel 3: preparación pesada; uv; hardware y drivers compatibles; modelo con memoria suficiente; hardware prerequisites; API de IA: no; uv; hardware y drivers compatibles; modelo con memoria suficiente.
@@ -115,7 +115,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Xinference (`xinference`)
 
-- **Repo:** https://github.com/xorbitsai/inference · Apache-2.0 · nivel 3 · 67/100
+- **Repo:** https://github.com/xorbitsai/inference · Apache-2.0 · nivel 3 · 66/100
 - **Qué es:** Plataforma de inferencia de código abierto (Apache-2.0) de Xorbits, con edición Enterprise aparte. Activa.
 - **Cuándo elegirlo:** Casos: servir un LLM, un modelo de embeddings y uno de voz desde un mismo servidor; conectar Dify, LangChain o LlamaIndex a modelos propios.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no.
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### claude-code-router (`claude-code-router`)
 
-- **Repo:** https://github.com/musistudio/claude-code-router · MIT · nivel 3 · 55/100 · alternativa en «Pasarelas y routers de proveedores LLM»
+- **Repo:** https://github.com/musistudio/claude-code-router · MIT · nivel 3 · 54/100 · alternativa en «Pasarelas y routers de proveedores LLM»
 - **Qué es:** Claude Code Router (CCR), pasarela local y plano de control para agentes de programación, de @musistudio. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar proveedores desde Claude Code; Organizar perfiles para Codex.
 - **Requisitos:** nivel 3: preparación pesada; Node 22+ o app; proveedor y credenciales; agente de prueba; hardware prerequisites; API de IA: depends; Node 22+ o app; proveedor y credenciales; agente de prueba.
@@ -160,17 +160,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Añade un proveedor, inicia el servidor local y aplica un perfil a una sesión de prueba Éxito: Puedes identificar endpoint, modelo y ruta efectiva
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `opencode` [20/terminal], `claude-code-hooks-mastery` [2/metodologia]
-- **Alternativas:** `litellm`, `omniroute`
+- **Alternativas:** `omniroute`, `litellm`
 - **Riesgos y avisos:** Alternativas (elige una): omniroute, litellm. Usar modelos de terceros con Claude Code puede no estar soportado por Anthropic. Documenta perfiles para Claude Code y Codex; llamar local al gateway no confirma que el modelo se ejecute localmente ni garantiza todas las capacidades de cada….
 
 ### Portkey AI Gateway (`portkey-gateway`)
 
-- **Repo:** https://github.com/Portkey-AI/gateway · MIT · nivel 3 · 50/100
-- **Qué es:** Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.
-- **Cuándo elegirlo:** Casos: Hacer una llamada pequeña a un solo proveedor y medir latencia.; Comparar dos rutas ante un error simulado sin enviar información privada.
+- **Repo:** https://github.com/Portkey-AI/gateway · MIT · nivel 3 · 52/100
+- **Qué es:** Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.
+- **Cuándo elegirlo:** Necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida. Evítalo si esperas que la pasarela incluya el coste del modelo al que envías la solicitud.
 - **Requisitos:** nivel 3: preparación pesada, requiere clave de API; TypeScript, Dockerfile, package.json; API de IA: sí; Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido. Éxito: Puedes identificar el proveedor utilizado en la respuesta o el registro de prueba.
+- **Primera prueba propuesta (no ejecutada):** Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido. Éxito: Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro.
 - **Riesgos y avisos:** Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

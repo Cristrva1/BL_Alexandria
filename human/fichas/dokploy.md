@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Paneles de auto-hospedaje y PaaS propios**: Dokploy ocupa la posición 2
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [coolify](coolify.md) ⭐ recomendado | 74 | Si quieres publicar apps, bases de datos y servicios en tu propio servidor desde un panel web, en lugar de un PaaS en la nube. |
-| 2 | **Dokploy** (esta ficha) | 67 | Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos. |
+| 2 | **Dokploy** (esta ficha) | 68 | Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos. |
 | 3 | [CasaOS](casaos.md) | 52 | Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código. |
 
 ## Acceso, coste y equipo

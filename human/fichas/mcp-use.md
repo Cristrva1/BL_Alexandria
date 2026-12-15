@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **SDKs de MCP en TypeScript**: mcp-use ocupa la posición 1 de 2 (recomend
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **mcp-use** (esta ficha) ⭐ recomendado | 64 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
+| 1 | **mcp-use** (esta ficha) ⭐ recomendado | 63 | Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python. |
 | 2 | [MCP TypeScript SDK](mcp-typescript-sdk.md) | 60 | Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP. |
 
 ## Acceso, coste y equipo

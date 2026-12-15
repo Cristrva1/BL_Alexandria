@@ -18,14 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `copilotkit` | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 69 | MIT (OSI permisiva) | recomendado |
+| `copilotkit` | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `ui-sdk` | Colección de comportamientos y recursos para que agentes construyan interfaces… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ai-website-cloner-template` | Plantilla para que un agente de código estudie una web de referencia y prepare… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `screenshot-to-code` | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
-| `assistant-ui` | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 62 | MIT (OSI permisiva) | alternativa |
-| `ui-sdk` | Colección de comportamientos y recursos para que agentes construyan interfaces… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `json-render` | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `openui` | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
-| `stitch-sdk` | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 49 | Apache-2.0 (OSI permisiva) | alternativa |
+| `assistant-ui` | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
+| `openui` | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
+| `screenshot-to-code` | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 61 | MIT (OSI permisiva) | recomendado |
+| `json-render` | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `stitch-sdk` | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### CopilotKit (`copilotkit`)
 
-- **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 69/100 · recomendado en «Componentes de chat y copilotos para React»
+- **Repo:** https://github.com/CopilotKit/CopilotKit · MIT · nivel 2 · 70/100 · recomendado en «Componentes de chat y copilotos para React»
 - **Qué es:** Stack open source (MIT) para poner agentes de IA frente a usuarios reales en React, de CopilotKit, el equipo creador del protocolo AG-UI. Tiene un producto de pago, CopilotKit Intelligence, que añade memoria entre sesiones y aprendizaje…
 - **Cuándo elegirlo:** Casos: Añadir asistencia contextual a una app; Mostrar componentes generados a partir de respuestas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework compatible; backend de agente; proveedor del modelo; hardware prerequisites; API de IA: depends; Node; framework compatible; backend de agente; proveedor del modelo.
@@ -42,6 +42,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `langgraph` [3/py], `mastra` [3/ts], `agent-framework` [3/ts], `crewai` [3/py], `openbot` [21/asistentes]
 - **Alternativas:** `assistant-ui`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): assistant-ui. El prompt de onboarding ayuda a un agente a instalar; no demuestra que el plan de Claude Code o Codex ejecute el backend del producto.
+
+### UI SDK (Vercel) (`ui-sdk`)
+
+- **Repo:** https://github.com/vercel-labs/ui · Apache-2.0 · nivel 2 · 65/100
+- **Qué es:** Biblioteca de comportamientos de interfaz (Apache-2.0) de Vercel Labs, pensada para que agentes de IA construyan componentes. Está en **beta** y no tiene releases.
+- **Cuándo elegirlo:** Casos: Crear componentes con comportamientos reutilizables; Guiar a un agente con patrones de interfaz.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Framework compatible; Node; skill opcional para el agente; hardware prerequisites; API de IA: no; Framework compatible; Node; skill opcional para el agente.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install @ui-sdk/react @ui-sdk/core` — fuente: https://github.com/vercel-labs/ui/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Construye una primitiva con comportamiento de foco y prueba abrir y cerrar su contenido Éxito: Puedes verificar recuperación de foco y estados interactivos
+- **Combina con:** `claude-code` [20/terminal], `tailwindcss` [9/estilos], `playwright` [32/bibliotecas]
+- **Riesgos y avisos:** Sin alternativas declaradas. Beta. Está en beta; instala el adaptador correcto para React, Vue, Svelte, Solid o web y revisa cambios de API.
 
 ### ai-website-cloner-template (`ai-website-cloner-template`)
 
@@ -54,21 +65,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `ui` [9/componentes], `playwright` [32/bibliotecas]
 - **Riesgos y avisos:** Sin alternativas declaradas. Úsala solo con sitios propios o con permiso. La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity.
 
-### screenshot-to-code (`screenshot-to-code`)
-
-- **Repo:** https://github.com/abi/screenshot-to-code · MIT · nivel 2 · 63/100 · recomendado en «De diseño o captura a código»
-- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
-- **Cuándo elegirlo:** Casos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview; hardware prerequisites; API de IA: depends; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d --build` — fuente: https://github.com/abi/screenshot-to-code/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Carga una captura de una interfaz propia mínima y compara el HTML generado con ella Éxito: Puedes revisar código y vista previa y señalar diferencias
-- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `playwright` [32/bibliotecas]
-- **Alternativas:** `stitch-sdk`
-- **Riesgos y avisos:** Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
-
 ### assistant-ui (`assistant-ui`)
 
-- **Repo:** https://github.com/assistant-ui/assistant-ui · MIT · nivel 2 · 62/100 · alternativa en «Componentes de chat y copilotos para React»
+- **Repo:** https://github.com/assistant-ui/assistant-ui · MIT · nivel 2 · 64/100 · alternativa en «Componentes de chat y copilotos para React»
 - **Qué es:** Biblioteca open source TypeScript/React (MIT) para construir experiencias de chat con IA de calidad de producción. Es activa (assistant-ui@0.0.135, aún 0.x).
 - **Cuándo elegirlo:** Casos: Construir un chat para una app; Añadir herramientas y adjuntos a una conversación.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React y TypeScript; Node; runtime y proveedor; hardware prerequisites; API de IA: depends; React y TypeScript; Node; runtime y proveedor.
@@ -78,20 +77,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `copilotkit`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): copilotkit. Es la interfaz del chat; necesitas configurar el backend y no basta con instalar el paquete React.
 
-### UI SDK (Vercel) (`ui-sdk`)
+### OpenUI (`openui`)
 
-- **Repo:** https://github.com/vercel-labs/ui · Apache-2.0 · nivel 2 · 60/100
-- **Qué es:** Biblioteca de comportamientos de interfaz (Apache-2.0) de Vercel Labs, pensada para que agentes de IA construyan componentes. Está en **beta** y no tiene releases.
-- **Cuándo elegirlo:** Casos: Crear componentes con comportamientos reutilizables; Guiar a un agente con patrones de interfaz.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Framework compatible; Node; skill opcional para el agente; hardware prerequisites; API de IA: no; Framework compatible; Node; skill opcional para el agente.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install @ui-sdk/react @ui-sdk/core` — fuente: https://github.com/vercel-labs/ui/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Construye una primitiva con comportamiento de foco y prueba abrir y cerrar su contenido Éxito: Puedes verificar recuperación de foco y estados interactivos
-- **Combina con:** `claude-code` [20/terminal], `tailwindcss` [9/estilos], `playwright` [32/bibliotecas]
-- **Riesgos y avisos:** Sin alternativas declaradas. Beta. Está en beta; instala el adaptador correcto para React, Vue, Svelte, Solid o web y revisa cambios de API.
+- **Repo:** https://github.com/thesysdev/openui · MIT · nivel 2 · 62/100
+- **Qué es:** Framework de UI generativa (MIT) de Thesys, construido en torno a OpenUI Lang, un lenguaje compacto y pensado para streaming. Es activo (@openuidev/server@0.4.3) y reciente.
+- **Cuándo elegirlo:** Casos: Crear respuestas de chat con interfaz; Construir formularios generados y acotados.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework elegido; backend y modelo; catálogo de componentes; hardware prerequisites; API de IA: depends; Node; framework elegido; backend y modelo; catálogo de componentes.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx @openuidev/cli@latest create --name genui-chat-app` — fuente: https://github.com/thesysdev/openui/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Define una tarjeta permitida y pide al modelo una respuesta que la utilice Éxito: El renderer muestra solo componentes del catálogo esperado
+- **Combina con:** `langgraph` [3/py], `langchain` [3/py], `copilotkit`
+- **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: json-render, copilotkit (A2UI). La skill sirve para construir y depurar; su portabilidad no implica que la app use la suscripción del agente para inferencia.
+
+### screenshot-to-code (`screenshot-to-code`)
+
+- **Repo:** https://github.com/abi/screenshot-to-code · MIT · nivel 2 · 61/100 · recomendado en «De diseño o captura a código»
+- **Qué es:** Herramienta open source (MIT) de @abi que convierte capturas, mockups, diseños de Figma y grabaciones de pantalla en código con IA. Según su README, tiene una versión alojada en screenshottocode.com; consulta allí sus condiciones y precios.
+- **Cuándo elegirlo:** Casos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura.
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview; hardware prerequisites; API de IA: depends; Python y Poetry; Node y pnpm; clave de proveedor en ruta principal; Chromium para preview.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d --build` — fuente: https://github.com/abi/screenshot-to-code/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Carga una captura de una interfaz propia mínima y compara el HTML generado con ella Éxito: Puedes revisar código y vista previa y señalar diferencias
+- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `playwright` [32/bibliotecas]
+- **Alternativas:** `stitch-sdk`
+- **Riesgos y avisos:** Alternativas (elige una): stitch-sdk. Respeta derechos de autor al convertir diseños ajenos. Separa backend y frontend; la mención Claude code-gen significa modelo de generación y no Claude Code como agente anfitrión.
 
 ### json-render (`json-render`)
 
-- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 59/100
+- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 55/100
 - **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.
@@ -105,20 +116,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ui` [9/componentes], `remotion` [30/motores], `vercel-ai` [3/ts]
 - **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: openui, copilotkit (A2UI). La integración MCP Apps necesita soporte de UI en el cliente; no equivale a soporte universal de todos los agentes MCP.
 
-### OpenUI (`openui`)
-
-- **Repo:** https://github.com/thesysdev/openui · MIT · nivel 2 · 59/100
-- **Qué es:** Framework de UI generativa (MIT) de Thesys, construido en torno a OpenUI Lang, un lenguaje compacto y pensado para streaming. Es activo (@openuidev/server@0.4.3) y reciente.
-- **Cuándo elegirlo:** Casos: Crear respuestas de chat con interfaz; Construir formularios generados y acotados.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node; framework elegido; backend y modelo; catálogo de componentes; hardware prerequisites; API de IA: depends; Node; framework elegido; backend y modelo; catálogo de componentes.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx @openuidev/cli@latest create --name genui-chat-app` — fuente: https://github.com/thesysdev/openui/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Define una tarjeta permitida y pide al modelo una respuesta que la utilice Éxito: El renderer muestra solo componentes del catálogo esperado
-- **Combina con:** `langgraph` [3/py], `langchain` [3/py], `copilotkit`
-- **Riesgos y avisos:** Sin alternativas declaradas; enfoques comparables: json-render, copilotkit (A2UI). La skill sirve para construir y depurar; su portabilidad no implica que la app use la suscripción del agente para inferencia.
-
 ### Stitch SDK (`stitch-sdk`)
 
-- **Repo:** https://github.com/google-labs-code/stitch-sdk · Apache-2.0 · nivel 2 · 49/100 · alternativa en «De diseño o captura a código»
+- **Repo:** https://github.com/google-labs-code/stitch-sdk · Apache-2.0 · nivel 2 · 50/100 · alternativa en «De diseño o captura a código»
 - **Qué es:** SDK oficial de Google Labs (Apache-2.0) para Google Stitch, el servicio de diseño de interfaces con IA. Permite generar pantallas de UI desde texto y extraer su HTML y capturas de forma programática. Está en una fase muy temprana (v0.1.1).
 - **Cuándo elegirlo:** Casos: Automatizar borradores de UI; Conectar herramientas Stitch a un agente mediante proxy MCP.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él, requiere clave de API; Node.js; clave Stitch u OAuth con proyecto; servicio Stitch; hardware prerequisites; API de IA: sí; Node.js; clave Stitch u OAuth con proyecto; servicio Stitch.

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + licencia Enterprise (packages/ee/). El código fuera de packages/ee/ es MIT; lo de ee/ requiere licencia comercial. Fuente: [LICENSE](https://github.com/activepieces/activepieces/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -131,6 +131,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 
 - [Fuente 1](https://github.com/activepieces/activepieces/blob/main/README.md)
 - [Fuente 2](https://www.activepieces.com/docs/mcp/overview)
+- [Fuente 3](https://www.activepieces.com/blog/activepieces-tutorial-for-building-your-first-workflow)
 
 ---
 

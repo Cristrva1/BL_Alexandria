@@ -18,24 +18,24 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `openwa` | whatsapp | Gateway autoalojado de WhatsApp con API, panel de sesiones y servidor MCP HTTP… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
-| `whatsapp-web-js` | whatsapp | Librería Node.js que automatiza WhatsApp controlando WhatsApp Web en un… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | recomendado |
-| `baileys` | whatsapp | Librería TypeScript que habla el protocolo de WhatsApp Web por WebSocket, sin… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
-| `waha` | whatsapp | API REST de WhatsApp en un contenedor Docker, con varios motores y panel web. | 1 Básico | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `evolution-api` | whatsapp | API REST para automatizar WhatsApp y otros canales desde tus aplicaciones, con… | 3 Avanzado | 54 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
-| `whatsmeow` | whatsapp | Biblioteca de Go para interactuar con el protocolo multidispositivo de WhatsApp… | 2 Intermedio | 49 | MPL-2.0 (OSI copyleft) | alternativa |
-| `signal-cli` | whatsapp | Interfaz de línea de comandos y API (JSON-RPC y D-Bus) no oficial para… | 2 Intermedio | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `whatsapp-agentkit` | whatsapp | Instrucciones y scripts que guían a Claude Code para construir un bot de… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
-| `discord-js` | chatbots | Módulo Node.js de referencia para interactuar con la API de Discord y crear… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `python-telegram-bot` | chatbots | Biblioteca Python asíncrona de referencia para crear bots de Telegram, con… | 2 Intermedio | 68 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `openwa` | whatsapp | Gateway autoalojado de WhatsApp con API, panel de sesiones y servidor MCP HTTP… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
+| `whatsapp-web-js` | whatsapp | Librería Node.js que automatiza WhatsApp controlando WhatsApp Web en un… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | recomendado |
+| `baileys` | whatsapp | Librería TypeScript que habla el protocolo de WhatsApp Web por WebSocket, sin… | 2 Intermedio | 63 | MIT (sin licencia detectada) | alternativa |
+| `waha` | whatsapp | API REST de WhatsApp en un contenedor Docker, con varios motores y panel web. | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | alternativa |
+| `evolution-api` | whatsapp | API REST para automatizar WhatsApp y otros canales desde tus aplicaciones, con… | 3 Avanzado | 57 | Apache-2.0 con condiciones adicionales (source-available) | alternativa |
+| `whatsmeow` | whatsapp | Biblioteca de Go para interactuar con el protocolo multidispositivo de WhatsApp… | 2 Intermedio | 47 | MPL-2.0 (OSI copyleft) | alternativa |
+| `signal-cli` | whatsapp | Interfaz de línea de comandos y API (JSON-RPC y D-Bus) no oficial para… | 2 Intermedio | 46 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `whatsapp-agentkit` | whatsapp | Instrucciones y scripts que guían a Claude Code para construir un bot de… | 2 Intermedio | 40 | MIT (OSI permisiva) | sin grupo |
+| `discord-js` | chatbots | Módulo Node.js de referencia para interactuar con la API de Discord y crear… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `python-telegram-bot` | chatbots | Biblioteca Python asíncrona de referencia para crear bots de Telegram, con… | 2 Intermedio | 69 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `botpress` | chatbots | Hub de SDKs, CLI e integraciones para desarrollar y desplegar conexiones en el… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
-| `typebot` | chatbots | Constructor visual de chatbots conversacionales, auto-hospedable, para web… | 2 Intermedio | 53 | FSL-1.1-Apache-2.0 (source-available) | sin grupo |
-| `rocket-chat` | comunidades | Plataforma de comunicación autoalojable para equipos y atención al cliente, con… | 2 Intermedio | 75 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
-| `mattermost` | comunidades | Plataforma de colaboración autoalojada y open core, alternativa a Slack: chat… | 2 Intermedio | 71 | AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise (open-core) | alternativa |
-| `fluxer` | comunidades | Aplicación de mensajería instantánea y llamadas de voz para comunidades, con… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `typebot` | chatbots | Constructor visual de chatbots conversacionales, auto-hospedable, para web… | 2 Intermedio | 48 | FSL-1.1-Apache-2.0 (source-available) | sin grupo |
+| `rocket-chat` | comunidades | Plataforma de comunicación autoalojable para equipos y atención al cliente, con… | 2 Intermedio | 77 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
+| `mattermost` | comunidades | Plataforma de colaboración autoalojada y open core, alternativa a Slack: chat… | 2 Intermedio | 72 | AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise (open-core) | alternativa |
 | `element-web` | comunidades | Cliente web Matrix (Element): chats, salas y cifrado E2E contra un homeserver… | 2 Intermedio | 66 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `zulip` | comunidades | Chat de equipo open source con hilos por tema: combina lo mejor del email y del… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | alternativa |
-| `synapse` | comunidades | Servidor doméstico de Matrix de referencia, mantenido por Element: chat… | 3 Avanzado | 59 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `fluxer` | comunidades | Aplicación de mensajería instantánea y llamadas de voz para comunidades, con… | 2 Intermedio | 65 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `zulip` | comunidades | Chat de equipo open source con hilos por tema: combina lo mejor del email y del… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `synapse` | comunidades | Servidor doméstico de Matrix de referencia, mantenido por Element: chat… | 3 Avanzado | 60 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -43,7 +43,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenWA (`openwa`)
 
-- **Repo:** https://github.com/rmyndharis/OpenWA · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/rmyndharis/OpenWA · MIT · nivel 2 · 71/100
 - **Qué es:** Gateway de API de WhatsApp de código abierto (MIT) y autoalojado, creado en 2026 y con versiones muy frecuentes. Es un proyecto comunitario no oficial que se conecta a WhatsApp mediante clientes de ingeniería inversa, no mediante la Cloud…
 - **Cuándo elegirlo:** Casos: Prototipar una integración de mensajería; Consultar estados desde un agente MCP.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Docker; cuenta y número propios; configuración de autenticación y persistencia; hardware prerequisites; API de IA: no; Docker; cuenta y número propios; configuración de autenticación y persistencia.
@@ -66,7 +66,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsapp-web.js (`whatsapp-web-js`)
 
-- **Repo:** https://github.com/wwebjs/whatsapp-web.js · Apache-2.0 · nivel 2 · 69/100 · recomendado en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/wwebjs/whatsapp-web.js · Apache-2.0 · nivel 2 · 68/100 · recomendado en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería Node.js de código abierto (Apache 2.0) para interactuar con WhatsApp Web y construir una API de WhatsApp propia. Es un proyecto comunitario no oficial, activo desde 2019 y con versiones frecuentes (serie 1.34 en 2026).
 - **Cuándo elegirlo:** Casos: Estudiar un bot de atención en laboratorio; Conectar eventos WhatsApp Web a una app propia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node.js; Chrome o Chromium; cuenta y número propios de prueba; sesión WhatsApp Web; hardware prerequisites; API de IA: no; Node.js; Chrome o Chromium; cuenta y número propios de prueba; sesión WhatsApp Web.
@@ -78,7 +78,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Baileys (`baileys`)
 
-- **Repo:** https://github.com/WhiskeySockets/Baileys · MIT · nivel 2 · 67/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/WhiskeySockets/Baileys · MIT · nivel 2 · 63/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería de código abierto (MIT) en TypeScript para interactuar con la API de WhatsApp Web mediante WebSockets, mantenida por la comunidad WhiskeySockets.
 - **Cuándo elegirlo:** Casos: Aprender el flujo multidispositivo; Conectar eventos de una cuenta propia a una app.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node y TypeScript compatibles; sesión y almacenamiento de credenciales; cuenta de prueba; hardware prerequisites; API de IA: no; Node y TypeScript compatibles; sesión y almacenamiento de credenciales; cuenta de prueba.
@@ -90,7 +90,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### WAHA (`waha`)
 
-- **Repo:** https://github.com/devlikeapro/waha · Apache-2.0 · nivel 1 · 62/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/devlikeapro/waha · Apache-2.0 · nivel 1 · 61/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** WAHA («WhatsApp HTTP API») es una API REST de WhatsApp que instalas en tu propio servidor, de devlike.pro, con licencia Apache 2.0. Desde la versión 2026.6 las funciones de la antigua edición «Plus» están incluidas en la imagen principal.
 - **Cuándo elegirlo:** Casos: Prototipar un webhook de mensajería; Evaluar un gateway HTTP para una app propia.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; cuenta propia de prueba; configuración de auth y volumen según guía; hardware prerequisites; API de IA: no; Docker; cuenta propia de prueba; configuración de auth y volumen según guía.
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### evolution-api (`evolution-api`)
 
-- **Repo:** https://github.com/evolution-foundation/evolution-api · Apache-2.0 con condiciones adicionales · nivel 3 · 54/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/evolution-foundation/evolution-api · Apache-2.0 con condiciones adicionales · nivel 3 · 57/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Evolution API, API REST para WhatsApp y mensajería multicanal, mantenida por Evolution Foundation. Licencia Apache-2.0 con condiciones adicionales: conservar el logo y el copyright en los componentes frontend y avisar del uso, incluso en…
 - **Cuándo elegirlo:** Casos: Conectar atención de WhatsApp a una app; Recibir eventos en una automatización de prueba.
 - **Requisitos:** nivel 3: preparación pesada; Docker o Node; PostgreSQL y Redis según ruta; canal y credenciales; cuenta de prueba; hardware prerequisites; API de IA: opcional; Docker o Node; PostgreSQL y Redis según ruta; canal y credenciales; cuenta de prueba.
@@ -114,7 +114,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsmeow (`whatsmeow`)
 
-- **Repo:** https://github.com/tulir/whatsmeow · MPL-2.0 · nivel 2 · 49/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
+- **Repo:** https://github.com/tulir/whatsmeow · MPL-2.0 · nivel 2 · 47/100 · alternativa en «APIs y librerías no oficiales de WhatsApp»
 - **Qué es:** Librería de Go para la API multidispositivo de WhatsApp Web, creada por Tulir Asokan (autor de los puentes mautrix) con licencia MPL-2.0. Es un proyecto activo sin versiones etiquetadas; el soporte comunitario se hace en una sala de Matrix…
 - **Cuándo elegirlo:** Casos: Construir una integración de eventos en Go; Estudiar almacenamiento de sesiones WhatsApp Web.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Go; almacenamiento de sesión; cuenta propia de prueba; hardware prerequisites; API de IA: no; Go; almacenamiento de sesión; cuenta propia de prueba.
@@ -126,7 +126,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### signal-cli (`signal-cli`)
 
-- **Repo:** https://github.com/AsamK/signal-cli · GPL-3.0 · nivel 2 · 47/100
+- **Repo:** https://github.com/AsamK/signal-cli · GPL-3.0 · nivel 2 · 46/100
 - **Qué es:** Cliente no oficial de código abierto (GPL-3.0) mantenido por AsamK. Maduro y activo; sigue los cambios del protocolo de Signal.
 - **Cuándo elegirlo:** Casos: enviar avisos de un servidor a tu móvil por Signal; conectar un asistente o bot a Signal mediante su API JSON-RPC.
 - **Requisitos:** nivel 2: preparación media; Java; API de IA: no.
@@ -137,14 +137,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### whatsapp-agentkit (`whatsapp-agentkit`)
 
-- **Repo:** https://github.com/Hainrixz/whatsapp-agentkit · MIT · nivel 2 · 41/100
+- **Repo:** https://github.com/soyenriquerocha/whatsapp-agentkit · MIT · nivel 2 · 40/100
 - **Qué es:** Kit de código abierto (MIT), escrito en español para builders de Latinoamérica, que usa Claude Code para crear un agente de WhatsApp que atiende a clientes. Es un proyecto pequeño y reciente (2026) sin versiones publicadas.
 - **Cuándo elegirlo:** Casos: Preparar un asistente de preguntas frecuentes; Diseñar una consulta de horarios en un número de prueba.
 - **Requisitos:** nivel 2: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP), requiere clave de API; Claude Code; Python >=3.11; clave Anthropic; Zernio o Meta Cloud API; negocio ficticio para ensayo; hardware prerequisites; API de IA: sí; Claude Code; Python >=3.11; clave Anthropic; Zernio o Meta Cloud API; negocio ficticio para ensayo.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/whatsapp-agentkit/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/soyenriquerocha/whatsapp-agentkit/blob/main/README.md
 
   ```bash
-  git clone https://github.com/Hainrixz/whatsapp-agentkit.git
+  git clone https://github.com/soyenriquerocha/whatsapp-agentkit.git
   cd whatsapp-agentkit
   bash start.sh
   ```
@@ -154,7 +154,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### discord.js (`discord-js`)
 
-- **Repo:** https://github.com/discordjs/discord.js · Apache-2.0 · nivel 2 · 71/100
+- **Repo:** https://github.com/discordjs/discord.js · Apache-2.0 · nivel 2 · 74/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) mantenida por la comunidad discord.js. Muy madura; sigue las versiones de la API de Discord.
 - **Cuándo elegirlo:** Casos: crear un bot de Discord con comandos de barra para tu comunidad; conectar un asistente de IA a un servidor de Discord.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -165,7 +165,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### python-telegram-bot (`python-telegram-bot`)
 
-- **Repo:** https://github.com/python-telegram-bot/python-telegram-bot · LGPL-3.0 · nivel 2 · 68/100
+- **Repo:** https://github.com/python-telegram-bot/python-telegram-bot · LGPL-3.0 · nivel 2 · 69/100
 - **Qué es:** Biblioteca de código abierto (LGPL-3.0 según su README; la API de GitHub la marca como GPL-3.0) mantenida por voluntarios. Muy madura; sigue de cerca cada versión de la Bot API.
 - **Cuándo elegirlo:** Casos: crear un bot de Telegram que responda comandos y envíe avisos; conectar un modelo de lenguaje a un chat de Telegram.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Typebot (`typebot`)
 
-- **Repo:** https://github.com/baptisteArno/typebot.io · FSL-1.1-Apache-2.0 · nivel 2 · 53/100
+- **Repo:** https://github.com/baptisteArno/typebot.io · FSL-1.1-Apache-2.0 · nivel 2 · 48/100
 - **Qué es:** Constructor de chatbots visual y autoalojable creado por Baptiste Arnaud. Se distribuye bajo Functional Source License 1.1 con conversión futura a Apache 2.0 (FSL-1.1-Apache-2.0), un modelo «Fair Source» con restricciones de uso…
 - **Cuándo elegirlo:** Casos: Crear un formulario conversacional; Probar un flujo de preguntas frecuentes.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Cuenta o despliegue; bloques y canal elegidos; proveedor solo para AI; hardware prerequisites; API de IA: opcional; Cuenta o despliegue; bloques y canal elegidos; proveedor solo para AI.
@@ -198,7 +198,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Rocket.Chat (`rocket-chat`)
 
-- **Repo:** https://github.com/RocketChat/Rocket.Chat · MIT + licencia Enterprise (ee/) · nivel 2 · 75/100 · recomendado en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/RocketChat/Rocket.Chat · MIT + licencia Enterprise (ee/) · nivel 2 · 77/100 · recomendado en «Chat de equipo auto-hospedado»
 - **Qué es:** Plataforma de comunicación de Rocket.Chat Technologies. El núcleo es MIT y las carpetas ee/ tienen licencia Enterprise propia. Muy madura; usada por grandes organizaciones.
 - **Cuándo elegirlo:** Casos: sustituir Slack o Teams por un chat de equipo en tu servidor; atender clientes de varios canales desde una bandeja compartida.
 - **Requisitos:** nivel 2: preparación media; TypeScript, package.json; API de IA: no.
@@ -210,7 +210,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Mattermost (`mattermost`)
 
-- **Repo:** https://github.com/mattermost/mattermost · AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise · nivel 2 · 71/100 · alternativa en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/mattermost/mattermost · AGPL-3.0 / Apache-2.0 (herramientas) + Enterprise · nivel 2 · 72/100 · alternativa en «Chat de equipo auto-hospedado»
 - **Qué es:** Plataforma de colaboración open core de Mattermost, Inc. El código fuente se licencia bajo AGPL-3.0 o licencia comercial; los binarios oficiales, bajo MIT; hay ediciones de pago. Muy madura.
 - **Cuándo elegirlo:** Casos: montar un chat de equipo privado en tu infraestructura; integrar alertas de CI o monitorización en canales del equipo.
 - **Requisitos:** nivel 2: preparación media; TypeScript; API de IA: no.
@@ -219,17 +219,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura], `openproject` [15/personal]
 - **Alternativas:** `rocket-chat`, `zulip`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): rocket-chat.
-
-### fluxer (`fluxer`)
-
-- **Repo:** https://github.com/fluxerapp/fluxer · AGPL-3.0 · nivel 2 · 70/100
-- **Qué es:** Aplicación de mensajería instantánea y llamadas de voz (VoIP) gratuita y de código abierto para amigos, grupos y comunidades, con licencia AGPL-3.0 o posterior.
-- **Cuándo elegirlo:** Casos: Organizar conversación de una comunidad; Probar una interfaz de mensajería y VoIP propia.
-- **Requisitos:** nivel 2: preparación media; Cliente o servidor elegido; micrófono para voz; cuenta de prueba; hardware prerequisites; API de IA: no; Cliente o servidor elegido; micrófono para voz; cuenta de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `flatpak install https://pkgs.fluxer.com/flatpak/fluxer.flatpakref` — fuente: https://github.com/fluxerapp/fluxer/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una comunidad de ensayo y comprueba permisos de un canal y una llamada de prueba Éxito: Puedes distinguir miembros, canales y permisos configurados
-- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio. Es una plataforma comunitaria independiente, no una integración WhatsApp; por eso cambia de subcategoría.
 
 ### Element Web (`element-web`)
 
@@ -242,9 +231,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `synapse`, `mattermost`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
+### fluxer (`fluxer`)
+
+- **Repo:** https://github.com/fluxerapp/fluxer · AGPL-3.0 · nivel 2 · 65/100
+- **Qué es:** Aplicación de mensajería instantánea y llamadas de voz (VoIP) gratuita y de código abierto para amigos, grupos y comunidades, con licencia AGPL-3.0 o posterior.
+- **Cuándo elegirlo:** Casos: Organizar conversación de una comunidad; Probar una interfaz de mensajería y VoIP propia.
+- **Requisitos:** nivel 2: preparación media; Cliente o servidor elegido; micrófono para voz; cuenta de prueba; hardware prerequisites; API de IA: no; Cliente o servidor elegido; micrófono para voz; cuenta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `flatpak install https://pkgs.fluxer.com/flatpak/fluxer.flatpakref` — fuente: https://github.com/fluxerapp/fluxer/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una comunidad de ensayo y comprueba permisos de un canal y una llamada de prueba Éxito: Puedes distinguir miembros, canales y permisos configurados
+- **Combina con:** `activepieces` [1/motores], `ollama` [8/motores], `coolify` [22/infraestructura]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio. Es una plataforma comunitaria independiente, no una integración WhatsApp; por eso cambia de subcategoría.
+
 ### Zulip (`zulip`)
 
-- **Repo:** https://github.com/zulip/zulip · Apache-2.0 · nivel 3 · 63/100 · alternativa en «Chat de equipo auto-hospedado»
+- **Repo:** https://github.com/zulip/zulip · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Chat de equipo auto-hospedado»
 - **Qué es:** Team chat Apache-2.0 con topic threading.
 - **Cuándo elegirlo:** Casos: chat interno con hilos por ticket; comunidad open source autoalojada.
 - **Requisitos:** nivel 3: servidor de chat con instalador propio y varios servicios; Python, package.json, pyproject.toml; API de IA: no.
@@ -255,7 +255,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Synapse (`synapse`)
 
-- **Repo:** https://github.com/element-hq/synapse · AGPL-3.0 · nivel 3 · 59/100
+- **Repo:** https://github.com/element-hq/synapse · AGPL-3.0 · nivel 3 · 60/100
 - **Qué es:** Implementación de servidor de Matrix de código abierto (AGPL-3.0, o licencia comercial de Element) mantenida por Element. Muy madura.
 - **Cuándo elegirlo:** Casos: alojar tu propio servidor de chat federado para un grupo o comunidad; conectar usuarios con otros servidores Matrix manteniendo tus datos.
 - **Requisitos:** nivel 3: preparación pesada; Python, Cargo.toml, pyproject.toml; API de IA: no.

@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/calcom/cal.di
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -51,8 +51,8 @@ Grupo **Reservas y citas**: cal.diy ocupa la posición 1 de 2 (recomendado). Ord
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **cal.diy** (esta ficha) ⭐ recomendado | 70 | Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo. |
-| 2 | [Easy!Appointments](easyappointments.md) | 47 | Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio. |
+| 1 | **cal.diy** (esta ficha) ⭐ recomendado | 69 | Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo. |
+| 2 | [Easy!Appointments](easyappointments.md) | 46 | Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio. |
 
 ## Acceso, coste y equipo
 

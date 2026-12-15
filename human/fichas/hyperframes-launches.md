@@ -24,11 +24,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/heygen-com/hy
 
 ## ¿Qué es?
 
-Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.
+Una colección de proyectos de video de lanzamiento de HeyGen escritos con HyperFrames.
 
 ## ¿Qué hace?
 
-Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.
+Permite seguir una transición desde el código de la escena hasta los textos, imágenes y sonidos que intervienen.
 
 ## ¿Cómo lo hace?
 
@@ -86,7 +86,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto..
 
-**Qué comprobar:** Puedes describir qué archivo controla la escena y qué elementos son recursos externos..
+**Qué comprobar:** Puedes localizar el archivo que controla la transición y distinguir el código de los recursos audiovisuales..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -99,9 +99,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena. | necesitas una aplicación lista para ejecutar en lugar de material de consulta |
+| quieres estudiar cómo se coordinan textos y gráficos en un lanzamiento | buscas materiales audiovisuales con autorización general de reutilización |
 
-**Limitaciones:** El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

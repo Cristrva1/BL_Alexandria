@@ -18,19 +18,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ruff` | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 75 | MIT (OSI permisiva) | sin grupo |
+| `ruff` | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `biome` | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `knip` | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o… | 1 Básico | 71 | ISC (OSI permisiva) | sin grupo |
 | `open-code-review` | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `vitest` | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `lighthouse` | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `gitleaks` | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 63 | MIT (OSI permisiva) | recomendado |
+| `trufflehog` | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `ast-grep` | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `gitleaks` | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `pre-commit` | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
-| `trufflehog` | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 61 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `sonarqube` | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 57 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `sonarqube` | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 56 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `dependency-cruiser` | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
-| `swe-bench` | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 51 | MIT (OSI permisiva) | sin grupo |
+| `swe-bench` | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -38,7 +38,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Ruff (`ruff`)
 
-- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 75/100
+- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 76/100
 - **Qué es:** Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Lo usan proyectos como FastAPI, pandas o Apache Airflow.
 - **Cuándo elegirlo:** Casos: sustituir Flake8, isort y Black por una sola herramienta en un proyecto; revisar y corregir el código que genera un agente antes de cada commit.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile, pyproject.toml; API de IA: no.
@@ -98,17 +98,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar. Éxito: La comprobación del nombre del botón falla al principio y se aprueba después del cambio.
 - **Combina con:** `chrome-devtools-mcp` [5/servidores], `playwright` [32/bibliotecas], `pillow` [11/edicion]
 
-### Gitleaks (`gitleaks`)
+### TruffleHog (`trufflehog`)
 
-- **Repo:** https://github.com/gitleaks/gitleaks · MIT · nivel 1 · 63/100 · recomendado en «Detección de secretos en repos»
-- **Qué es:** Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
-- **Cuándo elegirlo:** Casos: revisar el historial de un repositorio antes de hacerlo público; bloquear commits que contengan claves con un hook pre-commit.
+- **Repo:** https://github.com/trufflesecurity/trufflehog · AGPL-3.0 · nivel 1 · 63/100 · recomendado en «Detección de secretos en repos»
+- **Qué es:** Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.
+- **Cuándo elegirlo:** Casos: auditar los repositorios de una organización en busca de claves activas; revisar buckets o logs exportados antes de compartirlos.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install gitleaks` — fuente: https://github.com/gitleaks/gitleaks/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Gitleaks y ejecútalo sobre un repositorio de prueba con una clave falsa en un commit. Éxito: El informe señala el archivo, la línea y el commit de la clave falsa.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install trufflehog` — fuente: https://github.com/trufflesecurity/trufflehog/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker contra el repositorio de pruebas trufflesecurity/test_keys como indica el README. Éxito: El informe muestra las claves encontradas y si están verificadas.
 - **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
-- **Alternativas:** `trufflehog`
-- **Riesgos y avisos:** Alternativas (elige una): trufflehog. Sucesor declarado por el autor: Betterleaks.
+- **Alternativas:** `gitleaks`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
 
 ### ast-grep (`ast-grep`)
 
@@ -122,6 +122,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
 
+### Gitleaks (`gitleaks`)
+
+- **Repo:** https://github.com/gitleaks/gitleaks · MIT · nivel 1 · 62/100 · alternativa en «Detección de secretos en repos»
+- **Qué es:** Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
+- **Cuándo elegirlo:** Casos: revisar el historial de un repositorio antes de hacerlo público; bloquear commits que contengan claves con un hook pre-commit.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install gitleaks` — fuente: https://github.com/gitleaks/gitleaks/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Gitleaks y ejecútalo sobre un repositorio de prueba con una clave falsa en un commit. Éxito: El informe señala el archivo, la línea y el commit de la clave falsa.
+- **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
+- **Alternativas:** `trufflehog`
+- **Riesgos y avisos:** Alternativas (elige una): trufflehog. Sucesor declarado por el autor: Betterleaks.
+
 ### pre-commit (`pre-commit`)
 
 - **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 62/100
@@ -133,21 +145,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ruff`, `gitleaks`, `trufflehog`, `biome`, `semgrep` [16/defensa], `trivy` [16/nube-contenedores]
 - **Riesgos y avisos:** Los hooks se descargan de repositorios externos: fija revisiones y revisa su origen.
 
-### TruffleHog (`trufflehog`)
-
-- **Repo:** https://github.com/trufflesecurity/trufflehog · AGPL-3.0 · nivel 1 · 61/100 · alternativa en «Detección de secretos en repos»
-- **Qué es:** Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.
-- **Cuándo elegirlo:** Casos: auditar los repositorios de una organización en busca de claves activas; revisar buckets o logs exportados antes de compartirlos.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install trufflehog` — fuente: https://github.com/trufflesecurity/trufflehog/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker contra el repositorio de pruebas trufflesecurity/test_keys como indica el README. Éxito: El informe muestra las claves encontradas y si están verificadas.
-- **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
-- **Alternativas:** `gitleaks`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
-
 ### SonarQube Community Build (`sonarqube`)
 
-- **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 57/100
+- **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 56/100
 - **Qué es:** Código de SonarQube Community Build, la edición gratuita y de código abierto (LGPL-3.0) de la plataforma de SonarSource. Proyecto muy maduro; las ediciones superiores son comerciales.
 - **Cuándo elegirlo:** Casos: vigilar la calidad y seguridad de un repositorio en cada PR; revisar el código generado por IA con reglas consistentes antes de fusionarlo.
 - **Requisitos:** nivel 2: preparación media; Java, build.gradle; API de IA: no.
@@ -169,7 +169,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SWE-bench (`swe-bench`)
 
-- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 51/100
+- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 50/100
 - **Qué es:** SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar soluciones a issues reproducibles; Estudiar evaluación de agentes de programación.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python; Docker para evaluación; predicciones y tareas elegidas; hardware prerequisites; API de IA: opcional; Python; Docker para evaluación; predicciones y tareas elegidas.

@@ -121,7 +121,7 @@
     const bits = [
       `<span class="badge">${esc(label("role", item.role))}</span>`,
       `<span class="badge">${esc(label("exec", item.exec))}</span>`,
-      `<span class="badge ${item.setup === "heavy" ? "terra" : item.setup === "easy" ? "green" : "gold"}">${esc(label("setup", item.setup))}</span>`,
+      `<span class="badge ${AlexandriaSearch.highSetup(item) ? "terra" : item.setup === "easy" ? "green" : "gold"}">${esc(label("setup", item.setup))}</span>`,
     ];
     if (item.mcp) bits.push('<span class="badge green">MCP</span>');
     if (item.complejidad) bits.push(`<span class="badge level-${item.complejidad.nivel}" title="${esc((item.complejidad.motivos || []).join("; "))}">Nivel ${item.complejidad.nivel} · ${esc(item.complejidad.nombre)}</span>`);
@@ -160,7 +160,7 @@
     return { parts, params: new URLSearchParams(query) };
   }
 
-  function decodeRepoId(segment = "") {
+  function decodeSegment(segment = "") {
     try {
       return decodeURIComponent(segment);
     } catch (error) {
@@ -387,7 +387,8 @@
   }
 
   function preparation(item) {
-    return catalog.labels.audience[item.getting_started?.audience] || "Consulta los requisitos";
+    const audience = catalog.labels.audience[item.getting_started?.audience] || "Consulta los requisitos";
+    return item.setup ? audience + " · " + label("setup", item.setup) : audience;
   }
 
   let guidedSession=null;
@@ -418,7 +419,7 @@
     return [`Objetivo: ${taskTitle}.`,...(profile.project?[`Mi proyecto: ${profile.project}`]:[]),
       `Mi experiencia: ${l.experience[profile.experience]}. Mi equipo: ${l.os[profile.os]}, ${l.ram[profile.ram]}, ${l.gpu[profile.gpu]}.`,
       `Acceso declarado: ${profile.clients.map(id=>AlexandriaGuide.clientNames[id]).join(', ')||'ninguno confirmado'}. Preferencia: ${l.mode[profile.mode]}.`,
-      `Estoy considerando ${item.name}. Fuente: ${item.getting_started?.source||item.repo_url}.`,
+      `Estoy considerando ${item.name}. Fuente: ${(pick.useBrowser&&item.getting_started?.browser_source)||item.getting_started?.source||item.repo_url}.`,
       `Primera prueba propuesta: ${trial.action||'elegir una prueba pequeña'}. Qué comprobar: ${trial.success||'definir un resultado observable'}.`,
       'Lee la documentación actual y comprueba sistema, dependencias, licencia y costes antes de dar comandos. Si falta un dato de equipo, pregúntalo. Separa tu ayuda para instalar del modelo que ejecuta la aplicación y no asumas que mi suscripción paga sus APIs. Guíame una acción a la vez y verifica el resultado. No inventes paquetes ni solicites claves en el chat.'
     ].join('\n\n');
@@ -469,7 +470,7 @@
   }
   function guidedResults(profile) {
     const result=AlexandriaGuide.recommend(catalog,profile),{intent,picks,notices,excluded,extra=[],referenceOnly}=result,l=AlexandriaGuide.labels;
-    const showWebProjects=intent.goal?.id==='web';
+    const showWebProjects=intent.goal?.id==='web'&&!AlexandriaSearch.asksOffline(profile.project);
     const summary=`<dl class="guided-summary"><div><dt>Experiencia</dt><dd>${esc(l.experience[profile.experience])}</dd></div><div><dt>Equipo</dt><dd>${esc([l.os[profile.os],l.ram[profile.ram],l.gpu[profile.gpu]].join(' · '))}</dd></div><div><dt>Acceso</dt><dd>${esc(profile.clients.map(id=>AlexandriaGuide.clientNames[id]).join(', ')||'Ningún agente confirmado')} · ${esc(l.mode[profile.mode])}</dd></div></dl>`;
     let body;
     if(!intent.goal){
@@ -479,7 +480,7 @@
     }else if(referenceOnly){
       body='<p>Esta selección se conserva para consulta documental.</p><button class="btn ghost" type="button" data-action="guided-objective">Elegir otra tarea</button>';
     }else if(!picks.length){
-      body=`<p>No encontramos un punto de partida documentado con estas condiciones. Conservamos tus respuestas; puedes ajustar el perfil.</p><ul>${excluded.device?'<li>Solo navegador: no hay una aplicación web verificada en estos puntos de partida.</li>':''}${excluded.access?'<li>Revisa el acceso: una integración con tu agente, un modelo local y una API son rutas diferentes.</li>':''}${excluded.preparation?'<li>Se han apartado opciones con preparación pesada o requisitos documentados que superan el equipo indicado. Puedes revisar sus fichas si vas a usar otro entorno.</li>':''}</ul><button class="btn ghost" type="button" data-action="guided-edit">Ajustar mis respuestas</button>`;
+      body=`<p>No encontramos un punto de partida documentado con estas condiciones. Conservamos tus respuestas; puedes ajustar el perfil.</p><ul>${excluded.device?(profile.os==='browser'?'<li>No hay una aplicación web documentada para este perfil.</li>':'<li>La ficha indica una GPU o infraestructura especializada y no documenta una ruta para tu CPU.</li>'):''}${excluded.access?'<li>Revisa el acceso: una integración con tu agente, un modelo local y una API son rutas diferentes.</li>':''}${excluded.preparation?'<li>Se han apartado opciones con preparación difícil, infraestructura pesada o requisitos documentados que superan el equipo indicado. Puedes revisar sus fichas si vas a usar otro entorno.</li>':''}</ul><button class="btn ghost" type="button" data-action="guided-edit">Ajustar mis respuestas</button>`;
     }else{
       const browse=intent.kind==='group'?'':intent.area?topicHref(areaById[intent.area],intent.goal):`#/rutas?goal=${esc(intent.goal.id)}`;
       body=`${guidedRecommendationList(picks,profile,intent.goal.title,extra)}<div class="decision-actions">${picks.length>1?`<a class="btn" href="${comparisonHref(picks.map(p=>p.item.id))}">Comparar estas opciones</a>`:''}<button class="btn ghost" type="button" data-action="guided-edit">Ajustar mi perfil</button>${browse?`<a href="${browse}">Ver más para esta tarea</a>`:''}</div>`;
@@ -659,7 +660,25 @@
     return `<div class="filter-field"><label for="filter-${name}">${esc(title)}</label><select id="filter-${name}" name="${name}"${disabled?" disabled":""}>${choices.map(([value,text]) => `<option value="${esc(value)}"${value===current?" selected":""}>${esc(text)}</option>`).join("")}</select></div>`;
   }
 
+  function offlineAlternatives(params) {
+    const query = new URLSearchParams(params);
+    query.delete("page");
+    query.set("q", AlexandriaSearch.withoutOffline(query.get("q")));
+    const partial = filtered(query).filter(item => item.routes.includes("local_model"));
+    const mixed = partial.filter(item => AlexandriaSearch.connectivity(item) === "mixed");
+    const pending = partial.filter(item => AlexandriaSearch.connectivity(item) === "unknown");
+    const links = list => list.slice(0, 3).map(item =>
+      `<li><a href="#/repo/${encodeURIComponent(item.id)}?section=access">${esc(item.name)}</a> · ${esc(label("api", item.access.api))}</li>`
+    ).join("");
+    return `<div class="empty"><h2>Sin resultados con uso sin conexión verificado</h2>
+      <p>Un modelo local o una ruta sin clave propia pueden necesitar internet. <a href="#/acceso">Cómo revisar el acceso</a></p>
+      ${mixed.length?`<h3>Solo una parte local · API necesaria o según el flujo</h3><ul>${links(mixed)}</ul>`:""}
+      ${pending.length?`<h3>Modelo local · conexión por confirmar</h3><ul>${links(pending)}</ul>`:""}
+      <a href="#/explorar">Limpiar filtros</a></div>`;
+  }
+
   function resultsMarkup(items, params) {
+    if (!items.length && AlexandriaSearch.asksOffline(params.get("q"))) return offlineAlternatives(params);
     const size=24, pages=Math.max(1,Math.ceil(items.length/size));
     const page=Math.min(pages,Math.max(1,Math.floor(Number(params.get("page"))||1)));
     const start=(page-1)*size;
@@ -675,7 +694,7 @@
     const area=areaById[params.get("area")],topic=topicById[params.get("topic")];
     const chips=[];
     const addChip=(key,text)=>{const next=new URLSearchParams(params);next.delete(key);next.delete("page");if(key==="cat")next.delete("sub");if(key==="area")next.delete("topic");chips.push(`<a class="chip" href="${exploreHref(next)}">${esc(text)} <span aria-hidden="true">×</span><span class="sr-only">: quitar filtro</span></a>`);};
-    for(const [key,value] of params){if(key==="q"||key==="page"||key==="sort"||!value)continue;const text=key==="area"?(area?.title||value):key==="topic"?(topic?.title||value):key==="cat"?catName(value):key==="sub"?(category?.subs.find(s=>s.key===value)?.title||value):key==="goal"?(goal?.title||value):key==="route"?label("route",value):key==="complejidad"?`Nivel ${value} · ${({1:"Básico",2:"Intermedio",3:"Avanzado",4:"Experto"})[value]||""}`:value;addChip(key,text);}
+    for(const [key,value] of params){if(key==="q"||key==="page"||key==="sort"||!value)continue;const text=key==="area"?(area?.title||value):key==="topic"?(topic?.title||value):key==="cat"?catName(value):key==="sub"?(category?.subs.find(s=>s.key===value)?.title||value):key==="goal"?(goal?.title||value):key==="route"||key==="setup"?label(key,value):key==="complejidad"?`Nivel ${value} · ${({1:"Básico",2:"Intermedio",3:"Avanzado",4:"Experto"})[value]||""}`:value;addChip(key,text);}
     const groups=catalog.labels;
     const guideParams=new URLSearchParams();
     if(topic)guideParams.set("topic",topic.id);
@@ -719,6 +738,9 @@ ${llmDownload(category,params.get("sub"))}
   function accessSection(item) {
     const a=item.access;
     const rows=[["API de IA",label("api",a.api),a.api_note===a.cost_note?"":a.api_note],["Claude Code",label("client",a.claude_code),""],["Codex",label("client",a.codex),""],["Antigravity",label("client",a.antigravity),""],["Modelos locales",label("local_model",a.local_model),a.local_note===item.how?"":a.local_note],["Coste",label("cost",a.cost),a.cost_note],["Equipo",label("hardware",a.hardware),a.hardware_note]];
+    if(AlexandriaSearch.connectivity(item)==='verified'){
+      rows.push(["Sin conexión","Ruta documentada por el proyecto",a.offline.scope]);
+    }
     if(a.other_access)rows.push(["Otras rutas",a.other_access,""]);
     const subscription=a.subscription_note===item.how?"Conectar un agente no incluye automáticamente su suscripción ni los servicios externos. Revisa la ruta documentada.":a.subscription_note;
     return `<section id="repo-access" class="section" aria-labelledby="access-heading"><h2 id="access-heading">Acceso, coste y equipo</h2><p>${esc(a.scope)}</p><dl class="access-facts">${rows.map(([title,value,note])=>`<div><dt>${esc(title)}</dt><dd><strong>${esc(value)}</strong>${note?`<p>${esc(note)}</p>`:""}</dd></div>`).join("")}</dl><p class="access-explanation">${esc(subscription)} <a href="#/acceso">Cómo interpretar estas rutas</a>.</p></section>`;
@@ -728,7 +750,19 @@ ${llmDownload(category,params.get("sub"))}
     const g=item.getting_started||{};
     const source=safeUrl(g.source||item.repo_url);
     const prompt=[`Quiero usar ${item.name} y necesito pasos guiados para una persona sin experiencia técnica.`, `Fuente original: ${source}.`, `La ficha de Alexandría indica: ${preparation(item)}; API de IA: ${label("api",item.access.api)}; Claude Code: ${label("client",item.access.claude_code)}; Codex: ${label("client",item.access.codex)}; Antigravity: ${label("client",item.access.antigravity)}; modelo local: ${label("local_model",item.access.local_model)}.`,item.first_try?.action?`Primera prueba propuesta: ${item.first_try.action}. Resultado que comprobar: ${item.first_try.success}.`:"", "Lee la documentación actual antes de dar comandos. Pregunta mi sistema operativo y qué resultado busco. Explica si conviene una aplicación lista, una skill o configurar un proyecto. Distingue tu ayuda para instalar de la cuenta o el modelo que usará la herramienta. Comprueba dependencias, costes y límites de la ruta elegida. Guíame una acción a la vez hasta una primera prueba pequeña y verifica el resultado. No inventes paquetes o comandos ni pidas que pegue contraseñas en el chat."].filter(Boolean).join("\n\n");
-    return `<section id="repo-start" class="section"><h2>Cómo empezar</h2><p class="meta">${esc(preparation(item))}. <a href="#/guia/vocabulario">Entender los términos</a>.</p>${g.prerequisites?.length?`<p><strong>Antes de empezar</strong></p><ul>${g.prerequisites.map(text=>`<li>${esc(text)}</li>`).join("")}</ul>`:""}
+    const proof = (url,date) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noreferrer">Fuente consultada el ${esc(date)}</a>` : "";
+    const local = g.local_requirements, offline = item.access.offline;
+    const browserTrial = g.browser_first_try;
+    const routes = [
+      safeUrl(g.browser_url) && browserTrial ? `<div class="callout"><h3>Probar en el navegador</h3>
+        <p>${esc(g.browser_note||"Revisa las condiciones de la aplicación web.")}</p>
+        <p>${esc(browserTrial.action)}. ${esc(browserTrial.success)}.</p>
+        <p><a href="${esc(safeUrl(g.browser_url))}" target="_blank" rel="noreferrer">Abrir aplicación web</a> · ${proof(g.browser_source,g.browser_checked_at)}</p>
+        <p class="meta">Prueba propuesta a partir de la documentación. Alexandría no la ejecutó.</p></div>` : "",
+      local?.note ? `<p><strong>Equipo para la ruta local.</strong> ${esc(local.note)} ${proof(local.source,local.checked_at)}</p>` : "",
+      AlexandriaSearch.connectivity(item)==='verified' ? `<p><strong>Uso sin conexión documentado.</strong> ${esc(offline.scope)} ${proof(offline.source,offline.checked_at)}</p>` : ""
+    ].join("");
+    return `<section id="repo-start" class="section"><h2>Cómo empezar</h2>${routes}<p class="meta">${esc(preparation(item))}. <a href="#/guia/vocabulario">Entender los términos</a>.</p>${g.prerequisites?.length?`<p><strong>Antes de empezar</strong></p><ul>${g.prerequisites.map(text=>`<li>${esc(text)}</li>`).join("")}</ul>`:""}
       ${safeUrl(g.entry_url)?`<p><a class="btn" href="${esc(safeUrl(g.entry_url))}" target="_blank" rel="noreferrer">Abrir la web o descarga indicada por el autor</a></p>`:""}
       ${g.steps?.length?`<ol class="start-steps">${g.steps.map(text=>`<li>${esc(text)}</li>`).join("")}</ol>`:"<p>Consulta la ruta de instalación en la documentación original.</p>"}
       ${g.command&&g.command_status==="documented"?`<p id="command-title"><strong>Entrada documentada · ${esc(g.command_language||"consulta la sintaxis original")}</strong></p><pre class="command" role="region" aria-labelledby="command-title" tabindex="0"><code>${esc(g.command)}</code></pre><button class="btn small" type="button" data-action="copy" data-text="${esc(g.command)}">Copiar comando</button>`:""}
@@ -930,15 +964,34 @@ ${llmDownload(category,params.get("sub"))}
       ${recipe.how?`<details class="reading-details"><summary>Entender cómo se conectan las piezas</summary>${paragraphs(recipe.how)}</details>`:""}<p><a href="#/recetas">Volver a las recetas</a></p>`;
   }
 
+  // Read and write the same pair, even with an invalid deep link or blocked storage.
+  const labChoices = new Map();
+  function labIndex(params, count) {
+    const value = params.get("n") || "0";
+    const index = Number(value);
+    return /^-?\d+$/.test(value) && Number.isSafeInteger(index) ? ((index % count) + count) % count : 0;
+  }
+  function labChoice(pair, selected) {
+    const key = `alexandria-lab:${pair.a}:${pair.b}`;
+    if (selected === pair.a || selected === pair.b) {
+      labChoices.set(key, selected);
+      try { sessionStorage.setItem(key, selected); } catch (_) { /* Kept in memory. */ }
+    }
+    if (labChoices.has(key)) return labChoices.get(key);
+    try {
+      const saved = sessionStorage.getItem(key);
+      return saved === pair.a || saved === pair.b ? saved : null;
+    } catch (_) { return null; }
+  }
+
   function renderLab(params) {
     const labs = catalog.labs;
     if (!labs.length) return `<h1>Laboratorio</h1><p class="empty">Esta biblioteca todavía no declara alternativas para practicar.</p>`;
-    const requested = Number(params.get("n") || "0");
-    const index = ((requested % labs.length) + labs.length) % labs.length;
+    const index = labIndex(params, labs.length);
     const pair = labs[index];
     const left = repo(pair.a);
     const right = repo(pair.b);
-    const choice = sessionStorage.getItem(`alexandria-lab:${pair.a}:${pair.b}`);
+    const choice = labChoice(pair);
     const next = (index + 1) % labs.length;
     const verdict = choice && repo(choice) ? renderVerdict(repo(choice), choice === pair.a ? right : left) : "";
     return `
@@ -1049,10 +1102,10 @@ ${llmDownload(category,params.get("sub"))}
     const head = parts[0] || "inicio";
     if (head === 'manual') return AlexandriaHandbook.lookup(catalog,parts[1])?.name || AlexandriaHandbook.lookup(catalog,parts[1])?.title || 'Guía';
     if (head === "area") return areaById[parts[1]]?.title || "Categoría";
-    if (head === "tecnica") return AlexandriaTechniques.lookup(catalog,decodeURIComponent(parts[1]||''))?.title || "Técnica";
+    if (head === "tecnica") return AlexandriaTechniques.lookup(catalog,decodeSegment(parts[1]))?.title || "Técnica";
     if (head === "explorar") return topicById[params.get("topic")]?.title || areaById[params.get("area")]?.title || "Buscar";
     if (head === "repo") {
-      const id=decodeRepoId(parts[1]);
+      const id=decodeSegment(parts[1]);
       return repo(id)?.name || (Object.hasOwn(catalog.historical_repos||{},id)&&catalog.historical_repos[id].name) || "Ficha";
     }
     if (head === "receta") {
@@ -1077,7 +1130,7 @@ ${llmDownload(category,params.get("sub"))}
     if (head === 'manual') return AlexandriaHandbook.detail(catalog,second);
     if (head === 'prompts') return AlexandriaHandbook.prompts(catalog,route.params);
     if (head === 'tecnicas') return AlexandriaTechniques.index(catalog,route.params);
-    if (head === 'tecnica') return AlexandriaTechniques.detail(catalog,decodeURIComponent(second||''));
+    if (head === 'tecnica') return AlexandriaTechniques.detail(catalog,decodeSegment(second));
     if (head === "guias") return renderReading();
     if (head === "guia") return renderReading(second);
     if (head === "acceso") return renderAccess(route.params);
@@ -1085,7 +1138,7 @@ ${llmDownload(category,params.get("sub"))}
     if (head === "salas" || head === "sala") return renderRooms(route.params);
     if (head === "area") return renderArea(second || "");
     if (head === "explorar") return renderExplore(route.params);
-    if (head === "repo") return renderRepo(decodeRepoId(second));
+    if (head === "repo") return renderRepo(decodeSegment(second));
     if (head === "recetas") return renderRecipes(route.params);
     if (head === "receta") return renderRecipe(second || "",route.params);
     if (head === "laboratorio") return renderLab(route.params);
@@ -1110,10 +1163,76 @@ ${llmDownload(category,params.get("sub"))}
     return params;
   }
 
+  // Los scripts clásicos también abren en un ZIP extraído sin un servidor.
+  // Cargar un único lote, validar su orden completo y solo entonces activarlo.
+  const PART_TIMEOUT_MS = 30000;
+  let loadingDetails = false;
+  const pendingParts = new Map();
+  function loadPart({integrity, version}, index) {
+    if (pendingParts.has(index)) return pendingParts.get(index);
+    const loading = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      const finish = () => {
+        clearTimeout(timer);
+        script.onload = script.onerror = null;
+        script.remove();
+        if (script.alexandriaVersion === version && typeof script.alexandriaData === "string") resolve(script.alexandriaData);
+        else {
+          pendingParts.delete(index);
+          reject(new Error("No se pudo cargar una parte del catálogo"));
+        }
+      };
+      const timer = setTimeout(finish, PART_TIMEOUT_MS);
+      script.onload = script.onerror = finish;
+      script.src = "catalog-details-" + index + ".js?v=" + encodeURIComponent(version);
+      if (location.protocol !== "file:") script.integrity = integrity;
+      document.head.appendChild(script);
+    });
+    pendingParts.set(index, loading);
+    return loading;
+  }
+
+  function needsDetails(route) {
+    return catalog.detail_integrity && route.parts[0] && route.parts[0] !== "inicio";
+  }
+
+  async function loadDetails() {
+    if (loadingDetails) return;
+    loadingDetails = true;
+    try {
+      const parts = await Promise.all(catalog.detail_integrity.map(loadPart));
+      pendingParts.clear();
+      const rows = parts.flatMap(part => JSON.parse(part));
+      if (rows.length !== catalog.repos.length || rows.some((row, i) => row.id !== catalog.repos[i].id)) {
+        throw new Error("El detalle no corresponde al índice");
+      }
+      const repos = catalog.repos.map((summary, i) => ({...rows[i], ...summary}));
+      catalog.repos = repos;
+      for (const item of repos) byId[item.id] = item;
+      delete catalog.detail_integrity;
+      document.getElementById("catalog-data").textContent = JSON.stringify(catalog);
+    } catch {
+      if (needsDetails(parseHash())) {
+        const app = document.getElementById("app");
+        app.innerHTML = '<main class="boot"><h1>No se pudieron cargar las fichas</h1><p>Comprueba tu conexión o extrae todos los archivos del ZIP.</p><button class="btn" type="button">Reintentar</button> <a href="#/inicio">Volver al inicio</a></main>';
+        app.querySelector("button").addEventListener("click", draw, {once: true});
+      }
+      return;
+    } finally {
+      loadingDetails = false;
+    }
+    if (parseHash().parts[0] !== "inicio") draw();
+  }
+
   let lastPath=null;
   function draw() {
     clearTimeout(searchTimer);
     const route = parseHash();
+    if (needsDetails(route)) {
+      document.getElementById("app").innerHTML = '<main class="boot" role="status">Cargando fichas… <a href="#/inicio">Volver al inicio</a></main>';
+      loadDetails();
+      return;
+    }
     const openComparisons=route.parts[0]==="comparar"?[...document.querySelectorAll('.comparison-details[open], .compare-edit[open]')].map(node=>node.id):[];
     if(route.parts[0]==="comparar"&&route.params.has("ids"))storageSet("alexandria-compare",compareList());
     document.getElementById("app").innerHTML = layout(activeOf(route.parts), view(route));
@@ -1280,9 +1399,8 @@ ${llmDownload(category,params.get("sub"))}
     }
     if (action === "choose-lab") {
       const route = parseHash();
-      const index = Number(route.params.get("n") || "0");
-      const pair = catalog.labs[((index % catalog.labs.length) + catalog.labs.length) % catalog.labs.length];
-      sessionStorage.setItem(`alexandria-lab:${pair.a}:${pair.b}`, button.dataset.id);
+      const pair = catalog.labs[labIndex(route.params, catalog.labs.length)];
+      if (pair) labChoice(pair, button.dataset.id);
       draw();
     }
   });

@@ -19,10 +19,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `public-apis` | Directorio que lista por categorías miles de APIs públicas gratuitas para usar… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
-| `awesome-mcp-servers` | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
-| `mcp-for-beginners` | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `awesome-mcp-clients` | Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y… | 1 Básico | 42 | MIT (OSI permisiva) | sin grupo |
-| `mcp` | Directorio de servidores MCP oficiales de Google, ejemplos y orientación para… | 1 Básico | 39 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `awesome-mcp-servers` | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
+| `mcp-for-beginners` | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
+| `awesome-mcp-clients` | Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y… | 1 Básico | 41 | MIT (OSI permisiva) | sin grupo |
+| `mcp` | Directorio de servidores MCP oficiales de Google, ejemplos y orientación para… | 1 Básico | 40 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -41,7 +41,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-mcp-servers (`awesome-mcp-servers`)
 
-- **Repo:** https://github.com/punkpeye/awesome-mcp-servers · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/punkpeye/awesome-mcp-servers · MIT · nivel 1 · 66/100
 - **Qué es:** Lista curada de servidores MCP de @punkpeye (vinculada a Glama). Licencia MIT. Su README empieza con un anuncio.
 - **Cuándo elegirlo:** Casos: Buscar una conexión a archivos propios; Encontrar un servidor para una base de datos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; cliente y tarea elegidos; hardware prerequisites; API de IA: no; Navegador; cliente y tarea elegidos.
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MCP for Beginners (`mcp-for-beginners`)
 
-- **Repo:** https://github.com/microsoft/mcp-for-beginners · MIT · nivel 1 · 59/100
+- **Repo:** https://github.com/microsoft/mcp-for-beginners · MIT · nivel 1 · 63/100
 - **Qué es:** Curso de Microsoft para aprender Model Context Protocol con ejemplos prácticos en C#, Java, JavaScript, Rust, Python y TypeScript. Licencia MIT. No publica releases y tiene más de 50 traducciones automáticas.
 - **Cuándo elegirlo:** Casos: Aprender conceptos MCP desde cero; Comparar un servidor Python con otro TypeScript.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; lenguaje elegido para los ejercicios; hardware prerequisites; API de IA: no; Navegador; lenguaje elegido para los ejercicios.
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome MCP Clients (`awesome-mcp-clients`)
 
-- **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 42/100
+- **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 41/100
 - **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
 - **Cuándo elegirlo:** Casos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; preferencias de sistema y modelo; hardware prerequisites; API de IA: no; Navegador; preferencias de sistema y modelo.
@@ -74,7 +74,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Google MCP (`mcp`)
 
-- **Repo:** https://github.com/google/mcp · Apache-2.0 · nivel 1 · 39/100
+- **Repo:** https://github.com/google/mcp · Apache-2.0 · nivel 1 · 40/100
 - **Qué es:** Repositorio de Google con la lista de sus servidores MCP oficiales, guías para desplegar servidores en Google Cloud y ejemplos. Licencia Apache-2.0. Su último cambio es del 17 de agosto de 2026.
 - **Cuándo elegirlo:** Casos: Conectar un servicio Google a un agente; Aprender a alojar un servidor MCP en Cloud Run.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; servicio Google objetivo; hardware prerequisites; API de IA: no; Navegador; servicio Google objetivo.

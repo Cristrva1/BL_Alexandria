@@ -18,9 +18,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `skillspector` | Herramienta que audita skills de agentes y detecta comandos peligrosos… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `cybersecurity-skills` | Biblioteca comunitaria de skills para análisis de seguridad, defensa y pruebas… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `security-audit-skill` | Skill de Cloudflare que organiza auditorías de código con búsqueda, validación… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `skillspector` | Herramienta que audita skills de agentes y detecta comandos peligrosos… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `security-audit-skill` | Skill de Cloudflare que organiza auditorías de código con búsqueda, validación… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
+| `cybersecurity-skills` | Biblioteca comunitaria de skills para análisis de seguridad, defensa y pruebas… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `defending-code-reference-harness` | Arnés de referencia de Anthropic con skills para modelar amenazas, escanear… | 2 Intermedio | 49 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -29,7 +29,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SkillSpector (`skillspector`)
 
-- **Repo:** https://github.com/NVIDIA/SkillSpector · Apache-2.0 · nivel 1 · 74/100
+- **Repo:** https://github.com/NVIDIA/SkillSpector · Apache-2.0 · nivel 1 · 70/100
 - **Qué es:** Escáner de seguridad para skills de agentes de IA, de NVIDIA. Licencia Apache-2.0. Según su README, forma parte de la canalización NVIDIA Verified Skills, que analiza, evalúa y firma skills antes de publicarlas.
 - **Cuándo elegirlo:** Casos: Examinar una skill antes de incorporarla al agente; Añadir un escaneo de skills a una revisión de cambios.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Git, uv y Make;  entorno Bash compatible para la ruta seleccionada; hardware prerequisites; API de IA: opcional; Python, Git, uv y Make; entorno Bash compatible para la ruta seleccionada.
@@ -51,25 +51,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `antigravity-awesome-skills` [2/catalogos], `cybersecurity-skills`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Un escaneo limpio no garantiza que una skill sea segura. Se corrige API obligatoria y se mueve a seguridad. codex_cli está deshabilitado como proveedor; Codex como cliente MCP es otra ruta.
 
-### Cybersecurity Skills (comunidad) (`cybersecurity-skills`)
-
-- **Repo:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills · Apache-2.0 · nivel 1 · 63/100
-- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
-- **Cuándo elegirlo:** Casos: Organizar una revisión de configuración; Preparar un ejercicio de respuesta defensiva.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramientas de la skill elegida; entorno propio de práctica; hardware prerequisites; API de IA: no; Agente compatible; herramientas de la skill elegida; entorno propio de práctica.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md
-
-  ```bash
-  # Option 1: npx (recommended)
-  npx skills add mukul975/Anthropic-Cybersecurity-Skills
-  ```
-- **Primera prueba propuesta (no ejecutada):** Elige una skill de revisión defensiva y comprueba sus requisitos antes de usarla en un proyecto pequeño Éxito: Puedes identificar entradas, herramientas, evidencias y límites del procedimiento
-- **Combina con:** `claude-code` [20/terminal], `skillspector`, `promptfoo` [23/observabilidad]
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita. Colección comunitaria, no un producto oficial de Anthropic; los marcos citados orientan la clasificación y no certifican resultados.
-
 ### security-audit-skill (`security-audit-skill`)
 
-- **Repo:** https://github.com/cloudflare/security-audit-skill · MIT · nivel 2 · 59/100
+- **Repo:** https://github.com/cloudflare/security-audit-skill · MIT · nivel 2 · 64/100
 - **Qué es:** Skill de auditoría de seguridad para agentes de programación, de Cloudflare. Licencia MIT. Fue el germen del arnés de descubrimiento de vulnerabilidades que Cloudflare describe en su blog.
 - **Cuándo elegirlo:** Casos: Organizar una revisión de código autorizada; Evaluar la calidad de hallazgos generados por un agente.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con herramientas y subagentes paralelos; proyecto propio de prueba; hardware prerequisites; API de IA: no; Agente con herramientas y subagentes paralelos; proyecto propio de prueba.
@@ -82,6 +66,22 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Solicita una revisión de una app pequeña propia y separa candidatos de hallazgos validados Éxito: Cada hallazgo tiene ubicación, evidencia, impacto y veredicto revisable
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `semgrep` [16/defensa]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Úsalo solo contra sistemas propios o con autorización escrita. El formato Agent Skills es portable; el workflow completo requiere las capacidades de herramientas y subagentes indicadas por el autor.
+
+### Cybersecurity Skills (comunidad) (`cybersecurity-skills`)
+
+- **Repo:** https://github.com/mukul975/Anthropic-Cybersecurity-Skills · Apache-2.0 · nivel 1 · 60/100
+- **Qué es:** Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.
+- **Cuándo elegirlo:** Casos: Organizar una revisión de configuración; Preparar un ejercicio de respuesta defensiva.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramientas de la skill elegida; entorno propio de práctica; hardware prerequisites; API de IA: no; Agente compatible; herramientas de la skill elegida; entorno propio de práctica.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md
+
+  ```bash
+  # Option 1: npx (recommended)
+  npx skills add mukul975/Anthropic-Cybersecurity-Skills
+  ```
+- **Primera prueba propuesta (no ejecutada):** Elige una skill de revisión defensiva y comprueba sus requisitos antes de usarla en un proyecto pequeño Éxito: Puedes identificar entradas, herramientas, evidencias y límites del procedimiento
+- **Combina con:** `claude-code` [20/terminal], `skillspector`, `promptfoo` [23/observabilidad]
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita. Colección comunitaria, no un producto oficial de Anthropic; los marcos citados orientan la clasificación y no certifican resultados.
 
 ### Defending Code Reference Harness (`defending-code-reference-harness`)
 

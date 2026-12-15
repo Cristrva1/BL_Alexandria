@@ -20,7 +20,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/CMU-Perceptua
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 49/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Licencia académica no comercial. Solo investigación no comercial; uso comercial con licencia de CMU. Fuente: [LICENSE](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/LICENSE). GitHub la marca como NOASSERTION.
 

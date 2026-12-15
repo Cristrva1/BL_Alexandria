@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.
+Un motor experimental de renderizado web con ejemplos locales y para Cloudflare Workers.
 
 ## ¿Qué hace?
 
-Explora un motor experimental para renderizar páginas en Workers y obtener capturas desde código o herramientas compatibles.
+Produce una captura o el HTML de una página de prueba para comparar el resultado con el de otro navegador.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies..
 
-**Qué comprobar:** Se obtiene una captura o HTML del ejemplo y puedes compararlo con tu navegador..
+**Qué comprobar:** Puedes colocar la captura o el HTML junto a la página original y comprobar si aparecen los mismos elementos..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado. | no quieres preparar modelos, dependencias y hardware propios |
+| quieres detectar diferencias al representar una página sencilla en un entorno de prueba | necesitas garantizar que todas las páginas se verán igual que en un navegador de producción |
 
-**Limitaciones:** El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El motor es experimental. Workers y Dynamic Workers pueden requerir planes de Cloudflare; la demo local no exige cuenta. Una captura correcta de una página estática no demuestra compatibilidad con toda la web. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

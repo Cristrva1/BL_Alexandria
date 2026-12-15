@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,7 +49,7 @@ Grupo **OCR de documentos**: Tesseract ocupa la posición 2 de 4 (alternativa). 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [PaddleOCR](paddleocr.md) ⭐ recomendado | 72 | Si necesitas OCR multilingüe de producción con modelos ligeros y análisis de maquetación. |
-| 2 | **Tesseract** (esta ficha) | 64 | Si quieres el OCR clásico en CPU, sin GPU ni modelos grandes. |
+| 2 | **Tesseract** (esta ficha) | 65 | Si quieres el OCR clásico en CPU, sin GPU ni modelos grandes. |
 | 3 | [Unlimited-OCR](unlimited-ocr.md) | 62 | Si quieres parsear documentos largos de una sola pasada con visión. |
 | 4 | [olmOCR](olmocr.md) | 50 | Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU). |
 

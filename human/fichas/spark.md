@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 44.5k | Apache-2.0 | Scala | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — motor distribuido; en local basta pip, en clúster es avanzado · corregido a mano
 
-**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -110,7 +110,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Scala, pom.xml, pyproject.toml
 - **Etiquetas:** `data` `bigdata` `sql` `streaming`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

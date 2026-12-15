@@ -26,10 +26,13 @@ def verify(site: str) -> None:
         published_ids = [repo["id"] for repo in json.loads(published)["repos"]]
         if len(cards) != len(published_ids) or set(cards) != set(published_ids):
             raise SystemExit("Los identificadores publicados difieren del índice canónico.")
-        for rid in ("pysubs2", "toon-format"):
-            if rid in cards:
-                page.goto(site.split("#")[0] + "#/repo/" + quote(rid, safe=""))
-                page.wait_for_function("name => document.querySelector('main h1')?.textContent === name", arg=cards[rid])
+        direct = [rid for rid in ("pysubs2", "toon-format") if rid in cards] or published_ids[:1]
+        for rid in direct:
+            page.goto(site.split("#")[0] + "#/repo/" + quote(rid, safe=""))
+            page.wait_for_function("name => document.querySelector('main h1')?.textContent === name", arg=cards[rid])
+        complete = json.loads(page.locator("#catalog-data").text_content())
+        if cards and ("detail_integrity" in complete or [row["id"] for row in complete["repos"]] != published_ids):
+            raise SystemExit("La carga de fichas no conserva el índice de inicio.")
         failures = page.evaluate("""async (cards) => {
             const failures = [];
             for (const [id, name] of Object.entries(cards)) {

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Colecciones de prompts**: Fabric ocupa la posición 2 de 2 (alternativa)
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [prompts.chat](prompts-chat.md) ⭐ recomendado | 69 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
-| 2 | **Fabric** (esta ficha) | 63 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
+| 1 | [prompts.chat](prompts-chat.md) ⭐ recomendado | 67 | Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar. |
+| 2 | **Fabric** (esta ficha) | 64 | Si quieres aplicar patrones de prompts a textos desde la terminal. |
 
 ## Acceso, coste y equipo
 

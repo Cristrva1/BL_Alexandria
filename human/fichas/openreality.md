@@ -12,15 +12,15 @@
 
 **Nivel:** 3 Avanzado — preparación media; se instala dentro de un agente (skill, plugin o MCP); necesita GPU
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.
+Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.
 
 ## ¿Qué hace?
 
-Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.
+Procesa vistas de un objeto o entorno grabado en video para que puedas explorar la escena o consultar un elemento.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado..
 
-**Qué comprobar:** Puedes abrir la escena o consultar un elemento sin compartir datos privados..
+**Qué comprobar:** Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo. | necesitas un producto autónomo y esta pieza requiere un cliente MCP |
+| quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena | solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js |
 
-**Limitaciones:** Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

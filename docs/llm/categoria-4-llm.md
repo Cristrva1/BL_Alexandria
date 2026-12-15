@@ -18,25 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `maxun` | Plataforma sin código para convertir sitios web en APIs y hojas de datos… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `scrapegraph-ai` | Framework de scraping en Python basado en grafos potenciado por LLM, donde… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `maxun` | Plataforma sin código para convertir sitios web en APIs y hojas de datos… | 2 Intermedio | 69 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `llm-scraper` | Librería TypeScript que convierte cualquier página web en datos estructurados… | 2 Intermedio | 44 | MIT (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
-
-### Maxun (`maxun`)
-
-- **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
-- **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
-- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
-- **Primera prueba propuesta (no ejecutada):** Graba un robot que recoge nombres y precios de una página de prueba Éxito: El robot devuelve filas que puedes repetir y comparar
-- **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `changedetection` [4/busqueda]
-- **Alternativas:** `scrapegraph-ai`, `llm-scraper`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): scrapegraph-ai, llm-scraper. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. MCP admite HTTP y stdio; la clave de Maxun autoriza el servicio y no sustituye credenciales de modelos.
 
 ### Scrapegraph-ai (`scrapegraph-ai`)
 
@@ -56,6 +44,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `playwright` [32/bibliotecas], `graphrag` [6/rag], `crawlee-python` [4/crawlers]
 - **Alternativas:** `maxun`, `llm-scraper`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): maxun. Se quita la combinación con crawl4ai por solaparse. Respeta los términos de uso y robots.txt de cada sitio y la normativa de…. El MCP compañero scrapegraph-mcp usa el servicio ScrapeGraph con clave propia; la biblioteca local y el servicio no comparten necesariamente costes o requisitos.
+
+### Maxun (`maxun`)
+
+- **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 69/100 · alternativa en «Scraping guiado por LLM»
+- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
+- **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
+- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
+- **Primera prueba propuesta (no ejecutada):** Graba un robot que recoge nombres y precios de una página de prueba Éxito: El robot devuelve filas que puedes repetir y comparar
+- **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `changedetection` [4/busqueda]
+- **Alternativas:** `scrapegraph-ai`, `llm-scraper`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): scrapegraph-ai, llm-scraper. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. MCP admite HTTP y stdio; la clave de Maxun autoriza el servicio y no sustituye credenciales de modelos.
 
 ### llm-scraper (`llm-scraper`)
 

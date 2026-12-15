@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/TriliumNext/T
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,10 +52,10 @@ Grupo **Notas y bases de conocimiento personales**: Trilium Notes ocupa la posic
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [SiYuan](siyuan.md) ⭐ recomendado | 79 | Si quieres bloques referenciables y una base de conocimiento local muy completa. |
-| 2 | **Trilium Notes** (esta ficha) | 65 | Si quieres jerarquías profundas de notas con scripting y servidor propio. |
+| 1 | [SiYuan](siyuan.md) ⭐ recomendado | 75 | Si quieres bloques referenciables y una base de conocimiento local muy completa. |
+| 2 | **Trilium Notes** (esta ficha) | 64 | Si quieres jerarquías profundas de notas con scripting y servidor propio. |
 | 3 | [Logseq](logseq.md) | 59 | Si piensas en esquemas y grafos con notas diarias, local-first. |
-| 4 | [Joplin](joplin.md) | 58 | Si quieres notas Markdown con sincronización cifrada en todos tus dispositivos. |
+| 4 | [Joplin](joplin.md) | 59 | Si quieres notas Markdown con sincronización cifrada en todos tus dispositivos. |
 
 ## Acceso, coste y equipo
 

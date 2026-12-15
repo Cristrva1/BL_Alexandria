@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.
+Una herramienta de terminal para localizar carpetas generadas durante el desarrollo y revisar el espacio que ocupan.
 
 ## ¿Qué hace?
 
-Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.
+Muestra la ruta y el tamaño de directorios como node_modules para que decidas cuáles conviene conservar.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones..
 
-**Qué comprobar:** Ves una lista de candidatos y los archivos del ejemplo siguen presentes..
+**Qué comprobar:** La simulación muestra las rutas y tamaños de las carpetas candidatas, y los archivos de prueba siguen en su sitio..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas. | necesitas una instalación sin cuentas ni dependencias adicionales |
+| quieres revisar qué carpetas de dependencias ocupan más espacio en un proyecto de prueba | necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles |
 
-**Limitaciones:** Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba. El tamaño de una carpeta no indica si es seguro borrarla. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 51/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 51/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Video y escenas por código**: Revideo ocupa la posición 5 de 5 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [HyperFrames](hyperframes.md) ⭐ recomendado | 73 | Si quieres que un agente componga video desde HTML con HeyGen HyperFrames. |
-| 2 | [remotion](remotion.md) | 68 | Si sabes React y quieres generar videos programáticos con calidad de producción (revisa su licencia). |
-| 3 | [Motion Canvas](motion-canvas.md) | 56 | Si haces animaciones explicativas en TypeScript con editor en tiempo real. |
+| 1 | [HyperFrames](hyperframes.md) ⭐ recomendado | 76 | Si quieres que un agente componga video desde HTML con HeyGen HyperFrames. |
+| 2 | [remotion](remotion.md) | 67 | Si sabes React y quieres generar videos programáticos con calidad de producción (revisa su licencia). |
+| 3 | [Motion Canvas](motion-canvas.md) | 58 | Si haces animaciones explicativas en TypeScript con editor en tiempo real. |
 | 4 | [MoviePy](moviepy.md) | 54 | Si editas video desde Python (cortes, composición, texto) sin interfaz. |
 | 5 | **Revideo** (esta ficha) | 51 | Si quieres renderizar videos desde código TypeScript como API o servicio. |
 

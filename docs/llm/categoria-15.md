@@ -18,50 +18,50 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `memos` | notas | App de notas rápidas autoalojada con línea temporal personal, Markdown… | 1 Básico | 82 | MIT (OSI permisiva) | sin grupo |
-| `siyuan` | notas | Espacio de conocimiento por bloques, local-first y autoalojable, con… | 1 Básico | 79 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `karakeep` | notas | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones… | 2 Intermedio | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `trilium` | notas | App de notas jerárquicas para bases de conocimiento grandes: clonado de notas… | 1 Básico | 65 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `appflowy` | notas | Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones… | 1 Básico | 64 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `obsidian-skills` | notas | Skills para que un agente trabaje con Obsidian y sus formatos de notas, bases… | 2 Intermedio | 63 | MIT (OSI permisiva) | sin grupo |
+| `memos` | notas | App de notas rápidas autoalojada con línea temporal personal, Markdown… | 1 Básico | 80 | MIT (OSI permisiva) | sin grupo |
+| `siyuan` | notas | Espacio de conocimiento por bloques, local-first y autoalojable, con… | 1 Básico | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `karakeep` | notas | Gestor autoalojado de marcadores, notas e imágenes con búsqueda y funciones… | 2 Intermedio | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `obsidian-skills` | notas | Skills para que un agente trabaje con Obsidian y sus formatos de notas, bases… | 2 Intermedio | 65 | MIT (OSI permisiva) | sin grupo |
+| `trilium` | notas | App de notas jerárquicas para bases de conocimiento grandes: clonado de notas… | 1 Básico | 64 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `appflowy` | notas | Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `obsidian-second-brain` | notas | Sistema de memoria y notas en Markdown para compartir contexto de trabajo entre… | 2 Intermedio | 62 | MIT (OSI permisiva) | recomendado |
-| `claude-obsidian` | notas | Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `obsidian-releases` | notas | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | — (sin licencia detectada) | sin grupo |
+| `claude-obsidian` | notas | Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
+| `joplin` | notas | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `logseq` | notas | Plataforma de gestión del conocimiento local-first en forma de esquema, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `joplin` | notas | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `obsidian-clipper` | notas | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-importer` | notas | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 58 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-clipper` | notas | Extensión oficial para capturar páginas y fragmentos de la web y guardarlos… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-importer` | notas | Plugin oficial para convertir datos de otras aplicaciones en archivos Markdown… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-sample-plugin` | notas | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 53 | 0BSD (OSI permisiva) | sin grupo |
+| `jsoncanvas` | notas | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 | `kepano-obsidian` | notas | Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
-| `jsoncanvas` | notas | Especificación abierta de JSON Canvas para describir nodos y conexiones de un… | 1 Básico | 50 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-sample-plugin` | notas | Plantilla oficial para programar un plugin de Obsidian con una estructura… | 2 Intermedio | 50 | 0BSD (OSI permisiva) | sin grupo |
 | `anytype-ts` | notas | Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en… | 1 Básico | 48 | Any Source Available License 1.0 (no OSI) (source-available) | alternativa |
-| `obsidian-minimal` | notas | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
+| `obsidian-minimal` | notas | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
 | `obsidian-help` | notas | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | — (sin licencia detectada) | sin grupo |
 | `immich` | archivos | Gestión autoalojada de fotos y vídeos de alto rendimiento, alternativa a Google… | 2 Intermedio | 81 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `syncthing` | archivos | Aplicación para sincronizar archivos entre dispositivos directamente y… | 1 Básico | 72 | MPL-2.0 (OSI copyleft) | sin grupo |
 | `photoprism` | archivos | App de fotos con IA y privacidad primero para explorar, organizar y compartir… | 2 Intermedio | 66 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `nextcloud-server` | archivos | Servidor de Nextcloud para almacenar y compartir archivos, contactos y… | 3 Avanzado | 59 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `authentik` | privacidad | IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2… | 3 Avanzado | 68 | MIT + licencia Enterprise (authentik/enterprise/) (open-core) | alternativa |
-| `keycloak` | privacidad | IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | recomendado |
-| `pi-hole` | privacidad | Sumidero DNS para bloquear anuncios y rastreadores en toda la red sin instalar… | 1 Básico | 68 | EUPL-1.2 (OSI copyleft) | recomendado |
+| `authentik` | privacidad | IdP/SSO open source (MIT núcleo; enterprise/ bajo licencia distinta): OAuth2… | 3 Avanzado | 68 | MIT + licencia Enterprise (authentik/enterprise/) (open-core) | recomendado |
 | `vaultwarden` | privacidad | Servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de… | 2 Intermedio | 68 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `vault` | privacidad | Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. | 3 Avanzado | 65 | BUSL-1.1 (source-available) | sin grupo |
-| `age` | privacidad | Cifrado de ficheros moderno y simple (clave/recipient) sin OpenPGP: CLI pequeña… | 1 Básico | 62 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `keycloak` | privacidad | IdP estándar de la industria (Red Hat/CNCF): OIDC, SAML, federación y admin… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | alternativa |
+| `pi-hole` | privacidad | Sumidero DNS para bloquear anuncios y rastreadores en toda la red sin instalar… | 1 Básico | 66 | EUPL-1.2 (OSI copyleft) | recomendado |
+| `vault` | privacidad | Gestión de secretos y cifrado como servicio: dinámicos, KV, PKI. | 3 Avanzado | 64 | BUSL-1.1 (source-available) | sin grupo |
+| `adguardhome` | privacidad | Servidor DNS para filtrar anuncios y rastreadores de los dispositivos de una… | 1 Básico | 62 | GPL-3.0 (OSI copyleft) | alternativa |
 | `bitwarden-clients` | privacidad | Clientes oficiales de Bitwarden para gestionar credenciales y utilizar… | 1 Básico | 61 | GPL-3.0 + Bitwarden License (bitwarden_license/) (OSI copyleft) | sin grupo |
-| `adguardhome` | privacidad | Servidor DNS para filtrar anuncios y rastreadores de los dispositivos de una… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | alternativa |
-| `keepassxc` | privacidad | Gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con… | 1 Básico | 55 | GPL-2.0 o GPL-3.0 (OSI copyleft) | alternativa |
-| `sops` | privacidad | Cifra secretos en YAML/JSON/ENV para GitOps con claves age, PGP o KMS… | 1 Básico | 55 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `age` | privacidad | Cifrado de ficheros moderno y simple (clave/recipient) sin OpenPGP: CLI pequeña… | 1 Básico | 60 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `sops` | privacidad | Cifra secretos en YAML/JSON/ENV para GitOps con claves age, PGP o KMS… | 1 Básico | 56 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `keepassxc` | privacidad | Gestor de contraseñas local multiplataforma (fork comunitario de KeePassX) con… | 1 Básico | 54 | GPL-2.0 o GPL-3.0 (OSI copyleft) | alternativa |
 | `jellyfin` | lectura | Sistema multimedia libre para gestionar y transmitir películas, series, música… | 1 Básico | 75 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `kavita` | lectura | Servidor de lectura rápido y multiplataforma para manga, cómics y libros, con… | 1 Básico | 57 | GPL-3.0 (OSI copyleft) | recomendado |
-| `audiobookshelf` | lectura | Servidor personal para organizar audiolibros y podcasts, escuchar contenido y… | 3 Avanzado | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `calibre-web` | lectura | Aplicación web para explorar, leer y descargar libros electrónicos de una base… | 1 Básico | 42 | GPL-3.0 (OSI copyleft) | alternativa |
-| `home-assistant` | domotica | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 84 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `kavita` | lectura | Servidor de lectura rápido y multiplataforma para manga, cómics y libros, con… | 1 Básico | 55 | GPL-3.0 (OSI copyleft) | recomendado |
+| `audiobookshelf` | lectura | Servidor personal para organizar audiolibros y podcasts, escuchar contenido y… | 3 Avanzado | 54 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `calibre-web` | lectura | Aplicación web para explorar, leer y descargar libros electrónicos de una base… | 1 Básico | 45 | GPL-3.0 (OSI copyleft) | alternativa |
+| `home-assistant` | domotica | Motor de Home Assistant para conectar dispositivos y automatizar acciones del… | 2 Intermedio | 83 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `frigate` | domotica | Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
-| `esphome` | domotica | Sistema para crear firmware de ESP32, ESP8266, RP2040 y otros… | 2 Intermedio | 61 | MIT + GPL-3.0 (OSI copyleft) | sin grupo |
+| `esphome` | domotica | Sistema para crear firmware de ESP32, ESP8266, RP2040 y otros… | 2 Intermedio | 60 | MIT + GPL-3.0 (OSI copyleft) | sin grupo |
 | `zigbee2mqtt` | domotica | Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin… | 2 Intermedio | 60 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `actual` | personal | App de finanzas personales local-first basada en presupuesto por sobres, con… | 2 Intermedio | 73 | MIT (OSI permisiva) | recomendado |
-| `ai-job-search` | personal | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `cleanyourtv` | personal | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 70 | MIT (OSI permisiva) | sin grupo |
+| `ai-job-search` | personal | Proyecto basado en Claude Code para evaluar vacantes, adaptar currículums y… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
+| `cleanyourtv` | personal | Herramienta para revisar y retirar aplicaciones preinstaladas de dispositivos… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 | `ghostfolio` | personal | Software abierto de gestión de patrimonio para seguir acciones, ETF y… | 2 Intermedio | 67 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `openproject` | personal | Organiza trabajo de equipo en tareas, responsables y fechas, y consulta su… | 3 Avanzado | 65 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `firefly-iii` | personal | Gestor autoalojado de finanzas personales con contabilidad de doble entrada… | 2 Intermedio | 62 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -77,7 +77,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Memos (`memos`)
 
-- **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 82/100
+- **Repo:** https://github.com/usememos/memos · MIT · nivel 1 · 80/100
 - **Qué es:** Aplicación de notas de código abierto (MIT) del proyecto usememos. Sus versiones usan el formato YY.MM.N.
 - **Cuándo elegirlo:** Casos: registrar ideas y notas breves del día en tu propio servidor; conectar tus notas con scripts o agentes mediante su API o MCP.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
@@ -88,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SiYuan (`siyuan`)
 
-- **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 79/100 · recomendado en «Notas y bases de conocimiento personales»
+- **Repo:** https://github.com/siyuan-note/siyuan · AGPL-3.0 · nivel 1 · 75/100 · recomendado en «Notas y bases de conocimiento personales»
 - **Qué es:** Gestor de conocimiento de código abierto (AGPL-3.0) de B3log. Algunas funciones de sincronización en la nube requieren suscripción.
 - **Cuándo elegirlo:** Casos: construir una base de conocimiento personal con referencias entre bloques; autoalojar un espacio de notas accesible desde el navegador.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, Dockerfile; API de IA: opcional.
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### karakeep (`karakeep`)
 
-- **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 69/100
+- **Repo:** https://github.com/karakeep-app/karakeep · AGPL-3.0 · nivel 2 · 68/100
 - **Qué es:** Gestor de marcadores autoalojado «guárdalo todo» (antes Hoarder) con etiquetado por IA, de Localhost Labs Ltd. Licencia AGPL-3.0. Es activo.
 - **Cuándo elegirlo:** Casos: Organizar una biblioteca de enlaces; Clasificar artículos con un modelo local.
 - **Requisitos:** nivel 2: Docker Compose documentado; Docker; volumen persistente; modelo solo para etiquetado AI; hardware prerequisites; API de IA: opcional; Docker; volumen persistente; modelo solo para etiquetado AI.
@@ -113,33 +113,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `claude-code` [20/terminal], `archivebox` [4/busqueda]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Sin alternativas declaradas en el catálogo. Antes llamado Hoarder; parte de la documentación antigua usa ese nombre. Antes Hoarder; el modo de lectura offline no significa que un proveedor AI remoto procese localmente los artículos.
 
-### Trilium Notes (`trilium`)
-
-- **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 65/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
-- **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la release de escritorio o el servidor Docker, crea un árbol de notas y clona una nota en dos ramas. Éxito: La nota clonada aparece en ambas ramas y los cambios se reflejan en las dos.
-- **Combina con:** `coolify` [22/infraestructura], `claude-code` [20/terminal], `pandoc` [13/conversion]
-- **Alternativas:** `siyuan`, `logseq`, `joplin`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, siyuan, logseq.
-
-### AppFlowy (`appflowy`)
-
-- **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 64/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
-- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
-- **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
-- **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
-- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
-- **Alternativas:** `anytype-ts`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
-
 ### obsidian-skills (`obsidian-skills`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 63/100
+- **Repo:** https://github.com/obsidianmd/obsidian-skills · MIT · nivel 2 · 65/100
 - **Qué es:** Skills oficiales de Obsidian para agentes de IA, según la especificación Agent Skills. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Guiar un agente para trabajar con notas; Crear bases y lienzos en formatos Obsidian.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten; hardware prerequisites; API de IA: no; Agente compatible con Agent Skills; Obsidian y CLI solo para acciones que lo necesiten.
@@ -152,6 +128,30 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Pide crear una nota y un JSON Canvas de prueba y revisa ambos archivos Éxito: Los formatos se abren correctamente y sus enlaces son válidos
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `jsoncanvas`, `defuddle` [4/crawlers]
 - **Riesgos y avisos:** Sin alternativas declaradas. Se sustituye la combinación con obsidian-releases por integraciones documentadas. El formato es portable; funciones que llaman el CLI necesitan Obsidian y la versión de CLI correspondiente.
+
+### Trilium Notes (`trilium`)
+
+- **Repo:** https://github.com/TriliumNext/Trilium · AGPL-3.0 · nivel 1 · 64/100 · alternativa en «Notas y bases de conocimiento personales»
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0) mantenida por la comunidad TriliumNext, continuación del Trilium original de zadam. Publica versiones estables y nightly.
+- **Cuándo elegirlo:** Casos: construir una base de conocimiento personal grande con jerarquías y atributos; sincronizar notas entre escritorio y navegador con tu propio servidor.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, docker-compose.yml, package.json; API de IA: opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/TriliumNext/Trilium.git` — fuente: https://github.com/TriliumNext/Trilium/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la release de escritorio o el servidor Docker, crea un árbol de notas y clona una nota en dos ramas. Éxito: La nota clonada aparece en ambas ramas y los cambios se reflejan en las dos.
+- **Combina con:** `coolify` [22/infraestructura], `claude-code` [20/terminal], `pandoc` [13/conversion]
+- **Alternativas:** `siyuan`, `logseq`, `joplin`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, siyuan, logseq.
+
+### AppFlowy (`appflowy`)
+
+- **Repo:** https://github.com/AppFlowy-IO/AppFlowy · AGPL-3.0 · nivel 1 · 63/100 · recomendado en «Espacios de trabajo local-first tipo Notion»
+- **Qué es:** Espacio de trabajo con IA, open source y alternativa a Notion, de AppFlowy. Licencia AGPL-3.0. Es maduro y sigue versionado como 0.x (0.15.1, noviembre de 2026).
+- **Cuándo elegirlo:** Casos: Organizar un proyecto colaborativo; Construir una wiki de equipo.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador o despliegue elegido; proveedor solo si activas AI; hardware prerequisites; API de IA: opcional; Instalador o despliegue elegido; proveedor solo si activas AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.appflowy.io/docs/appflowy/install-appflowy/installation-methods
+- **Primera prueba propuesta (no ejecutada):** Crea una página y una tabla de proyecto antes de activar funciones de IA Éxito: Puedes editar y recuperar los datos de la página y la tabla
+- **Combina con:** `ollama` [8/motores], `coolify` [22/infraestructura], `markitdown` [13/conversion], `openproject` [15/personal]
+- **Alternativas:** `anytype-ts`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): anytype-ts. Usa el instalador para empezar; la guía from-source es de desarrollo; no se confirma aquí una ruta completa de modelo local.
 
 ### obsidian-second-brain (`obsidian-second-brain`)
 
@@ -170,9 +170,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `claude-obsidian`
 - **Riesgos y avisos:** Alternativas (elige una): claude-obsidian. No armes el agente en segundo plano sin revisar qué puede escribir. Los comandos y hooks no son iguales en todos los clientes; los agentes de fondo son opt-in y no deben confundirse con memoria pasiva.
 
+### Obsidian: distribución y extensiones (`obsidian-releases`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
+- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
+- **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Identifica una release oficial y revisa compatibilidad de un plugin antes de usarlo Éxito: Puedes reconocer versión de app y versión mínima del complemento
+- **Combina con:** `obsidian-sample-plugin`, `obsidian-minimal`, `obsidian-importer`
+- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
+
 ### claude-obsidian (`claude-obsidian`)
 
-- **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 60/100 · alternativa en «Obsidian como segundo cerebro para agentes»
+- **Repo:** https://github.com/AgriciDaniel/claude-obsidian · MIT · nivel 2 · 59/100 · alternativa en «Obsidian como segundo cerebro para agentes»
 - **Qué es:** Plugin de Claude Code que convierte un vault de Obsidian en una wiki de conocimiento que crece con cada fuente, creado por @AgriciDaniel. Licencia MIT. Es activo y sigue el patrón «LLM Wiki» de Andrej Karpathy, citado en el README.
 - **Cuándo elegirlo:** Casos: Organizar apuntes por conceptos; Consultar decisiones desde una bóveda.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba; hardware prerequisites; API de IA: no; Python >=3.11; Obsidian; agente compatible; Bash para scripts; bóveda de prueba.
@@ -187,16 +198,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `obsidian-second-brain`
 - **Riesgos y avisos:** Alternativas (elige una): obsidian-second-brain. Claude Code tiene el plugin completo; otros clientes usan skills y adaptaciones; prueba primero una copia de la bóveda.
 
-### Obsidian: distribución y extensiones (`obsidian-releases`)
+### Joplin (`joplin`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
-- **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
-- **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Identifica una release oficial y revisa compatibilidad de un plugin antes de usarlo Éxito: Puedes reconocer versión de app y versión mínima del complemento
-- **Combina con:** `obsidian-sample-plugin`, `obsidian-minimal`, `obsidian-importer`
-- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
+- **Repo:** https://github.com/laurent22/joplin · AGPL-3.0 · nivel 1 · 59/100 · alternativa en «Notas y bases de conocimiento personales»
+- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0 según el archivo de licencia) creada por Laurent Cozic. Muy madura, con ingresos por Joplin Cloud y donaciones.
+- **Cuándo elegirlo:** Casos: sustituir Evernote importando tus notas a una app abierta; mantener notas cifradas sincronizadas entre el móvil y el ordenador.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/laurent22/joplin/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Joplin, crea una libreta con notas y configura la sincronización con una carpeta o WebDAV de prueba. Éxito: Las notas aparecen en un segundo dispositivo tras sincronizar.
+- **Combina con:** `nextcloud-server` [15/archivos], `syncthing` [15/archivos], `pandoc` [13/conversion]
+- **Alternativas:** `siyuan`, `trilium`, `logseq`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
 
 ### Logseq (`logseq`)
 
@@ -210,21 +222,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `siyuan`, `trilium`, `joplin`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): joplin, trilium, siyuan. La migración a la versión con base de datos puede cambiar el formato de almacenamiento.
 
-### Joplin (`joplin`)
-
-- **Repo:** https://github.com/laurent22/joplin · AGPL-3.0 · nivel 1 · 58/100 · alternativa en «Notas y bases de conocimiento personales»
-- **Qué es:** Aplicación de notas de código abierto (AGPL-3.0 según el archivo de licencia) creada por Laurent Cozic. Muy madura, con ingresos por Joplin Cloud y donaciones.
-- **Cuándo elegirlo:** Casos: sustituir Evernote importando tus notas a una app abierta; mantener notas cifradas sincronizadas entre el móvil y el ordenador.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; TypeScript, package.json; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/laurent22/joplin/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Joplin, crea una libreta con notas y configura la sincronización con una carpeta o WebDAV de prueba. Éxito: Las notas aparecen en un segundo dispositivo tras sincronizar.
-- **Combina con:** `nextcloud-server` [15/archivos], `syncthing` [15/archivos], `pandoc` [13/conversion]
-- **Alternativas:** `siyuan`, `trilium`, `logseq`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): trilium, siyuan, logseq.
-
 ### obsidian-clipper (`obsidian-clipper`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 58/100
+- **Repo:** https://github.com/obsidianmd/obsidian-clipper · MIT · nivel 1 · 59/100
 - **Qué es:** Obsidian Web Clipper, la extensión oficial de navegador de Obsidian para capturar y subrayar la web. Código MIT; las marcas y recursos de marketing quedan excluidos. Es activa.
 - **Cuándo elegirlo:** Casos: Capturar lecturas con una plantilla; Extraer un resumen opcional con Interpreter.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter; hardware prerequisites; API de IA: opcional; Extensión oficial del navegador; Obsidian; modelo solo para Interpreter.
@@ -235,7 +235,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-importer (`obsidian-importer`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 58/100
+- **Repo:** https://github.com/obsidianmd/obsidian-importer · MIT · nivel 1 · 56/100
 - **Qué es:** Plugin oficial de Obsidian para importar notas desde otras apps y formatos. Licencia MIT. Es activo.
 - **Cuándo elegirlo:** Casos: Migrar una muestra desde otra app; Verificar un formato de exportación antes de migrar.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Obsidian; plugin Importer; exportación de prueba del formato admitido; hardware prerequisites; API de IA: no; Obsidian; plugin Importer; exportación de prueba del formato admitido.
@@ -243,6 +243,28 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Importa dos notas ficticias a una bóveda nueva y revisa enlaces y adjuntos Éxito: Puedes comparar las notas de origen y destino sin mezclar toda tu colección
 - **Combina con:** `obsidian-help`, `obsidian-releases`, `markitdown` [13/conversion]
 - **Riesgos y avisos:** Sin alternativas declaradas. Los comandos npm son para desarrollar el plugin; usa el flujo de instalación de Obsidian para importaciones normales.
+
+### obsidian-sample-plugin (`obsidian-sample-plugin`)
+
+- **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 53/100
+- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
+- **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Copia la plantilla a un proyecto propio y añade un comando que muestre un mensaje ficticio Éxito: El comando aparece y funciona en la bóveda de desarrollo
+- **Combina con:** `obsidian-releases`, `obsidian-skills`, `claude-code` [20/terminal]
+- **Riesgos y avisos:** Sin alternativas declaradas. Es una plantilla para desarrolladores; no ofrece una función de usuario final con solo instalarla como plugin.
+
+### jsoncanvas (`jsoncanvas`)
+
+- **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 52/100
+- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
+- **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
+- **Primera prueba propuesta (no ejecutada):** Lee el esquema y crea un lienzo de dos notas conectadas usando una app compatible Éxito: Puedes abrir el archivo y reconocer nodos y conexión en JSON
+- **Combina con:** `obsidian-skills`, `claude-code` [20/terminal], `obsidian-help`
+- **Riesgos y avisos:** Sin alternativas declaradas. Es un formato, no un editor de canvas listo para instalar.
 
 ### kepano-obsidian (`kepano-obsidian`)
 
@@ -254,28 +276,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre una copia de la plantilla y añade una nota con dos enlaces a temas propios Éxito: Puedes reconocer qué convenciones te sirven sin alterar tu bóveda habitual
 - **Combina con:** `obsidian-minimal`, `obsidian-clipper`, `obsidian-skills`, `40-questions` [15/personal]
 - **Riesgos y avisos:** Sin alternativas declaradas. Es un ejemplo personal que el autor propone adaptar, no una metodología obligatoria ni la aplicación Obsidian completa.
-
-### jsoncanvas (`jsoncanvas`)
-
-- **Repo:** https://github.com/obsidianmd/jsoncanvas · MIT · nivel 1 · 50/100
-- **Qué es:** Especificación abierta JSON Canvas para datos de lienzos infinitos, creada por Obsidian. Licencia MIT. Es estable (especificación 1.0) y se actualiza poco.
-- **Cuándo elegirlo:** Casos: Intercambiar un mapa de ideas; Estudiar un formato abierto de lienzo.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Editor de texto; aplicación compatible con JSON Canvas; hardware prerequisites; API de IA: no; Editor de texto; aplicación compatible con JSON Canvas.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/jsoncanvas/blob/main/readme.md
-- **Primera prueba propuesta (no ejecutada):** Lee el esquema y crea un lienzo de dos notas conectadas usando una app compatible Éxito: Puedes abrir el archivo y reconocer nodos y conexión en JSON
-- **Combina con:** `obsidian-skills`, `claude-code` [20/terminal], `obsidian-help`
-- **Riesgos y avisos:** Sin alternativas declaradas. Es un formato, no un editor de canvas listo para instalar.
-
-### obsidian-sample-plugin (`obsidian-sample-plugin`)
-
-- **Repo:** https://github.com/obsidianmd/obsidian-sample-plugin · 0BSD · nivel 2 · 50/100
-- **Qué es:** Plantilla oficial para crear plugins de Obsidian en TypeScript. Licencia 0BSD. Es estable.
-- **Cuándo elegirlo:** Casos: Aprender a programar un plugin; Prototipar una función para notas.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; TypeScript; Git; Obsidian con bóveda de desarrollo; hardware prerequisites; API de IA: no; Node; TypeScript; Git; Obsidian con bóveda de desarrollo.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-sample-plugin/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Copia la plantilla a un proyecto propio y añade un comando que muestre un mensaje ficticio Éxito: El comando aparece y funciona en la bóveda de desarrollo
-- **Combina con:** `obsidian-releases`, `obsidian-skills`, `claude-code` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Es una plantilla para desarrolladores; no ofrece una función de usuario final con solo instalarla como plugin.
 
 ### Anytype Desktop (`anytype-ts`)
 
@@ -291,7 +291,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-minimal (`obsidian-minimal`)
 
-- **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 48/100
+- **Repo:** https://github.com/kepano/obsidian-minimal · MIT · nivel 1 · 47/100
 - **Qué es:** Tema Minimal para Obsidian (escritorio, móvil y tablet), de @kepano. Licencia MIT. Es un tema maduro y activo.
 - **Cuándo elegirlo:** Casos: Ajustar tipografía de una bóveda; Crear una interfaz de notas con menos distracciones.
 - **Requisitos:** nivel 1: preparación sencilla; Obsidian; tema Minimal; complementos solo si deseas sus opciones; hardware prerequisites; API de IA: no; Obsidian; tema Minimal; complementos solo si deseas sus opciones.
@@ -359,7 +359,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### authentik (`authentik`)
 
-- **Repo:** https://github.com/goauthentik/authentik · MIT + licencia Enterprise (authentik/enterprise/) · nivel 3 · 68/100 · alternativa en «Proveedores de identidad y SSO»
+- **Repo:** https://github.com/goauthentik/authentik · MIT + licencia Enterprise (authentik/enterprise/) · nivel 3 · 68/100 · recomendado en «Proveedores de identidad y SSO»
 - **Qué es:** Identity provider (MIT + enterprise/ propietaria).
 - **Cuándo elegirlo:** Casos: SSO delante de apps autoalojadas; MFA centralizado para el lab.
 - **Requisitos:** nivel 3: proveedor de identidad con Docker Compose y flujos a configurar; Python, Cargo.toml, Makefile, go.mod, package.json, pyproject.toml; API de IA: no.
@@ -368,29 +368,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vaultwarden`, `caddy` [22/infraestructura]
 - **Alternativas:** `keycloak`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
-
-### Keycloak (`keycloak`)
-
-- **Repo:** https://github.com/keycloak/keycloak · Apache-2.0 · nivel 3 · 68/100 · recomendado en «Proveedores de identidad y SSO»
-- **Qué es:** IdP Apache-2.0 de Keycloak.
-- **Cuándo elegirlo:** Casos: OIDC para un cluster de apps propias; federar un LDAP existente.
-- **Requisitos:** nivel 3: servidor de identidad: realms, clientes y certificados; Java, pom.xml; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/keycloak/keycloak/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Arranca el contenedor oficial de Keycloak en modo dev y abre la admin console. Éxito: Realm de prueba creado.
-- **Combina con:** `vault`, `caddy` [22/infraestructura]
-- **Alternativas:** `authentik`
-
-### Pi-hole (`pi-hole`)
-
-- **Repo:** https://github.com/pi-hole/pi-hole · EUPL-1.2 · nivel 1 · 68/100 · recomendado en «Bloqueo de anuncios por DNS»
-- **Qué es:** Bloqueador de anuncios por DNS de código abierto (EUPL-1.2 según su archivo de licencia) mantenido por Pi-hole LLC y la comunidad desde 2014. Muy maduro.
-- **Cuándo elegirlo:** Casos: bloquear anuncios en smart TV y apps móviles de toda la casa; ver qué dominios consultan los dispositivos de tu red.
-- **Requisitos:** nivel 1: preparación sencilla; Shell; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSL https://install.pi-hole.net | bash` — fuente: https://github.com/pi-hole/pi-hole/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Pi-hole en una máquina Linux de prueba o contenedor y apunta el DNS de un equipo a ella. Éxito: El panel muestra consultas bloqueadas y las webs cargan sin anuncios.
-- **Combina con:** `home-assistant` [15/domotica], `grafana` [10/bi], `coolify` [22/infraestructura], `wg-easy` [22/redes]
-- **Alternativas:** `adguardhome`
-- **Riesgos y avisos:** Alternativas (elige una): adguardhome. Instalar con `curl | bash` ejecuta un script remoto: revísalo antes.
 
 ### vaultwarden (`vaultwarden`)
 
@@ -404,9 +381,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `keepassxc`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Sin alternativas declaradas. Haz copias de seguridad de la base de datos y de la carpeta `data/`; no expongas `/admin` sin token. Es un servidor alternativo no oficial; la bóveda web necesita HTTPS y contexto seguro; revisa las diferencias respecto al servidor Bitwarden.
 
+### Keycloak (`keycloak`)
+
+- **Repo:** https://github.com/keycloak/keycloak · Apache-2.0 · nivel 3 · 67/100 · alternativa en «Proveedores de identidad y SSO»
+- **Qué es:** IdP Apache-2.0 de Keycloak.
+- **Cuándo elegirlo:** Casos: OIDC para un cluster de apps propias; federar un LDAP existente.
+- **Requisitos:** nivel 3: servidor de identidad: realms, clientes y certificados; Java, pom.xml; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/keycloak/keycloak/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Arranca el contenedor oficial de Keycloak en modo dev y abre la admin console. Éxito: Realm de prueba creado.
+- **Combina con:** `vault`, `caddy` [22/infraestructura]
+- **Alternativas:** `authentik`
+
+### Pi-hole (`pi-hole`)
+
+- **Repo:** https://github.com/pi-hole/pi-hole · EUPL-1.2 · nivel 1 · 66/100 · recomendado en «Bloqueo de anuncios por DNS»
+- **Qué es:** Bloqueador de anuncios por DNS de código abierto (EUPL-1.2 según su archivo de licencia) mantenido por Pi-hole LLC y la comunidad desde 2014. Muy maduro.
+- **Cuándo elegirlo:** Casos: bloquear anuncios en smart TV y apps móviles de toda la casa; ver qué dominios consultan los dispositivos de tu red.
+- **Requisitos:** nivel 1: preparación sencilla; Shell; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSL https://install.pi-hole.net | bash` — fuente: https://github.com/pi-hole/pi-hole/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Pi-hole en una máquina Linux de prueba o contenedor y apunta el DNS de un equipo a ella. Éxito: El panel muestra consultas bloqueadas y las webs cargan sin anuncios.
+- **Combina con:** `home-assistant` [15/domotica], `grafana` [10/bi], `coolify` [22/infraestructura], `wg-easy` [22/redes]
+- **Alternativas:** `adguardhome`
+- **Riesgos y avisos:** Alternativas (elige una): adguardhome. Instalar con `curl | bash` ejecuta un script remoto: revísalo antes.
+
 ### HashiCorp Vault (`vault`)
 
-- **Repo:** https://github.com/hashicorp/vault · BUSL-1.1 · nivel 3 · 65/100
+- **Repo:** https://github.com/hashicorp/vault · BUSL-1.1 · nivel 3 · 64/100
 - **Qué es:** Gestor de secretos de HashiCorp/IBM bajo Business Source License 1.1 desde la 1.15 (source-available, no OSI); cada versión pasa a MPL-2.0 a los 4 años. OpenBao es el fork MPL-2.0.
 - **Cuándo elegirlo:** Casos: centralizar secretos de un entorno propio; emitir credenciales dinámicas de DB de lab.
 - **Requisitos:** nivel 3: gestión de secretos: unseal, políticas y almacenamiento; Go, Dockerfile, Makefile, go.mod; API de IA: no.
@@ -415,15 +415,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `sops`, `age`, `vaultwarden`
 - **Riesgos y avisos:** BSL (source-available): no es OSI; revisa usos comerciales y la fecha de cambio de licencia. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
-### age (`age`)
+### AdGuardHome (`adguardhome`)
 
-- **Repo:** https://github.com/FiloSottile/age · BSD-3-Clause · nivel 1 · 62/100
-- **Qué es:** Herramienta de cifrado de FiloSottile (BSD-3).
-- **Cuándo elegirlo:** Casos: cifrar un backup antes de subirlo; claves age para SOPS.
-- **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install age` — fuente: https://github.com/FiloSottile/age/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala age (release/paquetes) y cifra un fichero de lab. Éxito: Descifrado con la clave privada.
-- **Combina con:** `sops`, `vault`
+- **Repo:** https://github.com/AdguardTeam/AdGuardHome · GPL-3.0 · nivel 1 · 62/100 · alternativa en «Bloqueo de anuncios por DNS»
+- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
+- **Cuándo elegirlo:** Casos: Filtrar dominios en una red propia; Estudiar consultas y reglas DNS.
+- **Requisitos:** nivel 1: un binario o contenedor con asistente web de configuración; Equipo servidor; acceso de configuración DNS; cliente de prueba; hardware prerequisites; API de IA: no; Equipo servidor; acceso de configuración DNS; cliente de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v` — fuente: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Configura un único dispositivo de prueba y revisa una consulta en el registro DNS Éxito: Puedes identificar si el dominio se permitió o bloqueó y por qué regla
+- **Combina con:** `home-assistant` [15/domotica], `activepieces` [1/motores], `vaultwarden`, `casaos` [22/infraestructura], `cleanyourtv` [15/personal], `optimizerduck` [15/personal]
+- **Alternativas:** `pi-hole`
+- **Riesgos y avisos:** Sin alternativas declaradas en el catálogo (Pi-hole no está catalogado). Bloquear por DNS no sustituye a un bloqueador en el navegador. El filtrado DNS no bloquea todo anuncio ni sustituye otras protecciones; no cambies toda la red para la primera prueba.
 
 ### Bitwarden Clients (`bitwarden-clients`)
 
@@ -436,21 +438,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vaultwarden`, `activepieces` [1/motores], `claude-code` [20/terminal]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Revisa la licencia antes de reutilizar código de `bitwarden_license/`. Este repositorio contiene clientes y no todo el servidor; las apps móviles viven en repositorios separados.
 
-### AdGuardHome (`adguardhome`)
+### age (`age`)
 
-- **Repo:** https://github.com/AdguardTeam/AdGuardHome · GPL-3.0 · nivel 1 · 59/100 · alternativa en «Bloqueo de anuncios por DNS»
-- **Qué es:** Servidor DNS de bloqueo de anuncios y rastreadores para toda la red, de AdGuard. Licencia GPL-3.0. Tras años en la serie 0.107, publicó la versión 1.0.1 el 2 de diciembre de 2026.
-- **Cuándo elegirlo:** Casos: Filtrar dominios en una red propia; Estudiar consultas y reglas DNS.
-- **Requisitos:** nivel 1: un binario o contenedor con asistente web de configuración; Equipo servidor; acceso de configuración DNS; cliente de prueba; hardware prerequisites; API de IA: no; Equipo servidor; acceso de configuración DNS; cliente de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -s -S -L https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/master/scripts/install.sh | sh -s -- -v` — fuente: https://github.com/AdguardTeam/AdGuardHome/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Configura un único dispositivo de prueba y revisa una consulta en el registro DNS Éxito: Puedes identificar si el dominio se permitió o bloqueó y por qué regla
-- **Combina con:** `home-assistant` [15/domotica], `activepieces` [1/motores], `vaultwarden`, `casaos` [22/infraestructura], `cleanyourtv` [15/personal], `optimizerduck` [15/personal]
-- **Alternativas:** `pi-hole`
-- **Riesgos y avisos:** Sin alternativas declaradas en el catálogo (Pi-hole no está catalogado). Bloquear por DNS no sustituye a un bloqueador en el navegador. El filtrado DNS no bloquea todo anuncio ni sustituye otras protecciones; no cambies toda la red para la primera prueba.
+- **Repo:** https://github.com/FiloSottile/age · BSD-3-Clause · nivel 1 · 60/100
+- **Qué es:** Herramienta de cifrado de FiloSottile (BSD-3).
+- **Cuándo elegirlo:** Casos: cifrar un backup antes de subirlo; claves age para SOPS.
+- **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install age` — fuente: https://github.com/FiloSottile/age/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala age (release/paquetes) y cifra un fichero de lab. Éxito: Descifrado con la clave privada.
+- **Combina con:** `sops`, `vault`
+
+### SOPS (`sops`)
+
+- **Repo:** https://github.com/getsops/sops · MPL-2.0 · nivel 1 · 56/100
+- **Qué es:** Secrets OPerationS (MPL-2.0).
+- **Cuándo elegirlo:** Casos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/getsops/sops/blob/main/README.rst
+- **Primera prueba propuesta (no ejecutada):** Instala sops (release) y cifra un YAML de lab con age. Éxito: El fichero en Git permanece cifrado.
+- **Combina con:** `age`, `vault`
 
 ### KeePassXC (`keepassxc`)
 
-- **Repo:** https://github.com/keepassxreboot/keepassxc · GPL-2.0 o GPL-3.0 · nivel 1 · 55/100 · alternativa en «Gestores de contraseñas»
+- **Repo:** https://github.com/keepassxreboot/keepassxc · GPL-2.0 o GPL-3.0 · nivel 1 · 54/100 · alternativa en «Gestores de contraseñas»
 - **Qué es:** Password manager local (GPL según COPYING; API NOASSERTION).
 - **Cuándo elegirlo:** Casos: cofre local para el equipo de lab; TOTP + contraseñas sin nube.
 - **Requisitos:** nivel 1: preparación sencilla; C++, CMakeLists.txt; API de IA: no.
@@ -459,16 +469,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `sops`
 - **Alternativas:** `vaultwarden`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
-
-### SOPS (`sops`)
-
-- **Repo:** https://github.com/getsops/sops · MPL-2.0 · nivel 1 · 55/100
-- **Qué es:** Secrets OPerationS (MPL-2.0).
-- **Cuándo elegirlo:** Casos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/getsops/sops/blob/main/README.rst
-- **Primera prueba propuesta (no ejecutada):** Instala sops (release) y cifra un YAML de lab con age. Éxito: El fichero en Git permanece cifrado.
-- **Combina con:** `age`, `vault`
 
 ### Jellyfin (`jellyfin`)
 
@@ -483,7 +483,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Kavita (`kavita`)
 
-- **Repo:** https://github.com/Kareadita/Kavita · GPL-3.0 · nivel 1 · 57/100 · recomendado en «Bibliotecas de libros y cómics»
+- **Repo:** https://github.com/Kareadita/Kavita · GPL-3.0 · nivel 1 · 55/100 · recomendado en «Bibliotecas de libros y cómics»
 - **Qué es:** Servidor de lectura de código abierto (GPL-3.0) del proyecto Kareadita, con funciones adicionales (Kavita+) para patrocinadores. Activo y multiplataforma.
 - **Cuándo elegirlo:** Casos: leer tu colección de cómics o manga desde cualquier dispositivo; compartir una biblioteca de lectura con amigos o familia.
 - **Requisitos:** nivel 1: preparación sencilla; C#, Dockerfile; API de IA: no.
@@ -495,7 +495,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### audiobookshelf (`audiobookshelf`)
 
-- **Repo:** https://github.com/advplyr/audiobookshelf · GPL-3.0 · nivel 3 · 53/100
+- **Repo:** https://github.com/advplyr/audiobookshelf · GPL-3.0 · nivel 3 · 54/100
 - **Qué es:** Servidor autoalojado de audiolibros y podcasts, creado por @advplyr. Licencia GPL-3.0. Es maduro y activo, pero el README avisa que no se revisan PR del frontend en Vue porque se está reescribiendo en React.
 - **Cuándo elegirlo:** Casos: Organizar audiolibros propios o autorizados; Gestionar una colección de podcasts.
 - **Requisitos:** nivel 3: preparación pesada; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy; hardware prerequisites; API de IA: no; Servidor o Docker; carpetas de audio; volumen persistente; WebSocket si usas proxy.
@@ -506,7 +506,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Calibre-Web (`calibre-web`)
 
-- **Repo:** https://github.com/janeczku/calibre-web · GPL-3.0 · nivel 1 · 42/100 · alternativa en «Bibliotecas de libros y cómics»
+- **Repo:** https://github.com/janeczku/calibre-web · GPL-3.0 · nivel 1 · 45/100 · alternativa en «Bibliotecas de libros y cómics»
 - **Qué es:** Aplicación de código abierto (GPL-3.0) de janeczku, fork del proyecto library de mutschler. Madura y activa; requiere una base de datos de Calibre válida.
 - **Cuándo elegirlo:** Casos: acceder a tu biblioteca de Calibre desde el móvil o el e-reader; compartir una biblioteca de libros con la familia con cuentas separadas.
 - **Requisitos:** nivel 1: preparación sencilla; Fluent, pyproject.toml, requirements.txt; API de IA: no.
@@ -518,7 +518,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Home Assistant (`home-assistant`)
 
-- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 84/100
+- **Repo:** https://github.com/home-assistant/core · Apache-2.0 · nivel 2 · 83/100
 - **Qué es:** Núcleo de Home Assistant, la plataforma de domótica open source centrada en control local y privacidad. Licencia Apache-2.0. La mantiene la Open Home Foundation junto a una comunidad amplia.
 - **Cuándo elegirlo:** Casos: Controlar una luz de práctica por horario; Visualizar sensores de una vivienda.
 - **Requisitos:** nivel 2: imagen Home Assistant OS o contenedor; la dificultad crece con las integraciones; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local; hardware prerequisites; API de IA: opcional; Equipo compatible; instalación OS o Container; dispositivo de prueba; red local.
@@ -540,7 +540,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ESPHome (`esphome`)
 
-- **Repo:** https://github.com/esphome/esphome · MIT + GPL-3.0 · nivel 2 · 61/100
+- **Repo:** https://github.com/esphome/esphome · MIT + GPL-3.0 · nivel 2 · 60/100
 - **Qué es:** Proyecto de código abierto de la Open Home Foundation. La licencia combina MIT (código Python) y GPL-3.0 (código C++ del firmware) según su archivo de licencia. Muy maduro.
 - **Cuándo elegirlo:** Casos: construir sensores de temperatura o presencia caseros sin programar en C++; integrar placas ESP32 con Home Assistant mediante su API nativa.
 - **Requisitos:** nivel 2: preparación media; C++, pyproject.toml, requirements.txt; API de IA: no.
@@ -574,7 +574,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ai-job-search (`ai-job-search`)
 
-- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 72/100
+- **Repo:** https://github.com/ai-job-search-dev/ai-job-search · MIT · nivel 2 · 73/100
 - **Qué es:** Marco de búsqueda de empleo asistida por IA construido sobre Claude Code, creado por un geofísico que lo usó en su propia búsqueda. Licencia MIT. No está afiliado a Anthropic.
 - **Cuándo elegirlo:** Casos: Adaptar un CV a una oferta; Preparar preguntas para una entrevista.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs; hardware prerequisites; API de IA: no; Agente compatible; perfil ficticio para ensayo; LaTeX y fuentes si generas PDFs.
@@ -585,7 +585,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cleanyourtv (`cleanyourtv`)
 
-- **Repo:** https://github.com/Gathin23/cleanyourtv · MIT · nivel 2 · 70/100
+- **Repo:** https://github.com/Gathin23/cleanyourtv · MIT · nivel 2 · 72/100
 - **Qué es:** Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con ayuda de un agente de programación, creado por @Gathin23. El repo incluye un archivo LICENSE MIT, aunque GitHub muestra NOASSERTION.
 - **Cuándo elegirlo:** Casos: Revisar apps preinstaladas de una TV propia; Planificar un launcher sin perder funciones necesarias.
 - **Requisitos:** nivel 2: preparación media; TV propia Android/Google TV; misma red; ADB autorizado; Python; JDK 17–22 y Android SDK para launcher; hardware prerequisites; API de IA: no; TV propia Android/Google TV; misma red; ADB autorizado; Python; JDK 17–22 y Android SDK para launcher.
@@ -652,12 +652,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### iSponsorBlockTV (`isponsorblocktv`)
 
 - **Repo:** https://github.com/dmunozv04/iSponsorBlockTV · GPL-3.0 · nivel 1 · 46/100
-- **Qué es:** Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.
-- **Cuándo elegirlo:** Casos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba.
+- **Qué es:** Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.
+- **Cuándo elegirlo:** Quieres omitir introducciones ya identificadas en un televisor que puedes emparejar. Evítalo si necesitas detectar segmentos que todavía nadie ha marcado.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Python, Dockerfile, docker-compose.yml, pyproject.toml, requirements.txt; API de IA: no; Dispositivo compatible con YouTube en TV y un equipo en esa red para alojar el cliente..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/dmunozv04/iSponsorBlockTV/blob/6a73a2d9e590f0cc7684036ca8fbf26812ceca0a/README.md
-- **Primera prueba propuesta (no ejecutada):** Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía. Éxito: Un video con un segmento etiquetado lo salta según la configuración.
-- **Riesgos y avisos:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad.
+- **Primera prueba propuesta (no ejecutada):** Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía. Éxito: En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada.
+- **Riesgos y avisos:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. La revisión fue documental.
 
 ### 40-questions (`40-questions`)
 

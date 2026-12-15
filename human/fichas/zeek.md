@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 8.2k | BSD-3-Clause | C++ | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** BSD-3-Clause. Fuente: [LICENSE](https://github.com/zeek/zeek/blob/master/COPYING). GitHub la marca como NOASSERTION.
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** C++, CMakeLists.txt, Makefile
 - **Etiquetas:** `security` `network` `nsm`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

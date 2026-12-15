@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `hyperframes` | Framework de HeyGen que convierte HTML, CSS y animaciones en videos MP4… | 1 Básico | 73 | Apache-2.0 (OSI permisiva) | recomendado |
+| `hyperframes` | Framework de HeyGen que convierte HTML, CSS y animaciones en videos MP4… | 1 Básico | 76 | Apache-2.0 (OSI permisiva) | recomendado |
 | `manim-community` | Motor de animación de Python para producir videos explicativos de matemáticas… | 2 Intermedio | 71 | MIT (OSI permisiva) | recomendado |
-| `remotion` | Framework de React para crear videos por código y renderizar composiciones con… | 2 Intermedio | 68 | Remotion License (no OSI) (source-available) | alternativa |
-| `mediabunny` | Biblioteca TypeScript para leer, escribir y convertir archivos de audio y video… | 2 Intermedio | 65 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `motion-canvas` | Biblioteca TypeScript para crear animaciones y vídeos explicativos con código… | 2 Intermedio | 56 | MIT (OSI permisiva) | alternativa |
-| `manim` | Motor de animación en Python para videos matemáticos explicativos, creado por… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
+| `remotion` | Framework de React para crear videos por código y renderizar composiciones con… | 2 Intermedio | 67 | Remotion License (no OSI) (source-available) | alternativa |
+| `mediabunny` | Biblioteca TypeScript para leer, escribir y convertir archivos de audio y video… | 2 Intermedio | 64 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `motion-canvas` | Biblioteca TypeScript para crear animaciones y vídeos explicativos con código… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
 | `moviepy` | Librería Python para editar video por código: cortes, concatenaciones, títulos… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
+| `manim` | Motor de animación en Python para videos matemáticos explicativos, creado por… | 2 Intermedio | 52 | MIT (OSI permisiva) | alternativa |
 | `revideo` | Motor TypeScript para crear vídeos con código y renderizarlos sin interfaz… | 2 Intermedio | 51 | MIT (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### HyperFrames (`hyperframes`)
 
-- **Repo:** https://github.com/heygen-com/hyperframes · Apache-2.0 · nivel 1 · 73/100 · recomendado en «Video y escenas por código»
+- **Repo:** https://github.com/heygen-com/hyperframes · Apache-2.0 · nivel 1 · 76/100 · recomendado en «Video y escenas por código»
 - **Qué es:** HyperFrames, framework de HeyGen que convierte HTML, CSS, medios y animaciones navegables en vídeos MP4 deterministas, pensado para agentes. Licencia Apache-2.0, sin tarifas por render ni umbrales comerciales. Se creó en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un video explicativo por código; Crear una pieza de presentación con HTML.
 - **Requisitos:** nivel 1: preparación sencilla; Node 22+; FFmpeg; composición pequeña; agente opcional; hardware prerequisites; API de IA: opcional; Node 22+; FFmpeg; composición pequeña; agente opcional.
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### remotion (`remotion`)
 
-- **Repo:** https://github.com/remotion-dev/remotion · Remotion License (no OSI) · nivel 2 · 68/100 · alternativa en «Video y escenas por código»
+- **Repo:** https://github.com/remotion-dev/remotion · Remotion License (no OSI) · nivel 2 · 67/100 · alternativa en «Video y escenas por código»
 - **Qué es:** Remotion, framework de React para crear vídeos por código, de remotion-dev. Licencia «Remotion License» especial (GitHub muestra NOASSERTION): exige licencia de empresa en algunos casos.
 - **Cuándo elegirlo:** Casos: Crear una plantilla de video con datos; Preparar títulos animados.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto React; recursos propios; licencia según uso; agente opcional; hardware prerequisites; API de IA: opcional; Node; proyecto React; recursos propios; licencia según uso; agente opcional.
@@ -69,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### mediabunny (`mediabunny`)
 
-- **Repo:** https://github.com/Vanilagy/mediabunny · MPL-2.0 · nivel 2 · 65/100
+- **Repo:** https://github.com/Vanilagy/mediabunny · MPL-2.0 · nivel 2 · 64/100
 - **Qué es:** Mediabunny, librería JavaScript para leer, escribir y convertir medios (MP4, WebM, MP3, HLS) directamente en el navegador, de @Vanilagy. Licencia MPL-2.0. La patrocina, entre otros, Remotion.
 - **Cuándo elegirlo:** Casos: Procesar video dentro de una aplicación web; Construir una herramienta de conversión en navegador.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba; hardware prerequisites; API de IA: no; JavaScript ES2021+; navegador moderno; TypeScript >=5.7 para tipos; medio de prueba.
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Motion Canvas (`motion-canvas`)
 
-- **Repo:** https://github.com/motion-canvas/motion-canvas · MIT · nivel 2 · 56/100 · alternativa en «Video y escenas por código»
+- **Repo:** https://github.com/motion-canvas/motion-canvas · MIT · nivel 2 · 58/100 · alternativa en «Video y escenas por código»
 - **Qué es:** Biblioteca de código abierto (MIT) orientada a vídeos explicativos. Popular; el desarrollo se ha ralentizado (última versión publicada v3.17.2, diciembre de 2024; último push en julio de 2026).
 - **Cuándo elegirlo:** Casos: hacer vídeos explicativos de programación o matemáticas con animaciones precisas; sincronizar animaciones con una narración grabada.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -90,9 +90,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `hyperframes`, `remotion`, `moviepy`, `revideo`
 - **Riesgos y avisos:** Alternativa de Revideo (fork orientado a renderizado programático) y Remotion (React).
 
+### MoviePy (`moviepy`)
+
+- **Repo:** https://github.com/Zulko/moviepy · MIT · nivel 2 · 54/100 · alternativa en «Video y escenas por código»
+- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. La v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
+- **Cuándo elegirlo:** Casos: Automatizar variantes de un video; Componer clips y rótulos desde Python.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba; hardware prerequisites; API de IA: no; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install moviepy` — fuente: https://github.com/Zulko/moviepy/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Recorta diez segundos y superpone un título usando el ejemplo v2 Éxito: El render conserva duración y audio y muestra el título
+- **Combina con:** `whisperx` [29/stt], `kokoro` [29/tts], `ffmpeg` [12/edicion]
+- **Alternativas:** `hyperframes`, `remotion`, `motion-canvas`, `revideo`
+- **Riesgos y avisos:** Alternativas (elige una): remotion, hyperframes. Se quita comfyui de las combinaciones (sin relación directa). V2 cambia APIs como subclipped y with_volume_scaled; los ejemplos v1 no son intercambiables.
+
 ### Manim (ManimGL) (`manim`)
 
-- **Repo:** https://github.com/3b1b/manim · MIT · nivel 2 · 54/100 · alternativa en «Animaciones matemáticas (Manim)»
+- **Repo:** https://github.com/3b1b/manim · MIT · nivel 2 · 52/100 · alternativa en «Animaciones matemáticas (Manim)»
 - **Qué es:** ManimGL, motor de animación programática para vídeos matemáticos explicativos, creado por el autor de 3Blue1Brown (@3b1b). Licencia MIT. Es la versión personal del autor, distinta de la edición comunitaria.
 - **Cuándo elegirlo:** Casos: Explicar una transformación matemática; Preparar una animación geométrica.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña; hardware prerequisites; API de IA: no; Python; FFmpeg; OpenGL; LaTeX si escribes fórmulas; escena pequeña.
@@ -109,18 +121,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ffmpeg` [12/edicion], `kokoro` [29/tts], `moviepy`
 - **Alternativas:** `manim-community`
 - **Riesgos y avisos:** Alternativas (elige una): manim-community. Para documentación y estabilidad, la comunidad recomienda ManimCE. Este es ManimGL de 3Blue1Brown y usa manimgl; no mezcles sus imports o comandos con Manim Community.
-
-### MoviePy (`moviepy`)
-
-- **Repo:** https://github.com/Zulko/moviepy · MIT · nivel 2 · 54/100 · alternativa en «Video y escenas por código»
-- **Qué es:** MoviePy, librería Python para editar vídeo por código, de @Zulko. Licencia MIT. La v2.0 introdujo cambios incompatibles y la v1 ya no se mantiene.
-- **Cuándo elegirlo:** Casos: Automatizar variantes de un video; Componer clips y rótulos desde Python.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba; hardware prerequisites; API de IA: no; Python; FFmpeg según instalación; fuente tipográfica para títulos; video de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install moviepy` — fuente: https://github.com/Zulko/moviepy/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Recorta diez segundos y superpone un título usando el ejemplo v2 Éxito: El render conserva duración y audio y muestra el título
-- **Combina con:** `whisperx` [29/stt], `kokoro` [29/tts], `ffmpeg` [12/edicion]
-- **Alternativas:** `hyperframes`, `remotion`, `motion-canvas`, `revideo`
-- **Riesgos y avisos:** Alternativas (elige una): remotion, hyperframes. Se quita comfyui de las combinaciones (sin relación directa). V2 cambia APIs como subclipped y with_volume_scaled; los ejemplos v1 no son intercambiables.
 
 ### Revideo (`revideo`)
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 85/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 84/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,11 +53,11 @@ Grupo **Motores para correr LLM en local**: Ollama ocupa la posición 1 de 5 (re
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Ollama** (esta ficha) ⭐ recomendado | 85 | Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI. |
-| 2 | [llama.cpp](llama-cpp.md) | 78 | Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento. |
+| 1 | **Ollama** (esta ficha) ⭐ recomendado | 84 | Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI. |
+| 2 | [llama.cpp](llama-cpp.md) | 79 | Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento. |
 | 3 | [LocalAI](localai.md) | 72 | Si quieres un servidor compatible con OpenAI para texto, imagen y voz en un contenedor. |
 | 4 | [llamafile](llamafile.md) | 53 | Si quieres distribuir un modelo como un solo ejecutable que funciona en cualquier sistema. |
-| 5 | [KoboldCpp](koboldcpp.md) | 47 | Si quieres un ejecutable con interfaz para escritura creativa y rol sobre modelos GGUF. |
+| 5 | [KoboldCpp](koboldcpp.md) | 46 | Si quieres un ejecutable con interfaz para escritura creativa y rol sobre modelos GGUF. |
 
 ## Acceso, coste y equipo
 
@@ -154,6 +154,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 1](https://github.com/ollama/ollama/blob/main/README.md)
 - [Fuente 2](https://docs.ollama.com/integrations/claude-code)
 - [Fuente 3](https://docs.ollama.com/integrations/codex)
+- [Fuente 4](https://docs.ollama.com/faq)
 
 ---
 

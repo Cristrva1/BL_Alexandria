@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.
+Un conjunto de instrucciones y herramientas para que un agente edite audio y video con FFmpeg local.
 
 ## ¿Qué hace?
 
-Da a agentes herramientas locales de FFmpeg para recortar, reencuadrar, normalizar audio y exportar video con pasos trazables.
+Recorta un clip, cambia su encuadre o ajusta el volumen y guarda el resultado en un archivo nuevo.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Comprueba los filtros, prepara un clip propio y prueba un recorte con un archivo de salida nuevo..
 
-**Qué comprobar:** El archivo resultante tiene la duración esperada y el original sigue intacto..
+**Qué comprobar:** La duración del archivo exportado coincide con el tramo elegido y el archivo original conserva su duración..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Recortar un anuncio de prueba a quince segundos.; Reencuadrar una toma propia para formato vertical. | no usas un agente compatible con skills |
+| necesitas repetir un recorte o reencuadre y revisar los parámetros usados | buscas generar imágenes nuevas en lugar de transformar un archivo existente |
 
-**Limitaciones:** FFmpeg no necesita una API de modelo. Subtítulos, plugins y ejecución del agente pueden tener requisitos y cobros aparte. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** FFmpeg no necesita una API de modelo. Subtítulos, plugins y ejecución del agente pueden tener requisitos y cobros aparte. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

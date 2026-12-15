@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 9.9k | Apache-2.0 | C++ | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🧩 motor/runtime · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil; necesita GPU
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-17 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -44,8 +44,8 @@ Grupo **WAF compatibles con SecLang y el OWASP CRS**: ModSecurity ocupa la posic
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **ModSecurity** (esta ficha) ⭐ recomendado | 70 | Si usas Nginx o Apache y quieres el motor WAF de referencia con sus conectores. |
-| 2 | [OWASP Coraza](coraza.md) | 59 | Si tu servicio o proxy está en Go (Caddy, Traefik, Envoy vía proxy-wasm) y quieres el WAF embebido. |
+| 1 | **ModSecurity** (esta ficha) ⭐ recomendado | 66 | Si usas Nginx o Apache y quieres el motor WAF de referencia con sus conectores. |
+| 2 | [OWASP Coraza](coraza.md) | 62 | Si tu servicio o proxy está en Go (Caddy, Traefik, Envoy vía proxy-wasm) y quieres el WAF embebido. |
 
 ## Acceso, coste y equipo
 
@@ -117,7 +117,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** C++
 - **Etiquetas:** `security` `waf` `http` `nginx` `c++`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

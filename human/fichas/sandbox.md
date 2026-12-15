@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 52/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **Sandboxes para agentes**: sandbox ocupa la posición 3 de 3 (alternativa
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [NemoClaw](nemoclaw.md) ⭐ recomendado | 69 | Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell. |
+| 1 | [NemoClaw](nemoclaw.md) ⭐ recomendado | 65 | Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell. |
 | 2 | [E2B](e2b.md) | 65 | Si tu aplicación necesita ejecutar en la nube, de forma aislada, el código que genera un agente. |
-| 3 | **sandbox** (esta ficha) | 52 | Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro. |
+| 3 | **sandbox** (esta ficha) | 53 | Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 47/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 46/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Reservas y citas**: Easy!Appointments ocupa la posición 2 de 2 (alterna
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [cal.diy](cal-diy.md) ⭐ recomendado | 70 | Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo. |
-| 2 | **Easy!Appointments** (esta ficha) | 47 | Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio. |
+| 1 | [cal.diy](cal-diy.md) ⭐ recomendado | 69 | Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo. |
+| 2 | **Easy!Appointments** (esta ficha) | 46 | Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio. |
 
 ## Acceso, coste y equipo
 

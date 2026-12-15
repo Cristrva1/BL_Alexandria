@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -51,14 +51,14 @@ Estado en GitHub: activo · último push 2026-10-13 · última versión publicad
 
 ## Ver similares
 
-Grupo **Librerías de gráficos**: echarts ocupa la posición 1 de 4 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Librerías de gráficos**: echarts ocupa la posición 3 de 4 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **echarts** (esta ficha) ⭐ recomendado | 71 | Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas. |
+| 1 | [Recharts](recharts.md) ⭐ recomendado | 70 | Si usas React y quieres gráficos declarativos con pocas líneas. |
 | 2 | [D3.js](d3.md) | 70 | Si necesitas visualizaciones a medida y control total sobre SVG. |
-| 3 | [Recharts](recharts.md) | 70 | Si usas React y quieres gráficos declarativos con pocas líneas. |
-| 4 | [Chart.js](chart-js.md) | 65 | Si quieres gráficos clásicos en canvas sin framework y con poca configuración. |
+| 3 | **echarts** (esta ficha) | 70 | Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas. |
+| 4 | [Chart.js](chart-js.md) | 68 | Si quieres gráficos clásicos en canvas sin framework y con poca configuración. |
 
 ## Acceso, coste y equipo
 

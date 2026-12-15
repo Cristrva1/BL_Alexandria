@@ -20,7 +20,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/OpenCut-app/O
 
 **Nivel:** 2 Intermedio — preparación media; app o instalador listo para usar
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,9 +54,9 @@ Grupo **Editores de video**: OpenCut ocupa la posición 1 de 3 (recomendado). Or
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **OpenCut** (esta ficha) ⭐ recomendado | 63 | Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe. |
-| 2 | [Shotcut](shotcut.md) | 60 | Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz. |
-| 3 | [Kdenlive](kdenlive.md) | 59 | Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy. |
+| 1 | **OpenCut** (esta ficha) ⭐ recomendado | 62 | Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe. |
+| 2 | [Kdenlive](kdenlive.md) | 60 | Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy. |
+| 3 | [Shotcut](shotcut.md) | 58 | Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz. |
 
 ## Acceso, coste y equipo
 

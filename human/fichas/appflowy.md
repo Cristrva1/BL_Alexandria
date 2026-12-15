@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Espacios de trabajo local-first tipo Notion**: AppFlowy ocupa la posici�
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **AppFlowy** (esta ficha) ⭐ recomendado | 64 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
+| 1 | **AppFlowy** (esta ficha) ⭐ recomendado | 63 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
 | 2 | [Anytype Desktop](anytype-ts.md) | 48 | Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos. |
 
 ## Acceso, coste y equipo

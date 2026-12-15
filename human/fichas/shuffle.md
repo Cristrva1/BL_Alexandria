@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 2.5k | AGPL-3.0 | JavaScript | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — SOAR con Docker Compose; flujos visuales · corregido a mano
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -105,7 +105,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** JavaScript, docker-compose.yml
 - **Etiquetas:** `security`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,12 +48,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Detección de secretos en repos**: TruffleHog ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Detección de secretos en repos**: TruffleHog ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Gitleaks](gitleaks.md) ⭐ recomendado | 63 | Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git. |
-| 2 | **TruffleHog** (esta ficha) | 61 | Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas. |
+| 1 | **TruffleHog** (esta ficha) ⭐ recomendado | 63 | Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas. |
+| 2 | [Gitleaks](gitleaks.md) | 62 | Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git. |
 
 ## Acceso, coste y equipo
 

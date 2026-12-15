@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 4.5k | AGPL-3.0 | Go | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil; dominio especializado
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** AGPL-3.0. Fuente: [LICENSE](https://github.com/Velocidex/velociraptor/blob/master/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Go, Makefile, go.mod
 - **Etiquetas:** `security` `ir` `edr`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

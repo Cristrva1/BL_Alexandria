@@ -149,10 +149,10 @@ Seguir la instalación original: https://github.com/jessepinkman9900/claude-seco
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta
+**Evita si:** necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo
 **Primera prueba propuesta:** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo.
-**Qué comprobar:** El asistente encuentra la nota relevante y muestra qué documento utilizó.
+**Qué comprobar:** De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `exo`
@@ -268,10 +268,10 @@ Seguir la instalación original: https://github.com/wici-ai/inferssd/blob/910afa
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto.
-**Evita si:** no quieres preparar modelos, dependencias y hardware propios
+**Elige si:** un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD
+**Evita si:** buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco
 **Primera prueba propuesta:** Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta.
-**Qué comprobar:** Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo.
+**Qué comprobar:** Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `jan`

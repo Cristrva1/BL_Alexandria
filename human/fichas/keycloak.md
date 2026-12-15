@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 37.9k | Apache-2.0 | Java | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** hard
+**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — servidor de identidad: realms, clientes y certificados · corregido a mano
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -39,12 +39,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Proveedores de identidad y SSO**: Keycloak ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Proveedores de identidad y SSO**: Keycloak ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Keycloak** (esta ficha) ⭐ recomendado | 68 | Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa. |
-| 2 | [authentik](authentik.md) | 68 | Si prefieres diseñar los flujos de acceso de forma visual desde su panel. |
+| 1 | [authentik](authentik.md) ⭐ recomendado | 68 | Si prefieres diseñar los flujos de acceso de forma visual desde su panel. |
+| 2 | **Keycloak** (esta ficha) | 67 | Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa. |
 
 ## Acceso, coste y equipo
 
@@ -109,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Java, pom.xml
 - **Etiquetas:** `idp` `sso`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

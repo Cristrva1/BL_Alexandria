@@ -32,7 +32,7 @@ def render_area_guides(root: Path, catalog: Catalog) -> list[dict]:
         "## Áreas de trabajo", "", practical_table(work), "", "## Configuración de asistentes", "", practical_table(tools), "",
         "Estas colecciones reúnen recursos para preparar el cliente. No convierten su suscripción en una API para cualquier aplicación.", "",
         "## Índice técnico", "", f"Las {len(catalog.public_categories())} secciones técnicas y sus rutas históricas se conservan al final del [mapa general](README.md). Las rutas por objetivo reúnen piezas cuando una tarea abarca varias áreas.", ""]
-    (root / "human/areas.md").write_text("\n".join(lines), encoding="utf8")
+    (root / "human/areas.md").write_text("\n".join(lines), encoding="utf8", newline="\n")
     for area in areas:
         lines = ['[Áreas](../areas.md) · [Inicio](../README.md)', '', '# '+area['title'], '', area['description'], '',
             f'{area["count"]} repos únicos · {len(area["topics"])} subcategorías. [Ver en el explorador](../../docs/index.html#/area/{area["id"]}).', '']
@@ -62,5 +62,5 @@ def render_area_guides(root: Path, catalog: Catalog) -> list[dict]:
             lines += [f'- [{by_id[e["repo_id"]]["name"]}]({e["source"]}), revisado el {e["checked_at"]}.' for e in area['evidence']]
             lines += ['']
         lines += ['La revisión de documentación no equivale a una instalación probada. Consulta cada ficha para acceso, coste, equipo y pasos de arranque.', '']
-        (folder / (area['id']+'.md')).write_text('\n'.join(lines), encoding='utf8')
+        (folder / (area['id']+'.md')).write_text('\n'.join(lines), encoding='utf8', newline="\n")
     return areas

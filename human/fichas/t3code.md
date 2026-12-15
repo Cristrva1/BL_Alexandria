@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/pingdotgg/t3c
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 72/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 74/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,7 +52,7 @@ Grupo **Gestores de sesiones de agentes de código**: T3 Code ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **T3 Code** (esta ficha) ⭐ recomendado | 72 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
+| 1 | **T3 Code** (esta ficha) ⭐ recomendado | 74 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
 | 2 | [opencode-manager](opencode-manager.md) | 44 | Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas. |
 
 ## Acceso, coste y equipo

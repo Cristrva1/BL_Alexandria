@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + Commons Clause. No permite vender los componentes como producto propio. Fuente: [LICENSE](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md). GitHub la marca como NOASSERTION.
 
@@ -48,8 +48,8 @@ Grupo **Componentes animados para React**: React Bits ocupa la posición 1 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **React Bits** (esta ficha) ⭐ recomendado | 59 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
-| 2 | [magicui](magicui.md) | 53 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
+| 1 | **React Bits** (esta ficha) ⭐ recomendado | 57 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
+| 2 | [magicui](magicui.md) | 55 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
 
 ## Acceso, coste y equipo
 

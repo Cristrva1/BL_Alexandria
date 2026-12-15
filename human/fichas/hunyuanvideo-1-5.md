@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; necesita GPU
 
-**Puntuación de calidad** 41/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 40/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Modelos abiertos de video generativo**: HunyuanVideo 1.5 ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Wan2.2](wan2-2.md) ⭐ recomendado | 67 | Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB. |
-| 2 | [HunyuanVideo](hunyuanvideo.md) | 57 | Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B. |
-| 3 | **HunyuanVideo 1.5** (esta ficha) | 41 | Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur. |
+| 1 | [Wan2.2](wan2-2.md) ⭐ recomendado | 68 | Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB. |
+| 2 | [HunyuanVideo](hunyuanvideo.md) | 53 | Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B. |
+| 3 | **HunyuanVideo 1.5** (esta ficha) | 40 | Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur. |
 
 ## Acceso, coste y equipo
 

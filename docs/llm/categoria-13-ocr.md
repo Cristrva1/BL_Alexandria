@@ -19,11 +19,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `paddleocr` | Toolkit de OCR ligero y potente que convierte imágenes y PDFs en datos… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
-| `ocrmypdf` | Añade una capa de texto OCR a PDFs escaneados para poder buscarlos y copiarlos. | 1 Básico | 66 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `tesseract` | Motor de OCR de código abierto que reconoce texto en imágenes y documentos… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
-| `surya` | OCR multilingüe y análisis de layout con un VLM de 689M parámetros: orden de… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ocrmypdf` | Añade una capa de texto OCR a PDFs escaneados para poder buscarlos y copiarlos. | 1 Básico | 65 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `tesseract` | Motor de OCR de código abierto que reconoce texto en imágenes y documentos… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `surya` | OCR multilingüe y análisis de layout con un VLM de 689M parámetros: orden de… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `unlimited-ocr` | Modelo de Baidu para parsear documentos largos de una sola pasada con visión. | 3 Avanzado | 62 | MIT (OSI permisiva) | alternativa |
-| `pdf-craft` | Herramienta para convertir libros escaneados en PDF a documentos editables… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
+| `pdf-craft` | Herramienta para convertir libros escaneados en PDF a documentos editables… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `olmocr` | Toolkit de Allen AI que convierte PDFs en texto limpio con un modelo de visión… | 3 Avanzado | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OCRmyPDF (`ocrmypdf`)
 
-- **Repo:** https://github.com/ocrmypdf/OCRmyPDF · MPL-2.0 · nivel 1 · 66/100
+- **Repo:** https://github.com/ocrmypdf/OCRmyPDF · MPL-2.0 · nivel 1 · 65/100
 - **Qué es:** Herramienta de línea de comandos de código abierto (MPL-2.0) que añade una capa de texto OCR a PDF escaneados. Muy madura (v17.14) y probada en millones de PDF.
 - **Cuándo elegirlo:** Casos: Hacer buscables documentos escaneados; Preparar un archivo histórico propio para indexación.
 - **Requisitos:** nivel 1: preparación sencilla; Python; Ghostscript; Tesseract; paquete del idioma; PDF de prueba; hardware prerequisites; API de IA: no; Python; Ghostscript; Tesseract; paquete del idioma; PDF de prueba.
@@ -55,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Tesseract (`tesseract`)
 
-- **Repo:** https://github.com/tesseract-ocr/tesseract · Apache-2.0 · nivel 1 · 64/100 · alternativa en «OCR de documentos»
+- **Repo:** https://github.com/tesseract-ocr/tesseract · Apache-2.0 · nivel 1 · 65/100 · alternativa en «OCR de documentos»
 - **Qué es:** Motor de OCR de código abierto (Apache 2.0) con biblioteca `libtesseract` y programa `tesseract`; nacido en HP y desarrollado después por Google. Hoy lo lidera Stefan Weil y lo mantiene Zdenko Podobny; maduro (5.5.4).
 - **Cuándo elegirlo:** Casos: Digitalizar texto de una fotografía propia; Incorporar OCR local a un script.
 - **Requisitos:** nivel 1: preparación sencilla; Binario o paquete; datos entrenados del idioma; imagen legible; hardware prerequisites; API de IA: no; Binario o paquete; datos entrenados del idioma; imagen legible.
@@ -67,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Surya (`surya`)
 
-- **Repo:** https://github.com/datalab-to/surya · Apache-2.0 · nivel 3 · 62/100
+- **Repo:** https://github.com/datalab-to/surya · Apache-2.0 · nivel 3 · 63/100
 - **Qué es:** Modelo y biblioteca de OCR de Datalab (autores de marker). El código es Apache-2.0 y los pesos usan una licencia Open Rail-M modificada con límites comerciales. Activo; la versión actual es un VLM único.
 - **Cuándo elegirlo:** Casos: digitalizar documentos escaneados en varios idiomas conservando el orden de lectura; extraer tablas de PDF como HTML con celdas combinadas. Evítalo si no tienes el hardware o no aceptas la licencia de los pesos.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -95,7 +95,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pdf-craft (`pdf-craft`)
 
-- **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 59/100
+- **Repo:** https://github.com/oomol-lab/pdf-craft · MIT · nivel 2 · 58/100
 - **Qué es:** Biblioteca Python de código abierto (MIT) de oomol-lab para libros escaneados, artículos y documentos técnicos. Tiene servicio oficial en línea.
 - **Cuándo elegirlo:** Casos: Crear una versión editable de un escaneo propio; Preparar un EPUB desde material autorizado.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota; hardware prerequisites; API de IA: depends; Python; extra local y modelos para ruta local; proveedor OCR o servicio para ruta remota.

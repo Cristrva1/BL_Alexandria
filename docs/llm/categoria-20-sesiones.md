@@ -18,7 +18,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `t3code` | Interfaz para controlar desde web, móvil o escritorio los agentes de código que… | 1 Básico | 72 | MIT (OSI permisiva) | recomendado |
+| `t3code` | Interfaz para controlar desde web, móvil o escritorio los agentes de código que… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
 | `opencode-manager` | Interfaz autoalojada para gestionar sesiones de OpenCode, repositorios… | 2 Intermedio | 44 | MIT (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -27,7 +27,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### T3 Code (`t3code`)
 
-- **Repo:** https://github.com/pingdotgg/t3code · MIT · nivel 1 · 72/100 · recomendado en «Gestores de sesiones de agentes de código»
+- **Repo:** https://github.com/pingdotgg/t3code · MIT · nivel 1 · 74/100 · recomendado en «Gestores de sesiones de agentes de código»
 - **Qué es:** T3 Code, plano de control open source para agentes de programación, de ping.gg. Licencia MIT. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Casos: Controlar una sesión desde otro dispositivo; Comparar trabajo de Claude Code y Codex.
 - **Requisitos:** nivel 1: preparación sencilla; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba; hardware prerequisites; API de IA: opcional; Un agente instalado y autenticado; equipo que permanezca disponible; proyecto de prueba.

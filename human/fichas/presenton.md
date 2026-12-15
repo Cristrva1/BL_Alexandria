@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Generación de presentaciones con IA**: Presenton ocupa la posición 2 d
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [ppt-master](ppt-master.md) ⭐ recomendado | 69 | Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable. |
-| 2 | **Presenton** (esta ficha) | 60 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
+| 2 | **Presenton** (esta ficha) | 58 | Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones. |
 
 ## Acceso, coste y equipo
 

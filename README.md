@@ -120,4 +120,6 @@ uv run repo-intelligence candidatos-retiro  # propuesta de retiro en reports/can
 
 Un repo solo es candidato a retiro si cumple tres condiciones: puntuación menor que 45, sin commits en 365 días (o archivado) y sin caso de uso único (está en un grupo, no es el recomendado y no tiene la marca `caso_unico`). La lista es una propuesta; `data/retired.json` solo cambia por decisión editorial.
 
-El día 1 de cada mes, GitHub Actions actualiza las métricas y abre un pull request para revisar la puntuación antes de incorporarla a main. El [flujo mensual](.github/workflows/metricas-mensuales.yml) también admite ejecución manual. El [control de integridad](.github/workflows/catalogo.yml) reconstruye las publicaciones y abre todas las fichas en Chromium en cada pull request.
+El responsable de la revisión del catálogo ejecuta la actualización de métricas manualmente. La caché se renueva a partir de los 25 días cuando se ejecuta el comando. Conserva la fecha original si falla una consulta. Revisa las capturas nuevas, las anteriores y las ausentes antes de actualizar los grupos.
+
+GitHub Actions permanece desactivado y no hay calendario mensual. Antes de fusionar la rama, valida el commit con `uv run --locked python scripts/verificar_entrega.py --procesos 2` en un árbol limpio. El [procedimiento de publicación](PUBLICACION.md) explica cómo comprobar la revisión de la PR y la web de Pages.

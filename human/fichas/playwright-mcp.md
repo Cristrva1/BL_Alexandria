@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,8 +52,8 @@ Grupo **Servidores MCP de navegador**: Playwright MCP ocupa la posición 2 de 2 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Chrome DevTools MCP](chrome-devtools-mcp.md) ⭐ recomendado | 72 | Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real. |
-| 2 | **Playwright MCP** (esta ficha) | 63 | Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright. |
+| 1 | [Chrome DevTools MCP](chrome-devtools-mcp.md) ⭐ recomendado | 75 | Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real. |
+| 2 | **Playwright MCP** (esta ficha) | 62 | Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright. |
 
 ## Acceso, coste y equipo
 

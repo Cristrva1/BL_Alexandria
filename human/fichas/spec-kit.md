@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 76/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,7 +49,7 @@ Grupo **Desarrollo guiado por especificaciones**: Spec Kit ocupa la posición 1 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Spec Kit** (esta ficha) ⭐ recomendado | 76 | Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente. |
-| 2 | [BMAD Method](bmad-method.md) | 57 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
+| 2 | [BMAD Method](bmad-method.md) | 59 | Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo. |
 
 ## Acceso, coste y equipo
 

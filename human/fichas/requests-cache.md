@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.
+Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.
 
 ## ¿Qué hace?
 
-Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.
+Reutiliza una descarga anterior mientras siga vigente, por ejemplo al consultar varias veces un catálogo público.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba..
 
-**Qué comprobar:** La primera lectura consulta el servidor y la siguiente puede reutilizar la respuesta guardada..
+**Qué comprobar:** Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local | cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente |
 
-**Limitaciones:** Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Durante el periodo de validez, una copia local puede quedar desactualizada. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

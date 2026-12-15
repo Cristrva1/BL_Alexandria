@@ -40,7 +40,7 @@ def test_cli_fails_safely_when_private_terms_cannot_be_loaded(tmp_path, capsys, 
     captured = capsys.readouterr()
     raw = output.read_text(encoding="utf-8")
     report = json.loads(raw)
-    assert set(report) == {"stats", "errors", "warnings", "to_review"}
+    assert set(report) == {"stats", "errors", "warnings", "to_review", "private_review"}
     assert report["stats"]["fichas"] == 0
     assert len(report["errors"]) == 1
     assert report["errors"][0].startswith("--terminos-privados:")
@@ -65,7 +65,8 @@ def test_cli_success_with_readable_private_terms(tmp_path, capsys):
     assert len(report["warnings"]) == 1
     assert "términos privados" in report["warnings"][0]
     assert "ReservadoSintetico" not in report["warnings"][0]
-    assert report["to_review"] == [{
+    assert report["to_review"] == []
+    assert report["private_review"] == [{
         "run": f"90_Corridas/{RUN}", "id": VALID_ID, "decision": "nueva", "archivo": SUB,
         "estado": "estado: terminada", "valida": True,
     }]
@@ -108,3 +109,29 @@ def test_duplicate_id_blocks_both_paths_without_blocking_another_card(tmp_path, 
 
     assert any(error.startswith(f"{BROKEN_ID}: ID repetido") for error in report.errors)
     assert [row["id"] for row in report.to_review] == [VALID_ID]
+
+
+def test_private_content_and_malformed_values_are_not_exported(tmp_path, capsys):
+    marker = "DatosSinteticos"
+    terms = tmp_path / "terms.txt"
+    terms.write_text(marker, encoding="utf8")
+    cards = [
+        synthetic_card(BROKEN_ID, autor=marker, _body=marker.upper()),
+        synthetic_card(VALID_ID, _body="**Notas privadas:**\n" + marker),
+        synthetic_card("X-1000000000000000002", responsable=marker, riesgo="otroValor",
+                       enlaces=marker, repos=marker).replace("legado:", "otroValor\nlegado:"),
+        "## otroValor\n",
+    ]
+    root = library(tmp_path / "library", cards, {RUN: finished_run(
+        (BROKEN_ID, "nueva", SUB), (VALID_ID, "nueva", SUB), ("otroValor", marker, marker))})
+    output = tmp_path / "report.json"
+    assert vb.main([str(root), "--corridas-desde", DATE, "--terminos-privados", str(terms),
+                    "--json", str(output)]) == 1
+    captured = capsys.readouterr()
+    raw = output.read_text(encoding="utf-8")
+    report = json.loads(raw)
+    for value in (marker, "otroValor"):
+        assert value.lower() not in (captured.out + captured.err + raw).lower()
+    assert "PRIV-01" in raw and "2, primera posición" in raw
+    assert [row["id"] for row in report["private_review"]] == [BROKEN_ID]
+    assert [row["id"] for row in report["to_review"]] == [VALID_ID]

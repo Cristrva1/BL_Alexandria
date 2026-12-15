@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.
+Un cliente de SponsorBlock para la reproducción de YouTube en televisores compatibles.
 
 ## ¿Qué hace?
 
-Usa la base de SponsorBlock para saltar segmentos marcados durante la reproducción de YouTube en televisores compatibles.
+Salta partes de un video que la comunidad ha marcado y que coinciden con las categorías elegidas.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía..
 
-**Qué comprobar:** Un video con un segmento etiquetado lo salta según la configuración..
+**Qué comprobar:** En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba. | necesitas una instalación sin cuentas ni dependencias adicionales |
+| quieres omitir introducciones ya identificadas en un televisor que puedes emparejar | necesitas detectar segmentos que todavía nadie ha marcado |
 
-**Limitaciones:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Usa 2.11.0 o posterior por el aviso de seguridad. Depende de servicios de red y marcas de la comunidad. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

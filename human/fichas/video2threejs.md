@@ -24,11 +24,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/cpppppp7/vide
 
 ## ¿Qué es?
 
-Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.
+Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.
 
 ## ¿Qué hace?
 
-Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.
+Muestra qué ajustes de cámara, geometría e iluminación acercan la vista tridimensional al encuadre original.
 
 ## ¿Cómo lo hace?
 
@@ -80,7 +80,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia..
 
-**Qué comprobar:** Puedes identificar una diferencia visible y el principio que la guía usa para reducirla..
+**Qué comprobar:** Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -93,9 +93,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla. | necesitas una aplicación lista para ejecutar en lugar de material de consulta |
+| quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales | necesitas convertir automáticamente cualquier video en una escena 3D |
 
-**Limitaciones:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. El caso muestra los ajustes de una toma concreta. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

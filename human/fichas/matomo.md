@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 61/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -42,13 +42,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Analítica web auto-hospedada**: Matomo ocupa la posición 3 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Analítica web auto-hospedada**: Matomo ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Umami](umami.md) ⭐ recomendado | 74 | Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT. |
-| 2 | [Plausible Analytics](plausible.md) | 60 | Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL. |
-| 3 | **Matomo** (esta ficha) | 58 | Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor. |
+| 1 | [Umami](umami.md) ⭐ recomendado | 71 | Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT. |
+| 2 | **Matomo** (esta ficha) | 61 | Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor. |
+| 3 | [Plausible Analytics](plausible.md) | 60 | Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL. |
 
 ## Acceso, coste y equipo
 

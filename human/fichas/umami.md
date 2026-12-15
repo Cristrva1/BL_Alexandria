@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 71/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Analítica web auto-hospedada**: Umami ocupa la posición 1 de 3 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Umami** (esta ficha) ⭐ recomendado | 74 | Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT. |
-| 2 | [Plausible Analytics](plausible.md) | 60 | Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL. |
-| 3 | [Matomo](matomo.md) | 58 | Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor. |
+| 1 | **Umami** (esta ficha) ⭐ recomendado | 71 | Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT. |
+| 2 | [Matomo](matomo.md) | 61 | Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor. |
+| 3 | [Plausible Analytics](plausible.md) | 60 | Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL. |
 
 ## Acceso, coste y equipo
 

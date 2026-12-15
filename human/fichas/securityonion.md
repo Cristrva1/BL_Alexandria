@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 5k | Elastic-2.0 | Shell | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil
 
-**Puntuación de calidad** 51/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Elastic-2.0. Source-available (ELv2). Fuente: [LICENSE](https://github.com/Security-Onion-Solutions/securityonion/blob/3/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -104,7 +104,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Shell
 - **Etiquetas:** `security`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

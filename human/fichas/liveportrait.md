@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 50/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 50/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** MIT. Los modelos de InsightFace que usa son solo para investigación no comercial. Fuente: [LICENSE](https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

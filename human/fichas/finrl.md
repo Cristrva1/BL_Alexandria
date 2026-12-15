@@ -20,7 +20,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/AI4Finance-Fo
 
 **Nivel:** 3 Avanzado — preparación pesada; requiere programar con él
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 67/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -42,12 +42,12 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Búsqueda de usuarios en redes sociales**: Sherlock ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Búsqueda de usuarios en redes sociales**: Sherlock ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Sherlock** (esta ficha) ⭐ recomendado | 67 | Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet. |
-| 2 | [Maigret](maigret.md) | 63 | Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización. |
+| 1 | [Maigret](maigret.md) ⭐ recomendado | 66 | Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización. |
+| 2 | **Sherlock** (esta ficha) | 65 | Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 73/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + licencia Enterprise (litellm/enterprise/). Fuente: [LICENSE](https://github.com/BerriAI/litellm/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -51,13 +51,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Pasarelas y routers de proveedores LLM**: litellm ocupa la posición 1 de 3 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Pasarelas y routers de proveedores LLM**: litellm ocupa la posición 2 de 3 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **litellm** (esta ficha) ⭐ recomendado | 75 | Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves. |
-| 2 | [OmniRoute](omniroute.md) | 75 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
-| 3 | [claude-code-router](claude-code-router.md) | 55 | Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea. |
+| 1 | [OmniRoute](omniroute.md) ⭐ recomendado | 77 | Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores. |
+| 2 | **litellm** (esta ficha) | 73 | Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves. |
+| 3 | [claude-code-router](claude-code-router.md) | 54 | Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea. |
 
 ## Acceso, coste y equipo
 

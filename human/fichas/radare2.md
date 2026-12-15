@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; dominio especializado
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** LGPL-3.0 (partes GPL). Los plugins GPL se excluyen con --without-gpl. Fuente: [LICENSE](https://github.com/radareorg/radare2/blob/master/COPYING.md). GitHub la marca como NOASSERTION.
 
@@ -56,7 +56,7 @@ Grupo **Ingeniería inversa y desensambladores**: radare2 ocupa la posición 2 d
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [ghidra](ghidra.md) ⭐ recomendado | 71 | Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido. |
-| 2 | **radare2** (esta ficha) | 69 | Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2. |
+| 2 | **radare2** (esta ficha) | 68 | Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2. |
 | 3 | [rizin](rizin.md) | 48 | Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin. |
 
 ## Acceso, coste y equipo

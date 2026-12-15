@@ -15,12 +15,14 @@ La corrección manual vive en ``curation/complejidad.yaml`` (``id: {nivel, motiv
 """
 from __future__ import annotations
 
-import json
 import re
 from collections import Counter
 from pathlib import Path
 
 import yaml
+
+from repo_intelligence.core.io import catalog_update
+from repo_intelligence.quality.projections import read_pair, write_projections
 
 NAMES = {1: "Básico", 2: "Intermedio", 3: "Avanzado", 4: "Experto"}
 EXPERT_SUBS = {(16, "explotacion-c2"), (16, "ad-interno"), (16, "reversing"), (16, "depuracion"), (16, "ir-forense"),
@@ -95,12 +97,15 @@ def resolve(rid: str, entry: dict, detail: dict, overrides: dict[str, dict]) -> 
 
 
 def apply_all(root: Path) -> Counter:
-    """Calcula ``complejidad`` para todo el catálogo y la escribe en los dos índices
-    (``complejidad`` = nivel en INDICE_IA.json; ``complejidad_detalle`` = nivel, nombre, motivos y origen en la ficha)."""
-    cpath, dpath = root / "INDICE_IA.json", root / "INDICE_IA.detalle.json"
-    compact = json.loads(cpath.read_text(encoding="utf-8"))
-    detail = json.loads(dpath.read_text(encoding="utf-8"))
-    overrides = load_overrides(root)
+    """Actualiza los niveles y sus motivos en un mismo lote recuperable."""
+    with catalog_update(root):
+        compact, detail = read_pair(root)
+        dist = project_levels(compact, detail, load_overrides(root))
+        write_projections(root, compact, detail)
+        return dist
+
+
+def project_levels(compact: dict, detail: dict, overrides: dict) -> Counter:
     dist: Counter = Counter()
     for r in compact["repos"]:
         if r.get("alias_of") or int(r.get("cat") or 0) == 0:
@@ -115,6 +120,4 @@ def apply_all(root: Path) -> Counter:
         d.pop("complejidad_detalle", None)
         d["complejidad_detalle"] = res
         dist[res["nivel"]] += 1
-    cpath.write_text(json.dumps(compact, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    dpath.write_text(json.dumps(detail, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return dist

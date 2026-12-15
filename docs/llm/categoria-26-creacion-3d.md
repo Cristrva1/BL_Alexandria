@@ -18,21 +18,33 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
+| `godot` | Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
 | `blender` | Código de Blender, la aplicación para modelar, animar, renderizar y editar… | 1 Básico | 77 | GPL-2.0-or-later (OSI copyleft) | sin grupo |
-| `godot` | Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en… | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
 | `freecad` | Modelador CAD 3D paramétrico libre para diseño de producto, ingeniería mecánica… | 1 Básico | 72 | LGPL-2.1 (OSI copyleft) | sin grupo |
 | `filament` | Motor de renderizado físicamente basado para integrar gráficos 3D en… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bevy` | Motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o… | 2 Intermedio | 66 | MIT OR Apache-2.0 (OSI permisiva) | alternativa |
 | `meshoptimizer` | Biblioteca para optimizar geometría y reducir el coste de almacenar y… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
-| `openscad` | CAD 3D por código: describes la pieza en un lenguaje de script y OpenSCAD la… | 1 Básico | 61 | GPL-2.0 (con excepción CGAL) (OSI copyleft) | sin grupo |
-| `openreality` | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 57 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `openscad` | CAD 3D por código: describes la pieza en un lenguaje de script y OpenSCAD la… | 1 Básico | 60 | GPL-2.0 (con excepción CGAL) (OSI copyleft) | sin grupo |
+| `openreality` | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 56 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ozz-animation` | Biblioteca C++ y herramientas para preparar y reproducir animación esquelética… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
-| `awesome-cad` | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 36 | MIT (OSI permisiva) | sin grupo |
+| `awesome-cad` | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 39 | MIT (OSI permisiva) | sin grupo |
 | `video2threejs` | Explica con un caso cómo reconstruir la apariencia de un video como una escena… | 1 Básico | 35 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
+
+### Godot Engine (`godot`)
+
+- **Repo:** https://github.com/godotengine/godot · MIT · nivel 2 · 78/100 · recomendado en «Motores de videojuegos»
+- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
+- **Cuándo elegirlo:** Casos: crear un juego 2D o 3D y exportarlo a Windows, Android y web; construir una visualización interactiva o una simulación con editor visual.
+- **Requisitos:** nivel 2: instalación simple, pero crear juegos exige aprender el motor y GDScript; C++, pyproject.toml; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/godotengine/godot/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga Godot desde su web, abre un proyecto de las demos oficiales y ejecútalo con F5. Éxito: La demo se ejecuta en una ventana y puedes modificar sus escenas en el editor.
+- **Combina con:** `blender`, `meshoptimizer`, `ffmpeg` [12/edicion]
+- **Alternativas:** `bevy`
+- **Riesgos y avisos:** Alternativa de Bevy (motor en Rust con ECS y sin editor visual completo).
 
 ### blender (`blender`)
 
@@ -44,18 +56,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Usa una escena nueva con un cubo y prueba mover, iluminar y renderizar una imagen Éxito: Puedes guardar el proyecto y localizar el render
 - **Combina con:** `blender-mcp` [5/servidores], `3dviz-pro-max` [27/skills], `three.js` [26/animacion]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Este repositorio es un espejo del código; para utilizar Blender elige la distribución de la aplicación y no compiles todo el espejo; los conectores AI son….
-
-### Godot Engine (`godot`)
-
-- **Repo:** https://github.com/godotengine/godot · MIT · nivel 2 · 77/100 · recomendado en «Motores de videojuegos»
-- **Qué es:** Motor de juegos de código abierto (MIT), sin regalías, desarrollado por la comunidad y respaldado por la Godot Foundation (sin ánimo de lucro).
-- **Cuándo elegirlo:** Casos: crear un juego 2D o 3D y exportarlo a Windows, Android y web; construir una visualización interactiva o una simulación con editor visual.
-- **Requisitos:** nivel 2: instalación simple, pero crear juegos exige aprender el motor y GDScript; C++, pyproject.toml; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/godotengine/godot/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga Godot desde su web, abre un proyecto de las demos oficiales y ejecútalo con F5. Éxito: La demo se ejecuta en una ventana y puedes modificar sus escenas en el editor.
-- **Combina con:** `blender`, `meshoptimizer`, `ffmpeg` [12/edicion]
-- **Alternativas:** `bevy`
-- **Riesgos y avisos:** Alternativa de Bevy (motor en Rust con ECS y sin editor visual completo).
 
 ### FreeCAD (`freecad`)
 
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenSCAD (`openscad`)
 
-- **Repo:** https://github.com/openscad/openscad · GPL-2.0 (con excepción CGAL) · nivel 1 · 61/100
+- **Repo:** https://github.com/openscad/openscad · GPL-2.0 (con excepción CGAL) · nivel 1 · 60/100
 - **Qué es:** Programa libre (GPL-2.0 con excepción para CGAL) para crear modelos CAD sólidos, disponible para Linux, Windows y macOS. Se usa en impresión 3D (p. ej. el personalizador de Thingiverse).
 - **Cuándo elegirlo:** Casos: diseñar piezas paramétricas para impresión 3D cambiando variables; generar variantes de una pieza (tamaños, agujeros) desde el mismo script.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; C++, CMakeLists.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -113,12 +113,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Open Reality (`openreality`)
 
-- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 57/100
-- **Qué es:** Convierte video propio en escenas 3D consultables y ofrece herramientas MCP para trabajar con la reconstrucción desde un asistente.
-- **Cuándo elegirlo:** Casos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
+- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 56/100
+- **Qué es:** Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.
+- **Cuándo elegirlo:** Quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena. Evítalo si solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js.
 - **Requisitos:** nivel 3: preparación media, se instala dentro de un agente (skill, plugin o MCP), necesita GPU; Python; API de IA: no; Node.js para el conector, datos propios y un servidor que pueda procesar el video; la ruta alojada y la GPU tienen requisitos aparte..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://open-reality.io/mcp
-- **Primera prueba propuesta (no ejecutada):** Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado. Éxito: Puedes abrir la escena o consultar un elemento sin compartir datos privados.
+- **Primera prueba propuesta (no ejecutada):** Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado. Éxito: Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción.
 - **Riesgos y avisos:** Los pesos mencionados pueden estar limitados a usos no comerciales. Alojamiento y cómputo GPU no están incluidos por instalar el conector.
 
 ### ozz-animation (`ozz-animation`)
@@ -134,7 +134,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-cad (`awesome-cad`)
 
-- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 36/100
+- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 39/100
 - **Qué es:** Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.
 - **Cuándo elegirlo:** Casos: Encontrar software CAD; Comparar bibliotecas de geometría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de diseño que necesitas; hardware prerequisites; API de IA: no; Navegador; tipo de diseño que necesitas.
@@ -146,12 +146,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### video2threejs (`video2threejs`)
 
 - **Repo:** https://github.com/cpppppp7/video2threejs · MIT · nivel 1 · 35/100
-- **Qué es:** Explica con un caso cómo reconstruir la apariencia de un video como una escena navegable en Three.js.
-- **Cuándo elegirlo:** Casos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla.
+- **Qué es:** Un estudio de caso sobre la recreación de una toma de video en una escena de Three.js.
+- **Cuándo elegirlo:** Quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales. Evítalo si necesitas convertir automáticamente cualquier video en una escena 3D.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; JavaScript; API de IA: no; Navegador para leer el caso y, si adaptas la técnica, una escena de prueba en Three.js..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/cpppppp7/video2threejs/blob/4c3869e2e4338283c32c56dc9f371fef371dd447/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia. Éxito: Puedes identificar una diferencia visible y el principio que la guía usa para reducirla.
-- **Riesgos y avisos:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. Revisión documental; no acredita binarios ni una instalación probada.
+- **Primera prueba propuesta (no ejecutada):** Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia. Éxito: Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce.
+- **Riesgos y avisos:** Es un caso técnico, no se verificó una app capaz de reconstruir cualquier clip. El caso muestra los ajustes de una toma concreta. La revisión fue documental.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

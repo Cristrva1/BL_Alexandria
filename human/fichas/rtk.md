@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,8 +49,8 @@ Grupo **Compactar contexto y tokens**: rtk ocupa la posición 1 de 2 (recomendad
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **rtk** (esta ficha) ⭐ recomendado | 69 | Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto. |
-| 2 | [headroom](headroom.md) | 61 | Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP. |
+| 1 | **rtk** (esta ficha) ⭐ recomendado | 67 | Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto. |
+| 2 | [headroom](headroom.md) | 62 | Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP. |
 
 ## Acceso, coste y equipo
 

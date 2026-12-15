@@ -1,6 +1,7 @@
 /* Local selection from practical topics or curated goal cohorts. */
 (function (root) {
   const decisions=typeof module==='object'&&module.exports?require('./decisions.js'):root.AlexandriaDecisions;
+  const search=typeof module==='object'&&module.exports?require('./search.js'):root.AlexandriaSearch;
   const clients={claude:'claude_code',codex:'codex',antigravity:'antigravity'};
   const supported=new Set(['native','host','connector','project_integration']);
   const fold=value=>String(value||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
@@ -28,8 +29,12 @@
   function inferGoal(project,goals,explicit='') {
     const chosen=goals.find(g=>g.id===explicit);
     if(chosen)return {kind:'explicit',goal:chosen,suggestions:[]};
-    const text=' '+clean(project)+' ';
+    const directions=search.audioDirections(project);
+    const text=' '+clean(search.withoutOffline(project))+' ';
     let ranked=goals.map(goal=>{
+      if(directions.length && ['voz','narrar'].includes(goal.id)){
+        return {goal,score:directions.includes(goal.id==='voz'?'stt':'tts')?8:0};
+      }
       const phrases=[...new Set([...(goal.keywords||[]).filter(k=>!vague.has(clean(k))),...(aliases[goal.id]||[])])];
       const hits=phrases.filter(phrase=>{
         const term=clean(phrase);
@@ -49,6 +54,20 @@
   function matchedClients(item,profile) { return profile.clients.filter(id=>clients[id]&&supported.has(item.access?.[clients[id]])); }
   function taskMatches(item,goal,project) {
     const task=fold(project),purpose=fold(item.lead);
+    if(goal.id==='equipo'){
+      if(/\b(?:contrasenas?|credenciales|claves)\b/.test(task))return item.sub==='privacidad';
+      if(/\b(?:archivos|carpetas|sincronizar)\b/.test(task))return item.sub==='archivos';
+      if(/\b(?:ajustes|administrar dispositivos|rendimiento)\b/.test(task))return item.sub==='personal';
+    }
+    if(goal.id==='campanas'){
+      if(/\b(?:boletin|newsletter|campana)/.test(task))return /newsletter|marketing|boletin|campana/.test(purpose);
+      if(/\bnotificaciones\b/.test(task))return /notificacion/.test(purpose);
+    }
+    if(goal.id==='estudiar'&&/\bpreparar una clase\b/.test(task))return /clases?/.test(purpose);
+    if(goal.id==='operar-modelos'){
+      if(/\b(?:servir modelos|inferencia de modelos|pasarela de modelos)\b/.test(task))return item.sub==='serving';
+      if(/\b(?:evaluar|observabilidad|trazas)\b/.test(task))return item.sub==='observabilidad';
+    }
     if(goal.id==='imagenes'){
       if(/(?:quitar|eliminar|recortar).{0,25}fondo/.test(task))return /fondo/.test(purpose);
       if(/(?:generar|crear).{0,35}(?:imagen|foto)/.test(task))return /genera|difusion|diffusion/.test(purpose);
@@ -71,6 +90,9 @@
   }
   function recommend(catalog,input) {
     const profile=normalize(input);
+    const offline=search.asksOffline(profile.project),directions=search.audioDirections(profile.project);
+    const withoutKey=/\bsin\s+(?:una?\s+)?(?:api|clave)\b/.test(fold(profile.project));
+    const notices=offline?['Solo se admiten rutas sin conexión verificadas. Una etapa local o una ruta sin clave propia todavía pueden depender de internet.']:[];
     const editorialGroups=new Map((catalog.guided_groups||[]).map(group=>[group.id,group]));
     const selectedGroup=editorialGroups.get(profile.group);
     const area=(catalog.discovery.areas||[]).find(item=>item.topics.some(topic=>topic.id===profile.topic));
@@ -81,9 +103,9 @@
       : topic
       ? {kind:'topic',goal:{id:topic.id,title:topic.title,starters:topic.guided_starters||[],guided:topic.repo_ids},area:area.id,suggestions:[]}
       : webIntent ? {...inferGoal(profile.project,catalog.discovery.goals,'web'),kind:'detected'} : inferGoal(profile.project,catalog.discovery.goals,profile.goal);
-    if(!intent.goal)return {profile,intent,picks:[],excluded:{},notices:[]};
+    if(!intent.goal)return {profile,intent,picks:[],excluded:{},notices};
     const goal=intent.goal,eligible=new Set(goal.guided||goal.starters),excluded={access:0,device:0,preparation:0,function:0};
-    const wantsLocal=profile.mode==='local',terms=tokens(profile.project),notices=[];
+    const wantsLocal=profile.mode==='local',terms=tokens(profile.project);
     if(selectedGroup?.reference_only||topic?.reference_only){
       return {profile,intent,picks:[],excluded,notices,referenceOnly:true};
     }
@@ -103,25 +125,30 @@
       if(editorial&&(editorialGroups.get(editorial.group)?.reference_only||!['principal','alternative'].includes(editorial.role))){
         excluded.function++;return [];
       }
-      if(!taskMatches(item,goal,profile.project)){excluded.function++;return [];}
+      if(offline&&search.connectivity(item)!=='verified'){excluded.access++;return [];}
+      if(!search.matchesAudio(item,directions)||!taskMatches(item,goal,profile.project)){excluded.function++;return [];}
       const a=item.access||{},g=item.getting_started||{},matched=matchedClients(item,profile),reading=g.audience==='reading';
       const needsAgent=(a.mode==='agent_extension'||a.cost==='host_plan')&&!reading;
       if((needsAgent&&!matched.length)||(profile.mode==='existing'&&(!matched.length||a.api==='required'))
-        ||(profile.mode==='no_api'&&!['not_required','optional'].includes(a.api))
+        ||((profile.mode==='no_api'||withoutKey)&&!['not_required','optional'].includes(a.api))
         ||(wantsLocal&&(!(a.local_model==='supported'||(a.local_model==='not_applicable'&&a.api==='not_required'))||a.api==='required'))){excluded.access++;return [];}
-      const useBrowser=!!g.browser_url&&profile.mode!=='existing';
+      const useBrowser=!offline&&!wantsLocal&&!!g.browser_url&&profile.mode!=='existing';
       if(profile.os==='browser'&&!useBrowser&&!reading){excluded.device++;return [];}
       const constrained=profile.ram==='small'||profile.gpu==='no';
       const requirements=g.local_requirements||{},cpuRoute=profile.gpu==='no'&&requirements.cpu_only_os?.includes(profile.os);
+      if(wantsLocal&&profile.gpu==='no'&&a.hardware==='gpu'&&!cpuRoute&&!requirements.cpu_supported){
+        excluded.device++;
+        return [];
+      }
       const knownRamCeiling={small:8,medium:16}[profile.ram];
       if(wantsLocal&&!useBrowser&&cpuRoute&&knownRamCeiling&&requirements.cpu_only_min_ram_gb>knownRamCeiling){excluded.preparation++;return [];}
-      if(wantsLocal&&profile.experience==='beginner'&&constrained&&item.setup==='heavy'&&!useBrowser){excluded.preparation++;return [];}
+      if(wantsLocal&&profile.experience==='beginner'&&constrained&&search.highSetup(item)&&!useBrowser){excluded.preparation++;return [];}
       const audienceFit=audienceScores[profile.experience][g.audience]||0;
       let score=audienceFit+(goal.starters.includes(item.id)?18-goal.starters.indexOf(item.id):0);
       if(matched.length)score+=25;
       if(item.setup==='easy')score+=10;
-      if(item.setup==='heavy')score-=profile.experience==='developer'?0:20;
-      if(constrained&&a.local_model==='supported'&&profile.mode!=='api'&&!useBrowser)score-=item.setup==='heavy'?30:8;
+      if(search.highSetup(item))score-=profile.experience==='developer'?0:20;
+      if(constrained&&a.local_model==='supported'&&profile.mode!=='api'&&!useBrowser)score-=search.highSetup(item)?30:8;
       if(useBrowser&&(profile.experience==='beginner'||profile.os==='browser'))score+=35;
       const hay=clean([item.name,item.lead,editorial?.note,...(item.tags||[]),...(item.practical_examples||[]).map(e=>e.scenario)].join(' '));
       const taskWords=new Set(hay.split(' '));
@@ -138,10 +165,14 @@
       else if(profile.experience==='developer'&&g.audience==='developer')reasons.push('Es una pieza de código que puedes integrar en tu proyecto.');
       if(matched.length&&!useBrowser)reasons.push(`La ficha documenta una ruta con ${matched.map(id=>clientNames[id]).join(' o ')}.`);
       if(a.local_model==='not_applicable')reasons.push('La función básica no necesita un modelo de lenguaje.');
-      if(item.setup==='heavy'&&!useBrowser)warnings.push('La preparación está marcada como pesada. Revisa infraestructura y requisitos del modelo antes de descargarlo.');
+      if(search.highSetup(item)&&!useBrowser)warnings.push(item.setup==='hard'
+        ?'La preparación está marcada como difícil. Revisa las dependencias y los pasos de instalación.'
+        :'La preparación está marcada como pesada. Revisa infraestructura y requisitos del modelo antes de descargarlo.');
       if(a.local_model==='supported'&&!useBrowser&&(profile.mode==='local'||profile.mode==='no_api'))warnings.push('Tu RAM y GPU ayudan a priorizar; no confirman que un modelo concreto quepa o funcione en tu equipo.');
-      if(wantsLocal&&!useBrowser&&cpuRoute&&requirements.note)warnings.push(requirements.note);
-      if(useBrowser)warnings.push('La web alojada puede tener cuenta, límites o plan propios. No hereda automáticamente la licencia o el precio del software local.');
+      if(wantsLocal&&!useBrowser&&requirements.note)warnings.push(requirements.note);
+      if(wantsLocal&&!useBrowser&&!requirements.note&&a.local_model==='supported')warnings.push('Faltan datos específicos sobre CPU y memoria. Comprueba los requisitos del modelo antes de descargarlo.');
+      if(offline&&a.offline?.scope)warnings.push(a.offline.scope);
+      if(useBrowser&&!g.browser_note)warnings.push('La web alojada puede tener cuenta, límites o plan propios. No hereda automáticamente la licencia o el precio del software local.');
       if(['required','unconfirmed','depends'].includes(a.api))warnings.push('Revisa la cuenta y el proveedor de la aplicación: tu suscripción del agente no los incluye automáticamente.');
       if(topic?.guided_starters?.includes(item.id))reasons.push("La revisión de este tema lo propone como punto de partida.");
       if(!reasons.length)reasons.push(`El catálogo lo incluye en «${goal.title}».`);
@@ -190,10 +221,11 @@
     const p=normalize(input),item=pick.item,g=item.getting_started||{},a=item.access||{};
     const needs=(g.prerequisites||[]).join('; ');
     const first=pick.useBrowser
-      ? {text:'Abre la aplicación web oficial y crea un archivo o proyecto de prueba. Comprueba sus condiciones de cuenta y uso.',href:g.browser_url,label:'Abrir aplicación web'}
+      ? {text:g.browser_note||'Abre la aplicación web oficial y crea un archivo o proyecto de prueba. Comprueba sus condiciones de cuenta y uso.',href:g.browser_url,label:'Abrir aplicación web'}
       : {text:`Abre la guía original${p.os!=='unknown'&&p.os!=='browser'?` y comprueba la ruta para ${labels.os[p.os]}`:''}. Prepara: ${needs||'las dependencias indicadas por el autor'}.`,href:g.source||item.repo_url,label:'Abrir guía original'};
     let setup;
-    if(pick.matched.length&&!pick.useBrowser)setup=`Sigue la integración documentada con ${pick.matched.map(id=>clientNames[id]).join(' o ')}. Comprueba qué cuenta o modelo usará la herramienta; no basta con que el agente pueda instalarla.`;
+    if(pick.useBrowser&&g.browser_first_try)setup='Prueba la función indicada con datos de ejemplo. No publiques el resultado ni conectes servicios adicionales.';
+    else if(pick.matched.length&&!pick.useBrowser)setup=`Sigue la integración documentada con ${pick.matched.map(id=>clientNames[id]).join(' o ')}. Comprueba qué cuenta o modelo usará la herramienta; no basta con que el agente pueda instalarla.`;
     else if(p.mode==='local'&&a.local_model==='supported')setup='Elige el backend y un modelo local que la fuente admita. Revisa memoria, pesos y configuración de cada etapa antes de usar tus propios datos.';
     else if(a.local_model==='not_applicable'&&a.api==='not_required')setup='Empieza por la función básica del programa. Mantén desactivadas las integraciones que todavía no necesites y revisa licencia y servicios opcionales.';
     else setup='Elige una sola ruta de ejecución de la ficha. Configura su cuenta, modelo o proveedor según la guía y revisa los posibles costes antes de continuar.';

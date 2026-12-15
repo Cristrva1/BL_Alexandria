@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Skills de diagramas de arquitectura**: archify ocupa la posición 1 de 2
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **archify** (esta ficha) ⭐ recomendado | 70 | Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo. |
-| 2 | [diagram-design](diagram-design.md) | 56 | Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición. |
+| 1 | **archify** (esta ficha) ⭐ recomendado | 72 | Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo. |
+| 2 | [diagram-design](diagram-design.md) | 55 | Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición. |
 
 ## Acceso, coste y equipo
 

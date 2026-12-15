@@ -76,6 +76,17 @@ def access_facts(repo: dict[str, Any]) -> dict[str, Any]:
     return access
 
 
+def offline_verified(repo: dict[str, Any]) -> bool:
+    """A full offline workflow requires its own dated evidence, independent of the model."""
+    access = access_facts(repo)
+    evidence = access.get("offline")
+    return bool(
+        access["api"] in {"not_required", "optional"}
+        and isinstance(evidence, dict) and evidence.get("status") == "verified"
+        and evidence.get("source") and evidence.get("checked_at")
+    )
+
+
 def access_routes(repo: dict[str, Any]) -> list[str]:
     access = access_facts(repo)
     routes = []

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 83/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 83/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,8 +54,8 @@ Grupo **Asistentes personales autónomos**: OpenClaw ocupa la posición 1 de 3 (
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **OpenClaw** (esta ficha) ⭐ recomendado | 83 | Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales. |
-| 2 | [hermes-agent](hermes-agent.md) | 74 | Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local. |
-| 3 | [Mercury Agent](mercury-agent.md) | 49 | Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar. |
+| 2 | [hermes-agent](hermes-agent.md) | 77 | Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local. |
+| 3 | [Mercury Agent](mercury-agent.md) | 47 | Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; app o instalador listo para usar
 
-**Puntuación de calidad** 53/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 51/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

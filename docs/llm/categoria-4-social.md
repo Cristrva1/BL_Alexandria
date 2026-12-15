@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `yt-dlp` | Descargador de audio y video por línea de comandos compatible con miles de… | 1 Básico | 80 | Unlicense (OSI permisiva) | sin grupo |
-| `spotdl` | CLI que toma listas y canciones de Spotify, busca coincidencias en YouTube y… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `spotdl` | CLI que toma listas y canciones de Spotify, busca coincidencias en YouTube y… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
 | `instaloader` | Herramienta y librería Python para descargar fotos, videos, stories, leyendas y… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `gallery-dl` | Programa de línea de comandos para descargar galerías y colecciones de imágenes… | 1 Básico | 53 | GPL-2.0 (OSI copyleft) | sin grupo |
 
@@ -40,7 +40,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### spotDL (`spotdl`)
 
-- **Repo:** https://github.com/spotDL/spotify-downloader · MIT · nivel 1 · 64/100
+- **Repo:** https://github.com/spotDL/spotify-downloader · MIT · nivel 1 · 63/100
 - **Qué es:** Descargador de música de línea de comandos de código abierto (MIT) mantenido por la comunidad spotDL; versión 4 estable y activa.
 - **Cuándo elegirlo:** Casos: conservar una copia local de listas de reproducción propias; etiquetar automáticamente archivos de audio con metadatos de Spotify.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.

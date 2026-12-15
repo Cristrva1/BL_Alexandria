@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 79/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** AGPL-3.0 + licencia comercial (archivos @license Enterprise). Fuente: [LICENSE](https://github.com/twentyhq/twenty/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -48,9 +48,9 @@ Grupo **CRM y ERP auto-hospedados**: twenty-main ocupa la posición 1 de 5 (reco
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **twenty-main** (esta ficha) ⭐ recomendado | 75 | Si quieres un CRM moderno tipo Salesforce/HubSpot, auto-hospedado. |
-| 2 | [ERPNext](erpnext.md) | 74 | Si quieres un ERP 100 % abierto para manufactura, contabilidad y RR. HH. |
-| 3 | [Odoo](odoo.md) | 66 | Si quieres un ERP completo y modular (contabilidad, inventario, CRM) con gran ecosistema. |
+| 1 | **twenty-main** (esta ficha) ⭐ recomendado | 79 | Si quieres un CRM moderno tipo Salesforce/HubSpot, auto-hospedado. |
+| 2 | [ERPNext](erpnext.md) | 72 | Si quieres un ERP 100 % abierto para manufactura, contabilidad y RR. HH. |
+| 3 | [Odoo](odoo.md) | 65 | Si quieres un ERP completo y modular (contabilidad, inventario, CRM) con gran ecosistema. |
 | 4 | [EspoCRM](espocrm.md) | 53 | Si quieres un CRM ligero y personalizable en PHP. |
 | 5 | [SuiteCRM](suitecrm.md) | 45 | Si vienes de SugarCRM o necesitas un CRM clásico con muchos módulos. |
 

@@ -18,18 +18,18 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `airflow` | Orquestador de workflows de la Apache Software Foundation: DAGs en Python con… | 3 Avanzado | 81 | Apache-2.0 (OSI permisiva) | recomendado |
-| `kestra` | Orquestador declarativo de workflows en YAML para datos, infraestructura y… | 2 Intermedio | 81 | Apache-2.0 (OSI permisiva) | alternativa |
-| `prefect` | Framework de orquestación en Python: convierte scripts en flujos con… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | alternativa |
-| `trigger-dev` | Plataforma para tareas en segundo plano y agentes de IA duraderos escritos en… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
-| `temporal` | Plataforma de ejecución duradera: workflows en código que sobreviven a fallos… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
+| `airflow` | Orquestador de workflows de la Apache Software Foundation: DAGs en Python con… | 3 Avanzado | 80 | Apache-2.0 (OSI permisiva) | recomendado |
+| `kestra` | Orquestador declarativo de workflows en YAML para datos, infraestructura y… | 2 Intermedio | 80 | Apache-2.0 (OSI permisiva) | alternativa |
+| `prefect` | Framework de orquestación en Python: convierte scripts en flujos con… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | alternativa |
+| `trigger-dev` | Plataforma para tareas en segundo plano y agentes de IA duraderos escritos en… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | alternativa |
 | `dagger` | Pipelines de entrega como código con contenedores: SDKs en 8 lenguajes, cache… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `activepieces` | Plataforma open-source de automatización con IA, alternativa extensible a… | 2 Intermedio | 64 | MIT + licencia Enterprise (packages/ee/) (open-core) | sin grupo |
-| `node-red` | Editor visual de flujos por eventos para IoT, APIs y automatizaciones ligeras… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | recomendado |
+| `node-red` | Editor visual de flujos por eventos para IoT, APIs y automatizaciones ligeras… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | recomendado |
+| `temporal` | Plataforma de ejecución duradera: workflows en código que sobreviven a fallos… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
+| `activepieces` | Plataforma open-source de automatización con IA, alternativa extensible a… | 2 Intermedio | 65 | MIT + licencia Enterprise (packages/ee/) (open-core) | sin grupo |
 | `windmill` | Plataforma code-first de workflows, scripts y apps internas, auto-hospedable y… | 2 Intermedio | 62 | AGPL-3.0 / Apache-2.0 + licencia propietaria (enterprise) (open-core) | alternativa |
-| `celery` | Envía trabajos Python a una cola para que procesos separados los ejecuten y la… | 2 Intermedio | 60 | BSD-3-Clause (OSI copyleft) | sin grupo |
-| `huginn` | Sistema de agentes self-hosted para automatizar tareas online y reaccionar a… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
-| `dagster` | Orquestador de datos orientado a activos: declaras tablas, modelos o informes… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | alternativa |
+| `celery` | Envía trabajos Python a una cola para que procesos separados los ejecuten y la… | 2 Intermedio | 59 | BSD-3-Clause (OSI copyleft) | sin grupo |
+| `huginn` | Sistema de agentes self-hosted para automatizar tareas online y reaccionar a… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
+| `dagster` | Orquestador de datos orientado a activos: declaras tablas, modelos o informes… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Apache Airflow (`airflow`)
 
-- **Repo:** https://github.com/apache/airflow · Apache-2.0 · nivel 3 · 81/100 · recomendado en «Orquestadores de workflows de datos y tareas»
+- **Repo:** https://github.com/apache/airflow · Apache-2.0 · nivel 3 · 80/100 · recomendado en «Orquestadores de workflows de datos y tareas»
 - **Qué es:** Plataforma de orquestación de workflows de la Apache Software Foundation (Apache-2.0), creada en Airbnb en 2014 y proyecto de nivel superior de Apache. Muy madura y usada en producción por miles de organizaciones; la serie 3.x es la actual.
 - **Cuándo elegirlo:** Casos: programar un ETL diario que descarga, transforma y carga datos en un almacén; coordinar entrenamientos y despliegues de modelos con dependencias y reintentos.
 - **Requisitos:** nivel 3: preparación pesada; Python, Dockerfile, pyproject.toml; API de IA: no.
@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Kestra (`kestra`)
 
-- **Repo:** https://github.com/kestra-io/kestra · Apache-2.0 · nivel 2 · 81/100 · alternativa en «Orquestadores de workflows de datos y tareas»
+- **Repo:** https://github.com/kestra-io/kestra · Apache-2.0 · nivel 2 · 80/100 · alternativa en «Orquestadores de workflows de datos y tareas»
 - **Qué es:** Plataforma de orquestación de código abierto (Apache 2.0) para flujos de datos, IA e infraestructura, mantenida por Kestra Technologies. Existe desde 2019, publicó la serie 2.0 en 2026 y tiene una edición Enterprise con RBAC y políticas de…
 - **Cuándo elegirlo:** Casos: Programar una importación diaria de archivos con reintentos; Combinar tareas de datos con una consulta a un modelo Ollama.
 - **Requisitos:** nivel 2: preparación media; Docker;  directorio temporal y volúmenes de prueba; hardware prerequisites; API de IA: opcional; Docker; directorio temporal y volúmenes de prueba.
@@ -72,7 +72,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Prefect (`prefect`)
 
-- **Repo:** https://github.com/PrefectHQ/prefect · Apache-2.0 · nivel 2 · 69/100 · alternativa en «Orquestadores de workflows de datos y tareas»
+- **Repo:** https://github.com/PrefectHQ/prefect · Apache-2.0 · nivel 2 · 71/100 · alternativa en «Orquestadores de workflows de datos y tareas»
 - **Qué es:** Framework de orquestación de workflows de Prefect Technologies (Apache-2.0), con servidor autoalojable y una nube comercial (Prefect Cloud). Proyecto maduro en su serie 3.x; requiere Python 3.11 o superior según el README.
 - **Cuándo elegirlo:** Casos: convertir un script de ingesta en un flujo con reintentos y ejecución programada; encadenar pasos de datos o ML con dependencias dinámicas y observabilidad.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Dockerfile, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -84,7 +84,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Trigger.dev (`trigger-dev`)
 
-- **Repo:** https://github.com/triggerdotdev/trigger.dev · Apache-2.0 · nivel 2 · 68/100 · alternativa en «Orquestadores de workflows de datos y tareas»
+- **Repo:** https://github.com/triggerdotdev/trigger.dev · Apache-2.0 · nivel 2 · 67/100 · alternativa en «Orquestadores de workflows de datos y tareas»
 - **Qué es:** Plataforma de código abierto (Apache 2.0) para crear flujos de IA y tareas en segundo plano en TypeScript. Ofrece un servicio gestionado y guías oficiales de autoalojamiento; publica versiones con frecuencia (serie 4.x).
 - **Cuándo elegirlo:** Casos: Procesar en segundo plano un archivo subido por un usuario; Reintentar una tarea de generación cuando falla el proveedor.
 - **Requisitos:** nivel 2: preparación media; Proyecto TypeScript;  entorno y cuenta o despliegue indicado por la guía; hardware prerequisites; API de IA: opcional; Proyecto TypeScript; entorno y cuenta o despliegue indicado por la guía.
@@ -93,17 +93,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vercel-ai` [3/ts], `ffmpeg` [12/edicion], `playwright` [32/bibliotecas], `langfuse` [23/observabilidad]
 - **Alternativas:** `airflow`, `kestra`, `prefect`, `windmill`, `dagster`
 - **Riesgos y avisos:** Alternativas (elige una): windmill, kestra. Es infraestructura de tareas duraderas; no incluye por sí misma un modelo de IA.
-
-### Temporal (`temporal`)
-
-- **Repo:** https://github.com/temporalio/temporal · MIT · nivel 2 · 67/100
-- **Qué es:** Servidor de ejecución duradera de código abierto (MIT) desarrollado por Temporal Technologies, la empresa de los creadores de Cadence en Uber, del que es un fork.
-- **Cuándo elegirlo:** Casos: procesos de negocio largos como pagos o altas que deben completarse aunque caiga un servicio; agentes de IA con pasos largos que necesitan reintentos y reanudación.
-- **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install temporal` — fuente: https://github.com/temporalio/temporal/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la CLI con `brew install temporal`, arranca el servidor de desarrollo y ejecuta el ejemplo hello-world de un SDK. Éxito: El workflow aparece completado en la interfaz web local con su historial de eventos.
-- **Combina con:** `openai-agents-python` [3/py], `pydantic-ai` [3/py], `langgraph` [3/py], `grafana` [10/bi], `claude-code` [20/terminal]
-- **Riesgos y avisos:** Temporal no es un orquestador de datos por calendario como Airflow: modela procesos de aplicación duraderos.
 
 ### Dagger (`dagger`)
 
@@ -115,9 +104,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** `brew install dagger/tap/dagger` y ejecuta el quickstart del README. Éxito: Pipeline de ejemplo termina en local.
 - **Combina con:** `coolify` [22/infraestructura], `portainer` [22/infraestructura]
 
+### Node-RED (`node-red`)
+
+- **Repo:** https://github.com/node-red/node-red · Apache-2.0 · nivel 1 · 66/100 · recomendado en «Automatización por eventos auto-hospedada»
+- **Qué es:** Herramienta de programación low-code para aplicaciones basadas en eventos, proyecto de la OpenJS Foundation con licencia Apache 2.0. Existe desde 2013 y sigue publicando versiones (serie 5.x en 2026).
+- **Cuándo elegirlo:** Casos: Mostrar lecturas de un sensor recibidas por MQTT; Convertir un webhook en una secuencia de acciones.
+- **Requisitos:** nivel 1: preparación sencilla; Una versión compatible de Node.js;  navegador web; hardware prerequisites; API de IA: no; Una versión compatible de Node.js; navegador web.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://nodered.org/docs/getting-started/local
+- **Primera prueba propuesta (no ejecutada):** Une un nodo Inject con un nodo Debug y pulsa el disparador Éxito: El panel Debug muestra el mensaje que inyectaste
+- **Combina con:** `home-assistant` [15/domotica], `ollama` [8/motores], `grafana` [10/bi], `zigbee2mqtt` [15/domotica]
+- **Alternativas:** `huginn`
+- **Riesgos y avisos:** Alternativas (elige una): huginn. Los nodos comunitarios son de terceros: revisa su mantenimiento antes de usarlos en producción. En Windows la guía indica omitir sudo; la instalación es de Node-RED, no de un modelo.
+
+### Temporal (`temporal`)
+
+- **Repo:** https://github.com/temporalio/temporal · MIT · nivel 2 · 66/100
+- **Qué es:** Servidor de ejecución duradera de código abierto (MIT) desarrollado por Temporal Technologies, la empresa de los creadores de Cadence en Uber, del que es un fork.
+- **Cuándo elegirlo:** Casos: procesos de negocio largos como pagos o altas que deben completarse aunque caiga un servicio; agentes de IA con pasos largos que necesitan reintentos y reanudación.
+- **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install temporal` — fuente: https://github.com/temporalio/temporal/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la CLI con `brew install temporal`, arranca el servidor de desarrollo y ejecuta el ejemplo hello-world de un SDK. Éxito: El workflow aparece completado en la interfaz web local con su historial de eventos.
+- **Combina con:** `openai-agents-python` [3/py], `pydantic-ai` [3/py], `langgraph` [3/py], `grafana` [10/bi], `claude-code` [20/terminal]
+- **Riesgos y avisos:** Temporal no es un orquestador de datos por calendario como Airflow: modela procesos de aplicación duraderos.
+
 ### activepieces (`activepieces`)
 
-- **Repo:** https://github.com/activepieces/activepieces · MIT + licencia Enterprise (packages/ee/) · nivel 2 · 64/100
+- **Repo:** https://github.com/activepieces/activepieces · MIT + licencia Enterprise (packages/ee/) · nivel 2 · 65/100
 - **Qué es:** Plataforma de automatización con IA de código abierto, presentada como reemplazo libre de Zapier. La edición comunitaria tiene licencia MIT y las funciones Enterprise una licencia comercial; el proyecto es activo, con versiones mensuales.
 - **Cuándo elegirlo:** Casos: Pasar respuestas de un formulario a una aplicación de negocio; Solicitar aprobación humana antes de continuar una automatización.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker Compose con PostgreSQL y Redis, o una cuenta alojada; hardware prerequisites; API de IA: opcional; Docker Compose con PostgreSQL y Redis, o una cuenta alojada.
@@ -129,18 +141,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Crea un flujo con un disparador de prueba y una acción de texto Éxito: El historial del flujo muestra la entrada y la salida de la acción
 - **Combina con:** `nocodb` [1/internas], `claude-code` [20/terminal], `litellm` [23/serving]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Antes de usarlo comercialmente, revisa qué funciones caen en la licencia Enterprise. El MCP documentado usa un endpoint de la instancia y autenticación; hay que conceder acceso al cliente y las piezas y servicios conservan sus propios requisitos.
-
-### Node-RED (`node-red`)
-
-- **Repo:** https://github.com/node-red/node-red · Apache-2.0 · nivel 1 · 64/100 · recomendado en «Automatización por eventos auto-hospedada»
-- **Qué es:** Herramienta de programación low-code para aplicaciones basadas en eventos, proyecto de la OpenJS Foundation con licencia Apache 2.0. Existe desde 2013 y sigue publicando versiones (serie 5.x en 2026).
-- **Cuándo elegirlo:** Casos: Mostrar lecturas de un sensor recibidas por MQTT; Convertir un webhook en una secuencia de acciones.
-- **Requisitos:** nivel 1: preparación sencilla; Una versión compatible de Node.js;  navegador web; hardware prerequisites; API de IA: no; Una versión compatible de Node.js; navegador web.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://nodered.org/docs/getting-started/local
-- **Primera prueba propuesta (no ejecutada):** Une un nodo Inject con un nodo Debug y pulsa el disparador Éxito: El panel Debug muestra el mensaje que inyectaste
-- **Combina con:** `home-assistant` [15/domotica], `ollama` [8/motores], `grafana` [10/bi], `zigbee2mqtt` [15/domotica]
-- **Alternativas:** `huginn`
-- **Riesgos y avisos:** Alternativas (elige una): huginn. Los nodos comunitarios son de terceros: revisa su mantenimiento antes de usarlos en producción. En Windows la guía indica omitir sudo; la instalación es de Node-RED, no de un modelo.
 
 ### Windmill (`windmill`)
 
@@ -164,17 +164,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Celery (`celery`)
 
-- **Repo:** https://github.com/celery/celery · BSD-3-Clause · nivel 2 · 60/100
-- **Qué es:** Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.
-- **Cuándo elegirlo:** Casos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web.
+- **Repo:** https://github.com/celery/celery · BSD-3-Clause · nivel 2 · 59/100
+- **Qué es:** Una cola de tareas para aplicaciones Python con procesos dedicados a ejecutar los trabajos.
+- **Cuándo elegirlo:** Quieres ejecutar trabajos en segundo plano y puedes mantener el intermediario y los procesos trabajadores. Evítalo si solo necesitas llamar a una función a cierta hora dentro de un programa Python.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python compatible con la versión estable elegida y un intermediario local como Redis o RabbitMQ..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html
-- **Primera prueba propuesta (no ejecutada):** Completa el tutorial con una tarea que sume dos números y un intermediario local. Éxito: El proceso trabajador recibe la tarea y el resultado contiene la suma esperada.
+- **Primera prueba propuesta (no ejecutada):** Completa el tutorial con una tarea que sume dos números y un intermediario local. Éxito: El registro del trabajador muestra la tarea de suma y el resultado coincide con el cálculo manual.
 - **Riesgos y avisos:** Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia.
 
 ### huginn (`huginn`)
 
-- **Repo:** https://github.com/huginn/huginn · MIT · nivel 2 · 60/100 · alternativa en «Automatización por eventos auto-hospedada»
+- **Repo:** https://github.com/huginn/huginn · MIT · nivel 2 · 58/100 · alternativa en «Automatización por eventos auto-hospedada»
 - **Qué es:** Sistema de agentes autoalojado para automatizar tareas en línea, descrito por sus autores como una versión «hackeable» de IFTTT o Zapier en tu propio servidor.
 - **Cuándo elegirlo:** Casos: Vigilar novedades de un sitio que publica una fuente RSS; Transformar un webhook entrante en un evento para otros agentes.
 - **Requisitos:** nivel 2: preparación media; Docker;  una fuente RSS pública para la prueba; hardware prerequisites; API de IA: no; Docker; una fuente RSS pública para la prueba.
@@ -186,7 +186,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Dagster (`dagster`)
 
-- **Repo:** https://github.com/dagster-io/dagster · Apache-2.0 · nivel 2 · 57/100 · alternativa en «Orquestadores de workflows de datos y tareas»
+- **Repo:** https://github.com/dagster-io/dagster · Apache-2.0 · nivel 2 · 56/100 · alternativa en «Orquestadores de workflows de datos y tareas»
 - **Qué es:** Orquestador de pipelines de datos de Dagster Labs (Apache-2.0), con oferta comercial gestionada (Dagster+). Proyecto maduro; el README indica soporte oficial de Python 3.9 a 3.14.
 - **Cuándo elegirlo:** Casos: mantener al día un conjunto de tablas analíticas con dependencias y linaje visibles; probar pipelines de datos con tests unitarios antes de llevarlos a producción.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..

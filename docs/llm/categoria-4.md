@@ -18,32 +18,32 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `scrapy` | crawlers | Framework clásico y maduro de scraping y crawling en Python, con arquitectura… | 2 Intermedio | 77 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `crawl4ai` | crawlers | Librería open-source de crawling y extracción web a gran escala con foco en… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
-| `firecrawl` | crawlers | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un… | 2 Intermedio | 71 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `scrapling` | crawlers | Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de… | 2 Intermedio | 69 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `crawlee-python` | crawlers | Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | recomendado |
-| `crawlee` | crawlers | Framework moderno de crawling para Node.js con antibloqueo integrado, que… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
-| `katana` | crawlers | Crawler web de ProjectDiscovery en Go, en modo estándar o headless, con… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
-| `defuddle` | crawlers | Biblioteca para extraer el contenido principal de una página y convertirlo en… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `firecrawl` | crawlers | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un… | 2 Intermedio | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `scrapy` | crawlers | Framework clásico y maduro de scraping y crawling en Python, con arquitectura… | 2 Intermedio | 74 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `crawl4ai` | crawlers | Librería open-source de crawling y extracción web a gran escala con foco en… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | alternativa |
+| `scrapling` | crawlers | Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de… | 2 Intermedio | 68 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `crawlee` | crawlers | Framework moderno de crawling para Node.js con antibloqueo integrado, que… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `katana` | crawlers | Crawler web de ProjectDiscovery en Go, en modo estándar o headless, con… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
+| `crawlee-python` | crawlers | Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `defuddle` | crawlers | Biblioteca para extraer el contenido principal de una página y convertirlo en… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
 | `colly` | crawlers | Framework de scraping y crawling para Go: callbacks por selector, límites por… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `jina-reader` | crawlers | Servicio que convierte cualquier URL en Markdown listo para LLM con solo… | 1 Básico | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `awesome-web-scraping` | crawlers | Directorio de bibliotecas, herramientas y recursos para scraping web y… | 1 Básico | 45 | CC-BY-4.0 (OSI permisiva) | sin grupo |
-| `maxun` | llm | Plataforma sin código para convertir sitios web en APIs y hojas de datos… | 2 Intermedio | 70 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `scrapegraph-ai` | llm | Framework de scraping en Python basado en grafos potenciado por LLM, donde… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
+| `maxun` | llm | Plataforma sin código para convertir sitios web en APIs y hojas de datos… | 2 Intermedio | 69 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `llm-scraper` | llm | Librería TypeScript que convierte cualquier página web en datos estructurados… | 2 Intermedio | 44 | MIT (OSI permisiva) | alternativa |
 | `rsshub` | busqueda | Generador de feeds RSS para miles de webs y redes sin RSS propio; instancia… | 1 Básico | 73 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `changedetection` | busqueda | Monitor de cambios en páginas web con alertas por email, Slack, Telegram y más. | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `last30days-skill` | busqueda | Skill para agentes que investiga un tema en Reddit, X, YouTube, HN, Polymarket… | 1 Básico | 70 | MIT (OSI permisiva) | sin grupo |
-| `searxng` | busqueda | Metabuscador libre y privado que agrega resultados de muchos buscadores, ideal… | 1 Básico | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `archivebox` | busqueda | Archivador web auto-hospedado que guarda páginas en HTML, PDF, capturas y… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
-| `freshrss` | busqueda | Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps… | 1 Básico | 65 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `agent-reach` | busqueda | CLI que da a tu agente acceso de lectura y búsqueda a Twitter, Reddit, YouTube… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `changedetection` | busqueda | Monitor de cambios en páginas web con alertas por email, Slack, Telegram y más. | 1 Básico | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `last30days-skill` | busqueda | Skill para agentes que investiga un tema en Reddit, X, YouTube, HN, Polymarket… | 1 Básico | 69 | MIT (OSI permisiva) | sin grupo |
+| `searxng` | busqueda | Metabuscador libre y privado que agrega resultados de muchos buscadores, ideal… | 1 Básico | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `freshrss` | busqueda | Agregador de noticias RSS autoalojado, ligero y multiusuario, con API para apps… | 1 Básico | 66 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `archivebox` | busqueda | Archivador web auto-hospedado que guarda páginas en HTML, PDF, capturas y… | 1 Básico | 65 | MIT (OSI permisiva) | sin grupo |
+| `agent-reach` | busqueda | CLI que da a tu agente acceso de lectura y búsqueda a Twitter, Reddit, YouTube… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
+| `wallabag` | busqueda | Aplicación autoalojada para guardar páginas web y leerlas más tarde sin… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `miniflux` | busqueda | Lector de feeds minimalista y rápido en Go sobre PostgreSQL, con privacidad… | 1 Básico | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `wallabag` | busqueda | Aplicación autoalojada para guardar páginas web y leerlas más tarde sin… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `vane` | busqueda | Motor de respuestas con IA auto-hospedado, alternativa abierta a Perplexity… | 1 Básico | 54 | MIT (OSI permisiva) | sin grupo |
 | `yt-dlp` | social | Descargador de audio y video por línea de comandos compatible con miles de… | 1 Básico | 80 | Unlicense (OSI permisiva) | sin grupo |
-| `spotdl` | social | CLI que toma listas y canciones de Spotify, busca coincidencias en YouTube y… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `spotdl` | social | CLI que toma listas y canciones de Spotify, busca coincidencias en YouTube y… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
 | `instaloader` | social | Herramienta y librería Python para descargar fotos, videos, stories, leyendas y… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `gallery-dl` | social | Programa de línea de comandos para descargar galerías y colecciones de imágenes… | 1 Básico | 53 | GPL-2.0 (OSI copyleft) | sin grupo |
 
@@ -51,9 +51,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ## Fichas
 
+### firecrawl (`firecrawl`)
+
+- **Repo:** https://github.com/firecrawl/firecrawl · AGPL-3.0 · nivel 2 · 75/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
+- **Qué es:** Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
+- **Cuándo elegirlo:** Casos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.
+- **Requisitos:** nivel 2: preparación media; Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.; hardware prerequisites; API de IA: opcional; Rust y Cargo; Compilador de C; Carpeta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `cargo install firecrawl-local` — fuente: https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md
+- **Primera prueba propuesta (no ejecutada):** Extrae en Markdown el contenido de example.com con Firecrawl Local Éxito: Aparecen el título Example Domain y el texto principal de la página en la terminal
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `gpt-researcher` [21/research]
+- **Alternativas:** `crawl4ai`, `jina-reader`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes.
+
 ### scrapy (`scrapy`)
 
-- **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 77/100
+- **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 74/100
 - **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Recopilar listados públicos permitidos; Programar extracción repetible con pipelines.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno virtual; conocimientos básicos de selectores; hardware prerequisites; API de IA: no; Python 3.11+; entorno virtual; conocimientos básicos de selectores.
@@ -64,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### crawl4ai (`crawl4ai`)
 
-- **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
+- **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 69/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
 - **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
 - **Cuándo elegirlo:** Casos: Preparar artículos para RAG; Extraer datos estructurados con un modelo local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de navegador; clave Cloud solo para servicio alojado; hardware prerequisites; API de IA: opcional; Python; dependencias de navegador; clave Cloud solo para servicio alojado.
@@ -79,21 +91,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `firecrawl`, `jina-reader`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): jina-reader. firecrawl cumple una función parecida. gpt-researcher no trae un scraper de Crawl4AI (su carpeta de scrapers incluye…. La lectura básica no necesita modelo; no confundas la clave del servicio de crawling con una clave del proveedor LLM.
 
-### firecrawl (`firecrawl`)
-
-- **Repo:** https://github.com/firecrawl/firecrawl · AGPL-3.0 · nivel 2 · 71/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
-- **Cuándo elegirlo:** Casos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.
-- **Requisitos:** nivel 2: preparación media; Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.; hardware prerequisites; API de IA: opcional; Rust y Cargo; Compilador de C; Carpeta de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `cargo install firecrawl-local` — fuente: https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md
-- **Primera prueba propuesta (no ejecutada):** Extrae en Markdown el contenido de example.com con Firecrawl Local Éxito: Aparecen el título Example Domain y el texto principal de la página en la terminal
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `gpt-researcher` [21/research]
-- **Alternativas:** `crawl4ai`, `jina-reader`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes.
-
 ### Scrapling (`scrapling`)
 
-- **Repo:** https://github.com/D4Vinci/Scrapling · BSD-3-Clause · nivel 2 · 69/100
+- **Repo:** https://github.com/D4Vinci/Scrapling · BSD-3-Clause · nivel 2 · 68/100
 - **Qué es:** Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause.
 - **Cuándo elegirlo:** Casos: Recopilar un catálogo público permitido; Extraer texto para un índice de búsqueda.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.10+; navegadores del paquete; extra ai para MCP; hardware prerequisites; API de IA: no; Python 3.10+; navegadores del paquete; extra ai para MCP.
@@ -108,21 +108,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `scrapy`, `defuddle`
 - **Riesgos y avisos:** Sin alternativas declaradas. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. La instalación base solo trae parser; MCP requiere scrapling[ai]; los tres clientes admiten sus transportes estándar sin prueba de instalación aquí.
 
-### crawlee-python (`crawlee-python`)
-
-- **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 66/100 · recomendado en «Crawlee (Node.js y Python)»
-- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
-- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Recoge enlaces de tres páginas con una cola acotada y guarda sus títulos Éxito: Se controlan duplicados y obtienes los tres registros esperados
-- **Combina con:** `playwright` [32/bibliotecas], `scrapegraph-ai` [4/llm], `qdrant` [6/vectores], `flaresolverr` [32/bibliotecas], `camoufox` [32/motores-web]
-- **Alternativas:** `crawlee`
-- **Riesgos y avisos:** Sin alternativas declaradas. Se quita la combinación con scrapy por ser frameworks equivalentes. Respeta los términos de uso y robots.txt de cada sitio y la…. No atribuyas las necesidades de los módulos de IA a la ruta básica de scraping.
-
 ### crawlee (`crawlee`)
 
-- **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
+- **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 67/100 · recomendado en «Crawlee (Node.js y Python)»
 - **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js >=22.13; npm; navegador si eliges Playwright; hardware prerequisites; API de IA: no; Node.js >=22.13; npm; navegador si eliges Playwright.
@@ -134,7 +122,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Katana (`katana`)
 
-- **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 63/100
+- **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 66/100
 - **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 - **Cuándo elegirlo:** Casos: descubrir los endpoints de una aplicación propia antes de una auditoría autorizada; mapear rutas generadas por JavaScript en un sitio de pruebas.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
@@ -143,9 +131,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `mitmproxy` [16/pruebas], `duckdb` [25/datos], `claude-code` [20/terminal], `theharvester` [10/osint], `nuclei` [16/pruebas], `subfinder` [16/reconocimiento]
 - **Riesgos y avisos:** Herramienta de reconocimiento: define siempre el alcance permitido antes de ejecutarla.
 
+### crawlee-python (`crawlee-python`)
+
+- **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
+- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
+- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Recoge enlaces de tres páginas con una cola acotada y guarda sus títulos Éxito: Se controlan duplicados y obtienes los tres registros esperados
+- **Combina con:** `playwright` [32/bibliotecas], `scrapegraph-ai` [4/llm], `qdrant` [6/vectores], `flaresolverr` [32/bibliotecas], `camoufox` [32/motores-web]
+- **Alternativas:** `crawlee`
+- **Riesgos y avisos:** Sin alternativas declaradas. Se quita la combinación con scrapy por ser frameworks equivalentes. Respeta los términos de uso y robots.txt de cada sitio y la…. No atribuyas las necesidades de los módulos de IA a la ruta básica de scraping.
+
 ### defuddle (`defuddle`)
 
-- **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 59/100
 - **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.
 - **Cuándo elegirlo:** Casos: Preparar artículos para lectura; Limpiar HTML antes de indexarlo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; archivo HTML de prueba o página pública; hardware prerequisites; API de IA: no; Node.js; archivo HTML de prueba o página pública.
@@ -179,7 +179,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Antepon r.jina.ai a una URL pública y compara el texto devuelto con la página Éxito: Obtienes contenido legible con su dirección de origen
 - **Combina con:** `activepieces` [1/motores], `open-webui` [8/chats], `llama-index` [3/py]
-- **Alternativas:** `crawl4ai`, `firecrawl`
+- **Alternativas:** `firecrawl`, `crawl4ai`
 - **Riesgos y avisos:** Alternativas (elige una): firecrawl, crawl4ai. El contenedor básico no tiene caché ni control de tasa; localhost usa el puerto HTTP/1.1 del ejemplo.
 
 ### awesome-web-scraping (`awesome-web-scraping`)
@@ -192,18 +192,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Elige la lista de tu lenguaje y compara dos bibliotecas por mantenimiento y salida Éxito: Obtienes dos candidatos con sus repositorios originales
 - **Combina con:** `scrapy`, `crawlee`, `firecrawl`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. No se instala el directorio entero ni hereda compatibilidad de las herramientas que enumera.
-
-### Maxun (`maxun`)
-
-- **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 70/100 · alternativa en «Scraping guiado por LLM»
-- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
-- **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
-- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
-- **Primera prueba propuesta (no ejecutada):** Graba un robot que recoge nombres y precios de una página de prueba Éxito: El robot devuelve filas que puedes repetir y comparar
-- **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `changedetection` [4/busqueda]
-- **Alternativas:** `scrapegraph-ai`, `llm-scraper`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): scrapegraph-ai, llm-scraper. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. MCP admite HTTP y stdio; la clave de Maxun autoriza el servicio y no sustituye credenciales de modelos.
 
 ### Scrapegraph-ai (`scrapegraph-ai`)
 
@@ -223,6 +211,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `playwright` [32/bibliotecas], `graphrag` [6/rag], `crawlee-python` [4/crawlers]
 - **Alternativas:** `maxun`, `llm-scraper`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): maxun. Se quita la combinación con crawl4ai por solaparse. Respeta los términos de uso y robots.txt de cada sitio y la normativa de…. El MCP compañero scrapegraph-mcp usa el servicio ScrapeGraph con clave propia; la biblioteca local y el servicio no comparten necesariamente costes o requisitos.
+
+### Maxun (`maxun`)
+
+- **Repo:** https://github.com/getmaxun/maxun · AGPL-3.0 · nivel 2 · 69/100 · alternativa en «Scraping guiado por LLM»
+- **Qué es:** Plataforma open source de datos web para scraping, crawling, búsqueda, monitorización y extracción con IA, de getmaxun. Licencia AGPL-3.0. Sigue en versiones 0.1 y muestra patrocinadores de proxies.
+- **Cuándo elegirlo:** Casos: Convertir un listado en datos consultables; Monitorear cambios de un catálogo.
+- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker; cuenta local; modelo solo para funciones AI; hardware prerequisites; API de IA: opcional; Docker; cuenta local; modelo solo para funciones AI.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker-compose up -d` — fuente: https://github.com/getmaxun/maxun/blob/develop/SETUP.md
+- **Primera prueba propuesta (no ejecutada):** Graba un robot que recoge nombres y precios de una página de prueba Éxito: El robot devuelve filas que puedes repetir y comparar
+- **Combina con:** `claude-code` [20/terminal], `activepieces` [1/motores], `changedetection` [4/busqueda]
+- **Alternativas:** `scrapegraph-ai`, `llm-scraper`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): scrapegraph-ai, llm-scraper. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. MCP admite HTTP y stdio; la clave de Maxun autoriza el servicio y no sustituye credenciales de modelos.
 
 ### llm-scraper (`llm-scraper`)
 
@@ -249,7 +249,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### changedetection.io (`changedetection`)
 
-- **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 70/100
+- **Repo:** https://github.com/dgtlmoon/changedetection.io · Apache-2.0 · nivel 1 · 69/100
 - **Qué es:** Monitor autoalojado de cambios en páginas web (changedetection.io), de @dgtlmoon. Licencia Apache-2.0. Tiene versión alojada de pago.
 - **Cuándo elegirlo:** Casos: Detectar cambios de precio permitidos; Monitorear avisos de una página.
 - **Requisitos:** nivel 1: preparación sencilla; Docker; URL a vigilar; canal de aviso opcional; hardware prerequisites; API de IA: opcional; Docker; URL a vigilar; canal de aviso opcional.
@@ -264,7 +264,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### last30days (`last30days-skill`)
 
-- **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 70/100
+- **Repo:** https://github.com/mvanhorn/last30days-skill · MIT · nivel 1 · 69/100
 - **Qué es:** Skill de investigación que resume lo ocurrido en los últimos 30 días sobre un tema a partir de señales sociales (votos, likes, mercados de predicción), de @mvanhorn. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Preparar una reunión sobre una empresa; Revisar novedades de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; dependencias de los canales; credenciales solo donde se indiquen; hardware prerequisites; API de IA: opcional; Agente compatible; dependencias de los canales; credenciales solo donde se indiquen.
@@ -281,7 +281,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SearXNG (`searxng`)
 
-- **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 69/100
+- **Repo:** https://github.com/searxng/searxng · AGPL-3.0 · nivel 1 · 68/100
 - **Qué es:** Metabuscador libre que agrega resultados de muchos motores sin rastrear ni perfilar al usuario. Licencia AGPL-3.0-or-later. Es un proyecto comunitario que publica desde la rama principal, sin releases en GitHub.
 - **Cuándo elegirlo:** Casos: Añadir búsqueda a una herramienta de investigación; Disponer de un metabuscador propio.
 - **Requisitos:** nivel 1: preparación sencilla; Servidor o Docker; configuración de motores de búsqueda; hardware prerequisites; API de IA: no; Servidor o Docker; configuración de motores de búsqueda.
@@ -290,20 +290,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `gpt-researcher` [21/research], `open-webui` [8/chats], `vane`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Sin alternativas declaradas. No expongas tu instancia sin limitación de peticiones. La privacidad del metabuscador no vuelve locales las consultas enviadas a motores externos.
 
-### ArchiveBox (`archivebox`)
-
-- **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 66/100
-- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
-- **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
-- **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Archiva una página propia y abre las copias HTML y captura desde el panel Éxito: La captura conserva la URL y se puede consultar después
-- **Combina con:** `yt-dlp` [4/social], `changedetection`, `karakeep` [15/notas], `instaloader` [4/social]
-- **Riesgos y avisos:** Sin alternativas declaradas. Desactiva el envío a archive.org si archivas páginas privadas. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica.
-
 ### FreshRSS (`freshrss`)
 
-- **Repo:** https://github.com/FreshRSS/FreshRSS · AGPL-3.0 · nivel 1 · 65/100 · recomendado en «Lectores RSS auto-hospedados»
+- **Repo:** https://github.com/FreshRSS/FreshRSS · AGPL-3.0 · nivel 1 · 66/100 · recomendado en «Lectores RSS auto-hospedados»
 - **Qué es:** Agregador RSS autoalojado de código abierto (AGPL-3.0) mantenido por la comunidad FreshRSS. Proyecto maduro y traducido a más de 20 idiomas.
 - **Cuándo elegirlo:** Casos: centralizar en tu servidor los feeds de noticias y blogs que sigues; seguir webs sin RSS con reglas de extracción XPath.
 - **Requisitos:** nivel 1: preparación sencilla; PHP, composer.json, package.json; API de IA: no.
@@ -313,9 +302,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `miniflux`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): miniflux.
 
+### ArchiveBox (`archivebox`)
+
+- **Repo:** https://github.com/ArchiveBox/ArchiveBox · MIT · nivel 1 · 65/100
+- **Qué es:** Aplicación autoalojada para archivar sitios web en varios formatos. Licencia MIT. Última versión: v0.9.77 (27 de octubre de 2026).
+- **Cuándo elegirlo:** Casos: Preservar documentación que cambia; Crear una biblioteca de fuentes de una investigación.
+- **Requisitos:** nivel 1: preparación sencilla; Docker o dependencias nativas; directorio persistente; espacio en disco; hardware prerequisites; API de IA: no; Docker o dependencias nativas; directorio persistente; espacio en disco.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install archivebox` — fuente: https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Archiva una página propia y abre las copias HTML y captura desde el panel Éxito: La captura conserva la URL y se puede consultar después
+- **Combina con:** `yt-dlp` [4/social], `changedetection`, `karakeep` [15/notas], `instaloader` [4/social]
+- **Riesgos y avisos:** Sin alternativas declaradas. Desactiva el envío a archive.org si archivas páginas privadas. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica.
+
 ### Agent-Reach (`agent-reach`)
 
-- **Repo:** https://github.com/Panniantong/Agent-Reach · MIT · nivel 1 · 64/100
+- **Repo:** https://github.com/Panniantong/Agent-Reach · MIT · nivel 1 · 63/100
 - **Qué es:** Herramienta para que agentes de IA de línea de comandos busquen y lean plataformas a las que no llegan solos (X, Reddit, YouTube, Xiaohongshu y otras), de @Panniantong. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Leer una discusión pública para investigación; Obtener transcripciones de un video permitido.
 - **Requisitos:** nivel 1: preparación sencilla; Agente con terminal; uv; sesiones de sitios solo cuando corresponda; hardware prerequisites; API de IA: opcional; Agente con terminal; uv; sesiones de sitios solo cuando corresponda.
@@ -323,6 +323,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Lista los canales y lee un README público de GitHub antes de añadir canales opcionales Éxito: Puedes distinguir canales disponibles, autenticados y experimentales
 - **Combina con:** `claude-code` [20/terminal], `openclaw` [21/asistentes], `last30days-skill`
 - **Riesgos y avisos:** Sin alternativas declaradas. Instala solo desde GitHub (hay un paquete homónimo en PyPI que no es este). El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial.
+
+### wallabag (`wallabag`)
+
+- **Repo:** https://github.com/wallabag/wallabag · MIT · nivel 2 · 61/100
+- **Qué es:** Aplicación «leer más tarde» de código abierto (MIT) mantenida por la comunidad wallabag desde 2013. Madura, con apps oficiales para Android e iOS y servicio alojado (wallabag.it) aparte.
+- **Cuándo elegirlo:** Casos: guardar artículos para leerlos sin conexión en el móvil; archivar lecturas con etiquetas y anotaciones en tu propio servidor.
+- **Requisitos:** nivel 2: preparación media; PHP, compose.yaml, composer.json, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/wallabag/wallabag.git` — fuente: https://github.com/wallabag/wallabag/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala wallabag con Docker o según su documentación y guarda un artículo desde la extensión del navegador. Éxito: El artículo aparece limpio en la lista de lectura y se puede exportar.
+- **Combina con:** `freshrss`, `miniflux`, `coolify` [22/infraestructura]
+- **Riesgos y avisos:** Alternativa cercana en el catálogo: karakeep (marcadores con IA).
 
 ### Miniflux (`miniflux`)
 
@@ -335,17 +346,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `rsshub`, `wallabag`, `coolify` [22/infraestructura]
 - **Alternativas:** `freshrss`
 - **Riesgos y avisos:** Alternativas (elige una): freshrss.
-
-### wallabag (`wallabag`)
-
-- **Repo:** https://github.com/wallabag/wallabag · MIT · nivel 2 · 58/100
-- **Qué es:** Aplicación «leer más tarde» de código abierto (MIT) mantenida por la comunidad wallabag desde 2013. Madura, con apps oficiales para Android e iOS y servicio alojado (wallabag.it) aparte.
-- **Cuándo elegirlo:** Casos: guardar artículos para leerlos sin conexión en el móvil; archivar lecturas con etiquetas y anotaciones en tu propio servidor.
-- **Requisitos:** nivel 2: preparación media; PHP, compose.yaml, composer.json, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/wallabag/wallabag.git` — fuente: https://github.com/wallabag/wallabag/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala wallabag con Docker o según su documentación y guarda un artículo desde la extensión del navegador. Éxito: El artículo aparece limpio en la lista de lectura y se puede exportar.
-- **Combina con:** `freshrss`, `miniflux`, `coolify` [22/infraestructura]
-- **Riesgos y avisos:** Alternativa cercana en el catálogo: karakeep (marcadores con IA).
 
 ### Vane (`vane`)
 
@@ -372,7 +372,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### spotDL (`spotdl`)
 
-- **Repo:** https://github.com/spotDL/spotify-downloader · MIT · nivel 1 · 64/100
+- **Repo:** https://github.com/spotDL/spotify-downloader · MIT · nivel 1 · 63/100
 - **Qué es:** Descargador de música de línea de comandos de código abierto (MIT) mantenido por la comunidad spotDL; versión 4 estable y activa.
 - **Cuándo elegirlo:** Casos: conservar una copia local de listas de reproducción propias; etiquetar automáticamente archivos de audio con metadatos de Spotify.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, pyproject.toml; API de IA: no.

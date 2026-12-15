@@ -18,44 +18,44 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `ui-ux-pro-max-skill` | skills | Conjunto de skills que dotan al asistente de código de inteligencia de diseño… | 1 Básico | 73 | MIT (OSI permisiva) | recomendado |
+| `ui-ux-pro-max-skill` | skills | Conjunto de skills que dotan al asistente de código de inteligencia de diseño… | 1 Básico | 74 | MIT (OSI permisiva) | recomendado |
 | `anatomy` | skills | Skill para crear ilustraciones isométricas e interactivas de máquinas y… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
-| `taste-skill` | skills | Skill design-taste-frontend para dirección visual y revisión de sitios; otros… | 1 Básico | 70 | MIT (OSI permisiva) | alternativa |
-| `design.md` | skills | Especificación y CLI para documentar identidad visual en DESIGN.md,validar… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `modern-web-guidance` | skills | Herramienta y skill para que un agente consulte documentación actual sobre… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `android-skills` | skills | Añade guías oficiales de Android a Claude Code, Codex o Antigravity para… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `impeccable` | skills | Vocabulario y playbooks de diseño para agentes, con detector determinista y… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | alternativa |
-| `skills-emil` | skills | Colección de skills enfocada en diseño de interfaces y en mejorar la… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
-| `logo-design-skill` | skills | Skill para diseñar logotipos con un agente, desde la idea y las referencias… | 2 Intermedio | 60 | MIT (OSI permisiva) | sin grupo |
+| `taste-skill` | skills | Skill design-taste-frontend para dirección visual y revisión de sitios; otros… | 1 Básico | 69 | MIT (OSI permisiva) | alternativa |
+| `stitch-skills` | skills | Colección de skills de agente para trabajar con el servidor MCP de Google… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `design.md` | skills | Especificación y CLI para documentar identidad visual en DESIGN.md,validar… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `modern-web-guidance` | skills | Herramienta y skill para que un agente consulte documentación actual sobre… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `logo-design-skill` | skills | Skill para diseñar logotipos con un agente, desde la idea y las referencias… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
+| `android-skills` | skills | Añade guías oficiales de Android a Claude Code, Codex o Antigravity para… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `skills-emil` | skills | Colección de skills enfocada en diseño de interfaces y en mejorar la… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
+| `impeccable` | skills | Vocabulario y playbooks de diseño para agentes, con detector determinista y… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `front-end-checklist` | skills | Checklist y recursos para revisar aspectos de calidad de un frontend antes de… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
-| `stitch-skills` | skills | Colección de skills de agente para trabajar con el servidor MCP de Google… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `genjutsu` | skills | Skills de diseño y animación para agentes que trabajan con interfaces web… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
-| `3dviz-pro-max` | skills | Skill para convertir ideas en escenas y visualizaciones 3D con Three.js o… | 2 Intermedio | 53 | MIT (OSI permisiva) | recomendado |
-| `threejs-skills` | skills | Colección de instrucciones para que agentes programen escenas y experiencias 3D… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
+| `blender-skills` | skills | Skills para guiar a un agente por modelado y preparación de escenas en Blender… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
+| `threejs-skills` | skills | Colección de instrucciones para que agentes programen escenas y experiencias 3D… | 2 Intermedio | 52 | MIT (OSI permisiva) | recomendado |
+| `3dviz-pro-max` | skills | Skill para convertir ideas en escenas y visualizaciones 3D con Three.js o… | 2 Intermedio | 51 | MIT (OSI permisiva) | alternativa |
 | `gsap-skills` | skills | Skills oficiales con instrucciones y ejemplos para que agentes creen… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `hallmark` | skills | Skill de diseño para agentes que ayuda a construir interfaces con decisiones… | 2 Intermedio | 50 | MIT (OSI permisiva) | alternativa |
-| `blender-skills` | skills | Skills para guiar a un agente por modelado y preparación de escenas en Blender… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
-| `design-dna` | skills | Skill para analizar referencias visuales, extraer decisiones de diseño y… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
-| `threejs-game-skills` | skills | Skills para que un agente construya juegos de navegador con Three.js, interfaz… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
-| `dream-loop` | skills | Skill que combina Blender, generación de imágenes y revisión por un agente para… | 2 Intermedio | 42 | MIT (OSI permisiva) | sin grupo |
-| `motion-design-skill` | skills | Skill con principios de ritmo, transiciones y composición del movimiento para… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
-| `creative-architect` | skills | Plugin de dirección de arte para Claude Code: prepara fotos de producto, UGC y… | 1 Básico | 40 | MIT (OSI permisiva) | sin grupo |
-| `humanizer` | escritura | Skill para revisar estilo y claridad de texto conservando su sentido; no prueba… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
-| `i-have-adhd` | escritura | Skill para que un agente presente primero la respuesta y organice su salida con… | 2 Intermedio | 66 | MIT (OSI permisiva) | sin grupo |
+| `threejs-game-skills` | skills | Skills para que un agente construya juegos de navegador con Three.js, interfaz… | 2 Intermedio | 45 | MIT (OSI permisiva) | sin grupo |
+| `motion-design-skill` | skills | Skill con principios de ritmo, transiciones y composición del movimiento para… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
+| `design-dna` | skills | Skill para analizar referencias visuales, extraer decisiones de diseño y… | 2 Intermedio | 42 | MIT (OSI permisiva) | sin grupo |
+| `dream-loop` | skills | Skill que combina Blender, generación de imágenes y revisión por un agente para… | 2 Intermedio | 40 | MIT (OSI permisiva) | sin grupo |
+| `creative-architect` | skills | Plugin de dirección de arte para Claude Code: prepara fotos de producto, UGC y… | 1 Básico | 39 | MIT (OSI permisiva) | sin grupo |
+| `humanizer` | escritura | Skill para revisar estilo y claridad de texto conservando su sentido; no prueba… | 1 Básico | 71 | MIT (OSI permisiva) | recomendado |
+| `i-have-adhd` | escritura | Skill para que un agente presente primero la respuesta y organice su salida con… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
 | `stop-slop` | escritura | Skill con reglas para eliminar las señales de escritura IA: frases prohibidas… | 1 Básico | 40 | MIT (OSI permisiva) | alternativa |
-| `scientific-agent-skills` | dominio | Colección de skills y recursos para que agentes realicen tareas de… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
-| `marketingskills` | dominio | Colección de más de 50 skills de marketing (CRO, copy, SEO, ads, email… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
-| `claude-seo` | dominio | Skills de Claude Code para revisar SEO técnico, contenido, presencia en… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `agency-agents` | dominio | Colección de más de 230 agentes especialistas (ingeniería, diseño, marketing… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
-| `knowledge-work-plugins` | dominio | Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `financial-services` | dominio | Plugins, skills y conectores de Anthropic para flujos de investigación y… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-ads` | dominio | Audita campañas de publicidad con Claude Code y organiza los hallazgos por… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
-| `instagram-agent-skill` | dominio | Skills de Claude para investigar ideas, preparar guiones y revisar contenido y… | 2 Intermedio | 55 | MIT (OSI permisiva) | recomendado |
+| `marketingskills` | dominio | Colección de más de 50 skills de marketing (CRO, copy, SEO, ads, email… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
+| `scientific-agent-skills` | dominio | Colección de skills y recursos para que agentes realicen tareas de… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
+| `claude-seo` | dominio | Skills de Claude Code para revisar SEO técnico, contenido, presencia en… | 2 Intermedio | 68 | MIT (OSI permisiva) | sin grupo |
+| `agency-agents` | dominio | Colección de más de 230 agentes especialistas (ingeniería, diseño, marketing… | 1 Básico | 65 | MIT (OSI permisiva) | sin grupo |
+| `knowledge-work-plugins` | dominio | Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `claude-ads` | dominio | Audita campañas de publicidad con Claude Code y organiza los hallazgos por… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
+| `financial-services` | dominio | Plugins, skills y conectores de Anthropic para flujos de investigación y… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `instagram-agent-skill` | dominio | Skills de Claude para investigar ideas, preparar guiones y revisar contenido y… | 2 Intermedio | 56 | MIT (OSI permisiva) | recomendado |
 | `social-media-research-skills` | dominio | Skills para investigar publicaciones, comentarios, competidores y anuncios en… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `linkedin-agent-skill` | dominio | Skills de Claude para preparar publicaciones, comentarios y planificación de… | 2 Intermedio | 48 | MIT (OSI permisiva) | alternativa |
-| `shopify-ai-toolkit` | dominio | Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
-| `arcads-claude-code` | dominio | Pack de skills para Claude Code y Cursor que crea anuncios en video e imagen… | 2 Intermedio | 36 | MIT (OSI permisiva) | sin grupo |
-| `minimalist-entrepreneur-skills` | dominio | Skills basadas en ideas de The Minimalist Entrepreneur para orientar trabajo de… | 2 Intermedio | 36 | — (sin licencia detectada) | sin grupo |
+| `shopify-ai-toolkit` | dominio | Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
+| `arcads-claude-code` | dominio | Pack de skills para Claude Code y Cursor que crea anuncios en video e imagen… | 2 Intermedio | 37 | MIT (OSI permisiva) | sin grupo |
+| `minimalist-entrepreneur-skills` | dominio | Skills basadas en ideas de The Minimalist Entrepreneur para orientar trabajo de… | 2 Intermedio | 35 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -63,7 +63,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ui-ux-pro-max-skill (`ui-ux-pro-max-skill`)
 
-- **Repo:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · MIT · nivel 1 · 73/100 · recomendado en «Skills de diseño de interfaces para agentes»
+- **Repo:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · MIT · nivel 1 · 74/100 · recomendado en «Skills de diseño de interfaces para agentes»
 - **Qué es:** Skill de «inteligencia de diseño» (MIT) de NextLevelBuilder para construir interfaces profesionales en múltiples plataformas. El README promociona otros productos del mismo equipo.
 - **Cuándo elegirlo:** Casos: Preparar un sistema de diseño; Revisar un formulario.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node; Python para las utilidades según ruta; agente; brief; hardware prerequisites; API de IA: no; Node; Python para las utilidades según ruta; agente; brief.
@@ -91,7 +91,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### taste-skill (`taste-skill`)
 
-- **Repo:** https://github.com/Leonxlnx/taste-skill · MIT · nivel 1 · 70/100 · alternativa en «Skills de diseño de interfaces para agentes»
+- **Repo:** https://github.com/Leonxlnx/taste-skill · MIT · nivel 1 · 69/100 · alternativa en «Skills de diseño de interfaces para agentes»
 - **Qué es:** Skill de agente (MIT) de Leonxlnx para que los agentes construyan webs de empresa de calidad profesional en lugar de landings genéricas. Tiene patrocinadores.
 - **Cuándo elegirlo:** Casos: Preparar una web de empresa; Revisar dirección visual de una landing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node 22+; Chrome, Edge o Chromium; agente; brief de sitio; hardware prerequisites; API de IA: no; Node 22+; Chrome, Edge o Chromium; agente; brief de sitio.
@@ -101,9 +101,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ui-ux-pro-max-skill`, `impeccable`, `hallmark`
 - **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, impeccable, hallmark. En diciembre de 2026 el repositorio contiene un solo skill (skills/taste-skill/SKILL.md); los demás del pack antiguo se movieron a repos propios, así que no se….
 
+### Stitch Skills (`stitch-skills`)
+
+- **Repo:** https://github.com/google-labs-code/stitch-skills · Apache-2.0 · nivel 1 · 68/100
+- **Qué es:** Colección oficial de Google Labs (Apache 2.0) de skills y plugins de agente para Google Stitch, la herramienta de diseño de interfaces con IA, que sigue el estándar abierto Agent Skills. Tiene release v1.0; último cambio en agosto de 2026.
+- **Cuándo elegirlo:** Casos: Explorar una interfaz con Stitch; Convertir una pantalla en componentes.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; Stitch MCP autenticado; proyecto de diseño de prueba; hardware prerequisites; API de IA: opcional; Agente compatible; Stitch MCP autenticado; proyecto de diseño de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add google-labs-code/stitch-skills` — fuente: https://github.com/google-labs-code/stitch-skills/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Conecta Stitch y pide una sola pantalla a partir de un brief antes de construir una app completa Éxito: Puedes revisar diseño y recursos devueltos
+- **Combina con:** `codex` [20/terminal], `claude-code` [20/terminal], `gemini-cli` [20/terminal], `stitch-sdk` [9/ia-ui], `taste-skill`
+- **Riesgos y avisos:** Documenta plugins Codex y Claude e instalación manual para Antigravity; compatibilidad de skills no elimina autenticación ni límites del servicio.
+
 ### design.md (`design.md`)
 
-- **Repo:** https://github.com/google-labs-code/design.md · Apache-2.0 · nivel 2 · 65/100
+- **Repo:** https://github.com/google-labs-code/design.md · Apache-2.0 · nivel 2 · 64/100
 - **Qué es:** Especificación de formato de Google Labs (Apache 2.0) para describir una identidad visual a agentes de código, con CLI de validación. Versión 0.4.0; el campo de versión de la especificación es aún «alpha».
 - **Cuándo elegirlo:** Casos: Documentar una identidad visual; Comparar dos versiones de tokens.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node para CLI; archivo DESIGN.md de prueba; hardware prerequisites; API de IA: no; Node para CLI; archivo DESIGN.md de prueba.
@@ -114,7 +125,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### modern-web-guidance (`modern-web-guidance`)
 
-- **Repo:** https://github.com/GoogleChrome/modern-web-guidance · Apache-2.0 · nivel 2 · 65/100
+- **Repo:** https://github.com/GoogleChrome/modern-web-guidance · Apache-2.0 · nivel 2 · 64/100
 - **Qué es:** Conjunto de skills (Apache 2.0) de Google Chrome, mantenido junto con los equipos de Microsoft Edge, Mozilla Firefox y MDN, que lleva al agente de código pautas de la plataforma web y datos de compatibilidad. Versión v1.0.0.
 - **Cuándo elegirlo:** Casos: Consultar APIs web actuales; Revisar patrones heredados.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente compatible; pregunta concreta de plataforma web; hardware prerequisites; API de IA: no; Node; agente compatible; pregunta concreta de plataforma web.
@@ -123,9 +134,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `front-end-checklist`
 - **Riesgos y avisos:** Documenta Claude Code, Codex y Antigravity; el modelo local es el buscador de documentación y no un sustituto completo del agente de código.
 
+### logo-design-skill (`logo-design-skill`)
+
+- **Repo:** https://github.com/kaankiziltug/logo-design-skill · MIT · nivel 2 · 62/100
+- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
+- **Cuándo elegirlo:** Casos: Explorar un logotipo; Preparar variantes monocromas.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; brief de marca; Python para utilidades; renderer opcional; hardware prerequisites; API de IA: no; Agente compatible; brief de marca; Python para utilidades; renderer opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add kaankiziltug/logo-design-skill` — fuente: https://github.com/kaankiziltug/logo-design-skill/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea tres bocetos SVG simples y prueba legibilidad a tamaño pequeño Éxito: Puedes comparar silueta, espaciado y contraste
+- **Combina con:** `claude-code` [20/terminal], `gemini-cli` [20/terminal], `codex` [20/terminal]
+- **Riesgos y avisos:** Revisa los derechos de los logotipos de referencia: solo deben usarse para estudio. El formato es portable entre hosts Agent Skills; un diseño generado necesita revisión de identidad, originalidad y posibles coincidencias de marca.
+
 ### Android Skills (`android-skills`)
 
-- **Repo:** https://github.com/android/skills · Apache-2.0 · nivel 2 · 63/100
+- **Repo:** https://github.com/android/skills · Apache-2.0 · nivel 2 · 61/100
 - **Qué es:** Una colección oficial de instrucciones de desarrollo Android para asistentes compatibles con Agent Skills.
 - **Cuándo elegirlo:** Casos: Pedir una revisión de cómo maneja una pantalla los bordes del sistema.; Examinar en un proyecto de ejemplo por qué R8 conserva clases que se esperaban eliminar. Evítalo si no usas un agente compatible con skills.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Kotlin; API de IA: no; Claude Code, Codex o Antigravity con skills o plugins habilitados.; Proyecto Android de prueba y herramientas indicadas por la skill seleccionada..
@@ -134,21 +156,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `codex` [20/terminal]
 - **Riesgos y avisos:** Revisa las instrucciones SKILL.md y el alcance de las herramientas antes de dar acceso a un dispositivo real o a un proyecto de producción.
 
-### impeccable (`impeccable`)
-
-- **Repo:** https://github.com/pbakaus/impeccable · Apache-2.0 · nivel 1 · 63/100 · alternativa en «Skills de diseño de interfaces para agentes»
-- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
-- **Cuándo elegirlo:** Casos: Auditar una interfaz; Pulir un componente concreto.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node para instalador; agente; Chrome o Edge para revisión de página; hardware prerequisites; API de IA: opcional; Node para instalador; agente; Chrome o Edge para revisión de página.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx impeccable install` — fuente: https://github.com/pbakaus/impeccable/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala para un proyecto de prueba y revisa hallazgos del detector antes de pedir cambios Éxito: Puedes distinguir reglas deterministas de recomendaciones del modelo
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `design.md`
-- **Alternativas:** `ui-ux-pro-max-skill`, `taste-skill`, `hallmark`
-- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, taste-skill, hallmark. Hooks y descarga del motor tienen efectos propios fuera del permiso de cada llamada del modelo; Antigravity puede cargar skills sin compartir todos los hooks….
-
 ### skills_emil (`skills-emil`)
 
-- **Repo:** https://github.com/emilkowalski/skills · MIT · nivel 1 · 62/100
+- **Repo:** https://github.com/emilkowalski/skills · MIT · nivel 1 · 61/100
 - **Qué es:** Skills de diseño e ingeniería de interfaces (MIT) de Emil Kowalski, ex Vercel y Linear y autor de la biblioteca Sonner. Activo, sin releases.
 - **Cuándo elegirlo:** Casos: Revisar estados de un componente; Preparar decisiones de movimiento.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible con skills; componente o captura de prueba; hardware prerequisites; API de IA: no; Agente compatible con skills; componente o captura de prueba.
@@ -157,16 +167,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `motion` [26/animacion], `motion-design-skill`
 - **Riesgos y avisos:** Se quitó ui-ux-pro-max-skill porque no hay integración. Se distribuye mediante Skills CLI; compatibilidad de formato no garantiza que todas las herramientas sugeridas existan en cada host.
 
-### logo-design-skill (`logo-design-skill`)
+### impeccable (`impeccable`)
 
-- **Repo:** https://github.com/kaankiziltug/logo-design-skill · MIT · nivel 2 · 60/100
-- **Qué es:** Skill de diseño de logotipos (MIT) de Kaan Kızıltuğ para Claude y otros agentes compatibles con Agent Skills (Gemini CLI, Codex CLI, Cursor, GitHub Copilot).
-- **Cuándo elegirlo:** Casos: Explorar un logotipo; Preparar variantes monocromas.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; brief de marca; Python para utilidades; renderer opcional; hardware prerequisites; API de IA: no; Agente compatible; brief de marca; Python para utilidades; renderer opcional.
-- **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add kaankiziltug/logo-design-skill` — fuente: https://github.com/kaankiziltug/logo-design-skill/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea tres bocetos SVG simples y prueba legibilidad a tamaño pequeño Éxito: Puedes comparar silueta, espaciado y contraste
-- **Combina con:** `claude-code` [20/terminal], `gemini-cli` [20/terminal], `codex` [20/terminal]
-- **Riesgos y avisos:** Revisa los derechos de los logotipos de referencia: solo deben usarse para estudio. El formato es portable entre hosts Agent Skills; un diseño generado necesita revisión de identidad, originalidad y posibles coincidencias de marca.
+- **Repo:** https://github.com/pbakaus/impeccable · Apache-2.0 · nivel 1 · 60/100 · alternativa en «Skills de diseño de interfaces para agentes»
+- **Qué es:** «Vocabulario de diseño» para agentes de código, de Paul Bakaus, con licencia Apache 2.0.
+- **Cuándo elegirlo:** Casos: Auditar una interfaz; Pulir un componente concreto.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Node para instalador; agente; Chrome o Edge para revisión de página; hardware prerequisites; API de IA: opcional; Node para instalador; agente; Chrome o Edge para revisión de página.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx impeccable install` — fuente: https://github.com/pbakaus/impeccable/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala para un proyecto de prueba y revisa hallazgos del detector antes de pedir cambios Éxito: Puedes distinguir reglas deterministas de recomendaciones del modelo
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `design.md`
+- **Alternativas:** `ui-ux-pro-max-skill`, `taste-skill`, `hallmark`
+- **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, taste-skill, hallmark. Hooks y descarga del motor tienen efectos propios fuera del permiso de cada llamada del modelo; Antigravity puede cargar skills sin compartir todos los hooks….
 
 ### Front-End-Checklist (`front-end-checklist`)
 
@@ -179,17 +190,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `chrome-devtools-mcp` [5/servidores], `modern-web-guidance`
 - **Riesgos y avisos:** El servidor MCP es un servicio alojado de terceros [DATO NO VERIFICADO: política de datos]. Incluye skills y un servidor MCP de referencia; pasar un checklist no equivale a certificar toda la accesibilidad o seguridad de un sitio.
 
-### Stitch Skills (`stitch-skills`)
-
-- **Repo:** https://github.com/google-labs-code/stitch-skills · Apache-2.0 · nivel 1 · 56/100
-- **Qué es:** Colección oficial de Google Labs (Apache 2.0) de skills y plugins de agente para Google Stitch, la herramienta de diseño de interfaces con IA, que sigue el estándar abierto Agent Skills. Tiene release v1.0; último cambio en agosto de 2026.
-- **Cuándo elegirlo:** Casos: Explorar una interfaz con Stitch; Convertir una pantalla en componentes.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; Stitch MCP autenticado; proyecto de diseño de prueba; hardware prerequisites; API de IA: opcional; Agente compatible; Stitch MCP autenticado; proyecto de diseño de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add google-labs-code/stitch-skills` — fuente: https://github.com/google-labs-code/stitch-skills/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Conecta Stitch y pide una sola pantalla a partir de un brief antes de construir una app completa Éxito: Puedes revisar diseño y recursos devueltos
-- **Combina con:** `codex` [20/terminal], `claude-code` [20/terminal], `gemini-cli` [20/terminal], `stitch-sdk` [9/ia-ui], `taste-skill`
-- **Riesgos y avisos:** Documenta plugins Codex y Claude e instalación manual para Antigravity; compatibilidad de skills no elimina autenticación ni límites del servicio.
-
 ### genjutsu (`genjutsu`)
 
 - **Repo:** https://github.com/AThevon/genjutsu · MIT · nivel 2 · 55/100
@@ -201,21 +201,25 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `gsap` [26/animacion], `three.js` [26/animacion]
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). El autor desarrolla en Claude Code; las pruebas de Claude.ai son acotadas y no hay evidencia equivalente para todos los hosts anunciados o posibles.
 
-### 3dviz-pro-max (`3dviz-pro-max`)
+### blender-skills (`blender-skills`)
 
-- **Repo:** https://github.com/viettranx/3dviz-pro-max · MIT · nivel 2 · 53/100 · recomendado en «Skills de visualización 3D»
-- **Qué es:** Skill independiente (MIT) de viettranx para visualización 3D creativa; la promociona también el README de ui-ux-pro-max-skill. Sin releases; último cambio en septiembre de 2026.
-- **Cuándo elegirlo:** Casos: Preparar una visualización de producto; Crear una escena explicativa.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Codex o Claude Code; Three.js o Blender según ruta; brief y escena pequeña; hardware prerequisites; API de IA: no; Codex o Claude Code; Three.js o Blender según ruta; brief y escena pequeña.
-- **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add viettranx/3dviz-pro-max` — fuente: https://github.com/viettranx/3dviz-pro-max/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Elige una receta sencilla y compara el render con un criterio de composición explícito Éxito: Puedes inspeccionar escena y resultados del ejemplo
-- **Combina con:** `three.js` [26/animacion], `claude-code` [20/terminal], `codex` [20/terminal], `blender` [26/creacion-3d], `globalbuildingatlas` [10/geoespacial]
-- **Alternativas:** `threejs-skills`
-- **Riesgos y avisos:** Alternativa (elige una): threejs-skills. El video de cabecera es material previo del autor, no una demo de la skill (lo aclara el README). El autor separa demostraciones históricas, validación de plugins y pruebas de ejecución; no se debe atribuir todo video promocional a una prueba de la skill.
+- **Repo:** https://github.com/arjun988/blender-skills · MIT · nivel 2 · 52/100
+- **Qué es:** Paquete de 94 skills (MIT) de arjun988 para artistas de Blender, que se presenta como un equipo de arte técnico senior. Sin releases; su ficha en el marketplace de Anthropic estaba en revisión según el README.
+- **Cuándo elegirlo:** Casos: Preparar un objeto para un juego; Revisar un pipeline de assets 3D.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Blender; agente; conexión MCP o scripting; escena de prueba; hardware prerequisites; API de IA: no; Blender; agente; conexión MCP o scripting; escena de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/arjun988/blender-skills/blob/main/README.md
+
+  ```bash
+  git clone https://github.com/arjun988/blender-skills.git
+  cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/
+  ```
+- **Primera prueba propuesta (no ejecutada):** Prueba un blockout sencillo y revisa objetos y escala antes de exportar Éxito: Puedes abrir y editar la escena generada
+- **Combina con:** `blender-mcp` [5/servidores], `blender` [26/creacion-3d], `claude-code` [20/terminal]
+- **Riesgos y avisos:** Documenta Claude Code y Codex; instalar instrucciones no instala ni autentica automáticamente el servidor Blender MCP.
 
 ### threejs-skills (`threejs-skills`)
 
-- **Repo:** https://github.com/CloudAI-X/threejs-skills · MIT · nivel 2 · 53/100 · alternativa en «Skills de visualización 3D»
+- **Repo:** https://github.com/CloudAI-X/threejs-skills · MIT · nivel 2 · 52/100 · recomendado en «Skills de visualización 3D»
 - **Qué es:** Archivos de skill (MIT) de CloudAI-X que dan a Claude Code conocimiento actual y verificado de three.js. Sin releases; último cambio en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una escena web; Revisar migraciones de Three.js.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o host compatible a evaluar; proyecto Three.js; versión definida; hardware prerequisites; API de IA: no; Claude Code o host compatible a evaluar; proyecto Three.js; versión definida.
@@ -224,6 +228,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `three.js` [26/animacion], `react-three-fiber` [26/animacion], `claude-code` [20/terminal]
 - **Alternativas:** `3dviz-pro-max`
 - **Riesgos y avisos:** Alternativa (elige una): 3dviz-pro-max. La guía e instalación manual se centran en Claude Code; usar Skills CLI no demuestra que todas las convenciones se apliquen sin cambios en otros hosts.
+
+### 3dviz-pro-max (`3dviz-pro-max`)
+
+- **Repo:** https://github.com/viettranx/3dviz-pro-max · MIT · nivel 2 · 51/100 · alternativa en «Skills de visualización 3D»
+- **Qué es:** Skill independiente (MIT) de viettranx para visualización 3D creativa; la promociona también el README de ui-ux-pro-max-skill. Sin releases; último cambio en septiembre de 2026.
+- **Cuándo elegirlo:** Casos: Preparar una visualización de producto; Crear una escena explicativa.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Codex o Claude Code; Three.js o Blender según ruta; brief y escena pequeña; hardware prerequisites; API de IA: no; Codex o Claude Code; Three.js o Blender según ruta; brief y escena pequeña.
+- **Instalación (documentada en la fuente; no ejecutada):** `/plugin marketplace add viettranx/3dviz-pro-max` — fuente: https://github.com/viettranx/3dviz-pro-max/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Elige una receta sencilla y compara el render con un criterio de composición explícito Éxito: Puedes inspeccionar escena y resultados del ejemplo
+- **Combina con:** `three.js` [26/animacion], `claude-code` [20/terminal], `codex` [20/terminal], `blender` [26/creacion-3d], `globalbuildingatlas` [10/geoespacial]
+- **Alternativas:** `threejs-skills`
+- **Riesgos y avisos:** Alternativa (elige una): threejs-skills. El video de cabecera es material previo del autor, no una demo de la skill (lo aclara el README). El autor separa demostraciones históricas, validación de plugins y pruebas de ejecución; no se debe atribuir todo video promocional a una prueba de la skill.
 
 ### gsap-skills (`gsap-skills`)
 
@@ -248,36 +264,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ui-ux-pro-max-skill`, `taste-skill`, `impeccable`
 - **Riesgos y avisos:** Alternativas (elige una): ui-ux-pro-max-skill, taste-skill, impeccable. El propio README cita a impeccable como referencia. Documenta Claude Code y Codex; no contiene todos los archivos de imagen y descargar una fotografía exige respetar su licencia individual.
 
-### blender-skills (`blender-skills`)
-
-- **Repo:** https://github.com/arjun988/blender-skills · MIT · nivel 2 · 48/100
-- **Qué es:** Paquete de 94 skills (MIT) de arjun988 para artistas de Blender, que se presenta como un equipo de arte técnico senior. Sin releases; su ficha en el marketplace de Anthropic estaba en revisión según el README.
-- **Cuándo elegirlo:** Casos: Preparar un objeto para un juego; Revisar un pipeline de assets 3D.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Blender; agente; conexión MCP o scripting; escena de prueba; hardware prerequisites; API de IA: no; Blender; agente; conexión MCP o scripting; escena de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/arjun988/blender-skills/blob/main/README.md
-
-  ```bash
-  git clone https://github.com/arjun988/blender-skills.git
-  cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/
-  ```
-- **Primera prueba propuesta (no ejecutada):** Prueba un blockout sencillo y revisa objetos y escala antes de exportar Éxito: Puedes abrir y editar la escena generada
-- **Combina con:** `blender-mcp` [5/servidores], `blender` [26/creacion-3d], `claude-code` [20/terminal]
-- **Riesgos y avisos:** Documenta Claude Code y Codex; instalar instrucciones no instala ni autentica automáticamente el servidor Blender MCP.
-
-### design-dna (`design-dna`)
-
-- **Repo:** https://github.com/zanwei/design-dna · MIT · nivel 2 · 46/100
-- **Qué es:** Skill de agente (MIT) de zanwei para extraer, estructurar y aplicar la identidad visual de un diseño como «ADN de diseño» legible por máquina. Sin releases; último cambio en agosto de 2026.
-- **Cuándo elegirlo:** Casos: Documentar un estilo existente; Aplicar una identidad a una pantalla nueva.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente; referencias visuales con permiso de uso; hardware prerequisites; API de IA: no; Node; agente; referencias visuales con permiso de uso.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add zanwei/design-dna` — fuente: https://github.com/zanwei/design-dna/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Extrae tokens de una captura propia y compara el resultado con sus colores medidos Éxito: Puedes separar medidas de interpretación del estilo
-- **Combina con:** `claude-code` [20/terminal], `design.md`, `figma-context-mcp` [5/servidores]
-- **Riesgos y avisos:** Extraer la identidad de webs ajenas puede plantear problemas de propiedad intelectual. Sigue Agent Skills y el instalador soportado; cuantificar colores no convierte toda interpretación visual en una medida exacta.
-
 ### threejs-game-skills (`threejs-game-skills`)
 
-- **Repo:** https://github.com/majidmanzarpour/threejs-game-skills · MIT · nivel 2 · 44/100
+- **Repo:** https://github.com/majidmanzarpour/threejs-game-skills · MIT · nivel 2 · 45/100
 - **Qué es:** Paquete de nueve skills (MIT) de Majid Manzarpour para Codex y Claude Code, centrado en crear juegos de navegador con Three.js. Sin releases; último cambio en septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Prototipar un juego de navegador; Añadir QA a una escena Three.js.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Codex o Claude Code; Node; navegador; brief de juego pequeño; hardware prerequisites; API de IA: opcional; Codex o Claude Code; Node; navegador; brief de juego pequeño.
@@ -286,20 +275,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `three.js` [26/animacion], `codex` [20/terminal], `claude-code` [20/terminal], `pixelfx` [26/animacion], `planck-js` [26/simulacion], `react-three-rapier` [26/simulacion]
 - **Riesgos y avisos:** Las claves opcionales nunca deben ir en el código del navegador (lo advierte el README). El pack sirve a Codex y Claude Code; los recursos locales o procedurales son alternativas explícitas y no prueban que el modelo del agente sea local.
 
-### dream-loop (`dream-loop`)
-
-- **Repo:** https://github.com/achimala/dream-loop · MIT · nivel 2 · 42/100
-- **Qué es:** Skill de agente (MIT) de achimala (@anshuc) para construir juegos, apps o escenas con visuales de alto nivel. Sin releases; probada solo con GPT-6 Astra en Codex según su README.
-- **Cuándo elegirlo:** Casos: Prototipar una escena 3D; Comparar dirección visual de un juego.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con visión y generación de imagen; Blender para modelado propio; presupuesto; hardware prerequisites; API de IA: opcional; Agente con visión y generación de imagen; Blender para modelado propio; presupuesto.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add achimala/dream-loop` — fuente: https://github.com/achimala/dream-loop/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Prepara una escena pequeña y compara la captura con una referencia antes de iterar Éxito: Puedes identificar una mejora concreta por iteración
-- **Combina con:** `codex` [20/terminal], `blender` [26/creacion-3d], `blender-mcp` [5/servidores]
-- **Riesgos y avisos:** Cada iteración genera imágenes y capturas: el coste de tokens puede ser alto. El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados.
-
 ### motion-design-skill (`motion-design-skill`)
 
-- **Repo:** https://github.com/LottieFiles/motion-design-skill · MIT · nivel 2 · 41/100
+- **Repo:** https://github.com/LottieFiles/motion-design-skill · MIT · nivel 2 · 44/100
 - **Qué es:** Skill de LottieFiles (MIT) con principios universales de diseño de movimiento para agentes; parte de la filosofía y no depende de la implementación. Sin releases; último cambio en mayo de 2026.
 - **Cuándo elegirlo:** Casos: Planificar movimiento de un componente; Revisar una transición de interfaz.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; interacción y propósito definidos; hardware prerequisites; API de IA: no; Agente con skills; interacción y propósito definidos.
@@ -308,16 +286,38 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `gsap` [26/animacion], `motion` [26/animacion], `animejs` [26/animacion], `gsap-skills`, `scenejs` [26/animacion]
 - **Riesgos y avisos:** Son principios de motion design portables y no una librería de animación instalada por sí sola.
 
+### design-dna (`design-dna`)
+
+- **Repo:** https://github.com/zanwei/design-dna · MIT · nivel 2 · 42/100
+- **Qué es:** Skill de agente (MIT) de zanwei para extraer, estructurar y aplicar la identidad visual de un diseño como «ADN de diseño» legible por máquina. Sin releases; último cambio en agosto de 2026.
+- **Cuándo elegirlo:** Casos: Documentar un estilo existente; Aplicar una identidad a una pantalla nueva.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node; agente; referencias visuales con permiso de uso; hardware prerequisites; API de IA: no; Node; agente; referencias visuales con permiso de uso.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add zanwei/design-dna` — fuente: https://github.com/zanwei/design-dna/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Extrae tokens de una captura propia y compara el resultado con sus colores medidos Éxito: Puedes separar medidas de interpretación del estilo
+- **Combina con:** `claude-code` [20/terminal], `design.md`, `figma-context-mcp` [5/servidores]
+- **Riesgos y avisos:** Extraer la identidad de webs ajenas puede plantear problemas de propiedad intelectual. Sigue Agent Skills y el instalador soportado; cuantificar colores no convierte toda interpretación visual en una medida exacta.
+
+### dream-loop (`dream-loop`)
+
+- **Repo:** https://github.com/achimala/dream-loop · MIT · nivel 2 · 40/100
+- **Qué es:** Skill de agente (MIT) de achimala (@anshuc) para construir juegos, apps o escenas con visuales de alto nivel. Sin releases; probada solo con GPT-6 Astra en Codex según su README.
+- **Cuándo elegirlo:** Casos: Prototipar una escena 3D; Comparar dirección visual de un juego.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente con visión y generación de imagen; Blender para modelado propio; presupuesto; hardware prerequisites; API de IA: opcional; Agente con visión y generación de imagen; Blender para modelado propio; presupuesto.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add achimala/dream-loop` — fuente: https://github.com/achimala/dream-loop/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Prepara una escena pequeña y compara la captura con una referencia antes de iterar Éxito: Puedes identificar una mejora concreta por iteración
+- **Combina con:** `codex` [20/terminal], `blender` [26/creacion-3d], `blender-mcp` [5/servidores]
+- **Riesgos y avisos:** Cada iteración genera imágenes y capturas: el coste de tokens puede ser alto. El autor solo declara pruebas con Codex en la configuración indicada; otros modelos se proponen como posibles y no como verificados.
+
 ### Creative Architect (`creative-architect`)
 
-- **Repo:** https://github.com/Hainrixz/creative-architect · MIT · nivel 1 · 40/100
+- **Repo:** https://github.com/soyenriquerocha/creative-architect · MIT · nivel 1 · 39/100
 - **Qué es:** Plugin para Claude Code (MIT) de Hainrixz, documentado en español, que actúa como director de arte y productor de imagen y video con IA.
 - **Cuándo elegirlo:** Casos: Preparar una foto de producto; Planificar un anuncio UGC.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto; hardware prerequisites; API de IA: opcional; Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Hainrixz/creative-architect/blob/main/README.md
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/soyenriquerocha/creative-architect/blob/main/README.md
 
   ```text
-  /plugin marketplace add Hainrixz/creative-architect
+  /plugin marketplace add soyenriquerocha/creative-architect
   /plugin install creative-architect@creative-architect
   ```
 - **Primera prueba propuesta (no ejecutada):** Prepara la dirección de arte y revisa modelo, coste y referencia antes de generar una pieza Éxito: Puedes identificar proveedor y resultado y decidir una iteración concreta
@@ -326,7 +326,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Humanizer (`humanizer`)
 
-- **Repo:** https://github.com/blader/humanizer · MIT · nivel 1 · 70/100 · recomendado en «Skills para quitar el tono de IA a los textos»
+- **Repo:** https://github.com/blader/humanizer · MIT · nivel 1 · 71/100 · recomendado en «Skills para quitar el tono de IA a los textos»
 - **Qué es:** Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.
 - **Cuándo elegirlo:** Casos: Mejorar claridad de un correo; Revisar prosa repetitiva.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; texto propio breve; hardware prerequisites; API de IA: no; Agente con skills; texto propio breve.
@@ -338,7 +338,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### i-have-adhd (`i-have-adhd`)
 
-- **Repo:** https://github.com/ayghri/i-have-adhd · MIT · nivel 2 · 66/100
+- **Repo:** https://github.com/ayghri/i-have-adhd · MIT · nivel 2 · 67/100
 - **Qué es:** Skill/plugin de código abierto (MIT) de ayghri que hace las respuestas de los asistentes de código más directas («apto para TDAH, sin diagnóstico necesario»).
 - **Cuándo elegirlo:** Casos: Reducir distracciones en instrucciones; Organizar una explicación de trabajo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente soportado; preferencia personal de presentación; hardware prerequisites; API de IA: no; Agente soportado; preferencia personal de presentación.
@@ -359,20 +359,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `humanizer`
 - **Riesgos y avisos:** Alternativa (elige una): humanizer. Sus reglas son estrictas (por ejemplo, elimina todos los adverbios) y pueden aplanar el estilo. Documenta instalación en Claude Code y uso de instrucciones en otros LLM; no acredita plugins específicos para Codex o Antigravity.
 
-### scientific-agent-skills (`scientific-agent-skills`)
-
-- **Repo:** https://github.com/K-Dense-AI/scientific-agent-skills · MIT · nivel 2 · 73/100
-- **Qué es:** Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills.
-- **Cuándo elegirlo:** Casos: Explorar un dataset científico; Preparar una revisión bibliográfica.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra; hardware prerequisites; API de IA: opcional; Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add K-Dense-AI/scientific-agent-skills` — fuente: https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Elige una skill de análisis y verifica dependencias y fuentes con un dataset educativo Éxito: Puedes reproducir un resultado pequeño y revisar las referencias
-- **Combina con:** `claude-code` [20/terminal], `open-notebook` [8/notebooklm], `anthropic-skills` [2/catalogos], `openai-math` [19/guias]
-- **Riesgos y avisos:** Las integraciones de laboratorio requieren cuentas propias en cada plataforma. Ahora se llama Scientific Agent Skills y admite Claude Code, Codex y Antigravity; la biblioteca no valida por sí sola conclusiones científicas ni autoriza….
-
 ### Marketing Skills (`marketingskills`)
 
-- **Repo:** https://github.com/coreyhaines31/marketingskills · MIT · nivel 1 · 72/100
+- **Repo:** https://github.com/coreyhaines31/marketingskills · MIT · nivel 1 · 73/100
 - **Qué es:** Colección de skills de marketing para agentes de IA, de Corey Haines (agencia Conversion Factory), MIT y financiada por «Verified Partners» declarados.
 - **Cuándo elegirlo:** Casos: Revisar el texto de una landing; Preparar un plan de medición.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas; hardware prerequisites; API de IA: opcional; Agente con skills; brief comercial; datos de prueba; cuentas externas solo si las conectas.
@@ -381,9 +370,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `posthog` [10/producto], `mautic` [18/marketing], `open-seo` [18/marketing], `humanizer` [27/escritura], `linkedin-agent-skill`
 - **Riesgos y avisos:** Algunas herramientas recomendadas son socios que financian el proyecto; lo declara en su registro. Compatible con Agent Skills; instalar desde una sesión de agente puede elegir una carpeta compartida distinta de .claude y requiere comprobar descubrimiento.
 
+### scientific-agent-skills (`scientific-agent-skills`)
+
+- **Repo:** https://github.com/K-Dense-AI/scientific-agent-skills · MIT · nivel 2 · 72/100
+- **Qué es:** Colección MIT de 177 skills científicas y de investigación de K-Dense (antes Claude Scientific Skills), compatible con cualquier agente que siga el estándar Agent Skills.
+- **Cuándo elegirlo:** Casos: Explorar un dataset científico; Preparar una revisión bibliográfica.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra; hardware prerequisites; API de IA: opcional; Agente compatible; herramienta y skill elegidas; datos no sensibles de muestra.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx skills add K-Dense-AI/scientific-agent-skills` — fuente: https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Elige una skill de análisis y verifica dependencias y fuentes con un dataset educativo Éxito: Puedes reproducir un resultado pequeño y revisar las referencias
+- **Combina con:** `claude-code` [20/terminal], `open-notebook` [8/notebooklm], `anthropic-skills` [2/catalogos], `openai-math` [19/guias]
+- **Riesgos y avisos:** Las integraciones de laboratorio requieren cuentas propias en cada plataforma. Ahora se llama Scientific Agent Skills y admite Claude Code, Codex y Antigravity; la biblioteca no valida por sí sola conclusiones científicas ni autoriza….
+
 ### claude-seo (`claude-seo`)
 
-- **Repo:** https://github.com/AgriciDaniel/claude-seo · MIT · nivel 2 · 67/100
+- **Repo:** https://github.com/AgriciDaniel/claude-seo · MIT · nivel 2 · 68/100
 - **Qué es:** Plugin SEO gratuito y de código abierto (MIT) para Claude Code, de AgriciDaniel. Incluye 29 subskills y 20 agentes especialistas.
 - **Cuándo elegirlo:** Casos: Preparar una auditoría SEO inicial; Revisar indexabilidad de una landing.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python 3.11–3.14; web propia; dependencias de navegador; hardware prerequisites; API de IA: opcional; Claude Code; Python 3.11–3.14; web propia; dependencias de navegador.
@@ -400,7 +400,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### The Agency (agency-agents) (`agency-agents`)
 
-- **Repo:** https://github.com/msitarzewski/agency-agents · MIT · nivel 1 · 66/100
+- **Repo:** https://github.com/msitarzewski/agency-agents · MIT · nivel 1 · 65/100
 - **Qué es:** Colección MIT de personalidades de agentes especializados («The Agency») de msitarzewski, surgida de un hilo de Reddit. Sin releases; tiene app de escritorio aparte para instalarla.
 - **Cuándo elegirlo:** Casos: Seleccionar un perfil de frontend; Revisar un brief de marketing.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible o app del catálogo; encargo concreto; hardware prerequisites; API de IA: no; Agente compatible o app del catálogo; encargo concreto.
@@ -412,17 +412,27 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Knowledge Work Plugins (`knowledge-work-plugins`)
 
-- **Repo:** https://github.com/anthropics/knowledge-work-plugins · Apache-2.0 · nivel 2 · 61/100
-- **Qué es:** Añade a Claude flujos de trabajo por especialidad, como preparar reuniones de ventas, revisar datos y organizar soporte.
-- **Cuándo elegirlo:** Casos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM. Evítalo si no usas un agente compatible con skills.
+- **Repo:** https://github.com/anthropics/knowledge-work-plugins · Apache-2.0 · nivel 2 · 62/100
+- **Qué es:** Una colección de complementos para Claude organizada por funciones de trabajo, como ventas y soporte.
+- **Cuándo elegirlo:** Buscas un procedimiento de ventas o soporte que puedas probar con información ficticia. Evítalo si necesitas consultar un sistema interno cuyo conector aún no tienes autorizado.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; API de IA: no; Claude Cowork o Claude Code y, solo para conectores, cuentas de prueba y permisos limitados..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://claude.com/plugins
-- **Primera prueba propuesta (no ejecutada):** Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia. Éxito: Claude devuelve objetivos y preguntas sin conectarse a sistemas reales.
-- **Riesgos y avisos:** El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado.
+- **Primera prueba propuesta (no ejecutada):** Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia. Éxito: El resumen distingue los objetivos de la reunión y las preguntas pendientes sobre la empresa ficticia.
+- **Riesgos y avisos:** El anfitrión consume su propio plan; los conectores de trabajo pueden requerir otra cuenta. Revisa cada plugin por separado. La revisión fue documental.
+
+### Claude Ads (`claude-ads`)
+
+- **Repo:** https://github.com/AgriciDaniel/claude-ads · MIT · nivel 2 · 56/100
+- **Qué es:** Un conjunto de instrucciones de auditoría publicitaria para Claude Code.
+- **Cuándo elegirlo:** Quieres revisar un informe de campaña antes de decidir qué cambios autorizar. Evítalo si esperas que un informe por sí solo modifique anuncios o presupuestos.
+- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python, pyproject.toml, requirements.txt; API de IA: no; Claude Code, una cuenta de prueba y Python 3.11 o 3.12 si activas dependencias gestionadas..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/AgriciDaniel/claude-ads/blob/fc3908e786c318776df89a3a098333da377364be/README.md
+- **Primera prueba propuesta (no ejecutada):** Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas. Éxito: Para cada hallazgo puedes localizar la métrica que lo respalda o el dato que falta para confirmarlo.
+- **Riesgos y avisos:** Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra.
 
 ### financial-services (`financial-services`)
 
-- **Repo:** https://github.com/anthropics/financial-services · Apache-2.0 · nivel 2 · 58/100
+- **Repo:** https://github.com/anthropics/financial-services · Apache-2.0 · nivel 2 · 56/100
 - **Qué es:** Repositorio oficial de Anthropic (Apache 2.0) con agentes de referencia, skills y conectores de datos para servicios financieros. Activo, sin releases; advierte que nada en él es asesoría financiera, legal o fiscal.
 - **Cuándo elegirlo:** Casos: Preparar un análisis de empresa; Estudiar conciliación de registros ficticios.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Cowork; datos financieros ficticios; acceso a conectores si los usas; hardware prerequisites; API de IA: opcional; Claude Code o Cowork; datos financieros ficticios; acceso a conectores si los usas.
@@ -439,19 +449,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `anthropic-skills` [2/catalogos], `claude-agent-sdk-python` [3/py]
 - **Riesgos y avisos:** Los conectores de datos de socios requieren licencias propias de esos proveedores. Los conectores y cookbooks tienen rutas diferentes; no incluye datos financieros premium ni convierte resultados en asesoría validada.
 
-### Claude Ads (`claude-ads`)
-
-- **Repo:** https://github.com/AgriciDaniel/claude-ads · MIT · nivel 2 · 57/100
-- **Qué es:** Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.
-- **Cuándo elegirlo:** Casos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas. Evítalo si no usas un agente compatible con skills.
-- **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python, pyproject.toml, requirements.txt; API de IA: no; Claude Code, una cuenta de prueba y Python 3.11 o 3.12 si activas dependencias gestionadas..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/AgriciDaniel/claude-ads/blob/fc3908e786c318776df89a3a098333da377364be/README.md
-- **Primera prueba propuesta (no ejecutada):** Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas. Éxito: El informe separa hallazgos, evidencia y datos que faltan.
-- **Riesgos y avisos:** Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra.
-
 ### instagram-agent-skill (`instagram-agent-skill`)
 
-- **Repo:** https://github.com/Jakeschincariol/instagram-agent-skill · MIT · nivel 2 · 55/100 · recomendado en «Skills para redes sociales»
+- **Repo:** https://github.com/Jakeschincariol/instagram-agent-skill · MIT · nivel 2 · 56/100 · recomendado en «Skills para redes sociales»
 - **Qué es:** Trece skills de Claude (MIT) de Jake Schincariol para gestionar una cuenta de Instagram, sin registro ni clave de API. Sin releases; último cambio en septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Preparar un Reel; Revisar un caption.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude o Claude Code; brief de contenido; Python para utilidades opcionales; hardware prerequisites; API de IA: no; Claude o Claude Code; brief de contenido; Python para utilidades opcionales.
@@ -497,17 +497,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Shopify AI Toolkit (`shopify-ai-toolkit`)
 
-- **Repo:** https://github.com/Shopify/Shopify-AI-Toolkit · MIT · nivel 2 · 48/100
-- **Qué es:** Aporta guías y herramientas de Shopify para asistir el desarrollo de temas y aplicaciones con fuentes del fabricante.
-- **Cuándo elegirlo:** Casos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo. Evítalo si no usas un agente compatible con skills.
+- **Repo:** https://github.com/Shopify/Shopify-AI-Toolkit · MIT · nivel 2 · 47/100
+- **Qué es:** Un conjunto de herramientas y guías de Shopify para asistentes de desarrollo.
+- **Cuándo elegirlo:** Estás creando un tema o una aplicación y necesitas contrastar una decisión con la documentación de Shopify. Evítalo si quieres operar una tienda real sin configurar sus cuentas y permisos.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); JavaScript, package.json; API de IA: no; Un cliente admitido y, si consultas una tienda, una cuenta de desarrollo con alcance mínimo..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Shopify/Shopify-AI-Toolkit/blob/0388268a61051d1e8400996a58b0e3590c1e1500/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación. Éxito: El asistente enlaza la guía de Shopify o devuelve la estructura esperada para el ejemplo.
+- **Primera prueba propuesta (no ejecutada):** Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación. Éxito: Puedes seguir el enlace a la documentación o comparar la estructura propuesta con el ejemplo de Shopify.
 - **Riesgos y avisos:** El README declara telemetría activada por defecto y documenta desactivarla. Operar tiendas y usar modelos puede requerir cuentas o planes separados.
 
 ### Arcads AI Video Skill Pack (`arcads-claude-code`)
 
-- **Repo:** https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial · MIT · nivel 2 · 36/100
+- **Repo:** https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial · MIT · nivel 2 · 37/100
 - **Qué es:** Paquete de skills (MIT) de «Mr. Paid Social» para crear videos e imágenes publicitarios con la cuenta de Arcads desde Claude Code o Cursor. El README usa enlaces de afiliado y promociona una comunidad de pago.
 - **Cuándo elegirlo:** Casos: Prototipar un anuncio vertical; Preparar variantes de una imagen de producto.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP), requiere clave de API; Claude Code o Cursor; cuenta y acceso API Arcads; presupuesto de generación; hardware prerequisites; API de IA: sí; Claude Code o Cursor; cuenta y acceso API Arcads; presupuesto de generación.
@@ -523,7 +523,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### skills (`minimalist-entrepreneur-skills`)
 
-- **Repo:** https://github.com/slavingia/skills · — · nivel 2 · 36/100
+- **Repo:** https://github.com/slavingia/skills · — · nivel 2 · 35/100
 - **Qué es:** Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`.
 - **Cuándo elegirlo:** Casos: Explorar un problema de cliente; Preparar preguntas de validación.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; idea de negocio; supuestos escritos; hardware prerequisites; API de IA: no; Claude Code; idea de negocio; supuestos escritos.

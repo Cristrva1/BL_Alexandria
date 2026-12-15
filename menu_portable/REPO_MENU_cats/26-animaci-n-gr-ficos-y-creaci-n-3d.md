@@ -393,10 +393,10 @@ Seguir la instalación original: https://github.com/NVlabs/motionbricks/blob/54f
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Completar fotogramas entre dos poses de un personaje de prueba.; Comparar un giro de personaje con dos recorridos virtuales.
-**Evita si:** no quieres preparar modelos, dependencias y hardware propios
+**Elige si:** quieres estudiar el paso entre dos poses de un personaje en una escena de prueba
+**Evita si:** necesitas redistribuir los modelos y movimientos sin comprobar sus licencias por separado
 **Primera prueba propuesta:** Sigue Setup y abre el ejemplo de poses recomendado con sus pesos autorizados.
-**Qué comprobar:** Ves el movimiento entre las poses y puedes revisar cambios de trayectoria.
+**Qué comprobar:** La escena muestra la transición entre las poses elegidas y puedes seguir la trayectoria del personaje.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `mujoco`
@@ -452,10 +452,10 @@ Seguir la instalación original: https://open-reality.io/mcp
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Explorar un objeto propio grabado desde varios ángulos.; Comprobar la representación 3D de un elemento de una escena de ejemplo.
-**Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP
+**Elige si:** quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena
+**Evita si:** solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js
 **Primera prueba propuesta:** Prueba primero un ejemplo de escena y distingue si lo procesa el servidor propio o el servicio alojado.
-**Qué comprobar:** Puedes abrir la escena o consultar un elemento sin compartir datos privados.
+**Qué comprobar:** Puedes localizar un elemento de la escena de ejemplo e identificar dónde se procesó la reconstrucción.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `openscad`
@@ -782,10 +782,10 @@ Seguir la instalación original: https://github.com/google-deepmind/robotics-ant
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio
+**Evita si:** tu objetivo es controlar directamente un dispositivo físico
 **Primera prueba propuesta:** Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo.
-**Qué comprobar:** Se observa el comportamiento de la escena virtual y queda un resultado que puedes comparar.
+**Qué comprobar:** Puedes identificar la posición inicial y final de un objeto de la escena sin conectar un dispositivo físico.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `scenejs`
@@ -872,10 +872,10 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar el encuadre de una escena y su referencia.; Estudiar cómo combinar geometría y textura en una recreación sencilla.
-**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Elige si:** quieres aprender a reconstruir manualmente un encuadre y entender sus decisiones visuales
+**Evita si:** necesitas convertir automáticamente cualquier video en una escena 3D
 **Primera prueba propuesta:** Abre el caso y localiza un punto de vista reconstruido para compararlo con su referencia.
-**Qué comprobar:** Puedes identificar una diferencia visible y el principio que la guía usa para reducirla.
+**Qué comprobar:** Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `warp`

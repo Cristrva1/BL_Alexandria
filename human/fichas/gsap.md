@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,8 +53,8 @@ Grupo **Animación web en JavaScript**: GSAP ocupa la posición 3 de 3 (alternat
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [motion](motion.md) ⭐ recomendado | 77 | Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas. |
-| 2 | [Anime.js](animejs.md) | 61 | Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera. |
-| 3 | **GSAP** (esta ficha) | 55 | Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI. |
+| 2 | [Anime.js](animejs.md) | 63 | Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera. |
+| 3 | **GSAP** (esta ficha) | 53 | Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI. |
 
 ## Acceso, coste y equipo
 

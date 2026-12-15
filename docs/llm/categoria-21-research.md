@@ -19,9 +19,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `deer-flow` | Super-agente open-source que orquesta sub-agentes, memoria y sandboxes con… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `gpt-researcher` | Agente autónomo que investiga en línea y consolida reportes citados y… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | recomendado |
+| `gpt-researcher` | Agente autónomo que investiga en línea y consolida reportes citados y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | recomendado |
 | `storm` | Sistema de Stanford que investiga un tema en la web y escribe un informe largo… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
-| `local-deep-research` | Agente de investigación que combina buscadores, documentos y modelos locales o… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `local-deep-research` | Agente de investigación que combina buscadores, documentos y modelos locales o… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `autoresearch` | Experimento para iterar sobre entrenamiento de nanochat con un agente de código… | 3 Avanzado | 45 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -47,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### gpt-researcher (`gpt-researcher`)
 
-- **Repo:** https://github.com/assafelovic/gpt-researcher · Apache-2.0 · nivel 2 · 61/100 · recomendado en «Agentes de investigación autónoma»
+- **Repo:** https://github.com/assafelovic/gpt-researcher · Apache-2.0 · nivel 2 · 65/100 · recomendado en «Agentes de investigación autónoma»
 - **Qué es:** GPT Researcher, agente open source de investigación profunda en web y documentos locales, de @assafelovic. Licencia Apache-2.0. Existe desde 2023; última versión: v3.8.0 (9 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Preparar un informe de mercado con fuentes; Investigar documentación técnica.
 - **Requisitos:** nivel 2: preparación media; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta; hardware prerequisites; API de IA: opcional; Python 3.11+; proveedor y buscador; cliente MCP solo si eliges esa ruta.
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### local-deep-research (`local-deep-research`)
 
-- **Repo:** https://github.com/LearningCircuit/local-deep-research · MIT · nivel 2 · 55/100 · alternativa en «Agentes de investigación autónoma»
+- **Repo:** https://github.com/LearningCircuit/local-deep-research · MIT · nivel 2 · 54/100 · alternativa en «Agentes de investigación autónoma»
 - **Qué es:** Local Deep Research, asistente de investigación agéntica que puede ejecutarse totalmente en local, de LearningCircuit. Licencia MIT. Según su propio README, alcanza ~95 % en SimpleQA (500 preguntas) con Qwen3.6-27B en una RTX 3090; es una…
 - **Cuándo elegirlo:** Casos: Consultar documentos privados; Preparar una revisión bibliográfica.
 - **Requisitos:** nivel 2: preparación media; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo; hardware prerequisites; API de IA: opcional; Modelo local o remoto; buscador; Python o Docker; equipo adecuado al modelo.

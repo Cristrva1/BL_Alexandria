@@ -12,9 +12,11 @@ from typing import Any
 
 from filelock import FileLock
 
-from repo_intelligence.core.access import API_LABELS, COST_LABELS, ROUTE_LABELS, access_facts, access_routes
-
-from repo_intelligence.core.install_mode import install_mode as _install_mode
+from repo_intelligence.core.access import (
+    API_LABELS, COST_LABELS, ROUTE_LABELS, access_facts, access_routes, offline_verified,
+)
+from repo_intelligence.core.catalog import _is_draft, is_public_repo, read_indices
+from repo_intelligence.core.install_mode import HIGH_SETUP, install_mode as _install_mode
 from repo_intelligence.core.taxonomy import goal_memberships
 from repo_intelligence.core.io import read_json, write_json
 from repo_intelligence.core.web_projects import (
@@ -75,7 +77,9 @@ STOPWORDS = {
     "diaria",
     "optimizar",
     "ultralizar",
-    "ultra",
+    "ultra", "util", "utiles", "bueno", "buena", "mejor", "nuevo", "nueva", "algo",
+    "interesante", "genial", "facil", "simple", "sencillo", "ideas", "idea", "cosa",
+    "cualquier", "proyectos", "desarrollar", "construir", "puedo", "ayuda",
 }
 
 DOMAIN_BOOSTS = {
@@ -370,26 +374,55 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
         raise ValueError("El máximo de repositorios debe ser positivo.")
     if access_route and access_route not in ROUTE_LABELS:
         raise ValueError("Unknown access route: " + access_route)
-    scan = read_json(project_root / "ai_index" / "REPOS.scan.json", {"repos": []})
-    detail = read_json(project_root / "ai_index" / "REPOS.detail.json", {"repos": []})
-    winners = read_json(project_root / "ai_index" / "WINNERS.json", {})
+    curated = any((project_root / name).exists() for name in ("INDICE_IA.json", "INDICE_IA.detalle.json"))
+    if curated:
+        compact, detail = read_indices(project_root)
+        repos = compact["repos"]
+        detail_by_id = detail["repos"]
+        memberships = goal_memberships(compact)
+        discovery = compact.get("discovery", {})
+        winners = {}
+    else:
+        # Standalone analysis only. Never let a previous scan expand or override a catalog.
+        repos = read_json(project_root / "ai_index" / "REPOS.scan.json", {"repos": []})["repos"]
+        detail = read_json(project_root / "ai_index" / "REPOS.detail.json", {"repos": []})
+        detail_by_id = {item["id"]: item for item in detail.get("repos", [])}
+        discovery = {}
+        winners = read_json(project_root / "ai_index" / "WINNERS.json", {})
+    drafts = {repo["id"] for repo in repos if _is_draft(repo, detail_by_id.get(repo["id"], {}))}
     retired = read_json(project_root / "data" / "retired.json", {}).get("repos", [])
     retired_ids = {entry["id"] for entry in retired}
     retired_github_ids = {entry["github_id"] for entry in retired if entry.get("github_id")}
     retired_names = {entry["gh"].lower() for entry in retired if entry.get("gh")}
-    detail_by_id = {item["id"]: item for item in detail.get("repos", [])}
-    _merge_curated_index(project_root, scan, detail_by_id)
-    discovery = read_json(project_root / "INDICE_IA.json", {}).get("discovery", {})
     task_text = _without_negated_tools(project)
+    offline = bool(OFFLINE_REQUEST.search(task_text))
+    task_text = OFFLINE_REQUEST.sub(" ", task_text)
+    without_key = bool(re.search(r"\bsin (?:una? )?(?:api|clave)\b", task_text))
+    directions = _audio_directions(task_text)
     task_goals = _task_goals(task_text, discovery.get("goals", []))
     effective_tool = _detect_effective_tool(task_text, build_tool)
     intents = _detect_intents(task_text, effective_tool)
     required_capabilities = _infer_required_capabilities(task_text)
     web_project = _web_project_for(task_text) if task_goals <= {"web", "datos"} else None
 
+    if offline or (web_project and drafts.intersection(web_project["repo_ids"])):
+        web_project = None
     scored = []
-    for repo in scan.get("repos", []):
-        candidate = {**repo, **detail_by_id.get(repo["id"], {})}
+    for repo in repos:
+        rid = repo["id"]
+        if rid in drafts or (curated and not is_public_repo(repo)):
+            continue
+        card = detail_by_id.get(rid, {})
+        candidate = {**card, **repo} if curated else {**repo, **card}
+        candidate["name"] = candidate.get("name") or rid
+        if curated:
+            candidate.update(goals=memberships[rid], alt=repo.get("alt", []))
+        if offline and not offline_verified(candidate):
+            continue
+        if without_key and "no_api" not in access_routes(candidate):
+            continue
+        if directions and not directions.intersection(_audio_functions(candidate)):
+            continue
         if candidate.get("alias_of") or candidate.get("cat") == 0 or (candidate.get("audit_guidance") or {}).get("reference_only"):
             continue
         if (candidate["id"] in retired_ids or candidate.get("github_id") in retired_github_ids
@@ -402,9 +435,12 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
         if web_project is None and task_goals and "goals" in candidate and not task_goals.intersection(candidate["goals"]):
             continue
         score, reasons = score_repo(
-            task_text, repo, detail_by_id.get(repo["id"], {}), build_tool=effective_tool,
+            task_text, repo, card, build_tool=effective_tool,
             intents=intents, project_root=project_root,
         )
+        if directions:
+            score += 12 if candidate.get("sub") in directions else 8
+            reasons.append("función de audio documentada para la conversión pedida")
         if score <= 0 and web_project is None:
             continue
         candidate["score"] = score
@@ -419,10 +455,12 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
         selected = _ensure_capability_coverage(required_capabilities, scored, selected, max_repos)
     else:
         scored.sort(key=lambda item: web_project["repo_ids"].index(item["id"]))
-        if access_route:
+        if access_route or without_key:
             web_project = {**web_project, "repo_ids": [item["id"] for item in scored]}
         selected = scored[:max_repos]
     selected = [_enrich_recommendation(item, position=index + 1) for index, item in enumerate(selected)]
+    if drafts:
+        selected = [_without_draft_references(item, drafts) for item in selected]
     capability_coverage = _capability_coverage(required_capabilities, selected)
 
     abstained = web_project is None and not selected
@@ -452,13 +490,15 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
         "capability_coverage": capability_coverage,
         "superguide_file": f"ai_index/SUPERGUIAS/{safe_name}.md",
         "latest_superguide_file": "ai_index/CONTEXT_PACKS/latest.md",
-        "global_tools": global_tools,
+        "source": "catalog" if curated else "local_scan",
+        "offline_requested": offline,
+        "global_tools": [tool for tool in global_tools if tool["id"] not in drafts],
         "recommended_repos": selected,
         "local_project": local_project,
         "docker_local": docker_local,
         "reference_only": reference_only,
         "deferred": deferred,
-        "avoid_by_default": _avoid_by_default(winners),
+        "avoid_by_default": [rid for rid in _avoid_by_default(winners) if rid not in drafts],
     }
     if web_project is not None:
         result["web_project"] = web_project
@@ -486,6 +526,31 @@ def _web_project_for(project: str) -> dict | None:
     return WEB_PROJECTS["informativa"]
 
 
+OFFLINE_REQUEST = re.compile(r"\b(?:off[- ]?line|sin (?:conexion(?: a internet)?|internet|red))\b")
+AUDIO_PATTERNS = {
+    "stt": re.compile(
+        r"\b(?:transcri(?:bir|bo|be|pcion(?:es)?|ba|ban)|stt|asr|speech to text|"
+        r"(?:voz|audio|habla|grabacion|sonido) (?:a|en) texto|texto a partir de (?:voz|audio))\b"
+    ),
+    "tts": re.compile(
+        r"\b(?:tts|text to speech|texto (?:a|en) (?:voz|audio|habla|narracion)|"
+        r"(?:voz|audio|habla) a partir de texto|sintesis de voz|sintetizar voz|narrar|narracion)\b"
+    ),
+}
+
+
+def _audio_directions(text: str) -> set[str]:
+    normalized = re.sub(r"[^a-z0-9]+", " ", _norm_text(text))
+    return {key for key, pattern in AUDIO_PATTERNS.items() if pattern.search(normalized)}
+
+
+def _audio_functions(repo: dict) -> set[str]:
+    # Use primary function metadata. Examples and complementary tools may mention the inverse.
+    if repo.get("sub"):
+        return {repo["sub"]}.intersection(AUDIO_PATTERNS)
+    return set(repo.get("tags", [])).intersection(AUDIO_PATTERNS)
+
+
 def _task_goals(project: str, goals: list[dict]) -> set[str]:
     """Use editorial task metadata before tool-name boosts fill unrelated slots."""
     text = _norm_text(project)
@@ -494,6 +559,9 @@ def _task_goals(project: str, goals: list[dict]) -> set[str]:
         _norm_text(word) not in access_words and _has_phrase(text, _norm_text(word))
         for word in goal.get("keywords", [])
     )}
+    if directions := _audio_directions(text):
+        matched.difference_update({"voz", "narrar"})
+        matched.update("voz" if code == "stt" else "narrar" for code in directions)
     broad = {"skills", "programar", "aprender", "local", "mcp", "web"}
     # Documents can be an input to a presentation rather than the desired product.
     if 'presentaciones' in matched and re.search(r'\b(?:desde|from|a partir de)\s+(?:los\s+|mis\s+)?document',text):
@@ -501,38 +569,19 @@ def _task_goals(project: str, goals: list[dict]) -> set[str]:
     return matched - broad if matched - broad else matched
 
 
-def _merge_curated_index(project_root: Path, scan: dict[str, Any], detail_by_id: dict[str, Any]) -> None:
-    """Completa el escaneo local con el índice curado (INDICE_IA*.json).
-
-    El escaneo solo conoce los repos clonados en disco; el índice curado tiene la
-    biblioteca entera. Así `recommend` funciona aunque no exista el escaneo o
-    aunque falten clones de los repos nuevos.
-    """
-    compact = read_json(project_root / "INDICE_IA.json", {"repos": []})
-    curated_detail = read_json(project_root / "INDICE_IA.detalle.json", {"repos": []})
-    raw_detail = curated_detail.get("repos", {})
-    if isinstance(raw_detail, dict):
-        curated_by_id = {rid: {"id": rid, **item} for rid, item in raw_detail.items()}
-    else:
-        curated_by_id = {item["id"]: item for item in raw_detail}
-    memberships = goal_memberships(compact)
-    known = {item["id"]: item for item in scan.get("repos", [])}
-    repos = scan.setdefault("repos", [])
-    for entry in compact.get("repos", []):
-        if entry.get("alias_of"):
-            continue
-        rid = entry["id"]
-        entry = {**entry, "goals": memberships[rid]}
-        extra = curated_by_id.get(rid, {})
-        # Los modos de los dos índices derivados reflejan la política del escaneo anterior.
-        detail_by_id.get(rid, {}).pop("install_mode", None)
-        if extra:
-            detail_by_id[rid] = {**detail_by_id.get(rid, {}), **extra, "goals": memberships[rid], "alt": entry.get("alt", [])}
-        if rid in known:
-            known[rid].pop("install_mode", None)
-            known[rid].update(entry)
-            continue
-        repos.append({**entry, "alternatives": list(entry.get("alt") or extra.get("alternatives") or [])})
+def _without_draft_references(item: dict, drafts: set[str]) -> dict:
+    """Related entries and editorial rankings may point back to a pending card."""
+    clean = item.copy()
+    for field in ("alt", "alternatives", "combines_with", "combina_con"):
+        if field in clean:
+            clean[field] = [
+                value for value in clean[field] or []
+                if (value.get("id") if isinstance(value, dict) else value) not in drafts
+            ]
+    for field in ("similares", "descripcion_notas"):
+        if field in clean and any(rid in str(clean[field]) for rid in drafts):
+            clean.pop(field)
+    return clean
 
 
 @contextmanager
@@ -569,6 +618,10 @@ def _render_superguide(result: dict[str, Any]) -> str:
     web_project = result.get("web_project")
     route = ROUTE_LABELS.get(result.get("access_route", ""))
     route_note = [f"Ruta de acceso para las fichas. {route}.", ""] if route else []
+    if result.get("source") == "local_scan":
+        route_note.extend(["Análisis de escaneo local sin revisión del catálogo editorial.", ""])
+    if result.get("offline_requested"):
+        route_note.extend(["Se exige una ruta sin conexión verificada. Un modelo local o la ausencia de una clave de API no la garantizan.", ""])
     build_tool = result.get("build_tool", "auto")
     requested_tool = result.get("requested_tool", build_tool)
     tool_note = [f"Herramienta de construcción `{build_tool}` con la opción `--tool {requested_tool}`.", ""] if build_tool != "auto" else []
@@ -844,6 +897,9 @@ def score_repo(
         score += intent_score
         reasons.append(f"encaja con intencion detectada (+{intent_score})")
 
+    # A single incidental word in long prose is not enough evidence for a recommendation.
+    if score == 1 and not any(_has_phrase(_norm_text(repo.get("name") or ""), word) for word in overlap):
+        return 0, []
     # Las preferencias de cliente e instalación solo ordenan coincidencias con el brief.
     if not score:
         return 0, []
@@ -1001,6 +1057,10 @@ def _enrich_recommendation(repo: dict[str, Any], position: int) -> dict[str, Any
     enriched["human_instructions"] = guidance.get("human") or _default_human_instruction(repo)
     enriched["ai_instructions"] = guidance.get("ai") or _default_ai_instruction(repo)
     enriched["caution"] = guidance.get("caution") or _default_caution(repo)
+    if repo.get("setup") in HIGH_SETUP:
+        warning = ("Preparación difícil. Revisa los pasos y las dependencias."
+                   if repo["setup"] == "hard" else "Puede requerir GPU o infraestructura pesada.")
+        enriched["caution"] = f"{warning} {enriched['caution']}"
     return enriched
 
 
@@ -1090,8 +1150,6 @@ def _default_caution(repo: dict[str, Any]) -> str:
         return f"Evitar si {avoid_if}"
     if repo.get("role") in {"skill", "directory"}:
         return "Puede duplicar instrucciones de otros packs; instalar solo piezas concretas."
-    if repo.get("setup") == "heavy":
-        return "Puede requerir GPU o infraestructura pesada."
     return "Validar mantenimiento, permisos y solapamiento antes de instalar."
 
 
@@ -1182,6 +1240,8 @@ def _infer_required_capabilities(project: str) -> Counter[str]:
             if _has_phrase(text, normalized):
                 capabilities[capability] += 2 if " " in normalized else 1
 
+    for direction in _audio_directions(text):
+        capabilities[direction] += 3
     # Signals commonly found in implementation briefs that are easy to miss by raw tag matching.
     if any(_has_phrase(text, phrase) for phrase in ["rag", "retrieval", "brochure", "brochures", "lista de precios", "documentos"]):
         capabilities["docs"] += 2
@@ -1215,7 +1275,7 @@ def _repo_capabilities(repo: dict[str, Any]) -> set[str]:
             ]
         )
     )
-    capabilities: set[str] = set()
+    capabilities = _audio_functions(repo)
     for capability, synonyms in TAG_SYNONYMS.items():
         if any(_has_phrase(haystack, _norm_text(synonym)) for synonym in synonyms):
             capabilities.add(capability)

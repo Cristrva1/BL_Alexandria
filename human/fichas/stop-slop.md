@@ -20,7 +20,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/hardikpandya/
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 40/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 40/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,7 +54,7 @@ Grupo **Skills para quitar el tono de IA a los textos**: Stop Slop ocupa la posi
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Humanizer](humanizer.md) ⭐ recomendado | 70 | Si quieres una primera skill general para revisar y reescribir textos conservando su sentido. |
+| 1 | [Humanizer](humanizer.md) ⭐ recomendado | 71 | Si quieres una primera skill general para revisar y reescribir textos conservando su sentido. |
 | 2 | **Stop Slop** (esta ficha) | 40 | Si prefieres una lista de frases y estructuras a evitar para editar tú mismo, más que una reescritura automática. |
 
 ## Acceso, coste y equipo

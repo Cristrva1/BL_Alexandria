@@ -52,7 +52,7 @@ git diff --check
 
 Comprueba cobertura de todas las fichas nuevas, referencias y fuentes; inspecciona el diff para excluir archivos privados o sin relación. El registro histórico de 679 fichas sigue íntegro; las pruebas permiten crecer y exigen evidencia para todas las fichas actuales. No modifiques las pruebas para ocultar errores.
 
-Solo con validación satisfactoria, crea el commit, sube la rama, abre o actualiza la PR y adjúntala al chat. Revisa la PR y los checks disponibles, comprueba la revisión exacta de su cabecera y fusiónala sin conflictos ni bypass de protecciones. Esta publicación y fusión están autorizadas por la solicitud de actualización diaria.
+Tras revisar los cambios, crea el commit y [valida en local la revisión exacta](PUBLICACION.md). GitHub Actions está desactivado. Solo con validación satisfactoria, sube la rama, abre o actualiza la PR y adjúntala al chat. Revisa la PR y los checks disponibles, comprueba la revisión exacta de su cabecera y fusiónala sin conflictos ni bypass de protecciones. Esta publicación y fusión están autorizadas por la solicitud de actualización diaria.
 
 Espera el resultado del despliegue de Pages correspondiente al commit de `main`; no basta con que la PR esté fusionada. Comprueba anónimamente [el sitio público](https://cristrva1.github.io/BL_Alexandria/): los ids añadidos, sus campos de revisión y el total deben coincidir con `docs/catalog.json`. Verifica también los assets si cambiaron. Al comparar JavaScript, normaliza LF/CRLF, porque Git puede convertir finales de línea en Windows.
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; despliegue con Kubernetes/Helm
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

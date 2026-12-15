@@ -49,20 +49,28 @@ def configurar(repo, comandos, segundos=45):
     )
 
 
-@pytest.fixture
-def proyecto(tmp_path):
-    repo = tmp_path / "origen con espacios"
+@pytest.fixture(scope="module")
+def repositorio_base(tmp_path_factory):
+    """Crea una vez el repositorio de muestra; cada prueba recibe una copia independiente."""
+    repo = tmp_path_factory.mktemp("plantilla") / "origen con espacios"
     (repo / ".claude/hooks").mkdir(parents=True)
     shutil.copy2(ROOT / HOOK, repo / HOOK)
     job = Path(HOOK).with_name("ejecutar_en_job.py")
     shutil.copy2(ROOT / job, repo / job)
-    (tmp_path / "cache").mkdir()
     (repo / "control.cjs").write_text(CONTROL, encoding="utf8")
     (repo / "estado.txt").write_text("ok", encoding="utf8")
     configurar(repo, ["node control.cjs origen"])
     git(repo, "init", "-q")
     git(repo, "add", ".")
     git(repo, "commit", "-qm", "Base de prueba")
+    return repo
+
+
+@pytest.fixture
+def proyecto(tmp_path, repositorio_base):
+    repo = tmp_path / repositorio_base.name
+    shutil.copytree(repositorio_base, repo)
+    (tmp_path / "cache").mkdir()
     return repo
 
 
@@ -235,6 +243,7 @@ def test_git_ignora_la_configuracion_local_y_los_worktrees_de_claude(proyecto):
     assert len(ejecuciones(proyecto)) == 1
 
 
+@pytest.mark.serie  # mide un plazo real; la carga en paralelo lo alteraría (ADR-0001)
 def test_plazo_total_interrumpe_el_comando_antes_del_limite_del_host(proyecto):
     limite = int(next(arg.split("=")[1] for arg in REGISTRO["args"] if arg.startswith("--limite-stop=")))
     assert 0 < limite < REGISTRO["timeout"]

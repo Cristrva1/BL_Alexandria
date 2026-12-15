@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él; requiere clave de API
 
-**Puntuación de calidad** 49/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 50/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **De diseño o captura a código**: Stitch SDK ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [screenshot-to-code](screenshot-to-code.md) ⭐ recomendado | 63 | Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue. |
-| 2 | **Stitch SDK** (esta ficha) | 49 | Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código. |
+| 1 | [screenshot-to-code](screenshot-to-code.md) ⭐ recomendado | 61 | Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue. |
+| 2 | **Stitch SDK** (esta ficha) | 50 | Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código. |
 
 ## Acceso, coste y equipo
 

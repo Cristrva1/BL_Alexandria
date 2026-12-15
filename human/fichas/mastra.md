@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 65/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 67/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Apache-2.0 + licencia Enterprise (ee/). Fuente: [LICENSE](https://github.com/mastra-ai/mastra/blob/main/LICENSE.md). GitHub la marca como NOASSERTION.
 
@@ -50,9 +50,9 @@ Grupo **Frameworks de agentes en TypeScript**: Mastra ocupa la posición 2 de 3 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 68 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
-| 2 | **Mastra** (esta ficha) | 65 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
-| 3 | [LangGraph.js](langgraphjs.md) | 60 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
+| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 67 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
+| 2 | **Mastra** (esta ficha) | 67 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
+| 3 | [LangGraph.js](langgraphjs.md) | 59 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
 
 ## Acceso, coste y equipo
 

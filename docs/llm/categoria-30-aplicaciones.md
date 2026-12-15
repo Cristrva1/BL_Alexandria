@@ -19,7 +19,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `hyperframes-launches` | Publica composiciones con código usadas en videos de lanzamiento de HeyGen para… | 1 Básico | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `videofy-minimal` | Aplicación local que transforma artículos de noticias en videos breves mediante… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `videofy-minimal` | Aplicación local que transforma artículos de noticias en videos breves mediante… | 2 Intermedio | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -28,17 +28,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### HyperFrames Launches (`hyperframes-launches`)
 
 - **Repo:** https://github.com/heygen-com/hyperframes-launches · Apache-2.0 · nivel 1 · 55/100
-- **Qué es:** Publica composiciones con código usadas en videos de lanzamiento de HeyGen para estudiar cómo se montan escenas y animaciones.
-- **Cuándo elegirlo:** Casos: Estudiar el ritmo de un lanzamiento de producto.; Tomar de referencia la organización de textos y gráficos de una escena.
+- **Qué es:** Una colección de proyectos de video de lanzamiento de HeyGen escritos con HyperFrames.
+- **Cuándo elegirlo:** Quieres estudiar cómo se coordinan textos y gráficos en un lanzamiento. Evítalo si buscas materiales audiovisuales con autorización general de reutilización.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; HTML; API de IA: no; Navegador; para previsualizar código, HyperFrames, dependencias del ejemplo y Git LFS para sus archivos grandes..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/heygen-com/hyperframes-launches/blob/d7ac35069d74a3a437780579b3b7fe2f3eeace5f/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto. Éxito: Puedes describir qué archivo controla la escena y qué elementos son recursos externos.
+- **Primera prueba propuesta (no ejecutada):** Abre un proyecto de ejemplo y rastrea el código de una transición o cambio de texto. Éxito: Puedes localizar el archivo que controla la transición y distinguir el código de los recursos audiovisuales.
 - **Combina con:** `hyperframes` [30/motores]
-- **Riesgos y avisos:** El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte.
+- **Riesgos y avisos:** El código propio indicado usa Apache-2.0; marcas, audio, imágenes y otros materiales requieren comprobar derechos aparte. La revisión fue documental.
 
 ### videofy_minimal (`videofy-minimal`)
 
-- **Repo:** https://github.com/schibsted/videofy_minimal · Apache-2.0 · nivel 2 · 42/100
+- **Repo:** https://github.com/schibsted/videofy_minimal · Apache-2.0 · nivel 2 · 43/100
 - **Qué es:** Videofy Minimal, herramienta local para convertir artículos de noticias en vídeos cortos para pantallas de señalización digital, del grupo de medios Schibsted. Licencia Apache-2.0. No cambia desde marzo de 2026.
 - **Cuándo elegirlo:** Casos: Preparar una noticia para señalización; Probar una pieza informativa breve.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado; hardware prerequisites; API de IA: sí; uv; Node; FFmpeg; claves OpenAI y ElevenLabs; artículo autorizado.

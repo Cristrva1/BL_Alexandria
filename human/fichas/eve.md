@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.
+Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.
 
 ## ¿Qué hace?
 
-Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.
+Permite modificar el comportamiento del agente y revisar en Git qué instrucciones cambiaron entre versiones.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio..
 
-**Qué comprobar:** La interfaz de terminal inicia y responde con el proveedor elegido..
+**Qué comprobar:** La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Probar un agente de preguntas sobre una tarea ficticia.; Versionar una habilidad de un asistente y revisar un cambio en sus instrucciones. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres mantener las reglas y funciones de un agente junto al código de un proyecto | necesitas un chat listo para usar sin configurar un proveedor de modelos |
 
-**Limitaciones:** La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

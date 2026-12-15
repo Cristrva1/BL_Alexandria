@@ -211,10 +211,10 @@ Seguir la instalación original: https://github.com/AgriciDaniel/claude-ads/blob
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** quieres revisar un informe de campaña antes de decidir qué cambios autorizar
+**Evita si:** esperas que un informe por sí solo modifique anuncios o presupuestos
 **Primera prueba propuesta:** Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas.
-**Qué comprobar:** El informe separa hallazgos, evidencia y datos que faltan.
+**Qué comprobar:** Para cada hallazgo puedes localizar la métrica que lo respalda o el dato que falta para confirmarlo.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `claude-seo`
@@ -262,12 +262,12 @@ role=skill · exec=hybrid · setup=easy · mcp=False · prov=anthropic,openai ·
 - Modelos locales: Modelo local no documentado. No incluye créditos audiovisuales ni acceso idéntico por MCP, CLI y REST; generar una pieza y publicarla son acciones diferentes
 - Coste: El coste depende del proveedor o la ruta. El trabajo de brief usa Claude; generar usa Higgsfield, Magnific, OpenAI u otro proveedor con sus propios planes o APIs
 - Equipo: Preparación según la ruta elegida. Claude Code; brief; proveedor de imagen o video solo al generar; presupuesto
-**Repo:** https://github.com/Hainrixz/creative-architect
+**Repo:** https://github.com/soyenriquerocha/creative-architect
 
 **Instalación** [+]:
 
 ```
-/plugin marketplace add Hainrixz/creative-architect
+/plugin marketplace add soyenriquerocha/creative-architect
 /plugin install creative-architect@creative-architect
 ```
 
@@ -671,10 +671,10 @@ Seguir la instalación original: https://claude.com/plugins
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar preguntas para una reunión ficticia.; Clasificar tres tickets inventados sin abrir un CRM.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** buscas un procedimiento de ventas o soporte que puedas probar con información ficticia
+**Evita si:** necesitas consultar un sistema interno cuyo conector aún no tienes autorizado
 **Primera prueba propuesta:** Elige un plugin de ventas desde el marketplace y prepara un brief sobre una empresa ficticia.
-**Qué comprobar:** Claude devuelve objetivos y preguntas sin conectarse a sistemas reales.
+**Qué comprobar:** El resumen distingue los objetivos de la reunión y las preguntas pendientes sobre la empresa ficticia.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `linkedin-agent-skill`
@@ -912,10 +912,10 @@ Seguir la instalación original: https://github.com/Shopify/Shopify-AI-Toolkit/b
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Consultar cómo se organiza una sección de tema de prueba.; Preparar una consulta de catálogo para una tienda de desarrollo.
-**Evita si:** no usas un agente compatible con skills
+**Elige si:** estás creando un tema o una aplicación y necesitas contrastar una decisión con la documentación de Shopify
+**Evita si:** quieres operar una tienda real sin configurar sus cuentas y permisos
 **Primera prueba propuesta:** Instala la integración para tu cliente en un proyecto de ejemplo y prueba una consulta de documentación.
-**Qué comprobar:** El asistente enlaza la guía de Shopify o devuelve la estructura esperada para el ejemplo.
+**Qué comprobar:** Puedes seguir el enlace a la documentación o comparar la estructura propuesta con el ejemplo de Shopify.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `skills-emil`

@@ -606,10 +606,10 @@ Seguir la instalación original: https://github.com/dmunozv04/iSponsorBlockTV/bl
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Probar el salto de una introducción marcada.; Configurar solo las categorías que quieres omitir en un televisor de prueba.
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** quieres omitir introducciones ya identificadas en un televisor que puedes emparejar
+**Evita si:** necesitas detectar segmentos que todavía nadie ha marcado
 **Primera prueba propuesta:** Lee la instalación, elige una versión actual y empareja un dispositivo de prueba con la guía.
-**Qué comprobar:** Un video con un segmento etiquetado lo salta según la configuración.
+**Qué comprobar:** En el televisor, la reproducción pasa del inicio al final de un segmento marcado de la categoría seleccionada.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `jellyfin`

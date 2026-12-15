@@ -19,7 +19,10 @@ from typing import Any
 
 import yaml
 
+from repo_intelligence.core.catalog import is_public_repo
 from repo_intelligence.core.io import catalog_update, read_json, write_catalog_batch
+from repo_intelligence.quality import complexity, similar
+from repo_intelligence.quality.projections import read_pair, write_projections
 
 SCORES_FILE = Path("data") / "metricas" / "puntuaciones.json"
 
@@ -252,10 +255,9 @@ def _scores_document(scores: dict[str, dict], config: dict, today: str) -> dict:
             "repos": dict(sorted(scores.items()))}
 
 
-def _index_documents(root: Path, scores: dict[str, dict], *, reconcile_all: bool = False) -> tuple[dict[Path, dict], int]:
-    cpath, dpath = root / "INDICE_IA.json", root / "INDICE_IA.detalle.json"
-    compact = json.loads(cpath.read_text(encoding="utf-8"))
-    detail = json.loads(dpath.read_text(encoding="utf-8"))
+def _project_scores(compact: dict, detail: dict, scores: dict[str, dict], *, reconcile_all: bool = False) -> int:
+    if unknown := scores.keys() - {r["id"] for r in compact["repos"] if is_public_repo(r)}:
+        raise ValueError("Ids sin entrada pública: " + ", ".join(sorted(unknown)))
     n = 0
     for r in compact["repos"]:
         s = None if r.get("alias_of") else scores.get(r["id"])
@@ -271,31 +273,46 @@ def _index_documents(root: Path, scores: dict[str, dict], *, reconcile_all: bool
             d["calidad"] = {"puntuacion": s["puntuacion"], "ejes": s["ejes"], "licencia": s["licencia"]["clase"],
                             "notas": s["notas"], "fecha": s["fecha_metricas"]}
         n += 1
-    return {cpath: compact, dpath: detail}, n
-
-
-def write_scores(root: Path, scores: dict[str, dict], config: dict, today: str) -> Path:
-    out = root / SCORES_FILE
-    with catalog_update(root):
-        write_catalog_batch(root, {out: _scores_document(scores, config, today)})
-    return out
-
-
-def sync_indices(root: Path, scores: dict[str, dict]) -> int:
-    """Actualiza en ambos índices las fichas incluidas en ``scores``."""
-    with catalog_update(root):
-        documents, n = _index_documents(root, scores)
-        write_catalog_batch(root, documents)
     return n
 
 
+def write_scores(root: Path, scores: dict[str, dict], config: dict, today: str) -> Path:
+    with catalog_update(root):
+        if (root / "INDICE_IA.json").exists():
+            return publish_scores(root, scores, config, today, reconcile_all=True)[0]
+        out = root / SCORES_FILE
+        write_catalog_batch(root, {out: _scores_document(scores, config, today)})
+        return out
+
+
+def sync_indices(root: Path, scores: dict[str, dict]) -> int:
+    """Actualiza en ambos índices las fichas incluidas en scores."""
+    return publish_scores(root, scores, load_config(root), date.today().isoformat())[1]
+
+
 def publish_scores(root: Path, scores: dict[str, dict], config: dict, today: str, *,
-                   reconcile_all: bool = False) -> tuple[Path, int]:
-    """Persiste puntuaciones y proyecciones juntas. La conciliación completa requiere calcular bajo el bloqueo."""
+                   reconcile_all: bool = False, include_levels: bool = False) -> tuple[Path, int]:
+    """Prepara puntuaciones, índices y clasificaciones antes de sustituir el primer archivo."""
     out = root / SCORES_FILE
     with catalog_update(root):
-        documents, n = _index_documents(root, scores, reconcile_all=reconcile_all)
-        published = scores if reconcile_all else {**read_json(out, {}).get("repos", {}), **scores}
-        documents[out] = _scores_document(published, config, today)
-        write_catalog_batch(root, documents)
+        compact, detail = read_pair(root)
+        previous = read_json(out, {"repos": {}})["repos"]
+        if reconcile_all:
+            # Las bajas editoriales se eliminan. Una captura perdida o de otra fuente no es una baja.
+            active = {r["id"] for r in compact["repos"] if is_public_repo(r)}
+            # Incluso una copia sin el archivo de puntuaciones puede contener fichas medidas.
+            measured = {rid for rid, card in detail["repos"].items() if (card.get("calidad") or {}).get("fecha")}
+            if missing := (active & (previous.keys() | measured)) - scores.keys():
+                raise ValueError("Se perderían puntuaciones publicadas. Ids sin captura válida: " + ", ".join(sorted(missing)))
+        published = scores if reconcile_all else {**previous, **scores}
+        n = _project_scores(compact, detail, scores, reconcile_all=reconcile_all)
+        documents = {out: _scores_document(published, config, today)}
+        if include_levels:
+            complexity.project_levels(compact, detail, complexity.load_overrides(root))
+        if (root / "curation" / "grupos.yaml").exists():
+            groups = similar.ranked_groups(root, compact, published)
+            if reconcile_all or include_levels or not scores.keys().isdisjoint(similar.membership(groups)):
+                similar.project_groups(compact, detail, groups)
+                documents[root / "data" / "grupos.json"] = similar.groups_document(groups, today)
+        write_projections(root, compact, detail, documents)
     return out, n

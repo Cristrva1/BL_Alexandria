@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 74/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **Memoria persistente para agentes de código**: claude-mem ocupa la posic
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **claude-mem** (esta ficha) ⭐ recomendado | 74 | Si usas Claude Code y quieres que recuerde sesiones anteriores sin configurar nada más. |
-| 2 | [Engram](engram.md) | 62 | Si quieres memoria para agentes en un único binario Go con SQLite, sin servicios extra. |
-| 3 | [agentmemory](agentmemory.md) | 52 | Si alternas entre varios agentes de código y quieres una memoria compartida entre ellos. |
+| 1 | **claude-mem** (esta ficha) ⭐ recomendado | 76 | Si usas Claude Code y quieres que recuerde sesiones anteriores sin configurar nada más. |
+| 2 | [Engram](engram.md) | 59 | Si quieres memoria para agentes en un único binario Go con SQLite, sin servicios extra. |
+| 3 | [agentmemory](agentmemory.md) | 54 | Si alternas entre varios agentes de código y quieres una memoria compartida entre ellos. |
 
 ## Acceso, coste y equipo
 

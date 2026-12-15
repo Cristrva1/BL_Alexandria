@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.
+Una biblioteca de Python que interrumpe temporalmente las llamadas a un servicio que falla.
 
 ## ¿Qué hace?
 
-Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.
+Tras alcanzar el límite de fallos, bloquea nuevas llamadas durante una pausa y deja pasar una prueba de recuperación.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Configura un ejemplo con una función local que falle repetidamente..
 
-**Qué comprobar:** El interruptor abre y deja de invocar la función hasta el periodo de recuperación..
+**Qué comprobar:** El contador de llamadas a la función deja de aumentar durante la pausa y vuelve a cambiar al intentar la recuperación..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| una dependencia falla repetidamente y necesitas dejar de llamarla por un tiempo | buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud |
 
-**Limitaciones:** Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

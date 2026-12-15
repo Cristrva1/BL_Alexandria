@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 47/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 49/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Generación automática de videos cortos**: short-video-factory ocupa la
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [MoneyPrinterTurbo](moneyprinterturbo.md) ⭐ recomendado | 74 | Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local. |
-| 2 | **short-video-factory** (esta ficha) | 47 | Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino. |
+| 1 | [MoneyPrinterTurbo](moneyprinterturbo.md) ⭐ recomendado | 72 | Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local. |
+| 2 | **short-video-factory** (esta ficha) | 49 | Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino. |
 
 ## Acceso, coste y equipo
 

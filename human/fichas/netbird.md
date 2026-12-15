@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Redes privadas tipo mesh (WireGuard)**: NetBird ocupa la posición 2 de 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Headscale](headscale.md) ⭐ recomendado | 67 | Si ya usas los clientes de Tailscale y quieres alojar tú el servidor de control. |
-| 2 | **NetBird** (esta ficha) | 63 | Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso. |
+| 2 | **NetBird** (esta ficha) | 64 | Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso. |
 
 ## Acceso, coste y equipo
 

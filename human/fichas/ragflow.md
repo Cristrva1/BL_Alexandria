@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; varios servicios con Docker Compose
 
-**Puntuación de calidad** 82/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 80/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **RAG con grafos e índices de conocimiento**: RAGFlow ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **RAGFlow** (esta ficha) ⭐ recomendado | 82 | Si quieres un motor de RAG completo con comprensión profunda de documentos e interfaz. |
-| 2 | [LightRAG](lightrag.md) | 66 | Si quieres RAG con grafo de conocimiento ligero y rápido de indexar. |
-| 3 | [PageIndex](pageindex.md) | 60 | Si quieres RAG sin vectores que razona sobre la tabla de contenidos de documentos largos. |
+| 1 | **RAGFlow** (esta ficha) ⭐ recomendado | 80 | Si quieres un motor de RAG completo con comprensión profunda de documentos e interfaz. |
+| 2 | [LightRAG](lightrag.md) | 71 | Si quieres RAG con grafo de conocimiento ligero y rápido de indexar. |
+| 3 | [PageIndex](pageindex.md) | 58 | Si quieres RAG sin vectores que razona sobre la tabla de contenidos de documentos largos. |
 | 4 | [graphrag](graphrag.md) | 55 | Si necesitas la metodología GraphRAG de Microsoft para preguntas globales sobre un corpus. |
 
 ## Acceso, coste y equipo

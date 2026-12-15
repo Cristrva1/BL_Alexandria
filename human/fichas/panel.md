@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,11 +48,11 @@ Grupo **Apps web de datos en Python**: Panel ocupa la posición 5 de 5 (alternat
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [streamlit](streamlit.md) ⭐ recomendado | 76 | Si quieres convertir un script de datos en app web con la menor curva. |
-| 2 | [Reflex](reflex.md) | 70 | Si quieres una app web completa (frontend y backend) solo en Python. |
-| 3 | [Gradio](gradio.md) | 70 | Si quieres una demo de un modelo de IA con entradas y salidas en minutos. |
+| 1 | [streamlit](streamlit.md) ⭐ recomendado | 77 | Si quieres convertir un script de datos en app web con la menor curva. |
+| 2 | [Gradio](gradio.md) | 71 | Si quieres una demo de un modelo de IA con entradas y salidas en minutos. |
+| 3 | [Reflex](reflex.md) | 70 | Si quieres una app web completa (frontend y backend) solo en Python. |
 | 4 | [NiceGUI](nicegui.md) | 68 | Si quieres una interfaz web en Python con control fino de componentes. |
-| 5 | **Panel** (esta ficha) | 55 | Si trabajas con el ecosistema HoloViz y notebooks y quieres dashboards complejos. |
+| 5 | **Panel** (esta ficha) | 56 | Si trabajas con el ecosistema HoloViz y notebooks y quieres dashboards complejos. |
 
 ## Acceso, coste y equipo
 

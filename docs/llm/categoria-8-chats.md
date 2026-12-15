@@ -20,11 +20,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 |---|---|---|---:|---|---|
 | `open-webui` | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI… | 1 Básico | 74 | Open WebUI License (BSD-3-Clause + cláusula de marca) (source-available) | recomendado |
 | `cherry-studio` | App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de… | 1 Básico | 72 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `librechat` | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
 | `lobehub` | Espacio de trabajo con super-agentes y una interfaz de chat moderna… | 2 Intermedio | 70 | LobeHub Community License (Apache-2.0 + condiciones) (source-available) | alternativa |
-| `librechat` | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
-| `jan` | Aplicación de escritorio para conversar con modelos locales y configurar… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `nextchat` | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `chatbox` | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos… | 1 Básico | 52 | GPL-3.0 (OSI copyleft) | alternativa |
+| `jan` | Aplicación de escritorio para conversar con modelos locales y configurar… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `nextchat` | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `chatbox` | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos… | 1 Básico | 53 | GPL-3.0 (OSI copyleft) | alternativa |
 | `sillytavern` | Interfaz local avanzada para chatear con LLM: une muchas APIs, personajes, rol… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `textgen` | App open source para LLM locales con texto, visión, herramientas y API… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
 
@@ -60,6 +60,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `open-webui`, `lobehub`, `librechat`, `jan`, `nextchat`, `chatbox`, `textgen`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): jan, lobehub. Los agentes pueden ejecutar comandos: revisa sus permisos. Es una app multiproveedor; escoger Anthropic u OpenAI no la convierte en sesión de Claude Code o Codex.
 
+### LibreChat (`librechat`)
+
+- **Repo:** https://github.com/LibreChat-AI/LibreChat · MIT · nivel 2 · 70/100 · alternativa en «Interfaces de chat con LLM»
+- **Qué es:** Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.
+- **Cuándo elegirlo:** Casos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos.
+- **Requisitos:** nivel 2: preparación media; Ruta de despliegue elegida; base de datos; proveedor u Ollama; hardware prerequisites; API de IA: opcional; Ruta de despliegue elegida; base de datos; proveedor u Ollama.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.librechat.ai/docs
+- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor y prueba un agente sin herramientas antes de añadir archivos Éxito: Puedes identificar el modelo y revisar la conversación
+- **Combina con:** `litellm` [23/serving], `ollama` [8/motores], `langfuse` [23/observabilidad], `llama-cpp` [8/motores], `pgvector` [6/vectores], `exo` [8/motores]
+- **Alternativas:** `open-webui`, `cherry-studio`, `lobehub`, `jan`, `nextchat`, `chatbox`, `textgen`
+- **Riesgos y avisos:** Alternativas (elige una): open-webui, lobehub. Meilisearch, pgvector y RAG API ya vienen en su Compose. Sus agentes y MCP funcionan dentro de LibreChat; no acreditan usar una suscripción de otro editor para ejecutarlo.
+
 ### LobeHub (`lobehub`)
 
 - **Repo:** https://github.com/lobehub/lobehub · LobeHub Community License (Apache-2.0 + condiciones) · nivel 2 · 70/100 · alternativa en «Interfaces de chat con LLM»
@@ -78,21 +90,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `open-webui`, `cherry-studio`, `librechat`, `jan`, `nextchat`, `chatbox`, `textgen`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): open-webui, librechat, cherry-studio. SearXNG ya viene en su Compose; no instales otro aparte. Las skills portables y conectar un agente externo son funciones distintas; la página de integración consultada aún está en migración documental.
 
-### LibreChat (`librechat`)
-
-- **Repo:** https://github.com/LibreChat-AI/LibreChat · MIT · nivel 2 · 69/100 · alternativa en «Interfaces de chat con LLM»
-- **Qué es:** Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.
-- **Cuándo elegirlo:** Casos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos.
-- **Requisitos:** nivel 2: preparación media; Ruta de despliegue elegida; base de datos; proveedor u Ollama; hardware prerequisites; API de IA: opcional; Ruta de despliegue elegida; base de datos; proveedor u Ollama.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.librechat.ai/docs
-- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor y prueba un agente sin herramientas antes de añadir archivos Éxito: Puedes identificar el modelo y revisar la conversación
-- **Combina con:** `litellm` [23/serving], `ollama` [8/motores], `langfuse` [23/observabilidad], `llama-cpp` [8/motores], `pgvector` [6/vectores], `exo` [8/motores]
-- **Alternativas:** `open-webui`, `cherry-studio`, `lobehub`, `jan`, `nextchat`, `chatbox`, `textgen`
-- **Riesgos y avisos:** Alternativas (elige una): open-webui, lobehub. Meilisearch, pgvector y RAG API ya vienen en su Compose. Sus agentes y MCP funcionan dentro de LibreChat; no acreditan usar una suscripción de otro editor para ejecutarlo.
-
 ### Jan (`jan`)
 
-- **Repo:** https://github.com/janhq/jan · Apache-2.0 · nivel 1 · 66/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/janhq/jan · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Aplicación de escritorio de código abierto presentada como reemplazo de ChatGPT, de Menlo Research (janhq). Licencia Apache 2.0 según su README (GitHub no la detecta como estándar); activa, con versiones frecuentes (v0.8.8).
 - **Cuándo elegirlo:** Casos: Conversar con un modelo privado; Comparar un modelo local con una API.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador de escritorio oficial; RAM y disco; modelo compatible; hardware prerequisites; API de IA: opcional; Instalador de escritorio oficial; RAM y disco; modelo compatible.
@@ -104,7 +104,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### NextChat (`nextchat`)
 
-- **Repo:** https://github.com/ChatGPTNextWeb/NextChat · MIT · nivel 2 · 64/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/ChatGPTNextWeb/NextChat · MIT · nivel 2 · 63/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.
 - **Cuándo elegirlo:** Casos: desplegar un chat privado con tu propia clave para un equipo pequeño; usar un modelo autoalojado compatible con OpenAI desde una interfaz web ligera.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: sí.
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### chatbox (`chatbox`)
 
-- **Repo:** https://github.com/chatboxai/chatbox · GPL-3.0 · nivel 1 · 52/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/chatboxai/chatbox · GPL-3.0 · nivel 1 · 53/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro.
 - **Cuándo elegirlo:** Casos: Conversar con varios proveedores; Probar un modelo local desde escritorio.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador Community para tu sistema; proveedor o instancia Ollama; hardware prerequisites; API de IA: opcional; Instalador Community para tu sistema; proveedor o instancia Ollama.

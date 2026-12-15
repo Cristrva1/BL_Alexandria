@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere clave de API
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 63/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,10 +49,10 @@ Grupo **Interfaces de chat con LLM**: NextChat ocupa la posición 6 de 8 (altern
 | 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG. |
 | 2 | [Cherry Studio](cherry-studio.md) | 72 | Si quieres un cliente de escritorio para muchos proveedores con asistentes predefinidos. |
 | 3 | [LobeHub](lobehub.md) | 70 | Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo. |
-| 4 | [LibreChat](librechat.md) | 69 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |
-| 5 | [Jan](jan.md) | 66 | Si prefieres una app de escritorio que funcione sin conexión con modelos locales. |
-| 6 | **NextChat** (esta ficha) | 64 | Si quieres desplegar una interfaz ligera en Vercel con un clic. |
-| 7 | [chatbox](chatbox.md) | 52 | Si quieres un cliente de escritorio y móvil sencillo para tus claves de API. |
+| 4 | [LibreChat](librechat.md) | 70 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |
+| 5 | [Jan](jan.md) | 64 | Si prefieres una app de escritorio que funcione sin conexión con modelos locales. |
+| 6 | **NextChat** (esta ficha) | 63 | Si quieres desplegar una interfaz ligera en Vercel con un clic. |
+| 7 | [chatbox](chatbox.md) | 53 | Si quieres un cliente de escritorio y móvil sencillo para tus claves de API. |
 | 8 | [Text Generation WebUI](textgen.md) | 51 | Si quieres experimentar con muchos backends y formatos de modelos locales (GGUF, EXL2, Transformers). |
 
 ## Acceso, coste y equipo

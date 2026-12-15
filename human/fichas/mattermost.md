@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,9 +53,9 @@ Grupo **Chat de equipo auto-hospedado**: Mattermost ocupa la posición 2 de 3 (a
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 75 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
-| 2 | **Mattermost** (esta ficha) | 71 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
-| 3 | [Zulip](zulip.md) | 63 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
+| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 77 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
+| 2 | **Mattermost** (esta ficha) | 72 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
+| 3 | [Zulip](zulip.md) | 64 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
 
 ## Acceso, coste y equipo
 

@@ -23,6 +23,7 @@ from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.git.discover import discover_repos
 from repo_intelligence.git.snapshots import write_snapshot
 from repo_intelligence.git.sync import safe_pull
+from repo_intelligence.tools.process import Limits
 from repo_intelligence.guides.render import render_all
 from repo_intelligence.indexes.build_scan import build_scan_index
 from repo_intelligence.menu.export import export_menu
@@ -56,7 +57,9 @@ def catalog_command(function):
 
 
 @app.command()
-def doctor() -> None:
+def doctor(
+    clones: Annotated[bool, typer.Option("--clones", help="Exigir la biblioteca de clones y Git.")] = False,
+) -> None:
     """Check paths and external tools."""
     paths = ProjectPaths.load()
     table = Table(title="Repo Intelligence Doctor")
@@ -65,11 +68,31 @@ def doctor() -> None:
     table.add_column("Detail")
 
     table.add_row("project_root", "OK" if paths.project_root.exists() else "MISSING", str(paths.project_root))
-    table.add_row("repo_library", "OK" if paths.repo_library.exists() else "MISSING", str(paths.repo_library))
+    if clones:
+        _validate_limits()
+    ready = paths.repo_library.is_dir()
+    table.add_row("repo_library", "OK" if ready else ("MISSING" if clones else "OPTIONAL"), str(paths.repo_library))
     for tool in ["git", "gh", "node", "npm", "pnpm", "uv", "docker", "repomix", "gitnexus", "markitdown"]:
         found = shutil.which(tool)
-        table.add_row(tool, "OK" if found else "MISSING", found or "")
+        table.add_row(tool, "OK" if found else ("MISSING" if tool == "git" and clones else "OPTIONAL"), found or "")
     console.print(table)
+    if clones and (not ready or not shutil.which("git")):
+        console.print("La exploración requiere Git y una carpeta de clones existente (REPO_LIBRARY_PATH).")
+        raise typer.Exit(1)
+
+
+def _validate_limits() -> None:
+    try:
+        Limits.load()
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from None
+
+
+def _discover_clones(base: Path):
+    _validate_limits()
+    if not base.is_dir():
+        raise typer.BadParameter("Falta la carpeta de clones. Define REPO_LIBRARY_PATH o usa discover --base.")
+    return discover_repos(base)
 
 
 @app.command()
@@ -78,8 +101,8 @@ def discover(
 ) -> None:
     """Discover cloned repositories and rebuild the compact scan index."""
     paths = ProjectPaths.load()
-    repo_base = base or paths.repo_library
-    records = discover_repos(repo_base)
+    repo_base = base.expanduser().resolve() if base else paths.repo_library
+    records = _discover_clones(repo_base)
     write_yaml(paths.registry_file, {"generated_at": _now(), "base": str(repo_base), "repos": [r.model_dump() for r in records]})
     build_scan_index(paths.project_root, paths.scan_index, records)
     console.print(f"Discovered {len(records)} repos")
@@ -91,7 +114,7 @@ def discover(
 def snapshot() -> None:
     """Write a Git snapshot for every discovered repository."""
     paths = ProjectPaths.load()
-    records = discover_repos(paths.repo_library)
+    records = _discover_clones(paths.repo_library)
     output = write_snapshot(paths.snapshots_dir, records)
     console.print(f"Wrote {output}")
 
@@ -102,7 +125,7 @@ def pull(safe: Annotated[bool, typer.Option("--safe", help="Skip dirty repos and
     if not safe:
         raise typer.BadParameter("Only safe pulls are supported in V1.")
     paths = ProjectPaths.load()
-    records = discover_repos(paths.repo_library)
+    records = _discover_clones(paths.repo_library)
     table = Table(title="Safe pull")
     table.add_column("Repo")
     table.add_column("Result")
@@ -123,7 +146,7 @@ def scan(
     paths = ProjectPaths.load()
     registry = read_yaml(paths.registry_file, {"repos": []})
     if not registry.get("repos"):
-        records = discover_repos(paths.repo_library)
+        records = _discover_clones(paths.repo_library)
     else:
         from repo_intelligence.core.models import RepoRecord
 
@@ -146,14 +169,26 @@ def scan_score() -> None:
     console.print(f"Wrote {output}")
 
 
+def _quality_command(function):
+    """Una consulta no debe finalizar por accidente una escritura interrumpida."""
+    @wraps(function)
+    def locked(*args, **kwargs):
+        try:
+            with catalog_update(ProjectPaths.load().project_root, recover=kwargs.get("mostrar") is None):
+                return function(*args, **kwargs)
+        except ValueError as error:
+            raise typer.BadParameter(str(error)) from error
+    return locked
+
+
 @app.command("score")
-@catalog_command
+@_quality_command
 def score_command(
     refrescar: Annotated[bool, typer.Option("--refrescar", help="Vuelve a pedir todas las métricas aunque la caché esté vigente.")] = False,
     sin_red: Annotated[bool, typer.Option("--sin-red", help="Solo puntúa con la caché de data/metricas/cache (no llama a ninguna API).")] = False,
     ids: Annotated[list[str] | None, typer.Option("--id", help="Limita la obtención de métricas a estos ids (la puntuación se recalcula para todos).")] = None,
     solo_ids: Annotated[bool, typer.Option("--solo-ids", help="Publica solo los ids indicados y usa toda la caché válida para compararlos.")] = False,
-    mostrar: Annotated[str | None, typer.Option("--mostrar", help="Imprime el desglose de un id.")] = None,
+    mostrar: Annotated[str | None, typer.Option("--mostrar", help="Calcula un desglose con la caché, sin red ni escritura.")] = None,
 ) -> None:
     """Métricas públicas + rúbrica de calidad (0-100) para cada repo del catálogo.
 
@@ -165,41 +200,50 @@ def score_command(
 
     from repo_intelligence.quality import metrics as metrics_mod
     from repo_intelligence.quality import score as score_mod
+    from repo_intelligence.quality.projections import read_pair
 
     root = ProjectPaths.load().project_root
     config = score_mod.load_config(root)
-    compact = _json.loads((root / "INDICE_IA.json").read_text(encoding="utf8"))
-    detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
+    compact, detail_doc = read_pair(root)
+    detail = detail_doc["repos"]
     targets = metrics_mod.catalog_targets(compact, detail)
     selected = set(ids or [])
     chosen = [t for t in targets if not selected or t["id"] in selected]
-    if solo_ids:
-        if not selected:
-            raise typer.BadParameter("--solo-ids requiere al menos un --id.")
-        if unknown := selected - {t["id"] for t in chosen}:
-            raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
+    if solo_ids and not selected:
+        raise typer.BadParameter("--solo-ids requiere al menos un --id.")
+    required = selected | ({mostrar} if mostrar is not None else set())
+    available = {t["id"] for t in targets}
+    if unknown := required - available:
+        raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
     metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_target_cache(root, t))}
-    if not sin_red:
-        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected), log=console.print))
-    if solo_ids and (missing := selected - {rid for rid, capture in metrics.items() if not capture.get("error")}):
-        raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(missing))}")
-    today = _now()[:10]
+    saved: set[str] = set()
+    if mostrar is None and not sin_red:
+        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected),
+                                           log=console.print, on_saved=saved.add))
+    valid = {rid for rid, capture in metrics.items() if not capture.get("error")}
+    missing = available - valid
+    now = datetime.fromisoformat(_now())
+    if mostrar is None:
+        retained = valid - saved
+        max_days = int(config.get("cache_dias", 25))
+        fresh = sum(metrics_mod.is_fresh(metrics[rid], max_days, now) for rid in retained)
+        stale = len(retained) - fresh
+        typer.echo(f"Capturas del catálogo ({len(available)}): actualizadas {len(saved)}, conservadas vigentes {fresh}, "
+                   f"conservadas antiguas {stale} (≥ {max_days} días), sin captura válida {len(missing)}.")
+    if missing:
+        typer.echo(f"Sin métricas ({len(missing)}): {', '.join(sorted(missing))}", err=True)
+        if invalid := required & missing:
+            raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(invalid))}")
+    today = now.date().isoformat()
     membership = score_mod.load_groups(root)
     scores = score_mod.score_all(metrics, compact, detail, config, membership, today=today)
+    if mostrar is not None:
+        console.print_json(_json.dumps(scores[mostrar], ensure_ascii=False))
+        return
     if solo_ids:
         scores = {rid: scores[rid] for rid in selected}
     out, n = score_mod.publish_scores(root, scores, config, today, reconcile_all=not solo_ids)
-    errors = sorted(i for i, m in metrics.items() if m.get("error"))
     console.print(f"Puntuados {n} repos. Escrito {out}")
-    if (not solo_ids or not selected.isdisjoint(membership)) and (root / "curation" / "grupos.yaml").exists():
-        from repo_intelligence.quality import similar as similar_mod
-
-        groups = similar_mod.rebuild(root, today)
-        console.print(f"Grupos de similares reordenados: {len(groups)}")
-    if errors:
-        console.print(f"[yellow]Sin métricas ({len(errors)}):[/yellow] {', '.join(errors[:30])}")
-    if mostrar and mostrar in scores:
-        console.print_json(_json.dumps(scores[mostrar], ensure_ascii=False))
 
 
 @app.command("candidatos-retiro")
@@ -252,7 +296,7 @@ def grupos_command(
 
 
 @app.command("complejidad")
-@catalog_command
+@_quality_command
 def complejidad_command(
     mostrar: Annotated[str | None, typer.Option("--mostrar", help="Muestra nivel y motivos de un id.")] = None,
 ) -> None:
@@ -262,11 +306,19 @@ def complejidad_command(
     from repo_intelligence.quality import complexity as cx
 
     root = ProjectPaths.load().project_root
+    if mostrar is not None:
+        from repo_intelligence.core.catalog import is_public_repo
+        from repo_intelligence.quality.projections import read_pair
+
+        compact, detail = read_pair(root)
+        entry = next((r for r in compact["repos"] if r["id"] == mostrar and is_public_repo(r)), None)
+        if not entry or mostrar not in detail["repos"]:
+            raise typer.BadParameter(f"Id sin ficha pública: {mostrar}")
+        level = cx.resolve(mostrar, entry, detail["repos"][mostrar], cx.load_overrides(root))
+        console.print_json(_json.dumps(level, ensure_ascii=False))
+        return
     dist = cx.apply_all(root)
     console.print("Complejidad: " + " · ".join(f"{n} {cx.NAMES[n]}: {dist.get(n, 0)}" for n in (1, 2, 3, 4)))
-    if mostrar:
-        detail = _json.loads((root / "INDICE_IA.detalle.json").read_text(encoding="utf8"))["repos"]
-        console.print_json(_json.dumps(detail.get(mostrar, {}).get("complejidad_detalle"), ensure_ascii=False))
 
 
 @app.command()
@@ -485,6 +537,7 @@ def analyze(
     """
     paths = ProjectPaths.load()
     registry = read_yaml(paths.registry_file, {"repos": []})
+    _validate_limits()
     recs = {r["id"]: r for r in registry.get("repos", [])}
 
     targets = curation_mod.get_new_repo_ids(paths.project_root) if new else list(recs.keys())
@@ -501,9 +554,10 @@ def analyze(
         if not rec:
             continue
         res = curation_mod.ensure_analyzed(paths, rid, Path(rec["path"]), force=force)
-        table.add_row(rid, str(res.get("packed", "")), ", ".join(res.get("ran", [])))
+        states = [f"{key.removesuffix('_status')}={value}" for key, value in res.items() if key.endswith("_status")]
+        table.add_row(rid, str(res["packed"]) if res["repomix_status"] in ("cached", "ok") else "—", ", ".join(states))
     console.print(table)
-    console.print("Analysis artifacts written. Use `enrich` next.")
+    console.print("Análisis terminado. Revisa el estado de cada herramienta antes de continuar.")
 
 
 @app.command()

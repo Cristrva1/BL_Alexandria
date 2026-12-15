@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere clave de API
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Agentes de código en el editor**: Kilo Code ocupa la posición 2 de 2 (
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Cline](cline.md) ⭐ recomendado | 66 | Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI. |
+| 1 | [Cline](cline.md) ⭐ recomendado | 64 | Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI. |
 | 2 | **Kilo Code** (esta ficha) | 60 | Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor. |
 
 ## Acceso, coste y equipo

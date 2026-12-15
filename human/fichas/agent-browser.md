@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **CLIs de navegador para agentes**: agent-browser ocupa la posición 1 de 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **agent-browser** (esta ficha) ⭐ recomendado | 63 | Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos. |
-| 2 | [playwright-cli](playwright-cli.md) | 57 | Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente. |
+| 1 | **agent-browser** (esta ficha) ⭐ recomendado | 65 | Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos. |
+| 2 | [playwright-cli](playwright-cli.md) | 56 | Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente. |
 
 ## Acceso, coste y equipo
 

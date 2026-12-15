@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/Significant-G
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 71/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + Polyform Shield (autogpt_platform/). La plataforma (autogpt_platform/) es Polyform Shield, no OSI; el resto, MIT. Fuente: [LICENSE](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -50,14 +50,14 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 
 ## Ver similares
 
-Grupo **Builders visuales de agentes**: AutoGPT ocupa la posición 3 de 4 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Builders visuales de agentes**: AutoGPT ocupa la posición 2 de 4 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [langflow](langflow.md) ⭐ recomendado | 70 | Si quieres diseñar flujos de LangChain visualmente y exportarlos. |
-| 2 | [dify](dify.md) | 70 | Si quieres construir apps de LLM y RAG con interfaz visual y despliegue completo. |
-| 3 | **AutoGPT** (esta ficha) | 70 | Si quieres una plataforma de agentes continuos con marketplace de bloques. |
-| 4 | [Sim](sim.md) | 62 | Si quieres un lienzo colaborativo para agentes y workflows con monitorización. |
+| 1 | [dify](dify.md) ⭐ recomendado | 72 | Si quieres construir apps de LLM y RAG con interfaz visual y despliegue completo. |
+| 2 | **AutoGPT** (esta ficha) | 71 | Si quieres una plataforma de agentes continuos con marketplace de bloques. |
+| 3 | [langflow](langflow.md) | 71 | Si quieres diseñar flujos de LangChain visualmente y exportarlos. |
+| 4 | [Sim](sim.md) | 58 | Si quieres un lienzo colaborativo para agentes y workflows con monitorización. |
 
 ## Acceso, coste y equipo
 

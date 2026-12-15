@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/excalidraw/ex
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -59,7 +59,7 @@ Grupo **Pizarras y diagramas a mano alzada**: Excalidraw ocupa la posición 1 de
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Excalidraw** (esta ficha) ⭐ recomendado | 70 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
+| 1 | **Excalidraw** (esta ficha) ⭐ recomendado | 69 | Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada. |
 | 2 | [tldraw](tldraw.md) | 54 | Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción. |
 
 ## Acceso, coste y equipo

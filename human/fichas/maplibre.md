@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Mapas web interactivos**: MapLibre GL JS ocupa la posición 2 de 2 (alte
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Leaflet](leaflet.md) ⭐ recomendado | 71 | Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins. |
-| 2 | **MapLibre GL JS** (esta ficha) | 68 | Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox. |
+| 1 | [Leaflet](leaflet.md) ⭐ recomendado | 73 | Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins. |
+| 2 | **MapLibre GL JS** (esta ficha) | 66 | Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox. |
 
 ## Acceso, coste y equipo
 

@@ -18,25 +18,25 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `twenty-main` | crm | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna… | 3 Avanzado | 75 | AGPL-3.0 + licencia comercial (archivos @license Enterprise) (open-core) | recomendado |
-| `erpnext` | crm | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 74 | GPL-3.0 (OSI copyleft) | alternativa |
-| `compai-crm` | crm | CRM de Comp AI diseñado alrededor de agentes que investigan contactos… | 3 Avanzado | 66 | MIT (OSI permisiva) | sin grupo |
-| `odoo` | crm | Suite ERP y CRM de código abierto con módulos de ventas, inventario… | 3 Avanzado | 66 | LGPL-3.0 (OSI copyleft) | alternativa |
+| `twenty-main` | crm | CRM open-source orientado a equipos técnicos, pensado como alternativa moderna… | 3 Avanzado | 79 | AGPL-3.0 + licencia comercial (archivos @license Enterprise) (open-core) | recomendado |
+| `erpnext` | crm | ERP libre (GPL-3.0) sobre Frappe con contabilidad, inventario, CRM, nómina y… | 3 Avanzado | 72 | GPL-3.0 (OSI copyleft) | alternativa |
 | `chatwoot` | crm | Plataforma open-source de soporte al cliente que unifica conversaciones de… | 3 Avanzado | 65 | MIT + licencia Enterprise (enterprise/) (open-core) | sin grupo |
-| `freescout` | crm | Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help… | 2 Intermedio | 59 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `zammad` | crm | Sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y… | 3 Avanzado | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `compai-crm` | crm | CRM de Comp AI diseñado alrededor de agentes que investigan contactos… | 3 Avanzado | 65 | MIT (OSI permisiva) | sin grupo |
+| `odoo` | crm | Suite ERP y CRM de código abierto con módulos de ventas, inventario… | 3 Avanzado | 65 | LGPL-3.0 (OSI copyleft) | alternativa |
+| `zammad` | crm | Sistema de helpdesk y tickets autoalojado y omnicanal: correo, chat, teléfono y… | 3 Avanzado | 61 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `freescout` | crm | Helpdesk y bandeja de entrada compartida muy ligera, alternativa abierta a Help… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `espocrm` | crm | CRM web ligero y autoalojable para gestionar contactos, cuentas, oportunidades… | 2 Intermedio | 53 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `suitecrm` | crm | CRM open source clásico (fork de SugarCRM): contactos, oportunidades, casos y… | 2 Intermedio | 45 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `postiz-app` | marketing | Plataforma para preparar, programar y gestionar publicaciones en redes… | 3 Avanzado | 70 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `open-seo` | marketing | Aplicación de análisis SEO que consulta datos de buscadores mediante DataForSEO… | 3 Avanzado | 68 | MIT (OSI permisiva) | sin grupo |
+| `open-seo` | marketing | Aplicación de análisis SEO que consulta datos de buscadores mediante DataForSEO… | 3 Avanzado | 69 | MIT (OSI permisiva) | sin grupo |
+| `postiz-app` | marketing | Plataforma para preparar, programar y gestionar publicaciones en redes… | 3 Avanzado | 69 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `mautic` | marketing | Plataforma open-source de marketing automation y segmentación de audiencias… | 3 Avanzado | 64 | GPL-3.0-or-later (OSI copyleft) | sin grupo |
-| `novu` | marketing | Infraestructura open-source de notificaciones que centraliza la comunicación… | 2 Intermedio | 64 | MIT + licencia Enterprise (enterprise/packages) (open-core) | sin grupo |
-| `cloud-mail` | marketing | Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y… | 3 Avanzado | 60 | MIT (OSI permisiva) | sin grupo |
+| `novu` | marketing | Infraestructura open-source de notificaciones que centraliza la comunicación… | 2 Intermedio | 63 | MIT + licencia Enterprise (enterprise/packages) (open-core) | sin grupo |
 | `listmonk` | marketing | Gestor self-hosted de newsletters y listas de correo de alto rendimiento… | 2 Intermedio | 58 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `sellbird` | marketing | Plataforma de prospección por correo que documenta el uso de sesiones de Claude… | 2 Intermedio | 48 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `cal.diy` | reservas | Edición comunitaria de Cal.com para experimentar con agendas y reservas en una… | 3 Avanzado | 70 | MIT (OSI permisiva) | recomendado |
-| `easyappointments` | reservas | Aplicación web autoalojada de reserva de citas: clientes reservan online según… | 2 Intermedio | 47 | GPL-3.0 (OSI copyleft) | alternativa |
-| `formbricks` | encuestas | Encuestas y experience management open source (alternativa a Qualtrics)… | 2 Intermedio | 66 | AGPL-3.0 + licencia Enterprise (ee/) (open-core) | sin grupo |
+| `cloud-mail` | marketing | Plataforma de correo basada en servicios de Cloudflare para gestionar buzones y… | 3 Avanzado | 57 | MIT (OSI permisiva) | sin grupo |
+| `sellbird` | marketing | Plataforma de prospección por correo que documenta el uso de sesiones de Claude… | 2 Intermedio | 53 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `cal.diy` | reservas | Edición comunitaria de Cal.com para experimentar con agendas y reservas en una… | 3 Avanzado | 69 | MIT (OSI permisiva) | recomendado |
+| `easyappointments` | reservas | Aplicación web autoalojada de reserva de citas: clientes reservan online según… | 2 Intermedio | 46 | GPL-3.0 (OSI copyleft) | alternativa |
+| `formbricks` | encuestas | Encuestas y experience management open source (alternativa a Qualtrics)… | 2 Intermedio | 67 | AGPL-3.0 + licencia Enterprise (ee/) (open-core) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### twenty-main (`twenty-main`)
 
-- **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 75/100 · recomendado en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/twentyhq/twenty · AGPL-3.0 + licencia comercial (archivos @license Enterprise) · nivel 3 · 79/100 · recomendado en «CRM y ERP auto-hospedados»
 - **Qué es:** CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código…
 - **Cuándo elegirlo:** Casos: Modelar un proceso comercial propio; Desarrollar una app sobre un CRM.
 - **Requisitos:** nivel 3: preparación pesada; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI; hardware prerequisites; API de IA: opcional; CRM o entorno self-host; Node y CLI solo para construir apps; modelo si activas AI.
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ERPNext (`erpnext`)
 
-- **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 74/100 · alternativa en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/frappe/erpnext · GPL-3.0 · nivel 3 · 72/100 · alternativa en «CRM y ERP auto-hospedados»
 - **Qué es:** Sistema ERP de código abierto (GPL v3) de Frappe Technologies, construido sobre el Frappe Framework. En 2026 su serie vigente es la v16. Ofrece hospedaje gestionado opcional en Frappe Cloud.
 - **Cuándo elegirlo:** Casos: Evaluar inventario y ventas; Estudiar un ERP con datos de muestra.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba; hardware prerequisites; API de IA: no; Docker; servicios Frappe; datos de negocio ficticios; permisos de prueba.
@@ -73,9 +73,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `twenty-main`, `odoo`, `espocrm`, `suitecrm`
 - **Riesgos y avisos:** Alternativa (elige una): odoo. Pwd.yml es un entorno de evaluación; no equivale a configurar una instalación de producción con respaldos y credenciales propias.
 
+### chatwoot (`chatwoot`)
+
+- **Repo:** https://github.com/chatwoot/chatwoot · MIT + licencia Enterprise (enterprise/) · nivel 3 · 65/100
+- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.
+- **Cuándo elegirlo:** Casos: Organizar una mesa de soporte; Comparar atención humana y asistencia AI.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI; hardware prerequisites; API de IA: opcional; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una bandeja de ensayo y recorre una conversación ficticia con etiquetas y asignación Éxito: Puedes seguir estado, agente asignado e historial de la conversación
+- **Combina con:** `evolution-api` [17/whatsapp], `activepieces` [1/motores], `firecrawl` [4/crawlers]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
+
 ### crm (`compai-crm`)
 
-- **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 66/100
+- **Repo:** https://github.com/trycompai/crm · MIT · nivel 3 · 65/100
 - **Qué es:** CRM de código abierto (MIT) «agentic-first» de Comp AI, en el que el agente es el usuario principal y el CRM es donde guarda sus notas.
 - **Cuándo elegirlo:** Casos: Estudiar un CRM con investigación de contactos; Organizar tareas con evidencia de su origen.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel; hardware prerequisites; API de IA: opcional; Bun; PostgreSQL; OAuth Google o Microsoft para login; AI Gateway para agentes fuera de Vercel.
@@ -98,7 +109,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Odoo (`odoo`)
 
-- **Repo:** https://github.com/odoo/odoo · LGPL-3.0 · nivel 3 · 66/100 · alternativa en «CRM y ERP auto-hospedados»
+- **Repo:** https://github.com/odoo/odoo · LGPL-3.0 · nivel 3 · 65/100 · alternativa en «CRM y ERP auto-hospedados»
 - **Qué es:** Suite de aplicaciones de negocio web de código abierto de Odoo S.A. La edición comunitaria del repositorio se publica bajo LGPL v3 y convive con una edición Enterprise de pago; es un proyecto maduro (desde 2004) con desarrollo diario y…
 - **Cuándo elegirlo:** Casos: Evaluar un CRM para un negocio; Estudiar cómo se conectan ventas e inventario.
 - **Requisitos:** nivel 3: preparación pesada; Edición y versión elegidas; servidor y PostgreSQL; negocio ficticio; hardware prerequisites; API de IA: opcional; Edición y versión elegidas; servidor y PostgreSQL; negocio ficticio.
@@ -108,32 +119,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `twenty-main`, `erpnext`, `espocrm`, `suitecrm`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): erpnext. Algunas apps solo existen en la edición Enterprise. La edición determina módulos y licencia; instalar el repositorio Community no incluye todas las funciones comerciales.
 
-### chatwoot (`chatwoot`)
-
-- **Repo:** https://github.com/chatwoot/chatwoot · MIT + licencia Enterprise (enterprise/) · nivel 3 · 65/100
-- **Qué es:** Chatwoot, plataforma de atención al cliente autoalojable y alternativa a Intercom o Zendesk, de Chatwoot Inc. La Community Edition es MIT; el directorio `enterprise/` tiene licencia propia (por eso GitHub muestra NOASSERTION). Es madura.
-- **Cuándo elegirlo:** Casos: Organizar una mesa de soporte; Comparar atención humana y asistencia AI.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI; hardware prerequisites; API de IA: opcional; Cuenta o servidor; canal de prueba; proveedor solo para funciones AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/chatwoot/chatwoot/blob/develop/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una bandeja de ensayo y recorre una conversación ficticia con etiquetas y asignación Éxito: Puedes seguir estado, agente asignado e historial de la conversación
-- **Combina con:** `evolution-api` [17/whatsapp], `activepieces` [1/motores], `firecrawl` [4/crawlers]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. El helpdesk no incluye por sí solo la facturación de WhatsApp ni modelos; configura cada integración por separado.
-
-### FreeScout (`freescout`)
-
-- **Repo:** https://github.com/freescout-help-desk/freescout · AGPL-3.0 · nivel 2 · 59/100 · recomendado en «Help desk y tickets»
-- **Qué es:** Helpdesk de código abierto (AGPL-3.0) del proyecto FreeScout, financiado con la venta de módulos. Maduro y activo.
-- **Cuándo elegirlo:** Casos: gestionar el correo de soporte de un equipo pequeño en un hosting barato; unificar correo, WhatsApp o Telegram de clientes con módulos.
-- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; PHP, composer.json, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://freescout.net/docker/
-- **Primera prueba propuesta (no ejecutada):** Instala FreeScout en un servidor PHP o con su imagen Docker, conecta un buzón de prueba y responde a una conversación. Éxito: El correo aparece como conversación y la respuesta se envía desde FreeScout.
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
-- **Alternativas:** `zammad`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): zammad.
-
 ### Zammad (`zammad`)
 
-- **Repo:** https://github.com/zammad/zammad · AGPL-3.0 · nivel 3 · 58/100 · alternativa en «Help desk y tickets»
+- **Repo:** https://github.com/zammad/zammad · AGPL-3.0 · nivel 3 · 61/100 · recomendado en «Help desk y tickets»
 - **Qué es:** Helpdesk de código abierto (AGPL-3.0) de la Zammad Foundation, con alojamiento y soporte de pago de Zammad GmbH. Muy maduro.
 - **Cuándo elegirlo:** Casos: centralizar el soporte por correo y chat de un equipo pequeño; crear una base de conocimiento y métricas de atención.
 - **Requisitos:** nivel 3: preparación pesada; Ruby, Dockerfile, Gemfile, package.json; API de IA: no.
@@ -142,6 +130,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
 - **Alternativas:** `freescout`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): freescout. Chatwoot cubre atención por chat y mensajería con otro enfoque.
+
+### FreeScout (`freescout`)
+
+- **Repo:** https://github.com/freescout-help-desk/freescout · AGPL-3.0 · nivel 2 · 58/100 · alternativa en «Help desk y tickets»
+- **Qué es:** Helpdesk de código abierto (AGPL-3.0) del proyecto FreeScout, financiado con la venta de módulos. Maduro y activo.
+- **Cuándo elegirlo:** Casos: gestionar el correo de soporte de un equipo pequeño en un hosting barato; unificar correo, WhatsApp o Telegram de clientes con módulos.
+- **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; PHP, composer.json, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://freescout.net/docker/
+- **Primera prueba propuesta (no ejecutada):** Instala FreeScout en un servidor PHP o con su imagen Docker, conecta un buzón de prueba y responde a una conversación. Éxito: El correo aparece como conversación y la respuesta se envía desde FreeScout.
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura]
+- **Alternativas:** `zammad`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): zammad.
 
 ### EspoCRM (`espocrm`)
 
@@ -167,20 +167,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `twenty-main`, `erpnext`, `odoo`, `espocrm`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
 
-### postiz-app (`postiz-app`)
-
-- **Repo:** https://github.com/gitroomhq/postiz-app · AGPL-3.0 · nivel 3 · 70/100
-- **Qué es:** Plataforma de gestión de redes sociales para programar, automatizar y analizar contenido, de gitroomhq. La edición autoalojada es de código abierto (AGPL-3.0) sin funciones limitadas por licencia, y existe Postiz Cloud gestionado.
-- **Cuándo elegirlo:** Casos: Organizar un calendario de contenido; Evaluar generación asistida de borradores.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI; hardware prerequisites; API de IA: opcional; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.postiz.com/quickstart
-- **Primera prueba propuesta (no ejecutada):** Prepara una publicación ficticia en borrador y revisa preview, canal y horario sin programarla Éxito: Puedes comprobar contenido y cuenta de destino antes de publicar
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura], `humanizer` [27/escritura], `instagram-agent-skill` [27/dominio], `linkedin-agent-skill` [27/dominio]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. MCP y CLI están incluidos por ambas rutas; clonar el código no obtiene automáticamente credenciales aprobadas de cada red.
-
 ### open-seo (`open-seo`)
 
-- **Repo:** https://github.com/every-app/open-seo · MIT · nivel 3 · 68/100
+- **Repo:** https://github.com/every-app/open-seo · MIT · nivel 3 · 69/100
 - **Qué es:** Herramienta SEO de código abierto (MIT), alternativa a Semrush y Ahrefs, de every-app. Tiene versión alojada de pago opcional.
 - **Cuándo elegirlo:** Casos: Investigar palabras clave de una web propia; Preparar una revisión técnica SEO.
 - **Requisitos:** nivel 3: preparación pesada; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba; hardware prerequisites; API de IA: no; Cuenta o despliegue; DataForSEO; cliente MCP opcional; dominio propio de prueba.
@@ -188,6 +177,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Consulta una métrica de un dominio propio y revisa origen, fecha y coste de la solicitud Éxito: Puedes identificar qué datos devuelve DataForSEO y qué interpreta el agente
 - **Combina con:** `claude-code` [20/terminal], `coolify` [22/infraestructura], `claude-seo` [27/dominio], `cloud-mail`, `marketingskills` [27/dominio]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Cada consulta a DataForSEO tiene coste; vigila el gasto en su panel. El plugin Codex agrupa MCP y skills; MCP HTTP también conecta otros clientes; el agente mantiene sus propios límites.
+
+### postiz-app (`postiz-app`)
+
+- **Repo:** https://github.com/gitroomhq/postiz-app · AGPL-3.0 · nivel 3 · 69/100
+- **Qué es:** Plataforma de gestión de redes sociales para programar, automatizar y analizar contenido, de gitroomhq. La edición autoalojada es de código abierto (AGPL-3.0) sin funciones limitadas por licencia, y existe Postiz Cloud gestionado.
+- **Cuándo elegirlo:** Casos: Organizar un calendario de contenido; Evaluar generación asistida de borradores.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI; hardware prerequisites; API de IA: opcional; Cuenta Cloud o self-host con PostgreSQL y Redis; apps de plataforma; modelos solo para AI.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.postiz.com/quickstart
+- **Primera prueba propuesta (no ejecutada):** Prepara una publicación ficticia en borrador y revisa preview, canal y horario sin programarla Éxito: Puedes comprobar contenido y cuenta de destino antes de publicar
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `coolify` [22/infraestructura], `humanizer` [27/escritura], `instagram-agent-skill` [27/dominio], `linkedin-agent-skill` [27/dominio]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. MCP y CLI están incluidos por ambas rutas; clonar el código no obtiene automáticamente credenciales aprobadas de cada red.
 
 ### mautic (`mautic`)
 
@@ -202,7 +202,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### novu (`novu`)
 
-- **Repo:** https://github.com/novuhq/novu · MIT + licencia Enterprise (enterprise/packages) · nivel 2 · 64/100
+- **Repo:** https://github.com/novuhq/novu · MIT + licencia Enterprise (enterprise/packages) · nivel 2 · 63/100
 - **Qué es:** Infraestructura de comunicación de código abierto para productos y agentes, de Novu. Sigue un modelo «open core»: el núcleo es abierto y la carpeta `enterprise` requiere licencia comercial; publica versiones con frecuencia.
 - **Cuándo elegirlo:** Casos: Añadir una bandeja de notificaciones a una app; Coordinar avisos de email y chat.
 - **Requisitos:** nivel 2: preparación media; Proyecto de notificaciones; credenciales del canal; destino propio de prueba; hardware prerequisites; API de IA: no; Proyecto de notificaciones; credenciales del canal; destino propio de prueba.
@@ -210,17 +210,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Define un evento ficticio y comprueba su preview y entrega en un canal de ensayo Éxito: Puedes rastrear evento, plantilla y estado de entrega
 - **Combina con:** `vercel-ai` [3/ts], `langgraph` [3/py], `listmonk`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Novu conecta agentes y productos a canales; no es el agente ni incluye el modelo que toma decisiones.
-
-### cloud-mail (`cloud-mail`)
-
-- **Repo:** https://github.com/maillab/cloud-mail · MIT · nivel 3 · 60/100
-- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
-- **Cuándo elegirlo:** Casos: Estudiar correo sobre Workers; Gestionar buzones de un dominio de prueba.
-- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío; hardware prerequisites; API de IA: no; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maillab/cloud-mail/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Despliega un entorno de prueba y comprueba recepción con un buzón propio antes de usar correo real Éxito: Puedes identificar dónde se guarda el mensaje y qué servicio lo entrega
-- **Combina con:** `activepieces` [1/motores], `open-seo`, `changedetection` [4/busqueda]
-- **Riesgos y avisos:** Depende de servicios de Cloudflare (Workers, D1, KV, R2) y de sus límites de plan. No es una app totalmente local: se apoya en servicios Cloudflare y en la configuración del dominio.
 
 ### listmonk (`listmonk`)
 
@@ -241,9 +230,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `activepieces` [1/motores], `novu`, `postiz-app`, `formbricks` [18/encuestas]
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Necesitas un proveedor SMTP con buena reputación (SPF, DKIM y DMARC configurados). mautic cubre automatización de marketing más amplia y se solapa en email…. No incluye un servicio de entrega de correo gratuito por instalarlo; configura el proveedor y prueba con tu propio destinatario.
 
+### cloud-mail (`cloud-mail`)
+
+- **Repo:** https://github.com/maillab/cloud-mail · MIT · nivel 3 · 57/100
+- **Qué es:** Plataforma de correo de código abierto (MIT) basada en Cloudflare, del proyecto maillab, que permite crear muchos buzones con un solo dominio. Su documentación principal está en chino, con traducciones al inglés y japonés.
+- **Cuándo elegirlo:** Casos: Estudiar correo sobre Workers; Gestionar buzones de un dominio de prueba.
+- **Requisitos:** nivel 3: preparación pesada; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío; hardware prerequisites; API de IA: no; Cuenta Cloudflare; dominio propio; Workers y almacenamiento de la guía; canal de envío.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/maillab/cloud-mail/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Despliega un entorno de prueba y comprueba recepción con un buzón propio antes de usar correo real Éxito: Puedes identificar dónde se guarda el mensaje y qué servicio lo entrega
+- **Combina con:** `activepieces` [1/motores], `open-seo`, `changedetection` [4/busqueda]
+- **Riesgos y avisos:** Depende de servicios de Cloudflare (Workers, D1, KV, R2) y de sus límites de plan. No es una app totalmente local: se apoya en servicios Cloudflare y en la configuración del dominio.
+
 ### sellbird (`sellbird`)
 
-- **Repo:** https://github.com/ethanplusai/sellbird · AGPL-3.0 · nivel 2 · 48/100
+- **Repo:** https://github.com/ethanplusai/sellbird · AGPL-3.0 · nivel 2 · 53/100
 - **Qué es:** Plataforma de prospección («outreach») de código abierto (AGPL-3.0) que funciona con tu plan de Claude o ChatGPT, antes llamada Harvey. Es reciente (v0.4 en 2026) y tiene una versión alojada en acceso anticipado.
 - **Cuándo elegirlo:** Casos: Preparar un borrador de prospección; Evaluar criterios de selección de empresas.
 - **Requisitos:** nivel 2: preparación media; Python 3.13; Claude Code o Codex CLI autenticado; SMTP y fuentes solo según la prueba; hardware prerequisites; API de IA: no; Python 3.13; Claude Code o Codex CLI autenticado; SMTP y fuentes solo según la prueba.
@@ -259,7 +259,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### cal.diy (`cal.diy`)
 
-- **Repo:** https://github.com/calcom/cal.diy · MIT · nivel 3 · 70/100 · recomendado en «Reservas y citas»
+- **Repo:** https://github.com/calcom/cal.diy · MIT · nivel 3 · 69/100 · recomendado en «Reservas y citas»
 - **Qué es:** Plataforma de agendamiento de código abierto y comunitaria: un fork de Cal.com con todo el código Enterprise eliminado, todo bajo licencia MIT. Sus autores la recomiendan para uso personal y no productivo, y remiten a Cal.com para usos…
 - **Cuándo elegirlo:** Casos: Experimentar con una agenda personal autoalojada; Probar la duración y disponibilidad de distintos tipos de cita.
 - **Requisitos:** nivel 3: preparación pesada; Node.js y Yarn según el proyecto;  PostgreSQL;  Docker para el entorno de desarrollo; hardware prerequisites; API de IA: no; Node.js y Yarn según el proyecto; PostgreSQL; Docker para el entorno de desarrollo.
@@ -271,7 +271,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Easy!Appointments (`easyappointments`)
 
-- **Repo:** https://github.com/alextselegidis/easyappointments · GPL-3.0 · nivel 2 · 47/100 · alternativa en «Reservas y citas»
+- **Repo:** https://github.com/alextselegidis/easyappointments · GPL-3.0 · nivel 2 · 46/100 · alternativa en «Reservas y citas»
 - **Qué es:** Sistema de reservas de código abierto (GPL-3.0) creado por Alex Tselegidis. Maduro y activo.
 - **Cuándo elegirlo:** Casos: permitir a tus clientes reservar citas en tu web; gestionar la agenda de varios profesionales y servicios.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; PHP, composer.json, docker-compose.yml, package.json; API de IA: no.
@@ -283,7 +283,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Formbricks (`formbricks`)
 
-- **Repo:** https://github.com/formbricks/formbricks · AGPL-3.0 + licencia Enterprise (ee/) · nivel 2 · 66/100
+- **Repo:** https://github.com/formbricks/formbricks · AGPL-3.0 + licencia Enterprise (ee/) · nivel 2 · 67/100
 - **Qué es:** Formbricks: experiencia/encuestas OS (AGPL núcleo; packages MIT; apps/web/modules/ee con licencia EE).
 - **Cuándo elegirlo:** Casos: encuestas NPS in-app en un producto propio; formularios de onboarding autoalojados.
 - **Requisitos:** nivel 2: preparación media; TypeScript, package.json; API de IA: no.

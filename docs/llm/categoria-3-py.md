@@ -18,26 +18,26 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `langchain` | Framework base para construir aplicaciones con LLMs (cadenas, agentes, RAG… | 2 Intermedio | 80 | MIT (OSI permisiva) | recomendado |
-| `crewai` | Framework para orquestar "crews" de agentes con roles y tareas. | 2 Intermedio | 72 | MIT (OSI permisiva) | alternativa |
+| `langchain` | Framework base para construir aplicaciones con LLMs (cadenas, agentes, RAG… | 2 Intermedio | 81 | MIT (OSI permisiva) | recomendado |
+| `agentscope` | Framework de agentes en Python de origen Alibaba: agentes ReAct, multiagente… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `langgraph` | Framework de LangChain para agentes con estado como grafos, con persistencia… | 2 Intermedio | 72 | MIT (OSI permisiva) | recomendado |
-| `agentscope` | Framework de agentes en Python de origen Alibaba: agentes ReAct, multiagente… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `crewai` | Framework para orquestar "crews" de agentes con roles y tareas. | 2 Intermedio | 71 | MIT (OSI permisiva) | alternativa |
 | `deepagents` | Arnés de agentes de LangChain listo para usar, con planificación, subagentes y… | 1 Básico | 70 | MIT (OSI permisiva) | alternativa |
-| `dspy` | Framework de Stanford para programar modelos de lenguaje en vez de escribir… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `openai-agents-python` | SDK ligero de OpenAI para flujos multiagente con traspasos, guardrails y trazas… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
-| `adk-python` | Kit de Google para construir, evaluar y desplegar agentes en Python, optimizado… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `haystack` | Framework de deepset para pipelines de RAG y agentes listos para producción. | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | alternativa |
+| `dspy` | Framework de Stanford para programar modelos de lenguaje en vez de escribir… | 2 Intermedio | 68 | MIT (OSI permisiva) | sin grupo |
+| `openai-agents-python` | SDK ligero de OpenAI para flujos multiagente con traspasos, guardrails y trazas… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
+| `adk-python` | Kit de Google para construir, evaluar y desplegar agentes en Python, optimizado… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | alternativa |
 | `pydantic-ai` | Framework de agentes del equipo de Pydantic, tipado de punta a punta y… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
+| `haystack` | Framework de deepset para pipelines de RAG y agentes listos para producción. | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `ag2` | Framework AG2 actual para agentes y redes de colaboración en Python; AG2… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `chatdev` | Plataforma multiagente sin código de OpenBMB: configura equipos de agentes por… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `ag2` | Framework AG2 actual para agentes y redes de colaboración en Python; AG2… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `llama-index` | Framework para conectar LLM con tus datos: ingesta, indexación, RAG y agentes… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
-| `agno` | Framework y runtime de agentes en Python con memoria, conocimiento y equipos… | 1 Básico | 61 | Apache-2.0 (OSI permisiva) | alternativa |
+| `openmanus` | Agente general de código abierto inspirado en Manus: planifica tareas y usa… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
+| `llama-index` | Framework para conectar LLM con tus datos: ingesta, indexación, RAG y agentes… | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
 | `metagpt` | Framework de agentes que representa roles de un equipo de software para… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
-| `openmanus` | Agente general de código abierto inspirado en Manus: planifica tareas y usa… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
-| `camel` | Framework multiagente de investigación para generar datos sintéticos… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `agno` | Framework y runtime de agentes en Python con memoria, conocimiento y equipos… | 1 Básico | 59 | Apache-2.0 (OSI permisiva) | alternativa |
+| `camel` | Framework multiagente de investigación para generar datos sintéticos… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `claude-agent-sdk-python` | SDK oficial de Python para integrar el bucle de Claude Code, herramientas… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `smolagents` | Librería mínima de Hugging Face para agentes que razonan escribiendo y… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | alternativa |
 | `semantic-router` | Clasifica consultas por intención y decide a qué función enviarlas usando… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
-| `smolagents` | Librería mínima de Hugging Face para agentes que razonan escribiendo y… | 2 Intermedio | 55 | Apache-2.0 (OSI permisiva) | alternativa |
 | `awesome-langgraph` | Repositorio de recursos, librerías y arquitecturas del ecosistema… | 1 Básico | 34 | CC0-1.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -46,7 +46,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### langchain (`langchain`)
 
-- **Repo:** https://github.com/langchain-ai/langchain · MIT · nivel 2 · 80/100 · recomendado en «Frameworks de RAG y orquestación de LLM»
+- **Repo:** https://github.com/langchain-ai/langchain · MIT · nivel 2 · 81/100 · recomendado en «Frameworks de RAG y orquestación de LLM»
 - **Qué es:** Framework (MIT) de LangChain Inc. para construir agentes y aplicaciones con LLM encadenando componentes intercambiables e integraciones de terceros.
 - **Cuándo elegirlo:** Casos: Consultar un catálogo de prueba; Responder sobre documentos propios.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv; proveedor o modelo local; hardware prerequisites; API de IA: depends; Python y uv; proveedor o modelo local.
@@ -56,17 +56,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `haystack`, `llama-index`
 - **Riesgos y avisos:** Alternativas (elige una): llama-index, haystack. Se quitaron langflow y litellm: no son necesarias y el README no las documenta. Instala la integración del modelo además del paquete base; compatibilidad con Anthropic API no equivale a Claude Code.
 
-### crewAI (`crewai`)
+### AgentScope (`agentscope`)
 
-- **Repo:** https://github.com/crewAIInc/crewAI · MIT · nivel 2 · 72/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial.
-- **Cuándo elegirlo:** Casos: Preparar investigación de mercado; Separar investigación y redacción de producto.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio; hardware prerequisites; API de IA: depends; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio.
-- **Instalación (documentada en la fuente; no ejecutada):** `uv tool install crewai` — fuente: https://github.com/crewAIInc/crewAI/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una crew que investiga y luego redacta una comparación de dos productos Éxito: Puedes revisar la salida y las fuentes de cada tarea
-- **Combina con:** `mem0` [6/memoria], `langfuse` [23/observabilidad], `fastmcp` [5/sdk], `500-ai-agents-projects` [19/guias], `ai-engineering-hub` [19/guias], `copilotkit` [9/ia-ui]
-- **Alternativas:** `langgraph`, `deepagents`, `openai-agents-python`, `pydantic-ai`, `adk-python`, `agno`, `smolagents`, `metagpt`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración.
+- **Repo:** https://github.com/agentscope-ai/agentscope · Apache-2.0 · nivel 2 · 72/100
+- **Qué es:** Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior.
+- **Cuándo elegirlo:** Casos: construir un agente con herramientas MCP y memoria que puedas inspeccionar paso a paso; orquestar un equipo de agentes con un líder que delega tareas.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `uv pip install agentscope` — fuente: https://github.com/agentscope-ai/agentscope/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `uv pip install agentscope` y ejecuta el ejemplo de inicio rápido con un modelo configurado. Éxito: El agente responde y usa al menos una herramienta, y puedes ver sus pasos en la salida.
+- **Combina con:** `ollama` [8/motores], `fastmcp` [5/sdk], `langfuse` [23/observabilidad], `litellm` [23/serving]
+- **Riesgos y avisos:** Alternativas cercanas en el catálogo: crewai, ag2, camel.
 
 ### LangGraph (`langgraph`)
 
@@ -77,19 +76,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install -U langgraph` — fuente: https://github.com/langchain-ai/langgraph/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea un grafo que guarda un pedido y se detiene para revisión humana Éxito: Puedes inspeccionar el estado y reanudar el pedido
 - **Combina con:** `langchain`, `deepagents`, `langfuse` [23/observabilidad], `mem0` [6/memoria]
-- **Alternativas:** `crewai`, `deepagents`, `openai-agents-python`, `pydantic-ai`, `adk-python`, `agno`, `smolagents`
+- **Alternativas:** `crewai`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`
 - **Riesgos y avisos:** Alternativas (elige una): crewai, openai-agents-python, pydantic-ai, adk-python, agno. Ollama se configura mediante la integración LangChain; no es un plugin del editor.
 
-### AgentScope (`agentscope`)
+### crewAI (`crewai`)
 
-- **Repo:** https://github.com/agentscope-ai/agentscope · Apache-2.0 · nivel 2 · 71/100
-- **Qué es:** Framework de agentes de código abierto (Apache-2.0) desarrollado por el equipo de AgentScope (origen en Alibaba/Tongyi). La versión 2.0 se presenta como lista para producción; requiere Python 3.11 o superior.
-- **Cuándo elegirlo:** Casos: construir un agente con herramientas MCP y memoria que puedas inspeccionar paso a paso; orquestar un equipo de agentes con un líder que delega tareas.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `uv pip install agentscope` — fuente: https://github.com/agentscope-ai/agentscope/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `uv pip install agentscope` y ejecuta el ejemplo de inicio rápido con un modelo configurado. Éxito: El agente responde y usa al menos una herramienta, y puedes ver sus pasos en la salida.
-- **Combina con:** `ollama` [8/motores], `fastmcp` [5/sdk], `langfuse` [23/observabilidad], `litellm` [23/serving]
-- **Riesgos y avisos:** Alternativas cercanas en el catálogo: crewai, ag2, camel.
+- **Repo:** https://github.com/crewAIInc/crewAI · MIT · nivel 2 · 71/100 · alternativa en «Frameworks de agentes en Python»
+- **Qué es:** Framework Python de código abierto (MIT) de CrewAI Inc. para flujos multiagente en producción, con abstracciones de alto nivel y API de bajo nivel. Es open core: CrewAI AMP Suite añade un plano de control comercial.
+- **Cuándo elegirlo:** Casos: Preparar investigación de mercado; Separar investigación y redacción de producto.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio; hardware prerequisites; API de IA: depends; Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio.
+- **Instalación (documentada en la fuente; no ejecutada):** `uv tool install crewai` — fuente: https://github.com/crewAIInc/crewAI/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una crew que investiga y luego redacta una comparación de dos productos Éxito: Puedes revisar la salida y las fuentes de cada tarea
+- **Combina con:** `mem0` [6/memoria], `langfuse` [23/observabilidad], `fastmcp` [5/sdk], `500-ai-agents-projects` [19/guias], `ai-engineering-hub` [19/guias], `copilotkit` [9/ia-ui]
+- **Alternativas:** `langgraph`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`, `metagpt`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración.
 
 ### Deep Agents (`deepagents`)
 
@@ -100,12 +100,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `uv add deepagents` — fuente: https://github.com/langchain-ai/deepagents/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Pide un plan y un informe sobre tres archivos de ejemplo Éxito: Puedes revisar el plan, las lecturas y el informe guardado
 - **Combina con:** `langgraph`, `langchain`, `langfuse` [23/observabilidad], `awesome-langgraph`, `nemoclaw` [22/infra], `open-swe` [20/ingenieria]
-- **Alternativas:** `langgraph`, `crewai`, `openai-agents-python`, `pydantic-ai`, `adk-python`, `agno`, `smolagents`
+- **Alternativas:** `langgraph`, `crewai`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`
 - **Riesgos y avisos:** Alternativa (elige una): openai-agents-python. Si da shell al agente, úsalo dentro de un sandbox. Su parecido con Claude Code no acredita el uso de la suscripción de Claude Code.
 
 ### DSPy (`dspy`)
 
-- **Repo:** https://github.com/stanfordnlp/dspy · MIT · nivel 2 · 67/100
+- **Repo:** https://github.com/stanfordnlp/dspy · MIT · nivel 2 · 68/100
 - **Qué es:** Framework de Stanford NLP (MIT) para «programar, no promptear» modelos de lenguaje (Declarative Self-improving Python). Maduro y activo (3.5.0).
 - **Cuándo elegirlo:** Casos: Clasificar solicitudes de soporte; Optimizar un extractor de datos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; modelo elegido; casos etiquetados; hardware prerequisites; API de IA: depends; Python; modelo elegido; casos etiquetados.
@@ -117,7 +117,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenAI Agents SDK (`openai-agents-python`)
 
-- **Repo:** https://github.com/openai/openai-agents-python · MIT · nivel 2 · 67/100 · alternativa en «Frameworks de agentes en Python»
+- **Repo:** https://github.com/openai/openai-agents-python · MIT · nivel 2 · 68/100 · alternativa en «Frameworks de agentes en Python»
 - **Qué es:** SDK oficial de OpenAI (MIT) para flujos multiagente, ligero y agnóstico de proveedor. Tiene versión JS/TS.
 - **Cuándo elegirlo:** Casos: Enrutar consultas por departamento; Validar una respuesta antes de aceptarla.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; modelo y credenciales; hardware prerequisites; API de IA: depends; Python y uv; modelo y credenciales.
@@ -129,12 +129,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Deriva una consulta a un especialista de facturación ficticio Éxito: La traza muestra el traspaso y su respuesta
 - **Combina con:** `litellm` [23/serving], `openai-python` [7/herramientas], `langfuse` [23/observabilidad], `fastmcp` [5/sdk], `awesome-llm-apps` [19/guias], `composio` [22/infra]
-- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `pydantic-ai`, `adk-python`, `agno`, `smolagents`
+- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`
 - **Riesgos y avisos:** Alternativas (elige una): pydantic-ai, langgraph, smolagents, deepagents, adk-python. Las trazas están activadas por defecto y van al panel de OpenAI; se…. Es una biblioteca de aplicaciones; la disponibilidad de adaptadores no confirma por sí sola una ruta local completa.
 
 ### Agent Development Kit (ADK) (`adk-python`)
 
-- **Repo:** https://github.com/google/adk-python · Apache-2.0 · nivel 2 · 66/100 · alternativa en «Frameworks de agentes en Python»
+- **Repo:** https://github.com/google/adk-python · Apache-2.0 · nivel 2 · 67/100 · alternativa en «Frameworks de agentes en Python»
 - **Qué es:** Agent Development Kit (ADK) 2.0 de Google (Apache 2.0): framework Python «code-first» para construir, evaluar y desplegar agentes. Tiene versiones en Java, Kotlin, Go y TypeScript.
 - **Cuándo elegirlo:** Casos: Consultar información de negocio; Evaluar la selección de herramientas.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.11+; entorno virtual; modelo configurado; hardware prerequisites; API de IA: depends; Python 3.11+; entorno virtual; modelo configurado.
@@ -143,18 +143,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `litellm` [23/serving], `fastmcp` [5/sdk], `langfuse` [23/observabilidad], `google-skills` [2/catalogos], `awesome-llm-apps` [19/guias], `gemini-skills` [2/catalogos]
 - **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `pydantic-ai`, `agno`, `smolagents`
 - **Riesgos y avisos:** Alternativas (elige una): langgraph, openai-agents-python. Se quitó gemini-cli: no es una integración. Que Google publique ADK no lo convierte en configuración de Antigravity.
-
-### Haystack (`haystack`)
-
-- **Repo:** https://github.com/deepset-ai/haystack · Apache-2.0 · nivel 2 · 66/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
-- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
-- **Cuándo elegirlo:** Casos: Responder sobre manuales propios; Comparar recuperación de dos consultas.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; documentos; componentes de recuperación y generación; hardware prerequisites; API de IA: depends; Python; documentos; componentes de recuperación y generación.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install haystack-ai` — fuente: https://github.com/deepset-ai/haystack/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Recupera un párrafo de un manual antes de generar la respuesta Éxito: Puedes inspeccionar el párrafo y contrastar la salida
-- **Combina con:** `qdrant` [6/vectores], `docling` [13/conversion], `ollama` [8/motores], `langfuse` [23/observabilidad], `turbovec` [6/vectores]
-- **Alternativas:** `langchain`, `llama-index`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): llama-index, langchain. Desactiva la telemetría si tu política lo exige. El MCP se publica mediante el proyecto compañero Hayhooks y requiere configurar y servir pipelines; sus modelos y claves se eligen aparte.
 
 ### Pydantic AI (`pydantic-ai`)
 
@@ -168,6 +156,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `adk-python`, `agno`, `smolagents`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): openai-agents-python, smolagents, langgraph. Empieza con el paquete base; el harness de programación es un componente adicional.
 
+### Haystack (`haystack`)
+
+- **Repo:** https://github.com/deepset-ai/haystack · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
+- **Qué es:** Framework de orquestación de IA de código abierto (Apache 2.0) de deepset para aplicaciones LLM en producción con Python. Deepset ofrece soporte y plataforma comerciales (Haystack Enterprise).
+- **Cuándo elegirlo:** Casos: Responder sobre manuales propios; Comparar recuperación de dos consultas.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; documentos; componentes de recuperación y generación; hardware prerequisites; API de IA: depends; Python; documentos; componentes de recuperación y generación.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install haystack-ai` — fuente: https://github.com/deepset-ai/haystack/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Recupera un párrafo de un manual antes de generar la respuesta Éxito: Puedes inspeccionar el párrafo y contrastar la salida
+- **Combina con:** `qdrant` [6/vectores], `docling` [13/conversion], `ollama` [8/motores], `langfuse` [23/observabilidad], `turbovec` [6/vectores]
+- **Alternativas:** `langchain`, `llama-index`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): llama-index, langchain. Desactiva la telemetría si tu política lo exige. El MCP se publica mediante el proyecto compañero Hayhooks y requiere configurar y servir pipelines; sus modelos y claves se eligen aparte.
+
+### ag2 (`ag2`)
+
+- **Repo:** https://github.com/ag2ai/ag2 · Apache-2.0 · nivel 2 · 64/100
+- **Qué es:** AG2 (Apache 2.0), «AgentOS de código abierto» surgido de AutoGen y mantenido por un grupo de voluntarios de varias organizaciones (administradores: Chi Wang y Qingyun Wu).
+- **Cuándo elegirlo:** Casos: Coordinar redactor y verificador; Incluir intervención humana en un equipo.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; extra del proveedor elegido; hardware prerequisites; API de IA: depends; Python 3.11+; extra del proveedor elegido.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install ag2[openai]` — fuente: https://github.com/ag2ai/ag2/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Haz que un agente resuma una conversación y otro revise las omisiones Éxito: Se registran los intercambios usando import ag2
+- **Combina con:** `ollama` [8/motores], `langfuse` [23/observabilidad], `agent-framework` [3/ts]
+- **Riesgos y avisos:** Se quitó langchain porque no hay integración documentada. Si tu código usa `import autogen`, instala ag2-classic. AG2 v1 no sustituye directamente Classic: ConversableAgent y GroupChat siguen en ag2-classic con import autogen.
+
 ### ChatDev (`chatdev`)
 
 - **Repo:** https://github.com/OpenBMB/ChatDev · Apache-2.0 · nivel 2 · 64/100
@@ -179,20 +190,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `blender` [26/creacion-3d], `blender-mcp` [5/servidores], `litellm` [23/serving]
 - **Riesgos y avisos:** El código generado por agentes debe revisarse antes de usarse; ejecútalo en contenedores.
 
-### ag2 (`ag2`)
+### OpenManus (`openmanus`)
 
-- **Repo:** https://github.com/ag2ai/ag2 · Apache-2.0 · nivel 2 · 63/100
-- **Qué es:** AG2 (Apache 2.0), «AgentOS de código abierto» surgido de AutoGen y mantenido por un grupo de voluntarios de varias organizaciones (administradores: Chi Wang y Qingyun Wu).
-- **Cuándo elegirlo:** Casos: Coordinar redactor y verificador; Incluir intervención humana en un equipo.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; extra del proveedor elegido; hardware prerequisites; API de IA: depends; Python 3.11+; extra del proveedor elegido.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install ag2[openai]` — fuente: https://github.com/ag2ai/ag2/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Haz que un agente resuma una conversación y otro revise las omisiones Éxito: Se registran los intercambios usando import ag2
-- **Combina con:** `ollama` [8/motores], `langfuse` [23/observabilidad], `agent-framework` [3/ts]
-- **Riesgos y avisos:** Se quitó langchain porque no hay integración documentada. Si tu código usa `import autogen`, instala ag2-classic. AG2 v1 no sustituye directamente Classic: ConversableAgent y GroupChat siguen en ag2-classic con import autogen.
+- **Repo:** https://github.com/FoundationAgents/OpenManus · MIT · nivel 2 · 62/100
+- **Qué es:** Implementación abierta (MIT) de un agente general al estilo Manus, creada por miembros de MetaGPT y la comunidad FoundationAgents. Los autores la describen como una implementación sencilla; ritmo de cambios alto y sin versiones estables…
+- **Cuándo elegirlo:** Casos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
+- **Requisitos:** nivel 2: preparación media, requiere clave de API; Python, Dockerfile, requirements.txt, setup.py; API de IA: sí.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/FoundationAgents/OpenManus.git` — fuente: https://github.com/FoundationAgents/OpenManus/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea el entorno con uv según el README, configura la clave del modelo en config.toml y lanza una tarea pequeña de búsqueda. Éxito: El agente completa los pasos visibles en consola y deja el resultado en el espacio de trabajo.
+- **Combina con:** `browser-use` [32/agentes-web], `playwright` [32/bibliotecas], `litellm` [23/serving]
+- **Riesgos y avisos:** El agente ejecuta código y navega por sí mismo: úsalo en un entorno aislado y con datos de prueba.
 
 ### LlamaIndex (`llama-index`)
 
-- **Repo:** https://github.com/run-llama/llama_index · MIT · nivel 2 · 63/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
+- **Repo:** https://github.com/run-llama/llama_index · MIT · nivel 2 · 61/100 · alternativa en «Frameworks de RAG y orquestación de LLM»
 - **Qué es:** Framework de código abierto (MIT) de LlamaIndex (run-llama) para aplicaciones RAG y agentes sobre datos propios. El README avisa de que la empresa ha desplazado su foco principal a LlamaParse, su plataforma comercial de parsing, y a…
 - **Cuándo elegirlo:** Casos: Consultar políticas internas; Encontrar cláusulas en contratos ficticios.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; dos documentos; modelo generativo y embeddings; hardware prerequisites; API de IA: depends; Python; dos documentos; modelo generativo y embeddings.
@@ -209,18 +220,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `qdrant` [6/vectores], `docling` [13/conversion], `ragas` [23/observabilidad], `ollama` [8/motores]
 - **Alternativas:** `langchain`, `haystack`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): haystack, langchain. Ten en cuenta el cambio de foco de la empresa al planificar proyectos largos. Configura también embeddings locales si quieres que todo el procesamiento sea local.
-
-### Agno (`agno`)
-
-- **Repo:** https://github.com/agno-agi/agno · Apache-2.0 · nivel 1 · 61/100 · alternativa en «Frameworks de agentes en Python»
-- **Qué es:** Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.
-- **Cuándo elegirlo:** Casos: Servir un agente mediante una API; Investigar fallos mediante trazas.
-- **Requisitos:** nivel 1: preparación sencilla; Python; plantilla; PostgreSQL; proveedor de modelos; hardware prerequisites; API de IA: depends; Python; plantilla; PostgreSQL; proveedor de modelos.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.agno.com/agent-platform/overview
-- **Primera prueba propuesta (no ejecutada):** Conecta el MCP de documentación y pide que explique el montaje de la plataforma local Éxito: El agente consulta la guía y enumera servicios y credenciales necesarios
-- **Combina con:** `claude-agent-sdk-python`, `qdrant` [6/vectores], `mem0` [6/memoria], `500-ai-agents-projects` [19/guias]
-- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `pydantic-ai`, `adk-python`, `smolagents`
-- **Riesgos y avisos:** Alternativas (elige una): crewai, langgraph. AgentOS UI es un servicio alojado por Agno: revisa qué datos ve. MCP HTTP accesible desde los tres clientes; no significa que sus planes paguen los agentes desplegados.
 
 ### MetaGPT (`metagpt`)
 
@@ -240,20 +239,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `crewai`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): crewai. Mantenimiento bajo: sin versiones desde marzo de 2025. Los artefactos generados no acreditan una aplicación lista ni sustituyen pruebas y revisión.
 
-### OpenManus (`openmanus`)
+### Agno (`agno`)
 
-- **Repo:** https://github.com/FoundationAgents/OpenManus · MIT · nivel 2 · 61/100
-- **Qué es:** Implementación abierta (MIT) de un agente general al estilo Manus, creada por miembros de MetaGPT y la comunidad FoundationAgents. Los autores la describen como una implementación sencilla; ritmo de cambios alto y sin versiones estables…
-- **Cuándo elegirlo:** Casos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
-- **Requisitos:** nivel 2: preparación media, requiere clave de API; Python, Dockerfile, requirements.txt, setup.py; API de IA: sí.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/FoundationAgents/OpenManus.git` — fuente: https://github.com/FoundationAgents/OpenManus/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea el entorno con uv según el README, configura la clave del modelo en config.toml y lanza una tarea pequeña de búsqueda. Éxito: El agente completa los pasos visibles en consola y deja el resultado en el espacio de trabajo.
-- **Combina con:** `browser-use` [32/agentes-web], `playwright` [32/bibliotecas], `litellm` [23/serving]
-- **Riesgos y avisos:** El agente ejecuta código y navega por sí mismo: úsalo en un entorno aislado y con datos de prueba.
+- **Repo:** https://github.com/agno-agi/agno · Apache-2.0 · nivel 1 · 59/100 · alternativa en «Frameworks de agentes en Python»
+- **Qué es:** Plataforma de agentes «autogestionada» (Apache 2.0) de Agno.
+- **Cuándo elegirlo:** Casos: Servir un agente mediante una API; Investigar fallos mediante trazas.
+- **Requisitos:** nivel 1: preparación sencilla; Python; plantilla; PostgreSQL; proveedor de modelos; hardware prerequisites; API de IA: depends; Python; plantilla; PostgreSQL; proveedor de modelos.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.agno.com/agent-platform/overview
+- **Primera prueba propuesta (no ejecutada):** Conecta el MCP de documentación y pide que explique el montaje de la plataforma local Éxito: El agente consulta la guía y enumera servicios y credenciales necesarios
+- **Combina con:** `claude-agent-sdk-python`, `qdrant` [6/vectores], `mem0` [6/memoria], `500-ai-agents-projects` [19/guias]
+- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `smolagents`
+- **Riesgos y avisos:** Alternativas (elige una): crewai, langgraph. AgentOS UI es un servicio alojado por Agno: revisa qué datos ve. MCP HTTP accesible desde los tres clientes; no significa que sus planes paguen los agentes desplegados.
 
 ### CAMEL (`camel`)
 
-- **Repo:** https://github.com/camel-ai/camel · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/camel-ai/camel · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Framework multiagente de código abierto (Apache-2.0) de la comunidad CAMEL-AI, nacido del artículo «CAMEL: Communicative Agents» (2023). Orientado a investigación sobre las leyes de escala de los agentes; desarrollo activo.
 - **Cuándo elegirlo:** Casos: generar datos sintéticos con agentes que dialogan en roles; montar un experimento de simulación con muchos agentes y medir su comportamiento.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; hardware model_dependent; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -273,27 +273,27 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `fastmcp` [5/sdk], `langfuse` [23/observabilidad], `e2b` [22/infra], `agno`, `pageindex` [6/rag]
 - **Riesgos y avisos:** Sin alternativas declaradas; comparable a openai-agents-python (otro proveedor). Integra el motor Claude Code; la guía limita ofrecer login o límites claude.ai a terceros sin autorización previa.
 
-### Semantic Router (`semantic-router`)
-
-- **Repo:** https://github.com/aurelio-labs/semantic-router · MIT · nivel 2 · 55/100
-- **Qué es:** Clasifica consultas por intención y decide a qué función enviarlas usando similitud entre ejemplos y texto de entrada.
-- **Cuándo elegirlo:** Casos: Rutar consultas ficticias a preguntas frecuentes o ayuda técnica.; Separar solicitudes sobre facturación de solicitudes de soporte.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, compose.yaml, pyproject.toml; API de IA: opcional; Python, una versión actual de la rama 1.x y un codificador compatible..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.aurelio.ai/docs/semantic-router/v1/get-started/introduction
-- **Primera prueba propuesta (no ejecutada):** Crea dos rutas con frases ficticias y usa un codificador local documentado. Éxito: Frases similares llegan a la ruta esperada y puedes revisar las que no encajan.
-- **Riesgos y avisos:** El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas.
-
 ### smolagents (`smolagents`)
 
-- **Repo:** https://github.com/huggingface/smolagents · Apache-2.0 · nivel 2 · 55/100 · alternativa en «Frameworks de agentes en Python»
+- **Repo:** https://github.com/huggingface/smolagents · Apache-2.0 · nivel 2 · 57/100 · alternativa en «Frameworks de agentes en Python»
 - **Qué es:** Biblioteca minimalista de agentes de Hugging Face (Apache 2.0): la lógica principal cabe en unas 1.000 líneas.
 - **Cuándo elegirlo:** Casos: Calcular indicadores de un CSV; Transformar datos consultados en un resumen.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; modelo; ejecutor aislado; hardware prerequisites; API de IA: depends; Python; modelo; ejecutor aislado.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install "smolagents[toolkit]"` — fuente: https://github.com/huggingface/smolagents/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Calcula el total y promedio de cinco importes ficticios y revisa el código generado Éxito: Los resultados coinciden con los números de entrada
 - **Combina con:** `e2b` [22/infra], `transformers` [24/entrenamiento], `litellm` [23/serving], `langfuse` [23/observabilidad], `agents-course` [19/guias]
-- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `pydantic-ai`, `adk-python`, `agno`
+- **Alternativas:** `langgraph`, `crewai`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`
 - **Riesgos y avisos:** Alternativas (elige una): pydantic-ai, openai-agents-python. No ejecutes CodeAgent sin sandbox con datos o credenciales reales. El agente ejecuta código: usa el aislamiento documentado y archivos de prueba.
+
+### Semantic Router (`semantic-router`)
+
+- **Repo:** https://github.com/aurelio-labs/semantic-router · MIT · nivel 2 · 55/100
+- **Qué es:** Una biblioteca que clasifica mensajes según la intención expresada en ejemplos.
+- **Cuándo elegirlo:** Ya conoces las categorías de entrada y puedes aportar frases que las distingan. Evítalo si esperas una respuesta completa al usuario después de clasificar la consulta.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Makefile, compose.yaml, pyproject.toml; API de IA: opcional; Python, una versión actual de la rama 1.x y un codificador compatible..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.aurelio.ai/docs/semantic-router/v1/get-started/introduction
+- **Primera prueba propuesta (no ejecutada):** Crea dos rutas con frases ficticias y usa un codificador local documentado. Éxito: Una pregunta nueva sobre facturas y otra sobre un fallo técnico llegan a sus respectivas rutas.
+- **Riesgos y avisos:** El aviso por una dependencia comprometida afecta a versiones 0.1.8 a anteriores a 0.1.15. Evita esas versiones y revisa las dependencias fijadas.
 
 ### awesome-LangGraph (`awesome-langgraph`)
 

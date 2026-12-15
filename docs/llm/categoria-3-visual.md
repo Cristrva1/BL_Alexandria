@@ -18,18 +18,30 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `autogpt` | Plataforma para crear, desplegar y ejecutar agentes de IA continuos con un… | 3 Avanzado | 70 | MIT + Polyform Shield (autogpt_platform/) (source-available) | alternativa |
-| `dify` | Plataforma integral para construir apps de IA con backend y UI listos. | 2 Intermedio | 70 | Apache-2.0 modificada (condiciones adicionales) (source-available) | alternativa |
-| `langflow` | Constructor visual de flujos LLM/agentes construido sobre LangChain. | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
-| `sim` | Espacio colaborativo para construir, desplegar y monitorear agentes y workflows… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
+| `dify` | Plataforma integral para construir apps de IA con backend y UI listos. | 2 Intermedio | 72 | Apache-2.0 modificada (condiciones adicionales) (source-available) | recomendado |
+| `autogpt` | Plataforma para crear, desplegar y ejecutar agentes de IA continuos con un… | 3 Avanzado | 71 | MIT + Polyform Shield (autogpt_platform/) (source-available) | alternativa |
+| `langflow` | Constructor visual de flujos LLM/agentes construido sobre LangChain. | 2 Intermedio | 71 | MIT (OSI permisiva) | alternativa |
+| `sim` | Espacio colaborativo para construir, desplegar y monitorear agentes y workflows… | 2 Intermedio | 58 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
 
+### dify (`dify`)
+
+- **Repo:** https://github.com/langgenius/dify · Apache-2.0 modificada (condiciones adicionales) · nivel 2 · 72/100 · recomendado en «Builders visuales de agentes»
+- **Qué es:** Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que…
+- **Cuándo elegirlo:** Casos: Crear un asistente sobre políticas; Diseñar un workflow visual de clasificación.
+- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker y Compose >=2.35; OpenSSL; 2 CPU y 4 GiB mínimos del servidor; hardware prerequisites; API de IA: depends; Docker y Compose >=2.35; OpenSSL; 2 CPU y 4 GiB mínimos del servidor.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/langgenius/dify/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una app de preguntas sobre un documento ficticio tras configurar el proveedor y los embeddings Éxito: La respuesta recupera un fragmento comprobable del documento
+- **Combina con:** `langfuse` [23/observabilidad], `ollama` [8/motores], `claude-code` [20/terminal], `evolution-api` [17/whatsapp], `paddleocr` [13/ocr], `ten-framework` [29/voz-agentes]
+- **Alternativas:** `autogpt`, `langflow`, `sim`, `ragflow`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): sim, ragflow. Combinación anterior con langflow eliminada: son plataformas solapadas sin integración documentada. Genera y guarda el token de sandbox antes de arrancar; un modelo Ollama local necesita una dirección accesible desde Docker.
+
 ### AutoGPT (`autogpt`)
 
-- **Repo:** https://github.com/Significant-Gravitas/AutoGPT · MIT + Polyform Shield (autogpt_platform/) · nivel 3 · 70/100 · alternativa en «Builders visuales de agentes»
+- **Repo:** https://github.com/Significant-Gravitas/AutoGPT · MIT + Polyform Shield (autogpt_platform/) · nivel 3 · 71/100 · alternativa en «Builders visuales de agentes»
 - **Qué es:** Plataforma de Significant-Gravitas para crear, desplegar y gestionar agentes de IA ('Experts') que automatizan flujos de trabajo. La licencia es mixta: `autogpt_platform/` usa Polyform Shield, que no es OSI y prohíbe competir con el…
 - **Cuándo elegirlo:** Casos: Procesar solicitudes recurrentes; Componer una investigación con revisión humana.
 - **Requisitos:** nivel 3: preparación pesada; Docker para self-hosting; credenciales o modelo local; hardware prerequisites; API de IA: depends; Docker para self-hosting; credenciales o modelo local.
@@ -51,24 +63,12 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Crea una automatización breve que transforma una entrada de texto y revisa cada bloque Éxito: Ves la salida y el historial de una ejecución acotada
 - **Combina con:** `ollama` [8/motores], `claude-code` [20/terminal], `codex` [20/terminal]
-- **Alternativas:** `langflow`, `dify`, `sim`
+- **Alternativas:** `dify`, `langflow`, `sim`
 - **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): sim, langflow. Licencia: Polyform Shield en la plataforma (no es open source OSI). La plataforma actual expone MCP Streamable HTTP con clave y permisos; no confundirla con tutoriales del agente Classic ni con acceso incluido al modelo.
-
-### dify (`dify`)
-
-- **Repo:** https://github.com/langgenius/dify · Apache-2.0 modificada (condiciones adicionales) · nivel 2 · 70/100 · alternativa en «Builders visuales de agentes»
-- **Qué es:** Plataforma de LangGenius para desarrollar aplicaciones con LLM, con versión cloud y autoalojada. La licencia es la 'Dify Open Source License', basada en Apache 2.0 con condiciones adicionales (GitHub la marca NOASSERTION), así que hay que…
-- **Cuándo elegirlo:** Casos: Crear un asistente sobre políticas; Diseñar un workflow visual de clasificación.
-- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker y Compose >=2.35; OpenSSL; 2 CPU y 4 GiB mínimos del servidor; hardware prerequisites; API de IA: depends; Docker y Compose >=2.35; OpenSSL; 2 CPU y 4 GiB mínimos del servidor.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d` — fuente: https://github.com/langgenius/dify/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una app de preguntas sobre un documento ficticio tras configurar el proveedor y los embeddings Éxito: La respuesta recupera un fragmento comprobable del documento
-- **Combina con:** `langfuse` [23/observabilidad], `ollama` [8/motores], `claude-code` [20/terminal], `evolution-api` [17/whatsapp], `paddleocr` [13/ocr], `ten-framework` [29/voz-agentes]
-- **Alternativas:** `langflow`, `autogpt`, `sim`, `ragflow`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): sim, ragflow. Combinación anterior con langflow eliminada: son plataformas solapadas sin integración documentada. Genera y guarda el token de sandbox antes de arrancar; un modelo Ollama local necesita una dirección accesible desde Docker.
 
 ### langflow (`langflow`)
 
-- **Repo:** https://github.com/langflow-ai/langflow · MIT · nivel 2 · 70/100 · recomendado en «Builders visuales de agentes»
+- **Repo:** https://github.com/langflow-ai/langflow · MIT · nivel 2 · 71/100 · alternativa en «Builders visuales de agentes»
 - **Qué es:** Plataforma open source (MIT) de langflow-ai para construir y desplegar agentes y workflows de IA con un editor visual.
 - **Cuándo elegirlo:** Casos: Prototipar un agente visual; Exponer un flujo como herramienta MCP.
 - **Requisitos:** nivel 2: preparación media; Python 3.10–3.14; uv; entorno virtual; contraseña de administrador; hardware prerequisites; API de IA: depends; Python 3.10–3.14; uv; entorno virtual; contraseña de administrador.
@@ -86,14 +86,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Sim (`sim`)
 
-- **Repo:** https://github.com/simstudioai/sim · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Builders visuales de agentes»
+- **Repo:** https://github.com/simstudioai/sim · Apache-2.0 · nivel 2 · 58/100 · alternativa en «Builders visuales de agentes»
 - **Qué es:** Plataforma open source (Apache-2.0) de Sim Studio para construir, desplegar y monitorizar agentes y workflows de IA con un lienzo visual. Hay versión cloud (sim.ai) y autoalojada. Sigue en versiones 0.x.
 - **Cuándo elegirlo:** Buscas un constructor visual que pueda conectarse a servicios de trabajo y un cliente de macOS con navegador, terminal y acceso a carpetas autorizadas.
 - **Requisitos:** nivel 2: preparación media; Node.js 20+; Docker; proveedor o modelo local; hardware prerequisites; API de IA: depends; Node.js 20+; Docker; proveedor o modelo local.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx sim-setup` — fuente: https://github.com/simstudioai/sim/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Construye un flujo visual que recibe texto, lo resume y registra la salida Éxito: La ejecución muestra cada bloque y el resumen final
 - **Combina con:** `ollama` [8/motores], `vllm` [23/serving], `claude-code` [20/terminal], `codex` [20/terminal]
-- **Alternativas:** `langflow`, `dify`, `autogpt`
+- **Alternativas:** `dify`, `autogpt`, `langflow`
 - **Riesgos y avisos:** Alternativas (elige una): langflow, dify, autogpt. Combinación anterior con langfuse eliminada: no se encontró integración documentada en el README ni en la…. Sim Desktop requiere macOS 12 o posterior y se conecta al despliegue de Sim. En otros sistemas se usa la app web.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

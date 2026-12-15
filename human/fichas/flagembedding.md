@@ -22,11 +22,11 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/FlagOpen/Flag
 
 ## ¿Qué es?
 
-Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.
+Un conjunto de herramientas para trabajar con modelos BGE de representación y clasificación de textos.
 
 ## ¿Qué hace?
 
-Calcula representaciones y relevancia de textos con modelos BGE para ordenar documentos según una consulta de búsqueda.
+Convierte frases en vectores o puntúa la relación de una consulta con cada documento para reordenar los resultados.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Selecciona un modelo local pequeño en la guía y compara una consulta con tres frases..
 
-**Qué comprobar:** La salida contiene puntuaciones o vectores y permite ordenar las frases de prueba..
+**Qué comprobar:** Puedes ordenar las tres frases por su relación con la consulta e identificar cuál queda primero..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Encontrar el párrafo más relevante en un manual ficticio.; Comparar el orden de tres documentos antes y después de un reranker. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| tienes varios pasajes candidatos y necesitas decidir cuál responde mejor a una pregunta | solo quieres dividir un documento en bloques sin cargar un modelo |
 
-**Limitaciones:** El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** El código es MIT; revisa la licencia y requisitos de cada conjunto de pesos. No necesitas una API de IA para el ejemplo local. La clasificación solo compara los documentos que le entregues. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

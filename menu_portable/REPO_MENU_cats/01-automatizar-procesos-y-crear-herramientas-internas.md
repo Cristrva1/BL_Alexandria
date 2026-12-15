@@ -180,10 +180,10 @@ Seguir la instalación original: https://docs.celeryq.dev/en/stable/getting-star
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres ejecutar trabajos en segundo plano y puedes mantener el intermediario y los procesos trabajadores
+**Evita si:** solo necesitas llamar a una función a cierta hora dentro de un programa Python
 **Primera prueba propuesta:** Completa el tutorial con una tarea que sume dos números y un intermediario local.
-**Qué comprobar:** El proceso trabajador recibe la tarea y el resultado contiene la suma esperada.
+**Qué comprobar:** El registro del trabajador muestra la tarea de suma y el resultado coincide con el cálculo manual.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `dagger`

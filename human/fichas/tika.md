@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 60/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,12 +46,12 @@ Grupo **Conversión de documentos a Markdown/JSON para IA**: Apache Tika ocupa l
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Docling](docling.md) ⭐ recomendado | 78 | Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local. |
-| 2 | [MinerU](mineru.md) | 68 | Si procesas PDF científicos o en chino con fórmulas y maquetación compleja. |
-| 3 | [Xberg (antes Kreuzberg)](xberg.md) | 63 | Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario. |
+| 1 | [Docling](docling.md) ⭐ recomendado | 79 | Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local. |
+| 2 | [MinerU](mineru.md) | 69 | Si procesas PDF científicos o en chino con fórmulas y maquetación compleja. |
+| 3 | [Xberg (antes Kreuzberg)](xberg.md) | 62 | Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario. |
 | 4 | [Marker](marker.md) | 60 | Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional. |
-| 5 | **Apache Tika** (esta ficha) | 59 | Si necesitas extraer texto y metadatos de más de mil formatos en un servidor Java probado. |
-| 6 | [Unstructured](unstructured.md) | 58 | Si quieres particionar muchos formatos en elementos para pipelines de RAG. |
+| 5 | **Apache Tika** (esta ficha) | 60 | Si necesitas extraer texto y metadatos de más de mil formatos en un servidor Java probado. |
+| 6 | [Unstructured](unstructured.md) | 59 | Si quieres particionar muchos formatos en elementos para pipelines de RAG. |
 
 ## Acceso, coste y equipo
 

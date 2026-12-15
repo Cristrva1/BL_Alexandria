@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 58/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 61/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -42,12 +42,12 @@ Estado en GitHub: activo · último push 2026-11-16 · licencia declarada AGPL-3
 
 ## Ver similares
 
-Grupo **Help desk y tickets**: Zammad ocupa la posición 2 de 2 (alternativa). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
+Grupo **Help desk y tickets**: Zammad ocupa la posición 1 de 2 (recomendado). Orden por puntuación de calidad; revisa «Cuándo elegirlo» antes de decidir: no todos cubren lo mismo.
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [FreeScout](freescout.md) ⭐ recomendado | 59 | Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido. |
-| 2 | **Zammad** (esta ficha) | 58 | Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda. |
+| 1 | **Zammad** (esta ficha) ⭐ recomendado | 61 | Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda. |
+| 2 | [FreeScout](freescout.md) | 58 | Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido. |
 
 ## Acceso, coste y equipo
 

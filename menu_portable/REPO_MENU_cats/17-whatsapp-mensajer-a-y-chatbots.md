@@ -449,12 +449,12 @@ role=skill · exec=hybrid · setup=easy · mcp=False · prov=— · tags=agents,
 - Modelos locales: Modelo local no documentado. El tiempo anunciado es una estimación del autor y no una instalación garantizada; el plan de Claude Code no paga la API del bot
 - Coste: El coste depende del proveedor o la ruta. Claude Code construye el proyecto; el bot usa su propia clave Anthropic y canal con tarifas o planes separados
 - Equipo: Preparación según la ruta elegida. Claude Code; Python >=3.11; clave Anthropic; Zernio o Meta Cloud API; negocio ficticio para ensayo
-**Repo:** https://github.com/Hainrixz/whatsapp-agentkit
+**Repo:** https://github.com/soyenriquerocha/whatsapp-agentkit
 
 **Instalación** [+]:
 
 ```
-git clone https://github.com/Hainrixz/whatsapp-agentkit.git
+git clone https://github.com/soyenriquerocha/whatsapp-agentkit.git
 cd whatsapp-agentkit
 bash start.sh
 ```

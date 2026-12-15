@@ -18,36 +18,36 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `graphify` | codigo | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
-| `codegraph` | codigo | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 66 | MIT (OSI permisiva) | alternativa |
-| `codebase-memory-mcp` | codigo | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 58 | MIT (OSI permisiva) | alternativa |
-| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
+| `graphify` | codigo | CLI y skill que convierten código y documentos en un grafo consultable; el… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | recomendado |
+| `codegraph` | codigo | CLI que indexa tu código en local para que los asistentes de IA entiendan… | 1 Básico | 64 | MIT (OSI permisiva) | alternativa |
+| `codebase-memory-mcp` | codigo | Motor local de inteligencia de código que conecta código, docs e… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
+| `tree-sitter` | codigo | Sistema de parsing incremental para herramientas de programación, base de… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
 | `gitnexus` | codigo | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice… | 1 Básico | 55 | PolyForm-Noncommercial-1.0.0 (source-available) | sin grupo |
-| `floorplan` | codigo | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
-| `repomix` | codigo | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
-| `ruff` | calidad | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 75 | MIT (OSI permisiva) | sin grupo |
+| `repomix` | codigo | Empaqueta un repositorio entero en un solo archivo listo para pasarlo a un LLM. | 1 Básico | 54 | MIT (OSI permisiva) | alternativa |
+| `floorplan` | codigo | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
+| `ruff` | calidad | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `biome` | calidad | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `knip` | calidad | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o… | 1 Básico | 71 | ISC (OSI permisiva) | sin grupo |
 | `open-code-review` | calidad | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `vitest` | calidad | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `lighthouse` | calidad | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `gitleaks` | calidad | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 63 | MIT (OSI permisiva) | recomendado |
+| `trufflehog` | calidad | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `ast-grep` | calidad | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `gitleaks` | calidad | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
-| `trufflehog` | calidad | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 61 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `sonarqube` | calidad | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 57 | LGPL-3.0 (OSI copyleft) | sin grupo |
+| `sonarqube` | calidad | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 56 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `dependency-cruiser` | calidad | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
-| `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 51 | MIT (OSI permisiva) | sin grupo |
+| `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
+| `cli` | herramientas | CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `openai-python` | herramientas | SDK oficial de OpenAI para Python, tipado, con chat, embeddings, imágenes… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `cli` | herramientas | CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la… | 1 Básico | 74 | MIT (OSI permisiva) | sin grupo |
-| `lazygit` | herramientas | Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase… | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
-| `fzf` | herramientas | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 68 | MIT (OSI permisiva) | sin grupo |
+| `lazygit` | herramientas | Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
+| `fzf` | herramientas | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `pake` | herramientas | Convierte una página web o una carpeta con tu web estática en una app de… | 2 Intermedio | 60 | GPL-3.0 (open-core) | sin grupo |
-| `requests-cache` | herramientas | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 58 | BSD-2-Clause (OSI permisiva) | sin grupo |
-| `apscheduler` | herramientas | Programa funciones Python para un horario, un intervalo o una fecha concreta… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `requests-cache` | herramientas | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 57 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `apscheduler` | herramientas | Programa funciones Python para un horario, un intervalo o una fecha concreta… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
 | `npkill` | herramientas | Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
+| `ripgrep` | herramientas | Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta… | 1 Básico | 55 | Unlicense (OSI permisiva) | sin grupo |
 | `hishel` | herramientas | Añade caché a peticiones HTTP de Python con políticas de expiración y… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `ripgrep` | herramientas | Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta… | 1 Básico | 52 | Unlicense (OSI permisiva) | sin grupo |
 | `pybreaker` | herramientas | Protege una integración Python con un interruptor que pausa llamadas tras… | 2 Intermedio | 43 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### graphify (`graphify`)
 
-- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 74/100 · recomendado en «Mapas e índices de código para agentes»
+- **Repo:** https://github.com/Graphify-Labs/graphify · Apache-2.0 · nivel 2 · 73/100 · recomendado en «Mapas e índices de código para agentes»
 - **Qué es:** Graphify, CLI y skill que convierte código y documentos en un grafo de conocimiento consultable, de Graphify Labs. Licencia Apache-2.0. Publica versiones con mucha frecuencia y ofrece un servicio de pago, Graphify Cloud.
 - **Cuándo elegirlo:** Casos: Explorar impacto de un cambio; Relacionar documentación y estructura de código.
 - **Requisitos:** nivel 2: preparación media; Python 3.10+; uv o pipx; carpeta de código; hardware prerequisites; API de IA: opcional; Python 3.10+; uv o pipx; carpeta de código.
@@ -73,7 +73,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### codegraph (`codegraph`)
 
-- **Repo:** https://github.com/colbymchenry/codegraph · MIT · nivel 1 · 66/100 · alternativa en «Mapas e índices de código para agentes»
+- **Repo:** https://github.com/colbymchenry/codegraph · MIT · nivel 1 · 64/100 · alternativa en «Mapas e índices de código para agentes»
 - **Qué es:** CodeGraph, CLI que indexa el código en local para dar contexto semántico a asistentes de IA, de @colbymchenry. Licencia MIT. Su autor prepara además una plataforma alojada.
 - **Cuándo elegirlo:** Casos: Preparar una refactorización; Encontrar rutas de ejecución de un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial o Node y npm; repositorio de prueba; hardware prerequisites; API de IA: opcional; Instalador oficial o Node y npm; repositorio de prueba.
@@ -85,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### codebase-memory-mcp (`codebase-memory-mcp`)
 
-- **Repo:** https://github.com/DeusData/codebase-memory-mcp · MIT · nivel 1 · 58/100 · alternativa en «Mapas e índices de código para agentes»
+- **Repo:** https://github.com/DeusData/codebase-memory-mcp · MIT · nivel 1 · 62/100 · alternativa en «Mapas e índices de código para agentes»
 - **Qué es:** codebase-memory-mcp, motor local de inteligencia de código para agentes vía MCP, de DeusData. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Navegar dependencias de código; Seleccionar pruebas afectadas por un cambio.
 - **Requisitos:** nivel 1: preparación sencilla; Binario para tu sistema; repositorio de prueba; Node 22+ solo para compilar CBM Lens; hardware prerequisites; API de IA: opcional; Binario para tu sistema; repositorio de prueba; Node 22+ solo para compilar CBM Lens.
@@ -97,7 +97,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### tree-sitter (`tree-sitter`)
 
-- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 58/100
+- **Repo:** https://github.com/tree-sitter/tree-sitter · MIT · nivel 2 · 59/100
 - **Qué es:** Tree-sitter, generador de parsers y librería de parsing incremental. Licencia MIT. Lo usan muchos editores y herramientas de programación.
 - **Cuándo elegirlo:** Casos: Construir un analizador de código; Extraer símbolos para una herramienta de edición.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Herramientas y binding del lenguaje elegido; gramática; hardware prerequisites; API de IA: no; Herramientas y binding del lenguaje elegido; gramática.
@@ -125,9 +125,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `opencode` [20/terminal], `codex` [20/terminal]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Referencia para explorar flujos y revisar renombrados con el mismo índice. Consulta la licencia no comercial y las condiciones del proveedor. El visor necesita el servidor del CLI. GitNexus publica PolyForm Noncommercial 1.0.0 y ofrece licenciamiento comercial por separado.
 
+### Repomix (`repomix`)
+
+- **Repo:** https://github.com/yamadashy/repomix · MIT · nivel 1 · 54/100 · alternativa en «Mapas e índices de código para agentes»
+- **Qué es:** Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Preparar contexto de código para una consulta; Compartir una muestra reproducible de un proyecto.
+- **Requisitos:** nivel 1: preparación sencilla; Node.js; repositorio de prueba; filtros de inclusión; hardware prerequisites; API de IA: no; Node.js; repositorio de prueba; filtros de inclusión.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx repomix@latest` — fuente: https://github.com/yamadashy/repomix/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Empaqueta una carpeta pequeña y abre el resultado antes de entregarlo a una IA Éxito: Puedes comprobar archivos incluidos, tamaño y exclusiones
+- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `markitdown` [13/conversion], `codebase-memory-mcp`
+- **Alternativas:** `graphify`, `codegraph`, `codebase-memory-mcp`
+- **Riesgos y avisos:** Empaqueta archivos y contexto del repositorio para enviarlos al agente. Ofrece MCP stdio y plugins o skills; revisa secretos y archivos excluidos aunque el paquete incluya un detector.
+
 ### floorplan (`floorplan`)
 
-- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 53/100
+- **Repo:** https://github.com/haydenschmitty/floorplan · MIT · nivel 2 · 52/100
 - **Qué es:** Floorplan, plugin para Claude Code y Codex que dibuja un mapa interactivo de una aplicación, de @haydenschmitty. Licencia MIT. Se publicó en octubre de 2026.
 - **Cuándo elegirlo:** Casos: Explicar la arquitectura a alguien nuevo; Encontrar dónde se inicia una petición de la interfaz.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex con plugins; proyecto pequeño de prueba; hardware prerequisites; API de IA: no; Claude Code o Codex con plugins; proyecto pequeño de prueba.
@@ -141,21 +153,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `codegraph`
 - **Riesgos y avisos:** Sin alternativas declaradas. El mapa offline no implica generación con IA local; el README cambió y esta ficha conserva la nueva versión de fuente.
 
-### Repomix (`repomix`)
-
-- **Repo:** https://github.com/yamadashy/repomix · MIT · nivel 1 · 53/100 · alternativa en «Mapas e índices de código para agentes»
-- **Qué es:** Repomix, herramienta para empaquetar un repositorio en un único archivo apto para LLM, de @yamadashy. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Preparar contexto de código para una consulta; Compartir una muestra reproducible de un proyecto.
-- **Requisitos:** nivel 1: preparación sencilla; Node.js; repositorio de prueba; filtros de inclusión; hardware prerequisites; API de IA: no; Node.js; repositorio de prueba; filtros de inclusión.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx repomix@latest` — fuente: https://github.com/yamadashy/repomix/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Empaqueta una carpeta pequeña y abre el resultado antes de entregarlo a una IA Éxito: Puedes comprobar archivos incluidos, tamaño y exclusiones
-- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `markitdown` [13/conversion], `codebase-memory-mcp`
-- **Alternativas:** `graphify`, `codegraph`, `codebase-memory-mcp`
-- **Riesgos y avisos:** Empaqueta archivos y contexto del repositorio para enviarlos al agente. Ofrece MCP stdio y plugins o skills; revisa secretos y archivos excluidos aunque el paquete incluya un detector.
-
 ### Ruff (`ruff`)
 
-- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 75/100
+- **Repo:** https://github.com/astral-sh/ruff · MIT · nivel 1 · 76/100
 - **Qué es:** Linter y formateador de código abierto (MIT) desarrollado por Astral, la empresa de uv. Lo usan proyectos como FastAPI, pandas o Apache Airflow.
 - **Cuándo elegirlo:** Casos: sustituir Flake8, isort y Black por una sola herramienta en un proyecto; revisar y corregir el código que genera un agente antes de cada commit.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, Dockerfile, pyproject.toml; API de IA: no.
@@ -215,17 +215,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar. Éxito: La comprobación del nombre del botón falla al principio y se aprueba después del cambio.
 - **Combina con:** `chrome-devtools-mcp` [5/servidores], `playwright` [32/bibliotecas], `pillow` [11/edicion]
 
-### Gitleaks (`gitleaks`)
+### TruffleHog (`trufflehog`)
 
-- **Repo:** https://github.com/gitleaks/gitleaks · MIT · nivel 1 · 63/100 · recomendado en «Detección de secretos en repos»
-- **Qué es:** Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
-- **Cuándo elegirlo:** Casos: revisar el historial de un repositorio antes de hacerlo público; bloquear commits que contengan claves con un hook pre-commit.
+- **Repo:** https://github.com/trufflesecurity/trufflehog · AGPL-3.0 · nivel 1 · 63/100 · recomendado en «Detección de secretos en repos»
+- **Qué es:** Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.
+- **Cuándo elegirlo:** Casos: auditar los repositorios de una organización en busca de claves activas; revisar buckets o logs exportados antes de compartirlos.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install gitleaks` — fuente: https://github.com/gitleaks/gitleaks/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Gitleaks y ejecútalo sobre un repositorio de prueba con una clave falsa en un commit. Éxito: El informe señala el archivo, la línea y el commit de la clave falsa.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install trufflehog` — fuente: https://github.com/trufflesecurity/trufflehog/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker contra el repositorio de pruebas trufflesecurity/test_keys como indica el README. Éxito: El informe muestra las claves encontradas y si están verificadas.
 - **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
-- **Alternativas:** `trufflehog`
-- **Riesgos y avisos:** Alternativas (elige una): trufflehog. Sucesor declarado por el autor: Betterleaks.
+- **Alternativas:** `gitleaks`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
 
 ### ast-grep (`ast-grep`)
 
@@ -239,6 +239,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
 
+### Gitleaks (`gitleaks`)
+
+- **Repo:** https://github.com/gitleaks/gitleaks · MIT · nivel 1 · 62/100 · alternativa en «Detección de secretos en repos»
+- **Qué es:** Herramienta de detección de secretos de código abierto (MIT) creada por Zachary Rice. El README indica que está completa en funciones y que las versiones futuras serán solo parches de seguridad, mientras el autor se centra en Betterleaks.
+- **Cuándo elegirlo:** Casos: revisar el historial de un repositorio antes de hacerlo público; bloquear commits que contengan claves con un hook pre-commit.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install gitleaks` — fuente: https://github.com/gitleaks/gitleaks/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Gitleaks y ejecútalo sobre un repositorio de prueba con una clave falsa en un commit. Éxito: El informe señala el archivo, la línea y el commit de la clave falsa.
+- **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
+- **Alternativas:** `trufflehog`
+- **Riesgos y avisos:** Alternativas (elige una): trufflehog. Sucesor declarado por el autor: Betterleaks.
+
 ### pre-commit (`pre-commit`)
 
 - **Repo:** https://github.com/pre-commit/pre-commit · MIT · nivel 1 · 62/100
@@ -250,21 +262,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ruff`, `gitleaks`, `trufflehog`, `biome`, `semgrep` [16/defensa], `trivy` [16/nube-contenedores]
 - **Riesgos y avisos:** Los hooks se descargan de repositorios externos: fija revisiones y revisa su origen.
 
-### TruffleHog (`trufflehog`)
-
-- **Repo:** https://github.com/trufflesecurity/trufflehog · AGPL-3.0 · nivel 1 · 61/100 · alternativa en «Detección de secretos en repos»
-- **Qué es:** Herramienta de código abierto (AGPL-3.0) de Truffle Security, que financia el proyecto con una edición Enterprise de monitorización continua.
-- **Cuándo elegirlo:** Casos: auditar los repositorios de una organización en busca de claves activas; revisar buckets o logs exportados antes de compartirlos.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install trufflehog` — fuente: https://github.com/trufflesecurity/trufflehog/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta la imagen Docker contra el repositorio de pruebas trufflesecurity/test_keys como indica el README. Éxito: El informe muestra las claves encontradas y si están verificadas.
-- **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
-- **Alternativas:** `gitleaks`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
-
 ### SonarQube Community Build (`sonarqube`)
 
-- **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 57/100
+- **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 56/100
 - **Qué es:** Código de SonarQube Community Build, la edición gratuita y de código abierto (LGPL-3.0) de la plataforma de SonarSource. Proyecto muy maduro; las ediciones superiores son comerciales.
 - **Cuándo elegirlo:** Casos: vigilar la calidad y seguridad de un repositorio en cada PR; revisar el código generado por IA con reglas consistentes antes de fusionarlo.
 - **Requisitos:** nivel 2: preparación media; Java, build.gradle; API de IA: no.
@@ -286,7 +286,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SWE-bench (`swe-bench`)
 
-- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 51/100
+- **Repo:** https://github.com/SWE-bench/SWE-bench · MIT · nivel 3 · 50/100
 - **Qué es:** SWE-bench, benchmark para evaluar si los modelos resuelven issues reales de GitHub, presentado en ICLR 2024 (oral) y ampliado con SWE-bench Multimodal (ICLR 2025). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Comparar soluciones a issues reproducibles; Estudiar evaluación de agentes de programación.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python; Docker para evaluación; predicciones y tareas elegidas; hardware prerequisites; API de IA: opcional; Python; Docker para evaluación; predicciones y tareas elegidas.
@@ -300,6 +300,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Evalúa una predicción ya preparada sobre una tarea pequeña antes de generar nuevas soluciones Éxito: El informe muestra si las pruebas del entorno aceptan el parche
 - **Combina con:** `openhands` [20/ingenieria], `aider` [20/terminal], `codex` [20/terminal]
 - **Riesgos y avisos:** Sin alternativas declaradas. Muy exigente en disco y CPU. El benchmark no demuestra que un agente resuelva cualquier issue real; usa el conjunto y la versión de tareas correspondientes.
+
+### GitHub CLI (`cli`)
+
+- **Repo:** https://github.com/cli/cli · MIT · nivel 1 · 76/100
+- **Qué es:** GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Consultar issues desde terminal; Revisar ejecuciones de Actions.
+- **Requisitos:** nivel 1: preparación sencilla; Binario gh oficial; cuenta GitHub para operaciones autenticadas; hardware prerequisites; API de IA: no; Binario gh oficial; cuenta GitHub para operaciones autenticadas.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/cli/cli.git gh-cli` — fuente: https://github.com/cli/cli/blob/trunk/docs/install_source.md
+- **Primera prueba propuesta (no ejecutada):** Autentica tu cuenta y consulta el estado de una pull request de un repositorio de prueba Éxito: Ves el estado que coincide con la interfaz de GitHub
+- **Combina con:** `claude-code` [20/terminal], `github-mcp-server` [5/servidores], `activepieces` [1/motores], `antigravity-awesome-skills` [2/catalogos], `awesome-copilot` [2/catalogos]
+- **Riesgos y avisos:** Sin alternativas declaradas. Limita los scopes del token que uses con agentes. Instala gh antes de instalar su skill opcional; los comandos que escriben o publican afectan la cuenta autenticada.
 
 ### openai-python (`openai-python`)
 
@@ -317,20 +328,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `litellm` [23/serving], `vllm` [23/serving], `langchain` [3/py], `openai-agents-python` [3/py], `openai-cookbook` [19/guias]
 - **Riesgos y avisos:** Sin alternativas declaradas. Es un cliente oficial de API, no un plugin de Codex; base_url configurable no confirma todas las funciones de servidores locales.
 
-### GitHub CLI (`cli`)
-
-- **Repo:** https://github.com/cli/cli · MIT · nivel 1 · 74/100
-- **Qué es:** GitHub CLI (`gh`), la herramienta oficial de GitHub para la terminal. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Consultar issues desde terminal; Revisar ejecuciones de Actions.
-- **Requisitos:** nivel 1: preparación sencilla; Binario gh oficial; cuenta GitHub para operaciones autenticadas; hardware prerequisites; API de IA: no; Binario gh oficial; cuenta GitHub para operaciones autenticadas.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/cli/cli.git gh-cli` — fuente: https://github.com/cli/cli/blob/trunk/docs/install_source.md
-- **Primera prueba propuesta (no ejecutada):** Autentica tu cuenta y consulta el estado de una pull request de un repositorio de prueba Éxito: Ves el estado que coincide con la interfaz de GitHub
-- **Combina con:** `claude-code` [20/terminal], `github-mcp-server` [5/servidores], `activepieces` [1/motores], `antigravity-awesome-skills` [2/catalogos], `awesome-copilot` [2/catalogos]
-- **Riesgos y avisos:** Sin alternativas declaradas. Limita los scopes del token que uses con agentes. Instala gh antes de instalar su skill opcional; los comandos que escriben o publican afectan la cuenta autenticada.
-
 ### lazygit (`lazygit`)
 
-- **Repo:** https://github.com/jesseduffield/lazygit · MIT · nivel 1 · 71/100
+- **Repo:** https://github.com/jesseduffield/lazygit · MIT · nivel 1 · 72/100
 - **Qué es:** Interfaz de terminal para git de código abierto (MIT) creada por Jesse Duffield y mantenida con la comunidad y patrocinadores.
 - **Cuándo elegirlo:** Casos: revisar y preparar por partes los cambios que hizo un agente antes de confirmarlos; hacer rebases interactivos y deshacer operaciones sin recordar comandos.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
@@ -341,7 +341,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### fzf (`fzf`)
 
-- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 68/100
+- **Repo:** https://github.com/junegunn/fzf · MIT · nivel 1 · 67/100
 - **Qué es:** Buscador difuso de propósito general de código abierto (MIT) creado y mantenido por Junegunn Choi desde 2013. Muy maduro y extendido.
 - **Cuándo elegirlo:** Casos: buscar archivos y comandos del historial al instante en la terminal; construir menús interactivos en scripts de shell.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Gemfile, go.mod; API de IA: no.
@@ -362,47 +362,37 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Requests Cache (`requests-cache`)
 
-- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 58/100
-- **Qué es:** Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas y reducir viajes repetidos a un servicio HTTP.
-- **Cuándo elegirlo:** Casos: Evitar repetir la descarga de una lista pública durante pruebas.; Medir cuántas veces una tarea de ejemplo vuelve a consultar el servidor.
+- **Repo:** https://github.com/requests-cache/requests-cache · BSD-2-Clause · nivel 2 · 57/100
+- **Qué es:** Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.
+- **Cuándo elegirlo:** Tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local. Evítalo si cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, docker-compose.yml, pyproject.toml; API de IA: no; Python y una aplicación que use requests; SQLite disponible para un ejemplo local..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://requests-cache.readthedocs.io/
-- **Primera prueba propuesta (no ejecutada):** Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba. Éxito: La primera lectura consulta el servidor y la siguiente puede reutilizar la respuesta guardada.
+- **Primera prueba propuesta (no ejecutada):** Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba. Éxito: Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.
 - **Riesgos y avisos:** Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada.
 
 ### APScheduler (`apscheduler`)
 
-- **Repo:** https://github.com/agronholm/apscheduler · MIT · nivel 2 · 57/100
-- **Qué es:** Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
-- **Cuándo elegirlo:** Casos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día.
+- **Repo:** https://github.com/agronholm/apscheduler · MIT · nivel 2 · 56/100
+- **Qué es:** Un planificador de tareas que se integra en un programa Python.
+- **Cuándo elegirlo:** Tu aplicación sigue en ejecución y necesita activar una función a una hora concreta. Evítalo si necesitas repartir los trabajos entre procesos que consumen una cola.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, docker-compose.yml, pyproject.toml; API de IA: no; Python y una versión estable 3.x conforme a su guía..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://apscheduler.readthedocs.io/en/3.x/userguide.html
-- **Primera prueba propuesta (no ejecutada):** Sigue la guía 3.x y programa una función de prueba que imprima la hora. Éxito: La función se ejecuta en el intervalo elegido y deja una marca visible.
+- **Primera prueba propuesta (no ejecutada):** Sigue la guía 3.x y programa una función de prueba que imprima la hora. Éxito: El registro muestra dos horas consecutivas separadas por el intervalo elegido, con el almacén en memoria.
 - **Riesgos y avisos:** Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones….
 
 ### npkill (`npkill`)
 
 - **Repo:** https://github.com/voidcosmos/npkill · MIT · nivel 1 · 56/100
-- **Qué es:** Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo y permite revisarlas antes de eliminar residuos.
-- **Cuándo elegirlo:** Casos: Medir el tamaño de node_modules en un proyecto de ejemplo.; Revisar sin borrar los residuos de un directorio de pruebas.
+- **Qué es:** Una herramienta de terminal para localizar carpetas generadas durante el desarrollo y revisar el espacio que ocupan.
+- **Cuándo elegirlo:** Quieres revisar qué carpetas de dependencias ocupan más espacio en un proyecto de prueba. Evítalo si necesitas recuperar archivos eliminados o no puedes verificar qué rutas son prescindibles.
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no; Node.js/npm para la distribución oficial y una carpeta de prueba sin datos importantes..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://npkill.js.org
-- **Primera prueba propuesta (no ejecutada):** Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones. Éxito: Ves una lista de candidatos y los archivos del ejemplo siguen presentes.
+- **Primera prueba propuesta (no ejecutada):** Usa el modo documentado de simulación dentro de la carpeta de prueba, sin confirmar eliminaciones. Éxito: La simulación muestra las rutas y tamaños de las carpetas candidatas, y los archivos de prueba siguen en su sitio.
 - **Riesgos y avisos:** Una eliminación real puede ser irreversible. Verifica la ruta y el modo antes de confirmar; no barrer todo el disco para la primera prueba.
-
-### Hishel (`hishel`)
-
-- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 52/100
-- **Qué es:** Añade caché a peticiones HTTP de Python con políticas de expiración y adaptadores de almacenamiento reutilizables.
-- **Cuándo elegirlo:** Casos: Evitar pedir varias veces un catálogo público de prueba.; Probar una política de expiración con respuestas de un servidor local.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: no; Python y el cliente HTTP soportado por el adaptador elegido..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://hishel.com
-- **Primera prueba propuesta (no ejecutada):** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía. Éxito: La segunda consulta se sirve de la caché cuando las reglas lo permiten.
-- **Riesgos y avisos:** No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.
 
 ### ripgrep (`ripgrep`)
 
-- **Repo:** https://github.com/BurntSushi/ripgrep · Unlicense · nivel 1 · 52/100
+- **Repo:** https://github.com/BurntSushi/ripgrep · Unlicense · nivel 1 · 55/100
 - **Qué es:** Herramienta de búsqueda de código abierto con doble licencia MIT o Unlicense, creada por Andrew Gallant (BurntSushi). Muy madura; la usan editores como VS Code y muchos agentes de código.
 - **Cuándo elegirlo:** Casos: localizar todas las apariciones de una función en un repositorio grande; buscar texto en miles de archivos de logs o notas en segundos.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml; API de IA: no.
@@ -411,15 +401,25 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `fzf`, `claude-code` [20/terminal], `opencode` [20/terminal]
 - **Riesgos y avisos:** Es la herramienta de búsqueda que asumen muchos agentes de terminal; conviene tenerla instalada.
 
+### Hishel (`hishel`)
+
+- **Repo:** https://github.com/karpetrosyan/hishel · BSD-3-Clause · nivel 2 · 52/100
+- **Qué es:** Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.
+- **Cuándo elegirlo:** Quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché. Evítalo si el cliente que utilizas carece de un adaptador compatible.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: no; Python y el cliente HTTP soportado por el adaptador elegido..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://hishel.com
+- **Primera prueba propuesta (no ejecutada):** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía. Éxito: Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.
+- **Riesgos y avisos:** No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.
+
 ### PyBreaker (`pybreaker`)
 
 - **Repo:** https://github.com/danielfm/pybreaker · BSD-3-Clause · nivel 2 · 43/100
-- **Qué es:** Protege una integración Python con un interruptor que pausa llamadas tras varios fallos y después permite comprobar si volvió el servicio.
-- **Cuándo elegirlo:** Casos: Evitar que una integración lenta bloquee todos los trabajos.; Probar cómo se recupera un cliente tras una caída ficticia.
+- **Qué es:** Una biblioteca de Python que interrumpe temporalmente las llamadas a un servicio que falla.
+- **Cuándo elegirlo:** Una dependencia falla repetidamente y necesitas dejar de llamarla por un tiempo. Evítalo si buscas definir por sí solo los tiempos de espera y los reintentos de cada solicitud.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno Python con una función ficticia que pueda fallar..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/danielfm/pybreaker/blob/2b0b965fcfc7705ca9a776c614ea6cb3ec3fe783/README.rst
-- **Primera prueba propuesta (no ejecutada):** Configura un ejemplo con una función local que falle repetidamente. Éxito: El interruptor abre y deja de invocar la función hasta el periodo de recuperación.
-- **Riesgos y avisos:** Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera.
+- **Primera prueba propuesta (no ejecutada):** Configura un ejemplo con una función local que falle repetidamente. Éxito: El contador de llamadas a la función deja de aumentar durante la pausa y vuelve a cambiar al intentar la recuperación.
+- **Riesgos y avisos:** Redis es opcional para guardar el estado compartido; no sirve por sí solo para reintentos ni para definir tiempos de espera. La revisión fue documental.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

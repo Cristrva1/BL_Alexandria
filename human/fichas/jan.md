@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 66/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** Apache-2.0. Fuente: [LICENSE](https://github.com/janhq/jan/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -51,10 +51,10 @@ Grupo **Interfaces de chat con LLM**: Jan ocupa la posición 5 de 8 (alternativa
 | 1 | [Open WebUI](open-webui.md) ⭐ recomendado | 74 | Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG. |
 | 2 | [Cherry Studio](cherry-studio.md) | 72 | Si quieres un cliente de escritorio para muchos proveedores con asistentes predefinidos. |
 | 3 | [LobeHub](lobehub.md) | 70 | Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo. |
-| 4 | [LibreChat](librechat.md) | 69 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |
-| 5 | **Jan** (esta ficha) | 66 | Si prefieres una app de escritorio que funcione sin conexión con modelos locales. |
-| 6 | [NextChat](nextchat.md) | 64 | Si quieres desplegar una interfaz ligera en Vercel con un clic. |
-| 7 | [chatbox](chatbox.md) | 52 | Si quieres un cliente de escritorio y móvil sencillo para tus claves de API. |
+| 4 | [LibreChat](librechat.md) | 70 | Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso. |
+| 5 | **Jan** (esta ficha) | 64 | Si prefieres una app de escritorio que funcione sin conexión con modelos locales. |
+| 6 | [NextChat](nextchat.md) | 63 | Si quieres desplegar una interfaz ligera en Vercel con un clic. |
+| 7 | [chatbox](chatbox.md) | 53 | Si quieres un cliente de escritorio y móvil sencillo para tus claves de API. |
 | 8 | [Text Generation WebUI](textgen.md) | 51 | Si quieres experimentar con muchos backends y formatos de modelos locales (GGUF, EXL2, Transformers). |
 
 ## Acceso, coste y equipo
@@ -149,6 +149,8 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/janhq/jan/blob/main/README.md)
+- [Fuente 2](https://docs.jan.ai/desktop/troubleshooting)
+- [Fuente 3](https://www.jan.ai/post/offline-chatgpt-alternative)
 
 ---
 

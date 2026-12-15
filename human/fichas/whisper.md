@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,8 +53,8 @@ Grupo **Transcripción con Whisper**: whisper ocupa la posición 3 de 3 (alterna
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [whisper.cpp](whisper-cpp.md) ⭐ recomendado | 70 | Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP. |
-| 2 | [faster-whisper](faster-whisper.md) | 67 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
-| 3 | **whisper** (esta ficha) | 64 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
+| 2 | [faster-whisper](faster-whisper.md) | 66 | Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD. |
+| 3 | **whisper** (esta ficha) | 62 | Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados. |
 
 ## Acceso, coste y equipo
 

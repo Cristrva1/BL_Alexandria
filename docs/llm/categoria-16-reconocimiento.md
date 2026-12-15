@@ -19,14 +19,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `httpx` | Sondea URLs y hosts HTTP/HTTPS a gran velocidad: códigos, títulos, tecnologías… | 1 Básico | 77 | MIT (OSI permisiva) | sin grupo |
-| `subfinder` | Herramienta rápida de enumeración pasiva de subdominios a partir de fuentes… | 1 Básico | 77 | MIT (OSI permisiva) | sin grupo |
-| `naabu` | Escáner de puertos SYN/CONNECT/UDP en Go, ligero y pensado para encadenarse con… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
+| `subfinder` | Herramienta rápida de enumeración pasiva de subdominios a partir de fuentes… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
+| `naabu` | Escáner de puertos SYN/CONNECT/UDP en Go, ligero y pensado para encadenarse con… | 1 Básico | 69 | MIT (OSI permisiva) | sin grupo |
 | `amass` | Mapea la superficie de ataque externa: subdominios, ASNs, certificados y hosts… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `dnsx` | Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más… | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
 | `interactsh` | Servidor de callbacks OOB para detectar SSRF, XXE y vulnerabilidades ciegas con… | 2 Intermedio | 60 | MIT (OSI permisiva) | sin grupo |
-| `nmap` | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas… | 1 Básico | 60 | NPSL (no OSI) (OSI copyleft) | sin grupo |
-| `dnsx` | Resolución DNS masiva del ecosistema ProjectDiscovery: A/AAAA/CNAME y más… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
+| `nmap` | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas… | 1 Básico | 59 | NPSL (no OSI) (OSI copyleft) | sin grupo |
 | `rustscan` | Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `masscan` | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `masscan` | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### subfinder (`subfinder`)
 
-- **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 77/100
+- **Repo:** https://github.com/projectdiscovery/subfinder · MIT · nivel 1 · 76/100
 - **Qué es:** Herramienta de código abierto (MIT) de ProjectDiscovery.
 - **Cuándo elegirlo:** Casos: inventariar los subdominios públicos de tu propia organización; preparar el alcance de un programa de bug bounty.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
@@ -56,7 +56,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Naabu (`naabu`)
 
-- **Repo:** https://github.com/projectdiscovery/naabu · MIT · nivel 1 · 67/100
+- **Repo:** https://github.com/projectdiscovery/naabu · MIT · nivel 1 · 69/100
 - **Qué es:** Escáner de puertos del ecosistema ProjectDiscovery, complemento de Nmap y Nuclei.
 - **Cuándo elegirlo:** Casos: enumerar puertos abiertos de un segmento de laboratorio; combinar resultados con Nmap para fingerprint de servicios.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
@@ -76,6 +76,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `nmap`, `subfinder`, `nuclei` [16/pruebas], `httpx`, `naabu`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
+### dnsx (`dnsx`)
+
+- **Repo:** https://github.com/projectdiscovery/dnsx · MIT · nivel 1 · 60/100
+- **Qué es:** Herramienta DNS del ecosistema ProjectDiscovery.
+- **Cuándo elegirlo:** Casos: resolver un listado de FQDN de lab; detectar wildcards antes de escanear.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` — fuente: https://github.com/projectdiscovery/dnsx/blob/dev/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` y resuelve hosts de lab. Éxito: Obtienes registros DNS por host.
+- **Combina con:** `subfinder`, `httpx`
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+
 ### interactsh (`interactsh`)
 
 - **Repo:** https://github.com/projectdiscovery/interactsh · MIT · nivel 2 · 60/100
@@ -89,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Nmap (`nmap`)
 
-- **Repo:** https://github.com/nmap/nmap · NPSL (no OSI) · nivel 1 · 60/100
+- **Repo:** https://github.com/nmap/nmap · NPSL (no OSI) · nivel 1 · 59/100
 - **Qué es:** Escáner de red creado por Gordon Lyon (Fyodor) en 1997; el repositorio de GitHub es un espejo del SVN oficial. Licencia propia (Nmap Public Source License) que permite el uso libre a usuarios finales y ofrece licencia comercial para…
 - **Cuándo elegirlo:** Casos: inventariar los equipos y puertos abiertos de tu red doméstica; comprobar qué servicios expone un servidor propio.
 - **Requisitos:** nivel 1: preparación sencilla; C; API de IA: no.
@@ -97,17 +108,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala Nmap desde nmap.org o tu gestor de paquetes y escanea tu propio equipo con `nmap localhost`. Éxito: Obtienes la lista de puertos abiertos y los servicios detectados.
 - **Combina con:** `metasploit` [16/explotacion-c2], `nuclei` [16/pruebas], `wireshark` [16/pruebas]
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Escanear redes ajenas sin permiso puede ser delito o violar contratos de proveedores de internet o cloud.
-
-### dnsx (`dnsx`)
-
-- **Repo:** https://github.com/projectdiscovery/dnsx · MIT · nivel 1 · 59/100
-- **Qué es:** Herramienta DNS del ecosistema ProjectDiscovery.
-- **Cuándo elegirlo:** Casos: resolver un listado de FQDN de lab; detectar wildcards antes de escanear.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` — fuente: https://github.com/projectdiscovery/dnsx/blob/dev/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest` y resuelve hosts de lab. Éxito: Obtienes registros DNS por host.
-- **Combina con:** `subfinder`, `httpx`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
 
 ### RustScan (`rustscan`)
 
@@ -122,7 +122,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### masscan (`masscan`)
 
-- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 51/100
+- **Repo:** https://github.com/robertdavidgraham/masscan · AGPL-3.0 · nivel 2 · 52/100
 - **Qué es:** Port scanner asíncrono de Robert David Graham.
 - **Cuándo elegirlo:** Casos: barrer un rango RFC1918 de lab; validar exposición de un /24 propio.
 - **Requisitos:** nivel 2: preparación media; C, Makefile; API de IA: no.

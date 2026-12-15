@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 78/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 80/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -55,9 +55,9 @@ Grupo **Diagramas como código**: Mermaid ocupa la posición 1 de 3 (recomendado
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Mermaid** (esta ficha) ⭐ recomendado | 78 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
-| 2 | [D2](d2.md) | 58 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
-| 3 | [PlantUML](plantuml.md) | 55 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
+| 1 | **Mermaid** (esta ficha) ⭐ recomendado | 80 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
+| 2 | [D2](d2.md) | 62 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
+| 3 | [PlantUML](plantuml.md) | 53 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
 
 ## Acceso, coste y equipo
 

@@ -22,12 +22,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `nautilus-trader` | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 72 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `yfinance` | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `qlib` | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 64 | MIT (OSI permisiva) | sin grupo |
-| `ta-lib-python` | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 61 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `ta-lib-python` | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 60 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `finrl` | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
 | `lumibot` | Framework de Python para desarrollar estrategias, realizar backtesting y… | 2 Intermedio | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `vectorbt` | Biblioteca de análisis cuantitativo para explorar señales y comparar… | 2 Intermedio | 56 | Apache-2.0 + Commons Clause (source-available) | recomendado |
-| `finrl` | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 55 | MIT (OSI permisiva) | sin grupo |
 | `backtesting-py` | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `quantstats` | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `quantstats` | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad… | 2 Intermedio | 51 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `prediction-market-backtesting` | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 33 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -80,13 +80,31 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TA-Lib para Python (`ta-lib-python`)
 
-- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 61/100
+- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 60/100
 - **Qué es:** Una librería de Python que expone las funciones de análisis técnico de TA-Lib.
 - **Cuándo elegirlo:** Casos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install TA-Lib` — fuente: https://ta-lib.github.io/ta-lib-python/install.html
 - **Primera prueba propuesta (no ejecutada):** Aplica una media de tres observaciones a la serie inventada del 1 al 5. Éxito: Obtienes dos valores ausentes y luego 2, 3 y 4.
 - **Combina con:** `pandas` [25/datos], `vectorbt`, `backtesting-py`
+
+### FinRL (`finrl`)
+
+- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 56/100
+- **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
+- **Cuándo elegirlo:** Casos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica.
+- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python y dependencias de la guía; datos; entorno de entrenamiento; hardware prerequisites; API de IA: no; Python y dependencias de la guía; datos; entorno de entrenamiento.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AI4Finance-Foundation/FinRL/blob/master/README.md
+
+  ```bash
+  git clone https://github.com/AI4Finance-Foundation/FinRL.git
+  cd FinRL
+
+  pip install -e .
+  ```
+- **Primera prueba propuesta (no ejecutada):** Ejecuta un ejemplo pequeño de aprendizaje por refuerzo y evalúa en un periodo distinto Éxito: Puedes contrastar recompensas, operaciones simuladas y datos de prueba
+- **Combina con:** `qlib`, `machine-learning-for-trading` [14/aprender], `vectorbt`
+- **Riesgos y avisos:** Sin alternativas declaradas. Uso académico: no es asesoramiento financiero. El autor enlaza FinRL-X como evolución; mantén versiones y documentación correspondientes a este repositorio.
 
 ### lumibot (`lumibot`)
 
@@ -111,24 +129,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `backtesting-py`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Commons Clause: no es open source según la OSI. Probar muchas combinaciones aumenta el riesgo de sobreajuste; sus mensajes comerciales no acreditan una ventaja en tu caso.
 
-### FinRL (`finrl`)
-
-- **Repo:** https://github.com/AI4Finance-Foundation/FinRL · MIT · nivel 3 · 55/100
-- **Qué es:** FinRL, el framework open source de aprendizaje por refuerzo para finanzas, de AI4Finance Foundation. Licencia MIT; la marca FinRL pertenece a FinRL LLC. Su sucesor orientado a producción es FinRL-X (repositorio FinRL-Trading).
-- **Cuándo elegirlo:** Casos: Estudiar entornos de RL financiero; Comparar políticas en simulación histórica.
-- **Requisitos:** nivel 3: preparación pesada, requiere programar con él; Python y dependencias de la guía; datos; entorno de entrenamiento; hardware prerequisites; API de IA: no; Python y dependencias de la guía; datos; entorno de entrenamiento.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/AI4Finance-Foundation/FinRL/blob/master/README.md
-
-  ```bash
-  git clone https://github.com/AI4Finance-Foundation/FinRL.git
-  cd FinRL
-
-  pip install -e .
-  ```
-- **Primera prueba propuesta (no ejecutada):** Ejecuta un ejemplo pequeño de aprendizaje por refuerzo y evalúa en un periodo distinto Éxito: Puedes contrastar recompensas, operaciones simuladas y datos de prueba
-- **Combina con:** `qlib`, `machine-learning-for-trading` [14/aprender], `vectorbt`
-- **Riesgos y avisos:** Sin alternativas declaradas. Uso académico: no es asesoramiento financiero. El autor enlaza FinRL-X como evolución; mantén versiones y documentación correspondientes a este repositorio.
-
 ### Backtesting.py (`backtesting-py`)
 
 - **Repo:** https://github.com/kernc/backtesting.py · AGPL-3.0 · nivel 2 · 51/100 · alternativa en «Backtesting en Python»
@@ -143,7 +143,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### QuantStats (`quantstats`)
 
-- **Repo:** https://github.com/ranaroussi/quantstats · Apache-2.0 · nivel 2 · 50/100
+- **Repo:** https://github.com/ranaroussi/quantstats · Apache-2.0 · nivel 2 · 51/100
 - **Qué es:** Una biblioteca Python para resumir el comportamiento de una cartera o de una simulación.
 - **Cuándo elegirlo:** Casos: Convertir la salida de un backtest de juguete en un informe que se pueda revisar en otra computadora.; Comparar dos series ficticias de igual duración con perfiles de caídas distintos.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, pyproject.toml, requirements.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -154,11 +154,11 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### Prediction Market Backtesting (`prediction-market-backtesting`)
 
 - **Repo:** https://github.com/evan-kolberg/prediction-market-backtesting · MIT y LGPL-3.0-or-later según archivo · nivel 2 · 33/100
-- **Qué es:** Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias históricas.
-- **Cuándo elegirlo:** Casos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba.
+- **Qué es:** Una colección de ejemplos y componentes para simular estrategias en mercados de predicción.
+- **Cuándo elegirlo:** Quieres contrastar dos supuestos de una simulación sobre el mismo historial. Evítalo si buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, Cargo.toml, Makefile; API de IA: no; Entorno compatible con NautilusTrader y datos históricos de una muestra..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://evan-kolberg.github.io/prediction-market-backtesting/license/
-- **Primera prueba propuesta (no ejecutada):** Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading. Éxito: Obtienes un resultado reproducible para el conjunto de datos utilizado.
+- **Primera prueba propuesta (no ejecutada):** Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading. Éxito: Al repetir la simulación puedes identificar el periodo, los datos y los supuestos que produjeron el resultado.
 - **Riesgos y avisos:** Usa solo simulación. La licencia y atribuciones tienen alcances distintos por componente; lee las notas antes de redistribuir.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

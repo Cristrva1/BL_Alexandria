@@ -399,10 +399,10 @@ Seguir la instalación original: https://github.com/open-jarvis/OpenJarvis/relea
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Conversar con un modelo descargado sin conectar cuentas.; Probar búsqueda sobre un pequeño conjunto de documentos ficticios.
-**Evita si:** necesitas una herramienta estable y auditada para datos sensibles
+**Elige si:** quieres probar primero una conversación con un modelo local y decidir después qué servicios conectar
+**Evita si:** necesitas acceso inmediato a cuentas externas sin configurar ni autorizar conectores
 **Primera prueba propuesta:** Elige una distribución oficial y empieza con el chat básico sin conectores.
-**Qué comprobar:** El modelo configurado responde a una pregunta y puedes identificar si la ruta usada fue local.
+**Qué comprobar:** El chat responde a una pregunta de prueba y puedes comprobar qué motor atendió la consulta sin activar conectores.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `paperclip`

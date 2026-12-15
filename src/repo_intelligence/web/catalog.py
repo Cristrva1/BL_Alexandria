@@ -19,6 +19,7 @@ from repo_intelligence.core.techniques import load_techniques
 from repo_intelligence.core.access import AUDIENCE_LABELS
 
 from repo_intelligence.menu.export import derive_install
+from repo_intelligence.quality.complexity import SETUP_BASE
 from repo_intelligence.web.lessons import (
     CATEGORY_LESSONS,
     COPY,
@@ -31,7 +32,6 @@ from repo_intelligence.web.lessons import (
     TOOL_NOTES,
 )
 
-_SETUP_RANK = {"easy": 0, "medium": 1, "heavy": 2}
 _ROLE_RANK = {
     "platform": 0,
     "runtime": 1,
@@ -134,7 +134,7 @@ def _starters(members: list[dict], limit: int = 3) -> list[str]:
     ordered = sorted(
         members,
         key=lambda repo: (
-            _SETUP_RANK.get(repo.get("setup") or "", 9),
+            SETUP_BASE.get(repo.get("setup") or "", 9),
             _ROLE_RANK.get(repo.get("role") or "", 9),
             (repo.get("name") or "").lower(),
         ),

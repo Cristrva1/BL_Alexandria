@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 10.4k | Apache-2.0 (Community) + licencia Enterprise | TypeScript | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** hard
+**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — Docker Compose con varios servicios (Elastic, Redis, RabbitMQ) · corregido a mano
 
-**Puntuación de calidad** 75/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 73/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia y costes:** Open-core: la Community Edition es Apache-2.0 y gratuita. La Enterprise Edition (mismo repositorio, ficheros con cabecera EE) requiere licencia Filigran: registro de actividad, playbooks, segregación por organización, indexado de texto completo, AI Insights/NLP, PIR, SSO configurado desde la UI, campos personalizados, entre otros. Filigran ofrece licencias de prueba y gratuitas para I+D y ONG.
 
@@ -112,7 +112,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** TypeScript, package.json
 - **Etiquetas:** `security` `ti` `stix`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Enlaces
 

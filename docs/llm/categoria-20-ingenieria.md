@@ -19,8 +19,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `openhands` | Agent Canvas: centro de sesiones autoalojado para OpenHands, Claude Code, Codex… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
-| `open-swe` | Robin, fábrica de cambios sobre Deep Agents que despliega con Managed Deep… | 2 Intermedio | 61 | MIT (OSI permisiva) | alternativa |
-| `mini-swe-agent` | Agente de ingeniería de software mínimo (unas 100 líneas) del equipo de… | 1 Básico | 52 | MIT (OSI permisiva) | alternativa |
+| `open-swe` | Robin, fábrica de cambios sobre Deep Agents que despliega con Managed Deep… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
+| `mini-swe-agent` | Agente de ingeniería de software mínimo (unas 100 líneas) del equipo de… | 1 Básico | 54 | MIT (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -45,7 +45,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Open SWE (`open-swe`)
 
-- **Repo:** https://github.com/langchain-ai/open-swe · MIT · nivel 2 · 61/100 · alternativa en «Agentes que resuelven issues de software»
+- **Repo:** https://github.com/langchain-ai/open-swe · MIT · nivel 2 · 58/100 · alternativa en «Agentes que resuelven issues de software»
 - **Qué es:** Robin (repo open-swe), «fábrica de software» open source de LangChain construida sobre Deep Agents. El código propio es MIT y `vendor/` no está cubierto.
 - **Cuándo elegirlo:** Casos: Diseñar una fábrica interna de cambios; Estudiar un agente asíncrono con revisión.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Managed Deep Agents para despliegue actual; repositorio y permisos de prueba; servicios integrados; hardware prerequisites; API de IA: sí; Managed Deep Agents para despliegue actual; repositorio y permisos de prueba; servicios integrados.
@@ -57,7 +57,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### mini-swe-agent (`mini-swe-agent`)
 
-- **Repo:** https://github.com/SWE-agent/mini-swe-agent · MIT · nivel 1 · 52/100 · alternativa en «Agentes que resuelven issues de software»
+- **Repo:** https://github.com/SWE-agent/mini-swe-agent · MIT · nivel 1 · 54/100 · alternativa en «Agentes que resuelven issues de software»
 - **Qué es:** Agente de código abierto (MIT) de los autores de SWE-bench y SWE-agent (Princeton y Stanford), que lo presentan como sucesor del SWE-agent original. Activo.
 - **Cuándo elegirlo:** Casos: resolver issues de un repositorio de forma autónoma en un contenedor; usar un agente simple como base para investigación o benchmarks. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
 - **Requisitos:** nivel 1: preparación sencilla; Python, pyproject.toml; hardware model_dependent; API de IA: opcional.

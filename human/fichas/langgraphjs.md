@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,9 +49,9 @@ Grupo **Frameworks de agentes en TypeScript**: LangGraph.js ocupa la posición 3
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 68 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
-| 2 | [Mastra](mastra.md) | 65 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
-| 3 | **LangGraph.js** (esta ficha) | 60 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
+| 1 | [AI SDK (Vercel)](vercel-ai.md) ⭐ recomendado | 67 | Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores. |
+| 2 | [Mastra](mastra.md) | 67 | Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript. |
+| 3 | **LangGraph.js** (esta ficha) | 59 | Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 80/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 80/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -139,6 +139,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/Comfy-Org/ComfyUI/blob/master/README.md)
+- [Fuente 2](https://docs.comfy.org/installation/system_requirements)
 
 ---
 

@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.
+Un conjunto de instrucciones de auditoría publicitaria para Claude Code.
 
 ## ¿Qué hace?
 
-Audita campañas de publicidad con Claude Code y organiza los hallazgos por plataforma, evidencia y prioridad.
+Ordena las incidencias de una campaña por plataforma y prioridad, y señala qué cifras respaldan cada observación.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Selecciona la skill de auditoría y entrega métricas ficticias, sin conectar cuentas..
 
-**Qué comprobar:** El informe separa hallazgos, evidencia y datos que faltan..
+**Qué comprobar:** Para cada hallazgo puedes localizar la métrica que lo respalda o el dato que falta para confirmarlo..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Crear una lista de comprobaciones para una campaña ficticia.; Preparar un informe a partir de un CSV de métricas inventadas. | no usas un agente compatible con skills |
+| quieres revisar un informe de campaña antes de decidir qué cambios autorizar | esperas que un informe por sí solo modifique anuncios o presupuestos |
 
-**Limitaciones:** Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Las operaciones que cambian cuentas dependen de conectores y permisos; el catálogo recomienda empezar solo con datos de muestra. Un CSV incompleto solo permite evaluar las métricas que incluye. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

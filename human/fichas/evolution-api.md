@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 54/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Apache-2.0 con condiciones adicionales. Condiciones sobre logo y copyright; ciertos usos comerciales requieren licencia. Fuente: [LICENSE](https://github.com/evolution-foundation/evolution-api/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -50,11 +50,11 @@ Grupo **APIs y librerías no oficiales de WhatsApp**: evolution-api ocupa la pos
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [whatsapp-web.js](whatsapp-web-js.md) ⭐ recomendado | 69 | Si programas en Node.js y prefieres controlar WhatsApp Web con un navegador. |
-| 2 | [Baileys](baileys.md) | 67 | Si programas en Node.js y quieres la librería de bajo nivel por WebSocket. |
-| 3 | [WAHA](waha.md) | 62 | Si quieres WhatsApp por HTTP en un contenedor, con varios motores. |
-| 4 | **evolution-api** (esta ficha) | 54 | Si quieres una API REST de WhatsApp lista para n8n, Chatwoot o CRMs. |
-| 5 | [whatsmeow](whatsmeow.md) | 49 | Si programas en Go y quieres una librería multi-dispositivo eficiente. |
+| 1 | [whatsapp-web.js](whatsapp-web-js.md) ⭐ recomendado | 68 | Si programas en Node.js y prefieres controlar WhatsApp Web con un navegador. |
+| 2 | [Baileys](baileys.md) | 63 | Si programas en Node.js y quieres la librería de bajo nivel por WebSocket. |
+| 3 | [WAHA](waha.md) | 61 | Si quieres WhatsApp por HTTP en un contenedor, con varios motores. |
+| 4 | **evolution-api** (esta ficha) | 57 | Si quieres una API REST de WhatsApp lista para n8n, Chatwoot o CRMs. |
+| 5 | [whatsmeow](whatsmeow.md) | 47 | Si programas en Go y quieres una librería multi-dispositivo eficiente. |
 
 ## Acceso, coste y equipo
 

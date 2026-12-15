@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 67.2k | BSD-2-Clause | Rust | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** hard
+**Ejecución** 🏠 local · **Rol** 🖥️ app · **Setup** 🟠 difícil
 
 **Nivel:** 4 Experto — preparación difícil
 
-**Puntuación de calidad** 72/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 72/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Motores de navegador independientes**: Ladybird ocupa la posición 1 de 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Ladybird** (esta ficha) ⭐ recomendado | 72 | Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario. |
-| 2 | [Servo](servo.md) | 58 | Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación. |
+| 2 | [Servo](servo.md) | 59 | Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación. |
 
 ## Acceso, coste y equipo
 
@@ -110,7 +110,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Rust, CMakeLists.txt, Cargo.toml, pyproject.toml, requirements.txt
 - **Etiquetas:** `browser` `engine` `cpp` `independent`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

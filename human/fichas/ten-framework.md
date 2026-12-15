@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 11.2k | Apache-2.0 con condiciones adicionales (Agora) | Python | 2026-11-16 |
 
-**Ejecución** 🔀 híbrido · **Rol** 📚 librería/SDK · **Setup** hard
+**Ejecución** 🔀 híbrido · **Rol** 📚 librería/SDK · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — framework de voz con diseñador visual y varios proveedores · corregido a mano
 
-**Puntuación de calidad** 46/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 46/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -49,8 +49,8 @@ Grupo **Agentes de voz en tiempo real**: TEN Framework ocupa la posición 4 de 4
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Pipecat](pipecat.md) ⭐ recomendado | 73 | Si quieres componer pipelines de voz en Python con muchos proveedores intercambiables. |
-| 2 | [LiveKit Agents](livekit-agents.md) | 73 | Si quieres agentes de voz y video en tiempo real sobre WebRTC con infraestructura probada. |
-| 3 | [dograh](dograh.md) | 62 | Si quieres una plataforma con flujos visuales y telefonía lista para agentes de voz. |
+| 2 | [LiveKit Agents](livekit-agents.md) | 70 | Si quieres agentes de voz y video en tiempo real sobre WebRTC con infraestructura probada. |
+| 3 | [dograh](dograh.md) | 64 | Si quieres una plataforma con flujos visuales y telefonía lista para agentes de voz. |
 | 4 | **TEN Framework** (esta ficha) | 46 | Si quieres un grafo visual de extensiones (ASR, LLM, TTS) para voz en tiempo real. |
 
 ## Acceso, coste y equipo
@@ -120,7 +120,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Python, package.json
 - **Etiquetas:** `voice` `agents` `realtime` `framework`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

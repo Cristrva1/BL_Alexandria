@@ -118,10 +118,10 @@ Seguir la instalación original: https://github.com/meta/astryx/blob/19b4b421ec4
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado
+**Evita si:** buscas una aplicación completa sin preparar una página ni integrar componentes
 **Primera prueba propuesta:** Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba.
-**Qué comprobar:** Los componentes aparecen con el tema aplicado y puedes navegar con teclado.
+**Qué comprobar:** El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `chakra-ui`

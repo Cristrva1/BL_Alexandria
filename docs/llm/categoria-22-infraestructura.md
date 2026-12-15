@@ -21,12 +21,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `supabase` | Plataforma de desarrollo con PostgreSQL, autenticación, almacenamiento y otras… | 3 Avanzado | 76 | Apache-2.0 (OSI permisiva) | recomendado |
 | `uptime-kuma` | Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
 | `coolify` | Plataforma autoalojada para desplegar aplicaciones, sitios, bases de datos y… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
-| `appwrite` | Plataforma de backend abierta orientada a agentes y desarrolladores… | 2 Intermedio | 72 | BSD-3-Clause (OSI permisiva) | alternativa |
-| `portainer` | Interfaz web ligera para gestionar contenedores en Docker, Swarm, Podman… | 1 Básico | 71 | Zlib (OSI permisiva) | sin grupo |
+| `appwrite` | Plataforma de backend abierta orientada a agentes y desarrolladores… | 2 Intermedio | 73 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `caddy` | Servidor web y proxy inverso extensible con HTTPS automático por defecto… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | recomendado |
-| `traefik` | Proxy inverso y balanceador de carga dinámico para contenedores y… | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
-| `dokploy` | Plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku… | 2 Intermedio | 67 | Apache-2.0 + licencia propietaria (/proprietary) (open-core) | alternativa |
-| `libretranslate` | Traduce texto con una interfaz web y una API que puedes alojar en tu equipo… | 3 Avanzado | 57 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `portainer` | Interfaz web ligera para gestionar contenedores en Docker, Swarm, Podman… | 1 Básico | 70 | Zlib (OSI permisiva) | sin grupo |
+| `traefik` | Proxy inverso y balanceador de carga dinámico para contenedores y… | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
+| `dokploy` | Plataforma como servicio autoalojada, alternativa a Vercel, Netlify y Heroku… | 2 Intermedio | 68 | Apache-2.0 + licencia propietaria (/proprietary) (open-core) | alternativa |
+| `libretranslate` | Traduce texto con una interfaz web y una API que puedes alojar en tu equipo… | 3 Avanzado | 58 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `casaos` | Entorno para administrar un servidor personal, instalar aplicaciones y… | 1 Básico | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Appwrite (`appwrite`)
 
-- **Repo:** https://github.com/appwrite/appwrite · BSD-3-Clause · nivel 2 · 72/100 · alternativa en «Backends como servicio auto-hospedados»
+- **Repo:** https://github.com/appwrite/appwrite · BSD-3-Clause · nivel 2 · 73/100 · alternativa en «Backends como servicio auto-hospedados»
 - **Qué es:** Plataforma de backend de código abierto (BSD-3-Clause) de Appwrite, que ofrece también una nube gestionada.
 - **Cuándo elegirlo:** Casos: dar backend completo a una app web o móvil sin escribir servidor; dejar que un agente de código opere un proyecto de backend vía MCP.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Cargo.toml, Dockerfile, composer.json, docker-compose.yml, package.json; API de IA: no.
@@ -84,17 +84,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `supabase`
 - **Riesgos y avisos:** Alternativas (elige una): supabase.
 
-### Portainer CE (`portainer`)
-
-- **Repo:** https://github.com/portainer/portainer · Zlib · nivel 1 · 71/100
-- **Qué es:** Gestor de contenedores de código abierto (zlib) de Portainer.io. La Community Edition es gratuita y la Business Edition añade funciones de pago sobre la misma base. Muy maduro.
-- **Cuándo elegirlo:** Casos: administrar los contenedores de tu homelab desde el navegador; desplegar stacks de Docker Compose con interfaz gráfica.
-- **Requisitos:** nivel 1: preparación sencilla; TypeScript, go.mod, package.json; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/portainer/portainer/blob/release/2.45/README.md
-- **Primera prueba propuesta (no ejecutada):** Despliega Portainer CE con Docker según su guía, crea el usuario administrador y revisa los contenedores locales. Éxito: El panel lista los contenedores con su estado y registros.
-- **Combina con:** `traefik`, `uptime-kuma`, `wg-easy` [22/redes]
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Dar a Portainer acceso al socket de Docker equivale a acceso de administrador al host.
-
 ### Caddy (`caddy`)
 
 - **Repo:** https://github.com/caddyserver/caddy · Apache-2.0 · nivel 2 · 70/100 · recomendado en «Proxies inversos con HTTPS automático»
@@ -107,9 +96,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `traefik`
 - **Riesgos y avisos:** Alternativas (elige una): traefik.
 
+### Portainer CE (`portainer`)
+
+- **Repo:** https://github.com/portainer/portainer · Zlib · nivel 1 · 70/100
+- **Qué es:** Gestor de contenedores de código abierto (zlib) de Portainer.io. La Community Edition es gratuita y la Business Edition añade funciones de pago sobre la misma base. Muy maduro.
+- **Cuándo elegirlo:** Casos: administrar los contenedores de tu homelab desde el navegador; desplegar stacks de Docker Compose con interfaz gráfica.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, go.mod, package.json; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/portainer/portainer/blob/release/2.45/README.md
+- **Primera prueba propuesta (no ejecutada):** Despliega Portainer CE con Docker según su guía, crea el usuario administrador y revisa los contenedores locales. Éxito: El panel lista los contenedores con su estado y registros.
+- **Combina con:** `traefik`, `uptime-kuma`, `wg-easy` [22/redes]
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Dar a Portainer acceso al socket de Docker equivale a acceso de administrador al host.
+
 ### Traefik Proxy (`traefik`)
 
-- **Repo:** https://github.com/traefik/traefik · MIT · nivel 2 · 70/100 · alternativa en «Proxies inversos con HTTPS automático»
+- **Repo:** https://github.com/traefik/traefik · MIT · nivel 2 · 69/100 · alternativa en «Proxies inversos con HTTPS automático»
 - **Qué es:** Proxy inverso de código abierto (MIT) de Traefik Labs, que vende productos comerciales aparte. Muy maduro.
 - **Cuándo elegirlo:** Casos: publicar contenedores Docker con dominios y HTTPS mediante etiquetas; balancear tráfico entre servicios en Kubernetes.
 - **Requisitos:** nivel 2: preparación media; Go, Dockerfile, go.mod; API de IA: no.
@@ -121,7 +121,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Dokploy (`dokploy`)
 
-- **Repo:** https://github.com/Dokploy/dokploy · Apache-2.0 + licencia propietaria (/proprietary) · nivel 2 · 67/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
+- **Repo:** https://github.com/Dokploy/dokploy · Apache-2.0 + licencia propietaria (/proprietary) · nivel 2 · 68/100 · alternativa en «Paneles de auto-hospedaje y PaaS propios»
 - **Qué es:** PaaS autoalojable de Dokploy Technology, Inc. La licencia es Apache-2.0 salvo el contenido bajo /proprietary (LICENSE_PROPRIETARY). Ofrece Dokploy Cloud de pago.
 - **Cuándo elegirlo:** Casos: desplegar tus aplicaciones y bases de datos en un VPS propio con interfaz web; levantar con un clic plantillas como Plausible o Cal.com.
 - **Requisitos:** nivel 2: preparación media; TypeScript, Dockerfile, package.json; API de IA: no.
@@ -133,7 +133,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LibreTranslate (`libretranslate`)
 
-- **Repo:** https://github.com/LibreTranslate/LibreTranslate · AGPL-3.0 · nivel 3 · 57/100
+- **Repo:** https://github.com/LibreTranslate/LibreTranslate · AGPL-3.0 · nivel 3 · 58/100
 - **Qué es:** Un servicio de traducción que ofrece una interfaz web y una API HTTP para aplicaciones.
 - **Cuándo elegirlo:** Casos: Traducir un borrador de una ficha entre español e inglés sin enviarla a un proveedor de LLM.; Conectar una aplicación interna a una instancia de traducción administrada por tu equipo.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; Python, docker-compose.yml, pyproject.toml; hardware prerequisites; API de IA: no; Entorno Python compatible con la versión elegida o Docker.; Conexión para descargar paquetes y modelos de idiomas; espacio para los idiomas seleccionados..

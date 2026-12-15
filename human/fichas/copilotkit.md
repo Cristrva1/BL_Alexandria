@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 70/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -54,8 +54,8 @@ Grupo **Componentes de chat y copilotos para React**: CopilotKit ocupa la posici
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **CopilotKit** (esta ficha) ⭐ recomendado | 69 | Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear. |
-| 2 | [assistant-ui](assistant-ui.md) | 62 | Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA. |
+| 1 | **CopilotKit** (esta ficha) ⭐ recomendado | 70 | Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear. |
+| 2 | [assistant-ui](assistant-ui.md) | 64 | Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA. |
 
 ## Acceso, coste y equipo
 

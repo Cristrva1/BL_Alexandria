@@ -20,16 +20,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 |---|---|---|---|---:|---|---|
 | `slidev` | slides | Presentaciones para desarrolladores escritas en Markdown, con código en vivo y… | 1 Básico | 73 | MIT (OSI permisiva) | recomendado |
 | `ppt-master` | slides | Herramientas e instrucciones para que un agente cree presentaciones PowerPoint… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
-| `presenton` | slides | Generador de presentaciones con IA, open source y con API, alternativa a Gamma… | 1 Básico | 60 | Apache-2.0 (OSI permisiva) | alternativa |
-| `reveal.js` | slides | Framework veterano para crear presentaciones (slides) en HTML, con… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
-| `marp` | slides | Entrada al ecosistema Marp de presentaciones Markdown; el CLI y extensión de… | 1 Básico | 47 | MIT (OSI permisiva) | alternativa |
-| `mermaid` | diagramas | Genera diagramas de flujo, secuencia, Gantt y más a partir de texto similar a… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
-| `archify` | diagramas | Skill para convertir ideas, planes y bases de código en diagramas y… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | recomendado |
-| `drawio` | diagramas | Editor de diagramas en el navegador o escritorio, sin servidor: diagramas de… | 1 Básico | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `kroki` | diagramas | Servidor que unifica más de 25 lenguajes de diagramas (PlantUML, Mermaid, D2… | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
-| `d2` | diagramas | Lenguaje declarativo de diagramas que convierte texto en diagramas SVG, PNG… | 1 Básico | 58 | MPL-2.0 (OSI copyleft) | alternativa |
-| `diagram-design` | diagramas | Skill para que un agente cree diagramas explicativos con HTML y SVG, con… | 2 Intermedio | 56 | MIT (OSI permisiva) | alternativa |
-| `plantuml` | diagramas | Herramienta clásica que genera diagramas UML y técnicos (secuencia, clases… | 1 Básico | 55 | Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) (OSI copyleft) | alternativa |
+| `reveal.js` | slides | Framework veterano para crear presentaciones (slides) en HTML, con… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
+| `presenton` | slides | Generador de presentaciones con IA, open source y con API, alternativa a Gamma… | 1 Básico | 58 | Apache-2.0 (OSI permisiva) | alternativa |
+| `marp` | slides | Entrada al ecosistema Marp de presentaciones Markdown; el CLI y extensión de… | 1 Básico | 49 | MIT (OSI permisiva) | alternativa |
+| `mermaid` | diagramas | Genera diagramas de flujo, secuencia, Gantt y más a partir de texto similar a… | 2 Intermedio | 80 | MIT (OSI permisiva) | recomendado |
+| `archify` | diagramas | Skill para convertir ideas, planes y bases de código en diagramas y… | 1 Básico | 72 | Apache-2.0 (OSI permisiva) | recomendado |
+| `drawio` | diagramas | Editor de diagramas en el navegador o escritorio, sin servidor: diagramas de… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `d2` | diagramas | Lenguaje declarativo de diagramas que convierte texto en diagramas SVG, PNG… | 1 Básico | 62 | MPL-2.0 (OSI copyleft) | alternativa |
+| `kroki` | diagramas | Servidor que unifica más de 25 lenguajes de diagramas (PlantUML, Mermaid, D2… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
+| `diagram-design` | diagramas | Skill para que un agente cree diagramas explicativos con HTML y SVG, con… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `plantuml` | diagramas | Herramienta clásica que genera diagramas UML y técnicos (secuencia, clases… | 1 Básico | 53 | Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) (OSI copyleft) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -59,9 +59,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `presenton`
 - **Riesgos y avisos:** Alternativas (elige una): presenton. Claude Code es la ruta más probada por el autor y Codex figura como CLI compatible; logos de patrocinadores no prueban integración ni precio de sus servicios.
 
+### reveal.js (`reveal.js`)
+
+- **Repo:** https://github.com/hakimel/reveal.js · MIT · nivel 2 · 60/100 · alternativa en «Presentaciones desde Markdown»
+- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Existe desde 2011.
+- **Cuándo elegirlo:** Casos: Preparar una presentación web; Mostrar un ejemplo interactivo.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node según ruta; HTML; contenido propio; navegador; hardware prerequisites; API de IA: no; Node según ruta; HTML; contenido propio; navegador.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install reveal.js` — fuente: https://revealjs.com/installation
+- **Primera prueba propuesta (no ejecutada):** Crea dos slides y una nota del orador y prueba navegación y presentación Éxito: Puedes abrir la presentación y ver las notas
+- **Combina con:** `mermaid` [31/diagramas], `gsap` [26/animacion], `claude-code` [20/terminal], `pandoc` [13/conversion]
+- **Alternativas:** `slidev`, `marp`
+- **Riesgos y avisos:** Alternativas (elige una): slidev, marp. El curso de pago no es necesario para la biblioteca y no se requiere modelo de IA para renderizar slides.
+
 ### Presenton (`presenton`)
 
-- **Repo:** https://github.com/presenton/presenton · Apache-2.0 · nivel 1 · 60/100 · alternativa en «Generación de presentaciones con IA»
+- **Repo:** https://github.com/presenton/presenton · Apache-2.0 · nivel 1 · 58/100 · alternativa en «Generación de presentaciones con IA»
 - **Qué es:** Presenton, generador open source de presentaciones con IA y API, alternativa a Gamma o Beautiful AI. Licencia Apache-2.0. Se usa como app web autoalojada con Docker o como app de escritorio para Windows, macOS y Linux; en octubre de 2026…
 - **Cuándo elegirlo:** Casos: Preparar una presentación desde un documento; Comparar una plantilla con generación libre.
 - **Requisitos:** nivel 1: preparación sencilla; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios; hardware prerequisites; API de IA: opcional; Docker o app compatible; proveedor de texto e imagen; contraseña propia; datos ficticios.
@@ -80,21 +92,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ppt-master`
 - **Riesgos y avisos:** Alternativas (elige una): ppt-master. El servidor ofrece MCP Streamable HTTP autenticado; MCP está desactivado en la app Electron y Codex como proveedor es distinto de Codex como cliente MCP.
 
-### reveal.js (`reveal.js`)
-
-- **Repo:** https://github.com/hakimel/reveal.js · MIT · nivel 2 · 59/100 · alternativa en «Presentaciones desde Markdown»
-- **Qué es:** reveal.js, framework HTML de presentaciones de @hakimel. Licencia MIT. Existe desde 2011.
-- **Cuándo elegirlo:** Casos: Preparar una presentación web; Mostrar un ejemplo interactivo.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Node según ruta; HTML; contenido propio; navegador; hardware prerequisites; API de IA: no; Node según ruta; HTML; contenido propio; navegador.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install reveal.js` — fuente: https://revealjs.com/installation
-- **Primera prueba propuesta (no ejecutada):** Crea dos slides y una nota del orador y prueba navegación y presentación Éxito: Puedes abrir la presentación y ver las notas
-- **Combina con:** `mermaid` [31/diagramas], `gsap` [26/animacion], `claude-code` [20/terminal], `pandoc` [13/conversion]
-- **Alternativas:** `slidev`, `marp`
-- **Riesgos y avisos:** Alternativas (elige una): slidev, marp. El curso de pago no es necesario para la biblioteca y no se requiere modelo de IA para renderizar slides.
-
 ### Marp (`marp`)
 
-- **Repo:** https://github.com/marp-team/marp · MIT · nivel 1 · 47/100 · alternativa en «Presentaciones desde Markdown»
+- **Repo:** https://github.com/marp-team/marp · MIT · nivel 1 · 49/100 · alternativa en «Presentaciones desde Markdown»
 - **Qué es:** Marp, ecosistema para escribir presentaciones en Markdown plano, de marp-team. Licencia MIT. Este repo es el punto de entrada (web y documentación) a Marpit, Marp Core, Marp CLI y Marp for VS Code.
 - **Cuándo elegirlo:** Casos: Preparar slides sencillas; Versionar una presentación en Git.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Marp CLI o extensión de VS Code; Markdown; contenido propio; hardware prerequisites; API de IA: no; Marp CLI o extensión de VS Code; Markdown; contenido propio.
@@ -106,7 +106,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Mermaid (`mermaid`)
 
-- **Repo:** https://github.com/mermaid-js/mermaid · MIT · nivel 2 · 78/100 · recomendado en «Diagramas como código»
+- **Repo:** https://github.com/mermaid-js/mermaid · MIT · nivel 2 · 80/100 · recomendado en «Diagramas como código»
 - **Qué es:** Mermaid, herramienta para generar diagramas a partir de texto tipo Markdown, de mermaid-js. Licencia MIT. Según su README, GitHub y otras aplicaciones muestran sus diagramas directamente en archivos Markdown.
 - **Cuándo elegirlo:** Casos: Documentar un proceso; Preparar un diagrama de secuencia.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Editor o entorno que renderice Mermaid; texto del proceso; hardware prerequisites; API de IA: no; Editor o entorno que renderice Mermaid; texto del proceso.
@@ -118,7 +118,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### archify (`archify`)
 
-- **Repo:** https://github.com/tt-a1i/archify · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Skills de diagramas de arquitectura»
+- **Repo:** https://github.com/tt-a1i/archify · Apache-2.0 · nivel 1 · 72/100 · recomendado en «Skills de diagramas de arquitectura»
 - **Qué es:** Archify, skill que convierte ideas, preguntas o planes en visuales HTML interactivos, de @tt-a1i. Licencia Apache-2.0 (las concesiones MIT históricas siguen vigentes; servicios de terceros y planes de pago no son del proyecto).
 - **Cuándo elegirlo:** Casos: Explicar una arquitectura; Preparar un plan de trabajo visual.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente con archivos y ejecución; idea o repositorio de prueba; hardware prerequisites; API de IA: no; Agente con archivos y ejecución; idea o repositorio de prueba.
@@ -130,7 +130,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### draw.io (`drawio`)
 
-- **Repo:** https://github.com/jgraph/drawio · Apache-2.0 · nivel 1 · 69/100
+- **Repo:** https://github.com/jgraph/drawio · Apache-2.0 · nivel 1 · 68/100
 - **Qué es:** Editor de diagramas de código abierto (Apache-2.0) de JGraph. Los iconos, plantillas y librerías de formas tienen condiciones adicionales. El proyecto no acepta contribuciones externas.
 - **Cuándo elegirlo:** Casos: dibujar diagramas de arquitectura o redes con iconos de AWS, Azure o GCP; convertir un diagrama Mermaid en uno editable a mano.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -138,20 +138,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre app.diagrams.net en el navegador o instala draw.io Desktop, y crea un diagrama desde una plantilla. Éxito: Guardas un archivo .drawio editable o lo exportas a PNG, SVG o PDF.
 - **Combina con:** `claude-code` [20/terminal], `mermaid`, `plantuml`, `kroki`
 
-### Kroki (`kroki`)
-
-- **Repo:** https://github.com/yuzutech/kroki · MIT · nivel 1 · 60/100
-- **Qué es:** Servidor de código abierto (MIT) de Yuzutech, con instancia pública gratuita en kroki.io y despliegue propio con Docker. Activo.
-- **Cuándo elegirlo:** Casos: renderizar diagramas de varios lenguajes en una wiki o generador de documentación; autoalojar el renderizado para no enviar diagramas a servicios públicos.
-- **Requisitos:** nivel 1: preparación sencilla; JavaScript, package.json, pom.xml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker run -d -p 8000:8000 yuzutech/kroki` — fuente: https://github.com/yuzutech/kroki/blob/main/README.adoc
-- **Primera prueba propuesta (no ejecutada):** Ejecuta `docker run -d -p 8000:8000 yuzutech/kroki` y abre `http://localhost:8000/plantuml/svg/` con un diagrama codificado. Éxito: Obtienes el SVG del diagrama desde tu propio servidor.
-- **Combina con:** `plantuml`, `d2`, `mermaid`, `excalidraw` [9/diseno], `drawio`
-- **Riesgos y avisos:** Útil como backend para Asciidoctor, MkDocs y otros generadores; autoalojarlo evita enviar diagramas a kroki.io.
-
 ### D2 (`d2`)
 
-- **Repo:** https://github.com/d2lang/d2 · MPL-2.0 · nivel 1 · 58/100 · alternativa en «Diagramas como código»
+- **Repo:** https://github.com/d2lang/d2 · MPL-2.0 · nivel 1 · 62/100 · alternativa en «Diagramas como código»
 - **Qué es:** Lenguaje y herramienta de código abierto (MPL-2.0) de Terrastruct. Su motor TALA, antes un componente aparte, ahora se incluye en el repositorio bajo la misma licencia.
 - **Cuándo elegirlo:** Casos: mantener diagramas de arquitectura como texto versionado junto al código; generar diagramas desde scripts o documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Go, go.mod; API de IA: no.
@@ -161,9 +150,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `mermaid`, `plantuml`
 - **Riesgos y avisos:** Alternativa de PlantUML y Mermaid; D2 prioriza la legibilidad del código y la calidad del layout.
 
+### Kroki (`kroki`)
+
+- **Repo:** https://github.com/yuzutech/kroki · MIT · nivel 1 · 61/100
+- **Qué es:** Servidor de código abierto (MIT) de Yuzutech, con instancia pública gratuita en kroki.io y despliegue propio con Docker. Activo.
+- **Cuándo elegirlo:** Casos: renderizar diagramas de varios lenguajes en una wiki o generador de documentación; autoalojar el renderizado para no enviar diagramas a servicios públicos.
+- **Requisitos:** nivel 1: preparación sencilla; JavaScript, package.json, pom.xml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker run -d -p 8000:8000 yuzutech/kroki` — fuente: https://github.com/yuzutech/kroki/blob/main/README.adoc
+- **Primera prueba propuesta (no ejecutada):** Ejecuta `docker run -d -p 8000:8000 yuzutech/kroki` y abre `http://localhost:8000/plantuml/svg/` con un diagrama codificado. Éxito: Obtienes el SVG del diagrama desde tu propio servidor.
+- **Combina con:** `plantuml`, `d2`, `mermaid`, `excalidraw` [9/diseno], `drawio`
+- **Riesgos y avisos:** Útil como backend para Asciidoctor, MkDocs y otros generadores; autoalojarlo evita enviar diagramas a kroki.io.
+
 ### diagram-design (`diagram-design`)
 
-- **Repo:** https://github.com/cathrynlavery/diagram-design · MIT · nivel 2 · 56/100 · alternativa en «Skills de diagramas de arquitectura»
+- **Repo:** https://github.com/cathrynlavery/diagram-design · MIT · nivel 2 · 55/100 · alternativa en «Skills de diagramas de arquitectura»
 - **Qué es:** diagram-design, skill que dibuja diagramas como un único archivo HTML + SVG autocontenido con tu marca, de @cathrynlavery. Licencia MIT. Creado en abril de 2026, no publica releases.
 - **Cuándo elegirlo:** Casos: Documentar un proceso comercial; Explicar una arquitectura con SVG.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proceso descrito; marca opcional; navegador; hardware prerequisites; API de IA: no; Agente compatible; proceso descrito; marca opcional; navegador.
@@ -175,7 +175,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PlantUML (`plantuml`)
 
-- **Repo:** https://github.com/plantuml/plantuml · Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) · nivel 1 · 55/100 · alternativa en «Diagramas como código»
+- **Repo:** https://github.com/plantuml/plantuml · Multilicencia (GPL-3.0, LGPL-3.0, Apache-2.0, EPL-2.0 o MIT) · nivel 1 · 53/100 · alternativa en «Diagramas como código»
 - **Qué es:** Proyecto de código abierto publicado con varias licencias a elegir (GPL, LGPL, Apache, EPL o MIT) según la distribución. Se integra en wikis, IDEs y herramientas de documentación.
 - **Cuándo elegirlo:** Casos: documentar diagramas de secuencia y clases como texto en el repositorio; generar diagramas automáticamente en la documentación técnica.
 - **Requisitos:** nivel 1: preparación sencilla; Java, Dockerfile; API de IA: no.

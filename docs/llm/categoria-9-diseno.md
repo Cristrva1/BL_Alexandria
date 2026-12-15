@@ -18,12 +18,12 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `open-design` | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 78 | Apache-2.0 (OSI permisiva) | recomendado |
-| `excalidraw` | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 70 | MIT (OSI permisiva) | recomendado |
-| `penpot` | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 68 | MPL-2.0 (OSI copyleft) | sin grupo |
-| `plasmic` | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `open-design` | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | recomendado |
+| `excalidraw` | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
+| `penpot` | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 67 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `onlook` | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `tldraw` | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
-| `onlook` | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 53 | Apache-2.0 (OSI permisiva) | alternativa |
+| `plasmic` | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -31,7 +31,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### open-design (`open-design`)
 
-- **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 78/100 · recomendado en «Editores visuales de diseño con IA»
+- **Repo:** https://github.com/nexu-io/open-design · Apache-2.0 · nivel 2 · 76/100 · recomendado en «Editores visuales de diseño con IA»
 - **Qué es:** Espacio de trabajo de diseño colaborativo con agentes de IA (Apache-2.0) de nexu-io. Creado en abril de 2026. Tiene una oferta comercial (OpenDesign Cloud y el plan 'Go' de créditos) que el README promociona en primer plano.
 - **Cuándo elegirlo:** Casos: Prototipar un dashboard; Iterar una interfaz con feedback de equipo.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows; hardware prerequisites; API de IA: opcional; Docker o distribución elegida; agente o proveedor; WSL2 según ruta Windows.
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Excalidraw (`excalidraw`)
 
-- **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 70/100 · recomendado en «Pizarras y diagramas a mano alzada»
+- **Repo:** https://github.com/excalidraw/excalidraw · MIT · nivel 1 · 69/100 · recomendado en «Pizarras y diagramas a mano alzada»
 - **Qué es:** Pizarra virtual open source (MIT) con estilo dibujado a mano, colaborativa y con cifrado de extremo a extremo. Tiene una versión comercial, Excalidraw+, con funciones para equipos.
 - **Cuándo elegirlo:** Casos: Explicar un flujo a un equipo; Bocetar una interfaz antes de construirla.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador para la app; React solo si integras el componente; hardware prerequisites; API de IA: no; Navegador para la app; React solo si integras el componente.
@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### penpot (`penpot`)
 
-- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 68/100
+- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 67/100
 - **Qué es:** Plataforma open source de diseño y prototipado colaborativo (MPL-2.0) para equipos de producto, pensada para autoalojarse. Es madura y activa (2.19.1). Tiene un plan de pago, Penpot Enterprise, para organizaciones.
 - **Cuándo elegirlo:** Casos: Diseñar una interfaz antes de programarla; Colaborar en un sistema de diseño.
 - **Requisitos:** nivel 3: preparación pesada; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes; hardware prerequisites; API de IA: no; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes.
@@ -73,16 +73,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `excalidraw`, `tailwindcss` [9/estilos]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas en el catálogo (Figma no es open source). Combinación anterior con plasmic eliminada: sin integración documentada. MCP puede leer y modificar el workspace mediante su plugin; es opcional para diseñar manualmente.
 
-### plasmic (`plasmic`)
+### Onlook (`onlook`)
 
-- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 54/100
-- **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
-- **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
-- **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install @plasmicapp/loader-nextjs` — fuente: https://github.com/plasmicapp/plasmic/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Diseña una sección de prueba y cárgala desde la aplicación conectada Éxito: Ves el contenido visual y puedes inspeccionar la integración en el código
-- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `supabase` [22/infraestructura]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Licencia AGPL en `platform/`: revisa obligaciones si la modificas y la ofreces como servicio. El loader-nextjs no instala todo Studio; el código fuera de platform es MIT y platform usa AGPL.
+- **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 1 · 59/100 · alternativa en «Editores visuales de diseño con IA»
+- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
+- **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
+- **Alternativas:** `open-design`
+- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
 
 ### tldraw (`tldraw`)
 
@@ -96,17 +97,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `excalidraw`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): excalidraw. Licencia: requiere clave para producción. No requiere modelo; no confundas el ejemplo de pizarra con una aplicación terminada con permisos y persistencia.
 
-### Onlook (`onlook`)
+### plasmic (`plasmic`)
 
-- **Repo:** https://github.com/onlook-dev/onlook · Apache-2.0 · nivel 1 · 53/100 · alternativa en «Editores visuales de diseño con IA»
-- **Qué es:** Onlook es un editor visual de código abierto (Apache-2.0) que desde la versión 2 se distribuye como aplicación de escritorio local. Según su README, publica instaladores para macOS (Apple silicon e Intel) y Windows x64; Linux no tiene…
-- **Cuándo elegirlo:** Casos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación de escritorio (macOS o Windows x64); un repositorio Git con su servidor de desarrollo; cuenta de Claude Code o Codex; hardware prerequisites; API de IA: no; macOS o Windows x64; un repositorio Git de prueba; cuenta de Claude Code o de ChatGPT/Codex.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/onlook-dev/onlook/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala la app de escritorio, abre una copia de prueba de tu proyecto y pide a tu agente un cambio visual pequeño Éxito: El cambio aparece en el lienzo y puedes revisar el diff en Git
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `tailwindcss` [9/estilos], `ui` [9/componentes]
-- **Alternativas:** `open-design`
-- **Riesgos y avisos:** Alternativas (elige una): open-design. Sin instalador para Linux; la compilación desde código está documentada solo para Mac. Necesitas una cuenta de Claude Code o Codex para editar con el agente.
+- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 53/100
+- **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
+- **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
+- **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install @plasmicapp/loader-nextjs` — fuente: https://github.com/plasmicapp/plasmic/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Diseña una sección de prueba y cárgala desde la aplicación conectada Éxito: Ves el contenido visual y puedes inspeccionar la integración en el código
+- **Combina con:** `tailwindcss` [9/estilos], `ui` [9/componentes], `supabase` [22/infraestructura]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Licencia AGPL en `platform/`: revisa obligaciones si la modificas y la ofreces como servicio. El loader-nextjs no instala todo Studio; el código fuera de platform es MIT y platform usa AGPL.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

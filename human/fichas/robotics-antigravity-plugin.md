@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.
+Un complemento de Antigravity con instrucciones para ejercicios de robótica en simuladores como MuJoCo.
 
 ## ¿Qué hace?
 
-Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo.
+Guía la preparación de una escena virtual y la observación de cambios en la posición o el recorrido de un objeto.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Selecciona un ejemplo de solo simulación y revisa qué herramientas pide antes de autorizarlo..
 
-**Qué comprobar:** Se observa el comportamiento de la escena virtual y queda un resultado que puedes comparar..
+**Qué comprobar:** Puedes identificar la posición inicial y final de un objeto de la escena sin conectar un dispositivo físico..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Abrir un escenario de simulación y cambiar la posición de un objeto virtual.; Documentar cómo medir el recorrido de un brazo virtual en una escena de ejemplo. | no usas un agente compatible con skills |
+| quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio | tu objetivo es controlar directamente un dispositivo físico |
 
-**Limitaciones:** Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Gemini API, hardware y componentes externos pueden tener costes y requisitos aparte. Alcance de la ficha: simulación, sin control de hardware. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

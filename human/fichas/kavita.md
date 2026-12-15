@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 55/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Bibliotecas de libros y cómics**: Kavita ocupa la posición 1 de 2 (rec
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Kavita** (esta ficha) ⭐ recomendado | 57 | Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo. |
-| 2 | [Calibre-Web](calibre-web.md) | 42 | Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador. |
+| 1 | **Kavita** (esta ficha) ⭐ recomendado | 55 | Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo. |
+| 2 | [Calibre-Web](calibre-web.md) | 45 | Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador. |
 
 ## Acceso, coste y equipo
 

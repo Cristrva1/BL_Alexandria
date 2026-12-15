@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -16,7 +16,7 @@
     {
      "id": "claude-mem",
      "posicion": 1,
-     "puntuacion": 74.1,
+     "puntuacion": 76.1,
      "papel": "recomendado",
      "cuando": "Si usas Claude Code y quieres que recuerde sesiones anteriores sin configurar nada más.",
      "cuando_origen": "curado",
@@ -25,7 +25,7 @@
     {
      "id": "engram",
      "posicion": 2,
-     "puntuacion": 62.4,
+     "puntuacion": 59.4,
      "papel": "alternativa",
      "cuando": "Si quieres memoria para agentes en un único binario Go con SQLite, sin servicios extra.",
      "cuando_origen": "curado",
@@ -34,7 +34,7 @@
     {
      "id": "agentmemory",
      "posicion": 3,
-     "puntuacion": 52.3,
+     "puntuacion": 54.2,
      "papel": "alternativa",
      "cuando": "Si alternas entre varios agentes de código y quieres una memoria compartida entre ellos.",
      "cuando_origen": "curado",
@@ -64,7 +64,7 @@
     {
      "id": "hindsight",
      "posicion": 1,
-     "puntuacion": 77.1,
+     "puntuacion": 75.9,
      "papel": "recomendado",
      "cuando": "Si necesitas bancos separados de recuerdos y una ruta local con PostgreSQL y Ollama.",
      "cuando_origen": "curado",
@@ -73,7 +73,7 @@
     {
      "id": "mem0",
      "posicion": 2,
-     "puntuacion": 75.2,
+     "puntuacion": 72.4,
      "papel": "alternativa",
      "cuando": "Si tu app necesita memoria de usuario a largo plazo con una API sencilla.",
      "cuando_origen": "curado",
@@ -82,34 +82,34 @@
     {
      "id": "cognee",
      "posicion": 3,
-     "puntuacion": 67.8,
+     "puntuacion": 70.1,
      "papel": "alternativa",
      "cuando": "Si quieres convertir documentos en un grafo de conocimiento consultable por agentes.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "supermemory",
-     "posicion": 4,
-     "puntuacion": 60.5,
-     "papel": "alternativa",
-     "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "graphiti",
-     "posicion": 5,
-     "puntuacion": 60.2,
+     "posicion": 4,
+     "puntuacion": 62.3,
      "papel": "alternativa",
      "cuando": "Si necesitas un grafo temporal que registre cómo cambian los hechos en el tiempo.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "supermemory",
+     "posicion": 5,
+     "puntuacion": 61.1,
+     "papel": "alternativa",
+     "cuando": "Si buscas una API de memoria y contexto rápida orientada a productos.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "letta",
      "posicion": 6,
-     "puntuacion": 56.1,
+     "puntuacion": 58.6,
      "papel": "alternativa",
      "cuando": "Si quieres agentes con estado gestionados por un servidor (antes MemGPT).",
      "cuando_origen": "curado",
@@ -120,8 +120,8 @@
    "alternativas": [
     "mem0",
     "cognee",
-    "supermemory",
     "graphiti",
+    "supermemory",
     "letta"
    ]
   },
@@ -145,7 +145,7 @@
     {
      "id": "opencode",
      "posicion": 1,
-     "puntuacion": 82.4,
+     "puntuacion": 77.3,
      "papel": "recomendado",
      "cuando": "Si quieres un agente de terminal independiente del proveedor, con TUI cuidada y muchos modelos.",
      "cuando_origen": "curado",
@@ -154,7 +154,7 @@
     {
      "id": "codex",
      "posicion": 2,
-     "puntuacion": 68.1,
+     "puntuacion": 66.6,
      "papel": "alternativa",
      "cuando": "Si tienes ChatGPT Plus/Pro o API de OpenAI y quieres un agente de terminal abierto en Rust con sandbox.",
      "cuando_origen": "curado",
@@ -163,7 +163,7 @@
     {
      "id": "gemini-cli",
      "posicion": 3,
-     "puntuacion": 64.7,
+     "puntuacion": 66.5,
      "papel": "alternativa",
      "cuando": "Si trabajas con Google Code Assist empresarial; para uso individual Google remite a Antigravity CLI.",
      "cuando_origen": "curado",
@@ -172,7 +172,7 @@
     {
      "id": "qwen-code",
      "posicion": 4,
-     "puntuacion": 64.0,
+     "puntuacion": 64.3,
      "papel": "alternativa",
      "cuando": "Si quieres un agente de terminal que hable con varios protocolos (OpenAI, Anthropic, Gemini) o con modelos locales.",
      "cuando_origen": "curado",
@@ -181,7 +181,7 @@
     {
      "id": "goose",
      "posicion": 5,
-     "puntuacion": 61.8,
+     "puntuacion": 60.5,
      "papel": "alternativa",
      "cuando": "Si quieres un agente local extensible por MCP, con app de escritorio además de la CLI.",
      "cuando_origen": "curado",
@@ -190,34 +190,34 @@
     {
      "id": "claude-code",
      "posicion": 6,
-     "puntuacion": 57.6,
+     "puntuacion": 58.7,
      "papel": "alternativa",
      "cuando": "Si usas Claude (Pro/Max o API) y quieres el agente de terminal más maduro con skills, hooks y subagentes.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "mimo-code",
-     "posicion": 7,
-     "puntuacion": 50.2,
-     "papel": "alternativa",
-     "cuando": "Si quieres probar el agente de Xiaomi MiMo con memoria persistente.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "aider",
-     "posicion": 8,
-     "puntuacion": 49.2,
+     "posicion": 7,
+     "puntuacion": 48.8,
      "papel": "alternativa",
      "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "mimo-code",
+     "posicion": 8,
+     "puntuacion": 48.3,
+     "papel": "alternativa",
+     "cuando": "Si quieres probar el agente de Xiaomi MiMo con memoria persistente.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "antigravity-cli",
      "posicion": 9,
-     "puntuacion": 23.6,
+     "puntuacion": 29.6,
      "papel": "alternativa",
      "cuando": "Si usas Antigravity de Google y quieres su agente desde la terminal.",
      "cuando_origen": "curado",
@@ -231,8 +231,8 @@
     "qwen-code",
     "goose",
     "claude-code",
-    "mimo-code",
     "aider",
+    "mimo-code",
     "antigravity-cli"
    ]
   },
@@ -255,7 +255,7 @@
     {
      "id": "open-webui",
      "posicion": 1,
-     "puntuacion": 74.0,
+     "puntuacion": 74.3,
      "papel": "recomendado",
      "cuando": "Si quieres una interfaz autoalojada y multiusuario para Ollama o APIs, con RAG.",
      "cuando_origen": "curado",
@@ -264,7 +264,7 @@
     {
      "id": "cherry-studio",
      "posicion": 2,
-     "puntuacion": 71.9,
+     "puntuacion": 71.8,
      "papel": "alternativa",
      "cuando": "Si quieres un cliente de escritorio para muchos proveedores con asistentes predefinidos.",
      "cuando_origen": "curado",
@@ -273,7 +273,7 @@
     {
      "id": "lobehub",
      "posicion": 3,
-     "puntuacion": 70.0,
+     "puntuacion": 70.4,
      "papel": "alternativa",
      "cuando": "Si quieres una interfaz moderna con plugins, agentes y despliegue sencillo.",
      "cuando_origen": "curado",
@@ -282,7 +282,7 @@
     {
      "id": "librechat",
      "posicion": 4,
-     "puntuacion": 68.7,
+     "puntuacion": 69.5,
      "papel": "alternativa",
      "cuando": "Si necesitas un clon de ChatGPT multiusuario con muchos proveedores, agentes y control de acceso.",
      "cuando_origen": "curado",
@@ -291,7 +291,7 @@
     {
      "id": "jan",
      "posicion": 5,
-     "puntuacion": 65.9,
+     "puntuacion": 64.5,
      "papel": "alternativa",
      "cuando": "Si prefieres una app de escritorio que funcione sin conexión con modelos locales.",
      "cuando_origen": "curado",
@@ -300,7 +300,7 @@
     {
      "id": "nextchat",
      "posicion": 6,
-     "puntuacion": 63.6,
+     "puntuacion": 62.7,
      "papel": "alternativa",
      "cuando": "Si quieres desplegar una interfaz ligera en Vercel con un clic.",
      "cuando_origen": "curado",
@@ -309,7 +309,7 @@
     {
      "id": "chatbox",
      "posicion": 7,
-     "puntuacion": 52.5,
+     "puntuacion": 52.9,
      "papel": "alternativa",
      "cuando": "Si quieres un cliente de escritorio y móvil sencillo para tus claves de API.",
      "cuando_origen": "curado",
@@ -318,7 +318,7 @@
     {
      "id": "textgen",
      "posicion": 8,
-     "puntuacion": 50.7,
+     "puntuacion": 51.0,
      "papel": "alternativa",
      "cuando": "Si quieres experimentar con muchos backends y formatos de modelos locales (GGUF, EXL2, Transformers).",
      "cuando_origen": "curado",
@@ -355,7 +355,7 @@
     {
      "id": "langgraph",
      "posicion": 1,
-     "puntuacion": 72.2,
+     "puntuacion": 71.7,
      "papel": "recomendado",
      "cuando": "Si necesitas flujos con estado, ciclos, checkpoints y control fino del grafo en producción.",
      "cuando_origen": "curado",
@@ -364,7 +364,7 @@
     {
      "id": "crewai",
      "posicion": 2,
-     "puntuacion": 71.9,
+     "puntuacion": 70.8,
      "papel": "alternativa",
      "cuando": "Si piensas en equipos de agentes con roles y tareas y quieres arrancar rápido.",
      "cuando_origen": "curado",
@@ -373,7 +373,7 @@
     {
      "id": "deepagents",
      "posicion": 3,
-     "puntuacion": 70.2,
+     "puntuacion": 69.9,
      "papel": "alternativa",
      "cuando": "Si quieres agentes de largo recorrido con planificación, subagentes y sistema de archivos sobre LangGraph.",
      "cuando_origen": "curado",
@@ -382,34 +382,34 @@
     {
      "id": "openai-agents-python",
      "posicion": 4,
-     "puntuacion": 67.0,
+     "puntuacion": 67.8,
      "papel": "alternativa",
      "cuando": "Si usas la API de OpenAI y quieres handoffs, guardrails y trazas oficiales.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "pydantic-ai",
-     "posicion": 5,
-     "puntuacion": 65.7,
-     "papel": "alternativa",
-     "cuando": "Si quieres salidas tipadas y validadas con Pydantic y un estilo cercano a FastAPI.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "adk-python",
-     "posicion": 6,
-     "puntuacion": 65.5,
+     "posicion": 5,
+     "puntuacion": 66.6,
      "papel": "alternativa",
      "cuando": "Si despliegas en Google Cloud/Vertex o usas Gemini y quieres el kit oficial de Google.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "pydantic-ai",
+     "posicion": 6,
+     "puntuacion": 66.2,
+     "papel": "alternativa",
+     "cuando": "Si quieres salidas tipadas y validadas con Pydantic y un estilo cercano a FastAPI.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "agno",
      "posicion": 7,
-     "puntuacion": 61.2,
+     "puntuacion": 59.3,
      "papel": "alternativa",
      "cuando": "Si quieres un runtime de agentes con memoria, conocimiento y equipos listo para servir por API.",
      "cuando_origen": "curado",
@@ -418,7 +418,7 @@
     {
      "id": "smolagents",
      "posicion": 8,
-     "puntuacion": 54.7,
+     "puntuacion": 57.0,
      "papel": "alternativa",
      "cuando": "Si quieres agentes mínimos que escriben código Python como acciones, de Hugging Face.",
      "cuando_origen": "curado",
@@ -430,8 +430,8 @@
     "crewai",
     "deepagents",
     "openai-agents-python",
-    "pydantic-ai",
     "adk-python",
+    "pydantic-ai",
     "agno",
     "smolagents"
    ]
@@ -454,34 +454,34 @@
     {
      "id": "tooljet",
      "posicion": 1,
-     "puntuacion": 75.0,
+     "puntuacion": 74.3,
      "papel": "recomendado",
      "cuando": "Si quieres un builder de apps internas con muchos conectores y opciones de IA.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "appsmith",
-     "posicion": 2,
-     "puntuacion": 71.9,
-     "papel": "alternativa",
-     "cuando": "Si construyes paneles internos arrastrando componentes sobre APIs y bases de datos.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "nocodb",
-     "posicion": 3,
-     "puntuacion": 70.5,
+     "posicion": 2,
+     "puntuacion": 72.1,
      "papel": "alternativa",
      "cuando": "Si quieres una interfaz tipo Airtable sobre tu base de datos SQL existente.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "appsmith",
+     "posicion": 3,
+     "puntuacion": 70.6,
+     "papel": "alternativa",
+     "cuando": "Si construyes paneles internos arrastrando componentes sobre APIs y bases de datos.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "budibase",
      "posicion": 4,
-     "puntuacion": 62.6,
+     "puntuacion": 61.5,
      "papel": "alternativa",
      "cuando": "Si quieres formularios, portales y automatizaciones internas con poco código.",
      "cuando_origen": "curado",
@@ -508,7 +508,7 @@
     {
      "id": "baserow",
      "posicion": 7,
-     "puntuacion": 49.9,
+     "puntuacion": 51.9,
      "papel": "alternativa",
      "cuando": "Si buscas una alternativa a Airtable auto-hospedada y fácil de usar.",
      "cuando_origen": "curado",
@@ -517,8 +517,8 @@
    ],
    "recomendado": "tooljet",
    "alternativas": [
-    "appsmith",
     "nocodb",
+    "appsmith",
     "budibase",
     "teable",
     "grist-core",
@@ -543,75 +543,75 @@
     {
      "id": "milvus",
      "posicion": 1,
-     "puntuacion": 77.6,
+     "puntuacion": 76.4,
      "papel": "recomendado",
      "cuando": "Si necesitas escala de miles de millones de vectores y despliegue distribuido.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "qdrant",
-     "posicion": 2,
-     "puntuacion": 65.7,
-     "papel": "alternativa",
-     "cuando": "Si buscas un servidor vectorial rápido en Rust con filtros ricos y buena experiencia local.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "chroma",
-     "posicion": 3,
-     "puntuacion": 64.0,
+     "posicion": 2,
+     "puntuacion": 65.8,
      "papel": "alternativa",
      "cuando": "Si quieres empezar en minutos con una base vectorial embebida para prototipos de RAG.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "lancedb",
-     "posicion": 4,
-     "puntuacion": 61.8,
-     "papel": "alternativa",
-     "cuando": "Si quieres una base vectorial embebida sobre archivos, sin servidor.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "weaviate",
-     "posicion": 5,
-     "puntuacion": 59.2,
+     "posicion": 3,
+     "puntuacion": 63.7,
      "papel": "alternativa",
      "cuando": "Si quieres búsqueda híbrida (vectorial + palabras) y módulos de vectorización integrados.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "faiss",
-     "posicion": 6,
-     "puntuacion": 56.7,
+     "id": "lancedb",
+     "posicion": 4,
+     "puntuacion": 63.3,
      "papel": "alternativa",
-     "cuando": "Si necesitas una librería de búsqueda de similitud dentro de tu código, en CPU o GPU.",
+     "cuando": "Si quieres una base vectorial embebida sobre archivos, sin servidor.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
+     "id": "qdrant",
+     "posicion": 5,
+     "puntuacion": 63.0,
+     "papel": "alternativa",
+     "cuando": "Si buscas un servidor vectorial rápido en Rust con filtros ricos y buena experiencia local.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
+     "id": "pgvector",
+     "posicion": 6,
+     "puntuacion": 61.1,
+     "papel": "alternativa",
+     "cuando": "Si ya usas PostgreSQL y quieres vectores en la misma base.",
      "cuando_origen": "curado",
      "caso_unico": true
     },
     {
-     "id": "pgvector",
+     "id": "faiss",
      "posicion": 7,
-     "puntuacion": 56.7,
+     "puntuacion": 56.1,
      "papel": "alternativa",
-     "cuando": "Si ya usas PostgreSQL y quieres vectores en la misma base.",
+     "cuando": "Si necesitas una librería de búsqueda de similitud dentro de tu código, en CPU o GPU.",
      "cuando_origen": "curado",
      "caso_unico": true
     }
    ],
    "recomendado": "milvus",
    "alternativas": [
-    "qdrant",
     "chroma",
-    "lancedb",
     "weaviate",
-    "faiss",
-    "pgvector"
+    "lancedb",
+    "qdrant",
+    "pgvector",
+    "faiss"
    ]
   },
   {
@@ -631,7 +631,7 @@
     {
      "id": "airflow",
      "posicion": 1,
-     "puntuacion": 81.2,
+     "puntuacion": 80.4,
      "papel": "recomendado",
      "cuando": "Si necesitas el estándar de la industria para pipelines por lotes con un ecosistema enorme de operadores.",
      "cuando_origen": "curado",
@@ -640,7 +640,7 @@
     {
      "id": "kestra",
      "posicion": 2,
-     "puntuacion": 80.8,
+     "puntuacion": 80.4,
      "papel": "alternativa",
      "cuando": "Si prefieres definir flujos en YAML con interfaz web y disparadores por eventos.",
      "cuando_origen": "curado",
@@ -649,7 +649,7 @@
     {
      "id": "prefect",
      "posicion": 3,
-     "puntuacion": 68.6,
+     "puntuacion": 71.3,
      "papel": "alternativa",
      "cuando": "Si quieres convertir funciones Python en flujos observables con muy poco código.",
      "cuando_origen": "curado",
@@ -658,7 +658,7 @@
     {
      "id": "trigger-dev",
      "posicion": 4,
-     "puntuacion": 67.8,
+     "puntuacion": 67.4,
      "papel": "alternativa",
      "cuando": "Si trabajas en TypeScript y quieres tareas de fondo largas sin gestionar colas.",
      "cuando_origen": "curado",
@@ -667,7 +667,7 @@
     {
      "id": "windmill",
      "posicion": 5,
-     "puntuacion": 61.7,
+     "puntuacion": 61.5,
      "papel": "alternativa",
      "cuando": "Si quieres scripts en varios lenguajes convertidos en flujos y apps internas rápidas.",
      "cuando_origen": "curado",
@@ -676,7 +676,7 @@
     {
      "id": "dagster",
      "posicion": 6,
-     "puntuacion": 56.6,
+     "puntuacion": 56.0,
      "papel": "alternativa",
      "cuando": "Si piensas en activos de datos (tablas, modelos) con linaje y pruebas.",
      "cuando_origen": "curado",
@@ -709,7 +709,7 @@
     {
      "id": "ant-design",
      "posicion": 1,
-     "puntuacion": 77.2,
+     "puntuacion": 76.7,
      "papel": "recomendado",
      "cuando": "Si construyes paneles empresariales densos en datos.",
      "cuando_origen": "curado",
@@ -718,7 +718,7 @@
     {
      "id": "ui",
      "posicion": 2,
-     "puntuacion": 73.0,
+     "puntuacion": 74.8,
      "papel": "alternativa",
      "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui).",
      "cuando_origen": "curado",
@@ -727,7 +727,7 @@
     {
      "id": "mui",
      "posicion": 3,
-     "puntuacion": 70.2,
+     "puntuacion": 71.2,
      "papel": "alternativa",
      "cuando": "Si quieres componentes React que sigan Material Design de Google.",
      "cuando_origen": "curado",
@@ -745,7 +745,7 @@
     {
      "id": "heroui",
      "posicion": 5,
-     "puntuacion": 61.6,
+     "puntuacion": 59.3,
      "papel": "alternativa",
      "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI).",
      "cuando_origen": "curado",
@@ -754,7 +754,7 @@
     {
      "id": "mantine",
      "posicion": 6,
-     "puntuacion": 58.2,
+     "puntuacion": 58.4,
      "papel": "alternativa",
      "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración.",
      "cuando_origen": "curado",
@@ -786,7 +786,7 @@
     {
      "id": "antigravity-awesome-skills",
      "posicion": 1,
-     "puntuacion": 68.6,
+     "puntuacion": 67.9,
      "papel": "recomendado",
      "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes.",
      "cuando_origen": "curado",
@@ -795,7 +795,7 @@
     {
      "id": "claude-plugins-official",
      "posicion": 2,
-     "puntuacion": 63.0,
+     "puntuacion": 61.8,
      "papel": "alternativa",
      "cuando": "Si quieres solo plugins publicados por Anthropic.",
      "cuando_origen": "curado",
@@ -804,27 +804,27 @@
     {
      "id": "awesome-agent-skills",
      "posicion": 3,
-     "puntuacion": 53.5,
+     "puntuacion": 52.5,
      "papel": "alternativa",
      "cuando": "Si quieres skills en formato portable para varios agentes.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "wshobson-agents",
+     "id": "awesome-claude-code",
      "posicion": 4,
-     "puntuacion": 49.7,
+     "puntuacion": 50.5,
      "papel": "alternativa",
-     "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad.",
+     "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "awesome-claude-code",
+     "id": "wshobson-agents",
      "posicion": 5,
-     "puntuacion": 48.0,
+     "puntuacion": 50.0,
      "papel": "alternativa",
-     "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos.",
+     "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
@@ -833,8 +833,8 @@
    "alternativas": [
     "claude-plugins-official",
     "awesome-agent-skills",
-    "wshobson-agents",
-    "awesome-claude-code"
+    "awesome-claude-code",
+    "wshobson-agents"
    ]
   },
   {
@@ -854,7 +854,7 @@
     {
      "id": "docling",
      "posicion": 1,
-     "puntuacion": 78.1,
+     "puntuacion": 79.2,
      "papel": "recomendado",
      "cuando": "Si necesitas PDF, DOCX y PPTX a Markdown/JSON con estructura, tablas y uso local.",
      "cuando_origen": "curado",
@@ -863,7 +863,7 @@
     {
      "id": "mineru",
      "posicion": 2,
-     "puntuacion": 68.0,
+     "puntuacion": 68.7,
      "papel": "alternativa",
      "cuando": "Si procesas PDF científicos o en chino con fórmulas y maquetación compleja.",
      "cuando_origen": "curado",
@@ -872,7 +872,7 @@
     {
      "id": "xberg",
      "posicion": 3,
-     "puntuacion": 63.1,
+     "puntuacion": 62.5,
      "papel": "alternativa",
      "cuando": "Si quieres un extractor en Rust con OCR, transcripción y MCP en un solo binario.",
      "cuando_origen": "curado",
@@ -881,7 +881,7 @@
     {
      "id": "marker",
      "posicion": 4,
-     "puntuacion": 60.3,
+     "puntuacion": 60.4,
      "papel": "alternativa",
      "cuando": "Si conviertes PDF a Markdown con tablas, fórmulas y código, con GPU opcional.",
      "cuando_origen": "curado",
@@ -890,7 +890,7 @@
     {
      "id": "tika",
      "posicion": 5,
-     "puntuacion": 59.2,
+     "puntuacion": 60.1,
      "papel": "alternativa",
      "cuando": "Si necesitas extraer texto y metadatos de más de mil formatos en un servidor Java probado.",
      "cuando_origen": "curado",
@@ -899,7 +899,7 @@
     {
      "id": "unstructured",
      "posicion": 6,
-     "puntuacion": 58.5,
+     "puntuacion": 58.8,
      "papel": "alternativa",
      "cuando": "Si quieres particionar muchos formatos en elementos para pipelines de RAG.",
      "cuando_origen": "curado",
@@ -930,7 +930,7 @@
     {
      "id": "ecc",
      "posicion": 1,
-     "puntuacion": 69.6,
+     "puntuacion": 67.9,
      "papel": "recomendado",
      "cuando": "Si quieres un sistema completo de skills, hooks y configuración adaptable a varios agentes.",
      "cuando_origen": "curado",
@@ -939,7 +939,7 @@
     {
      "id": "gstack",
      "posicion": 2,
-     "puntuacion": 63.9,
+     "puntuacion": 66.5,
      "papel": "alternativa",
      "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code.",
      "cuando_origen": "curado",
@@ -948,7 +948,7 @@
     {
      "id": "agent-skills",
      "posicion": 3,
-     "puntuacion": 60.8,
+     "puntuacion": 60.3,
      "papel": "alternativa",
      "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills.",
      "cuando_origen": "curado",
@@ -957,7 +957,7 @@
     {
      "id": "superpowers",
      "posicion": 4,
-     "puntuacion": 57.0,
+     "puntuacion": 56.1,
      "papel": "alternativa",
      "cuando": "Si quieres que el agente siga TDD, planificación y revisión de forma disciplinada.",
      "cuando_origen": "curado",
@@ -987,7 +987,7 @@
     {
      "id": "whatsapp-web-js",
      "posicion": 1,
-     "puntuacion": 69.0,
+     "puntuacion": 67.8,
      "papel": "recomendado",
      "cuando": "Si programas en Node.js y prefieres controlar WhatsApp Web con un navegador.",
      "cuando_origen": "curado",
@@ -996,7 +996,7 @@
     {
      "id": "baileys",
      "posicion": 2,
-     "puntuacion": 67.3,
+     "puntuacion": 62.9,
      "papel": "alternativa",
      "cuando": "Si programas en Node.js y quieres la librería de bajo nivel por WebSocket.",
      "cuando_origen": "curado",
@@ -1005,7 +1005,7 @@
     {
      "id": "waha",
      "posicion": 3,
-     "puntuacion": 62.2,
+     "puntuacion": 60.8,
      "papel": "alternativa",
      "cuando": "Si quieres WhatsApp por HTTP en un contenedor, con varios motores.",
      "cuando_origen": "curado",
@@ -1014,7 +1014,7 @@
     {
      "id": "evolution-api",
      "posicion": 4,
-     "puntuacion": 54.4,
+     "puntuacion": 56.6,
      "papel": "alternativa",
      "cuando": "Si quieres una API REST de WhatsApp lista para n8n, Chatwoot o CRMs.",
      "cuando_origen": "curado",
@@ -1023,7 +1023,7 @@
     {
      "id": "whatsmeow",
      "posicion": 5,
-     "puntuacion": 49.1,
+     "puntuacion": 46.9,
      "papel": "alternativa",
      "cuando": "Si programas en Go y quieres una librería multi-dispositivo eficiente.",
      "cuando_origen": "curado",
@@ -1053,7 +1053,7 @@
     {
      "id": "graphify",
      "posicion": 1,
-     "puntuacion": 74.5,
+     "puntuacion": 73.2,
      "papel": "recomendado",
      "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable.",
      "cuando_origen": "curado",
@@ -1062,7 +1062,7 @@
     {
      "id": "codegraph",
      "posicion": 2,
-     "puntuacion": 65.8,
+     "puntuacion": 64.2,
      "papel": "alternativa",
      "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias.",
      "cuando_origen": "curado",
@@ -1071,7 +1071,7 @@
     {
      "id": "codebase-memory-mcp",
      "posicion": 3,
-     "puntuacion": 58.3,
+     "puntuacion": 61.5,
      "papel": "alternativa",
      "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens.",
      "cuando_origen": "curado",
@@ -1080,7 +1080,7 @@
     {
      "id": "repomix",
      "posicion": 4,
-     "puntuacion": 53.1,
+     "puntuacion": 53.5,
      "papel": "alternativa",
      "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo.",
      "cuando_origen": "curado",
@@ -1110,7 +1110,7 @@
     {
      "id": "gpt-sovits",
      "posicion": 1,
-     "puntuacion": 69.0,
+     "puntuacion": 71.4,
      "papel": "recomendado",
      "cuando": "Si quieres entrenar una voz propia con pocos minutos de audio y una interfaz web.",
      "cuando_origen": "curado",
@@ -1119,24 +1119,15 @@
     {
      "id": "f5-tts",
      "posicion": 2,
-     "puntuacion": 64.0,
+     "puntuacion": 65.9,
      "papel": "alternativa",
      "cuando": "Si quieres clonación de voz zero-shot con pocos segundos de audio.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "fish-speech",
-     "posicion": 3,
-     "puntuacion": 63.0,
-     "papel": "alternativa",
-     "cuando": "Si buscas TTS multilingüe con clonación y buena latencia.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "cosyvoice",
-     "posicion": 4,
+     "posicion": 3,
      "puntuacion": 62.3,
      "papel": "alternativa",
      "cuando": "Si necesitas clonación de voz multilingüe de calidad, con soporte fuerte de chino.",
@@ -1144,9 +1135,18 @@
      "caso_unico": false
     },
     {
+     "id": "fish-speech",
+     "posicion": 4,
+     "puntuacion": 59.9,
+     "papel": "alternativa",
+     "cuando": "Si buscas TTS multilingüe con clonación y buena latencia.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "index-tts",
      "posicion": 5,
-     "puntuacion": 55.8,
+     "puntuacion": 52.0,
      "papel": "alternativa",
      "cuando": "Si necesitas controlar duración y emoción de la voz sintetizada.",
      "cuando_origen": "curado",
@@ -1156,8 +1156,8 @@
    "recomendado": "gpt-sovits",
    "alternativas": [
     "f5-tts",
-    "fish-speech",
     "cosyvoice",
+    "fish-speech",
     "index-tts"
    ]
   },
@@ -1177,7 +1177,7 @@
     {
      "id": "playwright",
      "posicion": 1,
-     "puntuacion": 78.6,
+     "puntuacion": 78.9,
      "papel": "recomendado",
      "cuando": "Si empiezas hoy: pruebas E2E y automatización en Chromium, Firefox y WebKit con una sola API.",
      "cuando_origen": "curado",
@@ -1186,7 +1186,7 @@
     {
      "id": "puppeteer",
      "posicion": 2,
-     "puntuacion": 72.2,
+     "puntuacion": 72.8,
      "papel": "alternativa",
      "cuando": "Si solo necesitas Chrome/Firefox desde Node.js para scraping o capturas.",
      "cuando_origen": "curado",
@@ -1195,37 +1195,37 @@
     {
      "id": "cypress",
      "posicion": 3,
-     "puntuacion": 65.0,
+     "puntuacion": 65.9,
      "papel": "alternativa",
      "cuando": "Si haces pruebas de componentes y E2E de frontend dentro del navegador.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "webdriverio",
-     "posicion": 4,
-     "puntuacion": 60.5,
-     "papel": "alternativa",
-     "cuando": "Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "selenium",
-     "posicion": 5,
-     "puntuacion": 60.3,
+     "posicion": 4,
+     "puntuacion": 59.7,
      "papel": "alternativa",
      "cuando": "Si necesitas el estándar W3C WebDriver, muchos lenguajes o grids existentes.",
      "cuando_origen": "curado",
      "caso_unico": true
+    },
+    {
+     "id": "webdriverio",
+     "posicion": 5,
+     "puntuacion": 59.5,
+     "papel": "alternativa",
+     "cuando": "Si quieres WebDriver y móvil (Appium) desde un mismo framework en Node.js.",
+     "cuando_origen": "curado",
+     "caso_unico": false
     }
    ],
    "recomendado": "playwright",
    "alternativas": [
     "puppeteer",
     "cypress",
-    "webdriverio",
-    "selenium"
+    "selenium",
+    "webdriverio"
    ]
   },
   {
@@ -1244,7 +1244,7 @@
     {
      "id": "twenty-main",
      "posicion": 1,
-     "puntuacion": 74.9,
+     "puntuacion": 78.7,
      "papel": "recomendado",
      "cuando": "Si quieres un CRM moderno tipo Salesforce/HubSpot, auto-hospedado.",
      "cuando_origen": "curado",
@@ -1253,7 +1253,7 @@
     {
      "id": "erpnext",
      "posicion": 2,
-     "puntuacion": 74.5,
+     "puntuacion": 72.2,
      "papel": "alternativa",
      "cuando": "Si quieres un ERP 100 % abierto para manufactura, contabilidad y RR. HH.",
      "cuando_origen": "curado",
@@ -1262,7 +1262,7 @@
     {
      "id": "odoo",
      "posicion": 3,
-     "puntuacion": 66.0,
+     "puntuacion": 64.7,
      "papel": "alternativa",
      "cuando": "Si quieres un ERP completo y modular (contabilidad, inventario, CRM) con gran ecosistema.",
      "cuando_origen": "curado",
@@ -1271,7 +1271,7 @@
     {
      "id": "espocrm",
      "posicion": 4,
-     "puntuacion": 53.3,
+     "puntuacion": 53.1,
      "papel": "alternativa",
      "cuando": "Si quieres un CRM ligero y personalizable en PHP.",
      "cuando_origen": "curado",
@@ -1280,7 +1280,7 @@
     {
      "id": "suitecrm",
      "posicion": 5,
-     "puntuacion": 44.8,
+     "puntuacion": 44.9,
      "papel": "alternativa",
      "cuando": "Si vienes de SugarCRM o necesitas un CRM clásico con muchos módulos.",
      "cuando_origen": "curado",
@@ -1311,34 +1311,34 @@
     {
      "id": "streamlit",
      "posicion": 1,
-     "puntuacion": 75.6,
+     "puntuacion": 77.0,
      "papel": "recomendado",
      "cuando": "Si quieres convertir un script de datos en app web con la menor curva.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "reflex",
-     "posicion": 2,
-     "puntuacion": 70.5,
-     "papel": "alternativa",
-     "cuando": "Si quieres una app web completa (frontend y backend) solo en Python.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "gradio",
-     "posicion": 3,
-     "puntuacion": 70.4,
+     "posicion": 2,
+     "puntuacion": 70.8,
      "papel": "alternativa",
      "cuando": "Si quieres una demo de un modelo de IA con entradas y salidas en minutos.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "reflex",
+     "posicion": 3,
+     "puntuacion": 70.0,
+     "papel": "alternativa",
+     "cuando": "Si quieres una app web completa (frontend y backend) solo en Python.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "nicegui",
      "posicion": 4,
-     "puntuacion": 67.6,
+     "puntuacion": 67.9,
      "papel": "alternativa",
      "cuando": "Si quieres una interfaz web en Python con control fino de componentes.",
      "cuando_origen": "curado",
@@ -1347,7 +1347,7 @@
     {
      "id": "panel",
      "posicion": 5,
-     "puntuacion": 54.7,
+     "puntuacion": 56.0,
      "papel": "alternativa",
      "cuando": "Si trabajas con el ecosistema HoloViz y notebooks y quieres dashboards complejos.",
      "cuando_origen": "curado",
@@ -1356,8 +1356,8 @@
    ],
    "recomendado": "streamlit",
    "alternativas": [
-    "reflex",
     "gradio",
+    "reflex",
     "nicegui",
     "panel"
    ]
@@ -1378,7 +1378,7 @@
     {
      "id": "langfuse",
      "posicion": 1,
-     "puntuacion": 79.3,
+     "puntuacion": 78.8,
      "papel": "recomendado",
      "cuando": "Si quieres trazas, gestión de prompts y evaluaciones de LLM en una plataforma autoalojable.",
      "cuando_origen": "curado",
@@ -1387,7 +1387,7 @@
     {
      "id": "opik",
      "posicion": 2,
-     "puntuacion": 75.1,
+     "puntuacion": 72.4,
      "papel": "alternativa",
      "cuando": "Si quieres trazas y evaluación de LLM con integración en pruebas.",
      "cuando_origen": "curado",
@@ -1396,7 +1396,7 @@
     {
      "id": "mlflow",
      "posicion": 3,
-     "puntuacion": 70.5,
+     "puntuacion": 71.3,
      "papel": "alternativa",
      "cuando": "Si ya gestionas experimentos y modelos de ML clásico y quieres sumar trazas de LLM.",
      "cuando_origen": "curado",
@@ -1405,7 +1405,7 @@
     {
      "id": "phoenix",
      "posicion": 4,
-     "puntuacion": 53.4,
+     "puntuacion": 53.7,
      "papel": "alternativa",
      "cuando": "Si quieres observabilidad basada en OpenTelemetry y evaluación local en notebooks.",
      "cuando_origen": "curado",
@@ -1414,7 +1414,7 @@
     {
      "id": "helicone",
      "posicion": 5,
-     "puntuacion": 50.1,
+     "puntuacion": 50.2,
      "papel": "alternativa",
      "cuando": "Si quieres observabilidad como proxy con solo cambiar la URL base.",
      "cuando_origen": "curado",
@@ -1445,7 +1445,7 @@
     {
      "id": "hyperframes",
      "posicion": 1,
-     "puntuacion": 73.0,
+     "puntuacion": 75.8,
      "papel": "recomendado",
      "cuando": "Si quieres que un agente componga video desde HTML con HeyGen HyperFrames.",
      "cuando_origen": "curado",
@@ -1454,7 +1454,7 @@
     {
      "id": "remotion",
      "posicion": 2,
-     "puntuacion": 67.8,
+     "puntuacion": 66.6,
      "papel": "alternativa",
      "cuando": "Si sabes React y quieres generar videos programáticos con calidad de producción (revisa su licencia).",
      "cuando_origen": "curado",
@@ -1463,7 +1463,7 @@
     {
      "id": "motion-canvas",
      "posicion": 3,
-     "puntuacion": 56.5,
+     "puntuacion": 57.6,
      "papel": "alternativa",
      "cuando": "Si haces animaciones explicativas en TypeScript con editor en tiempo real.",
      "cuando_origen": "curado",
@@ -1472,7 +1472,7 @@
     {
      "id": "moviepy",
      "posicion": 4,
-     "puntuacion": 54.2,
+     "puntuacion": 54.3,
      "papel": "alternativa",
      "cuando": "Si editas video desde Python (cortes, composición, texto) sin interfaz.",
      "cuando_origen": "curado",
@@ -1481,7 +1481,7 @@
     {
      "id": "revideo",
      "posicion": 5,
-     "puntuacion": 50.8,
+     "puntuacion": 51.1,
      "papel": "alternativa",
      "cuando": "Si quieres renderizar videos desde código TypeScript como API o servicio.",
      "cuando_origen": "curado",
@@ -1512,7 +1512,7 @@
     {
      "id": "ollama",
      "posicion": 1,
-     "puntuacion": 84.7,
+     "puntuacion": 84.2,
      "papel": "recomendado",
      "cuando": "Si quieres descargar y servir modelos locales con pocos comandos y una API compatible con OpenAI.",
      "cuando_origen": "curado",
@@ -1521,7 +1521,7 @@
     {
      "id": "llama-cpp",
      "posicion": 2,
-     "puntuacion": 78.0,
+     "puntuacion": 78.8,
      "papel": "alternativa",
      "cuando": "Si necesitas el motor base con máximo control de cuantización, CPU/GPU y rendimiento.",
      "cuando_origen": "curado",
@@ -1530,7 +1530,7 @@
     {
      "id": "localai",
      "posicion": 3,
-     "puntuacion": 72.0,
+     "puntuacion": 72.3,
      "papel": "alternativa",
      "cuando": "Si quieres un servidor compatible con OpenAI para texto, imagen y voz en un contenedor.",
      "cuando_origen": "curado",
@@ -1539,7 +1539,7 @@
     {
      "id": "llamafile",
      "posicion": 4,
-     "puntuacion": 52.6,
+     "puntuacion": 53.2,
      "papel": "alternativa",
      "cuando": "Si quieres distribuir un modelo como un solo ejecutable que funciona en cualquier sistema.",
      "cuando_origen": "curado",
@@ -1548,7 +1548,7 @@
     {
      "id": "koboldcpp",
      "posicion": 5,
-     "puntuacion": 47.1,
+     "puntuacion": 46.3,
      "papel": "alternativa",
      "cuando": "Si quieres un ejecutable con interfaz para escritura creativa y rol sobre modelos GGUF.",
      "cuando_origen": "curado",
@@ -1576,46 +1576,46 @@
    ],
    "ranking": [
     {
-     "id": "langflow",
-     "posicion": 1,
-     "puntuacion": 70.2,
-     "papel": "recomendado",
-     "cuando": "Si quieres diseñar flujos de LangChain visualmente y exportarlos.",
-     "cuando_origen": "curado",
-     "caso_unico": false
-    },
-    {
      "id": "dify",
-     "posicion": 2,
-     "puntuacion": 69.9,
-     "papel": "alternativa",
+     "posicion": 1,
+     "puntuacion": 72.2,
+     "papel": "recomendado",
      "cuando": "Si quieres construir apps de LLM y RAG con interfaz visual y despliegue completo.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "autogpt",
-     "posicion": 3,
-     "puntuacion": 69.8,
+     "posicion": 2,
+     "puntuacion": 71.3,
      "papel": "alternativa",
      "cuando": "Si quieres una plataforma de agentes continuos con marketplace de bloques.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
+     "id": "langflow",
+     "posicion": 3,
+     "puntuacion": 71.1,
+     "papel": "alternativa",
+     "cuando": "Si quieres diseñar flujos de LangChain visualmente y exportarlos.",
+     "cuando_origen": "curado",
+     "caso_unico": false
+    },
+    {
      "id": "sim",
      "posicion": 4,
-     "puntuacion": 61.6,
+     "puntuacion": 57.7,
      "papel": "alternativa",
      "cuando": "Si quieres un lienzo colaborativo para agentes y workflows con monitorización.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "langflow",
+   "recomendado": "dify",
    "alternativas": [
-    "dify",
     "autogpt",
+    "langflow",
     "sim"
    ]
   },
@@ -1633,7 +1633,7 @@
     {
      "id": "unsloth",
      "posicion": 1,
-     "puntuacion": 80.7,
+     "puntuacion": 82.1,
      "papel": "recomendado",
      "cuando": "Si quieres afinar LLM con menos VRAM y más velocidad en una sola GPU.",
      "cuando_origen": "curado",
@@ -1642,7 +1642,7 @@
     {
      "id": "axolotl",
      "posicion": 2,
-     "puntuacion": 62.3,
+     "puntuacion": 60.6,
      "papel": "alternativa",
      "cuando": "Si quieres configuraciones YAML reproducibles para fine-tuning en varias GPU.",
      "cuando_origen": "curado",
@@ -1651,7 +1651,7 @@
     {
      "id": "llama-factory",
      "posicion": 3,
-     "puntuacion": 57.6,
+     "puntuacion": 59.5,
      "papel": "alternativa",
      "cuando": "Si quieres una interfaz web para afinar modelos sin programar.",
      "cuando_origen": "curado",
@@ -1676,36 +1676,36 @@
    ],
    "ranking": [
     {
-     "id": "litellm",
+     "id": "omniroute",
      "posicion": 1,
-     "puntuacion": 75.4,
+     "puntuacion": 77.1,
      "papel": "recomendado",
-     "cuando": "Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves.",
+     "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "omniroute",
+     "id": "litellm",
      "posicion": 2,
-     "puntuacion": 74.6,
+     "puntuacion": 72.9,
      "papel": "alternativa",
-     "cuando": "Si quieres una pasarela local que reparta cuotas y alternativas entre proveedores.",
+     "cuando": "Si necesitas una pasarela estándar para muchos proveedores, con presupuestos y claves.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "claude-code-router",
      "posicion": 3,
-     "puntuacion": 55.1,
+     "puntuacion": 54.5,
      "papel": "alternativa",
      "cuando": "Si quieres usar Claude Code con otros proveedores o modelos y enrutar por tarea.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "litellm",
+   "recomendado": "omniroute",
    "alternativas": [
-    "omniroute",
+    "litellm",
     "claude-code-router"
    ]
   },
@@ -1724,7 +1724,7 @@
     {
      "id": "browser-use",
      "posicion": 1,
-     "puntuacion": 73.2,
+     "puntuacion": 75.1,
      "papel": "recomendado",
      "cuando": "Si trabajas en Python y quieres que un LLM controle el navegador a partir de una tarea escrita.",
      "cuando_origen": "curado",
@@ -1733,7 +1733,7 @@
     {
      "id": "stagehand",
      "posicion": 2,
-     "puntuacion": 60.9,
+     "puntuacion": 61.0,
      "papel": "alternativa",
      "cuando": "Si trabajas en TypeScript y quieres mezclar código Playwright con acciones en lenguaje natural.",
      "cuando_origen": "curado",
@@ -1742,7 +1742,7 @@
     {
      "id": "skyvern",
      "posicion": 3,
-     "puntuacion": 60.0,
+     "puntuacion": 59.1,
      "papel": "alternativa",
      "cuando": "Si automatizas formularios y flujos repetitivos con visión y no quieres selectores frágiles.",
      "cuando_origen": "curado",
@@ -1751,7 +1751,7 @@
     {
      "id": "browser-harness",
      "posicion": 4,
-     "puntuacion": 59.9,
+     "puntuacion": 58.4,
      "papel": "alternativa",
      "cuando": "Si quieres que Claude Code, Codex o Cursor usen tu Chrome real con tu sesión.",
      "cuando_origen": "curado",
@@ -1778,46 +1778,46 @@
    ],
    "ranking": [
     {
-     "id": "echarts",
+     "id": "recharts",
      "posicion": 1,
-     "puntuacion": 71.2,
+     "puntuacion": 70.5,
      "papel": "recomendado",
-     "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas.",
+     "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "d3",
      "posicion": 2,
-     "puntuacion": 70.2,
+     "puntuacion": 69.9,
      "papel": "alternativa",
      "cuando": "Si necesitas visualizaciones a medida y control total sobre SVG.",
      "cuando_origen": "curado",
      "caso_unico": true
     },
     {
-     "id": "recharts",
+     "id": "echarts",
      "posicion": 3,
-     "puntuacion": 69.7,
+     "puntuacion": 69.9,
      "papel": "alternativa",
-     "cuando": "Si usas React y quieres gráficos declarativos con pocas líneas.",
+     "cuando": "Si necesitas muchos tipos de gráfico, grandes volúmenes de datos y mapas.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "chart-js",
      "posicion": 4,
-     "puntuacion": 64.9,
+     "puntuacion": 67.6,
      "papel": "alternativa",
      "cuando": "Si quieres gráficos clásicos en canvas sin framework y con poca configuración.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "echarts",
+   "recomendado": "recharts",
    "alternativas": [
     "d3",
-    "recharts",
+    "echarts",
     "chart-js"
    ]
   },
@@ -1836,7 +1836,7 @@
     {
      "id": "ffuf",
      "posicion": 1,
-     "puntuacion": 65.8,
+     "puntuacion": 65.4,
      "papel": "recomendado",
      "cuando": "Si quieres el fuzzer web más versátil (rutas, parámetros, vhosts) y rápido en Go.",
      "cuando_origen": "curado",
@@ -1845,7 +1845,7 @@
     {
      "id": "dirsearch",
      "posicion": 2,
-     "puntuacion": 57.6,
+     "puntuacion": 57.5,
      "papel": "alternativa",
      "cuando": "Si prefieres una herramienta en Python con listas y reportes listos.",
      "cuando_origen": "curado",
@@ -1854,7 +1854,7 @@
     {
      "id": "feroxbuster",
      "posicion": 3,
-     "puntuacion": 57.6,
+     "puntuacion": 56.6,
      "papel": "alternativa",
      "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust.",
      "cuando_origen": "curado",
@@ -1892,7 +1892,7 @@
     {
      "id": "pipecat",
      "posicion": 1,
-     "puntuacion": 73.1,
+     "puntuacion": 73.2,
      "papel": "recomendado",
      "cuando": "Si quieres componer pipelines de voz en Python con muchos proveedores intercambiables.",
      "cuando_origen": "curado",
@@ -1901,7 +1901,7 @@
     {
      "id": "livekit-agents",
      "posicion": 2,
-     "puntuacion": 72.6,
+     "puntuacion": 70.0,
      "papel": "alternativa",
      "cuando": "Si quieres agentes de voz y video en tiempo real sobre WebRTC con infraestructura probada.",
      "cuando_origen": "curado",
@@ -1910,7 +1910,7 @@
     {
      "id": "dograh",
      "posicion": 3,
-     "puntuacion": 62.1,
+     "puntuacion": 63.5,
      "papel": "alternativa",
      "cuando": "Si quieres una plataforma con flujos visuales y telefonía lista para agentes de voz.",
      "cuando_origen": "curado",
@@ -1919,7 +1919,7 @@
     {
      "id": "ten-framework",
      "posicion": 4,
-     "puntuacion": 45.9,
+     "puntuacion": 45.5,
      "papel": "alternativa",
      "cuando": "Si quieres un grafo visual de extensiones (ASR, LLM, TTS) para voz en tiempo real.",
      "cuando_origen": "curado",
@@ -1948,7 +1948,7 @@
     {
      "id": "ragflow",
      "posicion": 1,
-     "puntuacion": 81.5,
+     "puntuacion": 79.6,
      "papel": "recomendado",
      "cuando": "Si quieres un motor de RAG completo con comprensión profunda de documentos e interfaz.",
      "cuando_origen": "curado",
@@ -1957,7 +1957,7 @@
     {
      "id": "lightrag",
      "posicion": 2,
-     "puntuacion": 65.6,
+     "puntuacion": 70.8,
      "papel": "alternativa",
      "cuando": "Si quieres RAG con grafo de conocimiento ligero y rápido de indexar.",
      "cuando_origen": "curado",
@@ -1966,7 +1966,7 @@
     {
      "id": "pageindex",
      "posicion": 3,
-     "puntuacion": 59.9,
+     "puntuacion": 57.8,
      "papel": "alternativa",
      "cuando": "Si quieres RAG sin vectores que razona sobre la tabla de contenidos de documentos largos.",
      "cuando_origen": "curado",
@@ -2004,7 +2004,7 @@
     {
      "id": "ui-ux-pro-max-skill",
      "posicion": 1,
-     "puntuacion": 73.3,
+     "puntuacion": 74.1,
      "papel": "recomendado",
      "cuando": "Si quieres una skill con bases de estilos, paletas y tipografías para generar UI.",
      "cuando_origen": "curado",
@@ -2013,7 +2013,7 @@
     {
      "id": "taste-skill",
      "posicion": 2,
-     "puntuacion": 70.1,
+     "puntuacion": 69.4,
      "papel": "alternativa",
      "cuando": "Si quieres que el agente evite el aspecto genérico en las interfaces.",
      "cuando_origen": "curado",
@@ -2022,7 +2022,7 @@
     {
      "id": "impeccable",
      "posicion": 3,
-     "puntuacion": 63.2,
+     "puntuacion": 60.5,
      "papel": "alternativa",
      "cuando": "Si quieres vocabulario y playbooks de diseño con detector y hooks.",
      "cuando_origen": "curado",
@@ -2031,7 +2031,7 @@
     {
      "id": "hallmark",
      "posicion": 4,
-     "puntuacion": 50.5,
+     "puntuacion": 50.2,
      "papel": "alternativa",
      "cuando": "Si quieres decisiones visuales más concretas y coherentes al construir interfaces.",
      "cuando_origen": "curado",
@@ -2060,7 +2060,7 @@
     {
      "id": "siyuan",
      "posicion": 1,
-     "puntuacion": 78.9,
+     "puntuacion": 75.3,
      "papel": "recomendado",
      "cuando": "Si quieres bloques referenciables y una base de conocimiento local muy completa.",
      "cuando_origen": "curado",
@@ -2069,7 +2069,7 @@
     {
      "id": "trilium",
      "posicion": 2,
-     "puntuacion": 64.6,
+     "puntuacion": 63.7,
      "papel": "alternativa",
      "cuando": "Si quieres jerarquías profundas de notas con scripting y servidor propio.",
      "cuando_origen": "curado",
@@ -2087,7 +2087,7 @@
     {
      "id": "joplin",
      "posicion": 4,
-     "puntuacion": 57.6,
+     "puntuacion": 58.9,
      "papel": "alternativa",
      "cuando": "Si quieres notas Markdown con sincronización cifrada en todos tus dispositivos.",
      "cuando_origen": "curado",
@@ -2125,7 +2125,7 @@
     {
      "id": "tesseract",
      "posicion": 2,
-     "puntuacion": 64.3,
+     "puntuacion": 64.7,
      "papel": "alternativa",
      "cuando": "Si quieres el OCR clásico en CPU, sin GPU ni modelos grandes.",
      "cuando_origen": "curado",
@@ -2134,7 +2134,7 @@
     {
      "id": "unlimited-ocr",
      "posicion": 3,
-     "puntuacion": 62.2,
+     "puntuacion": 62.0,
      "papel": "alternativa",
      "cuando": "Si quieres parsear documentos largos de una sola pasada con visión.",
      "cuando_origen": "curado",
@@ -2143,7 +2143,7 @@
     {
      "id": "olmocr",
      "posicion": 4,
-     "puntuacion": 50.5,
+     "puntuacion": 50.0,
      "papel": "alternativa",
      "cuando": "Si conviertes PDF escaneados a texto limpio con un modelo de visión (GPU).",
      "cuando_origen": "curado",
@@ -2169,36 +2169,36 @@
    ],
    "ranking": [
     {
-     "id": "yue",
+     "id": "ace-step-1.5",
      "posicion": 1,
-     "puntuacion": 70.5,
+     "puntuacion": 69.0,
      "papel": "recomendado",
-     "cuando": "Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB.",
+     "cuando": "Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "ace-step-1.5",
+     "id": "yue",
      "posicion": 2,
-     "puntuacion": 69.5,
+     "puntuacion": 66.8,
      "papel": "alternativa",
-     "cuando": "Si quieres generar canciones en local desde letra y estilo, con variantes según tu VRAM.",
+     "cuando": "Si quieres canciones con voz y acompañamiento y editar la partitura; pide Linux y GPU de 24 GB.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
      "id": "audiocraft",
      "posicion": 3,
-     "puntuacion": 52.7,
+     "puntuacion": 50.9,
      "papel": "alternativa",
      "cuando": "Si necesitas MusicGen, AudioGen o EnCodec como referencia de investigación (pesos no comerciales).",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "yue",
+   "recomendado": "ace-step-1.5",
    "alternativas": [
-    "ace-step-1.5",
+    "yue",
     "audiocraft"
    ]
   },
@@ -2216,7 +2216,7 @@
     {
      "id": "motion",
      "posicion": 1,
-     "puntuacion": 77.4,
+     "puntuacion": 77.2,
      "papel": "recomendado",
      "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas.",
      "cuando_origen": "curado",
@@ -2225,7 +2225,7 @@
     {
      "id": "animejs",
      "posicion": 2,
-     "puntuacion": 60.7,
+     "puntuacion": 62.6,
      "papel": "alternativa",
      "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera.",
      "cuando_origen": "curado",
@@ -2234,7 +2234,7 @@
     {
      "id": "gsap",
      "posicion": 3,
-     "puntuacion": 54.8,
+     "puntuacion": 53.0,
      "papel": "alternativa",
      "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI.",
      "cuando_origen": "curado",
@@ -2261,7 +2261,7 @@
     {
      "id": "anything-llm",
      "posicion": 1,
-     "puntuacion": 78.7,
+     "puntuacion": 78.4,
      "papel": "recomendado",
      "cuando": "Si quieres una app lista, de escritorio o en Docker, para conversar con tus documentos con el modelo local o en la nube que elijas.",
      "cuando_origen": "curado",
@@ -2270,7 +2270,7 @@
     {
      "id": "private-gpt",
      "posicion": 2,
-     "puntuacion": 67.8,
+     "puntuacion": 67.7,
      "papel": "alternativa",
      "cuando": "Si vas a integrar en una aplicación propia una API privada de documentos y RAG sobre modelos locales, más que usar una app terminada.",
      "cuando_origen": "curado",
@@ -2279,7 +2279,7 @@
     {
      "id": "khoj",
      "posicion": 3,
-     "puntuacion": 49.0,
+     "puntuacion": 49.1,
      "papel": "alternativa",
      "cuando": "Si quieres un segundo cerebro personal que responda desde tus notas y la web y ejecute tareas automáticas.",
      "cuando_origen": "curado",
@@ -2306,7 +2306,7 @@
     {
      "id": "delta-lake",
      "posicion": 1,
-     "puntuacion": 61.4,
+     "puntuacion": 64.1,
      "papel": "recomendado",
      "cuando": "Si tu plataforma ya gira en torno a Spark y quieres tablas ACID sobre Parquet en ese ecosistema.",
      "cuando_origen": "curado",
@@ -2324,7 +2324,7 @@
     {
      "id": "hudi",
      "posicion": 3,
-     "puntuacion": 49.8,
+     "puntuacion": 50.2,
      "papel": "alternativa",
      "cuando": "Si recibes altas, cambios y borrados frecuentes de registros y necesitas ingestión incremental sobre el lago.",
      "cuando_origen": "curado",
@@ -2351,7 +2351,7 @@
     {
      "id": "awesome-llm-apps",
      "posicion": 1,
-     "puntuacion": 74.8,
+     "puntuacion": 75.1,
      "papel": "recomendado",
      "cuando": "Si quieres recorrer ejemplos ejecutables de agentes, RAG y MCP con varios proveedores y adaptar uno.",
      "cuando_origen": "curado",
@@ -2360,7 +2360,7 @@
     {
      "id": "openai-cookbook",
      "posicion": 2,
-     "puntuacion": 58.1,
+     "puntuacion": 58.0,
      "papel": "alternativa",
      "cuando": "Si ya usas la API de OpenAI y necesitas un ejemplo oficial en notebook para una tarea concreta.",
      "cuando_origen": "curado",
@@ -2369,7 +2369,7 @@
     {
      "id": "claude-cookbooks",
      "posicion": 3,
-     "puntuacion": 52.7,
+     "puntuacion": 52.6,
      "papel": "alternativa",
      "cuando": "Si ya usas la API de Claude y necesitas una receta oficial en notebook: herramientas, RAG, caché o evaluaciones.",
      "cuando_origen": "curado",
@@ -2396,7 +2396,7 @@
     {
      "id": "three.js",
      "posicion": 1,
-     "puntuacion": 69.7,
+     "puntuacion": 69.8,
      "papel": "recomendado",
      "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos.",
      "cuando_origen": "curado",
@@ -2405,7 +2405,7 @@
     {
      "id": "babylonjs",
      "posicion": 2,
-     "puntuacion": 67.3,
+     "puntuacion": 67.2,
      "papel": "alternativa",
      "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor.",
      "cuando_origen": "curado",
@@ -2414,7 +2414,7 @@
     {
      "id": "playcanvas",
      "posicion": 3,
-     "puntuacion": 65.7,
+     "puntuacion": 66.3,
      "papel": "alternativa",
      "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats.",
      "cuando_origen": "curado",
@@ -2450,7 +2450,7 @@
     {
      "id": "dokploy",
      "posicion": 2,
-     "puntuacion": 67.4,
+     "puntuacion": 67.7,
      "papel": "alternativa",
      "cuando": "Si prefieres un PaaS propio basado en Docker Compose, Swarm y Traefik, con plantillas para desplegar servicios conocidos.",
      "cuando_origen": "curado",
@@ -2459,7 +2459,7 @@
     {
      "id": "casaos",
      "posicion": 3,
-     "puntuacion": 52.0,
+     "puntuacion": 52.1,
      "papel": "alternativa",
      "cuando": "Si buscas un panel sencillo para un servidor doméstico (instalar apps y ordenar archivos) y no una plataforma para desplegar tu código.",
      "cuando_origen": "curado",
@@ -2484,20 +2484,20 @@
    ],
    "ranking": [
     {
-     "id": "crawl4ai",
+     "id": "firecrawl",
      "posicion": 1,
-     "puntuacion": 72.4,
+     "puntuacion": 74.7,
      "papel": "recomendado",
-     "cuando": "Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago.",
+     "cuando": "Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "firecrawl",
+     "id": "crawl4ai",
      "posicion": 2,
-     "puntuacion": 70.8,
+     "puntuacion": 69.1,
      "papel": "alternativa",
-     "cuando": "Si prefieres una API gestionada con búsqueda, rastreo y mapas de enlaces, o autoalojar su servidor bajo AGPL-3.0.",
+     "cuando": "Si quieres rastrear páginas y convertirlas a Markdown desde tu propio código Python o un servidor Docker propio, sin depender de un servicio de pago.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
@@ -2511,9 +2511,9 @@
      "caso_unico": false
     }
    ],
-   "recomendado": "crawl4ai",
+   "recomendado": "firecrawl",
    "alternativas": [
-    "firecrawl",
+    "crawl4ai",
     "jina-reader"
    ]
   },
@@ -2531,7 +2531,7 @@
     {
      "id": "mermaid",
      "posicion": 1,
-     "puntuacion": 77.5,
+     "puntuacion": 79.5,
      "papel": "recomendado",
      "cuando": "Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada.",
      "cuando_origen": "curado",
@@ -2540,7 +2540,7 @@
     {
      "id": "d2",
      "posicion": 2,
-     "puntuacion": 58.4,
+     "puntuacion": 61.7,
      "papel": "alternativa",
      "cuando": "Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición.",
      "cuando_origen": "curado",
@@ -2549,7 +2549,7 @@
     {
      "id": "plantuml",
      "posicion": 3,
-     "puntuacion": 54.8,
+     "puntuacion": 53.1,
      "papel": "alternativa",
      "cuando": "Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java.",
      "cuando_origen": "curado",
@@ -2576,7 +2576,7 @@
     {
      "id": "promptfoo",
      "posicion": 1,
-     "puntuacion": 79.2,
+     "puntuacion": 79.5,
      "papel": "recomendado",
      "cuando": "Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal.",
      "cuando_origen": "curado",
@@ -2585,7 +2585,7 @@
     {
      "id": "deepeval",
      "posicion": 2,
-     "puntuacion": 64.0,
+     "puntuacion": 62.5,
      "papel": "alternativa",
      "cuando": "Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest.",
      "cuando_origen": "curado",
@@ -2594,7 +2594,7 @@
     {
      "id": "ragas",
      "posicion": 3,
-     "puntuacion": 52.3,
+     "puntuacion": 52.4,
      "papel": "alternativa",
      "cuando": "Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos.",
      "cuando_origen": "curado",
@@ -2621,35 +2621,35 @@
     {
      "id": "pandas",
      "posicion": 1,
-     "puntuacion": 76.9,
+     "puntuacion": 75.6,
      "papel": "recomendado",
      "cuando": "Si empiezas a limpiar, unir y agrupar tablas en Python con la biblioteca de DataFrames estándar del ecosistema.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "duckdb",
-     "posicion": 2,
-     "puntuacion": 67.0,
-     "papel": "alternativa",
-     "cuando": "Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos.",
-     "cuando_origen": "curado",
-     "caso_unico": true
-    },
-    {
      "id": "polars",
-     "posicion": 3,
-     "puntuacion": 66.6,
+     "posicion": 2,
+     "puntuacion": 68.2,
      "papel": "alternativa",
      "cuando": "Si tus tablas son grandes para pandas o quieres consultas más rápidas con evaluación diferida en Python.",
      "cuando_origen": "curado",
      "caso_unico": false
+    },
+    {
+     "id": "duckdb",
+     "posicion": 3,
+     "puntuacion": 67.5,
+     "papel": "alternativa",
+     "cuando": "Si prefieres SQL para consultar archivos CSV, Parquet o JSON en tu equipo sin montar un servidor de base de datos.",
+     "cuando_origen": "curado",
+     "caso_unico": true
     }
    ],
    "recomendado": "pandas",
    "alternativas": [
-    "duckdb",
-    "polars"
+    "polars",
+    "duckdb"
    ]
   },
   {
@@ -2666,7 +2666,7 @@
     {
      "id": "nemoclaw",
      "posicion": 1,
-     "puntuacion": 69.4,
+     "puntuacion": 65.3,
      "papel": "recomendado",
      "cuando": "Si despliegas agentes como OpenClaw o Hermes y quieres el stack de referencia de NVIDIA con sandboxes OpenShell.",
      "cuando_origen": "curado",
@@ -2684,7 +2684,7 @@
     {
      "id": "sandbox",
      "posicion": 3,
-     "puntuacion": 52.5,
+     "puntuacion": 53.0,
      "papel": "alternativa",
      "cuando": "Si quieres un único contenedor con navegador, terminal, editor, Jupyter y MCP para que el agente trabaje dentro.",
      "cuando_origen": "curado",
@@ -2711,7 +2711,7 @@
     {
      "id": "edge-tts",
      "posicion": 1,
-     "puntuacion": 60.0,
+     "puntuacion": 61.5,
      "papel": "recomendado",
      "cuando": "Si quieres narrar gratis y sin GPU con el servicio en línea de Edge, que puede cambiar o cortarse.",
      "cuando_origen": "curado",
@@ -2720,7 +2720,7 @@
     {
      "id": "luxtts",
      "posicion": 2,
-     "puntuacion": 52.6,
+     "puntuacion": 52.1,
      "papel": "alternativa",
      "cuando": "Si quieres clonar una voz en local con poca memoria de GPU (cerca de 1 GB, según el autor).",
      "cuando_origen": "curado",
@@ -2729,7 +2729,7 @@
     {
      "id": "kokoro",
      "posicion": 3,
-     "puntuacion": 48.6,
+     "puntuacion": 48.8,
      "papel": "alternativa",
      "cuando": "Si quieres narrar en local con un modelo pequeño y voces predefinidas, sin enviar el texto fuera.",
      "cuando_origen": "curado",
@@ -2756,7 +2756,7 @@
     {
      "id": "sliver",
      "posicion": 1,
-     "puntuacion": 68.5,
+     "puntuacion": 67.4,
      "papel": "recomendado",
      "cuando": "Si buscas esto: framework C2 open source de Bishop Fox para emulación de adversario autorizada: implants multiplataforma y canales mTLS/WireGuard/HTTP/DNS.",
      "cuando_origen": "plantilla",
@@ -2765,7 +2765,7 @@
     {
      "id": "empire",
      "posicion": 2,
-     "puntuacion": 59.7,
+     "puntuacion": 59.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: framework post-explotación/C2 centrado en PowerShell y agentes multiplataforma para labs autorizados.",
      "cuando_origen": "plantilla",
@@ -2774,7 +2774,7 @@
     {
      "id": "mythic",
      "posicion": 3,
-     "puntuacion": 48.2,
+     "puntuacion": 47.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía mythic-cli.",
      "cuando_origen": "plantilla",
@@ -2801,7 +2801,7 @@
     {
      "id": "whisper-cpp",
      "posicion": 1,
-     "puntuacion": 69.6,
+     "puntuacion": 69.7,
      "papel": "recomendado",
      "cuando": "Si quieres transcribir en local sin Python, en CPU, Apple Silicon o GPU, o como servidor HTTP.",
      "cuando_origen": "curado",
@@ -2810,7 +2810,7 @@
     {
      "id": "faster-whisper",
      "posicion": 2,
-     "puntuacion": 66.6,
+     "puntuacion": 66.4,
      "papel": "alternativa",
      "cuando": "Si transcribes por lotes desde Python y quieres menos memoria, cuantización y VAD.",
      "cuando_origen": "curado",
@@ -2819,7 +2819,7 @@
     {
      "id": "whisper",
      "posicion": 3,
-     "puntuacion": 63.8,
+     "puntuacion": 62.5,
      "papel": "alternativa",
      "cuando": "Si necesitas la implementación y los pesos de referencia de OpenAI para comparar resultados.",
      "cuando_origen": "curado",
@@ -2846,7 +2846,7 @@
     {
      "id": "ghidra",
      "posicion": 1,
-     "puntuacion": 70.7,
+     "puntuacion": 71.0,
      "papel": "recomendado",
      "cuando": "Si empiezas y quieres una aplicación gráfica gratuita con descompilador incluido.",
      "cuando_origen": "curado",
@@ -2855,7 +2855,7 @@
     {
      "id": "radare2",
      "posicion": 2,
-     "puntuacion": 69.0,
+     "puntuacion": 68.5,
      "papel": "alternativa",
      "cuando": "Si prefieres la terminal, automatizar el análisis con scripts (r2pipe o su intérprete JavaScript) o ya tienes flujos basados en radare2.",
      "cuando_origen": "curado",
@@ -2864,7 +2864,7 @@
     {
      "id": "rizin",
      "posicion": 3,
-     "puntuacion": 47.7,
+     "puntuacion": 48.3,
      "papel": "alternativa",
      "cuando": "Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin.",
      "cuando_origen": "curado",
@@ -2891,7 +2891,7 @@
     {
      "id": "gpt-researcher",
      "posicion": 1,
-     "puntuacion": 60.9,
+     "puntuacion": 64.8,
      "papel": "recomendado",
      "cuando": "Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada.",
      "cuando_origen": "curado",
@@ -2900,7 +2900,7 @@
     {
      "id": "storm",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 60.2,
      "papel": "alternativa",
      "cuando": "Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025.",
      "cuando_origen": "curado",
@@ -2909,7 +2909,7 @@
     {
      "id": "local-deep-research",
      "posicion": 3,
-     "puntuacion": 55.4,
+     "puntuacion": 53.8,
      "papel": "alternativa",
      "cuando": "Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo.",
      "cuando_origen": "curado",
@@ -2936,7 +2936,7 @@
     {
      "id": "langchain",
      "posicion": 1,
-     "puntuacion": 80.5,
+     "puntuacion": 81.1,
      "papel": "recomendado",
      "cuando": "Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos.",
      "cuando_origen": "curado",
@@ -2945,7 +2945,7 @@
     {
      "id": "haystack",
      "posicion": 2,
-     "puntuacion": 65.7,
+     "puntuacion": 65.1,
      "papel": "alternativa",
      "cuando": "Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso.",
      "cuando_origen": "curado",
@@ -2954,7 +2954,7 @@
     {
      "id": "llama-index",
      "posicion": 3,
-     "puntuacion": 62.7,
+     "puntuacion": 61.3,
      "papel": "alternativa",
      "cuando": "Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos.",
      "cuando_origen": "curado",
@@ -2981,7 +2981,7 @@
     {
      "id": "openclaw",
      "posicion": 1,
-     "puntuacion": 82.7,
+     "puntuacion": 83.0,
      "papel": "recomendado",
      "cuando": "Si quieres un asistente personal que funcione en tus dispositivos y te atienda por WhatsApp, Telegram, Slack u otros canales.",
      "cuando_origen": "curado",
@@ -2990,7 +2990,7 @@
     {
      "id": "hermes-agent",
      "posicion": 2,
-     "puntuacion": 74.3,
+     "puntuacion": 77.2,
      "papel": "alternativa",
      "cuando": "Si quieres que el asistente acumule memoria y skills y poder elegir proveedor o un endpoint local.",
      "cuando_origen": "curado",
@@ -2999,7 +2999,7 @@
     {
      "id": "mercury-agent",
      "posicion": 3,
-     "puntuacion": 48.9,
+     "puntuacion": 46.9,
      "papel": "alternativa",
      "cuando": "Si necesitas permisos estrictos y un presupuesto de tokens que limite lo que el agente puede hacer y gastar.",
      "cuando_origen": "curado",
@@ -3025,7 +3025,7 @@
     {
      "id": "humanizer",
      "posicion": 1,
-     "puntuacion": 70.3,
+     "puntuacion": 71.1,
      "papel": "recomendado",
      "cuando": "Si quieres una primera skill general para revisar y reescribir textos conservando su sentido.",
      "cuando_origen": "curado",
@@ -3060,7 +3060,7 @@
     {
      "id": "wan2-2",
      "posicion": 1,
-     "puntuacion": 67.2,
+     "puntuacion": 67.5,
      "papel": "recomendado",
      "cuando": "Si empiezas con video desde texto, imagen o audio con Apache 2.0; el modelo de 5B cabe en 24 GB.",
      "cuando_origen": "curado",
@@ -3069,7 +3069,7 @@
     {
      "id": "hunyuanvideo",
      "posicion": 2,
-     "puntuacion": 56.9,
+     "puntuacion": 52.8,
      "papel": "alternativa",
      "cuando": "Si tu flujo ya usa checkpoints, LoRA o complementos del HunyuanVideo original de 13B.",
      "cuando_origen": "curado",
@@ -3078,7 +3078,7 @@
     {
      "id": "hunyuanvideo-1-5",
      "posicion": 3,
-     "puntuacion": 41.4,
+     "puntuacion": 40.3,
      "papel": "alternativa",
      "cuando": "Si quieres la variante ligera de Tencent (8,3B) y no estás en la UE, el Reino Unido ni Corea del Sur.",
      "cuando_origen": "curado",
@@ -3105,7 +3105,7 @@
     {
      "id": "tensorflow",
      "posicion": 1,
-     "puntuacion": 79.0,
+     "puntuacion": 77.3,
      "papel": "recomendado",
      "cuando": "Si mantienes modelos o despliegues que ya usan el ecosistema TensorFlow.",
      "cuando_origen": "curado",
@@ -3114,7 +3114,7 @@
     {
      "id": "pytorch",
      "posicion": 2,
-     "puntuacion": 77.4,
+     "puntuacion": 76.6,
      "papel": "alternativa",
      "cuando": "Si empiezas a desarrollar o adaptar modelos en Python y buscas el punto de partida general.",
      "cuando_origen": "curado",
@@ -3123,7 +3123,7 @@
     {
      "id": "jax",
      "posicion": 3,
-     "puntuacion": 64.5,
+     "puntuacion": 67.0,
      "papel": "alternativa",
      "cuando": "Si investigas con NumPy diferenciable, compilación JIT con XLA o TPU.",
      "cuando_origen": "curado",
@@ -3150,35 +3150,35 @@
     {
      "id": "opencut",
      "posicion": 1,
-     "puntuacion": 62.6,
+     "puntuacion": 62.5,
      "papel": "recomendado",
      "cuando": "Si quieres editar en el navegador sin instalar nada, con la versión clásica mientras se reescribe.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "shotcut",
+     "id": "kdenlive",
      "posicion": 2,
-     "puntuacion": 59.9,
+     "puntuacion": 59.5,
      "papel": "alternativa",
-     "cuando": "Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz.",
+     "cuando": "Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "kdenlive",
+     "id": "shotcut",
      "posicion": 3,
-     "puntuacion": 59.2,
+     "puntuacion": 58.0,
      "papel": "alternativa",
-     "cuando": "Si editas proyectos multipista largos en un equipo modesto y te conviene usar clips proxy.",
+     "cuando": "Si quieres un editor gratuito de escritorio para Windows, macOS o Linux con subtítulos por voz.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
    "recomendado": "opencut",
    "alternativas": [
-    "shotcut",
-    "kdenlive"
+    "kdenlive",
+    "shotcut"
    ]
   },
   {
@@ -3195,7 +3195,7 @@
     {
      "id": "vercel-ai",
      "posicion": 1,
-     "puntuacion": 67.5,
+     "puntuacion": 67.2,
      "papel": "recomendado",
      "cuando": "Si construyes una aplicación web en TypeScript con chat, streaming y llamadas a modelos de varios proveedores.",
      "cuando_origen": "curado",
@@ -3204,7 +3204,7 @@
     {
      "id": "mastra",
      "posicion": 2,
-     "puntuacion": 64.8,
+     "puntuacion": 66.9,
      "papel": "alternativa",
      "cuando": "Si quieres declarar flujos de agentes, RAG y evaluaciones de forma explícita dentro de una aplicación TypeScript.",
      "cuando_origen": "curado",
@@ -3213,7 +3213,7 @@
     {
      "id": "langgraphjs",
      "posicion": 3,
-     "puntuacion": 60.1,
+     "puntuacion": 58.8,
      "papel": "alternativa",
      "cuando": "Si ya usas LangGraph en Python o quieres agentes con estado en grafos con la misma arquitectura en TypeScript.",
      "cuando_origen": "curado",
@@ -3249,7 +3249,7 @@
     {
      "id": "maxun",
      "posicion": 2,
-     "puntuacion": 69.8,
+     "puntuacion": 69.4,
      "papel": "alternativa",
      "cuando": "Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada.",
      "cuando_origen": "curado",
@@ -3258,7 +3258,7 @@
     {
      "id": "llm-scraper",
      "posicion": 3,
-     "puntuacion": 44.3,
+     "puntuacion": 44.1,
      "papel": "alternativa",
      "cuando": "Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti.",
      "cuando_origen": "curado",
@@ -3285,7 +3285,7 @@
     {
      "id": "slidev",
      "posicion": 1,
-     "puntuacion": 73.3,
+     "puntuacion": 73.4,
      "papel": "recomendado",
      "cuando": "Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado.",
      "cuando_origen": "curado",
@@ -3294,7 +3294,7 @@
     {
      "id": "reveal.js",
      "posicion": 2,
-     "puntuacion": 59.4,
+     "puntuacion": 60.1,
      "papel": "alternativa",
      "cuando": "Si quieres presentaciones HTML con control total del diseño y publicarlas como página web.",
      "cuando_origen": "curado",
@@ -3303,7 +3303,7 @@
     {
      "id": "marp",
      "posicion": 3,
-     "puntuacion": 47.2,
+     "puntuacion": 49.1,
      "papel": "alternativa",
      "cuando": "Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar.",
      "cuando_origen": "curado",
@@ -3330,35 +3330,35 @@
     {
      "id": "umami",
      "posicion": 1,
-     "puntuacion": 74.5,
+     "puntuacion": 71.4,
      "papel": "recomendado",
      "cuando": "Si quieres medir las visitas de tus sitios sin cookies, con un panel sencillo y licencia MIT.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "plausible",
+     "id": "matomo",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 60.6,
      "papel": "alternativa",
-     "cuando": "Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL.",
+     "cuando": "Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "matomo",
+     "id": "plausible",
      "posicion": 3,
-     "puntuacion": 58.1,
+     "puntuacion": 59.8,
      "papel": "alternativa",
-     "cuando": "Si necesitas un sustituto completo de Google Analytics, con objetivos, comercio electrónico, segmentos e informes en tu servidor.",
+     "cuando": "Si prefieres un servicio de pago alojado en la UE o autoalojar su edición comunitaria AGPL.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
    "recomendado": "umami",
    "alternativas": [
-    "plausible",
-    "matomo"
+    "matomo",
+    "plausible"
    ]
   },
   {
@@ -3375,7 +3375,7 @@
     {
      "id": "rocket-chat",
      "posicion": 1,
-     "puntuacion": 74.7,
+     "puntuacion": 77.2,
      "papel": "recomendado",
      "cuando": "Si además del chat interno quieres atender clientes por varios canales o federarte.",
      "cuando_origen": "curado",
@@ -3384,7 +3384,7 @@
     {
      "id": "mattermost",
      "posicion": 2,
-     "puntuacion": 71.2,
+     "puntuacion": 71.7,
      "papel": "alternativa",
      "cuando": "Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins.",
      "cuando_origen": "curado",
@@ -3393,7 +3393,7 @@
     {
      "id": "zulip",
      "posicion": 3,
-     "puntuacion": 63.3,
+     "puntuacion": 63.5,
      "papel": "alternativa",
      "cuando": "Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema.",
      "cuando_origen": "curado",
@@ -3420,7 +3420,7 @@
     {
      "id": "superset",
      "posicion": 1,
-     "puntuacion": 82.4,
+     "puntuacion": 83.7,
      "papel": "recomendado",
      "cuando": "Si un equipo de datos necesita muchos tipos de gráfico, capa semántica y control de acceso, y puede mantener un despliegue más complejo.",
      "cuando_origen": "curado",
@@ -3429,7 +3429,7 @@
     {
      "id": "metabase",
      "posicion": 2,
-     "puntuacion": 67.1,
+     "puntuacion": 66.0,
      "papel": "alternativa",
      "cuando": "Si personas de negocio sin SQL van a explorar métricas con preguntas guiadas y paneles.",
      "cuando_origen": "curado",
@@ -3438,7 +3438,7 @@
     {
      "id": "redash",
      "posicion": 3,
-     "puntuacion": 58.2,
+     "puntuacion": 57.7,
      "papel": "alternativa",
      "cuando": "Si tu equipo trabaja escribiendo consultas SQL y quiere compartir sus resultados como gráficos y paneles.",
      "cuando_origen": "curado",
@@ -3465,7 +3465,7 @@
     {
      "id": "openhands",
      "posicion": 1,
-     "puntuacion": 74.2,
+     "puntuacion": 74.5,
      "papel": "recomendado",
      "cuando": "Si quieres un espacio autoalojado para lanzar y revisar sesiones de varios agentes de código sobre tus repositorios.",
      "cuando_origen": "curado",
@@ -3474,7 +3474,7 @@
     {
      "id": "open-swe",
      "posicion": 2,
-     "puntuacion": 61.4,
+     "puntuacion": 58.4,
      "papel": "alternativa",
      "cuando": "Si quieres convertir tareas de ingeniería en propuestas de cambio revisables con el flujo de LangChain sobre Deep Agents.",
      "cuando_origen": "curado",
@@ -3483,7 +3483,7 @@
     {
      "id": "mini-swe-agent",
      "posicion": 3,
-     "puntuacion": 52.4,
+     "puntuacion": 54.4,
      "papel": "alternativa",
      "cuando": "Si quieres estudiar o medir un agente mínimo que solo usa bash, como referencia de investigación y benchmarks.",
      "cuando_origen": "curado",
@@ -3510,7 +3510,7 @@
     {
      "id": "openmontage",
      "posicion": 1,
-     "puntuacion": 71.7,
+     "puntuacion": 71.3,
      "papel": "recomendado",
      "cuando": "Si quieres que un agente produzca un video completo, del guion al montaje en Remotion.",
      "cuando_origen": "curado",
@@ -3519,7 +3519,7 @@
     {
      "id": "video-use",
      "posicion": 2,
-     "puntuacion": 60.1,
+     "puntuacion": 59.7,
      "papel": "alternativa",
      "cuando": "Si ya tienes material grabado y quieres que el agente lo corte y subtitule con FFmpeg.",
      "cuando_origen": "curado",
@@ -3528,7 +3528,7 @@
     {
      "id": "remotion-superpowers",
      "posicion": 3,
-     "puntuacion": 47.3,
+     "puntuacion": 47.2,
      "papel": "alternativa",
      "cuando": "Si ya usas Remotion y quieres sumar servicios externos de voz, música o imagen con sus claves.",
      "cuando_origen": "curado",
@@ -3552,27 +3552,27 @@
    ],
    "ranking": [
     {
-     "id": "3dviz-pro-max",
+     "id": "threejs-skills",
      "posicion": 1,
-     "puntuacion": 52.9,
+     "puntuacion": 52.1,
      "papel": "recomendado",
-     "cuando": "Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web.",
+     "cuando": "Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "threejs-skills",
+     "id": "3dviz-pro-max",
      "posicion": 2,
-     "puntuacion": 52.9,
+     "puntuacion": 51.2,
      "papel": "alternativa",
-     "cuando": "Si vas a programar una escena 3D web con Three.js o React Three Fiber y quieres que el agente use la API actual.",
+     "cuando": "Si el proyecto también necesita Blender o una dirección visual 3D más amplia que una escena web.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "3dviz-pro-max",
+   "recomendado": "threejs-skills",
    "alternativas": [
-    "threejs-skills"
+    "3dviz-pro-max"
    ]
   },
   {
@@ -3588,7 +3588,7 @@
     {
      "id": "actual",
      "posicion": 1,
-     "puntuacion": 72.9,
+     "puntuacion": 73.1,
      "papel": "recomendado",
      "cuando": "Si quieres un presupuesto doméstico por sobres, local y con sincronización opcional.",
      "cuando_origen": "curado",
@@ -3597,7 +3597,7 @@
     {
      "id": "firefly-iii",
      "posicion": 2,
-     "puntuacion": 62.2,
+     "puntuacion": 62.5,
      "papel": "alternativa",
      "cuando": "Si necesitas contabilidad de doble entrada, reglas automáticas e informes en un servidor propio.",
      "cuando_origen": "curado",
@@ -3622,7 +3622,7 @@
     {
      "id": "pi-hole",
      "posicion": 1,
-     "puntuacion": 68.2,
+     "puntuacion": 65.6,
      "papel": "recomendado",
      "cuando": "Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo.",
      "cuando_origen": "curado",
@@ -3631,7 +3631,7 @@
     {
      "id": "adguardhome",
      "posicion": 2,
-     "puntuacion": 59.2,
+     "puntuacion": 62.1,
      "papel": "alternativa",
      "cuando": "Si priorizas DNS cifrado o el control parental integrado.",
      "cuando_origen": "curado",
@@ -3656,7 +3656,7 @@
     {
      "id": "agent-browser",
      "posicion": 1,
-     "puntuacion": 62.8,
+     "puntuacion": 65.2,
      "papel": "recomendado",
      "cuando": "Si quieres una CLI independiente, escrita en Rust, que da al agente el árbol de accesibilidad con referencias a los elementos.",
      "cuando_origen": "curado",
@@ -3665,7 +3665,7 @@
     {
      "id": "playwright-cli",
      "posicion": 2,
-     "puntuacion": 56.7,
+     "puntuacion": 56.2,
      "papel": "alternativa",
      "cuando": "Si tu proyecto ya usa Playwright o quieres la CLI de Microsoft instalada como skill del agente.",
      "cuando_origen": "curado",
@@ -3690,7 +3690,7 @@
     {
      "id": "ai-agents-for-beginners",
      "posicion": 1,
-     "puntuacion": 65.2,
+     "puntuacion": 66.6,
      "papel": "recomendado",
      "cuando": "Si ya tienes los fundamentos y quieres un curso centrado en construir agentes.",
      "cuando_origen": "curado",
@@ -3699,7 +3699,7 @@
     {
      "id": "generative-ai-for-beginners",
      "posicion": 2,
-     "puntuacion": 64.6,
+     "puntuacion": 63.7,
      "papel": "alternativa",
      "cuando": "Si empiezas de cero y quieres los fundamentos de la IA generativa con un primer proyecto.",
      "cuando_origen": "curado",
@@ -3724,7 +3724,7 @@
     {
      "id": "appflowy",
      "posicion": 1,
-     "puntuacion": 63.5,
+     "puntuacion": 63.0,
      "papel": "recomendado",
      "cuando": "Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio.",
      "cuando_origen": "curado",
@@ -3733,7 +3733,7 @@
     {
      "id": "anytype-ts",
      "posicion": 2,
-     "puntuacion": 48.5,
+     "puntuacion": 48.0,
      "papel": "alternativa",
      "cuando": "Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos.",
      "cuando_origen": "curado",
@@ -3758,7 +3758,7 @@
     {
      "id": "supabase",
      "posicion": 1,
-     "puntuacion": 75.9,
+     "puntuacion": 75.7,
      "papel": "recomendado",
      "cuando": "Si quieres un backend sobre PostgreSQL con autenticación, almacenamiento y otras funciones ya resueltas, alojado o en tu servidor.",
      "cuando_origen": "curado",
@@ -3767,7 +3767,7 @@
     {
      "id": "appwrite",
      "posicion": 2,
-     "puntuacion": 72.5,
+     "puntuacion": 73.3,
      "papel": "alternativa",
      "cuando": "Si prefieres una plataforma de backend con funciones, mensajería, tiempo real y hosting integrados.",
      "cuando_origen": "curado",
@@ -3792,7 +3792,7 @@
     {
      "id": "archify",
      "posicion": 1,
-     "puntuacion": 69.5,
+     "puntuacion": 71.6,
      "papel": "recomendado",
      "cuando": "Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo.",
      "cuando_origen": "curado",
@@ -3801,7 +3801,7 @@
     {
      "id": "diagram-design",
      "posicion": 2,
-     "puntuacion": 55.6,
+     "puntuacion": 55.0,
      "papel": "alternativa",
      "cuando": "Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición.",
      "cuando_origen": "curado",
@@ -3826,7 +3826,7 @@
     {
      "id": "copilotkit",
      "posicion": 1,
-     "puntuacion": 69.4,
+     "puntuacion": 69.9,
      "papel": "recomendado",
      "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear.",
      "cuando_origen": "curado",
@@ -3835,7 +3835,7 @@
     {
      "id": "assistant-ui",
      "posicion": 2,
-     "puntuacion": 61.8,
+     "puntuacion": 63.5,
      "papel": "alternativa",
      "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA.",
      "cuando_origen": "curado",
@@ -3858,27 +3858,27 @@
    ],
    "ranking": [
     {
-     "id": "keycloak",
+     "id": "authentik",
      "posicion": 1,
-     "puntuacion": 67.7,
+     "puntuacion": 68.0,
      "papel": "recomendado",
-     "cuando": "Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa.",
+     "cuando": "Si prefieres diseñar los flujos de acceso de forma visual desde su panel.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "authentik",
+     "id": "keycloak",
      "posicion": 2,
-     "puntuacion": 67.5,
+     "puntuacion": 67.3,
      "papel": "alternativa",
-     "cuando": "Si prefieres diseñar los flujos de acceso de forma visual desde su panel.",
+     "cuando": "Si necesitas inicio de sesión único con estándares (OIDC, SAML) y federación para integraciones de empresa.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "keycloak",
+   "recomendado": "authentik",
    "alternativas": [
-    "authentik"
+    "keycloak"
    ]
   },
   {
@@ -3894,7 +3894,7 @@
     {
      "id": "vectorbt",
      "posicion": 1,
-     "puntuacion": 56.1,
+     "puntuacion": 55.6,
      "papel": "recomendado",
      "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados.",
      "cuando_origen": "curado",
@@ -3903,7 +3903,7 @@
     {
      "id": "backtesting-py",
      "posicion": 2,
-     "puntuacion": 51.1,
+     "puntuacion": 51.2,
      "papel": "alternativa",
      "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos.",
      "cuando_origen": "curado",
@@ -3928,7 +3928,7 @@
     {
      "id": "godot",
      "posicion": 1,
-     "puntuacion": 77.3,
+     "puntuacion": 77.6,
      "papel": "recomendado",
      "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas.",
      "cuando_origen": "curado",
@@ -3937,7 +3937,7 @@
     {
      "id": "bevy",
      "posicion": 2,
-     "puntuacion": 66.0,
+     "puntuacion": 65.9,
      "papel": "alternativa",
      "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS.",
      "cuando_origen": "curado",
@@ -3962,7 +3962,7 @@
     {
      "id": "spec-kit",
      "posicion": 1,
-     "puntuacion": 76.5,
+     "puntuacion": 76.1,
      "papel": "recomendado",
      "cuando": "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente.",
      "cuando_origen": "curado",
@@ -3971,7 +3971,7 @@
     {
      "id": "bmad-method",
      "posicion": 2,
-     "puntuacion": 57.0,
+     "puntuacion": 58.8,
      "papel": "alternativa",
      "cuando": "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo.",
      "cuando_origen": "curado",
@@ -3996,7 +3996,7 @@
     {
      "id": "caddy",
      "posicion": 1,
-     "puntuacion": 70.1,
+     "puntuacion": 69.6,
      "papel": "recomendado",
      "cuando": "Si publicas pocos servicios y quieres HTTPS automático configurado con un Caddyfile.",
      "cuando_origen": "curado",
@@ -4005,7 +4005,7 @@
     {
      "id": "traefik",
      "posicion": 2,
-     "puntuacion": 69.8,
+     "puntuacion": 69.0,
      "papel": "alternativa",
      "cuando": "Si tus servicios corren en Docker o Kubernetes y quieres que el proxy los descubra y se configure solo.",
      "cuando_origen": "curado",
@@ -4030,7 +4030,7 @@
     {
      "id": "zaproxy",
      "posicion": 1,
-     "puntuacion": 73.6,
+     "puntuacion": 73.8,
      "papel": "recomendado",
      "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web.",
      "cuando_origen": "curado",
@@ -4039,7 +4039,7 @@
     {
      "id": "caido",
      "posicion": 2,
-     "puntuacion": 38.8,
+     "puntuacion": 39.4,
      "papel": "alternativa",
      "cuando": "Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo.",
      "cuando_origen": "curado",
@@ -4064,7 +4064,7 @@
     {
      "id": "cal.diy",
      "posicion": 1,
-     "puntuacion": 69.8,
+     "puntuacion": 68.8,
      "papel": "recomendado",
      "cuando": "Si necesitas los flujos e integraciones del ecosistema Cal y aceptas que sus autores la recomiendan para uso personal, no productivo.",
      "cuando_origen": "curado",
@@ -4073,7 +4073,7 @@
     {
      "id": "easyappointments",
      "posicion": 2,
-     "puntuacion": 47.3,
+     "puntuacion": 46.4,
      "papel": "alternativa",
      "cuando": "Si quieres una agenda web sencilla en la que los clientes reservan citas con proveedores de servicio.",
      "cuando_origen": "curado",
@@ -4098,7 +4098,7 @@
     {
      "id": "kavita",
      "posicion": 1,
-     "puntuacion": 57.4,
+     "puntuacion": 55.4,
      "papel": "recomendado",
      "cuando": "Si tu biblioteca mezcla libros, manga y cómics y quieres un lector web para todo.",
      "cuando_origen": "curado",
@@ -4107,7 +4107,7 @@
     {
      "id": "calibre-web",
      "posicion": 2,
-     "puntuacion": 42.1,
+     "puntuacion": 45.1,
      "papel": "alternativa",
      "cuando": "Si ya administras tus libros en Calibre y solo quieres publicarlos y leerlos desde el navegador.",
      "cuando_origen": "curado",
@@ -4132,7 +4132,7 @@
     {
      "id": "chrome-devtools-mcp",
      "posicion": 1,
-     "puntuacion": 72.4,
+     "puntuacion": 75.0,
      "papel": "recomendado",
      "cuando": "Si necesitas que el agente diagnostique consola, red o rendimiento de una página en un Chrome real.",
      "cuando_origen": "curado",
@@ -4141,7 +4141,7 @@
     {
      "id": "playwright-mcp",
      "posicion": 2,
-     "puntuacion": 62.6,
+     "puntuacion": 62.2,
      "papel": "alternativa",
      "cuando": "Si quieres que el agente navegue, rellene formularios y valide una interfaz propia con Playwright.",
      "cuando_origen": "curado",
@@ -4166,7 +4166,7 @@
     {
      "id": "obsidian-second-brain",
      "posicion": 1,
-     "puntuacion": 62.4,
+     "puntuacion": 62.5,
      "papel": "recomendado",
      "cuando": "Si varios agentes deben compartir contexto de trabajo en notas Markdown de tu bóveda.",
      "cuando_origen": "curado",
@@ -4175,7 +4175,7 @@
     {
      "id": "claude-obsidian",
      "posicion": 2,
-     "puntuacion": 59.7,
+     "puntuacion": 59.1,
      "papel": "alternativa",
      "cuando": "Si usas Claude Code y quieres que convierta lo que dejas en una carpeta de entrada en una wiki enlazada.",
      "cuando_origen": "curado",
@@ -4200,7 +4200,7 @@
     {
      "id": "cline",
      "posicion": 1,
-     "puntuacion": 65.9,
+     "puntuacion": 63.9,
      "papel": "recomendado",
      "cuando": "Si quieres un agente en VS Code o JetBrains con elección de proveedor y la opción de usarlo también desde la CLI.",
      "cuando_origen": "curado",
@@ -4209,7 +4209,7 @@
     {
      "id": "kilocode",
      "posicion": 2,
-     "puntuacion": 59.9,
+     "puntuacion": 60.0,
      "papel": "alternativa",
      "cuando": "Si te interesan sus modos de trabajo, su marketplace de agentes, skills y MCP o su pasarela de modelos al precio del proveedor.",
      "cuando_origen": "curado",
@@ -4232,27 +4232,27 @@
    ],
    "ranking": [
     {
-     "id": "crawlee-python",
+     "id": "crawlee",
      "posicion": 1,
-     "puntuacion": 65.5,
+     "puntuacion": 66.7,
      "papel": "recomendado",
-     "cuando": "Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos.",
+     "cuando": "Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "crawlee",
+     "id": "crawlee-python",
      "posicion": 2,
-     "puntuacion": 65.0,
+     "puntuacion": 65.4,
      "papel": "alternativa",
-     "cuando": "Si trabajas en Node.js o TypeScript; es la implementación original de la familia Crawlee.",
+     "cuando": "Si tu proyecto de scraping está en Python y quieres colas, reintentos y antibloqueo ya resueltos.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "crawlee-python",
+   "recomendado": "crawlee",
    "alternativas": [
-    "crawlee"
+    "crawlee-python"
    ]
   },
   {
@@ -4268,7 +4268,7 @@
     {
      "id": "crowdsec",
      "posicion": 1,
-     "puntuacion": 75.6,
+     "puntuacion": 75.1,
      "papel": "recomendado",
      "cuando": "Si proteges varios servicios o servidores y quieres compartir y recibir una lista comunitaria de IP maliciosas, con WAF opcional.",
      "cuando_origen": "curado",
@@ -4302,7 +4302,7 @@
     {
      "id": "label-studio",
      "posicion": 1,
-     "puntuacion": 71.2,
+     "puntuacion": 70.8,
      "papel": "recomendado",
      "cuando": "Si etiquetas imagen, texto, audio o series temporales y quieres empezar con un solo contenedor.",
      "cuando_origen": "curado",
@@ -4345,7 +4345,7 @@
     {
      "id": "facefusion",
      "posicion": 2,
-     "puntuacion": 55.6,
+     "puntuacion": 55.9,
      "papel": "alternativa",
      "cuando": "Si haces posproducción de material grabado y quieres también mejorar caras o sincronizar labios.",
      "cuando_origen": "curado",
@@ -4370,7 +4370,7 @@
     {
      "id": "excalidraw",
      "posicion": 1,
-     "puntuacion": 69.5,
+     "puntuacion": 69.2,
      "papel": "recomendado",
      "cuando": "Si quieres dibujar un diagrama o boceto ahora mismo en el navegador y compartirlo sin instalar nada.",
      "cuando_origen": "curado",
@@ -4379,7 +4379,7 @@
     {
      "id": "tldraw",
      "posicion": 2,
-     "puntuacion": 54.5,
+     "puntuacion": 54.0,
      "papel": "alternativa",
      "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción.",
      "cuando_origen": "curado",
@@ -4404,7 +4404,7 @@
     {
      "id": "prompts-chat",
      "posicion": 1,
-     "puntuacion": 69.2,
+     "puntuacion": 67.2,
      "papel": "recomendado",
      "cuando": "Si buscas ejemplos de prompts por tarea en una colección comunitaria que puedes consultar o autoalojar.",
      "cuando_origen": "curado",
@@ -4413,7 +4413,7 @@
     {
      "id": "fabric",
      "posicion": 2,
-     "puntuacion": 62.7,
+     "puntuacion": 64.0,
      "papel": "alternativa",
      "cuando": "Si quieres aplicar patrones de prompts a textos desde la terminal.",
      "cuando_origen": "curado",
@@ -4438,7 +4438,7 @@
     {
      "id": "fastmcp",
      "posicion": 1,
-     "puntuacion": 74.2,
+     "puntuacion": 75.0,
      "papel": "recomendado",
      "cuando": "Si quieres crear un servidor o cliente MCP en Python con menos código y utilidades de autenticación, despliegue y pruebas.",
      "cuando_origen": "curado",
@@ -4447,7 +4447,7 @@
     {
      "id": "mcp-python-sdk",
      "posicion": 2,
-     "puntuacion": 61.8,
+     "puntuacion": 62.9,
      "papel": "alternativa",
      "cuando": "Si prefieres la implementación oficial del protocolo en Python, mantenida por el proyecto MCP.",
      "cuando_origen": "curado",
@@ -4470,27 +4470,27 @@
    ],
    "ranking": [
     {
-     "id": "freescout",
+     "id": "zammad",
      "posicion": 1,
-     "puntuacion": 59.0,
+     "puntuacion": 60.6,
      "papel": "recomendado",
-     "cuando": "Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido.",
+     "cuando": "Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "zammad",
+     "id": "freescout",
      "posicion": 2,
      "puntuacion": 57.5,
      "papel": "alternativa",
-     "cuando": "Si atiendes por varios canales (correo, chat, teléfono y redes) desde una sola mesa de ayuda.",
+     "cuando": "Si necesitas una bandeja de correo compartida con tickets y poca preparación, incluso en un hosting PHP compartido.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "freescout",
+   "recomendado": "zammad",
    "alternativas": [
-    "zammad"
+    "freescout"
    ]
   },
   {
@@ -4506,7 +4506,7 @@
     {
      "id": "freshrss",
      "posicion": 1,
-     "puntuacion": 65.2,
+     "puntuacion": 65.6,
      "papel": "recomendado",
      "cuando": "Si quieres un lector RSS para varios usuarios, con extensiones y compatibilidad con apps móviles.",
      "cuando_origen": "curado",
@@ -4515,7 +4515,7 @@
     {
      "id": "miniflux",
      "posicion": 2,
-     "puntuacion": 57.8,
+     "puntuacion": 58.2,
      "papel": "alternativa",
      "cuando": "Si prefieres un lector minimalista sobre PostgreSQL con pocas funciones que mantener.",
      "cuando_origen": "curado",
@@ -4538,27 +4538,27 @@
    ],
    "ranking": [
     {
-     "id": "gitleaks",
+     "id": "trufflehog",
      "posicion": 1,
-     "puntuacion": 63.3,
+     "puntuacion": 62.7,
      "papel": "recomendado",
-     "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git.",
+     "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "trufflehog",
+     "id": "gitleaks",
      "posicion": 2,
-     "puntuacion": 61.1,
+     "puntuacion": 62.3,
      "papel": "alternativa",
-     "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas.",
+     "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "gitleaks",
+   "recomendado": "trufflehog",
    "alternativas": [
-    "trufflehog"
+    "gitleaks"
    ]
   },
   {
@@ -4583,7 +4583,7 @@
     {
      "id": "osiris",
      "posicion": 2,
-     "puntuacion": 53.1,
+     "puntuacion": 53.3,
      "papel": "alternativa",
      "cuando": "Si quieres seguir noticias y eventos mundiales, como vuelos o sismos, en un panel con mapa integrado.",
      "cuando_origen": "curado",
@@ -4608,7 +4608,7 @@
     {
      "id": "trivy",
      "posicion": 1,
-     "puntuacion": 78.9,
+     "puntuacion": 79.2,
      "papel": "recomendado",
      "cuando": "Si quieres una sola herramienta que revise imágenes, repositorios, IaC, secretos y licencias.",
      "cuando_origen": "curado",
@@ -4617,7 +4617,7 @@
     {
      "id": "grype",
      "posicion": 2,
-     "puntuacion": 67.6,
+     "puntuacion": 67.5,
      "papel": "alternativa",
      "cuando": "Si ya generas SBOM con Syft y quieres un escáner centrado solo en vulnerabilidades de paquetes.",
      "cuando_origen": "curado",
@@ -4642,7 +4642,7 @@
     {
      "id": "hashcat",
      "posicion": 1,
-     "puntuacion": 62.3,
+     "puntuacion": 62.8,
      "papel": "recomendado",
      "cuando": "Si buscas esto: herramienta de recuperación de contraseñas acelerada por GPU; su README declara más de 780 modos de hash y 12 modos de ataque.",
      "cuando_origen": "plantilla",
@@ -4651,7 +4651,7 @@
     {
      "id": "john",
      "posicion": 2,
-     "puntuacion": 54.5,
+     "puntuacion": 54.7,
      "papel": "alternativa",
      "cuando": "Si buscas esto: crackeador de contraseñas offline de Openwall en su versión comunitaria jumbo: cientos de tipos de hash y cifrado, CPU, GPU y FPGA.",
      "cuando_origen": "plantilla",
@@ -4676,7 +4676,7 @@
     {
      "id": "rtk",
      "posicion": 1,
-     "puntuacion": 69.4,
+     "puntuacion": 66.8,
      "papel": "recomendado",
      "cuando": "Si tu agente de código lee salidas largas de tests, logs o builds en la terminal y quieres recortarlas antes de que ocupen contexto.",
      "cuando_origen": "curado",
@@ -4685,7 +4685,7 @@
     {
      "id": "headroom",
      "posicion": 2,
-     "puntuacion": 60.9,
+     "puntuacion": 62.4,
      "papel": "alternativa",
      "cuando": "Si quieres comprimir el contexto dentro de tu propia app o agente (resultados de herramientas, RAG, historial) con SDK, proxy o MCP.",
      "cuando_origen": "curado",
@@ -4710,7 +4710,7 @@
     {
      "id": "headscale",
      "posicion": 1,
-     "puntuacion": 66.6,
+     "puntuacion": 66.7,
      "papel": "recomendado",
      "cuando": "Si ya usas los clientes de Tailscale y quieres alojar tú el servidor de control.",
      "cuando_origen": "curado",
@@ -4719,7 +4719,7 @@
     {
      "id": "netbird",
      "posicion": 2,
-     "puntuacion": 63.1,
+     "puntuacion": 63.7,
      "papel": "alternativa",
      "cuando": "Si quieres una red privada WireGuard autoalojable con inicio de sesión SSO, MFA y control de acceso.",
      "cuando_origen": "curado",
@@ -4744,7 +4744,7 @@
     {
      "id": "node-red",
      "posicion": 1,
-     "puntuacion": 63.8,
+     "puntuacion": 66.0,
      "papel": "recomendado",
      "cuando": "Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT.",
      "cuando_origen": "curado",
@@ -4753,7 +4753,7 @@
     {
      "id": "huginn",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 58.1,
      "papel": "alternativa",
      "cuando": "Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones.",
      "cuando_origen": "curado",
@@ -4778,7 +4778,7 @@
     {
      "id": "immich",
      "posicion": 1,
-     "puntuacion": 80.7,
+     "puntuacion": 81.1,
      "papel": "recomendado",
      "cuando": "Si quieres sustituir Google Photos con copia automática de fotos y vídeos desde el móvil.",
      "cuando_origen": "curado",
@@ -4812,7 +4812,7 @@
     {
      "id": "instagram-agent-skill",
      "posicion": 1,
-     "puntuacion": 55.4,
+     "puntuacion": 55.7,
      "papel": "recomendado",
      "cuando": "Si preparas guiones, ganchos y pies de foto para una cuenta de Instagram.",
      "cuando_origen": "curado",
@@ -4821,7 +4821,7 @@
     {
      "id": "linkedin-agent-skill",
      "posicion": 2,
-     "puntuacion": 47.5,
+     "puntuacion": 48.3,
      "papel": "alternativa",
      "cuando": "Si preparas publicaciones y comentarios para LinkedIn y los publicas a mano.",
      "cuando_origen": "curado",
@@ -4846,7 +4846,7 @@
     {
      "id": "invokeai",
      "posicion": 1,
-     "puntuacion": 73.4,
+     "puntuacion": 72.7,
      "papel": "recomendado",
      "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos.",
      "cuando_origen": "curado",
@@ -4855,7 +4855,7 @@
     {
      "id": "krita-ai-diffusion",
      "posicion": 2,
-     "puntuacion": 55.0,
+     "puntuacion": 56.6,
      "papel": "alternativa",
      "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa.",
      "cuando_origen": "curado",
@@ -4880,7 +4880,7 @@
     {
      "id": "marimo",
      "posicion": 1,
-     "puntuacion": 75.7,
+     "puntuacion": 75.9,
      "papel": "recomendado",
      "cuando": "Si quieres notebooks guardados como archivos .py, fáciles de versionar en Git, reactivos y publicables como app.",
      "cuando_origen": "curado",
@@ -4889,7 +4889,7 @@
     {
      "id": "jupyterlab",
      "posicion": 2,
-     "puntuacion": 65.0,
+     "puntuacion": 64.7,
      "papel": "alternativa",
      "cuando": "Si necesitas el formato .ipynb estándar, sus extensiones o compatibilidad con cursos y servidores que usan Jupyter.",
      "cuando_origen": "curado",
@@ -4923,7 +4923,7 @@
     {
      "id": "k6",
      "posicion": 2,
-     "puntuacion": 70.1,
+     "puntuacion": 69.7,
      "papel": "alternativa",
      "cuando": "Si prefieres escribir los escenarios en JavaScript, fijar umbrales para CI o enviar resultados a Grafana.",
      "cuando_origen": "curado",
@@ -4948,7 +4948,7 @@
     {
      "id": "vaultwarden",
      "posicion": 1,
-     "puntuacion": 67.5,
+     "puntuacion": 67.7,
      "papel": "recomendado",
      "cuando": "Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio.",
      "cuando_origen": "curado",
@@ -4957,7 +4957,7 @@
     {
      "id": "keepassxc",
      "posicion": 2,
-     "puntuacion": 54.7,
+     "puntuacion": 54.4,
      "papel": "alternativa",
      "cuando": "Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor.",
      "cuando_origen": "curado",
@@ -4982,7 +4982,7 @@
     {
      "id": "ladybird",
      "posicion": 1,
-     "puntuacion": 72.3,
+     "puntuacion": 71.6,
      "papel": "recomendado",
      "cuando": "Si quieres seguir o apoyar un navegador con motor propio, sin código de Chromium, WebKit ni Gecko; aún no sirve para uso diario.",
      "cuando_origen": "curado",
@@ -4991,7 +4991,7 @@
     {
      "id": "servo",
      "posicion": 2,
-     "puntuacion": 58.4,
+     "puntuacion": 59.2,
      "papel": "alternativa",
      "cuando": "Si quieres incrustar un motor web escrito en Rust dentro de tu propia aplicación.",
      "cuando_origen": "curado",
@@ -5016,7 +5016,7 @@
     {
      "id": "leaflet",
      "posicion": 1,
-     "puntuacion": 71.0,
+     "puntuacion": 73.1,
      "papel": "recomendado",
      "cuando": "Si necesitas un mapa con marcadores, capas y GeoJSON en una web, con poca configuración y muchos plugins.",
      "cuando_origen": "curado",
@@ -5025,7 +5025,7 @@
     {
      "id": "maplibre",
      "posicion": 2,
-     "puntuacion": 67.5,
+     "puntuacion": 65.6,
      "papel": "alternativa",
      "cuando": "Si necesitas mapas vectoriales con estilos propios, rotación e inclinación, renderizados por GPU y sin la licencia de Mapbox.",
      "cuando_origen": "curado",
@@ -5050,7 +5050,7 @@
     {
      "id": "llms-from-scratch",
      "posicion": 1,
-     "puntuacion": 70.9,
+     "puntuacion": 74.3,
      "papel": "recomendado",
      "cuando": "Si quieres implementar un LLM paso a paso siguiendo un libro, con código en PyTorch.",
      "cuando_origen": "curado",
@@ -5059,7 +5059,7 @@
     {
      "id": "llm-course",
      "posicion": 2,
-     "puntuacion": 52.7,
+     "puntuacion": 52.4,
      "papel": "alternativa",
      "cuando": "Si buscas una ruta por etapas, de fundamentos a aplicaciones y despliegue, con notebooks de Colab.",
      "cuando_origen": "curado",
@@ -5084,7 +5084,7 @@
     {
      "id": "react-bits",
      "posicion": 1,
-     "puntuacion": 58.8,
+     "puntuacion": 57.2,
      "papel": "recomendado",
      "cuando": "Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause.",
      "cuando_origen": "curado",
@@ -5093,7 +5093,7 @@
     {
      "id": "magicui",
      "posicion": 2,
-     "puntuacion": 53.1,
+     "puntuacion": 54.6,
      "papel": "alternativa",
      "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT.",
      "cuando_origen": "curado",
@@ -5116,27 +5116,27 @@
    ],
    "ranking": [
     {
-     "id": "sherlock",
+     "id": "maigret",
      "posicion": 1,
-     "puntuacion": 67.0,
+     "puntuacion": 66.3,
      "papel": "recomendado",
-     "cuando": "Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet.",
+     "cuando": "Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "maigret",
+     "id": "sherlock",
      "posicion": 2,
-     "puntuacion": 63.3,
+     "puntuacion": 65.4,
      "papel": "alternativa",
-     "cuando": "Si necesitas un informe más amplio de un nombre de usuario para evaluar tu exposición; úsalo solo sobre cuentas propias o con autorización.",
+     "cuando": "Si quieres comprobar en qué sitios existe un nombre de usuario, por ejemplo para revisar tu propia presencia en Internet.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
-   "recomendado": "sherlock",
+   "recomendado": "maigret",
    "alternativas": [
-    "maigret"
+    "sherlock"
    ]
   },
   {
@@ -5152,7 +5152,7 @@
     {
      "id": "manim-community",
      "posicion": 1,
-     "puntuacion": 71.4,
+     "puntuacion": 70.8,
      "papel": "recomendado",
      "cuando": "Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad.",
      "cuando_origen": "curado",
@@ -5161,7 +5161,7 @@
     {
      "id": "manim",
      "posicion": 2,
-     "puntuacion": 54.0,
+     "puntuacion": 51.9,
      "papel": "alternativa",
      "cuando": "Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl).",
      "cuando_origen": "curado",
@@ -5186,7 +5186,7 @@
     {
      "id": "neo4j-mcp",
      "posicion": 1,
-     "puntuacion": 59.7,
+     "puntuacion": 59.5,
      "papel": "recomendado",
      "cuando": "Si quieres el servidor oficial de Neo4j para leer el esquema del grafo y ejecutar consultas Cypher.",
      "cuando_origen": "curado",
@@ -5195,7 +5195,7 @@
     {
      "id": "mcp-neo4j",
      "posicion": 2,
-     "puntuacion": 51.7,
+     "puntuacion": 50.9,
      "papel": "alternativa",
      "cuando": "Si necesitas memoria en grafo, modelado de datos o administración de Neo4j Aura, funciones experimentales de Neo4j Labs.",
      "cuando_origen": "curado",
@@ -5220,7 +5220,7 @@
     {
      "id": "mcp-use",
      "posicion": 1,
-     "puntuacion": 63.8,
+     "puntuacion": 63.1,
      "papel": "recomendado",
      "cuando": "Si quieres construir y desplegar apps MCP completas con utilidades integradas, en TypeScript o Python.",
      "cuando_origen": "curado",
@@ -5229,7 +5229,7 @@
     {
      "id": "mcp-typescript-sdk",
      "posicion": 2,
-     "puntuacion": 59.7,
+     "puntuacion": 60.1,
      "papel": "alternativa",
      "cuando": "Si prefieres la implementación oficial del protocolo en TypeScript, mantenida por el proyecto MCP.",
      "cuando_origen": "curado",
@@ -5254,7 +5254,7 @@
     {
      "id": "moneyprinterturbo",
      "posicion": 1,
-     "puntuacion": 74.0,
+     "puntuacion": 72.4,
      "papel": "recomendado",
      "cuando": "Si quieres un video corto a partir de un tema, con guion, stock, voz y subtítulos en una web local.",
      "cuando_origen": "curado",
@@ -5263,7 +5263,7 @@
     {
      "id": "short-video-factory",
      "posicion": 2,
-     "puntuacion": 46.8,
+     "puntuacion": 48.8,
      "papel": "alternativa",
      "cuando": "Si haces videos de producto por lotes en una app de escritorio con README sobre todo en chino.",
      "cuando_origen": "curado",
@@ -5288,7 +5288,7 @@
     {
      "id": "paperclip",
      "posicion": 1,
-     "puntuacion": 67.3,
+     "puntuacion": 68.4,
      "papel": "recomendado",
      "cuando": "Si quieres organizar un equipo de agentes con objetivos, presupuestos e historial de trabajo desde un panel propio.",
      "cuando_origen": "curado",
@@ -5297,7 +5297,7 @@
     {
      "id": "multica",
      "posicion": 2,
-     "puntuacion": 56.4,
+     "puntuacion": 55.4,
      "papel": "alternativa",
      "cuando": "Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso.",
      "cuando_origen": "curado",
@@ -5322,7 +5322,7 @@
     {
      "id": "nemo",
      "posicion": 1,
-     "puntuacion": 65.4,
+     "puntuacion": 65.0,
      "papel": "recomendado",
      "cuando": "Si vas a entrenar o adaptar modelos de voz de NVIDIA (Parakeet, Canary) con GPU CUDA.",
      "cuando_origen": "curado",
@@ -5331,7 +5331,7 @@
     {
      "id": "whisperx",
      "posicion": 2,
-     "puntuacion": 64.5,
+     "puntuacion": 64.0,
      "papel": "alternativa",
      "cuando": "Si necesitas marcas de tiempo por palabra y saber quién habla (pide token de Hugging Face).",
      "cuando_origen": "curado",
@@ -5356,7 +5356,7 @@
     {
      "id": "webodm",
      "posicion": 1,
-     "puntuacion": 60.6,
+     "puntuacion": 60.8,
      "papel": "recomendado",
      "cuando": "Si quieres subir fotos aéreas desde una interfaz web y obtener mapas, modelos 3D y modelos de elevación sin usar la terminal.",
      "cuando_origen": "curado",
@@ -5365,7 +5365,7 @@
     {
      "id": "odm",
      "posicion": 2,
-     "puntuacion": 58.3,
+     "puntuacion": 57.3,
      "papel": "alternativa",
      "cuando": "Si vas a procesar fotos aéreas desde la línea de comandos o integrar el procesamiento en tus scripts o servidores.",
      "cuando_origen": "curado",
@@ -5390,7 +5390,7 @@
     {
      "id": "open-design",
      "posicion": 1,
-     "puntuacion": 77.7,
+     "puntuacion": 75.9,
      "papel": "recomendado",
      "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo.",
      "cuando_origen": "curado",
@@ -5399,7 +5399,7 @@
     {
      "id": "onlook",
      "posicion": 2,
-     "puntuacion": 52.8,
+     "puntuacion": 59.3,
      "papel": "alternativa",
      "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real.",
      "cuando_origen": "curado",
@@ -5424,7 +5424,7 @@
     {
      "id": "open-notebook",
      "posicion": 1,
-     "puntuacion": 67.7,
+     "puntuacion": 67.5,
      "papel": "recomendado",
      "cuando": "Si quieres un cuaderno de fuentes privado al estilo NotebookLM para resumir, conversar y generar audio.",
      "cuando_origen": "curado",
@@ -5433,7 +5433,7 @@
     {
      "id": "surfsense",
      "posicion": 2,
-     "puntuacion": 65.3,
+     "puntuacion": 64.3,
      "papel": "alternativa",
      "cuando": "Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio.",
      "cuando_origen": "curado",
@@ -5458,7 +5458,7 @@
     {
      "id": "t3code",
      "posicion": 1,
-     "puntuacion": 72.4,
+     "puntuacion": 74.2,
      "papel": "recomendado",
      "cuando": "Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina.",
      "cuando_origen": "curado",
@@ -5492,7 +5492,7 @@
     {
      "id": "verl",
      "posicion": 1,
-     "puntuacion": 67.4,
+     "puntuacion": 70.4,
      "papel": "recomendado",
      "cuando": "Si tu equipo hace post-entrenamiento por refuerzo a escala con FSDP o Megatron y genera muestras con vLLM o SGLang.",
      "cuando_origen": "curado",
@@ -5501,7 +5501,7 @@
     {
      "id": "openrlhf",
      "posicion": 2,
-     "puntuacion": 57.6,
+     "puntuacion": 56.5,
      "papel": "alternativa",
      "cuando": "Si prefieres un framework de RLHF sobre Ray y DeepSpeed o necesitas entrenamiento asíncrono.",
      "cuando_origen": "curado",
@@ -5535,7 +5535,7 @@
     {
      "id": "payloadsallthethings",
      "posicion": 2,
-     "puntuacion": 62.8,
+     "puntuacion": 62.9,
      "papel": "alternativa",
      "cuando": "Si buscas esto: enciclopedia práctica de payloads y técnicas web (XSS, SQLi, SSRF…) mantenida por la comunidad de pentest.",
      "cuando_origen": "plantilla",
@@ -5560,7 +5560,7 @@
     {
      "id": "stirling-pdf",
      "posicion": 1,
-     "puntuacion": 75.8,
+     "puntuacion": 75.9,
      "papel": "recomendado",
      "cuando": "Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API.",
      "cuando_origen": "curado",
@@ -5569,7 +5569,7 @@
     {
      "id": "pdfcraft",
      "posicion": 2,
-     "puntuacion": 54.5,
+     "puntuacion": 54.6,
      "papel": "alternativa",
      "cuando": "Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada.",
      "cuando_origen": "curado",
@@ -5594,7 +5594,7 @@
     {
      "id": "ppt-master",
      "posicion": 1,
-     "puntuacion": 68.8,
+     "puntuacion": 68.6,
      "papel": "recomendado",
      "cuando": "Si quieres que tu agente de código convierta tus documentos en un PowerPoint editable.",
      "cuando_origen": "curado",
@@ -5603,7 +5603,7 @@
     {
      "id": "presenton",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 58.3,
      "papel": "alternativa",
      "cuando": "Si prefieres una aplicación con interfaz y API, autoalojada con Docker o de escritorio, para generar presentaciones.",
      "cuando_origen": "curado",
@@ -5628,7 +5628,7 @@
     {
      "id": "screenshot-to-code",
      "posicion": 1,
-     "puntuacion": 63.1,
+     "puntuacion": 61.1,
      "papel": "recomendado",
      "cuando": "Si ya tienes una captura, maqueta o diseño de Figma y quieres convertirlo en código HTML, React o Vue.",
      "cuando_origen": "curado",
@@ -5637,7 +5637,7 @@
     {
      "id": "stitch-sdk",
      "posicion": 2,
-     "puntuacion": 49.0,
+     "puntuacion": 50.2,
      "papel": "alternativa",
      "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código.",
      "cuando_origen": "curado",
@@ -5662,7 +5662,7 @@
     {
      "id": "vllm",
      "posicion": 1,
-     "puntuacion": 78.7,
+     "puntuacion": 78.0,
      "papel": "recomendado",
      "cuando": "Si necesitas un servidor general de inferencia de LLM en GPU.",
      "cuando_origen": "curado",
@@ -5671,7 +5671,7 @@
     {
      "id": "sglang",
      "posicion": 2,
-     "puntuacion": 67.7,
+     "puntuacion": 70.4,
      "papel": "alternativa",
      "cuando": "Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime.",
      "cuando_origen": "curado",
@@ -5696,7 +5696,7 @@
     {
      "id": "strix",
      "posicion": 1,
-     "puntuacion": 72.1,
+     "puntuacion": 71.4,
      "papel": "recomendado",
      "cuando": "Si buscas esto: agente de pruebas de seguridad para aplicaciones, con rutas de API, modelos locales y acceso documentado de ChatGPT.",
      "cuando_origen": "plantilla",
@@ -5705,7 +5705,7 @@
     {
      "id": "shannon",
      "posicion": 2,
-     "puntuacion": 62.8,
+     "puntuacion": 63.6,
      "papel": "alternativa",
      "cuando": "Si buscas esto: agente para analizar código y comprobar vulnerabilidades de aplicaciones web y APIs dentro de un alcance autorizado.",
      "cuando_origen": "plantilla",
@@ -5730,7 +5730,7 @@
     {
      "id": "tanstack-query",
      "posicion": 1,
-     "puntuacion": 73.9,
+     "puntuacion": 73.7,
      "papel": "recomendado",
      "cuando": "Si tu app lee y modifica datos del servidor con caché, reintentos, paginación y mutaciones, en React u otros frameworks.",
      "cuando_origen": "curado",
@@ -5739,7 +5739,7 @@
     {
      "id": "swr",
      "posicion": 2,
-     "puntuacion": 59.3,
+     "puntuacion": 58.8,
      "papel": "alternativa",
      "cuando": "Si solo necesitas lecturas en caché que se revalidan solas en una app React o Next.js, con una API mínima.",
      "cuando_origen": "curado",
@@ -5764,7 +5764,7 @@
     {
      "id": "modsecurity",
      "posicion": 1,
-     "puntuacion": 69.7,
+     "puntuacion": 66.3,
      "papel": "recomendado",
      "cuando": "Si usas Nginx o Apache y quieres el motor WAF de referencia con sus conectores.",
      "cuando_origen": "curado",
@@ -5773,7 +5773,7 @@
     {
      "id": "coraza",
      "posicion": 2,
-     "puntuacion": 58.7,
+     "puntuacion": 61.9,
      "papel": "alternativa",
      "cuando": "Si tu servicio o proxy está en Go (Caddy, Traefik, Envoy vía proxy-wasm) y quieres el WAF embebido.",
      "cuando_origen": "curado",
@@ -5798,7 +5798,7 @@
     {
      "id": "threat-dragon",
      "posicion": 1,
-     "puntuacion": 70.2,
+     "puntuacion": 67.8,
      "papel": "recomendado",
      "cuando": "Si prefieres dibujar el diagrama en una aplicación de escritorio o web.",
      "cuando_origen": "curado",
@@ -5807,7 +5807,7 @@
     {
      "id": "pytm",
      "posicion": 2,
-     "puntuacion": 57.8,
+     "puntuacion": 58.7,
      "papel": "alternativa",
      "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI.",
      "cuando_origen": "curado",
@@ -5832,7 +5832,7 @@
     {
      "id": "juice-shop",
      "posicion": 1,
-     "puntuacion": 74.5,
+     "puntuacion": 75.0,
      "papel": "recomendado",
      "cuando": "Si quieres retos tipo CTF sobre una tienda moderna en JavaScript.",
      "cuando_origen": "curado",
@@ -5841,7 +5841,7 @@
     {
      "id": "webgoat",
      "posicion": 2,
-     "puntuacion": 57.7,
+     "puntuacion": 55.3,
      "papel": "alternativa",
      "cuando": "Si prefieres lecciones guiadas paso a paso sobre una aplicación Java.",
      "cuando_origen": "curado",
@@ -5866,7 +5866,7 @@
     {
      "id": "syft",
      "posicion": 1,
-     "puntuacion": 70.9,
+     "puntuacion": 70.5,
      "papel": "recomendado",
      "cuando": "Si tu prioridad son imágenes de contenedor y sistemas de archivos, con salida SPDX o CycloneDX.",
      "cuando_origen": "curado",
@@ -5875,7 +5875,7 @@
     {
      "id": "cdxgen",
      "posicion": 2,
-     "puntuacion": 62.7,
+     "puntuacion": 62.9,
      "papel": "alternativa",
      "cuando": "Si necesitas BOM CycloneDX de código fuente en muchos lenguajes, con evidencia y alcanzabilidad.",
      "cuando_origen": "curado",
@@ -5901,35 +5901,35 @@
     {
      "id": "osv-scanner",
      "posicion": 1,
-     "puntuacion": 79.2,
+     "puntuacion": 76.8,
      "papel": "recomendado",
      "cuando": "Si quieres consultar la base OSV desde lockfiles con una CLI ligera en Go.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "dependency-check",
+     "id": "dep-scan",
      "posicion": 2,
-     "puntuacion": 60.0,
+     "puntuacion": 60.4,
      "papel": "alternativa",
-     "cuando": "Si trabajas con Java/.NET y quieres plugins de Maven, Gradle o Jenkins.",
+     "cuando": "Si quieres auditoría de riesgo con SBOM, alcanzabilidad y VEX en una sola CLI.",
      "cuando_origen": "curado",
      "caso_unico": false
     },
     {
-     "id": "dep-scan",
+     "id": "dependency-check",
      "posicion": 3,
-     "puntuacion": 57.4,
+     "puntuacion": 60.4,
      "papel": "alternativa",
-     "cuando": "Si quieres auditoría de riesgo con SBOM, alcanzabilidad y VEX en una sola CLI.",
+     "cuando": "Si trabajas con Java/.NET y quieres plugins de Maven, Gradle o Jenkins.",
      "cuando_origen": "curado",
      "caso_unico": false
     }
    ],
    "recomendado": "osv-scanner",
    "alternativas": [
-    "dependency-check",
-    "dep-scan"
+    "dep-scan",
+    "dependency-check"
    ]
   }
  ]

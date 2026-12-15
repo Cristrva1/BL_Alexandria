@@ -18,17 +18,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
+| `promptfoo` | CLI para probar prompts, agentes y RAG, comparar modelos y hacer red teaming de… | 1 Básico | 80 | MIT (OSI permisiva) | recomendado |
 | `langfuse` | Plataforma open-source de observabilidad, trazas y evaluación para apps LLM… | 2 Intermedio | 79 | MIT + licencia Enterprise (ee/) (open-core) | recomendado |
-| `promptfoo` | CLI para probar prompts, agentes y RAG, comparar modelos y hacer red teaming de… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
-| `opik` | Plataforma de Comet para depurar, evaluar y monitorear apps de LLM, RAG y… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | alternativa |
+| `opik` | Plataforma de Comet para depurar, evaluar y monitorear apps de LLM, RAG y… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | alternativa |
 | `ccusage` | Resume los tokens y estima el coste de tus sesiones de asistentes a partir de… | 2 Intermedio | 71 | MIT (OSI permisiva) | sin grupo |
-| `mlflow` | Plataforma open source para el ciclo de vida de modelos de ML y apps de LLM… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | alternativa |
-| `deepeval` | Framework de evaluación de LLM al estilo pytest, con decenas de métricas listas. | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | alternativa |
-| `loguru` | Librería de logging para Python centrada en la simplicidad ("logging that… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
+| `mlflow` | Plataforma open source para el ciclo de vida de modelos de ML y apps de LLM… | 1 Básico | 71 | Apache-2.0 (OSI permisiva) | alternativa |
+| `loguru` | Librería de logging para Python centrada en la simplicidad ("logging that… | 2 Intermedio | 63 | MIT (OSI permisiva) | sin grupo |
+| `deepeval` | Framework de evaluación de LLM al estilo pytest, con decenas de métricas listas. | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
 | `openllmetry` | Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lm-eval-harness` | Arnés estándar de EleutherAI para evaluar modelos de lenguaje en cientos de… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
-| `phoenix` | Plataforma open source de Arize para observar, trazar y evaluar apps de LLM… | 1 Básico | 53 | Elastic-2.0 (source-available) | alternativa |
-| `guardrails` | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `phoenix` | Plataforma open source de Arize para observar, trazar y evaluar apps de LLM… | 1 Básico | 54 | Elastic-2.0 (source-available) | alternativa |
+| `guardrails` | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ragas` | Librería para evaluar aplicaciones de LLM y RAG con métricas objetivas y datos… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code-usage-monitor` | Monitor de uso de Claude Code que presenta consumo, previsiones y avisos a… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `helicone` | Pasarela de IA y plataforma de observabilidad de LLM abierta: registra… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -36,6 +36,23 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
+
+### promptfoo (`promptfoo`)
+
+- **Repo:** https://github.com/promptfoo/promptfoo · MIT · nivel 1 · 80/100 · recomendado en «Evaluación y pruebas de LLM»
+- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
+- **Cuándo elegirlo:** Casos: Evaluar un prompt de soporte; Probar regresiones de un RAG.
+- **Requisitos:** nivel 1: preparación sencilla; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación; hardware prerequisites; API de IA: opcional; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/promptfoo/promptfoo/blob/main/README.md
+
+  ```sh
+  npm install -g promptfoo
+  promptfoo init --example getting-started
+  ```
+- **Primera prueba propuesta (no ejecutada):** Crea dos variantes de un prompt y evalúalas con tres casos conocidos Éxito: Puedes comparar respuestas y detectar un fallo concreto
+- **Combina con:** `langfuse`, `litellm` [23/serving], `vllm` [23/serving]
+- **Alternativas:** `deepeval`, `ragas`, `dspy`
+- **Riesgos y avisos:** Alternativas (elige una): deepeval, ragas, dspy. Tras la compra por OpenAI conviene vigilar la gobernanza del proyecto. Una puntuación depende del dataset, proveedor y evaluador; los tests de seguridad deben dirigirse a sistemas propios o autorizados.
 
 ### langfuse (`langfuse`)
 
@@ -58,26 +75,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `opik`, `mlflow`, `phoenix`, `helicone`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): phoenix, opik, mlflow. Las funciones `ee` tienen otra licencia. El MCP documentado en el README consulta documentación y no equivale a acceso automático a tus trazas; el núcleo MIT excluye carpetas ee.
 
-### promptfoo (`promptfoo`)
-
-- **Repo:** https://github.com/promptfoo/promptfoo · MIT · nivel 1 · 79/100 · recomendado en «Evaluación y pruebas de LLM»
-- **Qué es:** Promptfoo, CLI y librería para evaluar y hacer red teaming de aplicaciones con LLM. Según su README, forma parte de OpenAI y sigue siendo open source con licencia MIT.
-- **Cuándo elegirlo:** Casos: Evaluar un prompt de soporte; Probar regresiones de un RAG.
-- **Requisitos:** nivel 1: preparación sencilla; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación; hardware prerequisites; API de IA: opcional; Node; dataset de preguntas; proveedor o Ollama; criterio de evaluación.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/promptfoo/promptfoo/blob/main/README.md
-
-  ```sh
-  npm install -g promptfoo
-  promptfoo init --example getting-started
-  ```
-- **Primera prueba propuesta (no ejecutada):** Crea dos variantes de un prompt y evalúalas con tres casos conocidos Éxito: Puedes comparar respuestas y detectar un fallo concreto
-- **Combina con:** `langfuse`, `litellm` [23/serving], `vllm` [23/serving]
-- **Alternativas:** `deepeval`, `ragas`, `dspy`
-- **Riesgos y avisos:** Alternativas (elige una): deepeval, ragas, dspy. Tras la compra por OpenAI conviene vigilar la gobernanza del proyecto. Una puntuación depende del dataset, proveedor y evaluador; los tests de seguridad deben dirigirse a sistemas propios o autorizados.
-
 ### Opik (`opik`)
 
-- **Repo:** https://github.com/comet-ml/opik · Apache-2.0 · nivel 2 · 75/100 · alternativa en «Observabilidad y trazas de LLM»
+- **Repo:** https://github.com/comet-ml/opik · Apache-2.0 · nivel 2 · 72/100 · alternativa en «Observabilidad y trazas de LLM»
 - **Qué es:** Opik, plataforma open source de Comet para observabilidad, evaluación y trazado de agentes de IA. Licencia Apache-2.0 en toda la plataforma (servidor incluido).
 - **Cuándo elegirlo:** Casos: Depurar una cadena RAG; Revisar fallos con un agente de código.
 - **Requisitos:** nivel 2: preparación media; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP; hardware prerequisites; API de IA: opcional; Python; Cloud o instancia propia; app y datos de prueba; uv para MCP.
@@ -105,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MLflow (`mlflow`)
 
-- **Repo:** https://github.com/mlflow/mlflow · Apache-2.0 · nivel 1 · 70/100 · alternativa en «Observabilidad y trazas de LLM»
+- **Repo:** https://github.com/mlflow/mlflow · Apache-2.0 · nivel 1 · 71/100 · alternativa en «Observabilidad y trazas de LLM»
 - **Qué es:** MLflow, plataforma open source de ingeniería de IA para agentes, LLM y modelos de ML. Licencia Apache-2.0. Su README cita más de 60 millones de descargas mensuales.
 - **Cuándo elegirlo:** Casos: Registrar experimentos de ML; Añadir trazas a una app de IA.
 - **Requisitos:** nivel 1: preparación sencilla; uv o Python; app y datos ficticios; agente opcional para instrumentar; hardware prerequisites; API de IA: opcional; uv o Python; app y datos ficticios; agente opcional para instrumentar.
@@ -115,9 +115,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `langfuse`, `opik`, `phoenix`, `helicone`
 - **Riesgos y avisos:** Alternativas (elige una): langfuse. El wizard documenta Claude Code y Codex para añadir instrumentación; no es una autorización para cambiar automáticamente proyectos reales.
 
+### loguru (`loguru`)
+
+- **Repo:** https://github.com/Delgan/loguru · MIT · nivel 2 · 63/100
+- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Depurar una automatización; Añadir logs legibles a una app.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script de prueba; hardware prerequisites; API de IA: no; Python; script de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install loguru` — fuente: https://github.com/Delgan/loguru/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Registra un mensaje y una excepción ficticia en un script pequeño Éxito: Puedes distinguir nivel, fecha y detalle del error
+- **Combina con:** `litellm` [23/serving], `langfuse`, `pydantic-ai` [3/py]
+- **Riesgos y avisos:** Sin alternativas declaradas. Ojo con `diagnose=True` en producción. Es una biblioteca de logging general y no un sistema de observabilidad LLM completo; evita registrar secretos o datos que no necesites.
+
 ### DeepEval (`deepeval`)
 
-- **Repo:** https://github.com/confident-ai/deepeval · Apache-2.0 · nivel 2 · 64/100 · alternativa en «Evaluación y pruebas de LLM»
+- **Repo:** https://github.com/confident-ai/deepeval · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Evaluación y pruebas de LLM»
 - **Qué es:** DeepEval, framework open source de evaluación de LLM al estilo pytest, de Confident AI. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Detectar regresiones de un chatbot; Probar relevancia de respuestas RAG.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan; hardware prerequisites; API de IA: opcional; Python; casos con respuestas conocidas; modelo evaluador y embeddings si se usan.
@@ -126,17 +137,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `langchain` [3/py], `llama-index` [3/py], `mlflow`, `langfuse`
 - **Alternativas:** `promptfoo`, `ragas`
 - **Riesgos y avisos:** Alternativas (elige una): ragas, promptfoo. Las métricas con LLM juez cuestan tokens. El MCP mencionado pertenece al servicio compañero Confident AI; no todas las métricas necesitan LLM y un juez pequeño puede fallar al seguir el esquema.
-
-### loguru (`loguru`)
-
-- **Repo:** https://github.com/Delgan/loguru · MIT · nivel 2 · 62/100
-- **Qué es:** Loguru, librería de logging para Python de @Delgan. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Depurar una automatización; Añadir logs legibles a una app.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script de prueba; hardware prerequisites; API de IA: no; Python; script de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install loguru` — fuente: https://github.com/Delgan/loguru/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Registra un mensaje y una excepción ficticia en un script pequeño Éxito: Puedes distinguir nivel, fecha y detalle del error
-- **Combina con:** `litellm` [23/serving], `langfuse`, `pydantic-ai` [3/py]
-- **Riesgos y avisos:** Sin alternativas declaradas. Ojo con `diagnose=True` en producción. Es una biblioteca de logging general y no un sistema de observabilidad LLM completo; evita registrar secretos o datos que no necesites.
 
 ### OpenLLMetry (`openllmetry`)
 
@@ -162,7 +162,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Phoenix (`phoenix`)
 
-- **Repo:** https://github.com/Arize-ai/phoenix · Elastic-2.0 · nivel 1 · 53/100 · alternativa en «Observabilidad y trazas de LLM»
+- **Repo:** https://github.com/Arize-ai/phoenix · Elastic-2.0 · nivel 1 · 54/100 · alternativa en «Observabilidad y trazas de LLM»
 - **Qué es:** Arize Phoenix, plataforma de observabilidad de IA para experimentación, evaluación y depuración, de Arize. Licencia Elastic License 2.0 (código disponible, no OSI; GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Depurar una app con OpenTelemetry; Consultar trazas desde un agente.
 - **Requisitos:** nivel 1: preparación sencilla; Python; app de prueba; instrumentación o cliente MCP; hardware prerequisites; API de IA: opcional; Python; app de prueba; instrumentación o cliente MCP.
@@ -179,7 +179,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### NeMo Guardrails (`guardrails`)
 
-- **Repo:** https://github.com/NVIDIA-NeMo/Guardrails · Apache-2.0 · nivel 2 · 52/100
+- **Repo:** https://github.com/NVIDIA-NeMo/Guardrails · Apache-2.0 · nivel 2 · 53/100
 - **Qué es:** NeMo Guardrails, toolkit open source de NVIDIA para añadir barreras programables a aplicaciones conversacionales con LLM. Licencia Apache-2.0 según el README (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Guiar un asistente de soporte; Evaluar controles de una app propia.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; app conversacional; configuración Colang; modelo según rails; hardware prerequisites; API de IA: depends; Python; app conversacional; configuración Colang; modelo según rails.

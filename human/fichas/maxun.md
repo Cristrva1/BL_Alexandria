@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 70/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Scraping guiado por LLM**: Maxun ocupa la posición 2 de 3 (alternativa)
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Scrapegraph-ai](scrapegraph-ai.md) ⭐ recomendado | 70 | Si programas en Python y quieres describir en lenguaje natural qué datos extraer de una página. |
-| 2 | **Maxun** (esta ficha) | 70 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
+| 2 | **Maxun** (esta ficha) | 69 | Si prefieres no programar y entrenar robots de extracción desde una interfaz web autoalojada. |
 | 3 | [llm-scraper](llm-scraper.md) | 44 | Si trabajas en TypeScript y quieres que el resultado cumpla un esquema Zod definido por ti. |
 
 ## Acceso, coste y equipo

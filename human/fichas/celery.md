@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.
+Una cola de tareas para aplicaciones Python con procesos dedicados a ejecutar los trabajos.
 
 ## ¿Qué hace?
 
-Envía trabajos Python a una cola para que procesos separados los ejecuten y la aplicación no tenga que esperar.
+Permite que una aplicación encargue una miniatura o un informe a otro proceso y siga atendiendo solicitudes.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Completa el tutorial con una tarea que sume dos números y un intermediario local..
 
-**Qué comprobar:** El proceso trabajador recibe la tarea y el resultado contiene la suma esperada..
+**Qué comprobar:** El registro del trabajador muestra la tarea de suma y el resultado coincide con el cálculo manual..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Procesar una miniatura de prueba en segundo plano.; Generar un informe de ejemplo en una cola distinta a la interfaz web. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| quieres ejecutar trabajos en segundo plano y puedes mantener el intermediario y los procesos trabajadores | solo necesitas llamar a una función a cierta hora dentro de un programa Python |
 
-**Limitaciones:** Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Mantén el intermediario fuera de internet y usa cargas de prueba. Si lo alojas, cuenta procesos, memoria y persistencia. Para la prueba deben estar disponibles tanto la cola como un proceso trabajador. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

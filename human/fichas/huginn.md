@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Automatización por eventos auto-hospedada**: huginn ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Node-RED](node-red.md) ⭐ recomendado | 64 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
-| 2 | **huginn** (esta ficha) | 60 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
+| 1 | [Node-RED](node-red.md) ⭐ recomendado | 66 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
+| 2 | **huginn** (esta ficha) | 58 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
 
 ## Acceso, coste y equipo
 

@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### PEASS-ng (`peass-ng`)
 
-- **Repo:** https://github.com/peass-ng/PEASS-ng · GPL-2.0-or-later (con aclaraciones) · nivel 3 · 73/100
+- **Repo:** https://github.com/peass-ng/PEASS-ng · GPL-2.0-or-later (con aclaraciones) · nivel 3 · 72/100
 - **Qué es:** Suite PEASS-ng (GPL) con LinPEAS y WinPEAS para privilege escalation enumeration.
 - **Cuándo elegirlo:** Casos: enumerar privesc en una VM Linux de HTB/GOAD; revisar un bastión Windows tras un acceso autorizado.
 - **Requisitos:** nivel 3: preparación sencilla, dominio especializado; C#; API de IA: no.
@@ -31,7 +31,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Sliver (`sliver`)
 
-- **Repo:** https://github.com/BishopFox/sliver · GPL-3.0 · nivel 4 · 68/100 · recomendado en «Frameworks de C2 y post-explotación»
+- **Repo:** https://github.com/BishopFox/sliver · GPL-3.0 · nivel 4 · 67/100 · recomendado en «Frameworks de C2 y post-explotación»
 - **Qué es:** C2 open source de Bishop Fox orientado a red team y emulación autorizada (alternativa a Cobalt Strike de pago).
 - **Cuándo elegirlo:** Casos: montar un C2 de laboratorio con implant Linux/Windows; probar detección de canales C2 en un entorno controlado.
 - **Requisitos:** nivel 4: preparación difícil, dominio especializado; Go, Dockerfile, Makefile, go.mod; API de IA: no.
@@ -86,17 +86,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `nuclei` [16/pruebas], `wazuh` [16/deteccion], `atomic-red-team`
 - **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
 
-### Ligolo-ng (`ligolo-ng`)
-
-- **Repo:** https://github.com/nicocha30/ligolo-ng · GPL-3.0 · nivel 3 · 48/100
-- **Qué es:** Pivoting tunnel GPL-3.
-- **Cuándo elegirlo:** Casos: pivotar a una VLAN de lab tras compromiso; exponer un servicio interno en el ataque autorizado.
-- **Requisitos:** nivel 3: preparación media, dominio especializado; Go, Makefile, go.mod; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/nicocha30/ligolo-ng/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga agent y proxy desde Releases y sigue docs.ligolo.ng en un lab. Éxito: El túnel conecta las redes del ejercicio.
-- **Combina con:** `metasploit`, `sliver`
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
-
 ### Mythic (`mythic`)
 
 - **Repo:** https://github.com/its-a-feature/Mythic · BSD-3-Clause · nivel 4 · 48/100 · alternativa en «Frameworks de C2 y post-explotación»
@@ -108,6 +97,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `caldera`, `wazuh` [16/deteccion]
 - **Alternativas:** `sliver`, `empire`
 - **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
+
+### Ligolo-ng (`ligolo-ng`)
+
+- **Repo:** https://github.com/nicocha30/ligolo-ng · GPL-3.0 · nivel 3 · 47/100
+- **Qué es:** Pivoting tunnel GPL-3.
+- **Cuándo elegirlo:** Casos: pivotar a una VLAN de lab tras compromiso; exponer un servicio interno en el ataque autorizado.
+- **Requisitos:** nivel 3: preparación media, dominio especializado; Go, Makefile, go.mod; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/nicocha30/ligolo-ng/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga agent y proxy desde Releases y sigue docs.ligolo.ng en un lab. Éxito: El túnel conecta las redes del ejercicio.
+- **Combina con:** `metasploit`, `sliver`
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
 
 ### SET (`social-engineer-toolkit`)
 
@@ -166,24 +166,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Certipy (`certipy`)
 
-- **Repo:** https://github.com/ly4k/Certipy · MIT · nivel 3 · 50/100
+- **Repo:** https://github.com/ly4k/Certipy · MIT · nivel 3 · 52/100
 - **Qué es:** Toolkit AD CS de ly4k (MIT).
 - **Cuándo elegirlo:** Casos: enumerar plantillas ESC1-ESC8 en un lab GOAD; pedir un certificado en un dominio de prueba.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python, pyproject.toml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install certipy-ad` — fuente: https://github.com/ly4k/Certipy/wiki/04-%E2%80%90-Installation
 - **Primera prueba propuesta (no ejecutada):** Sigue la wiki de instalación y ejecuta `certipy find` contra un lab AD. Éxito: Listas plantillas y vulnerabilidades AD CS.
 - **Combina con:** `bloodhound`, `impacket`
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
-
-### mimikatz (`mimikatz`)
-
-- **Repo:** https://github.com/gentilkiwi/mimikatz · — · nivel 3 · 49/100
-- **Qué es:** Herramienta de gentilkiwi (CC BY 4.0 según README; sin SPDX en API).
-- **Cuándo elegirlo:** Casos: demostrar dump de LSASS en un lab; enseñar lateral movement con tickets.
-- **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/gentilkiwi/mimikatz/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga el release en una VM Windows de laboratorio sin datos reales y ejecuta un comando de prueba. Éxito: Ves credenciales/tickets del lab.
-- **Combina con:** `bloodhound`, `peass-ng` [16/explotacion-c2]
 - **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
 
 ### Responder (`responder`)
@@ -197,6 +186,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `netexec`, `hashcat` [16/pruebas]
 - **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
 
+### mimikatz (`mimikatz`)
+
+- **Repo:** https://github.com/gentilkiwi/mimikatz · — · nivel 3 · 47/100
+- **Qué es:** Herramienta de gentilkiwi (CC BY 4.0 según README; sin SPDX en API).
+- **Cuándo elegirlo:** Casos: demostrar dump de LSASS en un lab; enseñar lateral movement con tickets.
+- **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/gentilkiwi/mimikatz/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga el release en una VM Windows de laboratorio sin datos reales y ejecuta un comando de prueba. Éxito: Ves credenciales/tickets del lab.
+- **Combina con:** `bloodhound`, `peass-ng` [16/explotacion-c2]
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
+
 ### Rubeus (`rubeus`)
 
 - **Repo:** https://github.com/GhostPack/Rubeus · BSD-3-Clause · nivel 3 · 45/100
@@ -208,9 +208,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `bloodhound`, `impacket`
 - **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
+### Wazuh (`wazuh`)
+
+- **Repo:** https://github.com/wazuh/wazuh · GPL-2.0 + AGPL-3.0 (partes) · nivel 3 · 76/100
+- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.
+- **Cuándo elegirlo:** Casos: vigilar los servidores de tu laboratorio o pyme con alertas centralizadas; auditar cumplimiento (PCI DSS, CIS) y detectar cambios en archivos críticos.
+- **Requisitos:** nivel 3: preparación pesada; C++; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wazuh/wazuh/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Despliega Wazuh en una VM con el asistente o Docker siguiendo su guía rápida e instala un agente en otro equipo. Éxito: El panel muestra el agente conectado y sus primeras alertas.
+- **Combina con:** `crowdsec`, `lynis` [16/defensa], `trivy` [16/nube-contenedores]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La curva de aprendizaje de reglas y decodificadores es alta; empieza con pocas fuentes.
+
 ### CrowdSec (`crowdsec`)
 
-- **Repo:** https://github.com/crowdsecurity/crowdsec · MIT · nivel 2 · 76/100 · recomendado en «Bloqueo de IP por comportamiento»
+- **Repo:** https://github.com/crowdsecurity/crowdsec · MIT · nivel 2 · 75/100 · recomendado en «Bloqueo de IP por comportamiento»
 - **Qué es:** Solución de seguridad de código abierto (MIT) de CrowdSec SAS, con consola y listas premium de pago.
 - **Cuándo elegirlo:** Casos: bloquear ataques de fuerza bruta a SSH o paneles web de tu servidor; proteger un proxy inverso con WAF y lista comunitaria de IP maliciosas.
 - **Requisitos:** nivel 2: preparación media; Go, go.mod; API de IA: no.
@@ -220,20 +231,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `fail2ban`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Compartir señales con la red comunitaria es opcional; revisa qué datos se envían.
 
-### Wazuh (`wazuh`)
-
-- **Repo:** https://github.com/wazuh/wazuh · GPL-2.0 + AGPL-3.0 (partes) · nivel 3 · 75/100
-- **Qué es:** Plataforma de seguridad de código abierto de Wazuh Inc. (GPL-2.0 en su mayor parte, con componentes bajo otras licencias, como AGPL). La empresa vende un servicio en la nube y soporte.
-- **Cuándo elegirlo:** Casos: vigilar los servidores de tu laboratorio o pyme con alertas centralizadas; auditar cumplimiento (PCI DSS, CIS) y detectar cambios en archivos críticos.
-- **Requisitos:** nivel 3: preparación pesada; C++; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wazuh/wazuh/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Despliega Wazuh en una VM con el asistente o Docker siguiendo su guía rápida e instala un agente en otro equipo. Éxito: El panel muestra el agente conectado y sus primeras alertas.
-- **Combina con:** `crowdsec`, `lynis` [16/defensa], `trivy` [16/nube-contenedores]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. La curva de aprendizaje de reglas y decodificadores es alta; empieza con pocas fuentes.
-
 ### osquery (`osquery`)
 
-- **Repo:** https://github.com/osquery/osquery · Apache-2.0 OR GPL-2.0-only · nivel 2 · 72/100
+- **Repo:** https://github.com/osquery/osquery · Apache-2.0 OR GPL-2.0-only · nivel 2 · 73/100
 - **Qué es:** Framework de instrumentación de SO con SQL, usado como agente de visibilidad.
 - **Cuándo elegirlo:** Casos: consultar procesos escuchando puertos en flotas de lab; montar hunts SQL sobre cambios de persistencia.
 - **Requisitos:** nivel 2: preparación media; C++, CMakeLists.txt, Makefile; API de IA: no.
@@ -244,7 +244,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Zeek (`zeek`)
 
-- **Repo:** https://github.com/zeek/zeek · BSD-3-Clause · nivel 4 · 71/100
+- **Repo:** https://github.com/zeek/zeek · BSD-3-Clause · nivel 4 · 72/100
 - **Qué es:** Plataforma open source de análisis de tráfico de red; licencia BSD-like (COPYING) aunque la API marca NOASSERTION.
 - **Cuándo elegirlo:** Casos: generar logs DNS/HTTP de un segmento de lab; investigar un incidente a partir de logs Zeek.
 - **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
@@ -255,7 +255,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### ModSecurity (`modsecurity`)
 
-- **Repo:** https://github.com/owasp-modsecurity/ModSecurity · Apache-2.0 · nivel 4 · 70/100 · recomendado en «WAF compatibles con SecLang y el OWASP CRS»
+- **Repo:** https://github.com/owasp-modsecurity/ModSecurity · Apache-2.0 · nivel 4 · 66/100 · recomendado en «WAF compatibles con SecLang y el OWASP CRS»
 - **Qué es:** Motor de firewall de aplicaciones web (WAF) multiplataforma, hoy bajo la organización OWASP, en su versión libmodsecurity 3.
 - **Cuándo elegirlo:** Casos: proteger una aplicación web con el OWASP CRS en modo detección antes de bloquear; registrar intentos de inyección SQL y XSS para un SOC. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 4: preparación difícil, necesita GPU; C++; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -284,6 +284,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Instala desde https://arkime.com/downloads siguiendo la guía simple. Éxito: UI muestra sesiones capturadas.
 - **Combina con:** `wireshark` [16/pruebas], `suricata`
 
+### OWASP Coraza (`coraza`)
+
+- **Repo:** https://github.com/corazawaf/coraza · Apache-2.0 · nivel 2 · 62/100 · alternativa en «WAF compatibles con SecLang y el OWASP CRS»
+- **Qué es:** Proyecto OWASP de nivel producción: un framework WAF en Go compatible con ModSecurity y el OWASP CRS.
+- **Cuándo elegirlo:** Casos: añadir un WAF con el CRS a un servicio escrito en Go; proteger un Caddy de laboratorio con el módulo de Coraza.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Go, go.mod; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/corazawaf/coraza/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo de uso de Coraza del README en un programa Go de prueba con una regla sencilla. Éxito: La transacción con la carga de prueba queda interrumpida por la regla.
+- **Combina con:** `coreruleset`, `caddy` [22/infraestructura], `traefik` [22/infraestructura]
+- **Alternativas:** `modsecurity`
+
 ### Fail2ban (`fail2ban`)
 
 - **Repo:** https://github.com/fail2ban/fail2ban · GPL-2.0 · nivel 2 · 62/100 · alternativa en «Bloqueo de IP por comportamiento»
@@ -306,20 +317,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Sigue https://docs.suricata.io/en/latest/install.html e instala Suricata en una VM espejo. Éxito: Con tráfico de prueba ves alertas en eve.json o el SIEM.
 - **Combina con:** `wazuh`, `wireshark` [16/pruebas], `zeek`
 
-### OWASP Coraza (`coraza`)
-
-- **Repo:** https://github.com/corazawaf/coraza · Apache-2.0 · nivel 2 · 59/100 · alternativa en «WAF compatibles con SecLang y el OWASP CRS»
-- **Qué es:** Proyecto OWASP de nivel producción: un framework WAF en Go compatible con ModSecurity y el OWASP CRS.
-- **Cuándo elegirlo:** Casos: añadir un WAF con el CRS a un servicio escrito en Go; proteger un Caddy de laboratorio con el módulo de Coraza.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Go, go.mod; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/corazawaf/coraza/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo de uso de Coraza del README en un programa Go de prueba con una regla sencilla. Éxito: La transacción con la carga de prueba queda interrumpida por la regla.
-- **Combina con:** `coreruleset`, `caddy` [22/infraestructura], `traefik` [22/infraestructura]
-- **Alternativas:** `modsecurity`
-
 ### Sigma (`sigma`)
 
-- **Repo:** https://github.com/SigmaHQ/sigma · DRL-1.1 (reglas); especificación de dominio público · nivel 1 · 57/100
+- **Repo:** https://github.com/SigmaHQ/sigma · DRL-1.1 (reglas); especificación de dominio público · nivel 1 · 56/100
 - **Qué es:** Estándar abierto de reglas de detección; especificación en dominio público y reglas bajo Detection Rule License 1.1.
 - **Cuándo elegirlo:** Casos: portar una detección a varios SIEM sin reescribirla; cubrir técnicas ATT&CK con reglas comunitarias.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; API de IA: no.
@@ -328,20 +328,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `wazuh`, `atomic-red-team` [16/explotacion-c2], `crowdsec`, `opencti` [16/inteligencia-amenazas], `osquery`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
-### Shuffle (`shuffle`)
-
-- **Repo:** https://github.com/Shuffle/Shuffle · AGPL-3.0 · nivel 3 · 55/100
-- **Qué es:** SOAR AGPL.
-- **Cuándo elegirlo:** Casos: abrir ticket y enriquecer IOC tras alerta Wazuh; orquestar quarantine en lab.
-- **Requisitos:** nivel 3: SOAR con Docker Compose; flujos visuales; JavaScript, docker-compose.yml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d opensearch backend` — fuente: https://github.com/Shuffle/Shuffle/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Despliega Shuffle según la documentación oficial del repo y crea un workflow de prueba. Éxito: El workflow corre de extremo a extremo.
-- **Combina con:** `wazuh`, `misp` [16/inteligencia-amenazas]
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
-
 ### Security Onion (`securityonion`)
 
-- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 51/100
+- **Repo:** https://github.com/Security-Onion-Solutions/securityonion · Elastic-2.0 · nivel 4 · 53/100
 - **Qué es:** Distro SOC (Elastic License 2.0 en componentes; API NOASSERTION).
 - **Cuándo elegirlo:** Casos: levantar un SOC de lab; entrenar analistas con telemetría realista.
 - **Requisitos:** nivel 4: preparación difícil; Shell; API de IA: no.
@@ -350,9 +339,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `suricata`, `zeek`, `wazuh`
 - **Riesgos y avisos:** Elastic License 2.0 (source-available, no OSI): limita ofrecerlo como servicio gestionado. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION).
 
+### Shuffle (`shuffle`)
+
+- **Repo:** https://github.com/Shuffle/Shuffle · AGPL-3.0 · nivel 3 · 53/100
+- **Qué es:** SOAR AGPL.
+- **Cuándo elegirlo:** Casos: abrir ticket y enriquecer IOC tras alerta Wazuh; orquestar quarantine en lab.
+- **Requisitos:** nivel 3: SOAR con Docker Compose; flujos visuales; JavaScript, docker-compose.yml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker compose up -d opensearch backend` — fuente: https://github.com/Shuffle/Shuffle/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Despliega Shuffle según la documentación oficial del repo y crea un workflow de prueba. Éxito: El workflow corre de extremo a extremo.
+- **Combina con:** `wazuh`, `misp` [16/inteligencia-amenazas]
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
+
 ### Elastic detection-rules (`detection-rules`)
 
-- **Repo:** https://github.com/elastic/detection-rules · Elastic-2.0 · nivel 1 · 48/100
+- **Repo:** https://github.com/elastic/detection-rules · Elastic-2.0 · nivel 1 · 47/100
 - **Qué es:** Detection rules Elastic (Elastic License 2.0).
 - **Cuándo elegirlo:** Casos: importar reglas ATT&CK en un Elastic de lab; adaptar una regla a otro SIEM vía Sigma si aplica.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, Makefile, pyproject.toml; API de IA: no.
@@ -371,17 +371,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Activa la protección de la interfaz y observa únicamente la llegada o salida de un equipo propio conocido. Éxito: El evento aparece en el inventario y la interfaz solo es accesible desde la red autorizada.
 - **Riesgos y avisos:** El instalador modifica servicios del sistema y el escaneo usa permisos elevados. La corrección inicial de mayo fue incompleta; el seguimiento….
 
-### OSV-Scanner (`osv-scanner`)
-
-- **Repo:** https://github.com/google/osv-scanner · Apache-2.0 · nivel 1 · 79/100 · recomendado en «Análisis de dependencias vulnerables (SCA)»
-- **Qué es:** Scanner OSV de Google.
-- **Cuándo elegirlo:** Casos: escanear lockfiles en CI; revisar una imagen de lab.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` — fuente: https://github.com/google/osv-scanner/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` y escanea un repo propio. Éxito: Listas vulnerabilidades OSV.
-- **Combina con:** `trivy`, `grype`
-- **Alternativas:** `dependency-check`, `dep-scan`
-
 ### Trivy (`trivy`)
 
 - **Repo:** https://github.com/aquasecurity/trivy · Apache-2.0 · nivel 1 · 79/100 · recomendado en «Escáneres de vulnerabilidades de contenedores»
@@ -394,19 +383,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Alternativas:** `grype`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. La base de vulnerabilidades se descarga de registros públicos; en entornos aislados hay que preparar una réplica.
 
-### Falco (`falco`)
+### OSV-Scanner (`osv-scanner`)
 
-- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 75/100
-- **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
-- **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
-- **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/falcosecurity/falco/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue https://falco.org/docs/getting-started e instala Falco en un nodo o clúster de laboratorio. Éxito: Al provocar un evento de prueba ves la alerta correspondiente.
-- **Combina con:** `trivy`, `wazuh` [16/deteccion], `crowdsec` [16/deteccion], `grype`
+- **Repo:** https://github.com/google/osv-scanner · Apache-2.0 · nivel 1 · 77/100 · recomendado en «Análisis de dependencias vulnerables (SCA)»
+- **Qué es:** Scanner OSV de Google.
+- **Cuándo elegirlo:** Casos: escanear lockfiles en CI; revisar una imagen de lab.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` — fuente: https://github.com/google/osv-scanner/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest` y escanea un repo propio. Éxito: Listas vulnerabilidades OSV.
+- **Combina con:** `trivy`, `grype`
+- **Alternativas:** `dep-scan`, `dependency-check`
 
 ### Checkov (`checkov`)
 
-- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 74/100
+- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 75/100
 - **Qué es:** Escáner de IaC open source de Bridgecrew/Prisma Cloud para detectar misconfigs antes del despliegue.
 - **Cuándo elegirlo:** Casos: revisar un módulo Terraform antes del apply; bloquear un manifiesto K8s con privilegios excesivos en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, setup.py; API de IA: no.
@@ -414,27 +404,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip3 install checkov` y ejecuta `checkov -d .` en un repo IaC propio. Éxito: Obtienes checks fallidos con archivo y línea.
 - **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`
 
-### Prowler (`prowler`)
+### Falco (`falco`)
 
-- **Repo:** https://github.com/prowler-cloud/prowler · Apache-2.0 · nivel 2 · 71/100
-- **Qué es:** Auditoría de seguridad multi-cloud de Prowler. Open-core: CLI/SDK Apache-2.0 gratuitos; Prowler Cloud y Private Cloud son de pago.
-- **Cuándo elegirlo:** Casos: auditar cuentas AWS de laboratorio contra CIS; generar un informe de posture antes de un ejercicio interno.
-- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install prowler` — fuente: https://github.com/prowler-cloud/prowler/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install prowler` y ejecuta `prowler aws` con credenciales de una cuenta de prueba. Éxito: Obtienes findings con severidad y referencias de cumplimiento.
-- **Combina con:** `trivy`, `semgrep` [16/defensa], `lynis` [16/defensa], `checkov`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
-
-### Syft (`syft`)
-
-- **Repo:** https://github.com/anchore/syft · Apache-2.0 · nivel 1 · 71/100 · recomendado en «Generadores de SBOM»
-- **Qué es:** Generador SBOM de Anchore.
-- **Cuándo elegirlo:** Casos: generar SBOM de una imagen propia; adjuntar SBOM al artefacto de CI.
-- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` — fuente: https://github.com/anchore/syft/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` y ejecuta `syft <imagen>`. Éxito: Obtienes el SBOM.
-- **Combina con:** `grype`, `trivy`
-- **Alternativas:** `cdxgen`
+- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 73/100
+- **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
+- **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
+- **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/falcosecurity/falco/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Sigue https://falco.org/docs/getting-started e instala Falco en un nodo o clúster de laboratorio. Éxito: Al provocar un evento de prueba ves la alerta correspondiente.
+- **Combina con:** `trivy`, `wazuh` [16/deteccion], `crowdsec` [16/deteccion], `grype`
 
 ### Cosign (`cosign`)
 
@@ -445,6 +423,28 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/sigstore/cosign` — fuente: https://github.com/sigstore/cosign/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala Cosign (release o `go install`) y firma una imagen de lab. Éxito: La verificación confirma la firma.
 - **Combina con:** `trivy`, `syft`
+
+### Prowler (`prowler`)
+
+- **Repo:** https://github.com/prowler-cloud/prowler · Apache-2.0 · nivel 2 · 70/100
+- **Qué es:** Auditoría de seguridad multi-cloud de Prowler. Open-core: CLI/SDK Apache-2.0 gratuitos; Prowler Cloud y Private Cloud son de pago.
+- **Cuándo elegirlo:** Casos: auditar cuentas AWS de laboratorio contra CIS; generar un informe de posture antes de un ejercicio interno.
+- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, docker-compose.yml, pyproject.toml; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install prowler` — fuente: https://github.com/prowler-cloud/prowler/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install prowler` y ejecuta `prowler aws` con credenciales de una cuenta de prueba. Éxito: Obtienes findings con severidad y referencias de cumplimiento.
+- **Combina con:** `trivy`, `semgrep` [16/defensa], `lynis` [16/defensa], `checkov`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
+
+### Syft (`syft`)
+
+- **Repo:** https://github.com/anchore/syft · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Generadores de SBOM»
+- **Qué es:** Generador SBOM de Anchore.
+- **Cuándo elegirlo:** Casos: generar SBOM de una imagen propia; adjuntar SBOM al artefacto de CI.
+- **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, Makefile, go.mod; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` — fuente: https://github.com/anchore/syft/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin` y ejecuta `syft <imagen>`. Éxito: Obtienes el SBOM.
+- **Combina con:** `grype`, `trivy`
+- **Alternativas:** `cdxgen`
 
 ### Grype (`grype`)
 
@@ -459,7 +459,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### kube-bench (`kube-bench`)
 
-- **Repo:** https://github.com/aquasecurity/kube-bench · Apache-2.0 · nivel 2 · 56/100
+- **Repo:** https://github.com/aquasecurity/kube-bench · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Auditor CIS K8s de Aqua Security.
 - **Cuándo elegirlo:** Casos: auditar un clúster de lab tras el deploy; integrar CIS check en el pipeline.
 - **Requisitos:** nivel 2: preparación media; Go, Dockerfile, go.mod; API de IA: no.
@@ -469,7 +469,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### ScubaGear (`scubagear`)
 
-- **Repo:** https://github.com/cisagov/ScubaGear · CC0-1.0 · nivel 2 · 53/100
+- **Repo:** https://github.com/cisagov/ScubaGear · CC0-1.0 · nivel 2 · 56/100
 - **Qué es:** Herramienta CISA (CC0-1.0) para posture M365.
 - **Cuándo elegirlo:** Casos: auditar un tenant M365 de lab; preparar evidencia BOD 25-01.
 - **Requisitos:** nivel 2: preparación media; PowerShell; API de IA: no.
@@ -479,7 +479,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Pacu (`pacu`)
 
-- **Repo:** https://github.com/RhinoSecurityLabs/pacu · BSD-3-Clause · nivel 2 · 51/100
+- **Repo:** https://github.com/RhinoSecurityLabs/pacu · BSD-3-Clause · nivel 2 · 52/100
 - **Qué es:** Framework ofensivo AWS.
 - **Cuándo elegirlo:** Casos: enumerar privilegios de una cuenta sandbox; simular escalada IAM en lab.
 - **Requisitos:** nivel 2: preparación media; Python, Dockerfile, Makefile, pyproject.toml; API de IA: no.
@@ -489,7 +489,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### rea (`rea`)
 
-- **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 75/100
+- **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 74/100
 - **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
 - **Cuándo elegirlo:** Casos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node y npm; agente; herramientas nativas solo según formato; programa propio; hardware prerequisites; API de IA: no; Node y npm; agente; herramientas nativas solo según formato; programa propio.
@@ -500,7 +500,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### strix (`strix`)
 
-- **Repo:** https://github.com/usestrix/strix · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Pentesting autónomo con agentes»
+- **Repo:** https://github.com/usestrix/strix · Apache-2.0 · nivel 2 · 71/100 · recomendado en «Pentesting autónomo con agentes»
 - **Qué es:** Herramienta open source de pentesting con agentes de IA autónomos, de usestrix. Licencia Apache-2.0. El README distingue la versión open source de otras opciones en strix.ai.
 - **Cuándo elegirlo:** Casos: Estudiar una revisión de seguridad en laboratorio; Integrar un escaneo autorizado en CI de prueba.
 - **Requisitos:** nivel 2: preparación media; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado; hardware prerequisites; API de IA: depends; Docker activo; modelo con herramientas; objetivo de laboratorio autorizado.
@@ -512,7 +512,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### shannon (`shannon`)
 
-- **Repo:** https://github.com/KeygraphHQ/shannon · AGPL-3.0 · nivel 2 · 63/100 · alternativa en «Pentesting autónomo con agentes»
+- **Repo:** https://github.com/KeygraphHQ/shannon · AGPL-3.0 · nivel 2 · 64/100 · alternativa en «Pentesting autónomo con agentes»
 - **Qué es:** Pentester autónomo con IA para aplicaciones web y APIs, de Keygraph. Licencia AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Evaluar una app propia en un laboratorio; Comparar evidencias y veredictos de una prueba autorizada.
 - **Requisitos:** nivel 2: preparación media; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local; hardware prerequisites; API de IA: depends; Node; dependencias de la guía; objetivo autorizado de laboratorio; código; proveedor o modelo local.
@@ -535,7 +535,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### craft-anything (`craft-anything`)
 
-- **Repo:** https://github.com/storytold/craft-anything · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/storytold/craft-anything · Apache-2.0 · nivel 2 · 61/100
 - **Qué es:** Motor open source en Rust para estudiar cómo funciona un sitio web, una app o un juego y que un agente construya una versión propia en «sala limpia», del equipo ArtCraft (storytold). Licencia dual MIT o Apache-2.0.
 - **Cuándo elegirlo:** Casos: Comprender una implementación propia existente; Comparar comportamiento antes de una reimplementación.
 - **Requisitos:** nivel 2: preparación media; Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba; hardware prerequisites; API de IA: depends; Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba.
@@ -551,19 +551,9 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `claude-code` [20/terminal], `ghidra` [16/reversing], `rea`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Sin alternativas declaradas. Clonar el diseño o el código de terceros puede infringir derechos de autor, marcas o términos de servicio: úsalo solo con…. El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción.
 
-### MobSF (Mobile Security Framework) (`mobsf`)
-
-- **Repo:** https://github.com/MobSF/Mobile-Security-Framework-MobSF · GPL-3.0 · nivel 2 · 72/100
-- **Qué es:** Plataforma de código abierto para evaluar la seguridad de aplicaciones móviles Android, iOS y Windows.
-- **Cuándo elegirlo:** Casos: Revisar la APK de tu propia app antes de publicarla para detectar permisos excesivos, copias de seguridad habilitadas o claves escritas en el código; Practicar con una app de entrenamiento de…. Evítalo si Quieres analizar apps de terceros sin permiso o compartir el servidor en una red sin reforzar su configuración.
-- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware prerequisites; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Con MobSF 4.6.9 publicado solo en 127.0.0.1, sube UnCrackable-Level1.apk, la app de práctica con licencia CC BY-SA 4.0 del repositorio OWASP/mastg (Crackmes/Android/Level_01) Éxito: Al terminar el análisis estático se abre el informe del paquete owasp.mstg.uncrackable1 con su puntuación de seguridad…
-- **Combina con:** `mastg` [16/referencias], `jadx` [16/reversing], `defectdojo`
-
 ### Semgrep (`semgrep`)
 
-- **Repo:** https://github.com/semgrep/semgrep · LGPL-2.1 · nivel 1 · 72/100
+- **Repo:** https://github.com/semgrep/semgrep · LGPL-2.1 · nivel 1 · 73/100
 - **Qué es:** Herramienta de análisis estático rápida y open source para buscar código, encontrar bugs y aplicar normas de seguridad. La edición comunitaria es LGPL-2.1; la empresa Semgrep vende la AppSec Platform con reglas y análisis propietarios.
 - **Cuándo elegirlo:** Casos: Detectar patrones inseguros repetidos; Aplicar reglas de calidad en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python mediante uv o pipx; carpeta de prueba; WSL si tu ruta Windows lo necesita; hardware prerequisites; API de IA: no; Python mediante uv o pipx; carpeta de prueba; WSL si tu ruta Windows lo necesita.
@@ -572,6 +562,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Combina con:** `claude-code` [20/terminal], `security-audit-skill` [16/skills], `strix` [16/agentes], `defending-code-reference-harness` [16/skills], `raddebugger` [16/depuracion], `shannon` [16/agentes]
 - **Alternativas:** `ast-grep`, `sonarqube`, `codeql`
 - **Riesgos y avisos:** Alternativas (elige una): ast-grep. La combinación con defending-code-reference-harness pasa a marcarse por arquitectura. El README documenta plugin de Claude Code; un hallazgo estático necesita revisión y no demuestra por sí solo una vulnerabilidad explotable.
+
+### bla (`bla`)
+
+- **Repo:** https://github.com/qybaihe/bla · MIT · nivel 2 · 71/100
+- **Qué es:** BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Creado en octubre de 2026.
+- **Cuándo elegirlo:** Casos: Estudiar protección de artefactos propios; Evaluar compatibilidad de un endurecimiento con tus pruebas.
+- **Requisitos:** nivel 2: preparación media; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx bla-agents setup` — fuente: https://github.com/qybaihe/bla/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Inspecciona una protección en una copia pequeña y compara comportamiento y diferencias antes de adoptarla Éxito: Puedes identificar qué transforma y qué pruebas conservarían la función original
+- **Combina con:** `rea` [16/agentes], `claude-code` [20/terminal], `frida` [16/reversing]
+- **Riesgos y avisos:** Sin alternativas declaradas. Mide si la ofuscación compensa su coste de mantenimiento. Sus tablas de eficacia son pruebas del autor y no demuestran que el software sea imposible de analizar ni que una transformación preserve todo caso.
 
 ### gosec (`gosec`)
 
@@ -583,9 +584,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** En una carpeta nueva ejecuta go mod init ejemplo y crea main.go que importe crypto/md5 y fmt e imprima md5.Sum([]byte("hola")); después ejecuta gosec ./... Éxito: El informe lista G401 (uso de MD5 o SHA1) y G501 (importación bloqueada de crypto/md5) con archivo y línea, y el…
 - **Combina con:** `osv-scanner` [16/nube-contenedores], `defectdojo`
 
+### MobSF (Mobile Security Framework) (`mobsf`)
+
+- **Repo:** https://github.com/MobSF/Mobile-Security-Framework-MobSF · GPL-3.0 · nivel 2 · 71/100
+- **Qué es:** Plataforma de código abierto para evaluar la seguridad de aplicaciones móviles Android, iOS y Windows.
+- **Cuándo elegirlo:** Casos: Revisar la APK de tu propia app antes de publicarla para detectar permisos excesivos, copias de seguridad habilitadas o claves escritas en el código; Practicar con una app de entrenamiento de…. Evítalo si Quieres analizar apps de terceros sin permiso o compartir el servidor en una red sin reforzar su configuración.
+- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware prerequisites; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Con MobSF 4.6.9 publicado solo en 127.0.0.1, sube UnCrackable-Level1.apk, la app de práctica con licencia CC BY-SA 4.0 del repositorio OWASP/mastg (Crackmes/Android/Level_01) Éxito: Al terminar el análisis estático se abre el informe del paquete owasp.mstg.uncrackable1 con su puntuación de seguridad…
+- **Combina con:** `mastg` [16/referencias], `jadx` [16/reversing], `defectdojo`
+
 ### DefectDojo (`defectdojo`)
 
-- **Repo:** https://github.com/DefectDojo/django-DefectDojo · BSD-3-Clause · nivel 2 · 70/100
+- **Repo:** https://github.com/DefectDojo/django-DefectDojo · BSD-3-Clause · nivel 2 · 69/100
 - **Qué es:** Proyecto insignia de OWASP para gestión unificada de vulnerabilidades y seguridad de aplicaciones (ASPM), con edición comunitaria de código abierto.
 - **Cuándo elegirlo:** Casos: centralizar los informes de Semgrep, ZAP y Trivy de un equipo en un único tablero; medir el tiempo de corrección de hallazgos críticos por producto.
 - **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Python, docker-compose.yml, requirements.txt; API de IA: no.
@@ -595,7 +606,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### OWASP Threat Dragon (`threat-dragon`)
 
-- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 70/100 · recomendado en «Modelado de amenazas»
+- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 68/100 · recomendado en «Modelado de amenazas»
 - **Qué es:** Proyecto OWASP de código abierto para modelado de amenazas con diagramas.
 - **Cuándo elegirlo:** Casos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura.
 - **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, package.json; API de IA: no.
@@ -603,17 +614,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Descarga el instalador de escritorio desde las releases oficiales o la imagen Docker del README y crea un modelo de ejemplo. Éxito: Obtienes un diagrama con amenazas asociadas y un informe exportable.
 - **Combina con:** `asvs` [16/referencias], `cheatsheetseries` [16/referencias], `owasp-top10` [16/referencias]
 - **Alternativas:** `pytm`
-
-### bla (`bla`)
-
-- **Repo:** https://github.com/qybaihe/bla · MIT · nivel 2 · 69/100
-- **Qué es:** BLA (Blind LLM Agents), servidor MCP y CLI de defensa para proteger releases de software frente a agentes de ingeniería inversa con IA, como REA. Lo crea @qybaihe. Licencia MIT. Creado en octubre de 2026.
-- **Cuándo elegirlo:** Casos: Estudiar protección de artefactos propios; Evaluar compatibilidad de un endurecimiento con tus pruebas.
-- **Requisitos:** nivel 2: preparación media; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o >=24 recomendado; cliente; copias de artefactos de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx bla-agents setup` — fuente: https://github.com/qybaihe/bla/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Inspecciona una protección en una copia pequeña y compara comportamiento y diferencias antes de adoptarla Éxito: Puedes identificar qué transforma y qué pruebas conservarían la función original
-- **Combina con:** `rea` [16/agentes], `claude-code` [20/terminal], `frida` [16/reversing]
-- **Riesgos y avisos:** Sin alternativas declaradas. Mide si la ofuscación compensa su coste de mantenimiento. Sus tablas de eficacia son pruebas del autor y no demuestran que el software sea imposible de analizar ni que una transformación preserve todo caso.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

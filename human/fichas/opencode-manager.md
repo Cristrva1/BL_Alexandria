@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 44/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 44/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,7 +46,7 @@ Grupo **Gestores de sesiones de agentes de código**: opencode-manager ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [T3 Code](t3code.md) ⭐ recomendado | 72 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
+| 1 | [T3 Code](t3code.md) ⭐ recomendado | 74 | Si quieres controlar desde el navegador, el móvil o el escritorio sesiones de distintos agentes de código que corren en tu máquina. |
 | 2 | **opencode-manager** (esta ficha) | 44 | Si usas OpenCode y quieres gestionarlo a distancia con Git, terminal y tareas programadas. |
 
 ## Acceso, coste y equipo

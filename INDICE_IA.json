@@ -2402,7 +2402,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-automatizacion-por-eventos-auto-hospedada"
   },
@@ -2450,7 +2450,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 81,
+   "puntuacion": 80,
    "complejidad": 2,
    "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
   },
@@ -2492,7 +2492,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -2529,7 +2529,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-automatizacion-por-eventos-auto-hospedada"
   },
@@ -2613,7 +2613,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
   },
@@ -2653,7 +2653,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
   },
@@ -2693,7 +2693,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 2
   },
   {
@@ -2731,7 +2731,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
   },
@@ -2768,7 +2768,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -2810,7 +2810,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 57,
    "complejidad": 3,
    "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
   },
@@ -2850,7 +2850,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1,
    "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
   },
@@ -2871,7 +2871,7 @@
     "python"
    ],
    "stars": 567,
-   "gh": "Hainrixz/whatsapp-agentkit",
+   "gh": "soyenriquerocha/whatsapp-agentkit",
    "lib": false,
    "pick": false,
    "one": "Instrucciones y scripts que guían a Claude Code para construir un bot de WhatsApp; el bot resultante necesita sus propios proveedores y credenciales.",
@@ -2888,7 +2888,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 41,
+   "puntuacion": 40,
    "complejidad": 2
   },
   {
@@ -2924,7 +2924,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 48,
    "complejidad": 2
   },
   {
@@ -3001,7 +3001,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 3,
    "grupo": "g-crm-y-erp-auto-hospedados"
   },
@@ -3047,7 +3047,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 79,
    "complejidad": 3,
    "grupo": "g-crm-y-erp-auto-hospedados"
   },
@@ -3084,7 +3084,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 72,
    "complejidad": 3,
    "grupo": "g-crm-y-erp-auto-hospedados"
   },
@@ -3152,12 +3152,14 @@
    "doc": "human/fichas/novu.md",
    "github_id": 400215964,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 2
   },
   {
@@ -3186,7 +3188,9 @@
    "doc": "human/fichas/listmonk.md",
    "github_id": 193833307,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
@@ -3220,7 +3224,9 @@
    "github_id": 12204147,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "no_api"
    ],
@@ -3266,7 +3272,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 1,
    "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
   },
@@ -3310,7 +3316,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 74,
    "complejidad": 2,
    "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
   },
@@ -3353,7 +3359,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 3,
    "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
   },
@@ -3395,7 +3401,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
   },
@@ -3437,7 +3443,7 @@
     "claude"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 1
   },
   {
@@ -3479,7 +3485,7 @@
     "claude"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3560,7 +3566,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 50,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3605,7 +3611,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3707,7 +3713,7 @@
     "agents"
    ],
    "stars": 37188,
-   "gh": "VoltAgent/awesome-agent-skills",
+   "gh": "VoltAgent/claude-code-skills",
    "lib": false,
    "pick": false,
    "one": "Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe, Supabase...) y de la comunidad, para varios agentes.",
@@ -3727,7 +3733,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 52,
    "complejidad": 1,
    "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
   },
@@ -3767,7 +3773,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
   },
@@ -3806,7 +3812,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -3849,7 +3855,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1,
    "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
   },
@@ -3892,7 +3898,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
   },
@@ -3967,7 +3973,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 71,
    "complejidad": 1
   },
   {
@@ -4050,7 +4056,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-desarrollo-guiado-por-especificaciones"
   },
@@ -4092,7 +4098,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 70,
    "complejidad": 1
   },
   {
@@ -4172,7 +4178,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 1,
    "grupo": "g-skills-para-quitar-el-tono-de-ia-a-los-textos"
   },
@@ -4254,7 +4260,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 1
   },
   {
@@ -4296,7 +4302,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 1
   },
   {
@@ -4334,7 +4340,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 36,
+   "puntuacion": 37,
    "complejidad": 2
   },
   {
@@ -4416,7 +4422,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-colecciones-de-prompts"
   },
@@ -4457,7 +4463,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 67,
    "complejidad": 1,
    "grupo": "g-colecciones-de-prompts"
   },
@@ -4535,7 +4541,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-cursos-de-microsoft-para-principiantes"
   },
@@ -4578,7 +4584,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 67,
    "complejidad": 1,
    "grupo": "g-cursos-de-microsoft-para-principiantes"
   },
@@ -4799,7 +4805,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 47,
    "complejidad": 1
   },
   {
@@ -4837,7 +4843,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -4875,7 +4881,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 44,
+   "puntuacion": 43,
    "complejidad": 1
   },
   {
@@ -4926,7 +4932,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 82,
+   "puntuacion": 77,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -4978,7 +4984,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -5026,7 +5032,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -5074,7 +5080,7 @@
    ],
    "desc": "Agente de terminal de Google. Su aviso actual diferencia el acceso empresarial de Gemini Code Assist, Antigravity CLI para usuarios individuales y Gemini API CLI para llamadas sin estado. Revisa esa distinción antes de instalar o asumir una cuota gratuita.",
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -5165,7 +5171,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-agentes-de-codigo-en-el-editor"
   },
@@ -5207,7 +5213,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -5256,7 +5262,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -5298,7 +5304,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 74,
    "complejidad": 1,
    "grupo": "g-gestores-de-sesiones-de-agentes-de-codigo"
   },
@@ -5384,7 +5390,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-agentes-que-resuelven-issues-de-software"
   },
@@ -5424,7 +5430,9 @@
    "github_id": 676672661,
    "starred_by": "Cristrva1",
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -5464,13 +5472,15 @@
    "github_id": 552661142,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 80,
+   "puntuacion": 81,
    "complejidad": 2,
    "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
   },
@@ -5504,7 +5514,9 @@
    "github_id": 710601088,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5512,7 +5524,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-python"
   },
@@ -5556,7 +5568,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 61,
    "complejidad": 2,
    "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
   },
@@ -5593,7 +5605,9 @@
    "doc": "human/fichas/agno.md",
    "github_id": 488641606,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5601,7 +5615,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-frameworks-de-agentes-en-python"
   },
@@ -5636,13 +5650,15 @@
    "doc": "human/fichas/dspy.md",
    "github_id": 587050620,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -5675,7 +5691,9 @@
    "github_id": 1027384981,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5725,7 +5743,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-python"
   },
@@ -5759,13 +5777,15 @@
    "doc": "human/fichas/smolagents.md",
    "github_id": 898968194,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 57,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-python"
   },
@@ -5801,7 +5821,9 @@
    "doc": "human/fichas/haystack.md",
    "github_id": 221654678,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -5810,7 +5832,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 2,
    "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
   },
@@ -5845,12 +5867,14 @@
    "doc": "human/fichas/adk-python.md",
    "github_id": 958830659,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-python"
   },
@@ -5887,7 +5911,9 @@
    "doc": "human/fichas/pydantic-ai.md",
    "github_id": 818331198,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -5922,14 +5948,16 @@
    "doc": "human/fichas/ag2.md",
    "github_id": 886912514,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
    ],
    "desc": "AG2 v1 utiliza import ag2 y su propia arquitectura de agentes y redes. Los proyectos con ConversableAgent, GroupChat e import autogen deben seguir la distribución ag2-classic y su documentación de migración.",
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -6009,7 +6037,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-typescript"
   },
@@ -6055,7 +6083,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-typescript"
   },
@@ -6086,7 +6114,9 @@
    "doc": "human/fichas/agent-framework.md",
    "github_id": 974445592,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6095,7 +6125,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -6126,14 +6156,16 @@
    "github_id": 741100585,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-frameworks-de-agentes-en-typescript"
   },
@@ -6170,7 +6202,9 @@
    "doc": "human/fichas/sim.md",
    "github_id": 912559512,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6179,7 +6213,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-builders-visuales-de-agentes"
   },
@@ -6214,7 +6248,9 @@
    "doc": "human/fichas/autogpt.md",
    "github_id": 614765452,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6223,7 +6259,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 3,
    "grupo": "g-builders-visuales-de-agentes"
   },
@@ -6266,7 +6302,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-builders-visuales-de-agentes"
   },
@@ -6300,7 +6336,9 @@
    "github_id": 599320067,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -6309,7 +6347,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-builders-visuales-de-agentes"
   },
@@ -6389,7 +6427,9 @@
    "github_id": 1024554267,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "codex",
@@ -6397,7 +6437,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 77,
    "complejidad": 2,
    "grupo": "g-asistentes-personales-autonomos"
   },
@@ -6427,7 +6467,9 @@
    "github_id": 995029641,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6437,7 +6479,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 73,
    "complejidad": 3
   },
   {
@@ -6472,7 +6514,9 @@
    "github_id": 1124219907,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "estudiar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6512,7 +6556,9 @@
    "github_id": 1133707766,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -6520,7 +6566,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 55,
    "complejidad": 2,
    "grupo": "g-paneles-para-coordinar-equipos-de-agentes"
   },
@@ -6553,14 +6599,16 @@
    "github_id": 1215974868,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 47,
    "complejidad": 1,
    "grupo": "g-asistentes-personales-autonomos"
   },
@@ -6724,7 +6772,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 65,
    "complejidad": 2,
    "grupo": "g-agentes-de-investigacion-autonoma"
   },
@@ -6766,7 +6814,7 @@
     "claude"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 73,
    "complejidad": 1
   },
   {
@@ -6796,7 +6844,9 @@
    "doc": "human/fichas/e2b.md",
    "github_id": 609539715,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api"
    ],
@@ -6833,12 +6883,14 @@
    "github_id": 1182547092,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 65,
    "complejidad": 3,
    "grupo": "g-sandboxes-para-agentes"
   },
@@ -6882,7 +6934,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 2,
    "grupo": "g-sandboxes-para-agentes"
   },
@@ -6917,7 +6969,9 @@
    "github_id": 978411532,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "api"
    ],
@@ -6986,12 +7040,14 @@
    "github_id": 1104332987,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 3
   },
   {
@@ -7019,12 +7075,14 @@
    "github_id": 1102157650,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 40,
+   "puntuacion": 38,
    "complejidad": 2
   },
   {
@@ -7053,7 +7111,9 @@
    "github_id": 984096689,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -7103,7 +7163,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm"
   },
@@ -7143,7 +7203,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -7185,7 +7245,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 69,
    "complejidad": 2,
    "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm"
   },
@@ -7221,7 +7281,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 77,
+   "puntuacion": 74,
    "complejidad": 2
   },
   {
@@ -7255,7 +7315,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-crawlee-node-js-y-python"
   },
@@ -7331,7 +7391,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 2,
    "grupo": "g-crawlee-node-js-y-python"
   },
@@ -7417,7 +7477,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 2,
    "grupo": "g-scraping-guiado-por-llm"
   },
@@ -7491,7 +7551,9 @@
    "doc": "human/fichas/stagehand.md",
    "github_id": 776908852,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -7535,7 +7597,9 @@
    "github_id": 881458615,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7545,7 +7609,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-agentes-que-navegan-la-web"
   },
@@ -7623,7 +7687,9 @@
    "doc": "human/fichas/puppeteer.md",
    "github_id": 90796663,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7631,7 +7697,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2,
    "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
   },
@@ -7659,7 +7725,9 @@
    "doc": "human/fichas/lightpanda.md",
    "github_id": 598667202,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7702,7 +7770,9 @@
    "doc": "human/fichas/selenium.md",
    "github_id": 7613257,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api"
    ],
@@ -7743,14 +7813,16 @@
    "doc": "human/fichas/skyvern.md",
    "github_id": 764723738,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-agentes-que-navegan-la-web"
   },
@@ -7784,7 +7856,9 @@
    "github_id": 1213049020,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7792,7 +7866,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 1,
    "grupo": "g-agentes-que-navegan-la-web"
   },
@@ -7823,7 +7897,9 @@
    "github_id": 273562379,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -7831,7 +7907,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1,
    "grupo": "g-clis-de-navegador-para-agentes"
   },
@@ -7868,7 +7944,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -7906,7 +7982,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 1
   },
   {
@@ -7948,7 +8024,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 1
   },
   {
@@ -8032,7 +8108,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 1
   },
   {
@@ -8069,7 +8145,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 1
   },
   {
@@ -8098,7 +8174,9 @@
    "doc": "human/fichas/yt-dlp.md",
    "github_id": 307260205,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "video"
+   ],
    "routes": [
     "no_api"
    ],
@@ -8131,7 +8209,9 @@
    "doc": "human/fichas/instaloader.md",
    "github_id": 61200117,
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "investigar"
+   ],
    "routes": [
     "no_api"
    ],
@@ -8174,7 +8254,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-sdks-de-mcp-en-python"
   },
@@ -8252,7 +8332,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-sdks-de-mcp-en-python"
   },
@@ -8288,7 +8368,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -8326,7 +8406,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-sdks-de-mcp-en-typescript"
   },
@@ -8368,7 +8448,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 78,
    "complejidad": 1
   },
   {
@@ -8412,7 +8492,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-servidores-mcp-de-navegador"
   },
@@ -8494,7 +8574,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 75,
    "complejidad": 1,
    "grupo": "g-servidores-mcp-de-navegador"
   },
@@ -8536,7 +8616,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 1
   },
   {
@@ -8622,7 +8702,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 1
   },
   {
@@ -8663,7 +8743,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 53,
    "complejidad": 1
   },
   {
@@ -8704,7 +8784,7 @@
    ],
    "desc": "Colección del programa Neo4j Labs, mantenida por el equipo Field GenAI, con servidores para Cypher, memoria, modelado y Aura. Los autores advierten que no tiene SLA ni garantías de compatibilidad del equipo de producto y enlazan un repositorio distinto para el servidor oficial de producto.",
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 2,
    "grupo": "g-servidores-mcp-de-neo4j"
   },
@@ -8741,7 +8821,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 63,
    "complejidad": 1
   },
   {
@@ -8815,7 +8895,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -8851,7 +8931,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 41,
    "complejidad": 1
   },
   {
@@ -8887,7 +8967,7 @@
    ],
    "desc": "Reúne servidores MCP de servicios Google y ejemplos de despliegue. Sirve para elegir una conexión y revisar sus credenciales y costes. No es el repositorio de la especificación general de MCP.",
    "source_archived": false,
-   "puntuacion": 39,
+   "puntuacion": 40,
    "complejidad": 1
   },
   {
@@ -8934,7 +9014,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 76,
    "complejidad": 1,
    "grupo": "g-memoria-persistente-para-agentes-de-codigo"
   },
@@ -8968,7 +9048,9 @@
    "github_id": 656099147,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -8977,7 +9059,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9006,7 +9088,9 @@
    "github_id": 1201656210,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9052,7 +9136,9 @@
    "doc": "human/fichas/cognee.md",
    "github_id": 679343504,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9062,7 +9148,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9098,7 +9184,9 @@
    "doc": "human/fichas/graphiti.md",
    "github_id": 840056306,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -9107,7 +9195,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9139,7 +9227,9 @@
    "doc": "human/fichas/supermemory.md",
    "github_id": 764287615,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "claude",
     "codex",
@@ -9148,7 +9238,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 1,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9194,7 +9284,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 54,
    "complejidad": 2,
    "grupo": "g-memoria-persistente-para-agentes-de-codigo"
   },
@@ -9230,13 +9320,15 @@
    "doc": "human/fichas/letta.md",
    "github_id": 1082960574,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -9282,7 +9374,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-memoria-persistente-para-agentes-de-codigo"
   },
@@ -9326,7 +9418,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 82,
+   "puntuacion": 80,
    "complejidad": 3,
    "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
   },
@@ -9369,7 +9461,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
   },
@@ -9410,7 +9502,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
   },
@@ -9493,7 +9585,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 63,
    "complejidad": 1,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -9535,7 +9627,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 76,
    "complejidad": 3,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -9574,7 +9666,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -9616,7 +9708,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -9657,7 +9749,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 61,
    "complejidad": 2,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -9726,13 +9818,15 @@
    "github_id": 599547518,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 78,
    "complejidad": 3,
    "grupo": "g-servidores-de-inferencia-de-alto-rendimiento"
   },
@@ -9766,7 +9860,9 @@
    "github_id": 671269505,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9775,7 +9871,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 73,
    "complejidad": 2,
    "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
   },
@@ -9807,13 +9903,15 @@
    "doc": "human/fichas/sglang.md",
    "github_id": 740303686,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 70,
    "complejidad": 3,
    "grupo": "g-servidores-de-inferencia-de-alto-rendimiento"
   },
@@ -9845,7 +9943,9 @@
    "github_id": 1129940957,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9854,7 +9954,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-compactar-contexto-y-tokens"
   },
@@ -9892,14 +9992,16 @@
    "doc": "human/fichas/promptfoo.md",
    "github_id": 633927609,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 80,
    "complejidad": 1,
    "grupo": "g-evaluacion-y-pruebas-de-llm"
   },
@@ -9935,7 +10037,9 @@
    "github_id": 642497346,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9977,7 +10081,9 @@
    "doc": "human/fichas/mlflow.md",
    "github_id": 136202695,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -9985,7 +10091,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 1,
    "grupo": "g-observabilidad-y-trazas-de-llm"
   },
@@ -10015,12 +10121,14 @@
    "github_id": 100401612,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 2
   },
   {
@@ -10051,7 +10159,9 @@
    "doc": "human/fichas/opik.md",
    "github_id": 638951438,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10061,7 +10171,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-observabilidad-y-trazas-de-llm"
   },
@@ -10094,14 +10204,16 @@
    "doc": "human/fichas/deepeval.md",
    "github_id": 676829188,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-evaluacion-y-pruebas-de-llm"
   },
@@ -10135,7 +10247,9 @@
    "doc": "human/fichas/ragas.md",
    "github_id": 637924634,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
@@ -10172,7 +10286,9 @@
    "doc": "human/fichas/phoenix.md",
    "github_id": 564072810,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10182,7 +10298,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-observabilidad-y-trazas-de-llm"
   },
@@ -10212,12 +10328,14 @@
    "github_id": 629494390,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-24",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -10257,7 +10375,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
   },
@@ -10303,7 +10421,7 @@
    ],
    "desc": "Permite consultar símbolos y relaciones de una base de código desde distintos agentes. El análisis de código es determinista y local; documentos, PDFs, imágenes y video requieren la ruta semántica y sus dependencias. Ofrece adaptadores documentados para Claude Code, Codex y Antigravity.",
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 73,
    "complejidad": 2,
    "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
   },
@@ -10348,7 +10466,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
   },
@@ -10397,7 +10515,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
   },
@@ -10470,7 +10588,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -10509,7 +10627,7 @@
     "claude"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 1
   },
   {
@@ -10623,7 +10741,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 51,
+   "puntuacion": 50,
    "complejidad": 3
   },
   {
@@ -10657,7 +10775,9 @@
    "github_id": 725205304,
    "starred_by": "Cristrva1",
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -10666,7 +10786,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 81,
+   "puntuacion": 82,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -10695,7 +10815,9 @@
    "doc": "human/fichas/transformers.md",
    "github_id": 155220641,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10731,7 +10853,9 @@
    "doc": "human/fichas/pytorch.md",
    "github_id": 65600975,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
@@ -10770,13 +10894,15 @@
    "doc": "human/fichas/llama-factory.md",
    "github_id": 646410686,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 60,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -10804,13 +10930,15 @@
    "doc": "human/fichas/peft.md",
    "github_id": 570384908,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 3
   },
   {
@@ -10837,13 +10965,15 @@
    "doc": "human/fichas/trl.md",
    "github_id": 250510075,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 3
   },
   {
@@ -10884,7 +11014,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 1,
    "grupo": "g-aprender-llm-desde-cero"
   },
@@ -10924,7 +11054,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 74,
    "complejidad": 1,
    "grupo": "g-aprender-llm-desde-cero"
   },
@@ -11031,7 +11161,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 45,
+   "puntuacion": 42,
    "complejidad": 1
   },
   {
@@ -11060,7 +11190,9 @@
    "github_id": 793784055,
    "starred_by": "Cristrva1",
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "datos"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -11095,7 +11227,9 @@
    "doc": "human/fichas/deepseek-v3.md",
    "github_id": 908531752,
    "added_at": "2026-11-15",
-   "goals": [],
+   "goals": [
+    "local"
+   ],
    "routes": [
     "no_api",
     "local_model",
@@ -11129,14 +11263,16 @@
    "github_id": 910176789,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "3d"
+   ],
    "routes": [
     "no_api",
     "local_model",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 63,
    "complejidad": 3
   },
   {
@@ -11175,7 +11311,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 44,
+   "puntuacion": 46,
    "complejidad": 1
   },
   {
@@ -11202,12 +11338,14 @@
    "doc": "human/fichas/cli.md",
    "github_id": 212613049,
    "added_at": "2026-08-23",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 76,
    "complejidad": 1
   },
   {
@@ -11235,7 +11373,9 @@
    "github_id": 307213173,
    "starred_by": "Cristrva1",
    "added_at": "2026-06-23",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "api"
    ],
@@ -11277,7 +11417,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-procesamiento-de-datos-tabulares"
   },
@@ -11358,7 +11498,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-procesamiento-de-datos-tabulares"
   },
@@ -11395,7 +11535,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 55,
    "complejidad": 1
   },
   {
@@ -11442,7 +11582,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 85,
+   "puntuacion": 84,
    "complejidad": 1,
    "grupo": "g-motores-para-correr-llm-en-local"
   },
@@ -11485,7 +11625,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 79,
    "complejidad": 2,
    "grupo": "g-motores-para-correr-llm-en-local"
   },
@@ -11567,7 +11707,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -11740,7 +11880,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-interfaces-de-chat-con-llm"
   },
@@ -11929,7 +12069,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-interfaces-de-chat-con-llm"
   },
@@ -11979,7 +12119,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 78,
    "complejidad": 1,
    "grupo": "g-workspaces-privados-con-documentos-y-chat"
   },
@@ -12191,7 +12331,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-alternativas-a-notebooklm"
   },
@@ -12276,7 +12416,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 55,
    "complejidad": 2
   },
   {
@@ -12317,7 +12457,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 52,
    "complejidad": 1
   },
   {
@@ -12359,7 +12499,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-bibliotecas-de-componentes-react"
   },
@@ -12443,7 +12583,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-bibliotecas-de-componentes-react"
   },
@@ -12484,7 +12624,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 57,
    "complejidad": 2,
    "grupo": "g-componentes-animados-para-react"
   },
@@ -12563,7 +12703,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-bibliotecas-de-componentes-react"
   },
@@ -12634,7 +12774,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 55,
    "complejidad": 2,
    "grupo": "g-componentes-animados-para-react"
   },
@@ -12670,7 +12810,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -12707,7 +12847,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -12743,7 +12883,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 76,
+   "puntuacion": 78,
    "complejidad": 2
   },
   {
@@ -12856,7 +12996,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-animacion-web-en-javascript"
   },
@@ -12934,7 +13074,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 76,
+   "puntuacion": 77,
    "complejidad": 2
   },
   {
@@ -12972,7 +13112,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 53,
    "complejidad": 2,
    "grupo": "g-animacion-web-en-javascript"
   },
@@ -13012,7 +13152,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 1,
    "grupo": "g-pizarras-y-diagramas-a-mano-alzada"
   },
@@ -13056,7 +13196,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 76,
    "complejidad": 2,
    "grupo": "g-editores-visuales-de-diseno-con-ia"
   },
@@ -13094,7 +13234,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 3
   },
   {
@@ -13176,7 +13316,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-editores-visuales-de-diseno-con-ia"
   },
@@ -13211,7 +13351,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -13252,7 +13392,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-componentes-de-chat-y-copilotos-para-react"
   },
@@ -13295,7 +13435,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 61,
    "complejidad": 2,
    "grupo": "g-de-diseno-o-captura-a-codigo"
   },
@@ -13334,7 +13474,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -13373,7 +13513,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-componentes-de-chat-y-copilotos-para-react"
   },
@@ -13418,7 +13558,7 @@
     "review"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 50,
    "complejidad": 2,
    "grupo": "g-de-diseno-o-captura-a-codigo"
   },
@@ -13460,7 +13600,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -13504,7 +13644,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 74,
    "complejidad": 1,
    "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
   },
@@ -13549,7 +13689,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 1,
    "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
   },
@@ -13595,7 +13735,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
   },
@@ -13635,7 +13775,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -13672,7 +13812,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -13710,7 +13850,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 71,
    "complejidad": 1,
    "grupo": "g-analitica-web-auto-hospedada"
   },
@@ -13751,7 +13891,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 70,
    "complejidad": 3
   },
   {
@@ -13827,7 +13967,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 61,
    "complejidad": 2,
    "grupo": "g-analitica-web-auto-hospedada"
   },
@@ -13867,7 +14007,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 82,
+   "puntuacion": 84,
    "complejidad": 2,
    "grupo": "g-bi-y-dashboards"
   },
@@ -13987,7 +14127,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 2,
    "grupo": "g-bi-y-dashboards"
   },
@@ -14140,7 +14280,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-librerias-de-graficos"
   },
@@ -14179,7 +14319,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-librerias-de-graficos"
   },
@@ -14260,7 +14400,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-apps-web-de-datos-en-python"
   },
@@ -14305,7 +14445,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 76,
+   "puntuacion": 77,
    "complejidad": 2,
    "grupo": "g-apps-web-de-datos-en-python"
   },
@@ -14419,7 +14559,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -14538,7 +14678,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 57,
    "complejidad": 2,
    "grupo": "g-interfaces-de-creacion-de-imagenes"
   },
@@ -14649,7 +14789,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 69,
    "complejidad": 2
   },
   {
@@ -14720,7 +14860,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 40,
    "complejidad": 2
   },
   {
@@ -14945,7 +15085,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 3
   },
   {
@@ -15016,7 +15156,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 80,
    "complejidad": 2
   },
   {
@@ -15138,7 +15278,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-transcripcion-con-whisper"
   },
@@ -15178,7 +15318,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 2,
    "grupo": "g-transcripcion-con-whisper"
   },
@@ -15383,7 +15523,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15423,7 +15563,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 59,
    "complejidad": 3
   },
   {
@@ -15540,7 +15680,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 60,
    "complejidad": 3,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15581,7 +15721,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 52,
    "complejidad": 2,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -15666,7 +15806,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 2,
    "grupo": "g-tts-ligero-y-rapido"
   },
@@ -15754,7 +15894,9 @@
    "doc": "human/fichas/livekit-agents.md",
    "github_id": 707441527,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -15764,7 +15906,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 70,
    "complejidad": 2,
    "grupo": "g-agentes-de-voz-en-tiempo-real"
   },
@@ -15805,7 +15947,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -15885,7 +16027,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-editores-de-video"
   },
@@ -16002,7 +16144,7 @@
    ],
    "desc": "Combina reconocimiento de voz, alineación, traducción, segmentación y doblaje. La ruta revisada utiliza Qwen3-ASR y ForcedAligner localmente por defecto; traducción y TTS tienen requisitos y costes distintos según proveedor.",
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 63,
    "complejidad": 2
   },
   {
@@ -16045,7 +16187,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -16092,7 +16234,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 76,
    "complejidad": 1,
    "grupo": "g-video-y-escenas-por-codigo"
   },
@@ -16133,7 +16275,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 41,
    "complejidad": 1
   },
   {
@@ -16171,7 +16313,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 52,
    "complejidad": 2,
    "grupo": "g-animaciones-matematicas-manim"
   },
@@ -16219,7 +16361,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 2,
    "grupo": "g-video-y-escenas-por-codigo"
   },
@@ -16300,7 +16442,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 43,
    "complejidad": 2
   },
   {
@@ -16390,7 +16532,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-skills-y-flujos-de-produccion-de-video"
   },
@@ -16438,7 +16580,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-generacion-automatica-de-videos-cortos"
   },
@@ -16482,7 +16624,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 3,
    "grupo": "g-modelos-abiertos-de-video-generativo"
   },
@@ -16525,7 +16667,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 53,
    "complejidad": 3,
    "grupo": "g-modelos-abiertos-de-video-generativo"
   },
@@ -16574,7 +16716,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -16608,13 +16750,15 @@
    "doc": "human/fichas/audiocraft.md",
    "github_id": 650945129,
    "added_at": "2026-11-10",
-   "goals": [],
+   "goals": [
+    "musica"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 51,
    "complejidad": 2,
    "grupo": "g-generacion-de-musica"
   },
@@ -16662,7 +16806,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 79,
    "complejidad": 2,
    "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
   },
@@ -16700,7 +16844,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -16744,7 +16888,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 69,
    "complejidad": 2,
    "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
   },
@@ -16857,7 +17001,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -16897,7 +17041,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
   },
@@ -16975,7 +17119,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 1
   },
   {
@@ -17012,7 +17156,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 1,
    "grupo": "g-ocr-de-documentos"
   },
@@ -17215,7 +17359,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 55,
    "complejidad": 1,
    "grupo": "g-suites-de-herramientas-pdf"
   },
@@ -17370,7 +17514,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 2,
    "grupo": "g-presentaciones-desde-markdown"
   },
@@ -17408,7 +17552,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 49,
    "complejidad": 1,
    "grupo": "g-presentaciones-desde-markdown"
   },
@@ -17455,7 +17599,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 1,
    "grupo": "g-generacion-de-presentaciones-con-ia"
   },
@@ -17495,7 +17639,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 80,
    "complejidad": 2,
    "grupo": "g-diagramas-como-codigo"
   },
@@ -17587,7 +17731,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 3,
    "grupo": "g-reservas-y-citas"
   },
@@ -17624,7 +17768,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 3
   },
   {
@@ -17661,7 +17805,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 47,
    "complejidad": 2,
    "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
   },
@@ -17702,7 +17846,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 1
   },
   {
@@ -17746,7 +17890,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -17820,7 +17964,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 39,
+   "puntuacion": 38,
    "complejidad": 1
   },
   {
@@ -17862,7 +18006,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 30,
+   "puntuacion": 32,
    "complejidad": 1
   },
   {
@@ -17902,7 +18046,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 50,
+   "puntuacion": 48,
    "complejidad": 1
   },
   {
@@ -17941,7 +18085,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1
   },
   {
@@ -18062,7 +18206,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -18152,7 +18296,7 @@
     "review"
    ],
    "source_archived": false,
-   "puntuacion": 34,
+   "puntuacion": 33,
    "complejidad": 1
   },
   {
@@ -18190,7 +18334,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -18317,7 +18461,9 @@
    "doc": "human/fichas/agent-desktop.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18325,7 +18471,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -18353,13 +18499,15 @@
    "doc": "human/fichas/hermes-agent-self-evolution.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "skills"
+   ],
    "routes": [
     "claude",
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 34,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -18401,7 +18549,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -18449,7 +18597,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 2,
    "grupo": "g-agentes-de-investigacion-autonoma"
   },
@@ -18485,7 +18633,9 @@
    "doc": "human/fichas/metagpt.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "local_model",
     "api"
@@ -18536,7 +18686,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 50,
+   "puntuacion": 48,
    "complejidad": 2,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -18571,7 +18721,9 @@
    "doc": "human/fichas/nodeterm.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "programar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18581,7 +18733,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 2
   },
   {
@@ -18664,7 +18816,9 @@
    "doc": "human/fichas/paperclip.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18672,7 +18826,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 3,
    "grupo": "g-paneles-para-coordinar-equipos-de-agentes"
   },
@@ -18701,7 +18855,9 @@
    "doc": "human/fichas/social-media-agent.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "routes": [
     "api"
    ],
@@ -18736,7 +18892,9 @@
    "doc": "human/fichas/agent-browser.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -18744,7 +18902,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 65,
    "complejidad": 1,
    "grupo": "g-clis-de-navegador-para-agentes"
   },
@@ -18782,7 +18940,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 43,
+   "puntuacion": 44,
    "complejidad": 1
   },
   {
@@ -18866,7 +19024,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 27,
+   "puntuacion": 38,
    "complejidad": 2
   },
   {
@@ -19025,7 +19183,9 @@
    "doc": "human/fichas/rtk.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "skills"
+   ],
    "routes": [
     "no_api",
     "claude",
@@ -19034,7 +19194,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 67,
    "complejidad": 1,
    "grupo": "g-compactar-contexto-y-tokens"
   },
@@ -19068,13 +19228,15 @@
    "doc": "human/fichas/tensorrt-llm.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 77,
+   "puntuacion": 78,
    "complejidad": 3
   },
   {
@@ -19110,7 +19272,7 @@
     "reference"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 1
   },
   {
@@ -19150,7 +19312,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 37,
+   "puntuacion": 36,
    "complejidad": 1
   },
   {
@@ -19186,7 +19348,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 35,
+   "puntuacion": 36,
    "complejidad": 1
   },
   {
@@ -19268,13 +19430,15 @@
    "doc": "human/fichas/tensorflow.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "entrenar"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 77,
    "complejidad": 3,
    "grupo": "g-frameworks-de-deep-learning"
   },
@@ -19317,7 +19481,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -19351,12 +19515,14 @@
    "doc": "human/fichas/warp.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "3d"
+   ],
    "routes": [
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 68,
    "complejidad": 3
   },
   {
@@ -19403,7 +19569,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 1,
    "grupo": "g-interfaces-de-chat-con-llm"
   },
@@ -19485,7 +19651,7 @@
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -19572,7 +19738,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 46,
+   "puntuacion": 45,
    "complejidad": 3
   },
   {
@@ -19651,7 +19817,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 49,
    "complejidad": 2
   },
   {
@@ -19694,7 +19860,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 3
   },
   {
@@ -19738,7 +19904,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 62,
    "complejidad": 1
   },
   {
@@ -19778,7 +19944,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 43,
    "complejidad": 3
   },
   {
@@ -19980,7 +20146,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 74,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -20012,13 +20178,15 @@
    "doc": "human/fichas/ace-step-1-5.md",
    "starred_by": "Cristrva1",
    "added_at": "2026-11-14",
-   "goals": [],
+   "goals": [
+    "musica"
+   ],
    "routes": [
     "no_api",
     "local_model"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 3,
    "grupo": "g-generacion-de-musica"
   },
@@ -20101,7 +20269,7 @@
     "review"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-tts-ligero-y-rapido"
   },
@@ -20190,7 +20358,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -20233,7 +20401,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 49,
    "complejidad": 2,
    "grupo": "g-generacion-automatica-de-videos-cortos"
   },
@@ -20283,7 +20451,7 @@
     "codex"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 1,
    "grupo": "g-skills-de-diagramas-de-arquitectura"
   },
@@ -20320,7 +20488,7 @@
     "video"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 48,
    "complejidad": 1
   },
   {
@@ -20360,7 +20528,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 40,
    "complejidad": 2
   },
   {
@@ -20398,7 +20566,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-bloqueo-de-anuncios-por-dns"
   },
@@ -20435,7 +20603,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -20470,9 +20638,11 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -20513,7 +20683,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-obsidian-como-segundo-cerebro-para-agentes"
   },
@@ -20552,7 +20722,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -20590,7 +20760,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 52,
    "complejidad": 1
   },
   {
@@ -20625,9 +20795,11 @@
     "codex",
     "antigravity"
    ],
-   "goals": [],
+   "goals": [
+    "automatizar"
+   ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -20666,7 +20838,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 3
   },
   {
@@ -20705,7 +20877,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 46,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -20774,7 +20946,9 @@
     "claude",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 57,
    "complejidad": 2
@@ -20854,7 +21028,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 1,
    "grupo": "g-espacios-de-trabajo-local-first-tipo-notion"
   },
@@ -20894,7 +21068,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -21007,7 +21181,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -21082,7 +21256,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 61,
    "complejidad": 1
@@ -21157,7 +21333,7 @@
     "video"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 44,
    "complejidad": 2
   },
   {
@@ -21198,7 +21374,7 @@
     "diagramas"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 55,
    "complejidad": 2,
    "grupo": "g-skills-de-diagramas-de-arquitectura"
   },
@@ -21280,9 +21456,11 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 77,
    "complejidad": 3,
    "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
   },
@@ -21363,7 +21541,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 2,
    "grupo": "g-skills-de-visualizacion-3d"
   },
@@ -21403,7 +21581,7 @@
     "imagenes"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 49,
    "complejidad": 3
   },
   {
@@ -21484,7 +21662,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -21522,7 +21700,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 1
   },
   {
@@ -21638,7 +21816,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 32,
+   "puntuacion": 33,
    "complejidad": 1
   },
   {
@@ -21674,7 +21852,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 3
   },
   {
@@ -21756,7 +21934,7 @@
     "mcp"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-agentes-de-voz-en-tiempo-real"
   },
@@ -21797,7 +21975,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -21833,7 +22011,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 3
   },
   {
@@ -21867,9 +22045,11 @@
     "claude",
     "codex"
    ],
-   "goals": [],
+   "goals": [
+    "campanas"
+   ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -21951,7 +22131,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 69,
    "complejidad": 3
   },
   {
@@ -21993,7 +22173,7 @@
     "mcp"
    ],
    "source_archived": false,
-   "puntuacion": 43,
+   "puntuacion": 42,
    "complejidad": 2
   },
   {
@@ -22032,7 +22212,7 @@
     "local"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 3
   },
   {
@@ -22070,7 +22250,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 78,
+   "puntuacion": 79,
    "complejidad": 2
   },
   {
@@ -22148,7 +22328,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 66,
    "complejidad": 2,
    "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
   },
@@ -22184,9 +22364,11 @@
     "codex",
     "antigravity"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -22224,7 +22406,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -22263,7 +22445,7 @@
     "documentos"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -22303,7 +22485,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 3
   },
   {
@@ -22342,7 +22524,7 @@
     "imagenes"
    ],
    "source_archived": false,
-   "puntuacion": 76,
+   "puntuacion": 75,
    "complejidad": 2
   },
   {
@@ -22457,7 +22639,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -22498,7 +22680,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -22652,7 +22834,7 @@
     "programar"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -22694,7 +22876,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -22731,7 +22913,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 84,
+   "puntuacion": 83,
    "complejidad": 2
   },
   {
@@ -22767,7 +22949,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -22878,7 +23060,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -22910,7 +23092,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 58,
    "complejidad": 1
@@ -22949,7 +23133,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-skills-para-redes-sociales"
   },
@@ -23066,7 +23250,7 @@
     "video"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -23106,7 +23290,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -23146,7 +23330,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -23185,7 +23369,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -23257,7 +23441,7 @@
     "investigar"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -23295,7 +23479,7 @@
     "aprender"
    ],
    "source_archived": false,
-   "puntuacion": 45,
+   "puntuacion": 46,
    "complejidad": 1
   },
   {
@@ -23367,7 +23551,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 1
   },
   {
@@ -23409,7 +23593,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-pentesting-autonomo-con-agentes"
   },
@@ -23446,7 +23630,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -23521,7 +23705,7 @@
     "programar"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 1
   },
   {
@@ -23561,7 +23745,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 71,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -23600,7 +23784,7 @@
     "mcp"
    ],
    "source_archived": false,
-   "puntuacion": 42,
+   "puntuacion": 41,
    "complejidad": 2
   },
   {
@@ -23684,7 +23868,7 @@
     "mcp"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -23724,7 +23908,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 41,
+   "puntuacion": 44,
    "complejidad": 2
   },
   {
@@ -23836,7 +24020,9 @@
     "no_api",
     "claude"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
    "puntuacion": 51,
    "complejidad": 2
@@ -23879,7 +24065,7 @@
     "local"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 69,
    "complejidad": 3
   },
   {
@@ -23915,7 +24101,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 57,
    "complejidad": 3
   },
   {
@@ -23956,7 +24142,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 44,
+   "puntuacion": 45,
    "complejidad": 2
   },
   {
@@ -23992,7 +24178,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -24066,7 +24252,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 36,
+   "puntuacion": 39,
    "complejidad": 1
   },
   {
@@ -24104,7 +24290,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 56,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -24143,7 +24329,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 75,
+   "puntuacion": 74,
    "complejidad": 2
   },
   {
@@ -24218,9 +24404,11 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "operar-modelos"
+   ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 3,
    "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
   },
@@ -24259,7 +24447,9 @@
     "antigravity",
     "local_model"
    ],
-   "goals": [],
+   "goals": [
+    "datos"
+   ],
    "source_archived": false,
    "puntuacion": 70,
    "complejidad": 3
@@ -24413,9 +24603,11 @@
     "no_api",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "aprender"
+   ],
    "source_archived": false,
-   "puntuacion": 36,
+   "puntuacion": 35,
    "complejidad": 2
   },
   {
@@ -24453,7 +24645,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 50,
+   "puntuacion": 52,
    "complejidad": 1
   },
   {
@@ -24491,7 +24683,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 1
   },
   {
@@ -24565,7 +24757,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -24637,7 +24829,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 50,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -24676,7 +24868,7 @@
     "notas"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -24721,7 +24913,7 @@
     "mcp"
    ],
    "source_archived": false,
-   "puntuacion": 70,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -24762,7 +24954,7 @@
     "documentos"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -24837,7 +25029,7 @@
     "datos"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2,
    "grupo": "g-fotogrametria-con-drones"
   },
@@ -24879,7 +25071,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 66,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -24914,9 +25106,11 @@
     "codex",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 47,
    "complejidad": 1
   },
   {
@@ -24953,7 +25147,7 @@
     "servicios"
    ],
    "source_archived": false,
-   "puntuacion": 79,
+   "puntuacion": 78,
    "complejidad": 2
   },
   {
@@ -25063,7 +25257,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -25174,7 +25368,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 2
   },
   {
@@ -25214,7 +25408,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 71,
    "complejidad": 2
   },
   {
@@ -25253,7 +25447,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 3,
    "grupo": "g-ingenieria-inversa-y-desensambladores"
   },
@@ -25290,7 +25484,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -25363,9 +25557,11 @@
     "claude",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -25404,7 +25600,7 @@
     "imagenes"
    ],
    "source_archived": false,
-   "puntuacion": 47,
+   "puntuacion": 48,
    "complejidad": 3
   },
   {
@@ -25440,7 +25636,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -25477,7 +25673,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 36,
+   "puntuacion": 35,
    "complejidad": 2
   },
   {
@@ -25518,7 +25714,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -25592,7 +25788,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 72,
    "complejidad": 1
@@ -25635,7 +25833,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 38,
+   "puntuacion": 39,
    "complejidad": 2
   },
   {
@@ -25712,7 +25910,9 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "estudiar"
+   ],
    "source_archived": false,
    "puntuacion": 72,
    "complejidad": 2
@@ -25746,7 +25946,9 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "puntuacion": 49,
    "complejidad": 2
@@ -25792,7 +25994,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-pentesting-autonomo-con-agentes"
   },
@@ -25829,7 +26031,7 @@
     "video"
    ],
    "source_archived": false,
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -25866,7 +26068,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 55,
    "complejidad": 2
   },
   {
@@ -25905,7 +26107,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 60,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -25947,7 +26149,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 51,
    "complejidad": 2,
    "grupo": "g-skills-de-visualizacion-3d"
   },
@@ -26064,7 +26266,9 @@
     "local_model",
     "api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
    "puntuacion": 69,
    "complejidad": 3
@@ -26139,7 +26343,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 2
   },
   {
@@ -26216,7 +26420,7 @@
     "seguridad"
    ],
    "source_archived": false,
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 3
   },
   {
@@ -26255,7 +26459,7 @@
     "video"
    ],
    "source_archived": false,
-   "puntuacion": 41,
+   "puntuacion": 40,
    "complejidad": 2
   },
   {
@@ -26334,7 +26538,7 @@
     "skills"
    ],
    "source_archived": false,
-   "puntuacion": 46,
+   "puntuacion": 42,
    "complejidad": 2
   },
   {
@@ -26410,7 +26614,7 @@
     "imagenes"
    ],
    "source_archived": false,
-   "puntuacion": 38,
+   "puntuacion": 36,
    "complejidad": 3
   },
   {
@@ -26442,9 +26646,11 @@
    "routes": [
     "no_api"
    ],
-   "goals": [],
+   "goals": [
+    "agentes"
+   ],
    "source_archived": false,
-   "puntuacion": 48,
+   "puntuacion": 44,
    "complejidad": 2
   },
   {
@@ -26477,7 +26683,7 @@
     "video",
     "skills"
    ],
-   "gh": "Hainrixz/creative-architect",
+   "gh": "soyenriquerocha/creative-architect",
    "github_id": 1423465103,
    "stars": 24,
    "license": "MIT",
@@ -26488,7 +26694,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 40,
+   "puntuacion": 39,
    "complejidad": 1
   },
   {
@@ -26529,7 +26735,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 63,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -26659,7 +26865,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -26746,7 +26952,7 @@
     "no_api",
     "antigravity"
    ],
-   "puntuacion": 24,
+   "puntuacion": 30,
    "complejidad": 1,
    "grupo": "g-agentes-de-programacion-en-terminal"
   },
@@ -26838,7 +27044,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 41,
+   "puntuacion": 40,
    "complejidad": 3,
    "grupo": "g-modelos-abiertos-de-video-generativo"
   },
@@ -26922,7 +27128,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-formatos-de-tabla-para-data-lakes"
   },
@@ -27006,7 +27212,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 62,
    "complejidad": 3
   },
   {
@@ -27046,7 +27252,7 @@
    "routes": [
     "api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 64,
    "complejidad": 2
   },
   {
@@ -27132,7 +27338,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 81,
+   "puntuacion": 80,
    "complejidad": 3,
    "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
   },
@@ -27171,7 +27377,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 2
   },
   {
@@ -27258,7 +27464,7 @@
     "no_api",
     "api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 52,
    "complejidad": 1,
    "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
   },
@@ -27300,7 +27506,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 71,
    "complejidad": 2,
    "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
   },
@@ -27342,7 +27548,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
   },
@@ -27383,7 +27589,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -27420,7 +27626,7 @@
    "routes": [
     "api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -27497,7 +27703,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -27613,7 +27819,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-lectores-rss-auto-hospedados"
   },
@@ -27652,7 +27858,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -27768,7 +27974,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -27805,7 +28011,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 1
   },
   {
@@ -27885,7 +28091,7 @@
     "claude",
     "codex"
    ],
-   "puntuacion": 60,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -27928,7 +28134,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -28008,7 +28214,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -28048,7 +28254,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 60,
    "complejidad": 2
   },
   {
@@ -28088,7 +28294,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-bases-y-librerias-vectoriales"
   },
@@ -28127,7 +28333,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 76,
    "complejidad": 1
   },
   {
@@ -28167,7 +28373,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-deteccion-de-secretos-en-repos"
   },
@@ -28208,7 +28414,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 63,
    "complejidad": 1,
    "grupo": "g-deteccion-de-secretos-en-repos"
   },
@@ -28325,7 +28531,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -28362,7 +28568,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 1
   },
   {
@@ -28400,7 +28606,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 1
   },
   {
@@ -28438,7 +28644,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 55,
    "complejidad": 1
   },
   {
@@ -28519,7 +28725,7 @@
    "routes": [
     "api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-interfaces-de-chat-con-llm"
   },
@@ -28600,7 +28806,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 3,
    "grupo": "g-motores-para-correr-llm-en-local"
   },
@@ -28640,7 +28846,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 56,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -28718,7 +28924,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 73,
    "complejidad": 2,
    "grupo": "g-mapas-web-interactivos"
   },
@@ -28759,7 +28965,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 65,
    "complejidad": 1,
    "grupo": "g-busqueda-de-usuarios-en-redes-sociales"
   },
@@ -28800,7 +29006,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-busqueda-de-usuarios-en-redes-sociales"
   },
@@ -28839,7 +29045,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -28954,7 +29160,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 3
   },
   {
@@ -29114,7 +29320,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 1
   },
   {
@@ -29152,7 +29358,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -29192,7 +29398,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 66,
    "complejidad": 2,
    "grupo": "g-mapas-web-interactivos"
   },
@@ -29231,7 +29437,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 72,
    "complejidad": 1
   },
   {
@@ -29269,7 +29475,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -29307,7 +29513,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 45,
+   "puntuacion": 43,
    "complejidad": 2
   },
   {
@@ -29345,7 +29551,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 53,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -29386,7 +29592,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 58,
    "complejidad": 1,
    "grupo": "g-editores-de-video"
   },
@@ -29428,7 +29634,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-editores-de-video"
   },
@@ -29471,7 +29677,7 @@
     "no_api",
     "api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
   },
@@ -29514,7 +29720,7 @@
     "no_api",
     "api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 2,
    "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
   },
@@ -29710,7 +29916,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 82,
+   "puntuacion": 80,
    "complejidad": 1
   },
   {
@@ -29750,7 +29956,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 66,
    "complejidad": 1,
    "grupo": "g-bloqueo-de-anuncios-por-dns"
   },
@@ -29791,7 +29997,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 3
   },
   {
@@ -29987,7 +30193,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 2
   },
   {
@@ -30027,7 +30233,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 42,
+   "puntuacion": 45,
    "complejidad": 1,
    "grupo": "g-bibliotecas-de-libros-y-comics"
   },
@@ -30068,7 +30274,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 55,
    "complejidad": 1,
    "grupo": "g-bibliotecas-de-libros-y-comics"
   },
@@ -30110,7 +30316,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 1,
    "grupo": "g-notas-y-bases-de-conocimiento-personales"
   },
@@ -30154,7 +30360,7 @@
     "no_api",
     "api"
    ],
-   "puntuacion": 79,
+   "puntuacion": 75,
    "complejidad": 1,
    "grupo": "g-notas-y-bases-de-conocimiento-personales"
   },
@@ -30241,7 +30447,7 @@
     "no_api",
     "api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 1,
    "grupo": "g-notas-y-bases-de-conocimiento-personales"
   },
@@ -30482,7 +30688,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 73,
+   "puntuacion": 75,
    "complejidad": 3
   },
   {
@@ -30596,7 +30802,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 1
   },
   {
@@ -30634,7 +30840,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -30672,7 +30878,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -30710,7 +30916,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 76,
    "complejidad": 3
   },
   {
@@ -30788,7 +30994,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 76,
+   "puntuacion": 75,
    "complejidad": 2,
    "grupo": "g-bloqueo-de-ip-por-comportamiento"
   },
@@ -30870,7 +31076,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 2,
    "grupo": "g-cracking-de-contrasenas"
   },
@@ -30912,7 +31118,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 1,
    "grupo": "g-fuzzing-de-rutas-y-contenido-web"
   },
@@ -30993,7 +31199,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 77,
+   "puntuacion": 76,
    "complejidad": 1
   },
   {
@@ -31033,7 +31239,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 54,
+   "puntuacion": 55,
    "complejidad": 2,
    "grupo": "g-cracking-de-contrasenas"
   },
@@ -31148,7 +31354,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -31187,7 +31393,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 69,
    "complejidad": 2
   },
   {
@@ -31349,7 +31555,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 68,
    "complejidad": 2,
    "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios"
   },
@@ -31388,7 +31594,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -31468,7 +31674,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 74,
    "complejidad": 2
   },
   {
@@ -31509,7 +31715,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 77,
    "complejidad": 2,
    "grupo": "g-chat-de-equipo-auto-hospedado"
   },
@@ -31551,7 +31757,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 2,
    "grupo": "g-chat-de-equipo-auto-hospedado"
   },
@@ -31590,7 +31796,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 3
   },
   {
@@ -31627,7 +31833,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -31667,7 +31873,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 61,
    "complejidad": 3,
    "grupo": "g-help-desk-y-tickets"
   },
@@ -31708,7 +31914,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-help-desk-y-tickets"
   },
@@ -31792,7 +31998,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 47,
+   "puntuacion": 46,
    "complejidad": 2,
    "grupo": "g-reservas-y-citas"
   },
@@ -31874,7 +32080,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-agentes-que-resuelven-issues-de-software"
   },
@@ -31956,7 +32162,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 2,
    "grupo": "g-proxies-inversos-con-https-automatico"
   },
@@ -31998,7 +32204,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2,
    "grupo": "g-backends-como-servicio-auto-hospedados"
   },
@@ -32037,7 +32243,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 70,
    "complejidad": 1
   },
   {
@@ -32077,7 +32283,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 2,
    "grupo": "g-redes-privadas-tipo-mesh-wireguard"
   },
@@ -32196,7 +32402,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 3
   },
   {
@@ -32239,7 +32445,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 3,
    "grupo": "g-fine-tuning-de-llm"
   },
@@ -32397,7 +32603,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 3
   },
   {
@@ -32513,7 +32719,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 3
   },
   {
@@ -32551,7 +32757,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 4
   },
   {
@@ -32592,7 +32798,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 67,
    "complejidad": 3,
    "grupo": "g-frameworks-de-deep-learning"
   },
@@ -32630,7 +32836,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 3
   },
   {
@@ -32671,7 +32877,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 67,
+   "puntuacion": 70,
    "complejidad": 4,
    "grupo": "g-aprendizaje-por-refuerzo-para-llm"
   },
@@ -32713,7 +32919,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 58,
+   "puntuacion": 56,
    "complejidad": 4,
    "grupo": "g-aprendizaje-por-refuerzo-para-llm"
   },
@@ -32791,7 +32997,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 3
   },
   {
@@ -32832,7 +33038,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 77,
+   "puntuacion": 76,
    "complejidad": 2,
    "grupo": "g-procesamiento-de-datos-tabulares"
   },
@@ -33005,7 +33211,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 2,
    "grupo": "g-apps-web-de-datos-en-python"
   },
@@ -33084,7 +33290,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 74,
+   "puntuacion": 72,
    "complejidad": 3
   },
   {
@@ -33161,7 +33367,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 2
   },
   {
@@ -33239,7 +33445,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -33279,7 +33485,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 77,
+   "puntuacion": 78,
    "complejidad": 2,
    "grupo": "g-motores-de-videojuegos"
   },
@@ -33319,7 +33525,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 2
   },
   {
@@ -33523,7 +33729,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -33562,7 +33768,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 76,
    "complejidad": 3
   },
   {
@@ -33802,7 +34008,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 58,
+   "puntuacion": 60,
    "complejidad": 3
   },
   {
@@ -33842,7 +34048,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 3
   },
   {
@@ -33885,7 +34091,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 64,
+   "puntuacion": 66,
    "complejidad": 3,
    "grupo": "g-clonacion-de-voz-y-tts-multilingue"
   },
@@ -33924,7 +34130,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 66,
    "complejidad": 1
   },
   {
@@ -33963,7 +34169,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 56,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -34005,7 +34211,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 70,
+   "puntuacion": 67,
    "complejidad": 4,
    "grupo": "g-generacion-de-musica"
   },
@@ -34092,7 +34298,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 56,
+   "puntuacion": 58,
    "complejidad": 2,
    "grupo": "g-video-y-escenas-por-codigo"
   },
@@ -34178,7 +34384,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 62,
    "complejidad": 1,
    "grupo": "g-diagramas-como-codigo"
   },
@@ -34217,7 +34423,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 68,
    "complejidad": 1
   },
   {
@@ -34259,7 +34465,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 53,
    "complejidad": 1,
    "grupo": "g-diagramas-como-codigo"
   },
@@ -34299,7 +34505,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -34338,12 +34544,12 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 53,
    "complejidad": 1
   },
   {
    "id": "camoufox",
-   "name": "Camoufox",
+   "name": "Camoucat (antes Camoufox)",
    "cat": 32,
    "sub": "motores-web",
    "role": "library",
@@ -34358,7 +34564,7 @@
     "playwright"
    ],
    "stars": 13330,
-   "gh": "daijro/camoufox",
+   "gh": "daijro/camoucat",
    "lib": false,
    "pick": false,
    "one": "Navegador basado en Firefox para scraping y agentes que genera una identidad de dispositivo coherente en cada arranque y se controla con Playwright.",
@@ -34377,7 +34583,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 49,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -34418,7 +34624,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 57,
    "complejidad": 1
   },
   {
@@ -34457,7 +34663,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 56,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -34501,7 +34707,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 66,
    "complejidad": 2,
    "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
   },
@@ -34631,7 +34837,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 4,
    "grupo": "g-motores-de-navegador-independientes"
   },
@@ -34745,7 +34951,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 67,
+   "puntuacion": 69,
    "complejidad": 1
   },
   {
@@ -34860,7 +35066,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 4,
    "grupo": "g-frameworks-de-c2-y-post-explotacion"
   },
@@ -34973,7 +35179,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 73,
    "complejidad": 4
   },
   {
@@ -35010,7 +35216,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 70,
    "complejidad": 2
   },
   {
@@ -35047,7 +35253,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 1
   },
   {
@@ -35161,7 +35367,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 72,
    "complejidad": 4
   },
   {
@@ -35198,7 +35404,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 4
   },
   {
@@ -35235,7 +35441,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -35272,7 +35478,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 73,
    "complejidad": 3
   },
   {
@@ -35310,7 +35516,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -35384,7 +35590,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 54,
+   "puntuacion": 55,
    "complejidad": 3
   },
   {
@@ -35538,7 +35744,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 3
   },
   {
@@ -35575,7 +35781,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -35611,7 +35817,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -35728,7 +35934,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 1,
    "grupo": "g-fuzzing-de-rutas-y-contenido-web"
   },
@@ -35841,7 +36047,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -35877,7 +36083,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 53,
    "complejidad": 2
   },
   {
@@ -35915,7 +36121,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 74,
+   "puntuacion": 75,
    "complejidad": 1,
    "grupo": "g-aplicaciones-web-vulnerables-para-practicar"
   },
@@ -35952,7 +36158,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 52,
    "complejidad": 3
   },
   {
@@ -36024,7 +36230,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 49,
+   "puntuacion": 47,
    "complejidad": 3
   },
   {
@@ -36096,7 +36302,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 3
   },
   {
@@ -36212,7 +36418,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 56,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -36250,7 +36456,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 70,
    "complejidad": 1,
    "grupo": "g-generadores-de-sbom"
   },
@@ -36323,7 +36529,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 79,
+   "puntuacion": 77,
    "complejidad": 1,
    "grupo": "g-analisis-de-dependencias-vulnerables"
   },
@@ -36360,7 +36566,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -36396,7 +36602,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 53,
    "complejidad": 4
   },
   {
@@ -36468,7 +36674,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 57,
    "complejidad": 3
   },
   {
@@ -36540,7 +36746,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 38,
+   "puntuacion": 37,
    "complejidad": 3
   },
   {
@@ -36612,7 +36818,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 70,
    "complejidad": 2
   },
   {
@@ -36648,7 +36854,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 65,
    "complejidad": 3
   },
   {
@@ -36684,7 +36890,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 4
   },
   {
@@ -36756,7 +36962,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -36792,7 +36998,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 67,
    "complejidad": 2
   },
   {
@@ -36904,7 +37110,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 53,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -37091,7 +37297,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 1
   },
   {
@@ -37127,7 +37333,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 53,
    "complejidad": 3
   },
   {
@@ -37199,7 +37405,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 65,
+   "puntuacion": 64,
    "complejidad": 3
   },
   {
@@ -37235,7 +37441,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -37271,7 +37477,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 62,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -37309,7 +37515,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 1,
    "grupo": "g-gestores-de-contrasenas"
   },
@@ -37348,7 +37554,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 66,
+   "puntuacion": 67,
    "nivel": "ligero",
    "complejidad": 2
   },
@@ -37389,7 +37595,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 64,
    "complejidad": 3,
    "grupo": "g-chat-de-equipo-auto-hospedado"
   },
@@ -37506,7 +37712,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 68,
+   "puntuacion": 67,
    "complejidad": 3,
    "grupo": "g-proveedores-de-identidad-y-sso"
   },
@@ -37626,7 +37832,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -37665,7 +37871,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 69,
    "complejidad": 2
   },
   {
@@ -37747,7 +37953,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 70,
+   "puntuacion": 66,
    "complejidad": 4,
    "grupo": "g-waf-compatibles-con-seclang"
   },
@@ -37788,7 +37994,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 62,
    "complejidad": 2,
    "grupo": "g-waf-compatibles-con-seclang"
   },
@@ -37827,7 +38033,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -37867,7 +38073,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 70,
+   "puntuacion": 68,
    "complejidad": 1,
    "grupo": "g-modelado-de-amenazas"
   },
@@ -37909,7 +38115,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 55,
    "complejidad": 1,
    "grupo": "g-aplicaciones-web-vulnerables-para-practicar"
   },
@@ -38030,7 +38236,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1
   },
   {
@@ -38070,7 +38276,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 53,
+   "puntuacion": 54,
    "complejidad": 1
   },
   {
@@ -38153,7 +38359,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 38,
+   "puntuacion": 36,
    "complejidad": 1
   },
   {
@@ -38193,7 +38399,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 51,
+   "puntuacion": 50,
    "complejidad": 1
   },
   {
@@ -38351,7 +38557,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 56,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -38391,7 +38597,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 1
   },
   {
@@ -38431,7 +38637,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 60,
    "complejidad": 1,
    "grupo": "g-analisis-de-dependencias-vulnerables"
   },
@@ -38515,7 +38721,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 4
   },
   {
@@ -38595,7 +38801,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 62,
+   "puntuacion": 61,
    "complejidad": 1
   },
   {
@@ -38636,7 +38842,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 59,
    "complejidad": 2,
    "grupo": "g-modelado-de-amenazas"
   },
@@ -38676,7 +38882,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -38715,7 +38921,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 54,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -38758,7 +38964,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 62,
    "complejidad": 1
   },
   {
@@ -38800,7 +39006,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 3
   },
   {
@@ -38883,7 +39089,7 @@
     "codex",
     "antigravity"
    ],
-   "puntuacion": 63,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -38918,7 +39124,7 @@
     "no_api",
     "claude"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -38952,7 +39158,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -38987,7 +39193,7 @@
     "no_api",
     "claude"
    ],
-   "puntuacion": 61,
+   "puntuacion": 62,
    "complejidad": 2
   },
   {
@@ -39058,7 +39264,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 59,
    "complejidad": 2
   },
   {
@@ -39129,7 +39335,7 @@
     "codex",
     "antigravity"
    ],
-   "puntuacion": 43,
+   "puntuacion": 42,
    "complejidad": 2
   },
   {
@@ -39233,7 +39439,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 59,
+   "puntuacion": 58,
    "complejidad": 1
   },
   {
@@ -39259,7 +39465,9 @@
    "license": "GPL-3.0",
    "added_at": "2026-11-22",
    "github_checked": "2026-11-22",
-   "goals": [],
+   "goals": [
+    "equipo"
+   ],
    "source_archived": false,
    "nivel": "ligero",
    "routes": [
@@ -39513,7 +39721,7 @@
     "no_api",
     "claude"
    ],
-   "puntuacion": 41,
+   "puntuacion": 40,
    "complejidad": 2
   },
   {
@@ -39549,7 +39757,7 @@
     "claude",
     "codex"
    ],
-   "puntuacion": 70,
+   "puntuacion": 68,
    "complejidad": 2
   },
   {
@@ -39687,7 +39895,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -39723,7 +39931,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -39757,7 +39965,7 @@
    "routes": [
     "api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 52,
    "complejidad": 3
   },
   {
@@ -39793,7 +40001,7 @@
     "claude",
     "codex"
    ],
-   "puntuacion": 57,
+   "puntuacion": 56,
    "complejidad": 3
   },
   {
@@ -39827,7 +40035,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 58,
+   "puntuacion": 57,
    "complejidad": 2
   },
   {
@@ -39861,7 +40069,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 45,
+   "puntuacion": 46,
    "complejidad": 2
   },
   {
@@ -39898,7 +40106,7 @@
     "codex",
     "antigravity"
    ],
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 2
   },
   {
@@ -39968,7 +40176,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 1
   },
   {
@@ -40074,7 +40282,7 @@
     "codex",
     "api"
    ],
-   "puntuacion": 48,
+   "puntuacion": 47,
    "complejidad": 2
   },
   {
@@ -40178,7 +40386,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 69,
+   "puntuacion": 70,
    "complejidad": 3
   },
   {
@@ -40353,7 +40561,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 51,
+   "puntuacion": 52,
    "complejidad": 2
   },
   {
@@ -40388,7 +40596,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 51,
    "complejidad": 3
   },
   {
@@ -40508,7 +40716,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 1
   },
   {
@@ -40926,7 +41134,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 72,
+   "puntuacion": 71,
    "complejidad": 2
   },
   {
@@ -41251,7 +41459,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -41369,7 +41577,7 @@
     "no_api",
     "reference"
    ],
-   "puntuacion": 31,
+   "puntuacion": 30,
    "complejidad": 1
   },
   {
@@ -41444,7 +41652,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 61,
+   "puntuacion": 60,
    "complejidad": 2
   },
   {
@@ -41481,7 +41689,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 50,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -41521,7 +41729,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 70,
    "complejidad": 1
   },
   {
@@ -41602,7 +41810,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 77,
+   "puntuacion": 76,
    "complejidad": 3,
    "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
   },
@@ -41752,6 +41960,7 @@
      16,
      17,
      20,
+     21,
      22,
      23,
      24,
@@ -41801,6 +42010,7 @@
      15,
      17,
      18,
+     22,
      25,
      29,
      32
@@ -42043,6 +42253,7 @@
      "moviepy"
     ],
     "categories": [
+     4,
      12,
      26,
      27,
@@ -42078,7 +42289,8 @@
      "whisper-cpp",
      "faster-whisper",
      "whisperx",
-     "whisper"
+     "whisper",
+     "buzz"
     ],
     "categories": [
      12,
@@ -42251,7 +42463,8 @@
      "superset",
      "streamlit",
      "redash",
-     "gradio"
+     "gradio",
+     "duckdb"
     ],
     "categories": [
      10,
@@ -42344,10 +42557,12 @@
     ],
     "categories": [
      2,
+     3,
      7,
      16,
      19,
      20,
+     23,
      27,
      30
     ],
@@ -42565,6 +42780,7 @@
     ],
     "categories": [
      5,
+     24,
      26,
      27
     ],
@@ -42578,6 +42794,223 @@
     "outcome": "Una escena de prueba visible o renderizada",
     "bring": "Una escena mínima y recursos con licencia compatible",
     "decision": "¿Necesitas un editor visual, una librería o controlar un editor con un agente?",
+    "recipe_ids": []
+   },
+   {
+    "id": "agentes",
+    "title": "Crear y coordinar agentes de IA",
+    "description": "Definir tareas, dar memoria a los agentes y decidir cuándo deben pedir intervención humana.",
+    "starters": [
+     "langgraph",
+     "crewai",
+     "langflow"
+    ],
+    "guided": [
+     "langgraph",
+     "crewai",
+     "langflow",
+     "sim",
+     "pydantic-ai"
+    ],
+    "categories": [
+     3,
+     6,
+     21,
+     22,
+     29
+    ],
+    "keywords": [
+     "crear agentes",
+     "construir agentes",
+     "crear un agente",
+     "orquestar agentes",
+     "multiagente",
+     "equipo de agentes",
+     "memoria para agentes"
+    ],
+    "outcome": "Un agente que completa una tarea pequeña y se detiene a pedir revisión",
+    "bring": "Una entrada de ejemplo y un criterio para dar el trabajo por terminado",
+    "decision": "¿Prefieres conectar bloques visuales o programar cada paso?",
+    "recipe_ids": []
+   },
+   {
+    "id": "operar-modelos",
+    "title": "Servir, medir y evaluar modelos",
+    "description": "Revisar el uso de un modelo, comparar resultados y controlar los recursos de una aplicación de IA.",
+    "starters": [
+     "langfuse",
+     "mlflow",
+     "litellm"
+    ],
+    "guided": [
+     "langfuse",
+     "mlflow",
+     "litellm",
+     "opik",
+     "phoenix"
+    ],
+    "categories": [
+     3,
+     7,
+     23
+    ],
+    "keywords": [
+     "observabilidad",
+     "evaluar modelos",
+     "servir modelos",
+     "evaluar prompts",
+     "coste de modelos",
+     "inferencia de modelos",
+     "pasarela de modelos"
+    ],
+    "outcome": "Un registro con la entrada de prueba, el resultado y su duración",
+    "bring": "Una petición ficticia y una respuesta que consideres correcta",
+    "decision": "¿Necesitas servir el modelo, inspeccionar una ejecución o comparar la calidad de varias respuestas?",
+    "recipe_ids": []
+   },
+   {
+    "id": "entrenar",
+    "title": "Entrenar o adaptar un modelo",
+    "description": "Empezar con un ejemplo de aprendizaje automático y comparar sus resultados antes y después de un ajuste.",
+    "starters": [
+     "pytorch",
+     "transformers",
+     "peft"
+    ],
+    "guided": [
+     "pytorch",
+     "transformers",
+     "peft",
+     "unsloth",
+     "tensorflow"
+    ],
+    "categories": [
+     24
+    ],
+    "keywords": [
+     "entrenar un modelo",
+     "entrenar modelos",
+     "ajustar un modelo",
+     "fine tuning",
+     "fine-tuning",
+     "aprendizaje automatico"
+    ],
+    "outcome": "Dos resultados comparables en ejemplos que el modelo no usó para entrenar",
+    "bring": "Un conjunto pequeño de ejemplos de uso autorizado y un equipo con recursos suficientes",
+    "decision": "¿Puedes ajustar un modelo preentrenado o necesitas entrenar uno desde el principio?",
+    "recipe_ids": []
+   },
+   {
+    "id": "musica",
+    "title": "Generar música y efectos de sonido",
+    "description": "Probar ideas musicales y crear fragmentos de audio a partir de indicaciones.",
+    "starters": [
+     "ace-step-1.5",
+     "yue"
+    ],
+    "guided": [
+     "ace-step-1.5",
+     "yue"
+    ],
+    "categories": [
+     29
+    ],
+    "keywords": [
+     "generar musica",
+     "componer musica",
+     "crear musica",
+     "efectos de sonido",
+     "musica generativa"
+    ],
+    "outcome": "Un fragmento de audio corto que puedas escuchar y revisar",
+    "bring": "Una descripción del ritmo, los instrumentos y la duración",
+    "decision": "¿Quieres una canción o sonidos para acompañar otra pieza?",
+    "recipe_ids": []
+   },
+   {
+    "id": "equipo",
+    "title": "Organizar archivos, cuentas y dispositivos",
+    "description": "Sincronizar archivos, gestionar credenciales o revisar la configuración de tus dispositivos.",
+    "starters": [
+     "syncthing",
+     "bitwarden-clients",
+     "optimizerduck"
+    ],
+    "guided": [
+     "syncthing",
+     "bitwarden-clients",
+     "optimizerduck"
+    ],
+    "categories": [
+     15
+    ],
+    "keywords": [
+     "sincronizar archivos",
+     "gestionar contrasenas",
+     "gestor de contrasenas",
+     "administrar dispositivos",
+     "organizar archivos"
+    ],
+    "outcome": "Una prueba acotada de sincronización, gestión de cuentas o revisión de ajustes",
+    "bring": "Archivos ficticios o un equipo de prueba que puedas restaurar",
+    "decision": "¿Vas a organizar archivos, gestionar cuentas o revisar ajustes de un equipo?",
+    "recipe_ids": []
+   },
+   {
+    "id": "campanas",
+    "title": "Preparar campañas y notificaciones",
+    "description": "Preparar boletines, publicaciones y avisos sin enviar mensajes a destinatarios reales.",
+    "starters": [
+     "listmonk",
+     "mautic",
+     "novu"
+    ],
+    "guided": [
+     "listmonk",
+     "mautic",
+     "novu"
+    ],
+    "categories": [
+     18,
+     21
+    ],
+    "keywords": [
+     "campana de correo",
+     "boletin",
+     "newsletter",
+     "notificaciones",
+     "campanas de marketing"
+    ],
+    "outcome": "Un borrador con un destinatario ficticio y una vista previa revisada",
+    "bring": "Un texto de ejemplo y una audiencia ficticia",
+    "decision": "¿Necesitas una campaña editorial o un aviso que responda a un evento?",
+    "recipe_ids": []
+   },
+   {
+    "id": "estudiar",
+    "title": "Estudiar un tema con ayuda de IA",
+    "description": "Preparar explicaciones, ejercicios o una clase a partir de un tema o material de estudio.",
+    "starters": [
+     "deeptutor",
+     "openmaic"
+    ],
+    "guided": [
+     "deeptutor",
+     "openmaic"
+    ],
+    "categories": [
+     15,
+     21
+    ],
+    "keywords": [
+     "preparar una clase",
+     "estudiar un tema",
+     "tutor de ia",
+     "tutoria personalizada"
+    ],
+    "outcome": "Una actividad con una pregunta y una solución que puedas contrastar",
+    "bring": "Un concepto y una fuente que puedas utilizar como referencia",
+    "decision": "¿Buscas ayuda para estudiar a tu ritmo o necesitas preparar una clase?",
     "recipe_ids": []
    }
   ],
@@ -46146,9 +46579,9 @@
      },
      {
       "repo_id": "creative-architect",
-      "source": "https://github.com/Hainrixz/creative-architect/blob/main/README.md",
-      "readme_blob_sha": "e536a447d11b00332b9ec69edc42c39256e1414e",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/soyenriquerocha/creative-architect/blob/main/README.md",
+      "readme_blob_sha": "d39fc04a146be47894e0a24119fcb332f02e5b3a",
+      "checked_at": "2026-12-14",
       "usage": "documented_integration"
      },
      {
@@ -47350,9 +47783,9 @@
      },
      {
       "repo_id": "whatsapp-agentkit",
-      "source": "https://github.com/Hainrixz/whatsapp-agentkit/blob/main/README.md",
-      "readme_blob_sha": "178e5804110577284ac9180432edff6b4975b1a6",
-      "checked_at": "2026-11-15",
+      "source": "https://github.com/soyenriquerocha/whatsapp-agentkit/blob/main/README.md",
+      "readme_blob_sha": "7dd6e2cd8924ad2c38770ebfeed848fc6f082b94",
+      "checked_at": "2026-12-14",
       "usage": "documented_integration"
      },
      {
@@ -50604,7 +51037,8 @@
      "imagenes",
      "presentaciones",
      "diagramas",
-     "3d"
+     "3d",
+     "musica"
     ]
    },
    {
@@ -50615,7 +51049,10 @@
      "web",
      "mcp",
      "skills",
-     "aprender"
+     "aprender",
+     "agentes",
+     "operar-modelos",
+     "entrenar"
     ]
    },
    {
@@ -50625,7 +51062,8 @@
      "automatizar",
      "whatsapp",
      "datos",
-     "finanzas"
+     "finanzas",
+     "campanas"
     ]
    },
    {
@@ -50634,7 +51072,8 @@
     "goals": [
      "documentos",
      "investigar",
-     "notas"
+     "notas",
+     "estudiar"
     ]
    },
    {
@@ -50643,7 +51082,8 @@
     "goals": [
      "local",
      "servicios",
-     "seguridad"
+     "seguridad",
+     "equipo"
     ]
    }
   ],

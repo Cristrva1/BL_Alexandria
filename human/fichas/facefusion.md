@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** OpenRAIL-AS. El LICENSE solo nombra la licencia OpenRAIL-AS; revisa sus restricciones de uso. Fuente: [LICENSE](https://github.com/facefusion/facefusion/blob/master/LICENSE.md). GitHub la marca como NOASSERTION.
 

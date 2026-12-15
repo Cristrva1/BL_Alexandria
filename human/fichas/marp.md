@@ -18,7 +18,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/marp-team/mar
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 47/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 49/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,8 +53,8 @@ Grupo **Presentaciones desde Markdown**: Marp ocupa la posición 3 de 3 (alterna
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [Slidev](slidev.md) ⭐ recomendado | 73 | Si das charlas técnicas con código resaltado, demos en vivo o componentes Vue y tienes Node.js instalado. |
-| 2 | [reveal.js](reveal-js.md) | 59 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
-| 3 | **Marp** (esta ficha) | 47 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
+| 2 | [reveal.js](reveal-js.md) | 60 | Si quieres presentaciones HTML con control total del diseño y publicarlas como página web. |
+| 3 | **Marp** (esta ficha) | 49 | Si quieres convertir un Markdown sencillo en diapositivas o PDF desde VS Code o la terminal, sin programar. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 76/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** MIT + licencia propietaria (app/proprietary/, app/saas/). Fuente: [LICENSE](https://github.com/Stirling-Tools/Stirling-PDF/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 
@@ -56,7 +56,7 @@ Grupo **Suites de herramientas PDF**: Stirling-PDF ocupa la posición 1 de 2 (re
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **Stirling-PDF** (esta ficha) ⭐ recomendado | 76 | Si quieres una suite PDF autoalojada para un equipo, con OCR, firma, canalizaciones y API. |
-| 2 | [pdfcraft](pdfcraft.md) | 54 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
+| 2 | [pdfcraft](pdfcraft.md) | 55 | Si prefieres trabajar con PDF en el navegador, sin subir archivos ni instalar nada. |
 
 ## Acceso, coste y equipo
 

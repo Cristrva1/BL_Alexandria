@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `fastmcp` | La forma rápida y pythónica de crear servidores y clientes MCP, con auth… | 2 Intermedio | 74 | Apache-2.0 (OSI permisiva) | recomendado |
-| `mcp-inspector` | Herramienta oficial para probar y depurar servidores MCP desde una interfaz web. | 1 Básico | 68 | Apache-2.0 (en transición desde MIT) (OSI permisiva) | sin grupo |
-| `mcp-use` | Framework fullstack para construir MCP Apps y MCP Servers en TypeScript o… | 2 Intermedio | 64 | MIT (OSI permisiva) | recomendado |
-| `mcp-python-sdk` | SDK oficial de Python para crear servidores y clientes del Model Context… | 2 Intermedio | 62 | MIT (OSI permisiva) | alternativa |
+| `fastmcp` | La forma rápida y pythónica de crear servidores y clientes MCP, con auth… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | recomendado |
+| `mcp-inspector` | Herramienta oficial para probar y depurar servidores MCP desde una interfaz web. | 1 Básico | 66 | Apache-2.0 (en transición desde MIT) (OSI permisiva) | sin grupo |
+| `mcp-python-sdk` | SDK oficial de Python para crear servidores y clientes del Model Context… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `mcp-use` | Framework fullstack para construir MCP Apps y MCP Servers en TypeScript o… | 2 Intermedio | 63 | MIT (OSI permisiva) | recomendado |
 | `mcp-typescript-sdk` | SDK oficial de TypeScript para crear servidores y clientes del Model Context… | 2 Intermedio | 60 | Apache-2.0 (en transición desde MIT) (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FastMCP (`fastmcp`)
 
-- **Repo:** https://github.com/PrefectHQ/fastmcp · Apache-2.0 · nivel 2 · 74/100 · recomendado en «SDKs de MCP en Python»
+- **Repo:** https://github.com/PrefectHQ/fastmcp · Apache-2.0 · nivel 2 · 75/100 · recomendado en «SDKs de MCP en Python»
 - **Qué es:** Framework Python para construir servidores, clientes y aplicaciones interactivas del Model Context Protocol, hecho por Prefect. Licencia Apache-2.0. Su versión 1.0 se incorporó al SDK oficial de Python en 2024.
 - **Cuándo elegirlo:** Casos: Exponer una función de inventario como herramienta; Probar autenticación de un servidor propio.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv; proyecto de prueba; hardware prerequisites; API de IA: no; Python y uv; proyecto de prueba.
@@ -42,7 +42,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MCP Inspector (`mcp-inspector`)
 
-- **Repo:** https://github.com/modelcontextprotocol/inspector · Apache-2.0 (en transición desde MIT) · nivel 1 · 68/100
+- **Repo:** https://github.com/modelcontextprotocol/inspector · Apache-2.0 (en transición desde MIT) · nivel 1 · 66/100
 - **Qué es:** Herramienta oficial para inspeccionar servidores del Model Context Protocol. El proyecto MCP está pasando de MIT a Apache-2.0 (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Depurar un esquema MCP; Reproducir un fallo de una herramienta.
 - **Requisitos:** nivel 1: preparación sencilla; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba; hardware prerequisites; API de IA: no; Node ^22.23.4 o ^24.22.1 o >=26.12.1; servidor MCP de prueba.
@@ -51,21 +51,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `fastmcp`, `mcp-typescript-sdk`, `mcp-python-sdk`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Trata los secretos que guarda como credenciales. Las instrucciones CLAUDE.md del repositorio sirven para contribuir al código; no hacen del Inspector un plugin de Claude Code.
 
-### mcp-use (`mcp-use`)
-
-- **Repo:** https://github.com/mcp-use/mcp-use · MIT · nivel 2 · 64/100 · recomendado en «SDKs de MCP en TypeScript»
-- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Construir una herramienta con interfaz embebida; Desplegar un servidor MCP para una app propia.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; plantilla elegida; Python solo para su ruta correspondiente; hardware prerequisites; API de IA: opcional; Node.js; plantilla elegida; Python solo para su ruta correspondiente.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx -y create-mcp-use-app@latest` — fuente: https://github.com/mcp-use/mcp-use/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Genera una app MCP de ejemplo y prueba su herramienta desde el inspector incluido Éxito: Puedes ver una respuesta y la interfaz asociada si el cliente admite MCP Apps
-- **Combina con:** `claude-code` [20/terminal], `awesome-mcp-servers` [5/directorios], `mcp` [5/directorios], `servers` [5/servidores]
-- **Alternativas:** `mcp-typescript-sdk`
-- **Riesgos y avisos:** Alternativas (elige una): mcp-typescript-sdk. MCP Apps con widgets requiere capacidades del cliente adicionales a las de un servidor MCP de texto.
-
 ### MCP Python SDK (`mcp-python-sdk`)
 
-- **Repo:** https://github.com/modelcontextprotocol/python-sdk · MIT · nivel 2 · 62/100 · alternativa en «SDKs de MCP en Python»
+- **Repo:** https://github.com/modelcontextprotocol/python-sdk · MIT · nivel 2 · 63/100 · alternativa en «SDKs de MCP en Python»
 - **Qué es:** SDK oficial en Python del Model Context Protocol. Licencia MIT (el proyecto MCP está migrando a Apache-2.0). Última versión: v2.3.0 (2 de octubre de 2026).
 - **Cuándo elegirlo:** Casos: Conectar una función Python a MCP; Servir un recurso de texto desde una aplicación.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.11+; uv; directorio de proyecto; hardware prerequisites; API de IA: no; Python 3.11+; uv; directorio de proyecto.
@@ -74,6 +62,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `mcp-inspector`, `pydantic-ai` [3/py], `claude-code` [20/terminal], `mcp-for-beginners` [5/directorios]
 - **Alternativas:** `fastmcp`
 - **Riesgos y avisos:** Alternativas (elige una): fastmcp. La documentación revisada usa MCPServer y ofrece migración v2; no confundas este SDK con FastMCP independiente.
+
+### mcp-use (`mcp-use`)
+
+- **Repo:** https://github.com/mcp-use/mcp-use · MIT · nivel 2 · 63/100 · recomendado en «SDKs de MCP en TypeScript»
+- **Qué es:** Framework TypeScript para construir, probar y publicar servidores MCP, plugins de ChatGPT y conectores de Claude, de mcp-use. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Construir una herramienta con interfaz embebida; Desplegar un servidor MCP para una app propia.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; plantilla elegida; Python solo para su ruta correspondiente; hardware prerequisites; API de IA: opcional; Node.js; plantilla elegida; Python solo para su ruta correspondiente.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx -y create-mcp-use-app@latest` — fuente: https://github.com/mcp-use/mcp-use/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Genera una app MCP de ejemplo y prueba su herramienta desde el inspector incluido Éxito: Puedes ver una respuesta y la interfaz asociada si el cliente admite MCP Apps
+- **Combina con:** `claude-code` [20/terminal], `awesome-mcp-servers` [5/directorios], `mcp` [5/directorios], `servers` [5/servidores]
+- **Alternativas:** `mcp-typescript-sdk`
+- **Riesgos y avisos:** Alternativas (elige una): mcp-typescript-sdk. MCP Apps con widgets requiere capacidades del cliente adicionales a las de un servidor MCP de texto.
 
 ### MCP TypeScript SDK (`mcp-typescript-sdk`)
 

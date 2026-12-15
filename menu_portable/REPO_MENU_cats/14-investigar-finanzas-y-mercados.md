@@ -493,10 +493,10 @@ Seguir la instalación original: https://github.com/yangyuan-zhen/PolyWeather/bl
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Contrastar una previsión con un mercado de ejemplo.; Comparar dos lugares con datos públicos sin abrir operaciones.
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** quieres comprobar si dos conjuntos de datos se refieren a la misma zona y fecha
+**Evita si:** buscas una recomendación de operación basada en una previsión
 **Primera prueba propuesta:** Abre una vista de datos de prueba y compara fechas de previsión y mercado.
-**Qué comprobar:** Puedes identificar la fuente, zona y fecha de los datos mostrados.
+**Qué comprobar:** Puedes señalar la fuente, la ubicación y la fecha de cada dato y comprobar si los periodos coinciden.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `prediction-market-backtesting`
@@ -522,10 +522,10 @@ Seguir la instalación original: https://evan-kolberg.github.io/prediction-marke
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar dos supuestos de comisiones con datos pasados.; Medir cómo cambia una simulación si mueves el intervalo de prueba.
-**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Elige si:** quieres contrastar dos supuestos de una simulación sobre el mismo historial
+**Evita si:** buscas ejecutar operaciones reales o interpretar una simulación como garantía de resultados futuros
 **Primera prueba propuesta:** Ejecuta el ejemplo introductorio con pocos datos históricos y sin credenciales de trading.
-**Qué comprobar:** Obtienes un resultado reproducible para el conjunto de datos utilizado.
+**Qué comprobar:** Al repetir la simulación puedes identificar el periodo, los datos y los supuestos que produjeron el resultado.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `py-sdk`

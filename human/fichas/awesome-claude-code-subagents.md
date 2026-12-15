@@ -20,15 +20,15 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/VoltAgent/awe
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 51/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.
+Un directorio comunitario de perfiles especializados para delegar tareas en Claude Code.
 
 ## ¿Qué hace?
 
-Reúne perfiles especializados para Claude Code que puedes leer y comparar antes de adoptar uno en tu propio proyecto.
+Permite comparar qué instrucciones y herramientas recibe cada perfil antes de incorporarlo a un proyecto.
 
 ## ¿Cómo lo hace?
 
@@ -80,7 +80,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Abre dos perfiles de una categoría y compara instrucciones, permisos y alcance..
 
-**Qué comprobar:** Puedes explicar qué haría cada perfil y cuál se ajusta a una tarea pequeña..
+**Qué comprobar:** Puedes nombrar una tarea y una herramienta de cada perfil, y explicar cuál elegirías para tu ejemplo..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -93,9 +93,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar el perfil de un revisor de accesibilidad y uno de documentación.; Identificar las herramientas declaradas por una plantilla antes de copiarla. | necesitas una aplicación lista para ejecutar en lugar de material de consulta |
+| quieres decidir qué tareas delegar y revisar los permisos que pide cada especialista | necesitas perfiles ya validados para un cliente diferente de Claude Code |
 
-**Limitaciones:** Es una colección comunitaria. Revisar cada perfil y sus herramientas antes de instalar; no asumir compatibilidad con otros clientes. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Es una colección comunitaria. Revisar cada perfil y sus herramientas antes de instalar; no asumir compatibilidad con otros clientes. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

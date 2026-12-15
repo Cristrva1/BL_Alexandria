@@ -20,19 +20,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 |---|---|---|---:|---|---|
 | `storybook` | Taller de frontend para construir, documentar y probar componentes y páginas de… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
 | `ant-design` | Lenguaje de diseño empresarial y librería de componentes React de Ant Group. | 2 Intermedio | 77 | MIT (OSI permisiva) | recomendado |
+| `ui` | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives… | 2 Intermedio | 75 | MIT (OSI permisiva) | alternativa |
 | `tanstack-query` | Biblioteca para obtener, cachear, sincronizar y actualizar datos del servidor… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
-| `ui` | Colección de componentes copy-paste para React/Tailwind (shadcn/ui) que vives… | 2 Intermedio | 73 | MIT (OSI permisiva) | alternativa |
 | `astryx` | Añade a una web componentes y temas de un sistema de diseño que puedes adaptar… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
-| `mui` | Librería de componentes React completa que implementa Material Design de Google. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
+| `mui` | Librería de componentes React completa que implementa Material Design de Google. | 2 Intermedio | 71 | MIT (OSI permisiva) | alternativa |
 | `lucide` | Librería de más de 1500 iconos SVG consistentes, con paquetes para React, Vue y… | 2 Intermedio | 65 | ISC (OSI permisiva) | sin grupo |
 | `chakra-ui` | Sistema de componentes React accesibles para crear productos y sistemas de… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `heroui` | Librería de componentes React accesibles y lista para producción (React Aria +… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `react-bits` | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 59 | MIT + Commons Clause (source-available) | recomendado |
+| `heroui` | Librería de componentes React accesibles y lista para producción (React Aria +… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `swr` | Librería de data fetching para React (stale-while-revalidate) que sirve datos… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
-| `konva` | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `mantine` | Biblioteca de componentes React completa con más de 100 componentes, hooks… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
-| `radix-primitives` | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
-| `magicui` | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 53 | MIT (OSI permisiva) | alternativa |
+| `konva` | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `react-bits` | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 57 | MIT + Commons Clause (source-available) | recomendado |
+| `magicui` | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `radix-primitives` | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -61,6 +61,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ui`, `mui`, `chakra-ui`, `heroui`, `mantine`
 - **Riesgos y avisos:** Alternativas (elige una): mui, ui. Es una biblioteca React con su sistema visual; no se instala como una app final ni como agente de IA.
 
+### ui (`ui`)
+
+- **Repo:** https://github.com/shadcn-ui/ui · MIT · nivel 2 · 75/100 · alternativa en «Bibliotecas de componentes React»
+- **Qué es:** shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
+- **Cuándo elegirlo:** Casos: Construir un formulario con componentes propios; Crear un sistema de interfaz con código modificable.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto React compatible; Node; gestor de paquetes; configuración del framework; hardware prerequisites; API de IA: no; Proyecto React compatible; Node; gestor de paquetes; configuración del framework.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://ui.shadcn.com/docs/installation
+- **Primera prueba propuesta (no ejecutada):** Añade una tarjeta con botón y modifica sus estilos desde el código copiado al proyecto Éxito: Ves el componente y puedes localizar su archivo editable
+- **Combina con:** `tailwindcss` [9/estilos], `radix-primitives`, `lucide`, `magicui`, `claude-code` [20/terminal]
+- **Alternativas:** `ant-design`, `mui`, `chakra-ui`, `heroui`, `mantine`, `daisyui`
+- **Riesgos y avisos:** Alternativas (elige una): mui, ant-design, daisyui. Combinación anterior con plasmic eliminada: sin integración documentada. El MCP oficial permite consultar e instalar componentes desde los clientes; el componente sigue siendo código de tu aplicación.
+
 ### TanStack Query (`tanstack-query`)
 
 - **Repo:** https://github.com/TanStack/query · MIT · nivel 2 · 74/100 · recomendado en «Obtención de datos en React»
@@ -73,31 +85,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `swr`
 - **Riesgos y avisos:** Alternativa (elige una): swr. Gestiona datos del servidor, no estado global de cliente.
 
-### ui (`ui`)
-
-- **Repo:** https://github.com/shadcn-ui/ui · MIT · nivel 2 · 73/100 · alternativa en «Bibliotecas de componentes React»
-- **Qué es:** shadcn/ui es un conjunto de componentes React (MIT) pensado para construir tu propia biblioteca de componentes: no se instala como dependencia, sino que el código se copia en tu proyecto.
-- **Cuándo elegirlo:** Casos: Construir un formulario con componentes propios; Crear un sistema de interfaz con código modificable.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Proyecto React compatible; Node; gestor de paquetes; configuración del framework; hardware prerequisites; API de IA: no; Proyecto React compatible; Node; gestor de paquetes; configuración del framework.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://ui.shadcn.com/docs/installation
-- **Primera prueba propuesta (no ejecutada):** Añade una tarjeta con botón y modifica sus estilos desde el código copiado al proyecto Éxito: Ves el componente y puedes localizar su archivo editable
-- **Combina con:** `tailwindcss` [9/estilos], `radix-primitives`, `lucide`, `magicui`, `claude-code` [20/terminal]
-- **Alternativas:** `ant-design`, `mui`, `chakra-ui`, `heroui`, `mantine`, `daisyui`
-- **Riesgos y avisos:** Alternativas (elige una): mui, ant-design, daisyui. Combinación anterior con plasmic eliminada: sin integración documentada. El MCP oficial permite consultar e instalar componentes desde los clientes; el componente sigue siendo código de tu aplicación.
-
 ### Astryx (`astryx`)
 
 - **Repo:** https://github.com/meta/astryx · MIT · nivel 2 · 72/100
-- **Qué es:** Añade a una web componentes y temas de un sistema de diseño que puedes adaptar sin construir cada elemento desde cero.
-- **Cuándo elegirlo:** Casos: Construir una pantalla con botones y campos coherentes.; Probar un tema neutro y después ajustar tipografía y color.
+- **Qué es:** Un sistema de diseño con componentes de interfaz y temas compartidos para aplicaciones web.
+- **Cuándo elegirlo:** Quieres que un formulario React comparta colores y tipografía sin ajustar cada componente por separado. Evítalo si buscas una aplicación completa sin preparar una página ni integrar componentes.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Proyecto web con React 19 o posterior y StyleX 0.19, como pide el paquete @astryxdesign/core..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/meta/astryx/blob/19b4b421ec4f81c7c09709e5e1b91a672240817e/README.md
-- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba. Éxito: Los componentes aparecen con el tema aplicado y puedes navegar con teclado.
+- **Primera prueba propuesta (no ejecutada):** Sigue el ejemplo React de la guía y monta un botón y un campo en una página de prueba. Éxito: El botón y el campo reflejan el mismo tema, y puedes mover el foco entre ambos con el teclado.
 - **Riesgos y avisos:** La ruta de componentes no requiere IA. Las herramientas opcionales para agentes se configuran por separado.
 
 ### Material UI (`mui`)
 
-- **Repo:** https://github.com/mui/material-ui · MIT · nivel 2 · 70/100 · alternativa en «Bibliotecas de componentes React»
+- **Repo:** https://github.com/mui/material-ui · MIT · nivel 2 · 71/100 · alternativa en «Bibliotecas de componentes React»
 - **Qué es:** Material UI es una biblioteca completa de componentes React (MIT) con una implementación independiente de Material Design de Google, desarrollada por MUI. Es muy madura (v9.5.0, más de una década de desarrollo).
 - **Cuándo elegirlo:** Casos: Crear un dashboard Material Design; Construir una pantalla de ajustes.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React y React DOM compatibles; Node; Emotion en ruta por defecto; hardware prerequisites; API de IA: no; React y React DOM compatibles; Node; Emotion en ruta por defecto.
@@ -132,7 +132,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### heroui (`heroui`)
 
-- **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 62/100 · alternativa en «Bibliotecas de componentes React»
+- **Repo:** https://github.com/heroui-inc/heroui · Apache-2.0 · nivel 2 · 59/100 · alternativa en «Bibliotecas de componentes React»
 - **Qué es:** Biblioteca de componentes React (Apache-2.0) antes llamada NextUI, de HeroUI Inc.
 - **Cuándo elegirlo:** Casos: Construir formularios accesibles; Crear una interfaz con temas compartidos.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Tailwind CSS v4 y configuración según guía; Node; hardware prerequisites; API de IA: no; React; Tailwind CSS v4 y configuración según guía; Node.
@@ -141,18 +141,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `tailwindcss` [9/estilos], `claude-code` [20/terminal], `swr`, `echarts` [10/graficos]
 - **Alternativas:** `ant-design`, `ui`, `mui`, `chakra-ui`, `mantine`
 - **Riesgos y avisos:** Alternativas (elige una): mui. Antes NextUI; el README actual usa paquetes styles y react; MCP y llms.txt son rutas auxiliares para agentes.
-
-### React Bits (`react-bits`)
-
-- **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 59/100 · recomendado en «Componentes animados para React»
-- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
-- **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
-- **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala un único componente SplitText en una página de prueba y comprueba su lectura sin animación Éxito: El texto sigue siendo legible y puedes ajustar duración y estilos
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `claude-code` [20/terminal]
-- **Alternativas:** `magicui`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): magicui. Licencia con Commons Clause: revísala antes de uso comercial que implique revender los componentes. MCP funciona mediante el registro shadcn; no todas las variantes JS, TS, CSS y Tailwind tienen las mismas dependencias.
 
 ### swr (`swr`)
 
@@ -166,17 +154,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `tanstack-query`
 - **Riesgos y avisos:** Alternativa (elige una): tanstack-query. Es una herramienta de obtención y caché de datos, no una librería de botones ni un backend.
 
-### konva (`konva`)
-
-- **Repo:** https://github.com/konvajs/konva · MIT · nivel 2 · 58/100
-- **Qué es:** Framework open source de canvas 2D (MIT, sin clave de licencia) para gráficos interactivos en la web, mantenido por @lavrton. Nació como fork de KineticJS, de ahí que GitHub marque la licencia como NOASSERTION. Es maduro y activo (10.9.1).
-- **Cuándo elegirlo:** Casos: Construir un editor de anotaciones; Crear un pequeño diagrama interactivo.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; wrapper si usas React u otro framework; hardware prerequisites; API de IA: no; Node; proyecto web; wrapper si usas React u otro framework.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install konva` — fuente: https://github.com/konvajs/konva/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Dibuja un rectángulo arrastrable y exporta el canvas a imagen Éxito: Puedes mover la forma y abrir la exportación
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`
-- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Si buscas una pizarra ya hecha, considera excalidraw o tldraw. El renderizado de servidor necesita un backend canvas adicional; no instales esas dependencias si solo lo usas en el navegador.
-
 ### Mantine (`mantine`)
 
 - **Repo:** https://github.com/mantinedev/mantine · MIT · nivel 2 · 58/100 · alternativa en «Bibliotecas de componentes React»
@@ -189,20 +166,32 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ant-design`, `ui`, `mui`, `chakra-ui`, `heroui`
 - **Riesgos y avisos:** Alternativas (elige una): chakra-ui, mui.
 
-### Radix Primitives (`radix-primitives`)
+### konva (`konva`)
 
-- **Repo:** https://github.com/radix-ui/primitives · MIT · nivel 2 · 54/100
-- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
-- **Cuándo elegirlo:** Casos: Construir un menú accesible; Crear un sistema de diseño sin estilos impuestos.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; estilos propios; hardware prerequisites; API de IA: no; React; Node; estilos propios.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.radix-ui.com/primitives/docs/overview/getting-started
-- **Primera prueba propuesta (no ejecutada):** Construye el popover de inicio y prueba abrir, cerrar y devolver foco con teclado Éxito: El foco y el estado del popover se comportan como esperas
-- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`, `normalize.css` [9/estilos]
-- **Riesgos y avisos:** Sin alternativas declaradas. Los comandos pnpm del README preparan el repositorio de contribución; para usarlo sigue la instalación de la primitiva en la guía.
+- **Repo:** https://github.com/konvajs/konva · MIT · nivel 2 · 57/100
+- **Qué es:** Framework open source de canvas 2D (MIT, sin clave de licencia) para gráficos interactivos en la web, mantenido por @lavrton. Nació como fork de KineticJS, de ahí que GitHub marque la licencia como NOASSERTION. Es maduro y activo (10.9.1).
+- **Cuándo elegirlo:** Casos: Construir un editor de anotaciones; Crear un pequeño diagrama interactivo.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto web; wrapper si usas React u otro framework; hardware prerequisites; API de IA: no; Node; proyecto web; wrapper si usas React u otro framework.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install konva` — fuente: https://github.com/konvajs/konva/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Dibuja un rectángulo arrastrable y exporta el canvas a imagen Éxito: Puedes mover la forma y abrir la exportación
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`
+- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Si buscas una pizarra ya hecha, considera excalidraw o tldraw. El renderizado de servidor necesita un backend canvas adicional; no instales esas dependencias si solo lo usas en el navegador.
+
+### React Bits (`react-bits`)
+
+- **Repo:** https://github.com/DavidHDev/react-bits · MIT + Commons Clause · nivel 2 · 57/100 · recomendado en «Componentes animados para React»
+- **Qué es:** Colección de más de 215 componentes y fondos React animados de @DavidHDev. Su licencia es **MIT + Commons Clause**, no open source en sentido OSI: impide vender el software como tal. Tiene una versión comercial, React Bits Pro.
+- **Cuándo elegirlo:** Casos: Crear un encabezado animado; Prototipar una interacción visual.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React o Next.js; Node; dependencias de la variante del componente; hardware prerequisites; API de IA: no; React o Next.js; Node; dependencias de la variante del componente.
+- **Instalación (documentada en la fuente; no ejecutada):** `npx shadcn@latest add @react-bits/SplitText-TS-TW` — fuente: https://github.com/DavidHDev/react-bits/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala un único componente SplitText en una página de prueba y comprueba su lectura sin animación Éxito: El texto sigue siendo legible y puedes ajustar duración y estilos
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `claude-code` [20/terminal]
+- **Alternativas:** `magicui`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): magicui. Licencia con Commons Clause: revísala antes de uso comercial que implique revender los componentes. MCP funciona mediante el registro shadcn; no todas las variantes JS, TS, CSS y Tailwind tienen las mismas dependencias.
 
 ### magicui (`magicui`)
 
-- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 53/100 · alternativa en «Componentes animados para React»
+- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 55/100 · alternativa en «Componentes animados para React»
 - **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.
@@ -211,6 +200,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ui`, `tailwindcss` [9/estilos], `motion` [26/animacion], `claude-code` [20/terminal], `animejs` [26/animacion]
 - **Alternativas:** `react-bits`
 - **Riesgos y avisos:** Alternativas (elige una): react-bits. El repositorio de componentes publica MIT. Magic UI Pro aplica sus propios términos a sus secciones y plantillas de pago.
+
+### Radix Primitives (`radix-primitives`)
+
+- **Repo:** https://github.com/radix-ui/primitives · MIT · nivel 2 · 53/100
+- **Qué es:** Biblioteca de componentes React de bajo nivel, sin estilos y accesibles (MIT), con copyright de WorkOS. Sirve como base de sistemas de diseño; su último push es de octubre de 2026.
+- **Cuándo elegirlo:** Casos: Construir un menú accesible; Crear un sistema de diseño sin estilos impuestos.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; Node; estilos propios; hardware prerequisites; API de IA: no; React; Node; estilos propios.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.radix-ui.com/primitives/docs/overview/getting-started
+- **Primera prueba propuesta (no ejecutada):** Construye el popover de inicio y prueba abrir, cerrar y devolver foco con teclado Éxito: El foco y el estado del popover se comportan como esperas
+- **Combina con:** `ui`, `tailwindcss` [9/estilos], `lucide`, `normalize.css` [9/estilos]
+- **Riesgos y avisos:** Sin alternativas declaradas. Los comandos pnpm del README preparan el repositorio de contribución; para usarlo sigue la instalación de la primitiva en la guía.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

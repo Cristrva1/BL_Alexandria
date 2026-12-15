@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 80/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 81/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -53,9 +53,9 @@ Grupo **Frameworks de RAG y orquestación de LLM**: langchain ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **langchain** (esta ficha) ⭐ recomendado | 80 | Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos. |
-| 2 | [Haystack](haystack.md) | 66 | Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso. |
-| 3 | [LlamaIndex](llama-index.md) | 63 | Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos. |
+| 1 | **langchain** (esta ficha) ⭐ recomendado | 81 | Si quieres componer una aplicación con LLM apoyándote en un catálogo amplio de integraciones con modelos, herramientas y bases de datos. |
+| 2 | [Haystack](haystack.md) | 65 | Si prefieres pipelines explícitos de recuperación y procesamiento de documentos, con componentes que se conectan paso a paso. |
+| 3 | [LlamaIndex](llama-index.md) | 61 | Si tu prioridad es ingerir e indexar tus propios documentos para hacer preguntas sobre ellos. |
 
 ## Acceso, coste y equipo
 

@@ -19,26 +19,26 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `clickhouse` | datos | Base de datos analítica columnar de código abierto para consultas SQL en tiempo… | 2 Intermedio | 79 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `pandas` | datos | Biblioteca estándar de Python para analizar y transformar datos tabulares con… | 2 Intermedio | 77 | BSD-3-Clause (OSI permisiva) | recomendado |
-| `spark` | datos | Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y… | 3 Avanzado | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `duckdb` | datos | Base de datos analítica en proceso, muy rápida, que consulta CSV, Parquet y… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
-| `polars` | datos | Motor de consultas y DataFrames en Rust con API Python para procesar datos… | 2 Intermedio | 67 | MIT (OSI permisiva) | alternativa |
+| `pandas` | datos | Biblioteca estándar de Python para analizar y transformar datos tabulares con… | 2 Intermedio | 76 | BSD-3-Clause (OSI permisiva) | recomendado |
+| `spark` | datos | Motor unificado de Apache para procesar datos a gran escala en clúster: SQL y… | 3 Avanzado | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `duckdb` | datos | Base de datos analítica en proceso, muy rápida, que consulta CSV, Parquet y… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
+| `polars` | datos | Motor de consultas y DataFrames en Rust con API Python para procesar datos… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
 | `arrow` | datos | Formato columnar en memoria y conjunto de bibliotecas multilenguaje para… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `jupyterlab` | datos | Entorno web de Project Jupyter con notebooks, terminal, editor de texto y… | 1 Básico | 65 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `delta-lake` | datos | Capa de almacenamiento con transacciones ACID sobre Parquet para montar un… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | recomendado |
 | `dbt` | datos | Herramienta para transformar datos dentro del almacén con modelos SQL… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `apache-iceberg` | datos | Formato abierto de tablas analíticas de la Apache Software Foundation; este… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | alternativa |
-| `delta-lake` | datos | Capa de almacenamiento con transacciones ACID sobre Parquet para montar un… | 2 Intermedio | 61 | Apache-2.0 (OSI permisiva) | recomendado |
-| `dlt` | datos | Biblioteca Python para cargar datos de APIs, bases de datos y archivos en… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `pygwalker` | datos | Convierte un DataFrame de pandas o Polars en una interfaz de exploración visual… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `dlt` | datos | Biblioteca Python para cargar datos de APIs, bases de datos y archivos en… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `pygwalker` | datos | Convierte un DataFrame de pandas o Polars en una interfaz de exploración visual… | 2 Intermedio | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ibis` | datos | Biblioteca Python de dataframes portable: escribe la consulta una vez y… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `hudi` | datos | Plataforma lakehouse de Apache para ingestión incremental y gestión de tablas… | 3 Avanzado | 50 | Apache-2.0 (OSI permisiva) | alternativa |
+| `streamlit` | apps | Framework para levantar apps internas y prototipos de datos desde Python con… | 2 Intermedio | 77 | Apache-2.0 (OSI permisiva) | recomendado |
 | `marimo` | apps | Notebook reactivo de Python que se guarda como script, se versiona en Git y se… | 1 Básico | 76 | Apache-2.0 (OSI permisiva) | recomendado |
-| `streamlit` | apps | Framework para levantar apps internas y prototipos de datos desde Python con… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | recomendado |
-| `gradio` | apps | Librería Python para crear y compartir apps web de modelos de ML en minutos. | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | alternativa |
+| `gradio` | apps | Librería Python para crear y compartir apps web de modelos de ML en minutos. | 2 Intermedio | 71 | Apache-2.0 (OSI permisiva) | alternativa |
 | `reflex` | apps | Framework para crear aplicaciones web completas (frontend y backend) solo con… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | alternativa |
 | `nicegui` | apps | Framework Python para interfaces web en el navegador con botones, gráficos… | 2 Intermedio | 68 | MIT (OSI permisiva) | alternativa |
 | `dash` | apps | Framework para construir aplicaciones analíticas interactivas en Python… | 2 Intermedio | 67 | MIT (OSI permisiva) | sin grupo |
-| `panel` | apps | Framework de HoloViz para dashboards y apps de datos en Python que funcionan… | 2 Intermedio | 55 | BSD-3-Clause (OSI permisiva) | alternativa |
+| `panel` | apps | Framework de HoloViz para dashboards y apps de datos en Python que funcionan… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -57,19 +57,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### pandas (`pandas`)
 
-- **Repo:** https://github.com/pandas-dev/pandas · BSD-3-Clause · nivel 2 · 77/100 · recomendado en «Procesamiento de datos tabulares»
+- **Repo:** https://github.com/pandas-dev/pandas · BSD-3-Clause · nivel 2 · 76/100 · recomendado en «Procesamiento de datos tabulares»
 - **Qué es:** Biblioteca de código abierto (BSD-3-Clause) del proyecto pandas, patrocinado fiscalmente por NumFOCUS. Sirve para analizar datos tabulares en Python.
 - **Cuándo elegirlo:** Casos: limpiar y cruzar varios CSV o Excel antes de un informe; preparar un conjunto de datos para entrenar un modelo de scikit-learn.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install pandas` — fuente: https://github.com/pandas-dev/pandas/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install pandas`, carga un CSV con `pd.read_csv` y agrupa por una columna con `groupby().sum()`. Éxito: Obtienes un DataFrame resumido que puedes exportar a CSV o Parquet.
 - **Combina con:** `jupyterlab`, `duckdb`, `scikit-learn` [24/entrenamiento], `arrow`, `pygwalker`, `reflex` [25/apps]
-- **Alternativas:** `duckdb`, `polars`
+- **Alternativas:** `polars`, `duckdb`
 - **Riesgos y avisos:** Para volúmenes grandes, Polars (alternativa) o DuckDB suelen ser más rápidos y usan menos memoria; pandas sigue siendo la API más compatible con el ecosistema.
 
 ### Apache Spark (`spark`)
 
-- **Repo:** https://github.com/apache/spark · Apache-2.0 · nivel 3 · 74/100
+- **Repo:** https://github.com/apache/spark · Apache-2.0 · nivel 3 · 72/100
 - **Qué es:** Motor de procesamiento de datos distribuido de la Apache Software Foundation (Apache-2.0), base de plataformas como Databricks.
 - **Cuándo elegirlo:** Casos: procesar terabytes de logs o eventos en un clúster con SQL o PySpark; alimentar un lakehouse con Delta Lake o Iceberg mediante trabajos batch y streaming. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: motor distribuido; en local basta pip, en clúster es avanzado; Scala, pom.xml, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### DuckDB (`duckdb`)
 
-- **Repo:** https://github.com/duckdb/duckdb · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
+- **Repo:** https://github.com/duckdb/duckdb · MIT · nivel 2 · 68/100 · alternativa en «Procesamiento de datos tabulares»
 - **Qué es:** DuckDB, base de datos analítica en proceso (in-process), de la DuckDB Foundation y DuckDB Labs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Explorar ventas de muestra; Consultar Parquet sin desplegar un servidor.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; CLI o biblioteca para tu sistema; CSV pequeño; hardware prerequisites; API de IA: no; CLI o biblioteca para tu sistema; CSV pequeño.
@@ -92,7 +92,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Polars (`polars`)
 
-- **Repo:** https://github.com/pola-rs/polars · MIT · nivel 2 · 67/100 · alternativa en «Procesamiento de datos tabulares»
+- **Repo:** https://github.com/pola-rs/polars · MIT · nivel 2 · 68/100 · alternativa en «Procesamiento de datos tabulares»
 - **Qué es:** Polars, motor de consultas y DataFrames escrito en Rust con API de Python (y Rust, Node, R), de pola-rs. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Transformar tablas; Preparar datos antes de un dashboard.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; CSV pequeño; memoria para los datos; hardware prerequisites; API de IA: no; Python; CSV pequeño; memoria para los datos.
@@ -125,6 +125,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `marimo`
 - **Riesgos y avisos:** Alternativa (elige una): marimo. Los notebooks .ipynb se versionan mal en Git; considera jupytext o marimo si te importa.
 
+### Delta Lake (`delta-lake`)
+
+- **Repo:** https://github.com/delta-io/delta · Apache-2.0 · nivel 2 · 64/100 · recomendado en «Formatos de tabla para data lakes»
+- **Qué es:** Framework de almacenamiento abierto Delta Lake (organización delta-io), en Scala con licencia Apache-2.0. Este repositorio contiene el conector de Spark, Delta Kernel, conectores y el protocolo; delta-rs es la implementación nativa en…
+- **Cuándo elegirlo:** Casos: Añadir transacciones y versiones a archivos Parquet; Recuperar una versión anterior de una tabla.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Scala, Dockerfile, build.sbt; hardware prerequisites; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install delta-spark==4.0.0` — fuente: https://github.com/delta-io/delta/blob/master/docs/src/content/docs/quick-start.mdx
+- **Primera prueba propuesta (no ejecutada):** Escribe una tabla Delta local, actualiza unas filas y lee la versión 0 Éxito: La versión 0 muestra los datos originales
+- **Combina con:** `duckdb`, `polars`, `jupyterlab`, `spark`
+- **Alternativas:** `apache-iceberg`, `hudi`
+- **Riesgos y avisos:** Alternativas (elige una): apache-iceberg, hudi. Delta UniForm acerca ambos formatos: Delta puede publicar metadatos Iceberg.
+
 ### dbt (`dbt`)
 
 - **Repo:** https://github.com/dbt-labs/dbt · Apache-2.0 · nivel 2 · 62/100
@@ -148,21 +160,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `delta-lake`, `hudi`
 - **Riesgos y avisos:** Alternativas (elige una): delta-lake, hudi. Para consultas locales pequeñas suele bastar Parquet con DuckDB; Iceberg aporta valor con varios motores o….
 
-### Delta Lake (`delta-lake`)
-
-- **Repo:** https://github.com/delta-io/delta · Apache-2.0 · nivel 2 · 61/100 · recomendado en «Formatos de tabla para data lakes»
-- **Qué es:** Framework de almacenamiento abierto Delta Lake (organización delta-io), en Scala con licencia Apache-2.0. Este repositorio contiene el conector de Spark, Delta Kernel, conectores y el protocolo; delta-rs es la implementación nativa en…
-- **Cuándo elegirlo:** Casos: Añadir transacciones y versiones a archivos Parquet; Recuperar una versión anterior de una tabla.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Scala, Dockerfile, build.sbt; hardware prerequisites; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install delta-spark==4.0.0` — fuente: https://github.com/delta-io/delta/blob/master/docs/src/content/docs/quick-start.mdx
-- **Primera prueba propuesta (no ejecutada):** Escribe una tabla Delta local, actualiza unas filas y lee la versión 0 Éxito: La versión 0 muestra los datos originales
-- **Combina con:** `duckdb`, `polars`, `jupyterlab`, `spark`
-- **Alternativas:** `apache-iceberg`, `hudi`
-- **Riesgos y avisos:** Alternativas (elige una): apache-iceberg, hudi. Delta UniForm acerca ambos formatos: Delta puede publicar metadatos Iceberg.
-
 ### dlt (data load tool) (`dlt`)
 
-- **Repo:** https://github.com/dlt-hub/dlt · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/dlt-hub/dlt · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de dltHub. Se presenta como "una biblioteca, no una plataforma". Desde marzo de 2026 la empresa ofrece dltHub, una plataforma gestionada con licencia comercial. Activa.
 - **Cuándo elegirlo:** Casos: volcar los datos de una API REST paginada en DuckDB para analizarlos; sincronizar tablas de una base SQL a un almacén analítico cada día.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -173,7 +173,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PyGWalker (`pygwalker`)
 
-- **Repo:** https://github.com/Kanaries/pygwalker · Apache-2.0 · nivel 2 · 53/100
+- **Repo:** https://github.com/Kanaries/pygwalker · Apache-2.0 · nivel 2 · 54/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) de Kanaries, enlace Python de Graphic Walker. Kanaries ofrece además servicios en la nube y una app de escritorio. Último push en septiembre de 2026.
 - **Cuándo elegirlo:** Casos: explorar un conjunto de datos nuevo con gráficos de arrastrar y soltar sin escribir código de visualización; publicar una exploración interactiva de datos dentro de una app de Streamlit.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -203,6 +203,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `delta-lake`, `apache-iceberg`
 - **Riesgos y avisos:** Alternativas (elige una): apache-iceberg, delta-lake. Los comandos para compilar snapshots son para desarrollo; el quickstart de la versión elegida debe coincidir con Spark o Flink instalados.
 
+### streamlit (`streamlit`)
+
+- **Repo:** https://github.com/streamlit/streamlit · Apache-2.0 · nivel 2 · 77/100 · recomendado en «Apps web de datos en Python»
+- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».
+- **Cuándo elegirlo:** Casos: Preparar un dashboard de ventas ficticias; Explorar un simulador de demanda.
+- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script pequeño; datos ficticios; hardware prerequisites; API de IA: opcional; Python; script pequeño; datos ficticios.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install streamlit` — fuente: https://github.com/streamlit/streamlit/blob/develop/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una app con un control y una tabla de ejemplo y comprueba que la interacción actualiza la vista Éxito: Puedes identificar script, estado y resultado
+- **Combina con:** `dash`, `polars` [25/datos], `duckdb` [25/datos], `awesome-llm-apps` [19/guias], `pygwalker` [25/datos]
+- **Alternativas:** `gradio`, `reflex`, `nicegui`, `panel`
+- **Riesgos y avisos:** Alternativas (elige una): gradio. Streamlit skills instala instrucciones para Claude Code y agentes que leen .agents; no convierte la suscripción del agente en backend de cualquier app creada.
+
 ### marimo (`marimo`)
 
 - **Repo:** https://github.com/marimo-team/marimo · Apache-2.0 · nivel 1 · 76/100 · recomendado en «Notebooks»
@@ -215,21 +227,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `jupyterlab`
 - **Riesgos y avisos:** Alternativa (elige una): jupyterlab. Documenta pair con Claude Code y Codex; usar un notebook local no implica que el asistente AI también sea local.
 
-### streamlit (`streamlit`)
-
-- **Repo:** https://github.com/streamlit/streamlit · Apache-2.0 · nivel 2 · 76/100 · recomendado en «Apps web de datos en Python»
-- **Qué es:** Streamlit, framework de apps de datos en Python, propiedad de Snowflake. Licencia Apache-2.0. En diciembre de 2026 su README lo presenta como «agent-native».
-- **Cuándo elegirlo:** Casos: Preparar un dashboard de ventas ficticias; Explorar un simulador de demanda.
-- **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python; script pequeño; datos ficticios; hardware prerequisites; API de IA: opcional; Python; script pequeño; datos ficticios.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install streamlit` — fuente: https://github.com/streamlit/streamlit/blob/develop/README.md
-- **Primera prueba propuesta (no ejecutada):** Crea una app con un control y una tabla de ejemplo y comprueba que la interacción actualiza la vista Éxito: Puedes identificar script, estado y resultado
-- **Combina con:** `dash`, `polars` [25/datos], `duckdb` [25/datos], `awesome-llm-apps` [19/guias], `pygwalker` [25/datos]
-- **Alternativas:** `reflex`, `gradio`, `nicegui`, `panel`
-- **Riesgos y avisos:** Alternativas (elige una): gradio. Streamlit skills instala instrucciones para Claude Code y agentes que leen .agents; no convierte la suscripción del agente en backend de cualquier app creada.
-
 ### Gradio (`gradio`)
 
-- **Repo:** https://github.com/gradio-app/gradio · Apache-2.0 · nivel 2 · 70/100 · alternativa en «Apps web de datos en Python»
+- **Repo:** https://github.com/gradio-app/gradio · Apache-2.0 · nivel 2 · 71/100 · alternativa en «Apps web de datos en Python»
 - **Qué es:** Gradio, paquete Python para crear demos y apps web de modelos de ML, APIs o cualquier función, mantenido por Hugging Face. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Crear una demo de un modelo; Preparar una herramienta interna de texto.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python 3.10+; función o modelo de prueba; hardware prerequisites; API de IA: opcional; Python 3.10+; función o modelo de prueba.
@@ -260,7 +260,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `python3 -m pip install nicegui` — fuente: https://github.com/zauberzeug/nicegui/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `python3 -m pip install nicegui`, escribe un script con `ui.label` y `ui.button` y ejecútalo con `ui.run()`. Éxito: La interfaz se abre en el navegador (puerto 8080) y se recarga al guardar.
 - **Combina con:** `leaflet` [10/geoespacial], `echarts` [10/graficos], `three.js` [26/animacion], `pandas` [25/datos]
-- **Alternativas:** `streamlit`, `reflex`, `gradio`, `panel`
+- **Alternativas:** `streamlit`, `gradio`, `reflex`, `panel`
 - **Riesgos y avisos:** Alternativa de Streamlit, Gradio, Panel y Reflex; destaca para control de hardware y robótica por su modelo de eventos.
 
 ### dash (`dash`)
@@ -276,14 +276,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Panel (`panel`)
 
-- **Repo:** https://github.com/holoviz/panel · BSD-3-Clause · nivel 2 · 55/100 · alternativa en «Apps web de datos en Python»
+- **Repo:** https://github.com/holoviz/panel · BSD-3-Clause · nivel 2 · 56/100 · alternativa en «Apps web de datos en Python»
 - **Qué es:** Framework de código abierto (BSD-3-Clause) del ecosistema HoloViz, respaldado por Anaconda y otros patrocinadores. Activo y maduro.
 - **Cuándo elegirlo:** Casos: convertir un análisis de notebook en un dashboard interactivo para el equipo; crear una plataforma interna con varias páginas, tablas editables y autenticación.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install panel` — fuente: https://github.com/holoviz/panel/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip install panel`, crea `app.py` con un widget enlazado a un gráfico y ejecútalo con `panel serve app.py --dev`. Éxito: El dashboard se abre en el navegador y responde a los controles.
 - **Combina con:** `jupyterlab` [25/datos], `marimo`, `claude-code` [20/terminal], `deck.gl` [10/geoespacial], `echarts` [10/graficos]
-- **Alternativas:** `streamlit`, `reflex`, `gradio`, `nicegui`
+- **Alternativas:** `streamlit`, `gradio`, `reflex`, `nicegui`
 - **Riesgos y avisos:** Panel publica una comparación con Streamlit en su documentación; ambos están agrupados como alternativas.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md

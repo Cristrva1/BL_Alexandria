@@ -8,11 +8,11 @@
 |---|---|---|---|
 | 26.2k | Apache-2.0 | Python | 2026-11-16 |
 
-**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** hard
+**Ejecución** 🏠 local · **Rol** ⚙️ plataforma · **Setup** 🟠 difícil
 
 **Nivel:** 3 Avanzado — servidor de chat con instalador propio y varios servicios · corregido a mano
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 64/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -42,9 +42,9 @@ Grupo **Chat de equipo auto-hospedado**: Zulip ocupa la posición 3 de 3 (altern
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 75 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
-| 2 | [Mattermost](mattermost.md) | 71 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
-| 3 | **Zulip** (esta ficha) | 63 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
+| 1 | [Rocket.Chat](rocket-chat.md) ⭐ recomendado | 77 | Si además del chat interno quieres atender clientes por varios canales o federarte. |
+| 2 | [Mattermost](mattermost.md) | 72 | Si buscas una alternativa autoalojada a Slack con canales, llamadas, flujos y plugins. |
+| 3 | **Zulip** (esta ficha) | 64 | Si tu equipo trabaja en remoto y prefiere conversaciones ordenadas por tema. |
 
 ## Acceso, coste y equipo
 
@@ -115,7 +115,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 - **Stack:** Python, package.json, pyproject.toml
 - **Etiquetas:** `chat` `self-hosted`
-- **Modo de instalación sugerido:** 📖 **Referencia** — léelo o clónalo; no lo instales de entrada
+- **Modo de instalación sugerido:** ⏳ **Diferir** — pesado: solo si llega a finalista
 
 ## Alternativas (elige una)
 

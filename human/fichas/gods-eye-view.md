@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 69/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 69/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** MIT (solo código). Los datos y recursos de terceros incluidos tienen restricciones, algunas no comerciales. Fuente: [LICENSE](https://github.com/bilawalsidhu/gods-eye-view/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

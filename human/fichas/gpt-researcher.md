@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,9 +47,9 @@ Grupo **Agentes de investigación autónoma**: gpt-researcher ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **gpt-researcher** (esta ficha) ⭐ recomendado | 61 | Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada. |
+| 1 | **gpt-researcher** (esta ficha) ⭐ recomendado | 65 | Si quieres un informe general con fuentes citadas a partir de la web o de tus documentos, con una instalación documentada. |
 | 2 | [STORM](storm.md) | 60 | Si necesitas un artículo largo y estructurado al estilo Wikipedia y aceptas un proyecto sin commits desde septiembre de 2025. |
-| 3 | [local-deep-research](local-deep-research.md) | 55 | Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo. |
+| 3 | [local-deep-research](local-deep-research.md) | 54 | Si quieres investigar combinando buscadores con tus propios documentos y modelos que corren en tu equipo. |
 
 ## Acceso, coste y equipo
 

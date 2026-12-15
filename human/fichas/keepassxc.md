@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 54/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > **Licencia revisada el 2026-11-16:** GPL-2.0 o GPL-3.0. A elección del usuario. Fuente: [LICENSE](https://github.com/keepassxreboot/keepassxc/blob/develop/COPYING). GitHub la marca como NOASSERTION.
 
@@ -45,7 +45,7 @@ Grupo **Gestores de contraseñas**: KeePassXC ocupa la posición 2 de 2 (alterna
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [vaultwarden](vaultwarden.md) ⭐ recomendado | 68 | Si quieres sincronizar contraseñas entre dispositivos con los clientes de Bitwarden y un servidor propio. |
-| 2 | **KeePassXC** (esta ficha) | 55 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
+| 2 | **KeePassXC** (esta ficha) | 54 | Si quieres una bóveda de contraseñas local en un archivo que controlas tú, sin servidor. |
 
 ## Acceso, coste y equipo
 

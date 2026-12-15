@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada
 
-**Puntuación de calidad** 79/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 78/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -52,8 +52,8 @@ Grupo **Servidores de inferencia de alto rendimiento**: vLLM ocupa la posición 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **vLLM** (esta ficha) ⭐ recomendado | 79 | Si necesitas un servidor general de inferencia de LLM en GPU. |
-| 2 | [SGLang](sglang.md) | 68 | Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime. |
+| 1 | **vLLM** (esta ficha) ⭐ recomendado | 78 | Si necesitas un servidor general de inferencia de LLM en GPU. |
+| 2 | [SGLang](sglang.md) | 70 | Si sirves modelos multimodales o necesitas generación estructurada y te encaja mejor su runtime. |
 
 ## Acceso, coste y equipo
 

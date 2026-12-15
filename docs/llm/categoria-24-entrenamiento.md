@@ -19,22 +19,22 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `transformers` | Librería de Hugging Face para usar y entrenar modelos de texto, visión, audio y… | 3 Avanzado | 86 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `unsloth` | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a… | 3 Avanzado | 81 | Apache-2.0 (OSI permisiva) | recomendado |
-| `tensorflow` | Framework de aprendizaje automático para construir, entrenar y desplegar… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | recomendado |
+| `unsloth` | App y herramientas para ejecutar y adaptar modelos localmente, con conexiones a… | 3 Avanzado | 82 | Apache-2.0 (OSI permisiva) | recomendado |
 | `pytorch` | Framework de deep learning con tensores y redes neuronales dinámicas acelerados… | 3 Avanzado | 77 | BSD-3-Clause (OSI permisiva) | alternativa |
-| `keras` | API de deep learning multibackend: el mismo código de modelo se ejecuta sobre… | 3 Avanzado | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `scikit-learn` | La biblioteca de machine learning clásico en Python: clasificación, regresión… | 3 Avanzado | 74 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `trl` | Librería de Hugging Face para entrenar LLM con aprendizaje por refuerzo: SFT… | 3 Avanzado | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `deepspeed` | Biblioteca de optimización de entrenamiento e inferencia distribuidos de… | 4 Experto | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `peft` | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `verl` | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `tensorflow` | Framework de aprendizaje automático para construir, entrenar y desplegar… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | recomendado |
+| `keras` | API de deep learning multibackend: el mismo código de modelo se ejecuta sobre… | 3 Avanzado | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `scikit-learn` | La biblioteca de machine learning clásico en Python: clasificación, regresión… | 3 Avanzado | 75 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `trl` | Librería de Hugging Face para entrenar LLM con aprendizaje por refuerzo: SFT… | 3 Avanzado | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `verl` | Framework flexible y eficiente de post-entrenamiento por refuerzo para LLM… | 4 Experto | 70 | Apache-2.0 (OSI permisiva) | recomendado |
+| `deepspeed` | Biblioteca de optimización de entrenamiento e inferencia distribuidos de… | 4 Experto | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `jax` | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | alternativa |
+| `peft` | Librería de Hugging Face para fine-tuning eficiente de parámetros como LoRA. | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `accelerate` | Biblioteca de Hugging Face para ejecutar el mismo código de PyTorch en una GPU… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `jax` | Biblioteca de Google para cómputo numérico de alto rendimiento: NumPy… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | alternativa |
-| `axolotl` | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 62 | Apache-2.0 (OSI permisiva) | alternativa |
-| `pytorch-lightning` | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `llama-factory` | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `openrlhf` | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 58 | Apache-2.0 (OSI permisiva) | alternativa |
-| `bionemo-recipes` | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 37 | — (sin licencia detectada) | sin grupo |
+| `axolotl` | Framework de post-entrenamiento de LLM por configuración YAML: ajuste completo… | 3 Avanzado | 61 | Apache-2.0 (OSI permisiva) | alternativa |
+| `pytorch-lightning` | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `llama-factory` | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | alternativa |
+| `openrlhf` | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 56 | Apache-2.0 (OSI permisiva) | alternativa |
+| `bionemo-recipes` | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 36 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Unsloth (`unsloth`)
 
-- **Repo:** https://github.com/unslothai/unsloth · Apache-2.0 · nivel 3 · 81/100 · recomendado en «Fine-tuning de LLM»
+- **Repo:** https://github.com/unslothai/unsloth · Apache-2.0 · nivel 3 · 82/100 · recomendado en «Fine-tuning de LLM»
 - **Qué es:** Unsloth, app de escritorio y librería para ejecutar y entrenar modelos en local, de unslothai. Tiene licencia dual: el núcleo es Apache-2.0 y componentes opcionales como la UI de Unsloth Studio son AGPL-3.0.
 - **Cuándo elegirlo:** Casos: Probar inferencia local; Preparar un ajuste fino pequeño.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; App para tu sistema; modelo que quepa en memoria; GPU según tarea; hardware prerequisites; API de IA: opcional; App para tu sistema; modelo que quepa en memoria; GPU según tarea.
@@ -67,18 +67,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `trl`, `ollama` [8/motores], `llama-cpp` [8/motores], `claude-code` [20/terminal], `llm-course` [19/aprender], `sglang` [23/serving]
 - **Alternativas:** `axolotl`, `llama-factory`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): llama-factory. La AGPL de Studio importa si redistribuyes la UI. Unsloth Start conecta Claude Code y Codex a modelos locales; los porcentajes de velocidad y memoria publicados dependen del modelo y hardware.
-
-### tensorflow (`tensorflow`)
-
-- **Repo:** https://github.com/tensorflow/tensorflow · Apache-2.0 · nivel 3 · 79/100 · recomendado en «Frameworks de deep learning»
-- **Qué es:** TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Aprender redes neuronales; Construir un clasificador educativo.
-- **Requisitos:** nivel 3: pip install; usarlo exige conocimientos de ML; Python; paquete y sistema compatibles; datos de ejemplo; hardware prerequisites; API de IA: no; Python; paquete y sistema compatibles; datos de ejemplo.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install tensorflow` — fuente: https://github.com/tensorflow/tensorflow/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta una operación pequeña con tensores y comprueba el dispositivo antes de entrenar Éxito: Puedes verificar versión y resultado
-- **Combina con:** `transformers`, `mediapipe` [28/vision], `marimo` [25/apps], `jupyterlab` [25/datos], `tfjs-models` [28/vision], `keras`
-- **Alternativas:** `pytorch`, `jax`
-- **Riesgos y avisos:** Alternativa (elige una): pytorch. La instalación CPU y acelerada depende de plataforma y versión; usa el selector y guía oficiales en vez de asumir GPU en cualquier sistema.
 
 ### PyTorch (`pytorch`)
 
@@ -92,9 +80,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `tensorflow`, `jax`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativa (elige una): tensorflow. Para principiantes conviene instalar un binario compatible; los comandos de compilar todo el repositorio son para desarrollo del framework.
 
+### tensorflow (`tensorflow`)
+
+- **Repo:** https://github.com/tensorflow/tensorflow · Apache-2.0 · nivel 3 · 77/100 · recomendado en «Frameworks de deep learning»
+- **Qué es:** TensorFlow, plataforma open source de aprendizaje automático creada en Google Brain. Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Aprender redes neuronales; Construir un clasificador educativo.
+- **Requisitos:** nivel 3: pip install; usarlo exige conocimientos de ML; Python; paquete y sistema compatibles; datos de ejemplo; hardware prerequisites; API de IA: no; Python; paquete y sistema compatibles; datos de ejemplo.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install tensorflow` — fuente: https://github.com/tensorflow/tensorflow/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta una operación pequeña con tensores y comprueba el dispositivo antes de entrenar Éxito: Puedes verificar versión y resultado
+- **Combina con:** `transformers`, `mediapipe` [28/vision], `marimo` [25/apps], `jupyterlab` [25/datos], `tfjs-models` [28/vision], `keras`
+- **Alternativas:** `pytorch`, `jax`
+- **Riesgos y avisos:** Alternativa (elige una): pytorch. La instalación CPU y acelerada depende de plataforma y versión; usa el selector y guía oficiales en vez de asumir GPU en cualquier sistema.
+
 ### Keras 3 (`keras`)
 
-- **Repo:** https://github.com/keras-team/keras · Apache-2.0 · nivel 3 · 74/100
+- **Repo:** https://github.com/keras-team/keras · Apache-2.0 · nivel 3 · 75/100
 - **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por François Chollet y mantenida por Google. Muy madura; Keras 3 la convirtió en multibackend.
 - **Cuándo elegirlo:** Casos: prototipar una red neuronal con una API sencilla; cambiar de backend sin reescribir el modelo para ganar rendimiento.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, requirements.txt; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -105,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### scikit-learn (`scikit-learn`)
 
-- **Repo:** https://github.com/scikit-learn/scikit-learn · BSD-3-Clause · nivel 3 · 74/100
+- **Repo:** https://github.com/scikit-learn/scikit-learn · BSD-3-Clause · nivel 3 · 75/100
 - **Qué es:** Biblioteca de código abierto (BSD-3-Clause) desarrollada por una comunidad internacional desde 2007, con apoyo de Inria y patrocinadores.
 - **Cuándo elegirlo:** Casos: entrenar y validar un clasificador sobre datos tabulares; construir un pipeline de preprocesado y modelo reproducible.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -116,7 +116,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TRL (`trl`)
 
-- **Repo:** https://github.com/huggingface/trl · Apache-2.0 · nivel 3 · 72/100
+- **Repo:** https://github.com/huggingface/trl · Apache-2.0 · nivel 3 · 71/100
 - **Qué es:** TRL, librería de Hugging Face para post-entrenar modelos fundacionales (SFT, GRPO, DPO, reward modeling…). Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Aprender ajuste supervisado; Estudiar DPO o GRPO.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python; Transformers; modelo y datos; GPU según método; hardware prerequisites; API de IA: no; Python; Transformers; modelo y datos; GPU según método.
@@ -125,31 +125,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `transformers`, `peft`, `unsloth`, `vllm` [23/serving], `llm-course` [19/aprender], `train-llm-from-scratch` [19/aprender]
 - **Riesgos y avisos:** Sin alternativas declaradas. SFT, DPO y GRPO son métodos distintos; la disponibilidad de un trainer no garantiza una mejora sin evaluar el resultado.
 
-### DeepSpeed (`deepspeed`)
-
-- **Repo:** https://github.com/deepspeedai/DeepSpeed · Apache-2.0 · nivel 4 · 68/100
-- **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Microsoft y ahora bajo la organización deepspeedai, alojada en la LF AI & Data Foundation. Muy madura.
-- **Cuándo elegirlo:** Casos: entrenar un modelo que no cabe en una GPU repartiendo estados con ZeRO-3; acelerar un ajuste fino distribuido con Transformers o Accelerate.
-- **Requisitos:** nivel 4: preparación pesada, requiere programar con él, dominio especializado; Python, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install deepspeed` — fuente: https://github.com/deepspeedai/DeepSpeed/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install deepspeed` en un entorno con PyTorch y GPU y ejecuta `ds_report` para comprobar la compatibilidad. Éxito: El informe muestra qué operaciones y extensiones están disponibles.
-- **Combina con:** `transformers`, `accelerate`, `pytorch-lightning`, `axolotl`, `openrlhf`
-- **Riesgos y avisos:** Las extensiones CUDA requieren versiones compatibles de compilador, CUDA y PyTorch.
-
-### PEFT (`peft`)
-
-- **Repo:** https://github.com/huggingface/peft · Apache-2.0 · nivel 3 · 68/100
-- **Qué es:** PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Ajustar un modelo con menos parámetros; Reutilizar un adaptador entrenado.
-- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python; modelo Transformers; dataset; hardware suficiente; hardware prerequisites; API de IA: no; Python; modelo Transformers; dataset; hardware suficiente.
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install peft` — fuente: https://github.com/huggingface/peft/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Estudia el ejemplo LoRA y comprueba qué parámetros serán entrenables Éxito: Puedes distinguir modelo base de adaptador
-- **Combina con:** `transformers`, `trl`, `diffusers` [11/modelos], `llama-factory`, `airllm` [8/motores], `bionemo-recipes`
-- **Riesgos y avisos:** Sin alternativas declaradas. Reducir parámetros entrenables no elimina toda la memoria del modelo base; los ejemplos de hardware no se generalizan a cualquier modelo.
-
 ### verl (`verl`)
 
-- **Repo:** https://github.com/verl-project/verl · Apache-2.0 · nivel 4 · 67/100 · recomendado en «Aprendizaje por refuerzo para LLM»
+- **Repo:** https://github.com/verl-project/verl · Apache-2.0 · nivel 4 · 70/100 · recomendado en «Aprendizaje por refuerzo para LLM»
 - **Qué es:** Framework de código abierto (Apache-2.0) iniciado por ByteDance Seed y mantenido ahora por la comunidad verl-project; implementa el artículo HybridFlow.
 - **Cuándo elegirlo:** Casos: entrenar un modelo de razonamiento con GRPO sobre problemas verificables; investigar nuevos algoritmos de RL para LLM a escala.
 - **Requisitos:** nivel 4: preparación pesada, requiere programar con él, necesita GPU, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -158,6 +136,40 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vllm` [23/serving], `sglang` [23/serving], `ray` [23/serving], `transformers`
 - **Alternativas:** `openrlhf`
 - **Riesgos y avisos:** Alternativas (elige una): openrlhf. La rama principal cambia rápido; fija versiones.
+
+### DeepSpeed (`deepspeed`)
+
+- **Repo:** https://github.com/deepspeedai/DeepSpeed · Apache-2.0 · nivel 4 · 67/100
+- **Qué es:** Biblioteca de código abierto (Apache-2.0) creada por Microsoft y ahora bajo la organización deepspeedai, alojada en la LF AI & Data Foundation. Muy madura.
+- **Cuándo elegirlo:** Casos: entrenar un modelo que no cabe en una GPU repartiendo estados con ZeRO-3; acelerar un ajuste fino distribuido con Transformers o Accelerate.
+- **Requisitos:** nivel 4: preparación pesada, requiere programar con él, dominio especializado; Python, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install deepspeed` — fuente: https://github.com/deepspeedai/DeepSpeed/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install deepspeed` en un entorno con PyTorch y GPU y ejecuta `ds_report` para comprobar la compatibilidad. Éxito: El informe muestra qué operaciones y extensiones están disponibles.
+- **Combina con:** `transformers`, `accelerate`, `pytorch-lightning`, `axolotl`, `openrlhf`
+- **Riesgos y avisos:** Las extensiones CUDA requieren versiones compatibles de compilador, CUDA y PyTorch.
+
+### JAX (`jax`)
+
+- **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 67/100 · alternativa en «Frameworks de deep learning»
+- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Google. Muy madura y base de gran parte de la investigación de Google DeepMind.
+- **Cuándo elegirlo:** Casos: entrenar modelos o simulaciones científicas en GPU o TPU; calcular derivadas de funciones numéricas complejas.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install -U jax` — fuente: https://github.com/jax-ml/jax/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala con `pip install -U jax` y calcula el gradiente de una función simple con `jax.grad`. Éxito: Obtienes el valor del gradiente evaluado en el punto indicado.
+- **Combina con:** `keras`, `gemma` [24/modelos], `jupyterlab` [25/datos], `mujoco` [26/simulacion]
+- **Alternativas:** `tensorflow`, `pytorch`
+- **Riesgos y avisos:** Alternativas (elige una): pytorch, tensorflow.
+
+### PEFT (`peft`)
+
+- **Repo:** https://github.com/huggingface/peft · Apache-2.0 · nivel 3 · 67/100
+- **Qué es:** PEFT, librería de Hugging Face para fine-tuning eficiente en parámetros (LoRA y similares). Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Ajustar un modelo con menos parámetros; Reutilizar un adaptador entrenado.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python; modelo Transformers; dataset; hardware suficiente; hardware prerequisites; API de IA: no; Python; modelo Transformers; dataset; hardware suficiente.
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install peft` — fuente: https://github.com/huggingface/peft/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Estudia el ejemplo LoRA y comprueba qué parámetros serán entrenables Éxito: Puedes distinguir modelo base de adaptador
+- **Combina con:** `transformers`, `trl`, `diffusers` [11/modelos], `llama-factory`, `airllm` [8/motores], `bionemo-recipes`
+- **Riesgos y avisos:** Sin alternativas declaradas. Reducir parámetros entrenables no elimina toda la memoria del modelo base; los ejemplos de hardware no se generalizan a cualquier modelo.
 
 ### Accelerate (`accelerate`)
 
@@ -170,21 +182,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `deepspeed`, `transformers`, `pytorch`
 - **Riesgos y avisos:** Para estructurar proyectos grandes, pytorch-lightning aporta más organización.
 
-### JAX (`jax`)
-
-- **Repo:** https://github.com/jax-ml/jax · Apache-2.0 · nivel 3 · 64/100 · alternativa en «Frameworks de deep learning»
-- **Qué es:** Biblioteca de código abierto (Apache-2.0) de Google. Muy madura y base de gran parte de la investigación de Google DeepMind.
-- **Cuándo elegirlo:** Casos: entrenar modelos o simulaciones científicas en GPU o TPU; calcular derivadas de funciones numéricas complejas.
-- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Python, pyproject.toml, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación (documentada en la fuente; no ejecutada):** `pip install -U jax` — fuente: https://github.com/jax-ml/jax/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala con `pip install -U jax` y calcula el gradiente de una función simple con `jax.grad`. Éxito: Obtienes el valor del gradiente evaluado en el punto indicado.
-- **Combina con:** `keras`, `gemma` [24/modelos], `jupyterlab` [25/datos], `mujoco` [26/simulacion]
-- **Alternativas:** `tensorflow`, `pytorch`
-- **Riesgos y avisos:** Alternativas (elige una): pytorch, tensorflow.
-
 ### Axolotl (`axolotl`)
 
-- **Repo:** https://github.com/axolotl-ai-cloud/axolotl · Apache-2.0 · nivel 3 · 62/100 · alternativa en «Fine-tuning de LLM»
+- **Repo:** https://github.com/axolotl-ai-cloud/axolotl · Apache-2.0 · nivel 3 · 61/100 · alternativa en «Fine-tuning de LLM»
 - **Qué es:** Framework de código abierto (Apache-2.0) de Axolotl AI.
 - **Cuándo elegirlo:** Casos: ajustar un modelo abierto con QLoRA a partir de un archivo YAML; entrenar con GRPO o DPO en varias GPU.
 - **Requisitos:** nivel 3: fine-tuning por YAML; necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -196,7 +196,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### PyTorch Lightning (`pytorch-lightning`)
 
-- **Repo:** https://github.com/Lightning-AI/pytorch-lightning · Apache-2.0 · nivel 3 · 60/100
+- **Repo:** https://github.com/Lightning-AI/pytorch-lightning · Apache-2.0 · nivel 3 · 61/100
 - **Qué es:** Framework de código abierto (Apache-2.0) de Lightning AI, empresa que ofrece una plataforma en la nube. Muy maduro.
 - **Cuándo elegirlo:** Casos: organizar un proyecto de entrenamiento en PyTorch sin código repetitivo; pasar de una GPU a varias con DDP, FSDP o DeepSpeed.
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -207,7 +207,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### LLaMA-Factory (`llama-factory`)
 
-- **Repo:** https://github.com/hiyouga/LlamaFactory · Apache-2.0 · nivel 3 · 58/100 · alternativa en «Fine-tuning de LLM»
+- **Repo:** https://github.com/hiyouga/LlamaFactory · Apache-2.0 · nivel 3 · 60/100 · alternativa en «Fine-tuning de LLM»
 - **Qué es:** LlamaFactory, framework para fine-tuning unificado de más de 100 LLM y modelos de visión con CLI e interfaz web sin código, de @hiyouga. Licencia Apache-2.0. Según su README, lo usan Amazon, NVIDIA y Aliyun, entre otros.
 - **Cuándo elegirlo:** Casos: Ajustar un modelo con ejemplos propios; Comparar un adaptador antes de exportarlo.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python; modelo y dataset autorizados; GPU y memoria según configuración; hardware prerequisites; API de IA: no; Python; modelo y dataset autorizados; GPU y memoria según configuración.
@@ -226,7 +226,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### OpenRLHF (`openrlhf`)
 
-- **Repo:** https://github.com/OpenRLHF/OpenRLHF · Apache-2.0 · nivel 4 · 58/100 · alternativa en «Aprendizaje por refuerzo para LLM»
+- **Repo:** https://github.com/OpenRLHF/OpenRLHF · Apache-2.0 · nivel 4 · 56/100 · alternativa en «Aprendizaje por refuerzo para LLM»
 - **Qué es:** Framework de código abierto (Apache-2.0) de la comunidad OpenRLHF. Activo; el README recomienda también Molt (NVIDIA NeMo) como alternativa ligera.
 - **Cuándo elegirlo:** Casos: entrenar un modelo con PPO o GRPO a partir de un modelo de recompensa; experimentar con RL para agentes con varios turnos.
 - **Requisitos:** nivel 4: preparación pesada, requiere programar con él, necesita GPU, dominio especializado; Python, pyproject.toml, requirements.txt, setup.py; hardware model_dependent; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -238,7 +238,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### bionemo-recipes (`bionemo-recipes`)
 
-- **Repo:** https://github.com/NVIDIA-BioNeMo/bionemo-recipes · — · nivel 1 · 37/100
+- **Repo:** https://github.com/NVIDIA-BioNeMo/bionemo-recipes · — · nivel 1 · 36/100
 - **Qué es:** BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación).
 - **Cuándo elegirlo:** Casos: Estudiar modelos de secuencias biológicas; Reproducir un entrenamiento de investigación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados; hardware prerequisites; API de IA: no; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados.

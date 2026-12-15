@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — un binario o contenedor con asistente web de configuración · corregido a mano
 
-**Puntuación de calidad** 59/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -55,8 +55,8 @@ Grupo **Bloqueo de anuncios por DNS**: AdGuardHome ocupa la posición 2 de 2 (al
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Pi-hole](pi-hole.md) ⭐ recomendado | 68 | Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo. |
-| 2 | **AdGuardHome** (esta ficha) | 59 | Si priorizas DNS cifrado o el control parental integrado. |
+| 1 | [Pi-hole](pi-hole.md) ⭐ recomendado | 66 | Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo. |
+| 2 | **AdGuardHome** (esta ficha) | 62 | Si priorizas DNS cifrado o el control parental integrado. |
 
 ## Acceso, coste y equipo
 

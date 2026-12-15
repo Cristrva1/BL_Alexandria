@@ -18,14 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=4
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `scrapy` | Framework clásico y maduro de scraping y crawling en Python, con arquitectura… | 2 Intermedio | 77 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `crawl4ai` | Librería open-source de crawling y extracción web a gran escala con foco en… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | recomendado |
-| `firecrawl` | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un… | 2 Intermedio | 71 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `scrapling` | Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de… | 2 Intermedio | 69 | BSD-3-Clause (OSI permisiva) | sin grupo |
-| `crawlee-python` | Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | recomendado |
-| `crawlee` | Framework moderno de crawling para Node.js con antibloqueo integrado, que… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
-| `katana` | Crawler web de ProjectDiscovery en Go, en modo estándar o headless, con… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
-| `defuddle` | Biblioteca para extraer el contenido principal de una página y convertirlo en… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `firecrawl` | Convierte páginas autorizadas en Markdown y mapas de enlaces mediante un… | 2 Intermedio | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
+| `scrapy` | Framework clásico y maduro de scraping y crawling en Python, con arquitectura… | 2 Intermedio | 74 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `crawl4ai` | Librería open-source de crawling y extracción web a gran escala con foco en… | 2 Intermedio | 69 | Apache-2.0 (OSI permisiva) | alternativa |
+| `scrapling` | Librería de scraping adaptativo y anti-bloqueo en Python que tolera cambios de… | 2 Intermedio | 68 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `crawlee` | Framework moderno de crawling para Node.js con antibloqueo integrado, que… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | recomendado |
+| `katana` | Crawler web de ProjectDiscovery en Go, en modo estándar o headless, con… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
+| `crawlee-python` | Versión Python de Crawlee que lleva el mismo modelo de colas, antibloqueo y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
+| `defuddle` | Biblioteca para extraer el contenido principal de una página y convertirlo en… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
 | `colly` | Framework de scraping y crawling para Go: callbacks por selector, límites por… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `jina-reader` | Servicio que convierte cualquier URL en Markdown listo para LLM con solo… | 1 Básico | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `awesome-web-scraping` | Directorio de bibliotecas, herramientas y recursos para scraping web y… | 1 Básico | 45 | CC-BY-4.0 (OSI permisiva) | sin grupo |
@@ -34,9 +34,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ## Fichas
 
+### firecrawl (`firecrawl`)
+
+- **Repo:** https://github.com/firecrawl/firecrawl · AGPL-3.0 · nivel 2 · 75/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
+- **Qué es:** Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
+- **Cuándo elegirlo:** Casos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.
+- **Requisitos:** nivel 2: preparación media; Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.; hardware prerequisites; API de IA: opcional; Rust y Cargo; Compilador de C; Carpeta de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `cargo install firecrawl-local` — fuente: https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md
+- **Primera prueba propuesta (no ejecutada):** Extrae en Markdown el contenido de example.com con Firecrawl Local Éxito: Aparecen el título Example Domain y el texto principal de la página en la terminal
+- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `gpt-researcher` [21/research]
+- **Alternativas:** `crawl4ai`, `jina-reader`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes.
+
 ### scrapy (`scrapy`)
 
-- **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 77/100
+- **Repo:** https://github.com/scrapy/scrapy · BSD-3-Clause · nivel 2 · 74/100
 - **Qué es:** Framework de crawling y scraping rápido y de alto nivel para Python, mantenido por Zyte. Licencia BSD-3-Clause. Es un proyecto veterano (repositorio creado en 2010); última versión: 2.20.0 (6 de noviembre de 2026).
 - **Cuándo elegirlo:** Casos: Recopilar listados públicos permitidos; Programar extracción repetible con pipelines.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.11+; entorno virtual; conocimientos básicos de selectores; hardware prerequisites; API de IA: no; Python 3.11+; entorno virtual; conocimientos básicos de selectores.
@@ -47,7 +59,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### crawl4ai (`crawl4ai`)
 
-- **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 72/100 · recomendado en «Crawlers que entregan contenido listo para LLM»
+- **Repo:** https://github.com/unclecode/crawl4ai · Apache-2.0 · nivel 2 · 69/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
 - **Qué es:** Crawl4AI, crawler y extractor web orientado a IA de @unclecode. Licencia Apache-2.0. Este repositorio es el motor de Crawl4AI Cloud, un servicio de pago; se puede usar como librería Python o como servidor Docker propio.
 - **Cuándo elegirlo:** Casos: Preparar artículos para RAG; Extraer datos estructurados con un modelo local.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; dependencias de navegador; clave Cloud solo para servicio alojado; hardware prerequisites; API de IA: opcional; Python; dependencias de navegador; clave Cloud solo para servicio alojado.
@@ -62,21 +74,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `firecrawl`, `jina-reader`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): jina-reader. firecrawl cumple una función parecida. gpt-researcher no trae un scraper de Crawl4AI (su carpeta de scrapers incluye…. La lectura básica no necesita modelo; no confundas la clave del servicio de crawling con una clave del proveedor LLM.
 
-### firecrawl (`firecrawl`)
-
-- **Repo:** https://github.com/firecrawl/firecrawl · AGPL-3.0 · nivel 2 · 71/100 · alternativa en «Crawlers que entregan contenido listo para LLM»
-- **Qué es:** Herramienta para leer páginas y preparar Markdown para un buscador documental o un asistente. Ofrece Firecrawl Local, un servidor autoalojado y un servicio alojado.
-- **Cuándo elegirlo:** Casos: Preparar páginas para un buscador documental; Crear un mapa de URLs de una web propia.
-- **Requisitos:** nivel 2: preparación media; Rust, Cargo y compilador de C para instalar. Chrome o Chromium para páginas dinámicas. Node.js 22 o posterior para el conector MCP local.; hardware prerequisites; API de IA: opcional; Rust y Cargo; Compilador de C; Carpeta de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `cargo install firecrawl-local` — fuente: https://github.com/firecrawl/firecrawl/blob/7c16513e6ada9df5d9a6cfa6a1a1cfda3c841f9d/apps/local/README.md
-- **Primera prueba propuesta (no ejecutada):** Extrae en Markdown el contenido de example.com con Firecrawl Local Éxito: Aparecen el título Example Domain y el texto principal de la página en la terminal
-- **Combina con:** `activepieces` [1/motores], `claude-code` [20/terminal], `gpt-researcher` [21/research]
-- **Alternativas:** `crawl4ai`, `jina-reader`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativas (elige una): jina-reader. Se quita la combinación con crawl4ai por solaparse como crawler. La extracción local trabaja sin modelo y requiere Chromium para páginas dinámicas. Los límites de acceso al servicio alojado son independientes.
-
 ### Scrapling (`scrapling`)
 
-- **Repo:** https://github.com/D4Vinci/Scrapling · BSD-3-Clause · nivel 2 · 69/100
+- **Repo:** https://github.com/D4Vinci/Scrapling · BSD-3-Clause · nivel 2 · 68/100
 - **Qué es:** Framework de web scraping en Python con peticiones HTTP rápidas, navegadores sigilosos, parsing potente y crawling concurrente, creado por @D4Vinci. Licencia BSD-3-Clause.
 - **Cuándo elegirlo:** Casos: Recopilar un catálogo público permitido; Extraer texto para un índice de búsqueda.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python 3.10+; navegadores del paquete; extra ai para MCP; hardware prerequisites; API de IA: no; Python 3.10+; navegadores del paquete; extra ai para MCP.
@@ -91,21 +91,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `scrapy`, `defuddle`
 - **Riesgos y avisos:** Sin alternativas declaradas. Respeta los términos de uso y robots.txt de cada sitio y la normativa de datos personales. La instalación base solo trae parser; MCP requiere scrapling[ai]; los tres clientes admiten sus transportes estándar sin prueba de instalación aquí.
 
-### crawlee-python (`crawlee-python`)
-
-- **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 66/100 · recomendado en «Crawlee (Node.js y Python)»
-- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
-- **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
-- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Recoge enlaces de tres páginas con una cola acotada y guarda sus títulos Éxito: Se controlan duplicados y obtienes los tres registros esperados
-- **Combina con:** `playwright` [32/bibliotecas], `scrapegraph-ai` [4/llm], `qdrant` [6/vectores], `flaresolverr` [32/bibliotecas], `camoufox` [32/motores-web]
-- **Alternativas:** `crawlee`
-- **Riesgos y avisos:** Sin alternativas declaradas. Se quita la combinación con scrapy por ser frameworks equivalentes. Respeta los términos de uso y robots.txt de cada sitio y la…. No atribuyas las necesidades de los módulos de IA a la ruta básica de scraping.
-
 ### crawlee (`crawlee`)
 
-- **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
+- **Repo:** https://github.com/apify/crawlee · Apache-2.0 · nivel 2 · 67/100 · recomendado en «Crawlee (Node.js y Python)»
 - **Qué es:** Librería de web scraping y automatización de navegadores para Node.js, de Apify. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Rastrear una documentación propia; Extraer datos de páginas con JavaScript.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js >=22.13; npm; navegador si eliges Playwright; hardware prerequisites; API de IA: no; Node.js >=22.13; npm; navegador si eliges Playwright.
@@ -117,7 +105,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Katana (`katana`)
 
-- **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 63/100
+- **Repo:** https://github.com/projectdiscovery/katana · MIT · nivel 1 · 66/100
 - **Qué es:** Crawler de código abierto (MIT) de ProjectDiscovery, el equipo de nuclei y subfinder. Está orientado a reconocimiento de seguridad.
 - **Cuándo elegirlo:** Casos: descubrir los endpoints de una aplicación propia antes de una auditoría autorizada; mapear rutas generadas por JavaScript en un sitio de pruebas.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Dockerfile, go.mod; API de IA: no.
@@ -126,9 +114,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `mitmproxy` [16/pruebas], `duckdb` [25/datos], `claude-code` [20/terminal], `theharvester` [10/osint], `nuclei` [16/pruebas], `subfinder` [16/reconocimiento]
 - **Riesgos y avisos:** Herramienta de reconocimiento: define siempre el alcance permitido antes de ejecutarla.
 
+### crawlee-python (`crawlee-python`)
+
+- **Repo:** https://github.com/apify/crawlee-python · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Crawlee (Node.js y Python)»
+- **Qué es:** Versión en Python de Crawlee, la librería de scraping y automatización de navegadores de Apify. Licencia Apache-2.0.
+- **Cuándo elegirlo:** Casos: Recopilar documentos públicos; Crear un crawler con reintentos y exportación.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; entorno virtual; navegador si eliges Playwright; hardware prerequisites; API de IA: opcional; Python; entorno virtual; navegador si eliges Playwright.
+- **Instalación (documentada en la fuente; no ejecutada):** `python -m pip install 'crawlee[all]'` — fuente: https://github.com/apify/crawlee-python/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Recoge enlaces de tres páginas con una cola acotada y guarda sus títulos Éxito: Se controlan duplicados y obtienes los tres registros esperados
+- **Combina con:** `playwright` [32/bibliotecas], `scrapegraph-ai` [4/llm], `qdrant` [6/vectores], `flaresolverr` [32/bibliotecas], `camoufox` [32/motores-web]
+- **Alternativas:** `crawlee`
+- **Riesgos y avisos:** Sin alternativas declaradas. Se quita la combinación con scrapy por ser frameworks equivalentes. Respeta los términos de uso y robots.txt de cada sitio y la…. No atribuyas las necesidades de los módulos de IA a la ruta básica de scraping.
+
 ### defuddle (`defuddle`)
 
-- **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/kepano/defuddle · MIT · nivel 2 · 59/100
 - **Qué es:** Librería y CLI que extrae el contenido principal de páginas web, de @kepano. Licencia MIT. El propio README avisa de que sigue en desarrollo.
 - **Cuándo elegirlo:** Casos: Preparar artículos para lectura; Limpiar HTML antes de indexarlo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js; archivo HTML de prueba o página pública; hardware prerequisites; API de IA: no; Node.js; archivo HTML de prueba o página pública.
@@ -162,7 +162,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Antepon r.jina.ai a una URL pública y compara el texto devuelto con la página Éxito: Obtienes contenido legible con su dirección de origen
 - **Combina con:** `activepieces` [1/motores], `open-webui` [8/chats], `llama-index` [3/py]
-- **Alternativas:** `crawl4ai`, `firecrawl`
+- **Alternativas:** `firecrawl`, `crawl4ai`
 - **Riesgos y avisos:** Alternativas (elige una): firecrawl, crawl4ai. El contenedor básico no tiene caché ni control de tasa; localhost usa el puerto HTTP/1.1 del ejemplo.
 
 ### awesome-web-scraping (`awesome-web-scraping`)

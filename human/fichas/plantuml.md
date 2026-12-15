@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 55/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 53/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,9 +46,9 @@ Grupo **Diagramas como código**: PlantUML ocupa la posición 3 de 3 (alternativ
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [Mermaid](mermaid.md) ⭐ recomendado | 78 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
-| 2 | [D2](d2.md) | 58 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
-| 3 | **PlantUML** (esta ficha) | 55 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
+| 1 | [Mermaid](mermaid.md) ⭐ recomendado | 80 | Si quieres diagramas de flujo o de secuencia dentro de archivos Markdown que GitHub muestra sin instalar nada. |
+| 2 | [D2](d2.md) | 62 | Si quieres más control del diseño y exportar desde la terminal a SVG, PNG, PDF o PPTX con varios motores de disposición. |
+| 3 | **PlantUML** (esta ficha) | 53 | Si necesitas UML completo (clases, secuencia, actividad) o ya mantienes diagramas en PlantUML; requiere Java. |
 
 ## Acceso, coste y equipo
 

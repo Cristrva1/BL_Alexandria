@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; se instala dentro de un agente (skill, plugin o MCP)
 
-**Puntuación de calidad** 56/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 55/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -46,8 +46,8 @@ Grupo **Skills de diagramas de arquitectura**: diagram-design ocupa la posición
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [archify](archify.md) ⭐ recomendado | 70 | Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo. |
-| 2 | **diagram-design** (esta ficha) | 56 | Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición. |
+| 1 | [archify](archify.md) ⭐ recomendado | 72 | Si quieres que el agente convierta tu código o un plan en un diagrama HTML interactivo para explorarlo. |
+| 2 | **diagram-design** (esta ficha) | 55 | Si quieres un diagrama explicativo en un solo archivo HTML y SVG, con tu marca y reglas de composición. |
 
 ## Acceso, coste y equipo
 

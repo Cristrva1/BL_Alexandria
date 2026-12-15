@@ -18,39 +18,39 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `ollama` | motores | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 85 | MIT (OSI permisiva) | recomendado |
-| `llama-cpp` | motores | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 78 | MIT (OSI permisiva) | alternativa |
+| `ollama` | motores | Motor para descargar y correr LLM abiertos en tu equipo, con API compatible con… | 1 Básico | 84 | MIT (OSI permisiva) | recomendado |
+| `llama-cpp` | motores | Motor de inferencia en C/C++ que corre LLM cuantizados en CPU y GPU de casi… | 2 Intermedio | 79 | MIT (OSI permisiva) | alternativa |
 | `localai` | motores | Servidor de IA local compatible con la API de OpenAI para texto, imagen, voz y… | 2 Intermedio | 72 | MIT (OSI permisiva) | alternativa |
-| `exo` | motores | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `magnitude` | motores | Motor de inferencia local que adapta su ejecución al hardware y ofrece… | 3 Avanzado | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `magnitude` | motores | Motor de inferencia local que adapta su ejecución al hardware y ofrece… | 3 Avanzado | 69 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `exo` | motores | Ejecuta modelos grandes repartiéndolos entre varios equipos de tu casa u… | 2 Intermedio | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `llmfit` | motores | Inspector de hardware que estima qué modelos de lenguaje y cuantizaciones caben… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
-| `transformers.js` | motores | Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `freetoken` | motores | Herramientas para servir modelos de IA en hardware local mediante las rutas de… | 3 Avanzado | 58 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `transformers.js` | motores | Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `freetoken` | motores | Herramientas para servir modelos de IA en hardware local mediante las rutas de… | 3 Avanzado | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `mlc-llm` | motores | Motor universal de despliegue de LLM con compilación de ML: ejecuta modelos en… | 3 Avanzado | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `mlx-lm` | motores | Paquete de Apple para generar texto y afinar LLM en Apple Silicon con MLX… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
+| `mlx-lm` | motores | Paquete de Apple para generar texto y afinar LLM en Apple Silicon con MLX… | 3 Avanzado | 54 | MIT (OSI permisiva) | sin grupo |
 | `llamafile` | motores | Distribuye y ejecuta un LLM como un solo archivo ejecutable en cualquier… | 1 Básico | 53 | Apache-2.0 (OSI permisiva) | alternativa |
 | `airllm` | motores | Biblioteca para ejecutar modelos de lenguaje en hardware limitado mediante… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `inferssd` | motores | Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `koboldcpp` | motores | Ejecutable único basado en llama.cpp para correr modelos GGUF en local con… | 3 Avanzado | 47 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `koboldcpp` | motores | Ejecutable único basado en llama.cpp para correr modelos GGUF en local con… | 3 Avanzado | 46 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `open-webui` | chats | Interfaz tipo ChatGPT auto-hospedada para Ollama y APIs compatibles con OpenAI… | 1 Básico | 74 | Open WebUI License (BSD-3-Clause + cláusula de marca) (source-available) | recomendado |
 | `cherry-studio` | chats | App de escritorio que reúne muchos proveedores de IA, agentes y herramientas de… | 1 Básico | 72 | AGPL-3.0 (OSI copyleft) | alternativa |
+| `librechat` | chats | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | 2 Intermedio | 70 | MIT (OSI permisiva) | alternativa |
 | `lobehub` | chats | Espacio de trabajo con super-agentes y una interfaz de chat moderna… | 2 Intermedio | 70 | LobeHub Community License (Apache-2.0 + condiciones) (source-available) | alternativa |
-| `librechat` | chats | Interfaz auto-hospedada al estilo ChatGPT con agentes, MCP y muchos proveedores. | 2 Intermedio | 69 | MIT (OSI permisiva) | alternativa |
-| `jan` | chats | Aplicación de escritorio para conversar con modelos locales y configurar… | 1 Básico | 66 | Apache-2.0 (OSI permisiva) | alternativa |
-| `nextchat` | chats | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `chatbox` | chats | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos… | 1 Básico | 52 | GPL-3.0 (OSI copyleft) | alternativa |
+| `jan` | chats | Aplicación de escritorio para conversar con modelos locales y configurar… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `nextchat` | chats | Cliente de chat de IA ligero y multiplataforma (web, escritorio y móvil) para… | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
+| `chatbox` | chats | Cliente de chat de escritorio para usar distintos proveedores de LLM y modelos… | 1 Básico | 53 | GPL-3.0 (OSI copyleft) | alternativa |
 | `sillytavern` | chats | Interfaz local avanzada para chatear con LLM: une muchas APIs, personajes, rol… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `textgen` | chats | App open source para LLM locales con texto, visión, herramientas y API… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `anything-llm` | workspaces | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 79 | MIT (OSI permisiva) | recomendado |
+| `anything-llm` | workspaces | App para chatear con tus documentos y usar agentes con modelos locales o en la… | 1 Básico | 78 | MIT (OSI permisiva) | recomendado |
 | `odysseus` | workspaces | Workspace auto-hospedado que unifica chats, research, documentos, correo… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `private-gpt` | workspaces | Capa de API completa para apps de IA privadas sobre modelos locales: RAG… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `hermes-desktop` | workspaces | App de escritorio que envuelve al agente Hermes en una interfaz nativa. | 1 Básico | 60 | MIT (OSI permisiva) | sin grupo |
 | `khoj` | workspaces | Segundo cerebro con IA auto-hospedable: responde desde tus notas y la web, con… | 2 Intermedio | 49 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `claude-second-brain` | workspaces | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas… | 2 Intermedio | 41 | MIT (OSI permisiva) | sin grupo |
+| `claude-second-brain` | workspaces | Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas… | 2 Intermedio | 40 | MIT (OSI permisiva) | sin grupo |
 | `open-notebook` | notebooklm | Clon open-source y privado de Google NotebookLM para procesar notas y fuentes… | 2 Intermedio | 68 | MIT (OSI permisiva) | recomendado |
-| `surfsense` | notebooklm | Alternativa abierta y privada a NotebookLM que investiga, transforma y edita… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | alternativa |
-| `notebooklm-py` | notebooklm | API Python no oficial para interactuar programáticamente con NotebookLM de… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
-| `notebooklm-mcp-cli` | notebooklm | CLI interactivo y servidor MCP para NotebookLM de Google, pensado para operar… | 1 Básico | 49 | MIT (OSI permisiva) | sin grupo |
+| `surfsense` | notebooklm | Alternativa abierta y privada a NotebookLM que investiga, transforma y edita… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | alternativa |
+| `notebooklm-py` | notebooklm | API Python no oficial para interactuar programáticamente con NotebookLM de… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
+| `notebooklm-mcp-cli` | notebooklm | CLI interactivo y servidor MCP para NotebookLM de Google, pensado para operar… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -58,7 +58,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Ollama (`ollama`)
 
-- **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 85/100 · recomendado en «Motores para correr LLM en local»
+- **Repo:** https://github.com/ollama/ollama · MIT · nivel 1 · 84/100 · recomendado en «Motores para correr LLM en local»
 - **Qué es:** Ollama, motor para descargar y ejecutar modelos de lenguaje abiertos en tu equipo (macOS, Windows, Linux o Docker), de Ollama Inc. Licencia MIT. Ofrece además modelos en su nube (Ollama Cloud), con cuenta y condiciones propias.
 - **Cuándo elegirlo:** Casos: Probar un LLM local; Conectar un modelo local a Codex CLI.
 - **Requisitos:** nivel 1: preparación sencilla; Instalador oficial para tu sistema; RAM y disco adecuados al modelo; hardware prerequisites; API de IA: opcional; Instalador oficial para tu sistema; RAM y disco adecuados al modelo.
@@ -70,7 +70,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### llama.cpp (`llama-cpp`)
 
-- **Repo:** https://github.com/ggml-org/llama.cpp · MIT · nivel 2 · 78/100 · alternativa en «Motores para correr LLM en local»
+- **Repo:** https://github.com/ggml-org/llama.cpp · MIT · nivel 2 · 79/100 · alternativa en «Motores para correr LLM en local»
 - **Qué es:** Motor de inferencia de LLM y modelos de visión (VLM) en C/C++, mantenido por la organización ggml-org sobre la biblioteca de tensores ggml. Licencia MIT, desarrollo diario desde 2023 y primera versión 1.0.0 publicada en noviembre de 2026…
 - **Cuándo elegirlo:** Casos: Servir un modelo en CPU; Comparar cuantizaciones de un mismo modelo.
 - **Requisitos:** nivel 2: preparación media; Binario o compilación para tu sistema; modelo GGUF; memoria suficiente; hardware prerequisites; API de IA: no; Binario o compilación para tu sistema; modelo GGUF; memoria suficiente.
@@ -92,20 +92,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ollama`, `llama-cpp`, `llamafile`, `koboldcpp`
 - **Riesgos y avisos:** Alternativas (elige una como motor principal): ollama, llama-cpp. No necesitar GPU no garantiza buen rendimiento en cualquier modelo; compatibilidad de API no confirma integración completa con cada agente.
 
-### exo (`exo`)
-
-- **Repo:** https://github.com/exo-explore/exo · Apache-2.0 · nivel 2 · 67/100
-- **Qué es:** Software de código abierto (Apache 2.0) de exo labs para ejecutar modelos de frontera en local uniendo varios dispositivos en un clúster de IA. Activo, con app de macOS y versiones frecuentes (v1.0.71 como última release publicada).
-- **Cuándo elegirlo:** Casos: Compartir memoria entre equipos compatibles; Experimentar con inferencia distribuida local.
-- **Requisitos:** nivel 2: preparación media; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo; hardware prerequisites; API de IA: no; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo.
-- **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask exo` — fuente: https://github.com/exo-explore/exo/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Empieza en un Mac y añade un segundo equipo compatible antes de repartir un modelo Éxito: El panel muestra los dispositivos y la distribución de trabajo
-- **Combina con:** `open-webui` [8/chats], `librechat` [8/chats], `litellm` [23/serving], `mlx-lm`
-- **Riesgos y avisos:** Todos los nodos deben ejecutar la misma versión de exo. El rendimiento en Linux (solo CPU) no es comparable con el de Apple Silicon. La app macOS y la ejecución desde fuentes tienen requisitos distintos; Windows no está confirmado en la ruta revisada.
-
 ### magnitude (`magnitude`)
 
-- **Repo:** https://github.com/magnitudedev/magnitude · Apache-2.0 · nivel 3 · 63/100
+- **Repo:** https://github.com/magnitudedev/magnitude · Apache-2.0 · nivel 3 · 69/100
 - **Qué es:** Motor de inferencia de código abierto (Apache 2.0) de magnitudedev que ajusta sus núcleos a tu hardware para ejecutar cada modelo lo más rápido posible. Tiene app de escritorio y CLI.
 - **Cuándo elegirlo:** Casos: Servir un modelo local a Codex; Comparar backends de inferencia en tu equipo.
 - **Requisitos:** nivel 3: preparación pesada; Sistema y acelerador compatibles; pesos; espacio de caché para optimización; hardware prerequisites; API de IA: no; Sistema y acelerador compatibles; pesos; espacio de caché para optimización.
@@ -113,6 +102,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Prueba un modelo pequeño y registra la latencia antes y después del ajuste de kernels Éxito: Puedes comparar rendimiento en la misma máquina y con el mismo modelo
 - **Combina con:** `hermes-agent` [21/asistentes], `codex` [20/terminal], `opencode` [20/terminal]
 - **Riesgos y avisos:** En modo servidor remoto protege el acceso: en local no valida claves. El README documenta conexión a Claude Code y Codex; su cifra de velocidad es un benchmark del autor, no una garantía universal.
+
+### exo (`exo`)
+
+- **Repo:** https://github.com/exo-explore/exo · Apache-2.0 · nivel 2 · 66/100
+- **Qué es:** Software de código abierto (Apache 2.0) de exo labs para ejecutar modelos de frontera en local uniendo varios dispositivos en un clúster de IA. Activo, con app de macOS y versiones frecuentes (v1.0.71 como última release publicada).
+- **Cuándo elegirlo:** Casos: Compartir memoria entre equipos compatibles; Experimentar con inferencia distribuida local.
+- **Requisitos:** nivel 2: preparación media; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo; hardware prerequisites; API de IA: no; Para app: Apple Silicon y macOS 15.1+; equipos en la misma red y versión; modelo.
+- **Instalación (documentada en la fuente; no ejecutada):** `brew install --cask exo` — fuente: https://github.com/exo-explore/exo/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Empieza en un Mac y añade un segundo equipo compatible antes de repartir un modelo Éxito: El panel muestra los dispositivos y la distribución de trabajo
+- **Combina con:** `open-webui` [8/chats], `librechat` [8/chats], `litellm` [23/serving], `mlx-lm`
+- **Riesgos y avisos:** Todos los nodos deben ejecutar la misma versión de exo. El rendimiento en Linux (solo CPU) no es comparable con el de Apple Silicon. La app macOS y la ejecución desde fuentes tienen requisitos distintos; Windows no está confirmado en la ruta revisada.
 
 ### llmfit (`llmfit`)
 
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### transformers.js (`transformers.js`)
 
-- **Repo:** https://github.com/huggingface/transformers.js · Apache-2.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/huggingface/transformers.js · Apache-2.0 · nivel 2 · 59/100
 - **Qué es:** Biblioteca JavaScript oficial de Hugging Face para ejecutar modelos Transformers directamente en el navegador, sin servidor. Licencia Apache 2.0; funcionalmente equivalente a la biblioteca `transformers` de Python.
 - **Cuándo elegirlo:** Casos: Clasificar texto en el navegador; Procesar audio o imágenes sin servidor de modelos externo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial; hardware prerequisites; API de IA: no; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial.
@@ -138,7 +138,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### FreeToken (`freetoken`)
 
-- **Repo:** https://github.com/FlashML-org/FreeToken · Apache-2.0 · nivel 3 · 58/100
+- **Repo:** https://github.com/FlashML-org/FreeToken · Apache-2.0 · nivel 3 · 57/100
 - **Qué es:** Motor de servicio de modelos Mixture-of-Experts (MoE) para hardware de consumo, de FlashML, con artículo académico asociado. Licencia Apache 2.0.
 - **Cuándo elegirlo:** Casos: Experimentar con inferencia de modelos MoE; Evaluar un backend de aceleración local.
 - **Requisitos:** nivel 3: preparación pesada; Python y uv; acelerador compatible; pesos y espacio según modelo; hardware prerequisites; API de IA: no; Python y uv; acelerador compatible; pesos y espacio según modelo.
@@ -160,7 +160,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MLX LM (`mlx-lm`)
 
-- **Repo:** https://github.com/ml-explore/mlx-lm · MIT · nivel 3 · 56/100
+- **Repo:** https://github.com/ml-explore/mlx-lm · MIT · nivel 3 · 54/100
 - **Qué es:** Paquete de código abierto (MIT) del equipo ml-explore de Apple, construido sobre el framework MLX. Activo; requiere un Mac con Apple Silicon.
 - **Cuándo elegirlo:** Casos: ejecutar un LLM local optimizado en un Mac con chip Apple; afinar un modelo con LoRA en un Mac sin GPU NVIDIA. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación sencilla, necesita GPU; Python, pyproject.toml; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -195,16 +195,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### InferSSD (`inferssd`)
 
 - **Repo:** https://github.com/wici-ai/inferssd · Apache-2.0 · nivel 3 · 52/100
-- **Qué es:** Ejecuta modelos locales de tipo MoE leyendo partes de sus pesos desde un SSD cuando no caben completos en memoria o VRAM.
-- **Cuándo elegirlo:** Casos: Medir si un modelo compatible arranca con la memoria disponible.; Comparar tiempos de respuesta con dos tamaños de contexto. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
+- **Qué es:** Un motor local que aprovecha el SSD para ejecutar modelos compatibles de mezcla de expertos, también llamados MoE.
+- **Cuándo elegirlo:** Un modelo MoE compatible excede la memoria de tu equipo y puedes medir el efecto de leer desde el SSD. Evítalo si buscas acelerar cualquier modelo sin comprobar su arquitectura ni el rendimiento del disco.
 - **Requisitos:** nivel 3: preparación pesada; C++, CMakeLists.txt; hardware model_dependent; API de IA: no; SSD y un modelo MoE compatible; backend de sistema y GPU según las guías de la variante..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/wici-ai/inferssd/blob/910afae91c3c2578f890df7ffd9a1e55b6237680/README.md
-- **Primera prueba propuesta (no ejecutada):** Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta. Éxito: Obtienes una respuesta y medidas de rendimiento que puedes cotejar con tu equipo.
-- **Riesgos y avisos:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado.
+- **Primera prueba propuesta (no ejecutada):** Selecciona un modelo de prueba compatible y registra carga, latencia y memoria con una pregunta corta. Éxito: Junto a la respuesta puedes registrar el tiempo de carga, la latencia y el uso de memoria de tu equipo.
+- **Riesgos y avisos:** No acelera cualquier modelo. La velocidad del SSD y la variante influyen; las licencias de los pesos se revisan por separado. La revisión fue documental.
 
 ### KoboldCpp (`koboldcpp`)
 
-- **Repo:** https://github.com/LostRuins/koboldcpp · AGPL-3.0 · nivel 3 · 47/100 · alternativa en «Motores para correr LLM en local»
+- **Repo:** https://github.com/LostRuins/koboldcpp · AGPL-3.0 · nivel 3 · 46/100 · alternativa en «Motores para correr LLM en local»
 - **Qué es:** Software de código abierto (AGPL-3.0) de LostRuins (Concedo), inspirado en KoboldAI y construido sobre llama.cpp.
 - **Cuándo elegirlo:** Casos: chatear o escribir historias con un modelo local sin instalar dependencias; dar a otras apps una API local compatible con OpenAI u Ollama. Evítalo si no quieres preparar modelos, dependencias y hardware propios.
 - **Requisitos:** nivel 3: preparación sencilla, necesita GPU; C++, CMakeLists.txt, requirements.txt; hardware model_dependent; API de IA: no; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
@@ -242,6 +242,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `open-webui`, `lobehub`, `librechat`, `jan`, `nextchat`, `chatbox`, `textgen`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): jan, lobehub. Los agentes pueden ejecutar comandos: revisa sus permisos. Es una app multiproveedor; escoger Anthropic u OpenAI no la convierte en sesión de Claude Code o Codex.
 
+### LibreChat (`librechat`)
+
+- **Repo:** https://github.com/LibreChat-AI/LibreChat · MIT · nivel 2 · 70/100 · alternativa en «Interfaces de chat con LLM»
+- **Qué es:** Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.
+- **Cuándo elegirlo:** Casos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos.
+- **Requisitos:** nivel 2: preparación media; Ruta de despliegue elegida; base de datos; proveedor u Ollama; hardware prerequisites; API de IA: opcional; Ruta de despliegue elegida; base de datos; proveedor u Ollama.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.librechat.ai/docs
+- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor y prueba un agente sin herramientas antes de añadir archivos Éxito: Puedes identificar el modelo y revisar la conversación
+- **Combina con:** `litellm` [23/serving], `ollama` [8/motores], `langfuse` [23/observabilidad], `llama-cpp` [8/motores], `pgvector` [6/vectores], `exo` [8/motores]
+- **Alternativas:** `open-webui`, `cherry-studio`, `lobehub`, `jan`, `nextchat`, `chatbox`, `textgen`
+- **Riesgos y avisos:** Alternativas (elige una): open-webui, lobehub. Meilisearch, pgvector y RAG API ya vienen en su Compose. Sus agentes y MCP funcionan dentro de LibreChat; no acreditan usar una suscripción de otro editor para ejecutarlo.
+
 ### LobeHub (`lobehub`)
 
 - **Repo:** https://github.com/lobehub/lobehub · LobeHub Community License (Apache-2.0 + condiciones) · nivel 2 · 70/100 · alternativa en «Interfaces de chat con LLM»
@@ -260,21 +272,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `open-webui`, `cherry-studio`, `librechat`, `jan`, `nextchat`, `chatbox`, `textgen`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): open-webui, librechat, cherry-studio. SearXNG ya viene en su Compose; no instales otro aparte. Las skills portables y conectar un agente externo son funciones distintas; la página de integración consultada aún está en migración documental.
 
-### LibreChat (`librechat`)
-
-- **Repo:** https://github.com/LibreChat-AI/LibreChat · MIT · nivel 2 · 69/100 · alternativa en «Interfaces de chat con LLM»
-- **Qué es:** Plataforma de chat con IA de código abierto (MIT) y autoalojable, del equipo LibreChat-AI, con agentes, MCP y autenticación multiusuario empresarial. No publica releases formales en GitHub; el README describe la v0.8.8.
-- **Cuándo elegirlo:** Casos: Unificar proveedores en una interfaz; Crear asistentes con herramientas y archivos.
-- **Requisitos:** nivel 2: preparación media; Ruta de despliegue elegida; base de datos; proveedor u Ollama; hardware prerequisites; API de IA: opcional; Ruta de despliegue elegida; base de datos; proveedor u Ollama.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://www.librechat.ai/docs
-- **Primera prueba propuesta (no ejecutada):** Conecta un proveedor y prueba un agente sin herramientas antes de añadir archivos Éxito: Puedes identificar el modelo y revisar la conversación
-- **Combina con:** `litellm` [23/serving], `ollama` [8/motores], `langfuse` [23/observabilidad], `llama-cpp` [8/motores], `pgvector` [6/vectores], `exo` [8/motores]
-- **Alternativas:** `open-webui`, `cherry-studio`, `lobehub`, `jan`, `nextchat`, `chatbox`, `textgen`
-- **Riesgos y avisos:** Alternativas (elige una): open-webui, lobehub. Meilisearch, pgvector y RAG API ya vienen en su Compose. Sus agentes y MCP funcionan dentro de LibreChat; no acreditan usar una suscripción de otro editor para ejecutarlo.
-
 ### Jan (`jan`)
 
-- **Repo:** https://github.com/janhq/jan · Apache-2.0 · nivel 1 · 66/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/janhq/jan · Apache-2.0 · nivel 1 · 64/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Aplicación de escritorio de código abierto presentada como reemplazo de ChatGPT, de Menlo Research (janhq). Licencia Apache 2.0 según su README (GitHub no la detecta como estándar); activa, con versiones frecuentes (v0.8.8).
 - **Cuándo elegirlo:** Casos: Conversar con un modelo privado; Comparar un modelo local con una API.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador de escritorio oficial; RAM y disco; modelo compatible; hardware prerequisites; API de IA: opcional; Instalador de escritorio oficial; RAM y disco; modelo compatible.
@@ -286,7 +286,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### NextChat (`nextchat`)
 
-- **Repo:** https://github.com/ChatGPTNextWeb/NextChat · MIT · nivel 2 · 64/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/ChatGPTNextWeb/NextChat · MIT · nivel 2 · 63/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Cliente de chat de código abierto (MIT), antes ChatGPT-Next-Web. Su organización ofrece además un servicio SaaS de pago por uso; el repositorio sigue siendo el cliente autoalojable.
 - **Cuándo elegirlo:** Casos: desplegar un chat privado con tu propia clave para un equipo pequeño; usar un modelo autoalojado compatible con OpenAI desde una interfaz web ligera.
 - **Requisitos:** nivel 2: preparación sencilla, requiere clave de API; TypeScript, Dockerfile, docker-compose.yml, package.json; API de IA: sí.
@@ -298,7 +298,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### chatbox (`chatbox`)
 
-- **Repo:** https://github.com/chatboxai/chatbox · GPL-3.0 · nivel 1 · 52/100 · alternativa en «Interfaces de chat con LLM»
+- **Repo:** https://github.com/chatboxai/chatbox · GPL-3.0 · nivel 1 · 53/100 · alternativa en «Interfaces de chat con LLM»
 - **Qué es:** Cliente de escritorio para ChatGPT, Claude y otros LLM, en su edición comunitaria de código abierto (GPLv3) de chatboxai; el código se sincroniza con la versión Pro.
 - **Cuándo elegirlo:** Casos: Conversar con varios proveedores; Probar un modelo local desde escritorio.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Instalador Community para tu sistema; proveedor o instancia Ollama; hardware prerequisites; API de IA: opcional; Instalador Community para tu sistema; proveedor o instancia Ollama.
@@ -333,7 +333,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### AnythingLLM (`anything-llm`)
 
-- **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 79/100 · recomendado en «Workspaces privados con documentos y chat»
+- **Repo:** https://github.com/Mintplex-Labs/anything-llm · MIT · nivel 1 · 78/100 · recomendado en «Workspaces privados con documentos y chat»
 - **Qué es:** Aplicación de IA de código abierto (MIT) de Mintplex Labs, con versión de escritorio (Mac, Windows, Linux), Docker multiusuario, instancia alojada y app Android.
 - **Cuándo elegirlo:** Casos: Consultar documentación propia; Separar bases de conocimiento por proyecto.
 - **Requisitos:** nivel 1: preparación sencilla; App de escritorio o Docker; LLM y embeddings; documento de prueba; hardware prerequisites; API de IA: opcional; App de escritorio o Docker; LLM y embeddings; documento de prueba.
@@ -398,13 +398,13 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Claude Second Brain (`claude-second-brain`)
 
-- **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 41/100
-- **Qué es:** Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.
-- **Cuándo elegirlo:** Casos: Probar una wiki personal con notas ficticias.; Buscar referencias locales a un tema en una bóveda de demostración.
+- **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 40/100
+- **Qué es:** Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.
+- **Cuándo elegirlo:** Quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP), requiere programar con él; JavaScript, package.json; API de IA: no; Claude Code, Obsidian y una bóveda nueva; consulta la guía para qmd y dependencias..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md
-- **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: El asistente encuentra la nota relevante y muestra qué documento utilizó.
-- **Riesgos y avisos:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local.
+- **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.
+- **Riesgos y avisos:** El inicio instala dependencias y crea archivos. Búsqueda local no significa que el contexto enviado a Claude sea local. La revisión fue documental.
 
 ### open-notebook (`open-notebook`)
 
@@ -420,7 +420,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SurfSense (`surfsense`)
 
-- **Repo:** https://github.com/MODSetter/SurfSense · Apache-2.0 · nivel 2 · 65/100 · alternativa en «Alternativas a NotebookLM»
+- **Repo:** https://github.com/MODSetter/SurfSense · Apache-2.0 · nivel 2 · 64/100 · alternativa en «Alternativas a NotebookLM»
 - **Qué es:** Aplicación de escritorio de código abierto (Apache 2.0) de MODSetter, alternativa a NotebookLM que puede funcionar sin conexión («air-gapped») para documentos que no puedes subir.
 - **Cuándo elegirlo:** Casos: Revisar un contrato de prueba con comentarios; Extraer datos de un archivo Excel ficticio.
 - **Requisitos:** nivel 2: preparación media; Instalador para tu sistema; modelo local o remoto; LibreOffice solo para conversiones Office; hardware prerequisites; API de IA: depends; Instalador para tu sistema; modelo local o remoto; LibreOffice solo para conversiones Office.
@@ -432,7 +432,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### notebooklm-py (`notebooklm-py`)
 
-- **Repo:** https://github.com/teng-lin/notebooklm-py · MIT · nivel 2 · 59/100
+- **Repo:** https://github.com/teng-lin/notebooklm-py · MIT · nivel 2 · 55/100
 - **Qué es:** API de Python no oficial y skill para agentes para Google NotebookLM, rebautizado como Gemini Notebook en julio de 2026, creada por teng-lin. Licencia MIT; usa APIs no documentadas de Google que pueden cambiar sin aviso y no tiene…
 - **Cuándo elegirlo:** Casos: Automatizar consultas documentales; Exportar mapas o resúmenes propios. Evítalo si Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba; hardware prerequisites; API de IA: no; Python y uv o pipx; sesión Google; Chromium para login; notebook de prueba.
@@ -443,7 +443,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### notebooklm-mcp-cli (`notebooklm-mcp-cli`)
 
-- **Repo:** https://github.com/jacob-bd/gemini-notebook-mcp-cli · MIT · nivel 1 · 49/100
+- **Repo:** https://github.com/jacob-bd/gemini-notebook-mcp-cli · MIT · nivel 1 · 52/100
 - **Qué es:** CLI y servidor MCP no oficiales para Gemini Notebook (antes Google NotebookLM), de jacob-bd. Licencia MIT; el repositorio se renombró a `gemini-notebook-mcp-cli`.
 - **Cuándo elegirlo:** Casos: Administrar fuentes desde un agente; Exportar contenido generado por NotebookLM. Evítalo si Necesitas una integración estable o con soporte de Google: este cliente no oficial depende de tu sesión y puede dejar de funcionar sin aviso. Si te basta con crear cuadernos y añadir fuentes desde una cuenta personal, usa la API oficial de Gemini Notebook.
 - **Requisitos:** nivel 1: preparación sencilla; Python; cuenta Google; cliente MCP; sesión del navegador; hardware prerequisites; API de IA: no; Python; cuenta Google; cliente MCP; sesión del navegador.

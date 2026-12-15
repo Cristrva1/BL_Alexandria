@@ -12,15 +12,15 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 56/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
-Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
+Un planificador de tareas que se integra en un programa Python.
 
 ## ¿Qué hace?
 
-Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
+Llama a una función una vez, a intervalos regulares o según un calendario. Por ejemplo, puede actualizar un dato cada minuto.
 
 ## ¿Cómo lo hace?
 
@@ -72,7 +72,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Sigue la guía 3.x y programa una función de prueba que imprima la hora..
 
-**Qué comprobar:** La función se ejecuta en el intervalo elegido y deja una marca visible..
+**Qué comprobar:** El registro muestra dos horas consecutivas separadas por el intervalo elegido, con el almacén en memoria..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -85,9 +85,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Actualizar un dato local cada minuto.; Programar un recordatorio interno una vez al día. | buscas una aplicación lista y no quieres preparar un proyecto de código |
+| tu aplicación sigue en ejecución y necesita activar una función a una hora concreta | necesitas repartir los trabajos entre procesos que consumen una cola |
 
-**Limitaciones:** Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Haz la primera prueba solo con el almacén en memoria. GHSA-2r6w-vc63-g3hx afecta a los almacenes persistentes de 3.x y no indica parche; las preversiones 4.0.0a1 a 4.0.0a6 tienen un aviso distinto. Los horarios de la prueba en memoria se pierden al cerrar el proceso. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

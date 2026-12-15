@@ -18,11 +18,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `mirofish` | Motor de inteligencia colectiva/predicción que construye mundos digitales con… | 3 Avanzado | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `mirofish` | Motor de inteligencia colectiva/predicción que construye mundos digitales con… | 3 Avanzado | 63 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `openevolve` | Agente de codificación evolutivo que optimiza algoritmos por simulación… | 3 Avanzado | 53 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `llm-council` | "consejo" donde varios LLMs deliberan y se evalúan entre sí para responder. | 2 Intermedio | 40 | — (sin licencia detectada) | sin grupo |
-| `jev-fraud` | Demostración de clasificación con modelos y servicios de IA para estudiar un… | 2 Intermedio | 36 | MIT (OSI permisiva) | sin grupo |
-| `hermes-agent-self-evolution` | Herramientas para optimizar skills, prompts y código de Hermes Agent mediante… | 2 Intermedio | 34 | — (sin licencia detectada) | sin grupo |
+| `hermes-agent-self-evolution` | Herramientas para optimizar skills, prompts y código de Hermes Agent mediante… | 2 Intermedio | 51 | — (OSI permisiva) | sin grupo |
+| `llm-council` | "consejo" donde varios LLMs deliberan y se evalúan entre sí para responder. | 2 Intermedio | 38 | — (sin licencia detectada) | sin grupo |
+| `jev-fraud` | Demostración de clasificación con modelos y servicios de IA para estudiar un… | 2 Intermedio | 35 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MiroFish (`mirofish`)
 
-- **Repo:** https://github.com/666ghj/MiroFish · AGPL-3.0 · nivel 3 · 64/100
+- **Repo:** https://github.com/666ghj/MiroFish · AGPL-3.0 · nivel 3 · 63/100
 - **Qué es:** Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).
 - **Cuándo elegirlo:** Casos: Explorar reacciones hipotéticas a un anuncio; Comparar escenarios narrativos antes de investigar datos reales.
 - **Requisitos:** nivel 3: preparación pesada, varios servicios con Docker Compose, requiere clave de API; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud; hardware prerequisites; API de IA: sí; Docker o Node 18+ y Python 3.11–3.12; clave LLM; Zep Cloud.
@@ -64,9 +64,27 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `vllm` [23/serving], `litellm` [23/serving]
 - **Riesgos y avisos:** Sin alternativas declaradas. Combinación anterior con llm-council eliminada: sin relación técnica. Es una implementación independiente de AlphaEvolve; una puntuación mejor solo vale para el evaluador definido.
 
+### hermes-agent-self-evolution (`hermes-agent-self-evolution`)
+
+- **Repo:** https://github.com/NousResearch/hermes-agent-self-evolution · — · nivel 2 · 51/100
+- **Qué es:** Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO…
+- **Cuándo elegirlo:** Casos: Refinar una skill de revisión de código; Comparar instrucciones con fallos observados.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación; hardware prerequisites; API de IA: sí; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación.
+- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md
+
+  ```bash
+  # Install
+  git clone https://github.com/NousResearch/hermes-agent-self-evolution.git
+  cd hermes-agent-self-evolution
+  pip install -e ".[dev]"
+  ```
+- **Primera prueba propuesta (no ejecutada):** Optimiza una skill pequeña con datos sintéticos y compara el candidato antes de aceptarlo Éxito: Puedes revisar diferencias y puntuaciones manteniendo la versión inicial
+- **Combina con:** `hermes-agent` [21/asistentes], `dspy` [3/py], `claude-code` [20/terminal]
+- **Riesgos y avisos:** Sin alternativas declaradas. Sin archivo de licencia en el repositorio. Solo la evolución de skills figura implementada; herramientas, prompts del sistema, código y bucle continuo son fases previstas; lee sesiones Claude Code como….
+
 ### llm-council (`llm-council`)
 
-- **Repo:** https://github.com/karpathy/llm-council · — · nivel 2 · 40/100
+- **Repo:** https://github.com/karpathy/llm-council · — · nivel 2 · 38/100
 - **Qué es:** Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y…
 - **Cuándo elegirlo:** Casos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python y uv; Node.js; clave OpenRouter; hardware prerequisites; API de IA: sí; Python y uv; Node.js; clave OpenRouter.
@@ -85,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### jev-fraud (`jev-fraud`)
 
-- **Repo:** https://github.com/Nutlope/jev-fraud · MIT · nivel 2 · 36/100
+- **Repo:** https://github.com/Nutlope/jev-fraud · MIT · nivel 2 · 35/100
 - **Qué es:** Demo open source (MIT) de @Nutlope que muestra una cascada de modelos para detectar fraude en emails. Es un proyecto de ejemplo, no una herramienta mantenida: su último push es de septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva; hardware prerequisites; API de IA: opcional; Node.js y npm; claves Together y AI Gateway solo para ejecución nueva.
@@ -102,24 +120,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Abre la aplicación y usa primero 10s replay sobre la grabación incluida Éxito: Ves la demostración grabada sin lanzar una clasificación nueva
 - **Combina con:** `vercel-ai` [3/ts], `promptfoo` [23/observabilidad], `ui` [9/componentes]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Jev (typesafe.ai) y Kimi K3 son modelos comerciales; resultados no verificados de forma independiente. Es una demo sobre una muestra pequeña; sus resultados no validan un detector de fraude en producción.
-
-### hermes-agent-self-evolution (`hermes-agent-self-evolution`)
-
-- **Repo:** https://github.com/NousResearch/hermes-agent-self-evolution · — · nivel 2 · 34/100
-- **Qué es:** Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO…
-- **Cuándo elegirlo:** Casos: Refinar una skill de revisión de código; Comparar instrucciones con fallos observados.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación; hardware prerequisites; API de IA: sí; Python; checkout de Hermes Agent; credenciales del optimizador; casos de evaluación.
-- **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md
-
-  ```bash
-  # Install
-  git clone https://github.com/NousResearch/hermes-agent-self-evolution.git
-  cd hermes-agent-self-evolution
-  pip install -e ".[dev]"
-  ```
-- **Primera prueba propuesta (no ejecutada):** Optimiza una skill pequeña con datos sintéticos y compara el candidato antes de aceptarlo Éxito: Puedes revisar diferencias y puntuaciones manteniendo la versión inicial
-- **Combina con:** `hermes-agent` [21/asistentes], `dspy` [3/py], `claude-code` [20/terminal]
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin archivo de licencia en el repositorio. Solo la evolución de skills figura implementada; herramientas, prompts del sistema, código y bucle continuo son fases previstas; lee sesiones Claude Code como….
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

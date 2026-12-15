@@ -140,7 +140,7 @@ role=library · exec=local · setup=medium · mcp=False · prov=— · tags=brow
 - Modelos locales: La función básica no necesita un modelo. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
 - Coste: Sin pago a un modelo en la ruta básica. No exige consumo de un modelo en esa ruta. Revisar licencia, alojamiento, cuentas y servicios externos.
 - Equipo: Equipo normal; revisar dependencias. Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.
-**Repo:** https://github.com/daijro/camoufox
+**Repo:** https://github.com/daijro/camoucat
 
 **Instalación** [+]:
 
@@ -241,10 +241,10 @@ Seguir la instalación original: https://kitesurf.dev/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Capturar una página estática de prueba.; Comparar cómo se renderiza un componente en un entorno aislado.
-**Evita si:** no quieres preparar modelos, dependencias y hardware propios
+**Elige si:** quieres detectar diferencias al representar una página sencilla en un entorno de prueba
+**Evita si:** necesitas garantizar que todas las páginas se verán igual que en un navegador de producción
 **Primera prueba propuesta:** Usa el ejemplo local enlazado y abre una página de prueba sin cuentas ni cookies.
-**Qué comprobar:** Se obtiene una captura o HTML del ejemplo y puedes compararlo con tu navegador.
+**Qué comprobar:** Puedes colocar la captura o el HTML junto a la página original y comprobar si aparecen los mismos elementos.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
 ## `ladybird`

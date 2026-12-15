@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — material de consulta: se lee, no se instala
 
-**Puntuación de calidad** 49/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 47/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Licencia propia no comercial. Licencia personalizada: uso no comercial con atribución; el uso comercial requiere permiso del autor. Fuente: [LICENSE](https://github.com/NirDiamant/agents-towards-production/blob/main/LICENSE). GitHub la marca como NOASSERTION.
 

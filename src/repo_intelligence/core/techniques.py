@@ -95,5 +95,5 @@ def render_techniques(root: Path) -> Path:
                 lines.append('')
     output = Path(root) / 'human' / 'TECNICAS.md'
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    output.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
     return output

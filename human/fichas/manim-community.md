@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 71/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 71/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Animaciones matemáticas (Manim)**: manim ocupa la posición 1 de 2 (rec
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **manim** (esta ficha) ⭐ recomendado | 71 | Si empiezas con animaciones matemáticas en Python y quieres documentación y comunidad. |
-| 2 | [Manim (ManimGL)](manim.md) | 54 | Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl). |
+| 2 | [Manim (ManimGL)](manim.md) | 52 | Si necesitas reproducir escenas de 3Blue1Brown con su versión original (paquete manimgl). |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 61/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 59/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,13 +48,13 @@ Grupo **Frameworks de agentes en Python**: Agno ocupa la posición 7 de 8 (alter
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [LangGraph](langgraph.md) ⭐ recomendado | 72 | Si necesitas flujos con estado, ciclos, checkpoints y control fino del grafo en producción. |
-| 2 | [crewAI](crewai.md) | 72 | Si piensas en equipos de agentes con roles y tareas y quieres arrancar rápido. |
+| 2 | [crewAI](crewai.md) | 71 | Si piensas en equipos de agentes con roles y tareas y quieres arrancar rápido. |
 | 3 | [Deep Agents](deepagents.md) | 70 | Si quieres agentes de largo recorrido con planificación, subagentes y sistema de archivos sobre LangGraph. |
-| 4 | [OpenAI Agents SDK](openai-agents-python.md) | 67 | Si usas la API de OpenAI y quieres handoffs, guardrails y trazas oficiales. |
-| 5 | [Pydantic AI](pydantic-ai.md) | 66 | Si quieres salidas tipadas y validadas con Pydantic y un estilo cercano a FastAPI. |
-| 6 | [Agent Development Kit (ADK)](adk-python.md) | 66 | Si despliegas en Google Cloud/Vertex o usas Gemini y quieres el kit oficial de Google. |
-| 7 | **Agno** (esta ficha) | 61 | Si quieres un runtime de agentes con memoria, conocimiento y equipos listo para servir por API. |
-| 8 | [smolagents](smolagents.md) | 55 | Si quieres agentes mínimos que escriben código Python como acciones, de Hugging Face. |
+| 4 | [OpenAI Agents SDK](openai-agents-python.md) | 68 | Si usas la API de OpenAI y quieres handoffs, guardrails y trazas oficiales. |
+| 5 | [Agent Development Kit (ADK)](adk-python.md) | 67 | Si despliegas en Google Cloud/Vertex o usas Gemini y quieres el kit oficial de Google. |
+| 6 | [Pydantic AI](pydantic-ai.md) | 66 | Si quieres salidas tipadas y validadas con Pydantic y un estilo cercano a FastAPI. |
+| 7 | **Agno** (esta ficha) | 59 | Si quieres un runtime de agentes con memoria, conocimiento y equipos listo para servir por API. |
+| 8 | [smolagents](smolagents.md) | 57 | Si quieres agentes mínimos que escriben código Python como acciones, de Hugging Face. |
 
 ## Acceso, coste y equipo
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 76/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -48,11 +48,11 @@ Grupo **Apps web de datos en Python**: streamlit ocupa la posición 1 de 5 (reco
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **streamlit** (esta ficha) ⭐ recomendado | 76 | Si quieres convertir un script de datos en app web con la menor curva. |
-| 2 | [Reflex](reflex.md) | 70 | Si quieres una app web completa (frontend y backend) solo en Python. |
-| 3 | [Gradio](gradio.md) | 70 | Si quieres una demo de un modelo de IA con entradas y salidas en minutos. |
+| 1 | **streamlit** (esta ficha) ⭐ recomendado | 77 | Si quieres convertir un script de datos en app web con la menor curva. |
+| 2 | [Gradio](gradio.md) | 71 | Si quieres una demo de un modelo de IA con entradas y salidas en minutos. |
+| 3 | [Reflex](reflex.md) | 70 | Si quieres una app web completa (frontend y backend) solo en Python. |
 | 4 | [NiceGUI](nicegui.md) | 68 | Si quieres una interfaz web en Python con control fino de componentes. |
-| 5 | [Panel](panel.md) | 55 | Si trabajas con el ecosistema HoloViz y notebooks y quieres dashboards complejos. |
+| 5 | [Panel](panel.md) | 56 | Si trabajas con el ecosistema HoloViz y notebooks y quieres dashboards complejos. |
 
 ## Acceso, coste y equipo
 
@@ -147,6 +147,7 @@ Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalaci
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/streamlit/streamlit/blob/develop/README.md)
+- [Fuente 2](https://docs.streamlit.io/get-started/installation/streamlit-playground)
 
 ---
 

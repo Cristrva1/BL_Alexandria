@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Automatización por eventos auto-hospedada**: Node-RED ocupa la posició
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Node-RED** (esta ficha) ⭐ recomendado | 64 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
-| 2 | [huginn](huginn.md) | 60 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
+| 1 | **Node-RED** (esta ficha) ⭐ recomendado | 66 | Si quieres montar automatizaciones conectando nodos en un editor visual, incluidas integraciones IoT. |
+| 2 | [huginn](huginn.md) | 58 | Si quieres agentes autoalojados que vigilen webs, feeds o correos y reaccionen con avisos o acciones. |
 
 ## Acceso, coste y equipo
 

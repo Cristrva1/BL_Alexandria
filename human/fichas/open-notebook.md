@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media; varios servicios con Docker Compose
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 68/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -50,7 +50,7 @@ Grupo **Alternativas a NotebookLM**: open-notebook ocupa la posición 1 de 2 (re
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **open-notebook** (esta ficha) ⭐ recomendado | 68 | Si quieres un cuaderno de fuentes privado al estilo NotebookLM para resumir, conversar y generar audio. |
-| 2 | [SurfSense](surfsense.md) | 65 | Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio. |
+| 2 | [SurfSense](surfsense.md) | 64 | Si además de tus documentos quieres investigar sobre fuentes conectadas y editar el resultado en el mismo espacio. |
 
 ## Acceso, coste y equipo
 

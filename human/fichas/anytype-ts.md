@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla; app o instalador listo para usar
 
-**Puntuación de calidad** 48/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 48/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia revisada el 2026-11-16:** Any Source Available License 1.0 (no OSI). Source-available: uso no comercial o comercial solo en redes permitidas. Fuente: [LICENSE](https://github.com/anyproto/anytype-ts/blob/develop/LICENSE.md). GitHub la marca como NOASSERTION.
 
@@ -48,7 +48,7 @@ Grupo **Espacios de trabajo local-first tipo Notion**: Anytype Desktop ocupa la 
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [AppFlowy](appflowy.md) ⭐ recomendado | 64 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
+| 1 | [AppFlowy](appflowy.md) ⭐ recomendado | 63 | Si quieres un espacio tipo Notion para un equipo, con colaboración y alojamiento propio. |
 | 2 | **Anytype Desktop** (esta ficha) | 48 | Si quieres un espacio personal local-first organizado por objetos y relaciones, con sincronización cifrada entre tus dispositivos. |
 
 ## Acceso, coste y equipo

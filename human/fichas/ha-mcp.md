@@ -16,11 +16,11 @@
 
 ## ¿Qué es?
 
-Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.
+Un conector MCP que da a un asistente acceso autorizado a Home Assistant.
 
 ## ¿Qué hace?
 
-Conecta Home Assistant con un asistente mediante MCP para consultar entidades y trabajar con automatizaciones de domótica.
+Permite preguntar por el estado de un sensor y preparar una automatización con las entidades disponibles.
 
 ## ¿Cómo lo hace?
 
@@ -78,7 +78,7 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 Inicia con el demo y pide una consulta sin cambios sobre una entidad ficticia..
 
-**Qué comprobar:** La herramienta devuelve el estado de la entidad sin accionar dispositivos..
+**Qué comprobar:** La respuesta identifica el sensor ficticio y su estado sin cambiar ninguna entidad..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
@@ -91,9 +91,9 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Consultar qué sensores aparecen en el demo.; Revisar como borrador la automatización de una luz virtual. | necesitas un producto autónomo y esta pieza requiere un cliente MCP |
+| ya utilizas Home Assistant y quieres empezar con una consulta de solo lectura | no puedes restringir los permisos de la conexión o proteger su credencial |
 
-**Limitaciones:** Hay avisos públicos: el release revisado v9.2.0 es posterior a los pisos publicados para el paquete. Mantén endpoint y token privados y prueba con permisos mínimos. Revisión documental; no acredita binarios ni una instalación probada.
+**Limitaciones:** Hay avisos públicos: el release revisado v9.2.0 es posterior a los pisos publicados para el paquete. Mantén endpoint y token privados y prueba con permisos mínimos. La revisión fue documental. No se probaron la instalación ni los binarios.
 
 ## Stack y modelos
 

@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación sencilla; requiere programar con él
 
-**Puntuación de calidad** 64/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 62/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Evaluación y pruebas de LLM**: DeepEval ocupa la posición 2 de 3 (alte
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | [promptfoo](promptfoo.md) ⭐ recomendado | 79 | Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal. |
-| 2 | **DeepEval** (esta ficha) | 64 | Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest. |
+| 1 | [promptfoo](promptfoo.md) ⭐ recomendado | 80 | Si quieres pruebas de regresión declarativas para prompts y modelos, y red teaming de seguridad desde la terminal. |
+| 2 | **DeepEval** (esta ficha) | 62 | Si tu equipo escribe pruebas en Python y quiere evaluar las respuestas del modelo como tests de pytest. |
 | 3 | [Ragas](ragas.md) | 52 | Si lo que evalúas es un sistema RAG y necesitas métricas de recuperación y respuesta o generar datos de prueba sintéticos. |
 
 ## Acceso, coste y equipo

@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 68/100 · métricas del 2026-11-16 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 66/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,8 +47,8 @@ Grupo **Bloqueo de anuncios por DNS**: Pi-hole ocupa la posición 1 de 2 (recome
 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
-| 1 | **Pi-hole** (esta ficha) ⭐ recomendado | 68 | Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo. |
-| 2 | [AdGuardHome](adguardhome.md) | 59 | Si priorizas DNS cifrado o el control parental integrado. |
+| 1 | **Pi-hole** (esta ficha) ⭐ recomendado | 66 | Si quieres bloquear anuncios y rastreadores en toda la red de casa desde un solo equipo. |
+| 2 | [AdGuardHome](adguardhome.md) | 62 | Si priorizas DNS cifrado o el control parental integrado. |
 
 ## Acceso, coste y equipo
 

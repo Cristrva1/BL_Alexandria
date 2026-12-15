@@ -18,14 +18,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `moneyprinterturbo` | App que genera videos cortos a partir de un tema: guion con LLM, material de… | 2 Intermedio | 74 | MIT (OSI permisiva) | recomendado |
+| `moneyprinterturbo` | App que genera videos cortos a partir de un tema: guion con LLM, material de… | 2 Intermedio | 72 | MIT (OSI permisiva) | recomendado |
 | `ltx-2` | Código oficial de inferencia y entrenamiento LoRA de LTX-2 y LTX-2.5, modelo… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `wan2-2` | Familia de modelos abiertos de Alibaba para generar video desde texto, imagen o… | 3 Avanzado | 67 | Apache-2.0 (OSI permisiva) | recomendado |
-| `hunyuanvideo` | Modelo abierto de Tencent de 13B parámetros para generar video a partir de… | 3 Avanzado | 57 | Tencent Hunyuan Community License (source-available) | alternativa |
-| `wan2gp` | App web local que reúne modelos abiertos de video, imagen, audio y 3D (Wan… | 3 Avanzado | 53 | WanGP Community License 2.0 (no OSI) (source-available) | sin grupo |
+| `wan2-2` | Familia de modelos abiertos de Alibaba para generar video desde texto, imagen o… | 3 Avanzado | 68 | Apache-2.0 (OSI permisiva) | recomendado |
+| `wan2gp` | App web local que reúne modelos abiertos de video, imagen, audio y 3D (Wan… | 3 Avanzado | 54 | WanGP Community License 2.0 (no OSI) (source-available) | sin grupo |
+| `hunyuanvideo` | Modelo abierto de Tencent de 13B parámetros para generar video a partir de… | 3 Avanzado | 53 | Tencent Hunyuan Community License (source-available) | alternativa |
+| `short-video-factory` | Aplicación de escritorio para crear videos cortos de producto combinando guion… | 2 Intermedio | 49 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `ai-youtube-shorts-generator` | Pipeline de Python que extrae clips verticales de videos de YouTube mediante… | 2 Intermedio | 48 | MIT (OSI permisiva) | sin grupo |
-| `short-video-factory` | Aplicación de escritorio para crear videos cortos de producto combinando guion… | 2 Intermedio | 47 | AGPL-3.0 (OSI copyleft) | alternativa |
-| `hunyuanvideo-1-5` | Modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o… | 3 Avanzado | 41 | Tencent Hunyuan Community License (source-available) | alternativa |
+| `hunyuanvideo-1-5` | Modelo de video de Tencent de 8,3B parámetros que genera clips desde texto o… | 3 Avanzado | 40 | Tencent Hunyuan Community License (source-available) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -33,7 +33,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### MoneyPrinterTurbo (`moneyprinterturbo`)
 
-- **Repo:** https://github.com/harry0703/MoneyPrinterTurbo · MIT · nivel 2 · 74/100 · recomendado en «Generación automática de videos cortos»
+- **Repo:** https://github.com/harry0703/MoneyPrinterTurbo · MIT · nivel 2 · 72/100 · recomendado en «Generación automática de videos cortos»
 - **Qué es:** MoneyPrinterTurbo, app para generar vídeos cortos a partir de un tema o palabra clave, de @harry0703. Licencia MIT. Su README incluye patrocinios y enlaces de afiliado a proveedores de modelos.
 - **Cuándo elegirlo:** Casos: Preparar un borrador de video de producto; Generar variantes de un tutorial propio.
 - **Requisitos:** nivel 2: preparación media; Python; FFmpeg; proveedores de guion, voz e imágenes; material propio o autorizado; hardware prerequisites; API de IA: depends; Python; FFmpeg; proveedores de guion, voz e imágenes; material propio o autorizado.
@@ -61,7 +61,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Wan2.2 (`wan2-2`)
 
-- **Repo:** https://github.com/Wan-Video/Wan2.2 · Apache-2.0 · nivel 3 · 67/100 · recomendado en «Modelos abiertos de video generativo»
+- **Repo:** https://github.com/Wan-Video/Wan2.2 · Apache-2.0 · nivel 3 · 68/100 · recomendado en «Modelos abiertos de video generativo»
 - **Qué es:** Wan2.2, familia de modelos abiertos de generación de vídeo de Alibaba (Wan-AI). Licencia Apache-2.0 para los modelos; no reclaman derechos sobre el contenido generado. No publica releases y su último cambio es de septiembre de 2026.
 - **Cuándo elegirlo:** Casos: Prototipar una escena desde texto; Animar una imagen propia con un modelo local.
 - **Requisitos:** nivel 3: preparación pesada; Python y PyTorch >=2.4; GPU; pesos y disco según variante; hardware prerequisites; API de IA: opcional; Python y PyTorch >=2.4; GPU; pesos y disco según variante.
@@ -80,9 +80,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `hunyuanvideo`, `hunyuanvideo-1-5`
 - **Riesgos y avisos:** Alternativas (elige una): hunyuanvideo, hunyuanvideo-1-5. El ejemplo 5B cita al menos 24 GB VRAM; otros ejemplos 14B citan 80 GB; no extrapoles esos mínimos a interfaces optimizadas de terceros.
 
+### WanGP (`wan2gp`)
+
+- **Repo:** https://github.com/deepbeepmeep/WanGP · WanGP Community License 2.0 (no OSI) · nivel 3 · 54/100
+- **Qué es:** WanGP, superapp local para modelos generativos abiertos «para GPU modestas», de @deepbeepmeep. Usa la WanGP Community License 2.0, propia (GitHub muestra NOASSERTION), y es gratuita para uso local, también en el trabajo.
+- **Cuándo elegirlo:** Casos: Probar varios modelos desde una interfaz; Preparar clips locales con una GPU limitada.
+- **Requisitos:** nivel 3: preparación pesada; GPU compatible; Python y PyTorch según guía; pesos del modelo elegido; hardware prerequisites; API de IA: opcional; GPU compatible; Python y PyTorch según guía; pesos del modelo elegido.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/deepbeepmeep/WanGP.git` — fuente: https://github.com/deepbeepmeep/WanGP/blob/main/docs/GETTING_STARTED.md
+- **Primera prueba propuesta (no ejecutada):** Elige un modelo pequeño admitido y genera un clip corto antes de activar Deepy o Showrunner Éxito: Puedes comprobar memoria, duración y motor de cada tarea
+- **Combina con:** `claude-code` [20/terminal], `wan2-2`, `moviepy` [30/motores], `lossless-cut` [12/edicion], `hunyuanvideo-1-5`, `hunyuanvideo`
+- **Alternativas:** `comfyui`
+- **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): comfyui. Licencia propia, no OSI: revísala antes de redistribuir. Documenta Claude Code y Codex como proveedores remotos auxiliares; que algunos modelos quepan en 4 GB no garantiza que todos lo hagan.
+
 ### HunyuanVideo (`hunyuanvideo`)
 
-- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo · Tencent Hunyuan Community License · nivel 3 · 57/100 · alternativa en «Modelos abiertos de video generativo»
+- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo · Tencent Hunyuan Community License · nivel 3 · 53/100 · alternativa en «Modelos abiertos de video generativo»
 - **Qué es:** HunyuanVideo, modelo abierto de generación de vídeo de 13B parámetros de Tencent Hunyuan. Usa la Tencent Hunyuan Community License, que excluye expresamente la UE, Reino Unido y Corea del Sur (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Estudiar generación local de video; Probar un prompt visual con pesos abiertos.
 - **Requisitos:** nivel 3: preparación pesada; Python 3.10.9 y PyTorch según ruta; GPU grande; pesos y licencia; hardware prerequisites; API de IA: no; Python 3.10.9 y PyTorch según ruta; GPU grande; pesos y licencia.
@@ -92,17 +104,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `wan2-2`, `hunyuanvideo-1-5`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): wan2-2, hunyuanvideo-1-5. La licencia no aplica en la UE, Reino Unido ni Corea del Sur; para proyectos nuevos valora HunyuanVideo-1.5. La ruta original cita 45 GB VRAM para 544x960x129 y 60 GB para 720x1280x129; no es una instalación ligera para cualquier laptop.
 
-### WanGP (`wan2gp`)
+### short-video-factory (`short-video-factory`)
 
-- **Repo:** https://github.com/deepbeepmeep/WanGP · WanGP Community License 2.0 (no OSI) · nivel 3 · 53/100
-- **Qué es:** WanGP, superapp local para modelos generativos abiertos «para GPU modestas», de @deepbeepmeep. Usa la WanGP Community License 2.0, propia (GitHub muestra NOASSERTION), y es gratuita para uso local, también en el trabajo.
-- **Cuándo elegirlo:** Casos: Probar varios modelos desde una interfaz; Preparar clips locales con una GPU limitada.
-- **Requisitos:** nivel 3: preparación pesada; GPU compatible; Python y PyTorch según guía; pesos del modelo elegido; hardware prerequisites; API de IA: opcional; GPU compatible; Python y PyTorch según guía; pesos del modelo elegido.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/deepbeepmeep/WanGP.git` — fuente: https://github.com/deepbeepmeep/WanGP/blob/main/docs/GETTING_STARTED.md
-- **Primera prueba propuesta (no ejecutada):** Elige un modelo pequeño admitido y genera un clip corto antes de activar Deepy o Showrunner Éxito: Puedes comprobar memoria, duración y motor de cada tarea
-- **Combina con:** `claude-code` [20/terminal], `wan2-2`, `moviepy` [30/motores], `lossless-cut` [12/edicion], `hunyuanvideo-1-5`, `hunyuanvideo`
-- **Alternativas:** `comfyui`
-- **Riesgos y avisos:** Licencia no OSI: revisa las condiciones de uso y redistribución. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): comfyui. Licencia propia, no OSI: revísala antes de redistribuir. Documenta Claude Code y Codex como proveedores remotos auxiliares; que algunos modelos quepan en 4 GB no garantiza que todos lo hagan.
+- **Repo:** https://github.com/YILS-LIN/short-video-factory · AGPL-3.0 · nivel 2 · 49/100 · alternativa en «Generación automática de videos cortos»
+- **Qué es:** Short Video Factory (短视频工厂), app de escritorio para crear vídeos cortos de producto y contenido general, de @YILS-LIN. Licencia AGPL-3.0. Su README está principalmente en chino.
+- **Cuándo elegirlo:** Casos: Crear un borrador de producto; Preparar variantes de un anuncio propio.
+- **Requisitos:** nivel 2: preparación media; App de escritorio; proveedores de guion y voz; clips e imágenes propios; hardware prerequisites; API de IA: depends; App de escritorio; proveedores de guion y voz; clips e imágenes propios.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/YILS-LIN/short-video-factory/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Monta un borrador corto con un texto y tres clips ficticios o propios y revisa cada escena Éxito: El video exportado coincide con guion, voz y subtítulos corregidos
+- **Combina con:** `edge-tts` [29/tts], `ffmpeg` [12/edicion], `ollama` [8/motores]
+- **Alternativas:** `moneyprinterturbo`
+- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativa (elige una): moneyprinterturbo. No se confirma aquí una ruta completamente local ni que la suscripción de un agente pague las funciones de generación.
 
 ### AI-Youtube-Shorts-Generator (`ai-youtube-shorts-generator`)
 
@@ -124,21 +136,9 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `faster-whisper` [29/stt], `yt-dlp` [4/social], `ffmpeg` [12/edicion]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Respeta los derechos de autor y los términos de YouTube al reutilizar vídeos ajenos. Local no significa todo offline; las puntuaciones de viralidad son heurísticas del proyecto y no predicen vistas.
 
-### short-video-factory (`short-video-factory`)
-
-- **Repo:** https://github.com/YILS-LIN/short-video-factory · AGPL-3.0 · nivel 2 · 47/100 · alternativa en «Generación automática de videos cortos»
-- **Qué es:** Short Video Factory (短视频工厂), app de escritorio para crear vídeos cortos de producto y contenido general, de @YILS-LIN. Licencia AGPL-3.0. Su README está principalmente en chino.
-- **Cuándo elegirlo:** Casos: Crear un borrador de producto; Preparar variantes de un anuncio propio.
-- **Requisitos:** nivel 2: preparación media; App de escritorio; proveedores de guion y voz; clips e imágenes propios; hardware prerequisites; API de IA: depends; App de escritorio; proveedores de guion y voz; clips e imágenes propios.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/YILS-LIN/short-video-factory/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Monta un borrador corto con un texto y tres clips ficticios o propios y revisa cada escena Éxito: El video exportado coincide con guion, voz y subtítulos corregidos
-- **Combina con:** `edge-tts` [29/tts], `ffmpeg` [12/edicion], `ollama` [8/motores]
-- **Alternativas:** `moneyprinterturbo`
-- **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Alternativa (elige una): moneyprinterturbo. No se confirma aquí una ruta completamente local ni que la suscripción de un agente pague las funciones de generación.
-
 ### HunyuanVideo 1.5 (`hunyuanvideo-1-5`)
 
-- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5 · Tencent Hunyuan Community License · nivel 3 · 41/100 · alternativa en «Modelos abiertos de video generativo»
+- **Repo:** https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5 · Tencent Hunyuan Community License · nivel 3 · 40/100 · alternativa en «Modelos abiertos de video generativo»
 - **Qué es:** Modelo de generación de video de Tencent Hunyuan, publicado en noviembre de 2025 con código de inferencia y entrenamiento en Python. Usa la Tencent Hunyuan Community License (GitHub muestra NOASSERTION), que no se aplica en la UE, el Reino…
 - **Cuándo elegirlo:** Casos: Generar un clip corto desde texto con GPU de consumo; Animar una imagen fija en 480p. Evítalo si no tienes una GPU NVIDIA con memoria suficiente o te afecta la exclusión territorial de la licencia.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, requirements.txt; hardware gpu; API de IA: opcional; Entorno compatible, pesos y licencias del modelo, y recursos de CPU, RAM o GPU suficientes para la variante elegida..
