@@ -255,7 +255,7 @@ def _write_doc(out: Path, name: str, title: str, scope: str, explore: str, ctx: 
     body = [line for block in fichas for line in block]
     text = "\n".join(head + table + ["## Fichas", ""] + body + _snippet(name, title))
     if estimate_tokens(text) <= MAX_TOKENS:
-        (out / name).write_text(text, encoding="utf-8")
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
         return [{**meta, "archivo": name, "caracteres": len(text), "tokens_estimados": estimate_tokens(text)}]
     fixed = len("\n".join(head + table)) + 2_500
     parts = _pack(fichas, int(MAX_TOKENS * CHARS_PER_TOKEN) - fixed)
@@ -270,10 +270,10 @@ def _write_doc(out: Path, name: str, title: str, scope: str, explore: str, ctx: 
         ptext = "\n".join(_header(f"{title} (parte {i} de {len(parts)})", scope, explore, ctx.date)
                           + [f"Índice y tabla de decisión completa: `{name}`.", "", "## Fichas", ""]
                           + [line for b in blocks for line in b] + _snippet(pname, title))
-        (out / pname).write_text(ptext, encoding="utf-8")
+        (out / pname).write_text(ptext, encoding="utf-8", newline="\n")
         files.append({**meta, "archivo": pname, "parte": i, "caracteres": len(ptext), "tokens_estimados": estimate_tokens(ptext)})
     itext = "\n".join(index + [""] + _snippet(name, title))
-    (out / name).write_text(itext, encoding="utf-8")
+    (out / name).write_text(itext, encoding="utf-8", newline="\n")
     return [{**meta, "archivo": name, "partes": names, "caracteres": len(itext), "tokens_estimados": estimate_tokens(itext)}] + files
 
 
@@ -306,7 +306,7 @@ def _render_export(ctx: _Ctx, out: Path) -> dict:
                             f"{SITE}#/explorar?cat={cat}", ctx, cat_repos, cat_fichas, True,
                             {"cat": cat, "sub": None, "titulo": category["title"], "repos": len(cat_repos)})
     manifest = {"fecha": ctx.date, "max_tokens": MAX_TOKENS, "estimacion": f"caracteres / {CHARS_PER_TOKEN}", "archivos": files}
-    (out / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (out / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return manifest
 
 

@@ -29,7 +29,8 @@ QUALITY_README = ['', 'Al dar de alta, `add` también calcula la puntuación de 
     'uv run repo-intelligence candidatos-retiro  # propuesta de retiro en reports/candidatos-retiro-<fecha>.md; no retira nada',
     '```', '',
     'Un repo solo es candidato a retiro si cumple tres condiciones: puntuación menor que 45, sin commits en 365 días (o archivado) y sin caso de uso único (está en un grupo, no es el recomendado y no tiene la marca `caso_unico`). La lista es una propuesta; `data/retired.json` solo cambia por decisión editorial.', '',
-    'El día 1 de cada mes, GitHub Actions actualiza las métricas y abre un pull request para revisar la puntuación antes de incorporarla a main. El [flujo mensual](.github/workflows/metricas-mensuales.yml) también admite ejecución manual. El [control de integridad](.github/workflows/catalogo.yml) reconstruye las publicaciones y abre todas las fichas en Chromium en cada pull request.']
+    'El responsable de la revisión del catálogo ejecuta la actualización de métricas manualmente. La caché se renueva a partir de los 25 días cuando se ejecuta el comando. Conserva la fecha original si falla una consulta. Revisa las capturas nuevas, las anteriores y las ausentes antes de actualizar los grupos.', '',
+    'GitHub Actions permanece desactivado y no hay calendario mensual. Antes de fusionar la rama, valida el commit con `uv run --locked python scripts/verificar_entrega.py --procesos 2` en un árbol limpio. El [procedimiento de publicación](PUBLICACION.md) explica cómo comprobar la revisión de la PR y la web de Pages.']
 
 
 def render_navigation(root: Path, catalog: Catalog) -> None:
@@ -78,7 +79,7 @@ def render_navigation(root: Path, catalog: Catalog) -> None:
     readme[0:0]=['<p align="center"><a href="https://cristrva1.github.io/BL_Alexandria/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/marca/binarias-labs-dark.png"><img src="docs/marca/binarias-labs.png" alt="Binarias Labs" width="246" height="62"></picture></a></p>', '']
     i=readme.index('**[Abrir Alexandría en línea](https://cristrva1.github.io/BL_Alexandria/)** — consulta la biblioteca sin descargar ni instalar nada.')
     readme[i+1:i+1]=['', 'Un proyecto de **Binarias Labs**: tecnología que integra posibilidades.']
-    (root/'README.md').write_text('\n'.join(readme)+'\n',encoding='utf8')
+    (root/'README.md').write_text('\n'.join(readme)+'\n',encoding='utf8', newline="\n")
     for guide in GUIDES:
         lines=['[Inicio](README.md) · [Rutas por objetivo](rutas.md) · [Explorador](../docs/index.html)', '', '# '+guide['title'], '', guide['intro'], '']
         for section in guide['sections']:lines+=['## '+section['title'],'',section['text'],'']
@@ -86,7 +87,7 @@ def render_navigation(root: Path, catalog: Catalog) -> None:
             checked_at = guide.get("checked_at") or catalog.meta.get("access_checked") or "fecha por confirmar"
             lines+=['## Fuentes y fecha','',f'Documentación consultada el {checked_at}. Las condiciones de los proveedores pueden cambiar.','']
             lines += [f'- [{s["title"]}]({s["url"]})' for s in guide['sources']]
-        (human/(guide['id']+'.md')).write_text('\n'.join(lines).rstrip()+'\n',encoding='utf8')
+        (human/(guide['id']+'.md')).write_text('\n'.join(lines).rstrip()+'\n',encoding='utf8', newline="\n")
     lines=['[Inicio](README.md) · [Cómo elegir](elegir.md) · [Acceso y costes](acceso.md)', '', '# ¿Qué quieres conseguir?', '', 'Empieza por un resultado. Los repos de entrada son opciones para comparar, no una lista que debas instalar completa.', '']
     for goal in catalog.compact.get('discovery',{}).get('goals',[]):
         lines+=['## '+goal['title'],'',goal['description'],'', '| Punto de partida | Qué hace | Acceso básico |','|---|---|---|']
@@ -98,7 +99,7 @@ def render_navigation(root: Path, catalog: Catalog) -> None:
             r=catalog.get(rid)
             if r:lines.append(f'| [{md_cell(r["name"])}](fichas/{slug(rid)}.md) | {md_cell(r["one"])} | {API_LABELS[access_facts(r)["api"]]} |')
         lines+=['',f'[Ver la ruta en el explorador](../docs/index.html#/rutas?goal={goal["id"]})','']
-    (human/'rutas.md').write_text('\n'.join(lines).rstrip()+'\n',encoding='utf8')
+    (human/'rutas.md').write_text('\n'.join(lines).rstrip()+'\n',encoding='utf8', newline="\n")
     counts=Counter(route for repo in public for route in access_routes(repo))
     lines=['[Inicio](README.md) · [Acceso y costes](acceso.md)', '', '# Buscar por forma de uso', '', 'Estas rutas se pueden combinar con un objetivo o categoría. Revisa la ficha: cada etiqueta describe una ruta concreta y no incluye automáticamente los costes de servicios externos.', '', '| Ruta | Repos | Abrir |','|---|---:|---|']
     for route,title in ROUTE_LABELS.items():lines.append(f'| {title} | {counts[route]} | [Explorar](../docs/index.html#/explorar?route={route}) |')
@@ -106,7 +107,7 @@ def render_navigation(root: Path, catalog: Catalog) -> None:
     for repo in public:
         a=access_facts(repo)
         if a['review']=='pending':lines.append(f'| [{repo["name"]}](fichas/{slug(repo["id"])}.md) | {md_cell(a["api_note"])} |')
-    (human/'formas-de-uso.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
+    (human/'formas-de-uso.md').write_text('\n'.join(lines)+'\n',encoding='utf8', newline="\n")
     lines=['[Inicio](README.md)', '', '# Mantener Alexandria', '', '## Incorporar un repo', '', 'La vía recomendada es `uv run repo-intelligence add`. Lee con `gh api` estrellas, licencia, último push, archivado, temas, web, rama por defecto, id numérico, README y árbol raíz; rechaza repos archivados, privados o ya catalogados (por id numérico, `owner/repo`, URL o id) y los retirados salvo `--force`. Escribe `INDICE_IA.json`, `INDICE_IA.detalle.json`, el lote de 4 secciones (`curation/descripciones-4s/48-altas-<lote>.json`), la especificación (`curation/altas/<lote>.json`) y el informe (`reports/altas/<lote>.json`). No instala ni ejecuta el proyecto.', '', '```powershell', 'uv run repo-intelligence add owner/repo --categoria 16 --sub defensa [--ligero] [--simular]', 'uv run repo-intelligence add --desde curation/altas/mi-lote.json [--ligero] [--construir]', 'uv run repo-intelligence add <id> --sugerir-combos [--aplicar-combos]', '```', '', '- Un alta individual sin lote deja los textos como `PENDIENTE`: complétalos antes de publicar (las pruebas rechazan borradores).', '- El lote (JSON o YAML) lleva por repo `gh`, `id`, `cat`, `sub`, `kind`, `one`, `how`, 2 `examples`, `try` = [acción, resultado], `que_es`, `que_hace`, `como_lo_hace`, `combina_con` y `fuentes`; opcionalmente `cmd`, `ai`, `models`, `caveat`, `alt` y `ligero`. A nivel de lote admite `alt_groups` y `subcategorias_nuevas`.', '- Completo (por defecto): 3 a 6 combinaciones; la recíproca se añade sola en el destino si tiene hueco (máximo 6) y no es un hub. Ligero (`--ligero` o `"ligero": true`): 0 a 6 combinaciones, exento de la simetría; los ids que declare deben existir y sigue apareciendo en «Usado por».', '- `--sugerir-combos` propone combinaciones a partir de lo que combinan sus alternativas, su área práctica, los hubs de su categoría y su categoría; `--aplicar-combos` las escribe con reciprocidad. Revisa los motivos: son sugerencias.', '- `--construir` regenera guías, menú portable, `web/` y `docs/`. Después ejecuta `uv run pytest -q`.', '', 'Pasos editoriales que el comando no sustituye:', '', '1. Revisa el README original y la documentación de instalación, autenticación y precios que enlaza.', '2. Añade o corrige la entrada en los dos índices canónicos. Conserva un id estable aunque cambie el propietario en GitHub.', '3. Escribe qué resultado produce, cuándo usarlo y cuál es su alternativa. Ubícalo en una categoría y subcategoría existentes antes de crear otra.', '4. Registra acceso, coste, modelos locales y clientes por separado. Usa por confirmar cuando no exista evidencia suficiente.', '5. Guarda la fuente, fecha y procedencia del comando. Un nombre de repo no basta para deducir un paquete.', '6. Regenera las guías y comprueba las referencias antes de publicar.', '', '## Consultar fuentes', '', '```powershell', 'uv run python scripts/audit_sources.py --id <id>', 'uv run repo-intelligence guide build', 'uv run repo-intelligence menu export', 'uv run repo-intelligence web build', 'uv run pytest', '```', '', 'El script de auditoría guarda material para revisar; no convierte coincidencias de palabras en compatibilidad o precios verificados. Los scripts de curaduría e importación fechados son migraciones históricas: no repetirlos sin adaptar sus categorías y decisiones. El enriquecedor propone borradores heurísticos; revisar categoría y subcategoría contra el mapa actual antes de incorporarlos.', '', '## Fechas diferentes', '', '- Añadido a Alexandria: primera aparición del id en su historial de Git.', '- Revisión de acceso: consulta de fuentes sobre modelos, cuentas e instalación.', '- Actividad del proyecto: fecha comunicada por su fuente, cuando se haya verificado.', '', 'No confundir una fecha de revisión editorial con actividad reciente del autor. No marcar todos los repos no descargados como novedades.']
     if (root/'data'/'handbook.json').exists():
         lines += ['', '## Mantener las guías de configuración y servicios', '',
@@ -121,4 +122,4 @@ def render_navigation(root: Path, catalog: Catalog) -> None:
         lines += ['', '## Retirar repos obsoletos', '',
                   'Retira un repo solo con evidencia: archivado en GitHub, aviso de abandono de sus autores, sustituto oficial o años sin cambios en la rama principal. Comprueba la fecha del último commit, no la del último push. Presenta la lista a la persona responsable antes de borrar.', '',
                   'Al retirar, quita la ficha de `INDICE_IA.json` e `INDICE_IA.detalle.json`, limpia sus apariciones en `alt`, `combines_with`, áreas, objetivos y recetas, y regístrala en `data/retired.json` con motivo, evidencia, último commit y sustitutos del catálogo. El detector de stars no vuelve a proponer los repos de esa lista. El registro histórico de la revisión de 679 fichas no se modifica.']
-    (human/'mantenimiento.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
+    (human/'mantenimiento.md').write_text('\n'.join(lines)+'\n',encoding='utf8', newline="\n")
