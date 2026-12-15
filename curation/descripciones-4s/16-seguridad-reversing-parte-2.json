@@ -284,7 +284,7 @@
   },
   "cybersecurity-skills": {
    "que_es": "Biblioteca comunitaria de skills de ciberseguridad para agentes, de @mukul975. Licencia Apache-2.0. No está afiliada a Anthropic pese a su nombre.",
-   "que_hace": "Dice reunir 818 skills en 34 dominios, mapeadas a seis marcos como MITRE ATT&CK v19.1 y ATLAS, para más de 26 plataformas de agentes [DATO NO VERIFICADO sobre la calidad de cada skill]. Cubre defensa, respuesta a incidentes, seguridad de IA (red teaming de LLM, inyección de prompts, seguridad MCP) y técnicas ofensivas y de doble uso (C2, phishing simulado, explotación). El README exige uso autorizado y legal.",
+   "que_hace": "El autor declara 818 habilidades en 34 ámbitos, con correspondencias a seis marcos y más de 26 plataformas. El catálogo recoge esos recuentos como descripción del inventario. No se evaluó la calidad ni la seguridad de cada habilidad. La ficha se limita a referencias defensivas, como detección y respuesta a incidentes en entornos autorizados.",
    "como_lo_hace": "Son carpetas `SKILL.md` que se instalan con `npx skills add mukul975/Anthropic-Cybersecurity-Skills` o copiándolas al directorio de skills del agente. Algunas skills invocan herramientas externas que hay que instalar aparte.",
    "combina_con": [
     {
@@ -306,7 +306,8 @@
    "notas": "Sin alternativas declaradas. Contiene técnicas ofensivas: úsalo solo contra sistemas propios o con autorización escrita.",
    "fuentes": [
     "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md",
-    "https://attack.mitre.org/"
+    "https://attack.mitre.org/",
+    "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/87435c9b130524649ac81fbc06a886d074600ba5/README.md#L13-L26"
    ],
    "github": {
     "name_with_owner": "mukul975/Anthropic-Cybersecurity-Skills",

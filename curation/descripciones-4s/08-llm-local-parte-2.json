@@ -41,7 +41,7 @@
   "khoj": {
    "que_es": "Aplicación de IA personal («segundo cerebro») de código abierto (AGPL-3.0) y autoalojable de Khoj, que escala de un uso individual en el dispositivo a IA empresarial. Ofrece app en la nube, autoalojamiento y opciones Enterprise; su última versión es una beta de la 2.0, con actividad menor desde agosto de 2026 mientras el equipo impulsa Pipali.",
    "que_hace": "Chatea con LLM locales o en línea (llama, qwen, gemma, mistral, gpt, claude, gemini, deepseek), responde desde internet y desde tus documentos (PDF, Markdown, org-mode, Word, Notion, imágenes) y ofrece búsqueda semántica. Permite crear agentes con conocimiento, personalidad, modelo y herramientas propios, automatizar investigaciones con boletines y notificaciones, generar imágenes y usar voz. Se accede desde el navegador, Obsidian, Emacs, escritorio, móvil o WhatsApp.",
-   "como_lo_hace": "Aplicación Python con clientes en TypeScript, Emacs Lisp y Java (Android). El autoalojamiento se hace con Docker y Docker Compose según su documentación; los modelos locales se conectan vía Ollama u otros servidores compatibles con OpenAI y hay guía para usar LiteLLM [DATO NO VERIFICADO: base de datos y puertos, no descritos en el README].",
+   "como_lo_hace": "La configuración de Docker Compose del proyecto utiliza PostgreSQL 15 con la extensión pgvector para búsquedas vectoriales y publica el servidor en el puerto 42110. Esos valores corresponden al ejemplo revisado y pueden variar en otra instalación.",
    "combina_con": [
     {
      "id": "ollama",
@@ -64,7 +64,9 @@
     "https://github.com/khoj-ai/khoj/blob/master/README.md",
     "https://docs.khoj.dev/advanced/ollama",
     "https://docs.khoj.dev/advanced/litellm",
-    "https://docs.khoj.dev/clients/obsidian"
+    "https://docs.khoj.dev/clients/obsidian",
+    "https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L2-L10",
+    "https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L40-L54"
    ],
    "github": {
     "name_with_owner": "khoj-ai/khoj",

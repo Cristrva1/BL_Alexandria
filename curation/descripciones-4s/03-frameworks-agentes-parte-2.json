@@ -342,7 +342,7 @@
   },
   "mirofish": {
    "que_es": "Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).",
-   "que_hace": "Parte de material semilla (noticias, borradores de políticas, señales financieras o incluso novelas) y de una petición en lenguaje natural. Construye un grafo de conocimiento (GraphRAG) con memoria individual y colectiva, genera miles de agentes con personalidad y simula su interacción. Devuelve un informe de predicción y un 'mundo digital' con el que se puede interactuar. La validez predictiva de estas simulaciones no está demostrada [DATO NO VERIFICADO: no se encontró evaluación independiente].",
+   "que_hace": "Convierte material de referencia, como noticias o borradores de políticas, en un escenario con agentes simulados. Produce un informe y un entorno interactivo para explorar hipótesis. Aunque el proyecto presenta sus resultados como predicciones, la documentación revisada no establece su precisión frente a acontecimientos reales.",
    "como_lo_hace": "El backend está en Python (3.11–3.12, con uv) y el frontend en Node.js 18+. También hay despliegue con Docker. Necesita una API de LLM compatible con el SDK de OpenAI (recomiendan qwen-plus de Alibaba Bailian) y una clave de Zep Cloud para la memoria en grafo. Las simulaciones grandes consumen muchas llamadas al LLM, así que conviene vigilar el coste.",
    "combina_con": [
     {
@@ -370,7 +370,8 @@
    "notas": "Sin alternativas declaradas. Combinación anterior con openevolve eliminada: sin relación técnica documentada. Licencia AGPL-3.0: ofrecerlo como servicio en red obliga a publicar las modificaciones.",
    "fuentes": [
     "https://github.com/666ghj/MiroFish/blob/main/README.md",
-    "https://github.com/camel-ai/oasis"
+    "https://github.com/camel-ai/oasis",
+    "https://github.com/666ghj/MiroFish/blob/7657031ac01184afe2cb220f5ee3545573b5e843/README.md#L29-L41"
    ],
    "github": {
     "name_with_owner": "666ghj/MiroFish",
@@ -496,7 +497,7 @@
   "langchain4j": {
    "que_es": "Biblioteca open source (Apache-2.0) para integrar LLMs en aplicaciones Java y de la JVM. Pese al nombre, es un proyecto independiente de LangChain Inc. Es madura y activa (1.23.0) y se publica en Maven Central.",
    "que_hace": "Ofrece APIs unificadas para más de 20 proveedores de LLM y más de 30 almacenes de embeddings, así que se puede cambiar de uno a otro sin reescribir código. Incluye un toolbox que va de plantillas de prompt, memoria de chat y function calling a patrones de alto nivel como agentes y RAG. Aporta 'AI Services' declarativos con interfaces y anotaciones, y soporte de MCP.",
-   "como_lo_hace": "Dependencias Maven o Gradle (`dev.langchain4j:*`), un módulo por proveedor o almacén. Tiene integraciones de primera clase con Quarkus (quarkus-langchain4j), Spring Boot y Helidon. Requiere un JDK moderno; la versión mínima concreta está en la documentación [DATO NO VERIFICADO: no figura en el README].",
+   "como_lo_hace": "La biblioteca se incorpora a un proyecto Java mediante módulos de Maven o Gradle según el proveedor y el almacén elegidos. El README indica Java 17 o posterior. Comprueba además la versión que exige el framework de tu aplicación.",
    "combina_con": [
     {
      "id": "ollama",
@@ -526,7 +527,9 @@
     "https://docs.langchain4j.dev/integrations/embedding-stores/qdrant",
     "https://docs.langchain4j.dev/integrations/embedding-stores/pgvector",
     "https://docs.langchain4j.dev/integrations/embedding-stores/milvus",
-    "https://docs.langchain4j.dev/tutorials/mcp"
+    "https://docs.langchain4j.dev/tutorials/mcp",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L27",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L157"
    ],
    "github": {
     "name_with_owner": "langchain4j/langchain4j",

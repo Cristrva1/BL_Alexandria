@@ -378,10 +378,12 @@
      "orden_instalacion": "Genera el audio con YuE2; después ábrelo en Audacity para editarlo."
     }
    ],
-   "notas": "Alternativa abierta de ACE-Step 1.5 y AudioCraft (MusicGen). El README dice que YuE2 compite con Suno v5/v6 en WildSongBench [DATO NO VERIFICADO: benchmark del propio equipo].",
+   "notas": "El equipo de YuE2 compara su modelo con Suno en WildSongBench usando 192 instrucciones. Una de las configuraciones selecciona el mejor de ocho resultados. Esa cifra pertenece al protocolo del equipo y no permite anticipar la calidad de una generación individual.",
    "fuentes": [
     "https://github.com/multimodal-art-projection/YuE/blob/main/README.md",
-    "https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE"
+    "https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE",
+    "https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L65-L71",
+    "https://github.com/multimodal-art-projection/YuE/blob/1116bea76032bee5668e5f097294d082fa0b84f0/README.md#L211-L222"
    ],
    "github": {
     "name_with_owner": "multimodal-art-projection/YuE",
