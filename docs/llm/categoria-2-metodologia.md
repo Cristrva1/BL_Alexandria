@@ -1,6 +1,6 @@
 # Alexandría para agentes · Metodologías y harness para agentes de código
 
-Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `metodologia`. 18 repos. Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `metodologia`. 19 repos. Generado el 2026-12-14 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2&sub=metodologia · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -21,21 +21,22 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `spec-kit` | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | 1 Básico | 76 | MIT (OSI permisiva) | recomendado |
 | `ponytail` | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `ecc` | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
-| `elephant-goldfish-model` | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `elephant-goldfish-model` | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `book-to-skill` | Herramientas para convertir un libro técnico en PDF en una skill que un agente… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `gstack` | Conjunto de skills y herramientas para organizar planificación, implementación… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `skills` | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
 | `agent-skills` | Colección de Addy Osmani con skills de ingeniería para especificar, planificar… | 1 Básico | 61 | MIT (OSI permisiva) | alternativa |
+| `skills` | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
 | `bmad-method` | Metodología ágil con agentes especializados (analista, PM, arquitecto, dev)… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `superpowers` | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `codex-plugin-cc` | Plugin oficial de OpenAI para usar Codex desde Claude Code en revisiones y… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-token-efficient` | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
+| `openclaw-agent-skills` | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
+| `claude-token-efficient` | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
 | `andrej-karpathy-skills` | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
 | `shadcn-improve` | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 45 | MIT (OSI permisiva) | sin grupo |
 | `agent-toolkit` | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code… | 1 Básico | 43 | MIT (OSI permisiva) | sin grupo |
 | `humans-md-plugins` | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `grok-plugin-claude-code` | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 34 | MIT (OSI permisiva) | sin grupo |
-| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 31 | — (sin licencia detectada) | sin grupo |
+| `claude-code-hooks-mastery` | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -84,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### elephant-goldfish-model (`elephant-goldfish-model`)
 
-- **Repo:** https://github.com/google/elephant-goldfish-model · Apache-2.0 · nivel 2 · 67/100
+- **Repo:** https://github.com/google/elephant-goldfish-model · Apache-2.0 · nivel 2 · 68/100
 - **Qué es:** EGM, plugin de código abierto de Google (Apache 2.0) para asistentes de IA, que separa diseñar con contexto de revisar con ojos frescos. Muy reciente (v0.1.1).
 - **Cuándo elegirlo:** Casos: Documentar alternativas para una funcionalidad antes de elegir una; Revisar una especificación con un contexto de lectura renovado.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Cliente compatible;  una propuesta o documento propio para revisar; hardware prerequisites; API de IA: no; Cliente compatible; una propuesta o documento propio para revisar.
@@ -132,17 +133,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ecc`, `agent-skills`, `superpowers`
 - **Riesgos y avisos:** Alternativas (elige una): superpowers, ecc. Los hosts Codex y Antigravity aparecen como experimentales y con comprobaciones advisory; no se equiparan a la ruta completa de Claude Code.
 
-### skills (`skills`)
-
-- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 62/100
-- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
-- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
-- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
-- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
-- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
-
 ### Agent Skills (Addy Osmani) (`agent-skills`)
 
 - **Repo:** https://github.com/addyosmani/agent-skills · MIT · nivel 1 · 61/100 · alternativa en «Metodologías y harness para agentes de código»
@@ -159,6 +149,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `plugins` [2/catalogos]
 - **Alternativas:** `ecc`, `gstack`, `superpowers`
 - **Riesgos y avisos:** Alternativa (elige una): superpowers. Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos….
+
+### skills (`skills`)
+
+- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 61/100
+- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
+- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
+- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
+- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
+- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
 
 ### BMAD Method (`bmad-method`)
 
@@ -206,9 +207,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `grok-plugin-claude-code`
 - **Riesgos y avisos:** No es una skill que se instala dentro de Codex: es un puente desde Claude Code hacia el CLI de Codex.
 
+### OpenClaw Agent Skills (`openclaw-agent-skills`)
+
+- **Repo:** https://github.com/openclaw/agent-skills · MIT · nivel 1 · 52/100
+- **Qué es:** Un repositorio de habilidades que el equipo de OpenClaw comparte entre sus proyectos.
+- **Cuándo elegirlo:** Casos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del…. Evítalo si no usas un agente compatible con skills.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Python, package.json; API de IA: no; El agente compatible indicado por el proyecto y acceso activo al modelo de ese agente..
+- **Instalación (documentada en la fuente; no ejecutada):** `scripts/install-skills --list` — fuente: https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start
+- **Primera prueba propuesta (no ejecutada):** Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla. Éxito: Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo.
+- **Combina con:** `openclaw` [21/asistentes], `codex` [20/terminal], `claude-code` [20/terminal]
+
 ### claude-token-efficient (`claude-token-efficient`)
 
-- **Repo:** https://github.com/drona23/claude-token-efficient · MIT · nivel 1 · 47/100
+- **Repo:** https://github.com/drona23/claude-token-efficient · MIT · nivel 1 · 48/100
 - **Qué es:** Un archivo `CLAUDE.md` de drona23 (MIT) para que Claude responda de forma concisa y gaste menos tokens. Sin releases; último cambio en junio de 2026.
 - **Cuándo elegirlo:** Casos: Reducir respuestas repetitivas en una sesión larga; Mantener un estilo de comunicación conciso para tareas de código.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  copia revisable de las instrucciones del proyecto; hardware prerequisites; API de IA: no; Claude Code; copia revisable de las instrucciones del proyecto.
@@ -288,7 +299,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
 
-- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 31/100
+- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 32/100
 - **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.

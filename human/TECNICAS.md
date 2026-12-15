@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-13.
+Revisión: 2026-12-14.
 
 ## Diez reglas para empezar
 
@@ -228,12 +228,14 @@ Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden to
 5. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
 6. Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.
 7. Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.
+8. Si hay una especificación grande, prepara un primer ticket que cubra un recorrido completo y pequeño. Por ejemplo, crear una nota ficticia y verla en la lista. Declara el resultado que lo da por terminado y qué ticket depende de él antes de repartir trabajo.
+9. Si Codex trabaja en una subcarpeta, indica desde qué carpeta se inició la sesión y qué instrucciones de AGENTS.md se aplican allí. Pide al revisor que compruebe el criterio desde esa misma ruta.
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
 **Antes de usarla:** Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.
 
-Fuentes: [Anthropic: entornos eficaces para agentes de larga duración](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Claude Code: sesiones en paralelo con git worktrees](https://code.claude.com/docs/en/worktrees) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps)
+Fuentes: [Anthropic: entornos eficaces para agentes de larga duración](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Claude Code: sesiones en paralelo con git worktrees](https://code.claude.com/docs/en/worktrees) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps) · [Matt Pocock, dividir una especificación en tickets con dependencias](https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/to-tickets/SKILL.md) · [OpenAI, descubrimiento y alcance de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -800,12 +802,13 @@ Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y
 3. Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.
 4. Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.
 5. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
+6. Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.
 
 **Por qué ayuda:** Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.
 
 **Antes de usarla:** Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.
 
-Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide)
+Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide) · [Microsoft Learn, búsqueda por texto, por significado y combinada](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
 
 
 ## 🎨 Diseño e interfaces
@@ -1126,12 +1129,13 @@ Mantén un conjunto de tareas reales con su respuesta correcta y vuelve a ejecut
 3. Usa siempre la misma prueba para comparar modelos entre sí.
 4. Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.
 5. Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.
+6. Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable.
 
 **Por qué ayuda:** Decides con datos propios en lugar de con benchmarks ajenos o impresiones.
 
 **Antes de usarla:** Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.
 
-Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671) · [Anthropic, verificar el resultado que deja un agente](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671) · [Anthropic, verificar el resultado que deja un agente](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) · [OpenAI, evaluar habilidades de agentes con pruebas repetibles](https://developers.openai.com/blog/eval-skills) · [OpenAI, buenas prácticas para evaluaciones](https://developers.openai.com/api/docs/guides/evaluation-best-practices)
 
 ### Llevar un PR hasta la fusión con /code-review, /ship y /steward
 
@@ -1639,12 +1643,13 @@ Con los datos de Search Console y el mapa del sitio de la competencia, encuentra
 3. Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.
 4. Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.
 5. Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas.
+6. Al medir el cambio, filtra la misma página y la misma consulta en Search Console. Compara dos periodos de igual duración y anota clics e impresiones por separado. Registra cuándo publicaste para distinguir los periodos.
 
 **Por qué ayuda:** Actualizar lo que casi funciona suele rendir más que crear contenido nuevo desde cero.
 
 **Antes de usarla:** No copies textos de la competencia y, si conectas un servicio externo a Search Console, revisa qué permisos pide.
 
-Fuentes: [Ayuda de Search Console: filtros avanzados del informe de rendimiento](https://support.google.com/webmasters/answer/17011165) · [Reel sobre analizar el SEO de la competencia](https://www.instagram.com/reel/De95jXvMeT7/) · [Carrusel sobre Claude y Search Console](https://www.instagram.com/p/Des4QLOkzYN/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/)
+Fuentes: [Ayuda de Search Console: filtros avanzados del informe de rendimiento](https://support.google.com/webmasters/answer/17011165) · [Reel sobre analizar el SEO de la competencia](https://www.instagram.com/reel/De95jXvMeT7/) · [Carrusel sobre Claude y Search Console](https://www.instagram.com/p/Des4QLOkzYN/) · [Carrusel con seis hábitos de SEO con IA](https://www.instagram.com/p/DfQKl35CDD2/) · [Google Search Central, comparar periodos y páginas en Search Console](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops)
 
 ### Preparar tus páginas para buscadores con IA (AEO y GEO)
 

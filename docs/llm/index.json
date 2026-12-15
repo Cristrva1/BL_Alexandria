@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -43,19 +43,19 @@
    "cat": 2,
    "sub": "metodologia",
    "titulo": "Metodologías y harness para agentes de código",
-   "repos": 18,
+   "repos": 19,
    "archivo": "categoria-2-metodologia.md",
-   "caracteres": 32994,
-   "tokens_estimados": 9427
+   "caracteres": 34409,
+   "tokens_estimados": 9832
   },
   {
    "cat": 2,
    "sub": null,
    "titulo": "Skills, plugins y métodos para agentes",
-   "repos": 34,
+   "repos": 35,
    "archivo": "categoria-2.md",
-   "caracteres": 60002,
-   "tokens_estimados": 17144
+   "caracteres": 61431,
+   "tokens_estimados": 17552
   },
   {
    "cat": 3,

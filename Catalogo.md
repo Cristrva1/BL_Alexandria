@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**988 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**989 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -9,7 +9,7 @@
 ## Índice
 
 1. [🤖 Automatizar procesos y crear herramientas internas](#-1-automatizar-procesos-y-crear-herramientas-internas) — 19
-2. [🧠 Skills, plugins y métodos para agentes](#-2-skills-plugins-y-métodos-para-agentes) — 34
+2. [🧠 Skills, plugins y métodos para agentes](#-2-skills-plugins-y-métodos-para-agentes) — 35
 3. [🕸️ Construir agentes y coordinar equipos de IA](#️-3-construir-agentes-y-coordinar-equipos-de-ia) — 36
 4. [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) — 28
 5. [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) — 27
@@ -118,6 +118,7 @@ _Catálogos de skills, plugins y métodos generales de desarrollo. Elige según 
 | [claude-token-efficient](human/fichas/claude-token-efficient.md) | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de respuestas y contexto. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [claude-code-hooks-mastery](human/fichas/claude-code-hooks-mastery.md) | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar comprobaciones en su flujo de trabajo. | API de IA opcional | 📂 catálogo/recurso | 🟢 fácil |
 | [agent-toolkit](human/fichas/agent-toolkit.md) | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code en tareas de desarrollo, documentación y planificación. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
+| [OpenClaw Agent Skills](human/fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟢 fácil |
 | [grok-plugin-claude-code](human/fichas/grok-plugin-claude-code.md) | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar. | API: por confirmar | 🎨 skill/prompt | 🟢 fácil |
 | [HUMANS.md Plugins](human/fichas/humans-md-plugins.md) | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
 

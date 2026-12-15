@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -786,7 +786,7 @@
     {
      "id": "antigravity-awesome-skills",
      "posicion": 1,
-     "puntuacion": 68.5,
+     "puntuacion": 68.6,
      "papel": "recomendado",
      "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes.",
      "cuando_origen": "curado",
@@ -795,7 +795,7 @@
     {
      "id": "claude-plugins-official",
      "posicion": 2,
-     "puntuacion": 62.8,
+     "puntuacion": 63.0,
      "papel": "alternativa",
      "cuando": "Si quieres solo plugins publicados por Anthropic.",
      "cuando_origen": "curado",
@@ -804,7 +804,7 @@
     {
      "id": "awesome-agent-skills",
      "posicion": 3,
-     "puntuacion": 53.3,
+     "puntuacion": 53.5,
      "papel": "alternativa",
      "cuando": "Si quieres skills en formato portable para varios agentes.",
      "cuando_origen": "curado",
@@ -813,7 +813,7 @@
     {
      "id": "wshobson-agents",
      "posicion": 4,
-     "puntuacion": 49.6,
+     "puntuacion": 49.7,
      "papel": "alternativa",
      "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad.",
      "cuando_origen": "curado",
@@ -822,7 +822,7 @@
     {
      "id": "awesome-claude-code",
      "posicion": 5,
-     "puntuacion": 47.9,
+     "puntuacion": 48.0,
      "papel": "alternativa",
      "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos.",
      "cuando_origen": "curado",
@@ -939,7 +939,7 @@
     {
      "id": "gstack",
      "posicion": 2,
-     "puntuacion": 63.8,
+     "puntuacion": 63.9,
      "papel": "alternativa",
      "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code.",
      "cuando_origen": "curado",
@@ -948,7 +948,7 @@
     {
      "id": "agent-skills",
      "posicion": 3,
-     "puntuacion": 60.7,
+     "puntuacion": 60.8,
      "papel": "alternativa",
      "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills.",
      "cuando_origen": "curado",
@@ -3962,7 +3962,7 @@
     {
      "id": "spec-kit",
      "posicion": 1,
-     "puntuacion": 76.4,
+     "puntuacion": 76.5,
      "papel": "recomendado",
      "cuando": "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente.",
      "cuando_origen": "curado",
@@ -3971,7 +3971,7 @@
     {
      "id": "bmad-method",
      "posicion": 2,
-     "puntuacion": 56.8,
+     "puntuacion": 57.0,
      "papel": "alternativa",
      "cuando": "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo.",
      "cuando_origen": "curado",

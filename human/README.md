@@ -1,6 +1,6 @@
 # Biblioteca de Alexandría
 
-988 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
+989 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
 
 ## Empieza por tu pregunta
 
@@ -36,7 +36,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | [Productividad, notas y servicios personales](areas/productividad.md) | Notas, Obsidian y segundo cerebro, Archivos, lectura y bibliotecas, Contraseñas y privacidad, Hogar, dispositivos y utilidades, Aprendizaje asistido, Escritura y calidad de texto, Documentación y complementos de Obsidian | 56 |
 | [Programación, backend y despliegue](areas/desarrollo.md) | Agentes y editores para programar, Comprender y revisar código, Backend, alojamiento y despliegue, Evaluación, trazas y observabilidad, Contexto, consumo y enrutamiento, Desarrollo móvil, Integración continua y entrega | 117 |
 | [Visión artificial, mapas y percepción](areas/vision.md) | Detección, segmentación y seguimiento, Rostros y análisis visual, Mapas, OSINT y fotogrametría | 37 |
-| [Aprender IA, prompts y skills](areas/aprender.md) | Cursos, guías y ejemplos, Prompts y contexto, Aprender cómo funcionan los modelos, Métodos, plugins y catálogos de skills, Skills por oficio y especialidad | 103 |
+| [Aprender IA, prompts y skills](areas/aprender.md) | Cursos, guías y ejemplos, Prompts y contexto, Aprender cómo funcionan los modelos, Métodos, plugins y catálogos de skills, Skills por oficio y especialidad | 104 |
 | [Configuración de Claude Code](areas/configurar-claude-code.md) | Instalación y primeros pasos, Skills, plugins y métodos, MCP y navegador, Memoria y uso del contexto, Hooks y automatización de sesiones, Consumo y proveedores, Diseño, marketing y producción, Integraciones,proveedores y paneles | 247 |
 | [Configuración de Codex](areas/configurar-codex.md) | Instalación y primeros pasos, Skills y método de trabajo, MCP y herramientas de navegador, Memoria, contexto y sesiones, Diseño, documentos y seguridad, Integraciones,proveedores y paneles | 213 |
 | [Configuración de Antigravity](areas/configurar-antigravity.md) | Instalar y seleccionar skills, Diseño y creación de interfaces, Prompts y organización del trabajo, MCP y herramientas conectadas, Integraciones,proveedores y paneles | 162 |
@@ -46,7 +46,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | # | Categoría | Repos | Puntos de partida |
 |---:|---|---:|---|
 | 1 | [🤖 Automatizar procesos y crear herramientas internas](categorias/01-automatizaci-n-mensajer-a-crm.md) | 19 | [NocoDB](fichas/nocodb.md) |
-| 2 | [🧠 Skills, plugins y métodos para agentes](categorias/02-skills-prompts-gu-as-de-agente.md) | 34 | [Anthropic Skills](fichas/anthropic-skills.md), [Claude Code Plugins Directory](fichas/claude-plugins-official.md), [Agent Skills (Addy Osmani)](fichas/agent-skills.md) |
+| 2 | [🧠 Skills, plugins y métodos para agentes](categorias/02-skills-prompts-gu-as-de-agente.md) | 35 | [Anthropic Skills](fichas/anthropic-skills.md), [Claude Code Plugins Directory](fichas/claude-plugins-official.md), [Agent Skills (Addy Osmani)](fichas/agent-skills.md) |
 | 3 | [🕸️ Construir agentes y coordinar equipos de IA](categorias/03-frameworks-orquestaci-n-de-agentes.md) | 36 | [LangGraph](fichas/langgraph.md), [Mastra](fichas/mastra.md), [Sim](fichas/sim.md), [MiroFish](fichas/mirofish.md) |
 | 4 | [🕷️ Buscar, extraer y monitorear información web](categorias/04-scraping-b-squeda-research-web.md) | 28 | [firecrawl](fichas/firecrawl.md), [Scrapegraph-ai](fichas/scrapegraph-ai.md), [SearXNG](fichas/searxng.md), [yt-dlp](fichas/yt-dlp.md) |
 | 5 | [🔌 Conectar herramientas con MCP](categorias/05-mcp-conectividad.md) | 27 | [FastMCP](fichas/fastmcp.md), [MCP TypeScript SDK](fichas/mcp-typescript-sdk.md), [Context7](fichas/context7.md), [Playwright MCP](fichas/playwright-mcp.md), [MCP for Beginners](fichas/mcp-for-beginners.md) |

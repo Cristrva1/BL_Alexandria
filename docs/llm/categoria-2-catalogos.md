@@ -1,6 +1,6 @@
 # Alexandría para agentes · Catálogos y marketplaces de skills
 
-Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `catalogos`. 16 repos. Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `catalogos`. 16 repos. Generado el 2026-12-14 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2&sub=catalogos · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,18 +19,18 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `vercel-skills` | Instala, lista, actualiza y quita skills de agentes de código desde un… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
-| `antigravity-awesome-skills` | Biblioteca de skills para varios agentes con selección revisable y distribución… | 1 Básico | 68 | MIT (OSI permisiva) | recomendado |
-| `awesome-copilot` | Colección comunitaria de GitHub con agentes, instrucciones, skills, hooks y… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
+| `antigravity-awesome-skills` | Biblioteca de skills para varios agentes con selección revisable y distribución… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
+| `awesome-copilot` | Colección comunitaria de GitHub con agentes, instrucciones, skills, hooks y… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `claude-plugins-official` | Marketplace oficial de Anthropic con plugins para ampliar las herramientas y… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code-templates` | Reúne componentes para Claude Code con buscador, entre ellos skills, agentes… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `google-skills` | Colección de skills para trabajar con productos y tecnologías de Google desde… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `awesome-agent-skills` | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 54 | MIT (OSI permisiva) | alternativa |
 | `gemini-skills` | Skills oficiales de Google para ayudar a agentes a trabajar con la API, los SDK… | 1 Básico | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `awesome-agent-skills` | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 | `anthropic-skills` | Colección oficial de skills de Anthropic para Claude: ejemplos, skills de… | 1 Básico | 52 | — (sin licencia detectada) | sin grupo |
 | `awesome-claude-code-subagents` | Reúne perfiles especializados para Claude Code que puedes leer y comparar antes… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `wshobson-agents` | Colección de plugins, agentes y skills con adaptadores documentados para Claude… | 1 Básico | 50 | MIT (OSI permisiva) | alternativa |
 | `awesome-claude-code` | Lista curada de recursos para Claude Code: skills, plugins, hooks, status… | 1 Básico | 48 | CC-BY-NC-ND-4.0 (source-available) | alternativa |
-| `awesome-claude-skills` | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
+| `awesome-claude-skills` | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 48 | — (sin licencia detectada) | sin grupo |
 | `plugins` | Especificación y colección oficial de plugins de Cursor para estudiar e… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
 | `autoskills` | CLI que detecta tecnologías de un proyecto y selecciona skills de IA desde un… | 1 Básico | 39 | CC-BY-NC-4.0 (source-available) | sin grupo |
 | `awesome-agents` | Directorio de herramientas y proyectos abiertos para construir y operar agentes… | 1 Básico | 39 | — (sin licencia detectada) | sin grupo |
@@ -52,7 +52,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Agentic Awesome Skills (AAS) (`antigravity-awesome-skills`)
 
-- **Repo:** https://github.com/sickn33/agentic-awesome-skills · MIT · nivel 1 · 68/100 · recomendado en «Catálogos de skills y plugins para agentes»
+- **Repo:** https://github.com/sickn33/agentic-awesome-skills · MIT · nivel 1 · 69/100 · recomendado en «Catálogos de skills y plugins para agentes»
 - **Qué es:** Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core.
 - **Cuándo elegirlo:** Casos: Añadir una skill de brainstorming a un proyecto; Seleccionar un pequeño conjunto de instrucciones de diseño y seguridad.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub CLI con gh skill, o la ruta ZIP indicada por la guía;  agente destino; hardware prerequisites; API de IA: no; GitHub CLI con gh skill, o la ruta ZIP indicada por la guía; agente destino.
@@ -69,7 +69,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome GitHub Copilot (`awesome-copilot`)
 
-- **Repo:** https://github.com/github/awesome-copilot · MIT · nivel 1 · 66/100
+- **Repo:** https://github.com/github/awesome-copilot · MIT · nivel 1 · 67/100
 - **Qué es:** Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.
 - **Cuándo elegirlo:** Casos: Añadir instrucciones de equipo al asistente de programación; Estudiar un agente especializado antes de adaptarlo a un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub Copilot y un plugin elegido del catálogo; hardware prerequisites; API de IA: no; GitHub Copilot y un plugin elegido del catálogo.
@@ -111,6 +111,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `gemini-cli` [20/terminal], `gemini-skills`, `adk-python` [3/py], `antigravity-cli` [20/terminal]
 - **Riesgos y avisos:** Los tres clientes tienen rutas documentadas; una skill no concede permisos sobre tu cuenta de Google.
 
+### Awesome Agent Skills (`awesome-agent-skills`)
+
+- **Repo:** https://github.com/VoltAgent/awesome-agent-skills · MIT · nivel 1 · 54/100 · alternativa en «Catálogos de skills y plugins para agentes»
+- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
+- **Cuándo elegirlo:** Casos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  identificar el cliente donde usarás el recurso elegido; hardware prerequisites; API de IA: no; Navegador; identificar el cliente donde usarás el recurso elegido.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre una skill oficial de una tecnología que ya utilices y revisa su instalación Éxito: Puedes distinguir su autor, archivos y destino compatible
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `skillspector` [16/skills], `awesome-agents`
+- **Alternativas:** `antigravity-awesome-skills`, `claude-plugins-official`, `wshobson-agents`, `awesome-claude-code`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): antigravity-awesome-skills. Algunas entradas enlazan herramientas de pago o con pagos integrados. El catálogo declara varios clientes, pero la compatibilidad y licencia se revisan por skill, no para todo el directorio en bloque.
+
 ### gemini-skills (`gemini-skills`)
 
 - **Repo:** https://github.com/google-gemini/gemini-skills · Apache-2.0 · nivel 1 · 54/100
@@ -129,18 +141,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Elige una skill de desarrollo Gemini y pídele preparar un ejemplo sin enviar todavía una petición Éxito: El ejemplo identifica el SDK, la credencial y el punto donde comenzaría el consumo
 - **Combina con:** `gemini-cli` [20/terminal], `google-skills`, `adk-python` [3/py]
 - **Riesgos y avisos:** Se distingue instalar una skill de disponer de acceso a la API Gemini; Antigravity tiene una ruta documentada.
-
-### Awesome Agent Skills (`awesome-agent-skills`)
-
-- **Repo:** https://github.com/VoltAgent/awesome-agent-skills · MIT · nivel 1 · 53/100 · alternativa en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
-- **Cuándo elegirlo:** Casos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  identificar el cliente donde usarás el recurso elegido; hardware prerequisites; API de IA: no; Navegador; identificar el cliente donde usarás el recurso elegido.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre una skill oficial de una tecnología que ya utilices y revisa su instalación Éxito: Puedes distinguir su autor, archivos y destino compatible
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `skillspector` [16/skills], `awesome-agents`
-- **Alternativas:** `antigravity-awesome-skills`, `claude-plugins-official`, `wshobson-agents`, `awesome-claude-code`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): antigravity-awesome-skills. Algunas entradas enlazan herramientas de pago o con pagos integrados. El catálogo declara varios clientes, pero la compatibilidad y licencia se revisan por skill, no para todo el directorio en bloque.
 
 ### Anthropic Skills (`anthropic-skills`)
 
@@ -201,7 +201,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome Claude Skills (`awesome-claude-skills`)
 
-- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · — · nivel 1 · 47/100
+- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · — · nivel 1 · 48/100
 - **Qué es:** Colección de ComposioHQ con un índice general de recursos y 832 archivos SKILL.md en la carpeta de automatizaciones publicada en el commit revisado.
 - **Cuándo elegirlo:** Ya usas Composio y buscas una guía concreta para trabajar con un servicio como Calendar o Zoho Books.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  agente compatible solo al utilizar una skill seleccionada; hardware prerequisites; API de IA: no; Navegador; agente compatible solo al utilizar una skill seleccionada.

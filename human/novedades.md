@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-14 | [OpenClaw Agent Skills](fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-13 | [Kev](fichas/kev.md) | Clasifica textos o responde preguntas de opción múltiple sobre un documento con probabilidades por opción y modelos que puedes ejecutar en tu equipo. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-12 | [HarnessMinusMinus](fichas/harnessminusminus.md) | Prueba cómo un agente puede reutilizar una decisión de herramienta si se cumple una condición del paso anterior, con un ejemplo local reproducible. | API de IA opcional |
 | 2026-12-11 | [TA-Lib para Python](fichas/ta-lib-python.md) | Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financieros en Python. | Sin clave propia de API de IA en la ruta básica |

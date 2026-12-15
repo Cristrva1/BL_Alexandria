@@ -1,0 +1,45 @@
+{
+ "batch": "altas-drive-2026-12-14",
+ "checked_at": "2026-12-14",
+ "method": "Identidad y versiones oficiales, revisión del comando de inventario, manifiesto y validación pública del proyecto.",
+ "repos": {
+  "openclaw-agent-skills": {
+   "que_es": "Un repositorio de habilidades que el equipo de OpenClaw comparte entre sus proyectos.",
+   "que_hace": "Ofrece instrucciones para verificar resultados visibles, preparar entregas y revisar cambios con un procedimiento repetible.",
+   "como_lo_hace": "Cada habilidad documenta su alcance en un archivo. El instalador permite listar lo disponible y elegir qué archivos incorporar.",
+   "combina_con": [
+    {
+     "id": "openclaw",
+     "motivo": "Consulta las habilidades de mantenimiento compartidas por los proyectos de OpenClaw."
+    },
+    {
+     "id": "codex",
+     "motivo": "Usa el formato de habilidades que el repositorio documenta para su CLI."
+    },
+    {
+     "id": "claude-code",
+     "motivo": "Usa la instalación selectiva que documenta el mantenedor para Claude Code."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/openclaw/agent-skills/blob/main/README.md",
+    "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+    "https://github.com/openclaw/agent-skills/blob/v0.9.1/scripts/install-skills",
+    "https://github.com/openclaw/agent-skills/blob/v0.9.1/skills/behavior-validator/SKILL.md",
+    "https://github.com/openclaw/agent-skills/blob/v0.9.1/package.json",
+    "https://github.com/openclaw/agent-skills/releases/tag/v0.9.1",
+    "https://github.com/openclaw/agent-skills/actions/runs/49147883210",
+    "https://github.com/openclaw/agent-skills/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "openclaw/agent-skills",
+    "archived": false,
+    "pushed_at": "2026-12-13",
+    "license": "MIT",
+    "primary_language": "Python",
+    "checked_at": "2026-12-14",
+    "latest_release": "v0.9.1 (2026-12-12)"
+   }
+  }
+ }
+}

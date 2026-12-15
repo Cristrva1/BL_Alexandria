@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13",
-  "title": "Índice IA — 988 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-14",
+  "title": "Índice IA — 989 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 988,
+    "repos": 989,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -4879,7 +4879,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-13",
+    "updated_at": "2026-12-14",
     "groups": [
       {
         "id": "agentes",
@@ -4962,7 +4962,8 @@
         "steps": [
           "Instala la superficie que vas a usar siguiendo la guía oficial; evita configurar varias a la vez.",
           "Abre una copia de prueba del proyecto. Autentica con ChatGPT o API y comprueba cuál está activa.",
-          "Pide explicar un archivo y proponer un cambio pequeño. Revisa el diff y una prueba antes de integrarlo."
+          "Pide explicar un archivo y proponer un cambio pequeño. Revisa el diff y una prueba antes de integrarlo.",
+          "Si GPT-6.3 Astra aparece en tu selector, prueba con un archivo de ejemplo. Pide un resultado concreto y una comprobación breve. Conserva la misma tarea y comprobación si quieres comparar con otro modelo."
         ],
         "verify": "El cambio queda identificado en Git y la prueba indicada termina con el resultado esperado.",
         "access": "ChatGPT y API son métodos de acceso distintos. Para instrucciones duraderas usa AGENTS.md; las opciones del cliente se configuran según su superficie.",
@@ -4977,7 +4978,8 @@
         "limits": [
           "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
           "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.",
-          "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud."
+          "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.",
+          "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado."
         ],
         "sources": [
           {
@@ -5004,6 +5006,16 @@
             "title": "Entornos de Codex Cloud",
             "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "OpenAI, modelos disponibles y selección en Codex CLI",
+            "url": "https://learn.chatgpt.com/docs/models",
+            "checked_at": "2026-12-14"
+          },
+          {
+            "title": "OpenAI, despliegue de GPT-6.3 Astra por superficie",
+            "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+            "checked_at": "2026-12-14"
           }
         ],
         "repo_ids": [
@@ -5020,6 +5032,13 @@
             "where": "Terminal, con Codex CLI ya instalado",
             "effect": "Muestra el modo de autenticación activo y termina; no inicia una tarea.",
             "source": "https://learn.chatgpt.com/docs/cli/reference"
+          },
+          {
+            "title": "Abrir Codex CLI con GPT-6.3 Astra",
+            "text": "codex -m gpt-6.3-astra",
+            "where": "Terminal en un proyecto de prueba, con Codex CLI autenticado y acceso a ese modelo",
+            "effect": "Inicia una sesión interactiva que solicita GPT-6.3 Astra.",
+            "source": "https://learn.chatgpt.com/docs/models"
           }
         ]
       },
@@ -10738,7 +10757,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-13",
+    "updated_at": "2026-12-14",
     "areas": [
       {
         "id": "agentes",
@@ -11308,7 +11327,9 @@
           "No aceptes un commit sin un comprobante con los resultados reales de las pruebas.",
           "Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.",
           "Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.",
-          "Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado."
+          "Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.",
+          "Si hay una especificación grande, prepara un primer ticket que cubra un recorrido completo y pequeño. Por ejemplo, crear una nota ficticia y verla en la lista. Declara el resultado que lo da por terminado y qué ticket depende de él antes de repartir trabajo.",
+          "Si Codex trabaja en una subcarpeta, indica desde qué carpeta se inició la sesión y qué instrucciones de AGENTS.md se aplican allí. Pide al revisor que compruebe el criterio desde esa misma ruta."
         ],
         "why": "Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.",
         "caution": "Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.",
@@ -11341,6 +11362,14 @@
           {
             "title": "Anthropic: criterios concretos y evaluación separada",
             "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+          },
+          {
+            "title": "Matt Pocock, dividir una especificación en tickets con dependencias",
+            "url": "https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/to-tickets/SKILL.md"
+          },
+          {
+            "title": "OpenAI, descubrimiento y alcance de AGENTS.md",
+            "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
           }
         ],
         "commands": [],
@@ -12846,7 +12875,8 @@
           "Ejecútalos con cada modelo nuevo y anota aciertos, costo y tiempo por tarea.",
           "Usa siempre la misma prueba para comparar modelos entre sí.",
           "Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.",
-          "Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado."
+          "Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.",
+          "Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable."
         ],
         "why": "Decides con datos propios en lugar de con benchmarks ajenos o impresiones.",
         "caution": "Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.",
@@ -12875,6 +12905,14 @@
           {
             "title": "Anthropic, verificar el resultado que deja un agente",
             "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+          },
+          {
+            "title": "OpenAI, evaluar habilidades de agentes con pruebas repetibles",
+            "url": "https://developers.openai.com/blog/eval-skills"
+          },
+          {
+            "title": "OpenAI, buenas prácticas para evaluaciones",
+            "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
           }
         ],
         "commands": [],
@@ -13634,7 +13672,8 @@
           "Para encontrar preguntas largas, filtra las consultas con la opción Custom (regex) y la expresión ^\\S+(\\s+\\S+){3,}$, que deja las de cuatro palabras o más. Search Console usa la sintaxis RE2.",
           "Pide a Claude que detecte qué falta en esas páginas: precios, datos, comparaciones o respuestas directas.",
           "Revisa el sitemap.xml público de un competidor para mapear sus temas y ver cuáles no cubres.",
-          "Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas."
+          "Reescribe y republica las páginas elegidas y vuelve a medir en unas semanas.",
+          "Al medir el cambio, filtra la misma página y la misma consulta en Search Console. Compara dos periodos de igual duración y anota clics e impresiones por separado. Registra cuándo publicaste para distinguir los periodos."
         ],
         "why": "Actualizar lo que casi funciona suele rendir más que crear contenido nuevo desde cero.",
         "caution": "No copies textos de la competencia y, si conectas un servicio externo a Search Console, revisa qué permisos pide.",
@@ -13660,6 +13699,10 @@
           {
             "title": "Carrusel con seis hábitos de SEO con IA",
             "url": "https://www.instagram.com/p/DfQKl35CDD2/"
+          },
+          {
+            "title": "Google Search Central, comparar periodos y páginas en Search Console",
+            "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
           }
         ],
         "commands": [],
@@ -14919,7 +14962,8 @@
           "Dibuja dos recorridos. En el primero, carga los documentos de prueba, sepáralos en fragmentos y registra qué texto quedó indexado. En el segundo, sigue una pregunta desde el buscador hasta los fragmentos y la respuesta.",
           "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
           "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
-          "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones."
+          "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.",
+          "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta."
         ],
         "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
         "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
@@ -14941,6 +14985,10 @@
           {
             "title": "Microsoft Learn, diseño de las fases de un sistema RAG",
             "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide"
+          },
+          {
+            "title": "Microsoft Learn, búsqueda por texto, por significado y combinada",
+            "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
           }
         ],
         "commands": [],
@@ -21203,6 +21251,7 @@
               "grok-plugin-claude-code",
               "gstack",
               "humans-md-plugins",
+              "openclaw-agent-skills",
               "plugins",
               "ponytail",
               "shadcn-improve",
@@ -21212,7 +21261,7 @@
               "vercel-skills",
               "wshobson-agents"
             ],
-            "count": 33
+            "count": 34
           },
           {
             "id": "aprender-especialidades",
@@ -21350,6 +21399,7 @@
           "nanochat",
           "openai-cookbook",
           "openai-math",
+          "openclaw-agent-skills",
           "plugins",
           "ponytail",
           "prompt-engineering-guide",
@@ -21374,7 +21424,7 @@
           "vercel-skills",
           "wshobson-agents"
         ],
-        "count": 103
+        "count": 104
       },
       {
         "id": "configurar-claude-code",
@@ -28552,7 +28602,7 @@
           "title": "Metodologías y harness para agentes de código"
         }
       ],
-      "count": 34,
+      "count": 35,
       "starters": [
         "autoskills",
         "vercel-skills",
@@ -37598,7 +37648,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.7,
+        "puntuacion": 60.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -37628,14 +37678,14 @@
           {
             "id": "gstack",
             "posicion": 2,
-            "puntuacion": 63.8,
+            "puntuacion": 63.9,
             "papel": "alternativa",
             "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code."
           },
           {
             "id": "agent-skills",
             "posicion": 3,
-            "puntuacion": 60.7,
+            "puntuacion": 60.8,
             "papel": "alternativa",
             "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills."
           },
@@ -37874,7 +37924,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 42.7,
+        "puntuacion": 43.3,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -38114,7 +38164,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.5,
+        "puntuacion": 68.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -38137,35 +38187,35 @@
           {
             "id": "antigravity-awesome-skills",
             "posicion": 1,
-            "puntuacion": 68.5,
+            "puntuacion": 68.6,
             "papel": "recomendado",
             "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes."
           },
           {
             "id": "claude-plugins-official",
             "posicion": 2,
-            "puntuacion": 62.8,
+            "puntuacion": 63.0,
             "papel": "alternativa",
             "cuando": "Si quieres solo plugins publicados por Anthropic."
           },
           {
             "id": "awesome-agent-skills",
             "posicion": 3,
-            "puntuacion": 53.3,
+            "puntuacion": 53.5,
             "papel": "alternativa",
             "cuando": "Si quieres skills en formato portable para varios agentes."
           },
           {
             "id": "wshobson-agents",
             "posicion": 4,
-            "puntuacion": 49.6,
+            "puntuacion": 49.7,
             "papel": "alternativa",
             "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad."
           },
           {
             "id": "awesome-claude-code",
             "posicion": 5,
-            "puntuacion": 47.9,
+            "puntuacion": 48.0,
             "papel": "alternativa",
             "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos."
           }
@@ -38415,7 +38465,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 46.2,
+        "puntuacion": 46.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -38662,7 +38712,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.9,
+        "puntuacion": 52.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -38892,7 +38942,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 38.6,
+        "puntuacion": 38.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -39136,7 +39186,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.3,
+        "puntuacion": 53.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -39158,35 +39208,35 @@
           {
             "id": "antigravity-awesome-skills",
             "posicion": 1,
-            "puntuacion": 68.5,
+            "puntuacion": 68.6,
             "papel": "recomendado",
             "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes."
           },
           {
             "id": "claude-plugins-official",
             "posicion": 2,
-            "puntuacion": 62.8,
+            "puntuacion": 63.0,
             "papel": "alternativa",
             "cuando": "Si quieres solo plugins publicados por Anthropic."
           },
           {
             "id": "awesome-agent-skills",
             "posicion": 3,
-            "puntuacion": 53.3,
+            "puntuacion": 53.5,
             "papel": "alternativa",
             "cuando": "Si quieres skills en formato portable para varios agentes."
           },
           {
             "id": "wshobson-agents",
             "posicion": 4,
-            "puntuacion": 49.6,
+            "puntuacion": 49.7,
             "papel": "alternativa",
             "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad."
           },
           {
             "id": "awesome-claude-code",
             "posicion": 5,
-            "puntuacion": 47.9,
+            "puntuacion": 48.0,
             "papel": "alternativa",
             "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos."
           }
@@ -39415,7 +39465,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.9,
+        "puntuacion": 48.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -39437,35 +39487,35 @@
           {
             "id": "antigravity-awesome-skills",
             "posicion": 1,
-            "puntuacion": 68.5,
+            "puntuacion": 68.6,
             "papel": "recomendado",
             "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes."
           },
           {
             "id": "claude-plugins-official",
             "posicion": 2,
-            "puntuacion": 62.8,
+            "puntuacion": 63.0,
             "papel": "alternativa",
             "cuando": "Si quieres solo plugins publicados por Anthropic."
           },
           {
             "id": "awesome-agent-skills",
             "posicion": 3,
-            "puntuacion": 53.3,
+            "puntuacion": 53.5,
             "papel": "alternativa",
             "cuando": "Si quieres skills en formato portable para varios agentes."
           },
           {
             "id": "wshobson-agents",
             "posicion": 4,
-            "puntuacion": 49.6,
+            "puntuacion": 49.7,
             "papel": "alternativa",
             "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad."
           },
           {
             "id": "awesome-claude-code",
             "posicion": 5,
-            "puntuacion": 47.9,
+            "puntuacion": 48.0,
             "papel": "alternativa",
             "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos."
           }
@@ -39661,7 +39711,7 @@
       "homepage": "https://getdesign.md/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.0,
+        "puntuacion": 51.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -39873,7 +39923,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.4,
+        "puntuacion": 47.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -40105,7 +40155,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.3,
+        "puntuacion": 66.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -40543,7 +40593,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.8,
+        "puntuacion": 57.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -40566,14 +40616,14 @@
           {
             "id": "spec-kit",
             "posicion": 1,
-            "puntuacion": 76.4,
+            "puntuacion": 76.5,
             "papel": "recomendado",
             "cuando": "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente."
           },
           {
             "id": "bmad-method",
             "posicion": 2,
-            "puntuacion": 56.8,
+            "puntuacion": 57.0,
             "papel": "alternativa",
             "cuando": "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo."
           }
@@ -41041,7 +41091,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.8,
+        "puntuacion": 63.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -41064,35 +41114,35 @@
           {
             "id": "antigravity-awesome-skills",
             "posicion": 1,
-            "puntuacion": 68.5,
+            "puntuacion": 68.6,
             "papel": "recomendado",
             "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes."
           },
           {
             "id": "claude-plugins-official",
             "posicion": 2,
-            "puntuacion": 62.8,
+            "puntuacion": 63.0,
             "papel": "alternativa",
             "cuando": "Si quieres solo plugins publicados por Anthropic."
           },
           {
             "id": "awesome-agent-skills",
             "posicion": 3,
-            "puntuacion": 53.3,
+            "puntuacion": 53.5,
             "papel": "alternativa",
             "cuando": "Si quieres skills en formato portable para varios agentes."
           },
           {
             "id": "wshobson-agents",
             "posicion": 4,
-            "puntuacion": 49.6,
+            "puntuacion": 49.7,
             "papel": "alternativa",
             "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad."
           },
           {
             "id": "awesome-claude-code",
             "posicion": 5,
-            "puntuacion": 47.9,
+            "puntuacion": 48.0,
             "papel": "alternativa",
             "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos."
           }
@@ -41291,7 +41341,7 @@
       "homepage": "https://www.aitmpl.com",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 58.8,
+        "puntuacion": 59.0,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -41505,7 +41555,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 31.3,
+        "puntuacion": 32.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -41721,7 +41771,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.4,
+        "puntuacion": 47.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -41942,7 +41992,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.0,
+        "puntuacion": 56.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -42216,14 +42266,14 @@
           {
             "id": "gstack",
             "posicion": 2,
-            "puntuacion": 63.8,
+            "puntuacion": 63.9,
             "papel": "alternativa",
             "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code."
           },
           {
             "id": "agent-skills",
             "posicion": 3,
-            "puntuacion": 60.7,
+            "puntuacion": 60.8,
             "papel": "alternativa",
             "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills."
           },
@@ -42476,7 +42526,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.4,
+        "puntuacion": 67.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -42703,7 +42753,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.6,
+        "puntuacion": 53.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -42932,7 +42982,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 34.0,
+        "puntuacion": 33.6,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -43153,7 +43203,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.8,
+        "puntuacion": 63.9,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -43183,14 +43233,14 @@
           {
             "id": "gstack",
             "posicion": 2,
-            "puntuacion": 63.8,
+            "puntuacion": 63.9,
             "papel": "alternativa",
             "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code."
           },
           {
             "id": "agent-skills",
             "posicion": 3,
-            "puntuacion": 60.7,
+            "puntuacion": 60.8,
             "papel": "alternativa",
             "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills."
           },
@@ -43402,7 +43452,7 @@
       "homepage": "https://humansmd.dev",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 43.1,
+        "puntuacion": 42.6,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -43583,7 +43633,7 @@
       "homepage": "",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 44.9,
+        "puntuacion": 45.4,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -43625,6 +43675,230 @@
       },
       "alt_refs": [],
       "combine_refs": [],
+      "areas": [
+        "aprender"
+      ],
+      "topics": [
+        "aprender-metodos"
+      ],
+      "discovery_text": " Aprender IA, prompts y skills aprender formacion cursos skills prompts Métodos, plugins y catálogos de skills"
+    },
+    {
+      "id": "openclaw-agent-skills",
+      "name": "OpenClaw Agent Skills",
+      "cat": 2,
+      "role": "skill",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "habilidades",
+        "pruebas de comportamiento",
+        "revisión de cambios"
+      ],
+      "one": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "desc": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario.",
+      "avoid_if": "no usas un agente compatible con skills",
+      "combines_with": [
+        "openclaw",
+        "codex",
+        "claude-code"
+      ],
+      "alt": [],
+      "stack": "Python, package.json",
+      "repo_url": "https://github.com/openclaw/agent-skills",
+      "doc": "human/fichas/openclaw-agent-skills.md",
+      "agent_tools": [],
+      "sub": "metodologia",
+      "how": "Organiza instrucciones de trabajo por habilidad, con ejemplos y utilidades separadas según la tarea.",
+      "why": "Usos propuestos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario..",
+      "cases": [
+        "Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.",
+        "Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario."
+      ],
+      "gh": "openclaw/agent-skills",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Cada habilidad tiene permisos distintos. Usa materiales ficticios al probar y revisa qué puede leer, editar o publicar antes de activarla.",
+      "getting_started": {
+        "kind": "skill",
+        "audience": "agent",
+        "prerequisites": [
+          "El agente compatible indicado por el proyecto y acceso activo al modelo de ese agente."
+        ],
+        "steps": [
+          "Abre la publicación oficial y lee el listado. Empieza por behavior-validator, que describe cómo comprobar el resultado que ve una persona.",
+          "Si prefieres la terminal, descarga el código de esa versión. Desde su carpeta, usa el comando de inventario en macOS o Linux con Python 3 disponible.",
+          "Comprueba que el listado incluye behavior-validator. Abre su plantilla y anota una acción sobre una aplicación ficticia y el resultado que esperas observar.",
+          "Si decides usar una habilidad, selecciona únicamente la que revisaste. Verifica por separado los permisos de las habilidades que conectan servicios, consultan sesiones o publican evidencia."
+        ],
+        "command": "scripts/install-skills --list",
+        "command_status": "documented",
+        "entry_url": "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+        "source": "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+        "checked_at": "2026-12-14",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla.",
+        "success": "Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del usuario.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-14",
+        "source": "https://github.com/openclaw/agent-skills/blob/main/README.md",
+        "source_blob_sha": "04ee5f939fefe6bd4c5e9cd842bdf345b3ce52b0",
+        "previous_category": [
+          2,
+          "metodologia"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se revisaron el comando de inventario y una ejecución pública de la validación del proyecto. Ejercicio documental propuesto.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "host",
+        "codex": "host",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Lectura e inventario de habilidades y primer ejercicio manual con datos ficticios.",
+        "api_note": "Consultar el inventario o escribir una prueba a mano no requiere una clave de API.",
+        "subscription_note": "El repositorio documenta instalación selectiva en Codex y Claude Code. El uso de un agente depende del acceso de esa cuenta.",
+        "local_note": "La lectura del material y el inventario se hacen sin modelo. La ejecución posterior depende del agente y la habilidad.",
+        "cost_note": "Código MIT. La primera prueba documental puede hacerse sin compra. Los servicios conectados por cada habilidad tienen condiciones propias.",
+        "hardware_note": "Navegador para la lectura. Para el comando, una terminal compatible con Git y Python 3.",
+        "checked_at": "2026-12-14",
+        "review": "documented",
+        "sources": [
+          "https://github.com/openclaw/agent-skills/blob/main/README.md",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/scripts/install-skills",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/skills/behavior-validator/SKILL.md",
+          "https://github.com/openclaw/agent-skills/blob/v0.9.1/package.json",
+          "https://github.com/openclaw/agent-skills/releases/tag/v0.9.1",
+          "https://github.com/openclaw/agent-skills/actions/runs/49147883210",
+          "https://github.com/openclaw/agent-skills/security/advisories"
+        ],
+        "mode": "agent_extension",
+        "source_blob_sha": "04ee5f939fefe6bd4c5e9cd842bdf345b3ce52b0"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex"
+      ],
+      "goals": [
+        "programar",
+        "skills"
+      ],
+      "added_at": "2026-12-14",
+      "status": "",
+      "pick": false,
+      "stars": 1132,
+      "license": "MIT",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "openclaw",
+          "motivo": "Consulta las habilidades de mantenimiento compartidas por los proyectos de OpenClaw."
+        },
+        {
+          "id": "codex",
+          "motivo": "Usa el formato de habilidades que el repositorio documenta para su CLI."
+        },
+        {
+          "id": "claude-code",
+          "motivo": "Usa la instalación selectiva que documenta el mantenedor para Claude Code."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 51.9,
+        "fecha": "2026-12-14"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "preparación sencilla",
+          "se instala dentro de un agente (skill, plugin o MCP)"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Un repositorio de habilidades que el equipo de OpenClaw comparte entre sus proyectos.",
+      "que_hace": "Ofrece instrucciones para verificar resultados visibles, preparar entregas y revisar cambios con un procedimiento repetible.",
+      "como_lo_hace": "Cada habilidad documenta su alcance en un archivo. El instalador permite listar lo disponible y elegir qué archivos incorporar.",
+      "descripcion_fuentes": [
+        "https://github.com/openclaw/agent-skills/blob/main/README.md",
+        "https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start",
+        "https://github.com/openclaw/agent-skills/blob/v0.9.1/scripts/install-skills",
+        "https://github.com/openclaw/agent-skills/blob/v0.9.1/skills/behavior-validator/SKILL.md",
+        "https://github.com/openclaw/agent-skills/blob/v0.9.1/package.json",
+        "https://github.com/openclaw/agent-skills/releases/tag/v0.9.1",
+        "https://github.com/openclaw/agent-skills/actions/runs/49147883210",
+        "https://github.com/openclaw/agent-skills/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-14",
+        "checked_at": "2026-12-14",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "openclaw/agent-skills",
+        "archived": false,
+        "pushed_at": "2026-12-13",
+        "license": "MIT",
+        "primary_language": "Python",
+        "checked_at": "2026-12-14",
+        "latest_release": "v0.9.1 (2026-12-12)"
+      },
+      "lead": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "body": "Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes.",
+      "install": {
+        "command": "scripts/install-skills --list",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "openclaw",
+          "label": "openclaw"
+        },
+        {
+          "id": "codex",
+          "label": "codex"
+        },
+        {
+          "id": "claude-code",
+          "label": "claude-code"
+        }
+      ],
       "areas": [
         "aprender"
       ],
@@ -43783,7 +44057,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 46.8,
+        "puntuacion": 47.1,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -43996,7 +44270,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.9,
+        "puntuacion": 73.0,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -44227,7 +44501,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.6,
+        "puntuacion": 56.8,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -44458,7 +44732,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.6,
+        "puntuacion": 61.2,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -44690,7 +44964,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 72.2,
+        "puntuacion": 72.3,
         "fecha": "2026-11-28"
       },
       "complejidad": {
@@ -44949,7 +45223,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.4,
+        "puntuacion": 76.5,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -44972,14 +45246,14 @@
           {
             "id": "spec-kit",
             "posicion": 1,
-            "puntuacion": 76.4,
+            "puntuacion": 76.5,
             "papel": "recomendado",
             "cuando": "Si quieres versionar especificaciones, planes y tareas en el repositorio antes de pedir código al agente."
           },
           {
             "id": "bmad-method",
             "posicion": 2,
-            "puntuacion": 56.8,
+            "puntuacion": 57.0,
             "papel": "alternativa",
             "cuando": "Si tu equipo necesita un flujo detallado con roles de analista, producto, arquitectura y desarrollo."
           }
@@ -45266,14 +45540,14 @@
           {
             "id": "gstack",
             "posicion": 2,
-            "puntuacion": 63.8,
+            "puntuacion": 63.9,
             "papel": "alternativa",
             "cuando": "Si quieres el flujo de planificar, implementar, revisar y probar que usa Garry Tan con Claude Code."
           },
           {
             "id": "agent-skills",
             "posicion": 3,
-            "puntuacion": 60.7,
+            "puntuacion": 60.8,
             "papel": "alternativa",
             "cuando": "Si quieres skills de ingeniería portables en el formato Agent Skills."
           },
@@ -45535,7 +45809,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.6,
+        "puntuacion": 49.7,
         "fecha": "2026-11-16"
       },
       "complejidad": {
@@ -45558,35 +45832,35 @@
           {
             "id": "antigravity-awesome-skills",
             "posicion": 1,
-            "puntuacion": 68.5,
+            "puntuacion": 68.6,
             "papel": "recomendado",
             "cuando": "Si quieres el catálogo más grande de skills instalables para varios agentes."
           },
           {
             "id": "claude-plugins-official",
             "posicion": 2,
-            "puntuacion": 62.8,
+            "puntuacion": 63.0,
             "papel": "alternativa",
             "cuando": "Si quieres solo plugins publicados por Anthropic."
           },
           {
             "id": "awesome-agent-skills",
             "posicion": 3,
-            "puntuacion": 53.3,
+            "puntuacion": 53.5,
             "papel": "alternativa",
             "cuando": "Si quieres skills en formato portable para varios agentes."
           },
           {
             "id": "wshobson-agents",
             "posicion": 4,
-            "puntuacion": 49.6,
+            "puntuacion": 49.7,
             "papel": "alternativa",
             "cuando": "Si quieres subagentes y plugins listos para Claude Code por especialidad."
           },
           {
             "id": "awesome-claude-code",
             "posicion": 5,
-            "puntuacion": 47.9,
+            "puntuacion": 48.0,
             "papel": "alternativa",
             "cuando": "Si usas Claude Code y quieres una lista curada de comandos, hooks y flujos."
           }
@@ -194286,6 +194560,7 @@
         "open-seo",
         "openbb",
         "openclaw",
+        "openclaw-agent-skills",
         "openfilm",
         "openhands",
         "openidea",
@@ -195066,6 +195341,7 @@
         "obsidian-second-brain",
         "obsidian-skills",
         "onlook",
+        "openclaw-agent-skills",
         "openhands",
         "openmaic",
         "paperclip",
@@ -202569,6 +202845,7 @@
         "awesome-agents",
         "cognee",
         "letta",
+        "openclaw-agent-skills",
         "openmaic",
         "openviking",
         "paperclip",
@@ -262449,7 +262726,8 @@
           "Abre la guía oficial y prepara una carpeta de prueba con Node.js 22 o posterior y FFmpeg.",
           "Prepara una composición con una tarjeta de título inventada. Puedes usar las instrucciones de tu agente o trabajar directamente sobre la composición.",
           "Abre la vista previa del proyecto. Cambia una sola palabra del título y comprueba que el texto se actualiza en la vista previa.",
-          "Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido."
+          "Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido.",
+          "Si eliges Studio, revisa en precios qué funciones usan créditos y qué plan estás abriendo. El ejercicio de vista previa y exportación local sigue la ruta del CLI."
         ],
         "command": "npx hyperframes preview",
         "command_language": "shell",
@@ -262507,19 +262785,20 @@
         "codex": "host",
         "cost": "choice",
         "hardware": "prerequisites",
-        "scope": "La ficha distingue programa, modelo, agente y servicios externos. Compatibilidad documental; no se instaló ni probó el proyecto en los clientes.",
+        "scope": "Primera prueba de edición y exportación local. La herramienta de IA y las funciones alojadas tienen acceso y consumo propios.",
         "api_note": "El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados",
         "subscription_note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
         "local_note": "Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones",
-        "cost_note": "El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados",
+        "cost_note": "El motor y la exportación local por CLI están disponibles con licencia Apache-2.0. HyperFrames Studio ofrece un plan gratuito. Al 14 de diciembre de 2026, la página oficial muestra HyperFrames Pro por 25 USD al mes con créditos para generación. Es un plan separado de HeyGen y del agente que uses.",
         "hardware_note": "Node 22+; FFmpeg; composición pequeña; agente opcional",
-        "checked_at": "2026-12-13",
+        "checked_at": "2026-12-14",
         "review": "documented",
         "sources": [
           "https://github.com/heygen-com/hyperframes/blob/main/README.md",
           "https://hyperframes.heygen.com/quickstart",
           "https://hyperframes.heygen.com/tools/ai-motion-graphics",
-          "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41"
+          "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41",
+          "https://hyperframes.studio/pricing"
         ],
         "source_blob_sha": "a2b8272917380c3b8e5346b60c59094bf5bb1156",
         "antigravity": "host"
@@ -262645,7 +262924,8 @@
         "https://github.com/heygen-com/hyperframes/blob/main/README.md",
         "https://hyperframes.heygen.com/quickstart",
         "https://hyperframes.heygen.com/tools/ai-motion-graphics",
-        "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41"
+        "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41",
+        "https://hyperframes.studio/pricing"
       ],
       "descripcion_revision": {
         "batch": "42-video-por-codigo-parte-1",
@@ -276254,12 +276534,12 @@
     },
     "2/metodologia": {
       "file": "llm/categoria-2-metodologia.md",
-      "tokens": 9427,
+      "tokens": 9832,
       "parts": []
     },
     "2": {
       "file": "llm/categoria-2.md",
-      "tokens": 17144,
+      "tokens": 17552,
       "parts": []
     },
     "3/py": {

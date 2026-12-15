@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "groups": [
     {
       "id": "agentes",
@@ -83,7 +83,8 @@
       "steps": [
         "Instala la superficie que vas a usar siguiendo la guía oficial; evita configurar varias a la vez.",
         "Abre una copia de prueba del proyecto. Autentica con ChatGPT o API y comprueba cuál está activa.",
-        "Pide explicar un archivo y proponer un cambio pequeño. Revisa el diff y una prueba antes de integrarlo."
+        "Pide explicar un archivo y proponer un cambio pequeño. Revisa el diff y una prueba antes de integrarlo.",
+        "Si GPT-6.3 Astra aparece en tu selector, prueba con un archivo de ejemplo. Pide un resultado concreto y una comprobación breve. Conserva la misma tarea y comprobación si quieres comparar con otro modelo."
       ],
       "verify": "El cambio queda identificado en Git y la prueba indicada termina con el resultado esperado.",
       "access": "ChatGPT y API son métodos de acceso distintos. Para instrucciones duraderas usa AGENTS.md; las opciones del cliente se configuran según su superficie.",
@@ -98,7 +99,8 @@
       "limits": [
         "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
         "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.",
-        "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud."
+        "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.",
+        "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado."
       ],
       "sources": [
         {
@@ -125,6 +127,16 @@
           "title": "Entornos de Codex Cloud",
           "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "OpenAI, modelos disponibles y selección en Codex CLI",
+          "url": "https://learn.chatgpt.com/docs/models",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "title": "OpenAI, despliegue de GPT-6.3 Astra por superficie",
+          "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+          "checked_at": "2026-12-14"
         }
       ],
       "repo_ids": [
@@ -141,6 +153,13 @@
           "where": "Terminal, con Codex CLI ya instalado",
           "effect": "Muestra el modo de autenticación activo y termina; no inicia una tarea.",
           "source": "https://learn.chatgpt.com/docs/cli/reference"
+        },
+        {
+          "title": "Abrir Codex CLI con GPT-6.3 Astra",
+          "text": "codex -m gpt-6.3-astra",
+          "where": "Terminal en un proyecto de prueba, con Codex CLI autenticado y acceso a ese modelo",
+          "effect": "Inicia una sesión interactiva que solicita GPT-6.3 Astra.",
+          "source": "https://learn.chatgpt.com/docs/models"
         }
       ]
     },

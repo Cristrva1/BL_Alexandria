@@ -1,6 +1,6 @@
 # Alexandría para agentes · Skills, plugins y métodos para agentes
 
-Categoría 2 completa (34 repos, 2 subcategorías). Generado el 2026-12-13 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 2 completa (35 repos, 2 subcategorías). Generado el 2026-12-14 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,39 +19,40 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
 | `vercel-skills` | catalogos | Instala, lista, actualiza y quita skills de agentes de código desde un… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
-| `antigravity-awesome-skills` | catalogos | Biblioteca de skills para varios agentes con selección revisable y distribución… | 1 Básico | 68 | MIT (OSI permisiva) | recomendado |
-| `awesome-copilot` | catalogos | Colección comunitaria de GitHub con agentes, instrucciones, skills, hooks y… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
+| `antigravity-awesome-skills` | catalogos | Biblioteca de skills para varios agentes con selección revisable y distribución… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
+| `awesome-copilot` | catalogos | Colección comunitaria de GitHub con agentes, instrucciones, skills, hooks y… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
 | `claude-plugins-official` | catalogos | Marketplace oficial de Anthropic con plugins para ampliar las herramientas y… | 1 Básico | 63 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code-templates` | catalogos | Reúne componentes para Claude Code con buscador, entre ellos skills, agentes… | 1 Básico | 59 | MIT (OSI permisiva) | sin grupo |
 | `google-skills` | catalogos | Colección de skills para trabajar con productos y tecnologías de Google desde… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `awesome-agent-skills` | catalogos | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 54 | MIT (OSI permisiva) | alternativa |
 | `gemini-skills` | catalogos | Skills oficiales de Google para ayudar a agentes a trabajar con la API, los SDK… | 1 Básico | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `awesome-agent-skills` | catalogos | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 53 | MIT (OSI permisiva) | alternativa |
 | `anthropic-skills` | catalogos | Colección oficial de skills de Anthropic para Claude: ejemplos, skills de… | 1 Básico | 52 | — (sin licencia detectada) | sin grupo |
 | `awesome-claude-code-subagents` | catalogos | Reúne perfiles especializados para Claude Code que puedes leer y comparar antes… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `wshobson-agents` | catalogos | Colección de plugins, agentes y skills con adaptadores documentados para Claude… | 1 Básico | 50 | MIT (OSI permisiva) | alternativa |
 | `awesome-claude-code` | catalogos | Lista curada de recursos para Claude Code: skills, plugins, hooks, status… | 1 Básico | 48 | CC-BY-NC-ND-4.0 (source-available) | alternativa |
-| `awesome-claude-skills` | catalogos | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
+| `awesome-claude-skills` | catalogos | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 48 | — (sin licencia detectada) | sin grupo |
 | `plugins` | catalogos | Especificación y colección oficial de plugins de Cursor para estudiar e… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
 | `autoskills` | catalogos | CLI que detecta tecnologías de un proyecto y selecciona skills de IA desde un… | 1 Básico | 39 | CC-BY-NC-4.0 (source-available) | sin grupo |
 | `awesome-agents` | catalogos | Directorio de herramientas y proyectos abiertos para construir y operar agentes… | 1 Básico | 39 | — (sin licencia detectada) | sin grupo |
 | `spec-kit` | metodologia | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | 1 Básico | 76 | MIT (OSI permisiva) | recomendado |
 | `ponytail` | metodologia | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `ecc` | metodologia | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
-| `elephant-goldfish-model` | metodologia | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `elephant-goldfish-model` | metodologia | Plugin con instrucciones para diseñar y revisar software con agentes mediante… | 2 Intermedio | 68 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `book-to-skill` | metodologia | Herramientas para convertir un libro técnico en PDF en una skill que un agente… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `gstack` | metodologia | Conjunto de skills y herramientas para organizar planificación, implementación… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
-| `skills` | metodologia | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
 | `agent-skills` | metodologia | Colección de Addy Osmani con skills de ingeniería para especificar, planificar… | 1 Básico | 61 | MIT (OSI permisiva) | alternativa |
+| `skills` | metodologia | Skills de ingeniería de Matt Pocock para trabajar sobre requisitos, diseño… | 1 Básico | 61 | MIT (OSI permisiva) | sin grupo |
 | `bmad-method` | metodologia | Metodología ágil con agentes especializados (analista, PM, arquitecto, dev)… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `superpowers` | metodologia | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 57 | MIT (OSI permisiva) | alternativa |
 | `codex-plugin-cc` | metodologia | Plugin oficial de OpenAI para usar Codex desde Claude Code en revisiones y… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-token-efficient` | metodologia | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
+| `openclaw-agent-skills` | metodologia | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
+| `claude-token-efficient` | metodologia | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
 | `andrej-karpathy-skills` | metodologia | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
 | `shadcn-improve` | metodologia | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 45 | MIT (OSI permisiva) | sin grupo |
 | `agent-toolkit` | metodologia | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code… | 1 Básico | 43 | MIT (OSI permisiva) | sin grupo |
 | `humans-md-plugins` | metodologia | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `grok-plugin-claude-code` | metodologia | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 34 | MIT (OSI permisiva) | sin grupo |
-| `claude-code-hooks-mastery` | metodologia | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 31 | — (sin licencia detectada) | sin grupo |
+| `claude-code-hooks-mastery` | metodologia | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -70,7 +71,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Agentic Awesome Skills (AAS) (`antigravity-awesome-skills`)
 
-- **Repo:** https://github.com/sickn33/agentic-awesome-skills · MIT · nivel 1 · 68/100 · recomendado en «Catálogos de skills y plugins para agentes»
+- **Repo:** https://github.com/sickn33/agentic-awesome-skills · MIT · nivel 1 · 69/100 · recomendado en «Catálogos de skills y plugins para agentes»
 - **Qué es:** Agentic Awesome Skills (AAS), antes «Antigravity Awesome Skills», de sickn33 (MIT): biblioteca de skills instalables (su README anuncia más de 3.288 en diciembre de 2026) y el componente AAS Core.
 - **Cuándo elegirlo:** Casos: Añadir una skill de brainstorming a un proyecto; Seleccionar un pequeño conjunto de instrucciones de diseño y seguridad.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub CLI con gh skill, o la ruta ZIP indicada por la guía;  agente destino; hardware prerequisites; API de IA: no; GitHub CLI con gh skill, o la ruta ZIP indicada por la guía; agente destino.
@@ -87,7 +88,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome GitHub Copilot (`awesome-copilot`)
 
-- **Repo:** https://github.com/github/awesome-copilot · MIT · nivel 1 · 66/100
+- **Repo:** https://github.com/github/awesome-copilot · MIT · nivel 1 · 67/100
 - **Qué es:** Colección comunitaria alojada por GitHub (MIT) de agentes personalizados, instrucciones, skills, hooks, flujos de trabajo y plugins para GitHub Copilot. Tiene web con búsqueda y un Learning Hub.
 - **Cuándo elegirlo:** Casos: Añadir instrucciones de equipo al asistente de programación; Estudiar un agente especializado antes de adaptarlo a un proyecto.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); GitHub Copilot y un plugin elegido del catálogo; hardware prerequisites; API de IA: no; GitHub Copilot y un plugin elegido del catálogo.
@@ -129,6 +130,18 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `gemini-cli` [20/terminal], `gemini-skills`, `adk-python` [3/py], `antigravity-cli` [20/terminal]
 - **Riesgos y avisos:** Los tres clientes tienen rutas documentadas; una skill no concede permisos sobre tu cuenta de Google.
 
+### Awesome Agent Skills (`awesome-agent-skills`)
+
+- **Repo:** https://github.com/VoltAgent/awesome-agent-skills · MIT · nivel 1 · 54/100 · alternativa en «Catálogos de skills y plugins para agentes»
+- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
+- **Cuándo elegirlo:** Casos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  identificar el cliente donde usarás el recurso elegido; hardware prerequisites; API de IA: no; Navegador; identificar el cliente donde usarás el recurso elegido.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre una skill oficial de una tecnología que ya utilices y revisa su instalación Éxito: Puedes distinguir su autor, archivos y destino compatible
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `skillspector` [16/skills], `awesome-agents`
+- **Alternativas:** `antigravity-awesome-skills`, `claude-plugins-official`, `wshobson-agents`, `awesome-claude-code`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): antigravity-awesome-skills. Algunas entradas enlazan herramientas de pago o con pagos integrados. El catálogo declara varios clientes, pero la compatibilidad y licencia se revisan por skill, no para todo el directorio en bloque.
+
 ### gemini-skills (`gemini-skills`)
 
 - **Repo:** https://github.com/google-gemini/gemini-skills · Apache-2.0 · nivel 1 · 54/100
@@ -147,18 +160,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Elige una skill de desarrollo Gemini y pídele preparar un ejemplo sin enviar todavía una petición Éxito: El ejemplo identifica el SDK, la credencial y el punto donde comenzaría el consumo
 - **Combina con:** `gemini-cli` [20/terminal], `google-skills`, `adk-python` [3/py]
 - **Riesgos y avisos:** Se distingue instalar una skill de disponer de acceso a la API Gemini; Antigravity tiene una ruta documentada.
-
-### Awesome Agent Skills (`awesome-agent-skills`)
-
-- **Repo:** https://github.com/VoltAgent/awesome-agent-skills · MIT · nivel 1 · 53/100 · alternativa en «Catálogos de skills y plugins para agentes»
-- **Qué es:** Colección MIT de VoltAgent con skills de agentes oficiales de equipos de desarrollo y de la comunidad, seleccionadas a mano. El README lleva patrocinadores.
-- **Cuándo elegirlo:** Casos: Encontrar una skill de Supabase para un proyecto existente; Localizar instrucciones de frontend publicadas por un equipo mantenedor.
-- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  identificar el cliente donde usarás el recurso elegido; hardware prerequisites; API de IA: no; Navegador; identificar el cliente donde usarás el recurso elegido.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/VoltAgent/awesome-agent-skills/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Abre una skill oficial de una tecnología que ya utilices y revisa su instalación Éxito: Puedes distinguir su autor, archivos y destino compatible
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `skillspector` [16/skills], `awesome-agents`
-- **Alternativas:** `antigravity-awesome-skills`, `claude-plugins-official`, `wshobson-agents`, `awesome-claude-code`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): antigravity-awesome-skills. Algunas entradas enlazan herramientas de pago o con pagos integrados. El catálogo declara varios clientes, pero la compatibilidad y licencia se revisan por skill, no para todo el directorio en bloque.
 
 ### Anthropic Skills (`anthropic-skills`)
 
@@ -219,7 +220,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome Claude Skills (`awesome-claude-skills`)
 
-- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · — · nivel 1 · 47/100
+- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · — · nivel 1 · 48/100
 - **Qué es:** Colección de ComposioHQ con un índice general de recursos y 832 archivos SKILL.md en la carpeta de automatizaciones publicada en el commit revisado.
 - **Cuándo elegirlo:** Ya usas Composio y buscas una guía concreta para trabajar con un servicio como Calendar o Zoho Books.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  agente compatible solo al utilizar una skill seleccionada; hardware prerequisites; API de IA: no; Navegador; agente compatible solo al utilizar una skill seleccionada.
@@ -305,7 +306,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### elephant-goldfish-model (`elephant-goldfish-model`)
 
-- **Repo:** https://github.com/google/elephant-goldfish-model · Apache-2.0 · nivel 2 · 67/100
+- **Repo:** https://github.com/google/elephant-goldfish-model · Apache-2.0 · nivel 2 · 68/100
 - **Qué es:** EGM, plugin de código abierto de Google (Apache 2.0) para asistentes de IA, que separa diseñar con contexto de revisar con ojos frescos. Muy reciente (v0.1.1).
 - **Cuándo elegirlo:** Casos: Documentar alternativas para una funcionalidad antes de elegir una; Revisar una especificación con un contexto de lectura renovado.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Cliente compatible;  una propuesta o documento propio para revisar; hardware prerequisites; API de IA: no; Cliente compatible; una propuesta o documento propio para revisar.
@@ -353,17 +354,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Alternativas:** `ecc`, `agent-skills`, `superpowers`
 - **Riesgos y avisos:** Alternativas (elige una): superpowers, ecc. Los hosts Codex y Antigravity aparecen como experimentales y con comprobaciones advisory; no se equiparan a la ruta completa de Claude Code.
 
-### skills (`skills`)
-
-- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 62/100
-- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
-- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
-- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
-- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
-- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
-- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
-
 ### Agent Skills (Addy Osmani) (`agent-skills`)
 
 - **Repo:** https://github.com/addyosmani/agent-skills · MIT · nivel 1 · 61/100 · alternativa en «Metodologías y harness para agentes de código»
@@ -380,6 +370,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `plugins` [2/catalogos]
 - **Alternativas:** `ecc`, `gstack`, `superpowers`
 - **Riesgos y avisos:** Alternativa (elige una): superpowers. Los comandos de barra solo existen en Claude Code y Gemini CLI. En Codex las skills se invocan con @; en algunas versiones de Antigravity CLI los comandos….
+
+### skills (`skills`)
+
+- **Repo:** https://github.com/mattpocock/skills · MIT · nivel 1 · 61/100
+- **Qué es:** Skills de agente de Matt Pocock (MIT) para «ingeniería real, no vibe coding»: pequeñas, adaptables y combinables.
+- **Cuándo elegirlo:** Casos: Revisar requisitos de una función antes de implementarla; Organizar una refactorización pequeña con un plan revisable.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code o Codex;  carpeta de prueba para la primera skill; hardware prerequisites; API de IA: no; Claude Code o Codex; carpeta de prueba para la primera skill.
+- **Instalación (documentada en la fuente; no ejecutada):** `claude plugin install mattpocock-skills@claude-plugins-official` — fuente: https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/README.md
+- **Primera prueba propuesta (no ejecutada):** Ejecuta /setup-matt-pocock-skills en un repositorio de prueba y luego /grill-with-docs sobre una función pequeña Éxito: El agente te hace preguntas sobre el plan y deja términos en GLOSSARY.md o una decisión en un ADR
+- **Combina con:** `claude-code` [20/terminal], `claude-plugins-official` [2/catalogos], `codex` [20/terminal], `plugins` [2/catalogos]
+- **Riesgos y avisos:** Se quitó awesome-agent-skills: es un catálogo, no una integración. El README actual ya documenta plugins para Claude Code y Codex; se corrige la ficha que los dejaba sin documentar.
 
 ### BMAD Method (`bmad-method`)
 
@@ -427,9 +428,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `grok-plugin-claude-code`
 - **Riesgos y avisos:** No es una skill que se instala dentro de Codex: es un puente desde Claude Code hacia el CLI de Codex.
 
+### OpenClaw Agent Skills (`openclaw-agent-skills`)
+
+- **Repo:** https://github.com/openclaw/agent-skills · MIT · nivel 1 · 52/100
+- **Qué es:** Un repositorio de habilidades que el equipo de OpenClaw comparte entre sus proyectos.
+- **Cuándo elegirlo:** Casos: Redactar un criterio que compruebe si un formulario ficticio muestra un mensaje de confirmación.; Preparar una revisión de una aplicación que se pueda ejecutar siguiendo solo los pasos del…. Evítalo si no usas un agente compatible con skills.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Python, package.json; API de IA: no; El agente compatible indicado por el proyecto y acceso activo al modelo de ese agente..
+- **Instalación (documentada en la fuente; no ejecutada):** `scripts/install-skills --list` — fuente: https://github.com/openclaw/agent-skills/blob/v0.9.1/README.md#quick-start
+- **Primera prueba propuesta (no ejecutada):** Abre el inventario y localiza behavior-validator. Escribe una acción y un resultado visible usando su plantilla. Éxito: Tienes una prueba breve que otra persona puede reproducir sobre el mismo ejemplo.
+- **Combina con:** `openclaw` [21/asistentes], `codex` [20/terminal], `claude-code` [20/terminal]
+
 ### claude-token-efficient (`claude-token-efficient`)
 
-- **Repo:** https://github.com/drona23/claude-token-efficient · MIT · nivel 1 · 47/100
+- **Repo:** https://github.com/drona23/claude-token-efficient · MIT · nivel 1 · 48/100
 - **Qué es:** Un archivo `CLAUDE.md` de drona23 (MIT) para que Claude responda de forma concisa y gaste menos tokens. Sin releases; último cambio en junio de 2026.
 - **Cuándo elegirlo:** Casos: Reducir respuestas repetitivas en una sesión larga; Mantener un estilo de comunicación conciso para tareas de código.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  copia revisable de las instrucciones del proyecto; hardware prerequisites; API de IA: no; Claude Code; copia revisable de las instrucciones del proyecto.
@@ -509,7 +520,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
 
-- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 31/100
+- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 32/100
 - **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
 - **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.

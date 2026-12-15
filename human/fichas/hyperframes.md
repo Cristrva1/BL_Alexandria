@@ -47,7 +47,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v0.9.56 (2026-11-16) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/heygen-com/hyperframes/blob/main/README.md) · [2](https://hyperframes.heygen.com/quickstart) · [3](https://hyperframes.heygen.com/tools/ai-motion-graphics) · [4](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/heygen-com/hyperframes/blob/main/README.md) · [2](https://hyperframes.heygen.com/quickstart) · [3](https://hyperframes.heygen.com/tools/ai-motion-graphics) · [4](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41) · [5](https://hyperframes.studio/pricing)</sub>
 
 ## Ver similares
 
@@ -72,7 +72,7 @@ Grupo **Video y escenas por código**: HyperFrames ocupa la posición 1 de 5 (re
 | Codex | Dentro del agente: skills o instrucciones |
 | Antigravity | Dentro del agente: skills o instrucciones |
 | Modelos locales | La función básica no necesita un modelo. Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones |
-| Coste | El coste depende del proveedor o la ruta. El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados |
+| Coste | El coste depende del proveedor o la ruta. El motor y la exportación local por CLI están disponibles con licencia Apache-2.0. HyperFrames Studio ofrece un plan gratuito. Al 14 de diciembre de 2026, la página oficial muestra HyperFrames Pro por 25 USD al mes con créditos para generación. Es un plan separado de HeyGen y del agente que uses. |
 | Equipo | Preparación según la ruta elegida. Node 22+; FFmpeg; composición pequeña; agente opcional |
 
 Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones
@@ -92,6 +92,7 @@ Requiere preparación técnica. [Entender los términos](../vocabulario.md).
 2. Prepara una composición con una tarjeta de título inventada. Puedes usar las instrucciones de tu agente o trabajar directamente sobre la composición.
 3. Abre la vista previa del proyecto. Cambia una sola palabra del título y comprueba que el texto se actualiza en la vista previa.
 4. Exporta a MP4 siguiendo la documentación de renderizado. Abre el archivo y comprueba que se ve el título corregido.
+5. Si eliges Studio, revisa en precios qué funciones usan créditos y qué plan estás abriendo. El ejercicio de vista previa y exportación local sigue la ruta del CLI.
 
 **Entrada documentada (shell):**
 
@@ -150,7 +151,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-12-13. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
@@ -158,6 +159,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 2](https://hyperframes.heygen.com/quickstart)
 - [Fuente 3](https://hyperframes.heygen.com/tools/ai-motion-graphics)
 - [Fuente 4](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)
+- [Fuente 5](https://hyperframes.studio/pricing)
 
 ---
 

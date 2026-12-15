@@ -134,7 +134,7 @@ role=runtime · exec=local · setup=easy · mcp=True · prov=mcp · tags=video,a
 - Codex: Dentro del agente: skills o instrucciones
 - Antigravity: Dentro del agente: skills o instrucciones
 - Modelos locales: La función básica no necesita un modelo. Los skills deben coincidir con la versión del CLI; el núcleo basta para empezar y no es necesario instalar todo el catálogo de extensiones
-- Coste: El coste depende del proveedor o la ruta. El render local Apache no cobra por render; el agente y generaciones o planes Pro usan recursos separados
+- Coste: El coste depende del proveedor o la ruta. El motor y la exportación local por CLI están disponibles con licencia Apache-2.0. HyperFrames Studio ofrece un plan gratuito. Al 14 de diciembre de 2026, la página oficial muestra HyperFrames Pro por 25 USD al mes con créditos para generación. Es un plan separado de HeyGen y del agente que uses.
 - Equipo: Preparación según la ruta elegida. Node 22+; FFmpeg; composición pequeña; agente opcional
 **Repo:** https://github.com/heygen-com/hyperframes
 
