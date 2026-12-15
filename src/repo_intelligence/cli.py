@@ -216,14 +216,25 @@ def score_command(
     if unknown := required - available:
         raise typer.BadParameter(f"Ids sin fuente de métricas: {', '.join(sorted(unknown))}")
     metrics = {t["id"]: m for t in targets if (m := metrics_mod.load_target_cache(root, t))}
+    saved: set[str] = set()
     if mostrar is None and not sin_red:
-        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected), log=console.print))
-    missing = available - {rid for rid, capture in metrics.items() if not capture.get("error")}
+        metrics.update(metrics_mod.collect(root, chosen, config=config, refresh=refrescar or bool(selected),
+                                           log=console.print, on_saved=saved.add))
+    valid = {rid for rid, capture in metrics.items() if not capture.get("error")}
+    missing = available - valid
+    now = datetime.fromisoformat(_now())
+    if mostrar is None:
+        retained = valid - saved
+        max_days = int(config.get("cache_dias", 25))
+        fresh = sum(metrics_mod.is_fresh(metrics[rid], max_days, now) for rid in retained)
+        stale = len(retained) - fresh
+        typer.echo(f"Capturas del catálogo ({len(available)}): actualizadas {len(saved)}, conservadas vigentes {fresh}, "
+                   f"conservadas antiguas {stale} (≥ {max_days} días), sin captura válida {len(missing)}.")
     if missing:
         typer.echo(f"Sin métricas ({len(missing)}): {', '.join(sorted(missing))}", err=True)
         if invalid := required & missing:
             raise typer.BadParameter(f"Ids sin captura válida: {', '.join(sorted(invalid))}")
-    today = _now()[:10]
+    today = now.date().isoformat()
     membership = score_mod.load_groups(root)
     scores = score_mod.score_all(metrics, compact, detail, config, membership, today=today)
     if mostrar is not None:

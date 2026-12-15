@@ -118,7 +118,7 @@ def _http_json(url: str, retries: int = 3) -> Any:
 # --------------------------------------------------------------------------------------------
 
 _REPO_FIELDS = """
-  nameWithOwner url homepageUrl stargazerCount forkCount createdAt pushedAt isArchived isFork hasIssuesEnabled
+  databaseId isPrivate nameWithOwner url homepageUrl stargazerCount forkCount createdAt pushedAt isArchived isFork hasIssuesEnabled
   parent { nameWithOwner }
   owner { __typename login id }
   licenseInfo { spdxId name }
@@ -520,13 +520,33 @@ def catalog_targets(compact: dict, detail: dict) -> list[dict]:
             continue
         gs = d.get("getting_started") or {}
         texts = [gs.get("command") or "", " ".join(str(s) for s in (gs.get("steps") or []) if isinstance(s, str)), d.get("install") or ""]
-        out.append({"id": r["id"], "gh": r["gh"], "texts": texts})
+        target = {"id": r["id"], "gh": r["gh"], "texts": texts}
+        if r.get("github_id") is not None:
+            if type(r["github_id"]) is not int or r["github_id"] <= 0:
+                raise ValueError(f"Identificador de GitHub inválido para {r['id']}")
+            target["github_id"] = r["github_id"]
+        out.append(target)
     return out
 
 
 def load_cache(root: Path, rid: str) -> dict | None:
     path = root / CACHE_DIR / f"{rid}.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+def _github_identity_matches(target: dict, data: dict, *, live: bool) -> bool:
+    """La respuesta nueva debe acreditar la identidad. Los archivos históricos no incluían el id."""
+    expected = target.get("github_id")
+    if live and expected is not None and ("databaseId" not in data or "isPrivate" not in data):
+        return False
+    if any(data.get(key, False) is not False for key in ("isPrivate", "is_private", "private")):
+        return False
+    for key in ("github_id", "databaseId"):
+        if key in data:
+            value = data[key]
+            if type(value) is not int or value <= 0 or (expected is not None and value != expected):
+                return False
+    return True
 
 
 def matches_target(capture: dict | None, target: dict) -> bool:
@@ -542,7 +562,8 @@ def matches_target(capture: dict | None, target: dict) -> bool:
         return (capture.get("proveedor_metricas") == provider and not capture.get("gh")
                 and isinstance(capture.get("full_name"), str)
                 and capture["full_name"].casefold() == target["source"].casefold())
-    return (capture.get("proveedor_metricas") in (None, "github")
+    return (_github_identity_matches(target, capture, live=False)
+            and capture.get("proveedor_metricas") in (None, "github")
             and isinstance(capture.get("gh"), str)
             and capture["gh"].casefold() == target["gh"].casefold()
             and ("full_name" not in capture or (isinstance(capture["full_name"], str)
@@ -580,7 +601,7 @@ def is_fresh(cached: dict | None, max_days: int, now: datetime) -> bool:
 
 def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = False, now: datetime | None = None,
             gh: Callable = _gh, http: Callable = _http_json, batch: int = 6, workers: int = 4,
-            log: Callable[[str], None] = lambda _m: None) -> dict[str, dict]:
+            log: Callable[[str], None] = lambda _m: None, on_saved: Callable[[str], None] | None = None) -> dict[str, dict]:
     """Obtiene métricas y retorna la última captura válida si falla la actualización."""
     now = now or datetime.now(timezone.utc)
     today = now.date().isoformat()
@@ -612,14 +633,20 @@ def collect(root: Path, targets: list[dict], *, config: dict, refresh: bool = Fa
                 result = cached
         else:
             save_cache(root, rid, result)
+            if on_saved is not None:
+                on_saved(rid)
         out[rid] = result
 
     def github_metrics(t: dict, node: dict) -> dict:
+        if not _github_identity_matches(t, node, live=True):
+            raise MetricsError("No se pudo verificar el identificador público de GitHub")
         fn = node["nameWithOwner"]
         if fn.casefold() != t["gh"].casefold():
             raise MetricsError("La identidad devuelta por GitHub no coincide con el catálogo")
         contribs = contributors(fn, gh)
         m = summarize(node, contribs, now)
+        if "databaseId" in node:
+            m["github_id"] = node["databaseId"]
         upstream = derived.get(t["id"])
         if upstream:
             m["derivado_de"] = upstream
