@@ -6,15 +6,16 @@
  "contribuidores_top100": 46,
  "creado": "2016-02-23",
  "cuota_principal": 0.567,
- "descargas_mes": 4971502,
- "edad_dias": 3919,
- "estrellas": 5599,
- "estrellas_anio": 521.5,
- "fecha": "2026-11-16",
+ "descargas_mes": 5607058,
+ "edad_dias": 3948,
+ "estrellas": 5613,
+ "estrellas_anio": 518.9,
+ "fecha": "2026-12-15",
  "fork_de": null,
- "forks": 332,
+ "forks": 336,
  "full_name": "regl-project/regl",
  "gh": "regl-project/regl",
+ "github_id": 52315611,
  "homepage": "https://regl-project.github.io/",
  "id": "regl",
  "issues_abiertas": 110,
@@ -23,7 +24,7 @@
  "lenguaje": "JavaScript",
  "licencia_spdx": "MIT",
  "muestra_issues": 40,
- "npm_mes": 4971502,
+ "npm_mes": 5607058,
  "paquetes": {
   "npm": "regl"
  },
@@ -40,5 +41,5 @@
  "scorecard_fecha": "2026-11-09",
  "semver_mayor": 1,
  "ultima_version": "v1.6.1",
- "ultimo_push": "2026-10-17"
+ "ultimo_push": "2026-12-01"
 }
