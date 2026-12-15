@@ -6,11 +6,11 @@
 
 ## Cuándo elegir esta ficha
 
-La fuente presenta un demostrador de clasificación de fraude y su pila. Ubicar como caso de uso aplicado o referencia de aprendizaje. La sección de simulación y debate puede enlazarlo si explica la métrica estudiada.
+El autor presenta un ejemplo de clasificación de casos difíciles. Ilustra el tratamiento de casos dudosos, sin acreditar decisiones fiables sobre operaciones reales.
 
 Referencia de consulta del catálogo.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/Nutlope/jev-fraud/blob/HEAD/README.md) · [Fuente 2](https://github.com/Nutlope/jev-fraud/blob/main/README.md) · [Fuente 3](https://github.com/Nutlope/jev-fraud)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/Nutlope/jev-fraud) · [Fuente 2](https://github.com/Nutlope/jev-fraud/blob/HEAD/README.md) · [Fuente 3](https://github.com/Nutlope/jev-fraud/blob/main/README.md)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -114,7 +114,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| estudias cómo separar casos claros y dudosos en una demostración con datos ficticios | necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado |
 
 **Limitaciones:** Es una demo sobre una muestra pequeña; sus resultados no validan un detector de fraude en producción
 

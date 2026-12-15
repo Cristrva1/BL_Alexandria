@@ -16,7 +16,7 @@ from repo_intelligence.web.build import build_site, make_server
 ROOT = Path(__file__).resolve().parents[1]
 MAX_HOME_HTML = 1_300_000
 MAX_HOME_GZIP = 360_000
-MAX_CATALOG_GZIP = 2_000_000
+MAX_CATALOG_GZIP = 1_600_000
 MAX_PART = 2 * 1024**2
 
 

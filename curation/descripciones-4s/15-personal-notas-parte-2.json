@@ -119,10 +119,14 @@
      "orden_instalacion": "Escribe las respuestas en el vault y deja que la skill las indexe."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin licencia: no lo redistribuyas sin permiso.",
+   "notas": "Comprueba las condiciones de las traducciones antes de difundirlas. Revisión de licencia del 14 de diciembre de 2026. El README y las listas anual y decenal no indican una licencia general para las preguntas o las traducciones. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
     "https://github.com/kepano/40-questions/blob/master/README.md",
-    "https://stephango.com/40-questions"
+    "https://stephango.com/40-questions",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/README.md",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/year.md",
+    "https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/decade.md",
+    "https://github.com/kepano/40-questions/tree/b6c2b165848ab60a9b3f5dae197e85162cdf222d"
    ],
    "github": {
     "name_with_owner": "kepano/40-questions",
@@ -325,10 +329,13 @@
      "orden_instalacion": "Consulta la especificación cuando necesites leer o generar lienzos fuera de Obsidian."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin licencia explícita.",
+   "notas": "La documentación y el programa tienen alcances distintos. Revisión de licencia del 14 de diciembre de 2026. La licencia de la aplicación Obsidian y sus planes de pago no establecen una licencia general para reutilizar los textos o traducciones del repositorio de ayuda. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
     "https://github.com/obsidianmd/obsidian-help/blob/master/README.md",
-    "https://obsidian.md/help/"
+    "https://obsidian.md/help/",
+    "https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/README.md",
+    "https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/AGENTS.md",
+    "https://github.com/obsidianmd/obsidian-help/tree/50c20c5bae8441eb229711dd85c52f9c15f4e4b1"
    ],
    "github": {
     "name_with_owner": "obsidianmd/obsidian-help",
@@ -395,11 +402,15 @@
      "orden_instalacion": "Instálalo desde el navegador de plugins."
     }
    ],
-   "notas": "Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución.",
+   "notas": "Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Revisión de licencia del 14 de diciembre de 2026. El acuerdo de contribución trata de las aportaciones al proyecto. No se identificó una licencia general del directorio, la aplicación o los complementos de terceros. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
     "https://github.com/obsidianmd/obsidian-releases/blob/master/README.md",
     "https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin",
-    "https://docs.obsidian.md/Developer+policies"
+    "https://docs.obsidian.md/Developer+policies",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/README.md",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/cla.md",
+    "https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/package.json",
+    "https://github.com/obsidianmd/obsidian-releases/tree/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29"
    ],
    "github": {
     "name_with_owner": "obsidianmd/obsidian-releases",

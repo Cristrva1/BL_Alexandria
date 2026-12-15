@@ -32,7 +32,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `claude-task-master` | infra | Sistema de gestión de tareas con IA que prepara y organiza trabajo de… | 2 Intermedio | 42 | MIT + Commons Clause (source-available) | sin grupo |
 | `computer-use-preview` | infra | Implementación de referencia de Google para que Gemini vea la pantalla y opere… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `freedomain` | recursos | Recursos de registro de dominios y aprendizaje práctico de DNS publicados por… | 1 Básico | 57 | AGPL-3.0 (OSI copyleft) | sin grupo |
-| `free-for-dev` | recursos | Directorio de servicios de infraestructura y desarrollo que ofrecen planes o… | 1 Básico | 47 | — (sin licencia detectada) | sin grupo |
+| `free-for-dev` | recursos | Directorio de servicios de infraestructura y desarrollo que ofrecen planes o… | 1 Básico | 47 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `pangolin` | redes | Controla qué personas pueden entrar a aplicaciones propias mediante un proxy y… | 3 Avanzado | 72 | NOASSERTION → open-core según el texto | sin grupo |
 | `headscale` | redes | Implementación abierta y autoalojada del servidor de control de Tailscale para… | 2 Intermedio | 67 | BSD-3-Clause (OSI permisiva) | recomendado |
 | `netbird` | redes | Red privada superpuesta basada en WireGuard con SSO, MFA y control de acceso… | 2 Intermedio | 64 | BSD-3-Clause + AGPL-3.0 (management, signal, relay) (OSI copyleft) | alternativa |
@@ -228,7 +228,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/DigitalPlatDev/FreeDomain · AGPL-3.0 · nivel 1 · 57/100
 - **Qué es:** DigitalPlat FreeDomain, servicio de registro gratuito de subdominios con guías de DNS. El repo contiene información pública y tutoriales; el código de la aplicación está en DigitalPlatDev/Domain-OSS. Licencia AGPL-3.0.
-- **Cuándo elegirlo:** Casos: Aprender DNS; Evaluar un dominio para un proyecto personal.
+- **Cuándo elegirlo:** Quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba. Evítalo si la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; nombre de dominio de prueba; hardware prerequisites; API de IA: no; Navegador; nombre de dominio de prueba.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/DigitalPlatDev/FreeDomain/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee las condiciones de registro y dibuja registros DNS para un sitio ficticio sin cambiar dominios activos Éxito: Puedes distinguir registro, DNS y alojamiento
@@ -237,14 +237,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### free-for-dev (`free-for-dev`)
 
-- **Repo:** https://github.com/ripienaar/free-for-dev · — · nivel 1 · 47/100
+- **Repo:** https://github.com/ripienaar/free-for-dev · Sin licencia general acreditada · nivel 1 · 47/100
 - **Qué es:** free-for.dev, lista curada de servicios SaaS, PaaS e IaaS con niveles gratuitos para desarrolladores de infraestructura, iniciada por @ripienaar. GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Encontrar infraestructura para una demo; Comparar niveles gratuitos.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; necesidad y presupuesto; hardware prerequisites; API de IA: no; Navegador; necesidad y presupuesto.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ripienaar/free-for-dev/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Elige un servicio de alojamiento y comprueba sus límites y condiciones en la web del proveedor antes de crear una cuenta Éxito: Puedes distinguir plan gratuito, cuotas y extras de pago
 - **Combina con:** `freedomain`, `supabase` [22/infraestructura], `coolify` [22/infraestructura], `masterdnsvpn` [22/redes]
-- **Riesgos y avisos:** Sin alternativas declaradas. Recurso, no software. Es un directorio de servicios as-a-Service, no software autoalojado ni una garantía permanente de gratuidad.
+- **Riesgos y avisos:** Sin alternativas declaradas. Recurso, no software. Revisión de licencia del 14 de diciembre de 2026. Es un directorio de servicios as-a-Service, no software autoalojado ni una garantía permanente de gratuidad.
 
 ### Pangolin Community Edition (`pangolin`)
 
@@ -343,7 +343,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/louislam/uptime-kuma · MIT · nivel 1 · 76/100
 - **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
-- **Cuándo elegirlo:** Casos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios.
+- **Cuándo elegirlo:** Quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras. Evítalo si necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente.
 - **Requisitos:** nivel 1: preparación sencilla; JavaScript, compose.yaml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` — fuente: https://github.com/louislam/uptime-kuma/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Arranca Uptime Kuma con el `docker run` del README, añade un monitor HTTP para una web propia y configura una notificación. Éxito: El panel muestra el monitor en verde y el historial de tiempos de respuesta.

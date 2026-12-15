@@ -18,6 +18,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ## Fichas
 
+### Metasploit Framework (`metasploit`)
+
+- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 75/100
+- **Qué es:** Framework de explotación de código abierto (licencia de estilo BSD; ver COPYING) de Rapid7 y la comunidad. Estándar del sector desde hace más de 15 años; Rapid7 vende Metasploit Pro aparte.
+- **Cuándo elegirlo:** Casos: validar en un laboratorio si una vulnerabilidad conocida es explotable; practicar post-explotación y escalada en máquinas vulnerables de entrenamiento.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Ruby, Dockerfile, Gemfile, docker-compose.yml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/rapid7/metasploit-framework/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Instala Metasploit con los instaladores oficiales en una VM de laboratorio y arranca `msfconsole` para buscar un módulo auxiliar de escaneo. Éxito: La consola muestra los módulos disponibles y sus opciones.
+- **Combina con:** `nmap` [16/reconocimiento], `hashcat` [16/pruebas], `john` [16/pruebas], `bloodhound` [16/ad-interno]
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Mantén Metasploit en una VM o laboratorio aislado; los antivirus suelen detectar sus cargas útiles.
+
 ### PEASS-ng (`peass-ng`)
 
 - **Repo:** https://github.com/peass-ng/PEASS-ng · GPL-2.0-or-later (con aclaraciones) · nivel 3 · 72/100
@@ -111,14 +122,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### SET (`social-engineer-toolkit`)
 
-- **Repo:** https://github.com/trustedsec/social-engineer-toolkit · — · nivel 3 · 46/100
+- **Repo:** https://github.com/trustedsec/social-engineer-toolkit · BSD de tres cláusulas con notas del autor · nivel 3 · 46/100
 - **Qué es:** SET de TrustedSec (licencia en readme/LICENSE; API sin SPDX).
 - **Cuándo elegirlo:** Casos: simulación de phishing interna autorizada; entrenamiento de concienciación.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/trustedsec/social-engineer-toolkit` — fuente: https://github.com/trustedsec/social-engineer-toolkit/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Clona el repo, revisa readme/LICENSE y lanza SET solo contra voluntarios del ejercicio. Éxito: Campaña de lab registrada.
 - **Combina con:** `evilginx2`, `atomic-red-team`
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución.
 
 ### NetExec (`netexec`)
 
@@ -188,14 +199,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### mimikatz (`mimikatz`)
 
-- **Repo:** https://github.com/gentilkiwi/mimikatz · — · nivel 3 · 47/100
+- **Repo:** https://github.com/gentilkiwi/mimikatz · CC BY 4.0 según README · nivel 3 · 47/100
 - **Qué es:** Herramienta de gentilkiwi (CC BY 4.0 según README; sin SPDX en API).
 - **Cuándo elegirlo:** Casos: demostrar dump de LSASS en un lab; enseñar lateral movement con tickets.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/gentilkiwi/mimikatz/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Descarga el release en una VM Windows de laboratorio sin datos reales y ejecuta un comando de prueba. Éxito: Ves credenciales/tickets del lab.
 - **Combina con:** `bloodhound`, `peass-ng` [16/explotacion-c2]
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia.
 
 ### Rubeus (`rubeus`)
 
@@ -491,7 +502,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 - **Repo:** https://github.com/morluto/rea · MIT · nivel 2 · 74/100
 - **Qué es:** REA, un servidor MCP para hacer ingeniería inversa con agentes, desde el comportamiento de una aplicación hasta binarios nativos, de @morluto. Licencia MIT. Creado en abril de 2026.
-- **Cuándo elegirlo:** Casos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio.
+- **Cuándo elegirlo:** Necesitas una referencia documental para clasificar los componentes de software de tu propiedad. Evítalo si necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Node y npm; agente; herramientas nativas solo según formato; programa propio; hardware prerequisites; API de IA: no; Node y npm; agente; herramientas nativas solo según formato; programa propio.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx rea-agents setup` — fuente: https://github.com/morluto/rea/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Analiza estáticamente un pequeño proyecto JavaScript propio y revisa el informe y sus rutas de archivos Éxito: Puedes contrastar cada elemento con el código del proyecto
@@ -593,27 +604,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Con MobSF 4.6.9 publicado solo en 127.0.0.1, sube UnCrackable-Level1.apk, la app de práctica con licencia CC BY-SA 4.0 del repositorio OWASP/mastg (Crackmes/Android/Level_01) Éxito: Al terminar el análisis estático se abre el informe del paquete owasp.mstg.uncrackable1 con su puntuación de seguridad…
 - **Combina con:** `mastg` [16/referencias], `jadx` [16/reversing], `defectdojo`
-
-### DefectDojo (`defectdojo`)
-
-- **Repo:** https://github.com/DefectDojo/django-DefectDojo · BSD-3-Clause · nivel 2 · 69/100
-- **Qué es:** Proyecto insignia de OWASP para gestión unificada de vulnerabilidades y seguridad de aplicaciones (ASPM), con edición comunitaria de código abierto.
-- **Cuándo elegirlo:** Casos: centralizar los informes de Semgrep, ZAP y Trivy de un equipo en un único tablero; medir el tiempo de corrección de hallazgos críticos por producto.
-- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Python, docker-compose.yml, requirements.txt; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/DefectDojo/django-DefectDojo && cd django-DefectDojo && docker compose up` — fuente: https://github.com/DefectDojo/django-DefectDojo/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Clona el repo y levanta la versión de prueba con Docker Compose como indica el README; importa un informe de un escáner propio. Éxito: Ves los hallazgos deduplicados asociados a un producto y a una prueba.
-- **Combina con:** `semgrep`, `zaproxy` [16/pruebas], `trivy` [16/nube-contenedores], `nuclei` [16/pruebas], `dependency-track`, `dependency-check`
-
-### OWASP Threat Dragon (`threat-dragon`)
-
-- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 68/100 · recomendado en «Modelado de amenazas»
-- **Qué es:** Proyecto OWASP de código abierto para modelado de amenazas con diagramas.
-- **Cuándo elegirlo:** Casos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura.
-- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, package.json; API de IA: no.
-- **Instalación (documentada en la fuente; no ejecutada):** `docker pull threatdragon/owasp-threat-dragon:stable` — fuente: https://github.com/OWASP/threat-dragon/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Descarga el instalador de escritorio desde las releases oficiales o la imagen Docker del README y crea un modelo de ejemplo. Éxito: Obtienes un diagrama con amenazas asociadas y un informe exportable.
-- **Combina con:** `asvs` [16/referencias], `cheatsheetseries` [16/referencias], `owasp-top10` [16/referencias]
-- **Alternativas:** `pytm`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

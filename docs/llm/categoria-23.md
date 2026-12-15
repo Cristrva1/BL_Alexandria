@@ -188,7 +188,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Repo:** https://github.com/Portkey-AI/gateway · MIT · nivel 3 · 52/100
 - **Qué es:** Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.
 - **Cuándo elegirlo:** Necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida. Evítalo si esperas que la pasarela incluya el coste del modelo al que envías la solicitud.
-- **Requisitos:** nivel 3: preparación pesada, requiere clave de API; TypeScript, Dockerfile, package.json; API de IA: sí; Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba..
+- **Requisitos:** nivel 3: preparación pesada, requiere clave de API; TypeScript, Dockerfile, package.json; API de IA: depends; Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido. Éxito: Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro.
 - **Riesgos y avisos:** Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente.
@@ -423,7 +423,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor · MIT · nivel 2 · 51/100
 - **Qué es:** Claude Code Usage Monitor (`claude-monitor` en PyPI), monitor de terminal del uso de Claude Code, de @Maciek-roboblog. Licencia MIT. Su último cambio es de junio de 2026.
-- **Cuándo elegirlo:** Casos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota.
+- **Cuándo elegirlo:** Quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso. Evítalo si necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta.
 - **Requisitos:** nivel 2: preparación media; uv o Python compatible; datos de uso de Claude Code; hardware prerequisites; API de IA: no; uv o Python compatible; datos de uso de Claude Code.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor/blob/main/README.md
 

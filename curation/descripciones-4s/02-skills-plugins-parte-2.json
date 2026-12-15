@@ -128,9 +128,12 @@
      "orden_instalacion": "No aplica."
     }
    ],
-   "notas": "Sin licencia declarada. Muchas entradas son proyectos pequeños que se autopromocionan: verifica la madurez de cada uno.",
+   "notas": "Conviene comprobar el mantenimiento y alcance de cada proyecto enlazado. Revisión de licencia del 14 de diciembre de 2026. El README y la guía de contribución de la lista no especifican una licencia general. Los proyectos enlazados tienen condiciones individuales. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/kyrolabs/awesome-agents/blob/main/README.md"
+    "https://github.com/kyrolabs/awesome-agents/blob/main/README.md",
+    "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/README.md",
+    "https://github.com/kyrolabs/awesome-agents/blob/0b1e8ba4b02026cab896a279304e241e547630ed/CONTRIBUTING.md",
+    "https://github.com/kyrolabs/awesome-agents/tree/0b1e8ba4b02026cab896a279304e241e547630ed"
    ],
    "github": {
     "name_with_owner": "kyrolabs/awesome-agents",
@@ -274,7 +277,7 @@
    }
   },
   "plugins": {
-   "que_es": "Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.",
+   "que_es": "Catálogo oficial de Cursor con complementos propios y de terceros para herramientas de desarrollo, bibliotecas y servicios en línea.",
    "que_hace": "Contiene unos 130 plugins: propios de Cursor (teaching, continual-learning para actualizar AGENTS.md, cursor-team-kit, thermos para revisiones profundas de ramas, create-plugin, ralph-loop, agent-compatibility…) e integraciones de terceros como Ashby o Workable, organizados por categoría.",
    "como_lo_hace": "Cada plugin es un directorio con su manifiesto `.cursor-plugin/plugin.json` que aparece en el marketplace de Cursor.",
    "combina_con": [
@@ -294,9 +297,11 @@
      "orden_instalacion": "Instala desde su marketplace."
     }
    ],
-   "notas": "Sin licencia declarada en la raíz; revisa la de cada plugin de terceros.",
+   "notas": "Revisa las condiciones particulares de la carpeta del complemento antes de incorporarlo. Revisión de licencia del 14 de diciembre de 2026. Cursor declara MIT en el README del catálogo. Los complementos de terceros pueden incluir su propio archivo de licencia.",
    "fuentes": [
-    "https://github.com/cursor/plugins/blob/main/README.md"
+    "https://github.com/cursor/plugins/blob/main/README.md",
+    "https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L387-L389",
+    "https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L336-L361"
    ],
    "github": {
     "name_with_owner": "cursor/plugins",
@@ -307,7 +312,7 @@
    }
   },
   "claude-code-hooks-mastery": {
-   "que_es": "Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.",
+   "que_es": "Material didáctico de disler sobre acciones automáticas de Claude Code, subagentes, estilos de respuesta y líneas de estado.",
    "que_hace": "Muestra el ciclo de vida y los payloads de todos los hooks, el control de flujo con códigos de error, un análisis a fondo de `UserPromptSubmit`, subagentes, un sistema de validación por equipos, una colección de estilos de salida y líneas de estado personalizadas, con ejemplos como avisos de voz.",
    "como_lo_hace": "Los hooks son scripts Python de un solo archivo ejecutados con uv (dependencias declaradas en el propio script, sin gestionar entornos). Requiere uv y Claude Code; opcionalmente usa ElevenLabs (con su servidor MCP), OpenAI y Anthropic para voz y LLM.",
    "combina_con": [
@@ -327,9 +332,11 @@
      "orden_instalacion": "Independientes."
     }
    ],
-   "notas": "Sin licencia: úsalo como referencia didáctica.",
+   "notas": "Se incluye como referencia didáctica. Revisión de licencia del 14 de diciembre de 2026. La raíz y el README del material didáctico no acreditan una licencia general para los ejemplos y scripts. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md"
+    "https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md",
+    "https://github.com/disler/claude-code-hooks-mastery/blob/052ad1cbd5aeb1ec4a1def22012d1293c6225625/README.md",
+    "https://github.com/disler/claude-code-hooks-mastery/tree/052ad1cbd5aeb1ec4a1def22012d1293c6225625"
    ],
    "github": {
     "name_with_owner": "disler/claude-code-hooks-mastery",
@@ -448,7 +455,7 @@
   },
   "book-to-skill": {
    "que_es": "Skill de virgiliojr94 (MIT) que convierte libros técnicos, carpetas de documentos o colecciones de fuentes en una skill de agente unificada.",
-   "que_hace": "Con `/book-to-skill ./libro.pdf` destila el libro en marcos, reglas de decisión, antipatrones y un archivo por capítulo, es decir, estructura y no un resumen. Después el agente carga solo el capítulo pertinente al preguntar (`/mi-libro replicación`). El README declara entre 24 y 51 veces menos tokens que meter el libro entero en el contexto [DATO NO VERIFICADO: medición propia]. Acepta PDF, EPUB, DOCX, MD, HTML, RTF y más.",
+   "que_hace": "Organiza un libro en un índice, marcos de decisión y archivos de capítulo para consultar solo el material pertinente. La tabla de rendimiento estima que cargar dos libros completos consumiría, respectivamente, 24 y 35 veces los tokens de una consulta dirigida de unos 5.000 tokens. El autor aclara que los textos de origen no están publicados. Estas cifras dependen de la muestra y no incluyen el coste total de conversión.",
    "como_lo_hace": "Combina un extractor determinista en Python (documento → texto limpio y metadatos) con un generador guiado por especificación que sigue el agente. Para PDF usa pdftotext (poppler) en textos y Docling para contenido técnico con tablas, código o fórmulas; `extract.py --check` muestra qué extractores hay. Se instala con `npx skills add virgiliojr94/book-to-skill` en Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode y otros.",
    "combina_con": [
     {
@@ -469,7 +476,9 @@
    ],
    "notas": "Convierte solo libros cuyos derechos tengas: la skill generada contiene el contenido del libro.",
    "fuentes": [
-    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md"
+    "https://github.com/virgiliojr94/book-to-skill/blob/master/README.md",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/docs/performance.md#L48-L68",
+    "https://github.com/virgiliojr94/book-to-skill/blob/9b81bceb3ea9637e1aaadc600957753a462c0054/README.md#L112"
    ],
    "github": {
     "name_with_owner": "virgiliojr94/book-to-skill",

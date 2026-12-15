@@ -4,6 +4,12 @@
 
 > Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y agentes.
 
+## Cuándo elegir esta ficha
+
+El autor de la lista remite a Glama para consultar clientes MCP actualizados. La lista sigue siendo útil para entender qué aplicaciones actúan como clientes.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/punkpeye/awesome-mcp-clients) · [Fuente 2](https://glama.ai/mcp/clients)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 6.6k | MIT | — | 2026-06-24 |
@@ -93,7 +99,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| te interesa una lista comentada de interfaces que pueden actuar como clientes MCP | necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico |
 
 **Limitaciones:** Un cliente descrito como basado en Claude Code no es necesariamente el producto oficial ni comparte sus condiciones
 

@@ -342,7 +342,7 @@
   },
   "mirofish": {
    "que_es": "Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios simulando sociedades de agentes. Su motor de simulación es OASIS, de CAMEL-AI. Es experimental (v0.1.2 de marzo de 2026; último push en octubre de 2026).",
-   "que_hace": "Parte de material semilla (noticias, borradores de políticas, señales financieras o incluso novelas) y de una petición en lenguaje natural. Construye un grafo de conocimiento (GraphRAG) con memoria individual y colectiva, genera miles de agentes con personalidad y simula su interacción. Devuelve un informe de predicción y un 'mundo digital' con el que se puede interactuar. La validez predictiva de estas simulaciones no está demostrada [DATO NO VERIFICADO: no se encontró evaluación independiente].",
+   "que_hace": "Convierte material de referencia, como noticias o borradores de políticas, en un escenario con agentes simulados. Produce un informe y un entorno interactivo para explorar hipótesis. Aunque el proyecto presenta sus resultados como predicciones, la documentación revisada no establece su precisión frente a acontecimientos reales.",
    "como_lo_hace": "El backend está en Python (3.11–3.12, con uv) y el frontend en Node.js 18+. También hay despliegue con Docker. Necesita una API de LLM compatible con el SDK de OpenAI (recomiendan qwen-plus de Alibaba Bailian) y una clave de Zep Cloud para la memoria en grafo. Las simulaciones grandes consumen muchas llamadas al LLM, así que conviene vigilar el coste.",
    "combina_con": [
     {
@@ -370,7 +370,8 @@
    "notas": "Sin alternativas declaradas. Combinación anterior con openevolve eliminada: sin relación técnica documentada. Licencia AGPL-3.0: ofrecerlo como servicio en red obliga a publicar las modificaciones.",
    "fuentes": [
     "https://github.com/666ghj/MiroFish/blob/main/README.md",
-    "https://github.com/camel-ai/oasis"
+    "https://github.com/camel-ai/oasis",
+    "https://github.com/666ghj/MiroFish/blob/7657031ac01184afe2cb220f5ee3545573b5e843/README.md#L29-L41"
    ],
    "github": {
     "name_with_owner": "666ghj/MiroFish",
@@ -383,7 +384,7 @@
    }
   },
   "llm-council": {
-   "que_es": "Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y su último push es de noviembre de 2025.",
+   "que_es": "Experimento personal de Andrej Karpathy que reúne varias respuestas de modelos en una misma consulta. El autor advierte que el proyecto carece de soporte y mantenimiento comprometidos.",
    "que_hace": "Envía una pregunta a varios LLM a la vez (el 'consejo') en 3 etapas. Primero recoge respuestas individuales, que se ven en pestañas. Después cada modelo revisa y ordena las respuestas anonimizadas de los demás. Por último un modelo 'presidente' redacta la respuesta final.",
    "como_lo_hace": "El backend es FastAPI (Python 3.10+, httpx asíncrono) y el frontend React con Vite, gestionados con uv y npm. Todas las llamadas pasan por OpenRouter (`OPENROUTER_API_KEY`) y los modelos se configuran en el backend. Cada consulta dispara varias llamadas de pago.",
    "combina_con": [
@@ -403,9 +404,13 @@
      "orden_instalacion": "Úsalo en paralelo para validar con datasets lo que el consejo sugiere de forma anecdótica."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin licencia: no reutilices el código en proyectos distribuidos sin permiso. Combinación anterior con openevolve (desde openevolve) eliminada en esa ficha.",
+   "notas": "La combinación anterior con openevolve se retiró de su ficha. Revisión de licencia del 14 de diciembre de 2026. No se encontró declaración general en la raíz, el README, el manifiesto de Python ni el de la interfaz. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/karpathy/llm-council/blob/master/README.md"
+    "https://github.com/karpathy/llm-council/blob/master/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/pyproject.toml",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/frontend/package.json",
+    "https://github.com/karpathy/llm-council/tree/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131"
    ],
    "github": {
     "name_with_owner": "karpathy/llm-council",
@@ -452,8 +457,8 @@
    }
   },
   "hermes-agent-self-evolution": {
-   "que_es": "Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO VERIFICADO]. Es temprana: solo está implementada la fase 1 y el último push es de junio de 2026.",
-   "que_hace": "Lee una skill (SKILL.md) de Hermes Agent, genera un dataset de evaluación (sintético o a partir de historial real de sesiones de Claude Code, Copilot y Hermes) y usa GEPA para proponer y seleccionar variantes mejores a partir de trazas de ejecución. El resultado se propone como PR contra hermes-agent. La optimización de descripciones de herramientas, prompts de sistema y código está planificada pero sin implementar.",
+   "que_es": "Proyecto de investigación de Nous Research que usa DSPy y GEPA para proponer mejoras en Hermes Agent. El archivo LICENSE del proyecto y el manifiesto de Python declaran MIT. Las evaluaciones locales históricas no demuestran el rendimiento de una versión actual.",
+   "que_hace": "Compara variantes de las instrucciones de Hermes Agent a partir de ejemplos y trazas de evaluación. El proyecto distingue los ensayos de investigación de la validación de mejoras en una instalación actual.",
    "como_lo_hace": "Paquete Python que se instala desde el código fuente (`pip install -e \".[dev]\"`) y se apunta al repositorio local de hermes-agent con `HERMES_AGENT_REPO`. No necesita GPU, todo va por llamadas a API; el README estima de 2 a 10 dólares por ejecución. Hay que revisar qué historial de sesiones se envía al LLM, porque puede contener datos sensibles.",
    "combina_con": [
     {
@@ -472,11 +477,14 @@
      "orden_instalacion": "Úsalo solo si aceptas que esas sesiones se procesen con un LLM externo."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin archivo de licencia en el repositorio.",
+   "notas": "El alcance es experimental. Revisa las evaluaciones correspondientes a la versión y tarea que te interesan. Revisión de licencia del 14 de diciembre de 2026. El archivo LICENSE atribuye el proyecto a Nous Research y el manifiesto confirma MIT. Esta conclusión se basa en archivos propios del proyecto, independientemente de la licencia de GEPA.",
    "fuentes": [
     "https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md",
     "https://github.com/NousResearch/hermes-agent",
-    "https://dspy.ai/api/optimizers/GEPA/overview/"
+    "https://dspy.ai/api/optimizers/GEPA/overview/",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/LICENSE",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/pyproject.toml#L10",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/README.md#L1-L7"
    ],
    "github": {
     "name_with_owner": "NousResearch/hermes-agent-self-evolution",
@@ -489,7 +497,7 @@
   "langchain4j": {
    "que_es": "Biblioteca open source (Apache-2.0) para integrar LLMs en aplicaciones Java y de la JVM. Pese al nombre, es un proyecto independiente de LangChain Inc. Es madura y activa (1.23.0) y se publica en Maven Central.",
    "que_hace": "Ofrece APIs unificadas para más de 20 proveedores de LLM y más de 30 almacenes de embeddings, así que se puede cambiar de uno a otro sin reescribir código. Incluye un toolbox que va de plantillas de prompt, memoria de chat y function calling a patrones de alto nivel como agentes y RAG. Aporta 'AI Services' declarativos con interfaces y anotaciones, y soporte de MCP.",
-   "como_lo_hace": "Dependencias Maven o Gradle (`dev.langchain4j:*`), un módulo por proveedor o almacén. Tiene integraciones de primera clase con Quarkus (quarkus-langchain4j), Spring Boot y Helidon. Requiere un JDK moderno; la versión mínima concreta está en la documentación [DATO NO VERIFICADO: no figura en el README].",
+   "como_lo_hace": "La biblioteca se incorpora a un proyecto Java mediante módulos de Maven o Gradle según el proveedor y el almacén elegidos. El README indica Java 17 o posterior. Comprueba además la versión que exige el framework de tu aplicación.",
    "combina_con": [
     {
      "id": "ollama",
@@ -519,7 +527,9 @@
     "https://docs.langchain4j.dev/integrations/embedding-stores/qdrant",
     "https://docs.langchain4j.dev/integrations/embedding-stores/pgvector",
     "https://docs.langchain4j.dev/integrations/embedding-stores/milvus",
-    "https://docs.langchain4j.dev/tutorials/mcp"
+    "https://docs.langchain4j.dev/tutorials/mcp",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L27",
+    "https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L157"
    ],
    "github": {
     "name_with_owner": "langchain4j/langchain4j",

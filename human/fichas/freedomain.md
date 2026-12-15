@@ -4,6 +4,12 @@
 
 > Recursos de registro de dominios y aprendizaje práctico de DNS publicados por DigitalPlat.
 
+## Cuándo elegir esta ficha
+
+El repositorio reúne documentación para aprender DNS y consultar requisitos de registro. Las estrellas y bifurcaciones no acreditan disponibilidad, renovación ni adopción real.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/DigitalPlatDev/FreeDomain)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 208k | AGPL-3.0 | Markdown | 2026-11-14 |
@@ -93,7 +99,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Aprender DNS; Evaluar un dominio para un proyecto personal | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba | la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre |
 
 **Limitaciones:** No se instala un dominio con este README ni se promete disponibilidad o renovación perpetua de cualquier nombre
 

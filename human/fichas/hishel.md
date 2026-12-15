@@ -28,7 +28,7 @@ Aplica reglas de caché HTTP y escribe las respuestas elegibles en el almacenami
 
 Estado en GitHub: activo · último push 2026-11-22 · última versión publicada 2.0.0 (2026-11-05) · licencia declarada BSD-3-Clause (consultado el 2026-11-22).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-22); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpetrosyan/hishel/blob/a2afd91ad34c25f2ace1e1b804e9d7bcbd1e2724/README.md) · [2](https://hishel.com) · [3](https://github.com/karpetrosyan/hishel/blob/master/LICENSE)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-22); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpetrosyan/hishel/blob/a2afd91ad34c25f2ace1e1b804e9d7bcbd1e2724/README.md) · [2](https://hishel.com) · [3](https://github.com/karpetrosyan/hishel/blob/master/LICENSE) · [4](https://hishel.com/policies)</sub>
 
 ## Acceso, coste y equipo
 
@@ -70,9 +70,9 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 ## Tu primera prueba
 
-Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía..
+Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Configura la primera con Cache-Control: max-age=60 y la segunda con Cache-Control: no-store..
 
-**Qué comprobar:** Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba..
+**Qué comprobar:** En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda. La política de cada respuesta explica la diferencia..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 

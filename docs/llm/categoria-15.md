@@ -25,7 +25,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `trilium` | notas | App de notas jerárquicas para bases de conocimiento grandes: clonado de notas… | 1 Básico | 64 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `appflowy` | notas | Espacio de trabajo para notas, wikis y proyectos colaborativos, con funciones… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `obsidian-second-brain` | notas | Sistema de memoria y notas en Markdown para compartir contexto de trabajo entre… | 2 Intermedio | 62 | MIT (OSI permisiva) | recomendado |
-| `obsidian-releases` | notas | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | — (sin licencia detectada) | sin grupo |
+| `obsidian-releases` | notas | Repositorio de distribución de Obsidian y sus listados de plugins y temas; no… | 1 Básico | 60 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `claude-obsidian` | notas | Instrucciones para que Claude Code clasifique, enlace y consulte fuentes dentro… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
 | `joplin` | notas | App de notas y tareas centrada en la privacidad, offline first, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `logseq` | notas | Plataforma de gestión del conocimiento local-first en forma de esquema, con… | 1 Básico | 59 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -36,7 +36,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `kepano-obsidian` | notas | Plantilla de una bóveda de Obsidian para estudiar una forma de organizar notas… | 2 Intermedio | 52 | MIT (OSI permisiva) | sin grupo |
 | `anytype-ts` | notas | Cliente de escritorio de Anytype para organizar notas, objetos y relaciones en… | 1 Básico | 48 | Any Source Available License 1.0 (no OSI) (source-available) | alternativa |
 | `obsidian-minimal` | notas | Tema configurable de Obsidian para ajustar la apariencia y reducir… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
-| `obsidian-help` | notas | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | — (sin licencia detectada) | sin grupo |
+| `obsidian-help` | notas | Documentación oficial de Obsidian para aprender sus funciones, configuración y… | 1 Básico | 42 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `immich` | archivos | Gestión autoalojada de fotos y vídeos de alto rendimiento, alternativa a Google… | 2 Intermedio | 81 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `syncthing` | archivos | Aplicación para sincronizar archivos entre dispositivos directamente y… | 1 Básico | 72 | MPL-2.0 (OSI copyleft) | sin grupo |
 | `photoprism` | archivos | App de fotos con IA y privacidad primero para explorar, organizar y compartir… | 2 Intermedio | 66 | AGPL-3.0 (OSI copyleft) | alternativa |
@@ -68,7 +68,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `optimizerduck` | personal | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `universal-android-debloater-next-generation` | personal | Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android… | 2 Intermedio | 49 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `isponsorblocktv` | personal | Usa la base de SponsorBlock para saltar segmentos marcados durante la… | 1 Básico | 46 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `40-questions` | personal | Colección de preguntas para revisar un año o una década y reflexionar sobre… | 1 Básico | 28 | — (sin licencia detectada) | sin grupo |
+| `40-questions` | personal | Colección de preguntas para revisar un año o una década y reflexionar sobre… | 1 Básico | 28 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `openmaic` | aprendizaje | Aplicación educativa con varios agentes que prepara clases y actividades… | 2 Intermedio | 72 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -172,14 +172,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Obsidian: distribución y extensiones (`obsidian-releases`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-releases · — · nivel 1 · 60/100
+- **Repo:** https://github.com/obsidianmd/obsidian-releases · Sin licencia general acreditada · nivel 1 · 60/100
 - **Qué es:** Repositorio de Obsidian para las releases públicas de la app y los directorios de plugins y temas de la comunidad. No tiene archivo de licencia y no contiene el código de Obsidian, que no es open source. Se actualiza a diario.
 - **Cuándo elegirlo:** Casos: Encontrar una distribución oficial; Estudiar el catálogo de temas y plugins.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Navegador; instalador Obsidian compatible; hardware prerequisites; API de IA: no; Navegador; instalador Obsidian compatible.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-releases/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Identifica una release oficial y revisa compatibilidad de un plugin antes de usarlo Éxito: Puedes reconocer versión de app y versión mínima del complemento
 - **Combina con:** `obsidian-sample-plugin`, `obsidian-minimal`, `obsidian-importer`
-- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
+- **Riesgos y avisos:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Revisión de licencia del 14 de diciembre de 2026. Este repositorio distribuye releases y catálogos; no contiene el código completo de Obsidian ni todos los plugins listados.
 
 ### claude-obsidian (`claude-obsidian`)
 
@@ -302,14 +302,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### obsidian-help (`obsidian-help`)
 
-- **Repo:** https://github.com/obsidianmd/obsidian-help · — · nivel 1 · 42/100
+- **Repo:** https://github.com/obsidianmd/obsidian-help · Sin licencia general acreditada · nivel 1 · 42/100
 - **Qué es:** Fuente de la documentación oficial de ayuda de Obsidian y sus traducciones. El repo no tiene archivo de licencia. Lo mantiene Obsidian y es activo.
 - **Cuándo elegirlo:** Casos: Aprender funciones básicas de Obsidian; Consultar cómo configurar una bóveda.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; Obsidian solo para practicar; hardware prerequisites; API de IA: no; Navegador; Obsidian solo para practicar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/obsidianmd/obsidian-help/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee la guía de enlaces y crea dos notas conectadas en una bóveda de prueba Éxito: Puedes navegar entre ambas y localizar la ayuda correspondiente
 - **Combina con:** `obsidian-importer`, `obsidian-clipper`, `obsidian-skills`, `jsoncanvas`
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin licencia explícita. Contiene fuentes y traducciones de la ayuda, no el código fuente completo del producto.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. La documentación y el programa tienen alcances distintos. Revisión de licencia del 14 de diciembre de 2026. Contiene fuentes y traducciones de la ayuda, no el código fuente completo del producto.
 
 ### Immich (`immich`)
 
@@ -452,7 +452,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/getsops/sops · MPL-2.0 · nivel 1 · 56/100
 - **Qué es:** Secrets OPerationS (MPL-2.0).
-- **Cuándo elegirlo:** Casos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo.
+- **Cuándo elegirlo:** Necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida. Evítalo si necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración.
 - **Requisitos:** nivel 1: preparación sencilla; Go, Makefile, go.mod; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/getsops/sops/blob/main/README.rst
 - **Primera prueba propuesta (no ejecutada):** Instala sops (release) y cifra un YAML de lab con age. Éxito: El fichero en Git permanece cifrado.
@@ -531,7 +531,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/blakeblackshear/frigate · MIT · nivel 3 · 70/100
 - **Qué es:** NVR de código abierto (MIT para código y documentación) de Blake Blackshear; los nombres y el logotipo de Frigate son marcas de Frigate, Inc. Muy maduro y activo, con suscripción opcional Frigate+.
-- **Cuándo elegirlo:** Casos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto.
+- **Cuándo elegirlo:** Necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica. Evítalo si necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, docker-compose.yml, pyproject.toml; hardware model_dependent; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull ghcr.io/blakeblackshear/frigate:stable` — fuente: https://github.com/blakeblackshear/frigate/blob/dev/docs/docs/frigate/installation.md
 - **Primera prueba propuesta (no ejecutada):** Despliega Frigate con Docker, configura una cámara RTSP y activa la detección de personas. Éxito: La interfaz muestra eventos con instantáneas cuando alguien entra en el plano.
@@ -661,14 +661,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### 40-questions (`40-questions`)
 
-- **Repo:** https://github.com/kepano/40-questions · — · nivel 1 · 28/100
+- **Repo:** https://github.com/kepano/40-questions · Sin licencia general acreditada · nivel 1 · 28/100
 - **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. No es software.
 - **Cuándo elegirlo:** Casos: Preparar una revisión anual; Explorar prioridades y hábitos personales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor de notas; tiempo de reflexión; hardware prerequisites; API de IA: no; Navegador o editor de notas; tiempo de reflexión.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/40-questions/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Responde tres preguntas de la lista con ejemplos del año y una acción concreta Éxito: Obtienes una nota propia que puedes retomar más adelante
 - **Combina con:** `kepano-obsidian` [15/notas], `obsidian-minimal` [15/notas], `obsidian-second-brain` [15/notas]
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin licencia: no lo redistribuyas sin permiso. Es un recurso de reflexión con traducciones; no necesita instalar software ni usar IA.
+- **Riesgos y avisos:** Comprueba las condiciones de las traducciones antes de difundirlas. Revisión de licencia del 14 de diciembre de 2026. Es un recurso de reflexión con traducciones; no necesita instalar software ni usar IA.
 
 ### OpenMAIC (`openmaic`)
 

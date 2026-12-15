@@ -6,11 +6,11 @@
 
 ## Cuándo elegir esta ficha
 
-La referencia aporta esquemas de puntos y compatibilidad con datasets históricos. Para nuevas integraciones, MediaPipe o MMPose tienen pipelines distintos y no deben asumir compatibilidad de índices. La licencia académica y actividad efectivamente observada desaconsejan usarlo como predeterminado.
+El esquema de puntos corporales es útil para interpretar conjuntos de datos y trabajos anteriores. La captura no registra cambios anuales. MediaPipe utiliza su propia representación.
 
 Referencia de consulta del catálogo.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/5c5d96523ef917bd30301245fdc8343937cae48d/README.md) · [Fuente 2](https://github.com/CMU-Perceptual-Computing-Lab/openpose/commit/5c5d96523ef917bd30301245fdc8343937cae48d) · [Fuente 3](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/README.md)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/CMU-Perceptual-Computing-Lab/openpose) · [Fuente 2](https://github.com/google-ai-edge/mediapipe) · [Fuente 3](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/5c5d96523ef917bd30301245fdc8343937cae48d/README.md) · [Fuente 4](https://github.com/CMU-Perceptual-Computing-Lab/openpose/commit/5c5d96523ef917bd30301245fdc8343937cae48d) · [Fuente 5](https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/README.md)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -113,7 +113,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose | vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones |
 
 **Limitaciones:** Detecta keypoints y no mide clínicamente una postura ni garantiza seguimiento sin errores u oclusiones
 

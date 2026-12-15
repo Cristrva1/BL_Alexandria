@@ -43,11 +43,11 @@ Se instala con `npm install zdog` o descargando el script. La documentación y d
 | [three.js](three-js.md) | Pasar a 3D real cuando haga falta. (combinación por arquitectura) | Migra la escena a three.js. |
 | [scenejs](scenejs.md) | Combinación recíproca: scenejs lo enlaza como «Animar ilustraciones pseudo-3D. (combinación por arquitectura)». | Orden indicado desde scenejs: Anima propiedades de Zdog desde la escena. |
 
-**Notas:** Sin alternativas declaradas. Inactivo.
+**Notas:** Sin alternativas declaradas. Inactivo. Revisión de licencia del 14 de diciembre de 2026. El README y el campo de licencia del paquete de Metafizzy coinciden en MIT.
 
 Estado en GitHub: activo · último push 2023-07-18 · última versión publicada v1.1.1 (2019-10-23) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/metafizzy/zdog/blob/master/README.md) · [2](https://zzz.dog)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/metafizzy/zdog/blob/master/README.md) · [2](https://zzz.dog) · [3](https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/package.json#L38) · [4](https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/README.md#L104)</sub>
 
 ## Acceso, coste y equipo
 

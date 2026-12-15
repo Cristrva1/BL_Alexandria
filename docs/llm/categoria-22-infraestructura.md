@@ -49,7 +49,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/louislam/uptime-kuma · MIT · nivel 1 · 76/100
 - **Qué es:** Herramienta de monitorización de código abierto (MIT) creada por Louis Lam.
-- **Cuándo elegirlo:** Casos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios.
+- **Cuándo elegirlo:** Quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras. Evítalo si necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente.
 - **Requisitos:** nivel 1: preparación sencilla; JavaScript, compose.yaml, package.json; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` — fuente: https://github.com/louislam/uptime-kuma/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Arranca Uptime Kuma con el `docker run` del README, añade un monitor HTTP para una web propia y configura una notificación. Éxito: El panel muestra el monitor en verde y el historial de tiempos de respuesta.

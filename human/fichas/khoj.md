@@ -24,7 +24,7 @@ Chatea con LLM locales o en línea (llama, qwen, gemma, mistral, gpt, claude, ge
 
 ## ¿Cómo lo hace?
 
-Aplicación Python con clientes en TypeScript, Emacs Lisp y Java (Android). El autoalojamiento se hace con Docker y Docker Compose según su documentación; los modelos locales se conectan vía Ollama u otros servidores compatibles con OpenAI y hay guía para usar LiteLLM [DATO NO VERIFICADO: base de datos y puertos, no descritos en el README].
+La configuración de Docker Compose del proyecto utiliza PostgreSQL 15 con la extensión pgvector para búsquedas vectoriales y publica el servidor en el puerto 42110. Esos valores corresponden al ejemplo revisado y pueden variar en otra instalación.
 
 ## ¿Con qué otros repos se combina?
 
@@ -38,7 +38,7 @@ Aplicación Python con clientes en TypeScript, Emacs Lisp y Java (Android). El a
 
 Estado en GitHub: activo · último push 2026-08-02 · última versión publicada 2.0.0-beta.28 (2026-03-26) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/khoj-ai/khoj/blob/master/README.md) · [2](https://docs.khoj.dev/advanced/ollama) · [3](https://docs.khoj.dev/advanced/litellm) · [4](https://docs.khoj.dev/clients/obsidian)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/khoj-ai/khoj/blob/master/README.md) · [2](https://docs.khoj.dev/advanced/ollama) · [3](https://docs.khoj.dev/advanced/litellm) · [4](https://docs.khoj.dev/clients/obsidian) · [5](https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L2-L10) · [6](https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/docker-compose.yml#L40-L54)</sub>
 
 ## Ver similares
 

@@ -57,12 +57,12 @@ Estado en GitHub: activo · último push 2026-11-10 · última versión publicad
 | API de IA | Sin clave propia de API de IA en la ruta básica. Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte |
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | La función básica no necesita un modelo. La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity |
+| Antigravity | Integración no documentada |
+| Modelos locales | La función básica no necesita un modelo. Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas. |
 | Coste | Consumo del agente que ya utilizas. Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte |
 | Equipo | Preparación según la ruta elegida. Node; agente con acceso de navegador; web propia o referencia autorizada |
 
-La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity
+El autor documenta la plantilla para Claude Code y Codex. La portabilidad de sus instrucciones deja sin acreditar la compatibilidad con Antigravity.
 
 ## Cómo empezar
 
@@ -126,7 +126,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 

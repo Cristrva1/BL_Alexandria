@@ -27,13 +27,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `gemini-skills` | catalogos | Skills oficiales de Google para ayudar a agentes a trabajar con la API, los SDK… | 1 Básico | 54 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `awesome-agent-skills` | catalogos | Lista curada de skills de equipos oficiales (Anthropic, Vercel, Stripe… | 1 Básico | 52 | MIT (OSI permisiva) | alternativa |
 | `awesome-claude-code-subagents` | catalogos | Reúne perfiles especializados para Claude Code que puedes leer y comparar antes… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
-| `anthropic-skills` | catalogos | Colección oficial de skills de Anthropic para Claude: ejemplos, skills de… | 1 Básico | 51 | — (sin licencia detectada) | sin grupo |
+| `anthropic-skills` | catalogos | Colección oficial de skills de Anthropic para Claude: ejemplos, skills de… | 1 Básico | 51 | Apache-2.0 según componente (sin licencia detectada) | sin grupo |
 | `awesome-claude-code` | catalogos | Lista curada de recursos para Claude Code: skills, plugins, hooks, status… | 1 Básico | 50 | CC-BY-NC-ND-4.0 (source-available) | alternativa |
 | `wshobson-agents` | catalogos | Colección de plugins, agentes y skills con adaptadores documentados para Claude… | 1 Básico | 50 | MIT (OSI permisiva) | alternativa |
-| `awesome-claude-skills` | catalogos | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 48 | — (sin licencia detectada) | sin grupo |
-| `plugins` | catalogos | Especificación y colección oficial de plugins de Cursor para estudiar e… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
+| `awesome-claude-skills` | catalogos | Colección de guías para automatizar servicios como Google Calendar y Zoho Books… | 1 Básico | 48 | Apache-2.0 con excepciones por habilidad (sin licencia detectada) | sin grupo |
+| `plugins` | catalogos | Especificación y colección oficial de plugins de Cursor para estudiar e… | 1 Básico | 46 | MIT según README (sin licencia detectada) | sin grupo |
 | `autoskills` | catalogos | CLI que detecta tecnologías de un proyecto y selecciona skills de IA desde un… | 1 Básico | 39 | CC-BY-NC-4.0 (source-available) | sin grupo |
-| `awesome-agents` | catalogos | Directorio de herramientas y proyectos abiertos para construir y operar agentes… | 1 Básico | 38 | — (sin licencia detectada) | sin grupo |
+| `awesome-agents` | catalogos | Directorio de herramientas y proyectos abiertos para construir y operar agentes… | 1 Básico | 38 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `spec-kit` | metodologia | Kit de GitHub para desarrollo guiado por especificaciones con agentes de código. | 1 Básico | 76 | MIT (OSI permisiva) | recomendado |
 | `ponytail` | metodologia | Skill que lleva a tu agente de código a escribir solo lo necesario: antes de… | 1 Básico | 71 | MIT (OSI permisiva) | sin grupo |
 | `ecc` | metodologia | Sistema de skills, hooks y configuración para agentes de código, con rutas… | 2 Intermedio | 68 | MIT (OSI permisiva) | recomendado |
@@ -47,11 +47,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `superpowers` | metodologia | Metodología completa de desarrollo para agentes construida sobre skills… | 1 Básico | 56 | MIT (OSI permisiva) | alternativa |
 | `openclaw-agent-skills` | metodologia | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación… | 1 Básico | 52 | MIT (OSI permisiva) | sin grupo |
 | `claude-token-efficient` | metodologia | Instrucciones para reducir la verbosidad de Claude Code y medir el coste de… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `andrej-karpathy-skills` | metodologia | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | — (sin licencia detectada) | sin grupo |
+| `andrej-karpathy-skills` | metodologia | Instrucciones para declarar supuestos, simplificar cambios y comprobar… | 1 Básico | 46 | MIT (sin licencia detectada) | sin grupo |
 | `shadcn-improve` | metodologia | Organiza una auditoría de código en un plan que un modelo diferente puede… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
 | `agent-toolkit` | metodologia | Conjunto de skills opinadas para mejorar la eficiencia diaria con Claude Code… | 1 Básico | 43 | MIT (OSI permisiva) | sin grupo |
 | `humans-md-plugins` | metodologia | Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en… | 2 Intermedio | 42 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `claude-code-hooks-mastery` | metodologia | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 33 | — (sin licencia detectada) | sin grupo |
+| `claude-code-hooks-mastery` | metodologia | Ejemplos y material para aprender a configurar hooks de Claude Code y ejecutar… | 1 Básico | 33 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `grok-plugin-claude-code` | metodologia | Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante… | 1 Básico | 33 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -173,7 +173,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Anthropic Skills (`anthropic-skills`)
 
-- **Repo:** https://github.com/anthropics/skills · — · nivel 1 · 51/100
+- **Repo:** https://github.com/anthropics/skills · Apache-2.0 según componente · nivel 1 · 51/100
 - **Qué es:** Repositorio oficial de Anthropic con su implementación de skills para Claude: carpetas de instrucciones, scripts y recursos que Claude carga bajo demanda. No tiene releases.
 - **Cuándo elegirlo:** Casos: Extraer campos de un formulario PDF propio; Crear una presentación usando las instrucciones de la skill de diapositivas.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code activo;  dependencias de la skill de documentos elegida; hardware prerequisites; API de IA: no; Claude Code activo; dependencias de la skill de documentos elegida.
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Pide a la skill PDF identificar campos de un formulario de prueba Éxito: El agente identifica la skill y entrega la lista de campos del PDF
 - **Combina con:** `claude-code` [20/terminal], `skillspector` [16/skills], `claude-agent-sdk-python` [3/py], `hello-halo` [21/asistentes], `scientific-agent-skills` [27/dominio], `financial-services` [27/dominio]
-- **Riesgos y avisos:** Se quitaron claude-plugins-official y superpowers porque no hay integración documentada. La implementación es para Claude; el estándar abierto no demuestra que todos sus scripts funcionen en otros clientes.
+- **Riesgos y avisos:** Se quitaron claude-plugins-official y superpowers porque no hay integración documentada. Revisión de licencia del 14 de diciembre de 2026. La implementación es para Claude; el estándar abierto no demuestra que todos sus scripts funcionen en otros clientes.
 
 ### Awesome Claude Code (`awesome-claude-code`)
 
@@ -220,7 +220,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Awesome Claude Skills (`awesome-claude-skills`)
 
-- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · — · nivel 1 · 48/100
+- **Repo:** https://github.com/ComposioHQ/awesome-claude-skills · Apache-2.0 con excepciones por habilidad · nivel 1 · 48/100
 - **Qué es:** Colección de ComposioHQ con un índice general de recursos y 832 archivos SKILL.md en la carpeta de automatizaciones publicada en el commit revisado.
 - **Cuándo elegirlo:** Ya usas Composio y buscas una guía concreta para trabajar con un servicio como Calendar o Zoho Books.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  agente compatible solo al utilizar una skill seleccionada; hardware prerequisites; API de IA: no; Navegador; agente compatible solo al utilizar una skill seleccionada.
@@ -231,14 +231,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### plugins (`plugins`)
 
-- **Repo:** https://github.com/cursor/plugins · — · nivel 1 · 46/100
-- **Qué es:** Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.
+- **Repo:** https://github.com/cursor/plugins · MIT según README · nivel 1 · 46/100
+- **Qué es:** Catálogo oficial de Cursor con complementos propios y de terceros para herramientas de desarrollo, bibliotecas y servicios en línea.
 - **Cuándo elegirlo:** Casos: Encontrar una integración de un servicio que ya utiliza tu equipo; Estudiar cómo empaquetar reglas y skills para Cursor.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Cursor;  revisar el plugin concreto y sus credenciales; hardware prerequisites; API de IA: no; Cursor; revisar el plugin concreto y sus credenciales.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/cursor/plugins/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre un plugin del catálogo y lee su manifiesto y guía de conexión Éxito: Puedes distinguir sus skills, reglas, servidor MCP y servicios externos
 - **Combina con:** `skills` [2/metodologia], `agent-skills` [2/metodologia], `wshobson-agents`
-- **Riesgos y avisos:** Sin licencia declarada en la raíz; revisa la de cada plugin de terceros. El manifiesto es de Cursor. No se afirma que todo el plugin pueda copiarse directamente a Claude Code, Codex o Antigravity.
+- **Riesgos y avisos:** Revisa las condiciones particulares de la carpeta del complemento antes de incorporarlo. Revisión de licencia del 14 de diciembre de 2026. El manifiesto es de Cursor. No se afirma que todo el plugin pueda copiarse directamente a Claude Code, Codex o Antigravity.
 
 ### autoskills (`autoskills`)
 
@@ -254,14 +254,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-agents (`awesome-agents`)
 
-- **Repo:** https://github.com/kyrolabs/awesome-agents · — · nivel 1 · 38/100
+- **Repo:** https://github.com/kyrolabs/awesome-agents · Sin licencia general acreditada · nivel 1 · 38/100
 - **Qué es:** Lista curada de kyrolabs con herramientas y productos de código abierto para construir agentes de IA. GitHub no detecta licencia. Activa; ha lanzado una lista hermana, Awesome ADE, sobre entornos de desarrollo agéntico.
 - **Cuándo elegirlo:** Casos: Descubrir un asistente personal que trabaja con modelos locales; Encontrar frameworks para estudiar equipos de agentes.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador;  definir qué tarea quieres delegar; hardware prerequisites; API de IA: no; Navegador; definir qué tarea quieres delegar.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kyrolabs/awesome-agents/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Compara dos proyectos del mismo tipo y abre sus repositorios originales Éxito: Puedes explicar su diferencia y qué infraestructura necesita cada uno
 - **Combina con:** `openclaw` [21/asistentes], `hermes-agent` [21/asistentes], `awesome-agent-skills`
-- **Riesgos y avisos:** Sin licencia declarada. Muchas entradas son proyectos pequeños que se autopromocionan: verifica la madurez de cada uno. No se hereda la compatibilidad de todos los proyectos citados a la lista que los reúne.
+- **Riesgos y avisos:** Conviene comprobar el mantenimiento y alcance de cada proyecto enlazado. Revisión de licencia del 14 de diciembre de 2026. No se hereda la compatibilidad de todos los proyectos citados a la lista que los reúne.
 
 ### Spec Kit (`spec-kit`)
 
@@ -456,8 +456,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### andrej-karpathy-skills (`andrej-karpathy-skills`)
 
-- **Repo:** https://github.com/multica-ai/andrej-karpathy-skills · — · nivel 1 · 46/100
-- **Qué es:** Un solo archivo `CLAUDE.md`, con plugin de Claude Code, basado en las observaciones de Andrej Karpathy sobre los fallos de los LLM al programar. Lo mantiene multica-ai, cuyo autor promociona su plataforma Multica.
+- **Repo:** https://github.com/multica-ai/andrej-karpathy-skills · MIT · nivel 1 · 46/100
+- **Qué es:** Instrucciones de multica-ai para trabajar con asistentes de programación, disponibles en un archivo CLAUDE.md y como complemento de Claude Code.
 - **Cuándo elegirlo:** Casos: Evitar una refactorización amplia para corregir un fallo pequeño; Hacer explícitas dudas y criterios de éxito antes de programar.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  revisar las instrucciones que ya existen en el proyecto; hardware prerequisites; API de IA: no; Claude Code; revisar las instrucciones que ya existen en el proyecto.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md
@@ -469,7 +469,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Pide un cambio pequeño y observa si declara supuestos y limita el alcance Éxito: La propuesta identifica lo que cambiará y cómo comprobar el resultado
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `multica` [21/asistentes], `claude-token-efficient`, `ponytail`
-- **Riesgos y avisos:** Sin licencia declarada. Se quitaron awesome-claude-code y context-engineering porque no hay integración. Son principios inspirados en observaciones de Karpathy, no un proyecto publicado por él ni una garantía de calidad.
+- **Riesgos y avisos:** Se excluyeron awesome-claude-code y context-engineering de las combinaciones porque no se documentó una integración. Son principios inspirados en observaciones de Karpathy, no un proyecto publicado por él ni una garantía de calidad.
 
 ### Improve de shadcn (`shadcn-improve`)
 
@@ -496,7 +496,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/cmdai-hq/humans-md-plugins · Apache-2.0 · nivel 2 · 42/100
 - **Qué es:** Una colección de complementos que leen preferencias personales desde un archivo HUMANS.md.
-- **Cuándo elegirlo:** Repites las mismas preferencias al abrir sesiones en clientes compatibles. Evítalo si necesitas imponer permisos de acceso mediante una política técnica.
+- **Cuándo elegirlo:** Quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles. Evítalo si necesitas imponer permisos de acceso mediante una política técnica.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); JavaScript, package.json; API de IA: no; Node.js 22.18 o posterior según el README, un anfitrión compatible y perfil de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://humansmd.dev/
 - **Primera prueba propuesta (no ejecutada):** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión. Éxito: Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.
@@ -504,21 +504,21 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### claude-code-hooks-mastery (`claude-code-hooks-mastery`)
 
-- **Repo:** https://github.com/disler/claude-code-hooks-mastery · — · nivel 1 · 33/100
-- **Qué es:** Repositorio didáctico de disler (IndyDevDan) para dominar los hooks de Claude Code, con subagentes, estilos de salida y líneas de estado. Sin licencia declarada; último cambio en marzo de 2026.
+- **Repo:** https://github.com/disler/claude-code-hooks-mastery · Sin licencia general acreditada · nivel 1 · 33/100
+- **Qué es:** Material didáctico de disler sobre acciones automáticas de Claude Code, subagentes, estilos de respuesta y líneas de estado.
 - **Cuándo elegirlo:** Casos: Registrar cuándo empieza y termina una sesión de trabajo; Comprender un control que revisa una acción antes de ejecutarla.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Claude Code y uv;  revisar solo un ejemplo de hook y sus dependencias; hardware prerequisites; API de IA: opcional; Claude Code y uv; revisar solo un ejemplo de hook y sus dependencias.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/disler/claude-code-hooks-mastery/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Estudia un hook sencillo de sesión y adapta una comprobación en una carpeta de prueba Éxito: El hook produce el evento o registro esperado al activar esa fase de la sesión
 - **Combina con:** `claude-code` [20/terminal], `ecc`, `claude-code-router` [23/serving]
-- **Riesgos y avisos:** Sin licencia: úsalo como referencia didáctica. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
+- **Riesgos y avisos:** Se incluye como referencia didáctica. Revisión de licencia del 14 de diciembre de 2026. La raíz y el README del material didáctico no acreditan una licencia…. Se distingue el material de aprendizaje de un plugin automático; no hace falta activar todos los ejemplos ni sus servicios opcionales.
 
 ### grok-plugin-claude-code (`grok-plugin-claude-code`)
 
 - **Repo:** https://github.com/zachdunn/grok-plugin-claude-code · MIT · nivel 1 · 33/100
 - **Qué es:** Plugin no oficial de zachdunn (MIT) para Claude Code que delega tareas en Grok CLI de xAI. Versión v0.2.0; último cambio en junio de 2026.
-- **Cuándo elegirlo:** Casos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code.
-- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: unconfirmed; Claude Code; Grok CLI instalado y autenticado; Node.js.
+- **Cuándo elegirlo:** Ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión. Evítalo si solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes.
+- **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude Code;  Grok CLI instalado y autenticado;  Node.js; hardware prerequisites; API de IA: opcional; Claude Code; Grok CLI instalado y autenticado; Node.js.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/zachdunn/grok-plugin-claude-code/blob/main/README.md
 
   ```text
@@ -527,7 +527,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   ```
 - **Primera prueba propuesta (no ejecutada):** Ejecuta la comprobación setup del plugin antes de delegar una tarea de prueba Éxito: El diagnóstico confirma que puede localizar y utilizar el CLI de Grok
 - **Combina con:** `claude-code` [20/terminal], `codex-plugin-cc`, `codex` [20/terminal]
-- **Riesgos y avisos:** Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README.
+- **Riesgos y avisos:** Necesitas acceso independiente a Claude Code y Grok CLI. El proyecto menciona Codex como inspiración. El complemento delega el trabajo en Grok.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

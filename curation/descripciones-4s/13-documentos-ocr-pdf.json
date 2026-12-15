@@ -498,8 +498,8 @@
     },
     {
      "id": "ollama",
-     "motivo": "Traducir con un modelo local para no enviar el documento fuera (combinación por arquitectura; [DATO NO VERIFICADO: soporte en la versión actual]).",
-     "orden_instalacion": "Ollama con un modelo multilingüe antes de configurar el servicio."
+     "motivo": "El código de pdf2zh incluye OllamaTranslator y permite elegir el servidor y el modelo para traducir texto. La ubicación de ese servidor determina dónde se procesa la traducción.",
+     "orden_instalacion": "Confirma que tu versión ofrece el servicio ollama y elige un modelo multilingüe. Prueba una página ficticia y revisa los destinos de todas las etapas antes de tratar documentos privados."
     },
     {
      "id": "litellm",
@@ -509,7 +509,9 @@
    ],
    "notas": "El servicio público en línea procesa tus documentos en servidores ajenos.",
    "fuentes": [
-    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md"
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md",
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/converter.py#L159-L177",
+    "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/translator.py#L286-L320"
    ],
    "github": {
     "name_with_owner": "PDFMathTranslate/PDFMathTranslate",

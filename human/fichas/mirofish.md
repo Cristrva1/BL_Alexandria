@@ -20,7 +20,7 @@ Motor de 'inteligencia colectiva' (AGPL-3.0) de 666ghj para predecir escenarios 
 
 ## ¿Qué hace?
 
-Parte de material semilla (noticias, borradores de políticas, señales financieras o incluso novelas) y de una petición en lenguaje natural. Construye un grafo de conocimiento (GraphRAG) con memoria individual y colectiva, genera miles de agentes con personalidad y simula su interacción. Devuelve un informe de predicción y un 'mundo digital' con el que se puede interactuar. La validez predictiva de estas simulaciones no está demostrada [DATO NO VERIFICADO: no se encontró evaluación independiente].
+Convierte material de referencia, como noticias o borradores de políticas, en un escenario con agentes simulados. Produce un informe y un entorno interactivo para explorar hipótesis. Aunque el proyecto presenta sus resultados como predicciones, la documentación revisada no establece su precisión frente a acontecimientos reales.
 
 ## ¿Cómo lo hace?
 
@@ -39,7 +39,7 @@ El backend está en Python (3.11–3.12, con uv) y el frontend en Node.js 18+. T
 
 Estado en GitHub: activo · último push 2026-10-16 · última versión publicada v0.1.2 (2026-03-07) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/666ghj/MiroFish/blob/main/README.md) · [2](https://github.com/camel-ai/oasis)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/666ghj/MiroFish/blob/main/README.md) · [2](https://github.com/camel-ai/oasis) · [3](https://github.com/666ghj/MiroFish/blob/7657031ac01184afe2cb220f5ee3545573b5e843/README.md#L29-L41)</sub>
 
 ## Acceso, coste y equipo
 

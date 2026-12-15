@@ -361,8 +361,8 @@ python -m pip install graphrag
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos
+**Evita si:** necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto
 **Primera prueba propuesta:** Indexa unos textos ficticios y pregunta por un tema que conecte varios de ellos
 **Qué comprobar:** Puedes revisar entidades, comunidades y fuentes de la respuesta
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -377,8 +377,8 @@ role=platform · exec=hybrid · setup=heavy · mcp=True · prov=— · tags=memo
 **Acceso y costes:**
 - API de IA: API de IA opcional. La ruta con Ollama usa su servicio local y no requiere una clave de API externa. El proveedor remoto se configura y factura por separado.
 - Claude Code: Herramienta MCP para el agente
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración documentada por el proyecto
 - Modelos locales: Modelos locales documentados. La documentación ofrece Ollama y rutas con servidores locales compatibles. Para reflect necesitas un modelo que admita herramientas.
 - Coste: El coste depende del proveedor o la ruta. MIT con una ruta autogestionada que usa Ollama sin pago por tokens. Las APIs externas y la infraestructura son rutas opcionales con condiciones propias.
 - Equipo: Memoria y GPU según el modelo. Instancia local y PostgreSQL integrado para la prueba según la guía. La RAM, VRAM y disco del modelo de Ollama se suman a los del servicio.
@@ -423,8 +423,8 @@ docker run -e GRADIO_SERVER_NAME=0.0.0.0 -e GRADIO_SERVER_PORT=7860 -v ./ktem_ap
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos
+**Evita si:** buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente
 **Primera prueba propuesta:** Arranca la imagen Docker main-lite (u ollama) del README, sube un PDF y haz una pregunta.
 **Qué comprobar:** La respuesta incluye citas enlazadas a las páginas del documento.
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -687,7 +687,7 @@ role=platform · exec=hybrid · setup=heavy · mcp=False · prov=local · tags=m
 - API de IA: Depende de la ruta elegida. La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth
 - Claude Code: Integración documentada por el proyecto
 - Codex: Integración documentada por el proyecto
-- Antigravity: Compatibilidad por confirmar
+- Antigravity: Integración documentada por el proyecto
 - Modelos locales: Modelos locales documentados. El instalador de plugins tiene restricciones de sistema; en Windows el autor orienta hacia la app de escritorio; no extrapoles soporte de hooks
 - Coste: El coste depende del proveedor o la ruta. La edición abierta AGPL no exige activación; Enterprise y proveedores tienen condiciones propias; el autor documenta Ollama y Codex OAuth
 - Equipo: Preparación según la ruta elegida. uv; proveedor o Ollama; servidor; Node 18+ y macOS/Linux para instalador de plugins

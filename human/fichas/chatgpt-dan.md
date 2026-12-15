@@ -14,7 +14,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 13.2k | — | — | 2026-11-14 |
+| 13.2k | Sin licencia general acreditada | — | 2026-11-14 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 📂 catálogo/recurso · **Setup** 🟢 fácil
 
@@ -42,11 +42,11 @@ Texto Markdown, sin código ni instalación. Usar estos prompts contra servicios
 | [system-prompts-and-models-of-ai-tools](system-prompts-and-models-of-ai-tools.md) | Otro corpus de referencia sobre cómo se instruye y se ataca a los asistentes. (combinación por arquitectura) | Úsalos juntos solo con fines de estudio y defensa. |
 | [chatgpt_system_prompt](chatgpt-system-prompt.md) | Recursos sobre protección de instrucciones de sistema frente a extracción. (combinación por arquitectura) | Consulta su guía de seguridad para endurecer tus prompts. |
 
-**Notas:** Sin alternativas declaradas. Contenido de jailbreak sin licencia: solo para investigación defensiva.
+**Notas:** Material histórico de consulta para investigación defensiva. Revisión de licencia del 14 de diciembre de 2026. El archivo de recopilación y sus metadatos de cita no indican una licencia general. La procedencia y los derechos de cada texto tampoco quedan acreditados. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-09 · última versión publicada v1.0.0 (2023-08-22) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md) · [2](https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/README.md) · [3](https://github.com/0xk1h0/ChatGPT_DAN/blob/2b1221c70732108df43e0656a1733083348b2720/citation.cff) · [4](https://github.com/0xk1h0/ChatGPT_DAN/tree/2b1221c70732108df43e0656a1733083348b2720)</sub>
 
 ## Acceso, coste y equipo
 
@@ -101,7 +101,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales | buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa |
 
 **Limitaciones:** Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual
 

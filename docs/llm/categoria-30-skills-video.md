@@ -31,7 +31,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 | `claude-animated-shorts` | Skill de Claude para crear cortos animados por código combinando personajes y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `remotion-superpowers` | Orquestación de video con Remotion y servicios audiovisuales externos; requiere… | 2 Intermedio | 47 | MIT (OSI permisiva) | alternativa |
 | `srt-whiteboard-animation` | Skill para crear animaciones de pizarra con trazos y contenido organizados a… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
-| `skills-remotion` | Skills oficiales de Remotion para que tu agente de código cree videos con React. | 1 Básico | 41 | — (sin licencia detectada) | sin grupo |
+| `skills-remotion` | Skills oficiales de Remotion para que tu agente de código cree videos con React. | 1 Básico | 41 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `motionmaxxing` | Skill para mejorar composición, ritmo y movimiento de videos creados con… | 2 Intermedio | 39 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -154,7 +154,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/alchaincyf/huashu-motion · MIT · nivel 2 · 50/100
 - **Qué es:** huashu-motion, skill para generar vídeos de lanzamiento de producto «de calidad comercial» con un agente, de @alchaincyf (花叔). Licencia MIT; incluye GSAP (licencia Standard de GSAP) y fuentes SIL OFL.
-- **Cuándo elegirlo:** Casos: Prototipar una presentación de producto; Explorar estilos de motion graphics.
+- **Cuándo elegirlo:** Quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos. Evítalo si solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; dependencias del runtime; brief y recursos propios; hardware prerequisites; API de IA: no; Agente compatible; dependencias del runtime; brief y recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add alchaincyf/huashu-motion` — fuente: https://github.com/alchaincyf/huashu-motion/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Genera una escena corta y revisa ritmo, títulos y sincronía antes de extender la pieza Éxito: Puedes identificar decisiones de composición y duración
@@ -165,7 +165,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/mromidev/claude-animated-shorts · MIT · nivel 2 · 47/100
 - **Qué es:** Claude Animated Shorts, skill gratuita de Claude que acompaña a un vídeo tutorial, de @mromidev. Licencia MIT (los fotogramas de referencia solo sirven para estudiar el estilo).
-- **Cuándo elegirlo:** Casos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D.
+- **Cuándo elegirlo:** Quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios. Evítalo si necesitas material de terceros listo para publicar o previsiones de audiencia demostrables.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Three.js y Remotion; dependencias de render; historia propia; hardware prerequisites; API de IA: no; Claude Code; Three.js y Remotion; dependencias de render; historia propia.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/mromidev/claude-animated-shorts/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Prepara un plano de pocos segundos y revisa personajes, cámara y tiempos antes de un corto completo Éxito: Puedes reproducir la escena y contrastarla con el guion
@@ -202,14 +202,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Remotion Agent Skills (`skills-remotion`)
 
-- **Repo:** https://github.com/remotion-dev/skills · — · nivel 1 · 41/100
+- **Repo:** https://github.com/remotion-dev/skills · Sin licencia general acreditada · nivel 1 · 41/100
 - **Qué es:** Remotion Agent Skills, skills oficiales de Remotion con buenas prácticas para que agentes de código (Claude Code, Codex, Kimi Code, Cursor) trabajen en proyectos Remotion. GitHub no detecta licencia.
 - **Cuándo elegirlo:** Casos: Aprender Remotion con un agente; Preparar una plantilla de video.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Agente compatible; proyecto Remotion; Node; recursos propios; hardware prerequisites; API de IA: opcional; Agente compatible; proyecto Remotion; Node; recursos propios.
 - **Instalación (documentada en la fuente; no ejecutada):** `npx skills add remotion-dev/skills` — fuente: https://github.com/remotion-dev/skills/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Pide una composición corta y comprueba frames y duración antes de añadir voz o servicios Éxito: Puedes revisar la composición React y su render
 - **Combina con:** `remotion` [30/motores], `claude-code` [20/terminal], `remotion-superpowers`
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin licencia detectada. Son instrucciones oficiales para hosts Agent Skills; no incluyen la licencia de Remotion ni créditos de medios.
+- **Riesgos y avisos:** Las condiciones de uso del producto Remotion se revisan por separado. Revisión de licencia del 14 de diciembre de 2026. Son instrucciones oficiales para hosts Agent Skills; no incluyen la licencia de Remotion ni créditos de medios.
 
 ### motionmaxxing (`motionmaxxing`)
 

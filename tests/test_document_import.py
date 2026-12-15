@@ -70,7 +70,12 @@ def test_sensitive_access_and_archive_distinctions_survive_the_import():
     catalog=load_catalog(ROOT)
     assert catalog.get("shannon")["access"]["claude_code"] == "not_documented"
     assert catalog.get("shannon")["access"]["codex"] == "project_integration"
-    assert catalog.get("craft-anything")["access"]["codex"] == "unconfirmed"
+    # El adaptador de Codex y la incorporación de Antigravity tienen fuentes propias.
+    craft = catalog.get("craft-anything")
+    assert craft["access"]["codex"] == craft["access"]["antigravity"] == "project_integration"
+    assert "https://github.com/storytold/craft-anything/blob/main/docs/codex.md" in craft["access"]["sources"]
+    assert "https://github.com/storytold/craft-anything/pull/89" in craft["access"]["sources"]
+    assert craft["editorial_review"]["installation_tested"] is False
     assert catalog.get("open-seo")["access"]["api"] == "not_required"
     assert "DataForSEO" in catalog.get("open-seo")["access"]["cost_note"]
     # The archived Polymarket client was retired; its ledger entry points to the live SDK.

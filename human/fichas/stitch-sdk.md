@@ -55,12 +55,12 @@ Grupo **De diseño o captura a código**: Stitch SDK ocupa la posición 2 de 2 (
 
 | Pregunta | Respuesta |
 |---|---|
-| API de IA | API de IA necesaria. Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada |
+| API de IA | API de IA necesaria. La ruta del SDK utiliza el servicio de Stitch y se autentica con la clave del producto o con OAuth, según la configuración. |
 | Claude Code | Herramienta MCP para el agente |
 | Codex | Herramienta MCP para el agente |
 | Antigravity | Herramienta MCP para el agente |
-| Modelos locales | Modelo local no documentado. El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas |
-| Coste | Coste por confirmar. Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada |
+| Modelos locales | Modelo local no documentado. El SDK conecta con el servicio en línea de Stitch. El proceso local no aporta un modelo propio. |
+| Coste | Sin pago a un modelo en la ruta básica. El foro de Google confirmó el 9 de diciembre de 2026 una cuota diaria de créditos sin cargo durante el desarrollo activo de Stitch para el servicio MCP con cuenta individual. Comprueba los límites vigentes y las condiciones de otras cuentas. |
 | Equipo | Preparación según la ruta elegida. Node.js; clave Stitch u OAuth con proyecto; servicio Stitch |
 
 El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas
@@ -134,11 +134,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/google-labs-code/stitch-sdk/blob/main/README.md)
+- [Fuente 2](https://discuss.ai.google.dev/t/request-for-a-higher-stitch-daily-credit-limit/210687)
 
 ---
 

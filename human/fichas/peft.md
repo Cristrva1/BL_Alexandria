@@ -34,7 +34,7 @@ Se instala con `pip install peft` y está integrada con Transformers, Diffusers 
 | [TRL](trl.md) | Entrenar con LoRA en SFT, DPO o GRPO. | Pasa la configuración de PEFT al trainer. |
 | [diffusers](diffusers.md) | Gestión de adaptadores en modelos de difusión. | Carga adaptadores LoRA en el pipeline. |
 | [LLaMA-Factory](llama-factory.md) | Combinación recíproca: LLaMA-Factory lo enlaza como «Métodos LoRA y QLoRA». | Orden indicado desde LLaMA-Factory: Viene como dependencia. |
-| [airllm](airllm.md) | Combinación recíproca: airllm lo enlaza como «Entrenar adaptadores con pesos congelados por capas (combinación por arquitectura; [DATO NO VERIFICADO: si usa PEFT internamente])». | Orden indicado desde airllm: Fija las versiones de PEFT y transformers en el mismo entorno. |
+| [airllm](airllm.md) | El ejemplo QLoRA de AirLLM muestra cómo aplicar un adaptador de PEFT a un modelo base. El uso de PEFT se acredita en ese ejemplo concreto. | Revisa LoraConfig y get_peft_model en training/qlora.py. Si partes de un adaptador guardado por AirLLMLoRA, verifica su formato por separado antes de cargarlo. |
 | [bionemo-recipes](bionemo-recipes.md) | Combinación recíproca: bionemo-recipes lo enlaza como «Ajuste eficiente con datos propios. (combinación por arquitectura)». | Orden indicado desde bionemo-recipes: Aplica LoRA sobre el checkpoint. |
 
 ## Usado por
@@ -47,7 +47,7 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (2). La lista se 
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v0.21.3 (2026-11-13) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/huggingface/peft/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/huggingface/peft/blob/main/README.md) · [2](https://github.com/lyogavin/airllm/blob/main/training/qlora.py#L347-L370) · [3](https://github.com/lyogavin/airllm/blob/main/air_llm/airllm/airllm_lora.py#L370-L378) · [4](https://github.com/huggingface/peft/blob/main/README.md#quickstart)</sub>
 
 ## Acceso, coste y equipo
 

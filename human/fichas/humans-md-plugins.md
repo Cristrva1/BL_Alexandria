@@ -4,6 +4,12 @@
 
 > Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.
 
+## Cuándo elegir esta ficha
+
+El proyecto comparte preferencias personales mediante HUMANS.md entre varios asistentes. La función es concreta y la escasa adopción registrada en noviembre no basta para descartarla.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/cmdai-hq/humans-md-plugins)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 3 | Apache-2.0 | JavaScript | 2026-11-22 |
@@ -85,7 +91,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| repites las mismas preferencias al abrir sesiones en clientes compatibles | necesitas imponer permisos de acceso mediante una política técnica |
+| quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles | necesitas imponer permisos de acceso mediante una política técnica |
 
 **Limitaciones:** El autor indica pruebas solo en macOS. El proveedor del agente puede procesar el perfil; no guardes contraseñas ni datos sensibles. La revisión fue documental. No se probaron la instalación ni los binarios.
 

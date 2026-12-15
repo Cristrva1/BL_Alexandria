@@ -100,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Cuándo elegirlo:** Tu programa ya usa Requests y quieres reducir descargas repetidas con una sesión de caché local. Evítalo si cada lectura necesita consultar de nuevo al servidor aunque la copia local siga vigente.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, docker-compose.yml, pyproject.toml; API de IA: no; Python y una aplicación que use requests; SQLite disponible para un ejemplo local..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://requests-cache.readthedocs.io/
-- **Primera prueba propuesta (no ejecutada):** Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba. Éxito: Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente.
+- **Primera prueba propuesta (no ejecutada):** Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta. Éxito: La primera respuesta indica from_cache=False y la segunda, from_cache=True.
 - **Riesgos y avisos:** Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada.
 
 ### APScheduler (`apscheduler`)
@@ -141,7 +141,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Cuándo elegirlo:** Quieres comprobar cómo responde tu cliente HTTP a distintas políticas de caché. Evítalo si el cliente que utilizas carece de un adaptador compatible.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python, package.json, pyproject.toml; API de IA: no; Python y el cliente HTTP soportado por el adaptador elegido..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://hishel.com
-- **Primera prueba propuesta (no ejecutada):** Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía. Éxito: Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba.
+- **Primera prueba propuesta (no ejecutada):** Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Éxito: En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda.
 - **Riesgos y avisos:** No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.
 
 ### PyBreaker (`pybreaker`)

@@ -21,8 +21,8 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `velociraptor` | EDR/IR open source para recolección forense a escala: consultas VQL sobre… | 4 Experto | 64 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `hayabusa` | Triaje forense de event logs Windows con reglas Sigma: rápido, firmado y… | 3 Avanzado | 57 | AGPL-3.0 (sin licencia detectada) | sin grupo |
 | `volatility3` | Framework forense de memoria RAM (v3): analiza dumps Windows/Linux/macOS para… | 3 Avanzado | 53 | Volatility Software License 1.0 (no OSI) (source-available) | sin grupo |
-| `sleuthkit` | Toolkit forense de sistemas de archivos: recupera y analiza particiones… | 3 Avanzado | 38 | — (sin licencia detectada) | sin grupo |
-| `autopsy` | GUI forense sobre The Sleuth Kit: casos, timelines e ingest modules para… | 3 Avanzado | 37 | — (sin licencia detectada) | sin grupo |
+| `sleuthkit` | Toolkit forense de sistemas de archivos: recupera y analiza particiones… | 3 Avanzado | 38 | Licencias por componente (sin licencia detectada) | sin grupo |
+| `autopsy` | GUI forense sobre The Sleuth Kit: casos, timelines e ingest modules para… | 3 Avanzado | 37 | Apache-2.0 para Autopsy 4 (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -63,23 +63,25 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### The Sleuth Kit (`sleuthkit`)
 
-- **Repo:** https://github.com/sleuthkit/sleuthkit · — · nivel 3 · 38/100
+- **Repo:** https://github.com/sleuthkit/sleuthkit · Licencias por componente · nivel 3 · 38/100
 - **Qué es:** TSK: toolkit forense de FS (licencias mixtas).
 - **Cuándo elegirlo:** Casos: listar ficheros de una imagen E01/raw de lab; recuperar un fichero borrado de un volume de prueba.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; C; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/sleuthkit/blob/develop-4.1x/README.md
 - **Primera prueba propuesta (no ejecutada):** Compila/instala según INSTALL.txt y ejecuta `fls` sobre una imagen de laboratorio. Éxito: Listas inodos/nombres de fichero.
 - **Combina con:** `velociraptor`, `volatility3`, `autopsy`
+- **Riesgos y avisos:** Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas….
 
 ### Autopsy (`autopsy`)
 
-- **Repo:** https://github.com/sleuthkit/autopsy · — · nivel 3 · 37/100
+- **Repo:** https://github.com/sleuthkit/autopsy · Apache-2.0 para Autopsy 4 · nivel 3 · 37/100
 - **Qué es:** GUI forense (Apache-2.0 en LICENSE-2.0.txt; API sin SPDX).
 - **Cuándo elegirlo:** Casos: abrir un caso forense de lab; generar timeline de un disco de prueba.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Java; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/autopsy/blob/develop/README.txt
 - **Primera prueba propuesta (no ejecutada):** Instala el paquete Windows desde el sitio oficial o sigue README.txt y abre un caso de lab. Éxito: UI de Autopsy con el disco cargado.
 - **Combina con:** `hayabusa`, `wazuh` [16/deteccion], `sleuthkit`
+- **Riesgos y avisos:** Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

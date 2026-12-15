@@ -12,7 +12,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/ComposioHQ/aw
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 79.5k | — | Python | 2026-11-10 |
+| 79.5k | Apache-2.0 con excepciones por habilidad | Python | 2026-11-10 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 📂 catálogo/recurso · **Setup** 🟢 fácil
 
@@ -40,11 +40,11 @@ Las guías de automatización revisadas usan Rube MCP de Composio. El plugin con
 | [Claude Code](claude-code.md) | Destino principal del plugin y de muchas skills. | Carga el plugin con `--plugin-dir`. |
 | [SkillSpector](skillspector.md) | Auditar las skills de terceros enlazadas antes de usarlas (combinación por arquitectura). | Audita cada skill antes de instalarla. |
 
-**Notas:** Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia.
+**Notas:** Referencia para quienes usan Composio. El README declara Apache 2.0 y señala que algunas skills tienen su propia licencia. Revisión de licencia del 14 de diciembre de 2026. ComposioHQ declara Apache 2.0 para el repositorio y advierte que cada habilidad puede tener condiciones diferentes.
 
 Estado en GitHub: activo · último push 2026-09-18 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/README.md) · [2](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills) · [3](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ComposioHQ/awesome-claude-skills/blob/master/README.md) · [2](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills) · [3](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/composio-skills/googlecalendar-automation/SKILL.md) · [4](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/README.md#L495-L499)</sub>
 
 ## Acceso, coste y equipo
 

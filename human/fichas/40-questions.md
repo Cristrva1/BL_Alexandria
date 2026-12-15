@@ -34,11 +34,11 @@ Son archivos Markdown: basta con copiar la lista en tu sistema de notas. No requ
 | [obsidian-minimal](obsidian-minimal.md) | Lectura cómoda de la lista en Obsidian con el tema del mismo autor. (combinación por arquitectura) | Instala el tema desde los temas de la comunidad. |
 | [obsidian-second-brain](obsidian-second-brain.md) | Guardar las respuestas como notas enlazadas que un agente puede consultar después. (combinación por arquitectura) (son datos muy personales: valora si quieres que un agente los lea) | Escribe las respuestas en el vault y deja que la skill las indexe. |
 
-**Notas:** Sin alternativas declaradas. Sin licencia: no lo redistribuyas sin permiso.
+**Notas:** Comprueba las condiciones de las traducciones antes de difundirlas. Revisión de licencia del 14 de diciembre de 2026. El README y las listas anual y decenal no indican una licencia general para las preguntas o las traducciones. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-03-09 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/kepano/40-questions/blob/master/README.md) · [2](https://stephango.com/40-questions)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/kepano/40-questions/blob/master/README.md) · [2](https://stephango.com/40-questions) · [3](https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/README.md) · [4](https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/year.md) · [5](https://github.com/kepano/40-questions/blob/b6c2b165848ab60a9b3f5dae197e85162cdf222d/decade.md) · [6](https://github.com/kepano/40-questions/tree/b6c2b165848ab60a9b3f5dae197e85162cdf222d)</sub>
 
 ## Acceso, coste y equipo
 

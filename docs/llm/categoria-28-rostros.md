@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `deep-live-cam` | Herramienta de face swap y deepfake en tiempo real a partir de una sola imagen… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `deepface` | Biblioteca Python ligera de reconocimiento facial y análisis de atributos… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `facefusion` | Plataforma para intercambio y mejora de rostros en imágenes y video. | 2 Intermedio | 56 | OpenRAIL-AS (source-available) | alternativa |
-| `insightface` | Proyecto de análisis facial 2D y 3D: detección, reconocimiento y alineación. | 2 Intermedio | 54 | — (sin licencia detectada) | sin grupo |
+| `insightface` | Proyecto de análisis facial 2D y 3D: detección, reconocimiento y alineación. | 2 Intermedio | 54 | MIT para el código, restricciones para datos y modelos (sin licencia detectada) | sin grupo |
 | `liveportrait` | Sistema eficiente para animar retratos estáticos, transfiriendo el movimiento… | 3 Avanzado | 50 | MIT (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -65,14 +65,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### InsightFace (`insightface`)
 
-- **Repo:** https://github.com/deepinsight/insightface · — · nivel 2 · 54/100
+- **Repo:** https://github.com/deepinsight/insightface · MIT para el código, restricciones para datos y modelos · nivel 2 · 54/100
 - **Qué es:** InsightFace, proyecto de análisis facial 2D y 3D mantenido por Jia Guo y Jiankang Deng. El código es MIT, pero los datos de entrenamiento y los modelos entrenados con ellos son solo para investigación no comercial; GitHub no detecta…
 - **Cuándo elegirlo:** Casos: Estudiar alineación facial; Evaluar detección en un dataset de prueba.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; runtime ONNX; modelos con licencia adecuada; datos autorizados; hardware prerequisites; API de IA: no; Python; runtime ONNX; modelos con licencia adecuada; datos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/deepinsight/insightface/blob/master/python-package/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta detección sobre una imagen propia y revisa resultados antes de usar comparaciones Éxito: Puedes identificar modelo, backend y caras detectadas
 - **Combina con:** `facefusion`, `deep-live-cam`, `liveportrait`, `deepface`
-- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Los pesos no permiten uso comercial. La licencia de código y modelos es distinta incluso en descargas automáticas; el paquete actual ofrece base y GUI con dependencias diferentes.
+- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Los pesos no permiten uso comercial. Revisión de licencia del 14 de diciembre de 2026. El proyecto declara MIT para el código. La licencia de código y modelos es distinta incluso en descargas automáticas; el paquete actual ofrece base y GUI con dependencias diferentes.
 
 ### LivePortrait (`liveportrait`)
 

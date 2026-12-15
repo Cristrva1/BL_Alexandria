@@ -257,7 +257,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### LobeHub (`lobehub`)
 
 - **Repo:** https://github.com/lobehub/lobehub · LobeHub Community License (Apache-2.0 + condiciones) · nivel 2 · 70/100 · alternativa en «Interfaces de chat con LLM»
-- **Qué es:** Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO…
+- **Qué es:** Plataforma de agentes de LobeHub, antes Lobe Chat. La licencia comunitaria se basa en Apache 2.0 con condiciones adicionales. El texto distingue el uso comercial del programa sin modificar del desarrollo y distribución de obras derivadas…
 - **Cuándo elegirlo:** Casos: Organizar agentes para tareas de equipo; Conectar un agente de código a un espacio de trabajo.
 - **Requisitos:** nivel 2: preparación sencilla, varios servicios con Docker Compose; Docker y Compose; modelo; servicios de la ruta elegida; hardware prerequisites; API de IA: depends; Docker y Compose; modelo; servicios de la ruta elegida.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/lobehub/lobehub/blob/canary/README.md
@@ -400,7 +400,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jessepinkman9900/claude-second-brain · MIT · nivel 2 · 40/100
 - **Qué es:** Una plantilla de bóveda de Obsidian con búsqueda local e instrucciones para Claude Code.
-- **Cuándo elegirlo:** Quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
+- **Cuándo elegirlo:** Quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git. Evítalo si necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP), requiere programar con él; JavaScript, package.json; API de IA: no; Claude Code, Obsidian y una bóveda nueva; consulta la guía para qmd y dependencias..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md
 - **Primera prueba propuesta (no ejecutada):** Prepara una bóveda desechable con tres notas y siembra una consulta a partir del ejemplo. Éxito: De las tres notas de prueba, el asistente identifica la que contiene el dato y muestra su archivo de origen.

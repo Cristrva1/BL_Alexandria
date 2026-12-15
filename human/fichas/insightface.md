@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 30.2k | — | Python | 2026-11-10 |
+| 30.2k | MIT para el código, restricciones para datos y modelos | Python | 2026-11-10 |
 
 **Ejecución** 🏠 local · **Rol** 📚 librería/SDK · **Setup** 🟡 medio
 
@@ -35,11 +35,11 @@ Se usa mediante el paquete Python `insightface` (que descarga los modelos autom�
 | [LivePortrait](liveportrait.md) | Detección y recorte facial. (combinación por arquitectura) | Viene como dependencia en la ruta por defecto. |
 | [DeepFace](deepface.md) | Combinación recíproca: DeepFace lo enlaza como «El modelo de reconocimiento Buffalo_L que envuelve DeepFace procede de InsightFace». | Orden indicado desde DeepFace: Instala DeepFace; después usa `model_name="Buffalo_L"` (revisa la licencia de los pesos de InsightFace). |
 
-**Notas:** Sin alternativas declaradas. Los pesos no permiten uso comercial.
+**Notas:** Sin alternativas declaradas. Los pesos no permiten uso comercial. Revisión de licencia del 14 de diciembre de 2026. El proyecto declara MIT para el código. Reserva los datos de entrenamiento anotados y los modelos entrenados con ellos para investigación no comercial, también en las descargas automáticas.
 
 Estado en GitHub: activo · último push 2026-10-19 · última versión publicada model-zoo (2026-09-03) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/deepinsight/insightface/blob/master/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/deepinsight/insightface/blob/master/README.md) · [2](https://github.com/deepinsight/insightface/blob/c6c3af7bd2d0a0bf4b78c78437357f3521aa5d52/README.md#L38-L44)</sub>
 
 ## Acceso, coste y equipo
 

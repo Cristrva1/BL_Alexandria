@@ -721,13 +721,13 @@ role=skill · exec=cloud · setup=easy · mcp=False · prov=xai · tags=metodolo
 **Qué es:** Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar.
 **Stack:** Claude Code;  Grok CLI instalado y autenticado;  Node.js
 **Acceso y costes:**
-- API de IA: API: por confirmar. Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor
+- API de IA: API de IA opcional. El complemento requiere una sesión de Grok CLI además de Claude Code. La herramienta de Grok admite inicio de sesión en el navegador y una clave de API como alternativa. La ruta documentada del complemento parte de una sesión iniciada.
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
-- Modelos locales: La función básica no necesita un modelo. Se elimina la falsa compatibilidad con Codex: se menciona como inspiración. La forma de cobro y API de Grok no queda resuelta por el README
-- Coste: El coste depende del proveedor o la ruta. Necesitas acceso a Grok CLI además de Claude Code; confirmar las condiciones de esa cuenta en el portal del proveedor
-- Equipo: Preparación según la ruta elegida. Claude Code;  Grok CLI instalado y autenticado;  Node.js
+- Modelos locales: La función básica no necesita un modelo. El complemento local transmite la consulta y el código que lea Grok al servicio de xAI.
+- Coste: El coste depende del proveedor o la ruta. Revisa el acceso de Grok CLI y los límites de ambas cuentas. Una suscripción a Claude Code no incluye el consumo de Grok.
+- Equipo: Preparación según la ruta elegida. Claude Code, Grok CLI autenticado y Node.js.
 **Repo:** https://github.com/zachdunn/grok-plugin-claude-code
 
 **Instalación** [+]:
@@ -739,8 +739,8 @@ role=skill · exec=cloud · setup=easy · mcp=False · prov=xai · tags=metodolo
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión
+**Evita si:** solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes
 **Primera prueba propuesta:** Ejecuta la comprobación setup del plugin antes de delegar una tarea de prueba
 **Qué comprobar:** El diagnóstico confirma que puede localizar y utilizar el CLI de Grok
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -802,7 +802,7 @@ Seguir la instalación original: https://humansmd.dev/
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** repites las mismas preferencias al abrir sesiones en clientes compatibles
+**Elige si:** quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles
 **Evita si:** necesitas imponer permisos de acceso mediante una política técnica
 **Primera prueba propuesta:** Crea un perfil con una sola preferencia ficticia y abre una nueva sesión.
 **Qué comprobar:** Al abrir otra sesión, el asistente identifica la única preferencia ficticia que escribiste sin que la repitas.

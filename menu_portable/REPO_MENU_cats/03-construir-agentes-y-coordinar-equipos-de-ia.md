@@ -326,8 +326,8 @@ role=library · exec=cloud · setup=easy · mcp=False · prov=— · tags=automa
 - API de IA: Depende de la ruta elegida. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelos locales documentados. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración
+- Antigravity: Dentro del agente: skills o instrucciones
+- Modelos locales: Modelos locales documentados. Algunas configuraciones de CrewAI admiten un modelo local. La conexión del agente de programación es independiente del modelo de ejecución.
 - Coste: El coste depende del proveedor o la ruta. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte
 - Equipo: Preparación según la ruta elegida. Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio
 **Repo:** https://github.com/crewAIInc/crewAI
@@ -447,13 +447,13 @@ role=library · exec=hybrid · setup=medium · mcp=False · prov=—
 **Qué es:** Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.
 **Stack:** TypeScript, package.json
 **Acceso y costes:**
-- API de IA: API de IA necesaria. La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo.
+- API de IA: API de IA opcional. El ejemplo con Ollama usa un servidor en el equipo sin clave de un proveedor remoto. Los proveedores alojados y AI Gateway requieren su propia autenticación.
 - Claude Code: Integración no documentada
 - Codex: Integración no documentada
 - Antigravity: Integración no documentada
-- Modelos locales: Ejecución con modelos locales por confirmar. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
-- Coste: Consumo de APIs o servicios. La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento.
-- Equipo: Equipo normal; revisar dependencias. Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional.
+- Modelos locales: Modelos locales documentados. La guía incluye modelos servidos localmente con Ollama, LM Studio, llama.cpp o vLLM a través de la interfaz de chat de OpenAI. Elige un modelo compatible con las herramientas y el tamaño de contexto que necesita el agente.
+- Coste: El coste depende del proveedor o la ruta. Puedes usar un servidor propio. Los servicios de modelos, alojamiento y almacenamiento se cobran según el proveedor elegido.
+- Equipo: Memoria y GPU según el modelo. Node.js con npm. En la ruta local, revisa memoria y contexto del modelo. Con un proveedor alojado, comprueba las credenciales.
 **Repo:** https://github.com/vercel/eve
 
 **Instalación** [?]:
@@ -562,8 +562,8 @@ npm run dev -- --port 3017
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo separar casos claros y dudosos en una demostración con datos ficticios
+**Evita si:** necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado
 **Primera prueba propuesta:** Abre la aplicación y usa primero 10s replay sobre la grabación incluida
 **Qué comprobar:** Ves la demostración grabada sin lanzar una clasificación nueva
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -787,8 +787,8 @@ cd ..
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres estudiar cómo varios modelos valoran y resumen sus respuestas
+**Evita si:** necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo
 **Primera prueba propuesta:** Envía una pregunta acotada y compara las respuestas y las revisiones entre modelos
 **Qué comprobar:** Se distinguen propuestas iniciales, evaluaciones y síntesis final
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -850,8 +850,8 @@ pip install --upgrade metagpt
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software
+**Evita si:** tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes
 **Primera prueba propuesta:** Pide el diseño de una lista de tareas mínima y revisa requisitos y estructura antes del código
 **Qué comprobar:** Obtienes artefactos separados que puedes revisar y corregir
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -979,8 +979,8 @@ git clone https://github.com/FoundationAgents/OpenManus.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework
-**Evita si:** necesitas una herramienta estable y auditada para datos sensibles
+**Elige si:** quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas
+**Evita si:** el requisito principal es coordinar una investigación larga con varias etapas y entregables
 **Primera prueba propuesta:** Crea el entorno con uv según el README, configura la clave del modelo en config.toml y lanza una tarea pequeña de búsqueda.
 **Qué comprobar:** El agente completa los pasos visibles en consola y deja el resultado en el espacio de trabajo.
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -1116,9 +1116,9 @@ role=library · exec=hybrid · setup=easy · mcp=False · prov=openai,anthropic,
 **Acceso y costes:**
 - API de IA: Depende de la ruta elegida. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados
 - Claude Code: Dentro del agente: skills o instrucciones
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelo local no documentado. El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración no documentada
+- Modelos locales: Modelo local no documentado. Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo.
 - Coste: El coste depende del proveedor o la ruta. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados
 - Equipo: Preparación según la ruta elegida. Node.js; proyecto TypeScript; paquete del proveedor
 **Repo:** https://github.com/vercel/ai

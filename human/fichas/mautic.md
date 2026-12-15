@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y publica versiones activas (7.2 en 2026); también existen pruebas alojadas por terceros.
+Plataforma de automatización de marketing para gestionar contactos, segmentos y campañas. El archivo de licencia de Mautic permite elegir la versión 3 de la GPL o una versión posterior.
 
 ## ¿Qué hace?
 
@@ -26,7 +26,7 @@ Crea campañas de marketing integradas y multicanal con segmentación y automati
 
 ## ¿Cómo lo hace?
 
-Es una aplicación PHP que se instala con Composer siguiendo la documentación de línea de comandos (o descargando el paquete), con requisitos y versiones soportadas publicados en su documentación; el repositorio incluye configuración DDEV para desarrollo local. Necesita un servidor web con PHP y una base de datos MySQL/MariaDB [DATO NO VERIFICADO: versiones exactas] y tareas cron para procesar segmentos y campañas.
+Mautic funciona en un servidor web con PHP y una base de datos. Para la serie 7, la página de versiones indica PHP 8.2 a 8.5 y un mínimo de MySQL 8.4 o MariaDB 10.11.0. Los segmentos y campañas se procesan mediante tareas programadas. Los requisitos pueden cambiar entre versiones principales.
 
 ## ¿Con qué otros repos se combina?
 
@@ -40,7 +40,7 @@ Es una aplicación PHP que se instala con Composer siguiendo la documentación d
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada 7.2.2 (2026-10-26) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mautic/mautic/blob/7.x/README.md) · [2](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mautic/mautic/blob/7.x/README.md) · [2](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic) · [3](https://github.com/mautic/mautic/blob/1beda9a7e7a0134912a953c281fcc329cbefa215/LICENSE.txt#L5-L8) · [4](https://mautic.org/releases/) · [5](https://mautic.org/mautic-requirements/)</sub>
 
 ## Acceso, coste y equipo
 

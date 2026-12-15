@@ -49,12 +49,12 @@ Estado en GitHub: activo · último push 2026-11-08 · última versión publicad
 | API de IA | API de IA opcional. Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies |
 | Claude Code | Integración documentada por el proyecto |
 | Codex | Integración documentada por el proyecto |
-| Antigravity | Compatibilidad por confirmar |
+| Antigravity | Integración no documentada |
 | Modelos locales | La función básica no necesita un modelo. El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial |
 | Coste | El coste depende del proveedor o la ruta. Varias rutas no usan claves; transcripción puede requerir Groq u OpenAI y otros canales usan servicios, sesiones o proxies |
 | Equipo | Preparación según la ruta elegida. Agente con terminal; uv; sesiones de sitios solo cuando corresponda |
 
-El paquete homónimo de PyPI no es este proyecto; usa la dirección GitHub del instalador oficial
+El proyecto identifica varios asistentes de terminal. La documentación revisada no indica una ruta específica para Antigravity. Conserva la precaución del autor sobre el paquete homónimo de PyPI.
 
 ## Cómo empezar
 
@@ -118,7 +118,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 

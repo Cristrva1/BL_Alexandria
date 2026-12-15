@@ -132,7 +132,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/raiyanyahya/how-to-train-your-gpt · MIT · nivel 1 · 42/100
 - **Qué es:** Libro de texto interactivo (MIT) de @raiyanyahya para construir, entrenar y ejecutar un modelo de lenguaje moderno desde cero. El autor declara que lo escribió para aprender y que usó IA para entender y verificar conceptos, así que…
-- **Cuándo elegirlo:** Casos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños.
+- **Cuándo elegirlo:** Quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje. Evítalo si necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento; hardware prerequisites; API de IA: no; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/raiyanyahya/how-to-train-your-gpt/blob/master/README.md
 

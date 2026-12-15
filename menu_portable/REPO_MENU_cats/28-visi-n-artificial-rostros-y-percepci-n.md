@@ -489,8 +489,8 @@ git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose
+**Evita si:** vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones
 **Primera prueba propuesta:** Procesa una imagen de muestra y revisa puntos de articulación visibles y ocultos
 **Qué comprobar:** Puedes identificar fallos de pose
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -641,8 +641,8 @@ docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena
+**Evita si:** necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans
 **Primera prueba propuesta:** Prepara la demo de un clip corto y revisa trayectoria y articulaciones reconstruidas
 **Qué comprobar:** Puedes distinguir estimación visual de una medición real
 Revisión documental individual; instalación no ejecutada por Alexandría.

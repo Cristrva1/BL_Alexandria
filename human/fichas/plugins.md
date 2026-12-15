@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Repositorio oficial de Cursor con plugins para herramientas de desarrollo, frameworks y productos SaaS. GitHub no detecta licencia de repositorio.
+Catálogo oficial de Cursor con complementos propios y de terceros para herramientas de desarrollo, bibliotecas y servicios en línea.
 
 ## ¿Qué hace?
 
@@ -34,11 +34,11 @@ Cada plugin es un directorio con su manifiesto `.cursor-plugin/plugin.json` que 
 | [Agent Skills (Addy Osmani)](agent-skills.md) | Skills de ingeniería con guía de instalación para Cursor. | Sigue la sección de Cursor. |
 | [wshobson/agents](wshobson-agents.md) | Catálogo de plugins con marketplace para Cursor. | Instala desde su marketplace. |
 
-**Notas:** Sin licencia declarada en la raíz; revisa la de cada plugin de terceros.
+**Notas:** Revisa las condiciones particulares de la carpeta del complemento antes de incorporarlo. Revisión de licencia del 14 de diciembre de 2026. Cursor declara MIT en el README del catálogo. Los complementos de terceros pueden incluir su propio archivo de licencia.
 
 Estado en GitHub: activo · último push 2026-11-15 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/cursor/plugins/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/cursor/plugins/blob/main/README.md) · [2](https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L387-L389) · [3](https://github.com/cursor/plugins/blob/4d99b0d5c119e2fed3ae9bc64f5430d3653328a1/README.md#L336-L361)</sub>
 
 ## Acceso, coste y equipo
 

@@ -5,7 +5,7 @@
  "repos": {
   "humanizer": {
    "que_es": "Skill de escritura de código abierto (MIT) de blader que hace que un texto escrito por IA suene a persona sin cambiar su contenido. El README lleva un patrocinio.",
-   "que_hace": "Reescribe borradores eliminando las marcas de escritura de IA descritas en la guía «Signs of AI writing» de Wikipedia: entusiasmo vacío, emojis, fórmulas y estructuras repetidas. Se invoca con `/humanizer`. Edita para lectores humanos, no para burlar detectores de IA; según su README, en una prueba ciega los jueces prefirieron su versión 16 de 16 veces [DATO NO VERIFICADO: prueba del propio proyecto].",
+   "que_hace": "Revisa borradores para reducir fórmulas repetidas, entusiasmo vacío y otros rasgos señalados por la guía de estilo que utiliza el proyecto. El README cita una comparación comunitaria a ciegas en la que evaluadores de IA prefirieron una reescritura anterior en 16 de 16 comparaciones. Todos los jueces pertenecían a una misma familia de modelos. El resultado no establece una preferencia de lectores humanos.",
    "como_lo_hace": "Es un conjunto de instrucciones para agentes (formato skill). Se instala como plugin de Claude Code (`/plugin marketplace add blader/humanizer`, requiere Claude Code 2.1.142+) o con `npx skills add blader/humanizer --global --agent claude-code` o `--agent codex`.",
    "combina_con": [
     {
@@ -31,7 +31,8 @@
    ],
    "notas": "Alternativa (elige una): stop-slop.",
    "fuentes": [
-    "https://github.com/blader/humanizer/blob/main/README.md"
+    "https://github.com/blader/humanizer/blob/main/README.md",
+    "https://github.com/blader/humanizer/blob/a7d8ee075f06e624024beac0d4485b179a5e16ab/README.md#L246"
    ],
    "github": {
     "name_with_owner": "blader/humanizer",
@@ -208,8 +209,8 @@
    "combina_con": [
     {
      "id": "claude-code",
-     "motivo": "Reutilizar las skills y comandos en Claude Code (combinación por arquitectura; [DATO NO VERIFICADO: compatibilidad de los plugins de Cowork con Claude Code]).",
-     "orden_instalacion": "Prueba primero un plugin vertical aislado."
+     "motivo": "Anthropic documenta cómo añadir su catálogo financiero a Claude Code y enumera complementos concretos, entre ellos financial-analysis. El alcance se limita a los complementos indicados para ese cliente.",
+     "orden_instalacion": "Revisa los permisos y los conectores de un único complemento compatible con Claude Code. Usa un ejercicio ficticio y contrasta sus cálculos con resultados conocidos."
     },
     {
      "id": "anthropic-skills",
@@ -224,7 +225,8 @@
    ],
    "notas": "Los conectores de datos de socios requieren licencias propias de esos proveedores.",
    "fuentes": [
-    "https://github.com/anthropics/financial-services/blob/main/README.md"
+    "https://github.com/anthropics/financial-services/blob/main/README.md",
+    "https://github.com/anthropics/financial-services/blob/main/README.md#claude-code"
    ],
    "github": {
     "name_with_owner": "anthropics/financial-services",
@@ -452,7 +454,7 @@
    }
   },
   "minimalist-entrepreneur-skills": {
-   "que_es": "Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`. El repositorio no declara licencia y su último cambio es de abril de 2026.",
+   "que_es": "Colección de habilidades para Claude Code que recoge ideas de The Minimalist Entrepreneur, de Sahil Lavingia.",
    "que_hace": "Guían cada etapa de un negocio pequeño y rentable: encontrar comunidad, validar ideas, definir un MVP, «procesar» el servicio a mano antes de programar, conseguir los primeros clientes, fijar precios, plan de marketing, crecimiento sostenible y valores de empresa, cada una con su comando (`/validate-idea`, `/mvp`, `/pricing`…).",
    "como_lo_hace": "Plugin de Claude Code: `/plugin marketplace add slavingia/skills` y `/plugin install minimalist-entrepreneur`, o desde un clon local.",
    "combina_con": [
@@ -472,9 +474,11 @@
      "orden_instalacion": "Define los eventos clave antes de lanzar."
     }
    ],
-   "notas": "Sin licencia declarada: técnicamente no hay permiso explícito de redistribución.",
+   "notas": "Distingue las instrucciones incluidas en el complemento del contenido del libro de referencia. Revisión de licencia del 14 de diciembre de 2026. El manifiesto de Claude declara MIT para el complemento. Esta declaración no acredita los derechos sobre el libro The Minimalist Entrepreneur ni sobre obras citadas.",
    "fuentes": [
-    "https://github.com/slavingia/skills/blob/main/README.md"
+    "https://github.com/slavingia/skills/blob/main/README.md",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/.claude-plugin/plugin.json#L9",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/README.md"
    ],
    "github": {
     "name_with_owner": "slavingia/skills",

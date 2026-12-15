@@ -66,15 +66,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Los agentes de IA y flujos RAG de Kestra pueden apuntar a un proveedor de modelos local para no enviar datos a una API externa (combinación por arquitectura; el proveedor exacto depende del plugin de IA) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; desde Kestra en Docker usa la dirección del host."
+     "motivo": "El complemento oficial de IA de Kestra incluye un proveedor Ollama para conversar con un modelo o convertir textos en vectores. La documentación requiere un servidor accesible y un modelo identificado.",
+     "orden_instalacion": "Revisa la versión mínima del complemento y qué modelo está disponible para la tarea. La compatibilidad está documentada, sin prueba local."
     }
    ],
    "notas": "Alternativas (elige una): windmill, trigger-dev. El arranque rápido monta `/var/run/docker.sock` como root: úsalo solo en entornos de prueba.",
    "fuentes": [
     "https://github.com/kestra-io/kestra/blob/develop/README.md",
     "https://kestra.io/plugins/plugin-jdbc-duckdb",
-    "https://kestra.io/docs/ai-tools/mcp-server"
+    "https://kestra.io/docs/ai-tools/mcp-server",
+    "https://kestra.io/plugins/plugin-ai/provider/io.kestra.plugin.ai.provider.ollama"
    ],
    "github": {
     "name_with_owner": "kestra-io/kestra",
@@ -375,15 +376,17 @@
     },
     {
      "id": "coolify",
-     "motivo": "Plataforma autoalojada para desplegar y actualizar los contenedores de una instancia propia (combinación por arquitectura).",
-     "orden_instalacion": "Coolify en el servidor; después sigue la guía de autoalojamiento de Fluxer [DATO NO VERIFICADO: compatibilidad directa con Coolify]."
+     "motivo": "Fluxer permite alojar una instancia en un contenedor. Coolify despliega imágenes Docker. El punto común es la imagen y la propuesta requiere adaptar su configuración.",
+     "orden_instalacion": "Compara los volúmenes, las variables y los puertos de la guía de Fluxer con la configuración de Coolify. Antes de usar datos reales, comprueba que una instancia de prueba conserva los datos al reiniciarla."
     }
    ],
    "notas": "La AGPL obliga a publicar tus cambios si ofreces una versión modificada como servicio.",
    "fuentes": [
     "https://github.com/fluxerapp/fluxer/blob/main/README.md",
     "https://docs.fluxer.com/http-api/",
-    "https://docs.fluxer.com/gateway/overview/"
+    "https://docs.fluxer.com/gateway/overview/",
+    "https://github.com/fluxerapp/fluxer/blob/main/README.md#self-hosting",
+    "https://coolify.io/docs/applications/deployments/docker-image"
    ],
    "github": {
     "name_with_owner": "fluxerapp/fluxer",
@@ -534,14 +537,17 @@
     },
     {
      "id": "cal.diy",
-     "motivo": "Existe una integración oficial con Cal.com; cal.diy es su edición comunitaria, así que la compatibilidad con una instancia propia está [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia de cal.diy accesible por internet y token de API antes de configurar la integración."
+     "motivo": "El conector de Botpress para Cal.com utiliza la API alojada de Cal.com. Una instalación propia de cal.diy exigiría una adaptación para el servidor de destino. La integración publicada no acredita compatibilidad directa.",
+     "orden_instalacion": "Antes de elegir esta combinación, comprueba la API y la autenticación de la edición instalada. No se validó una adaptación."
     }
    ],
    "notas": "La ficha del catálogo debe entenderse como herramientas para Botpress Cloud, no como plataforma autoalojada.",
    "fuentes": [
     "https://github.com/botpress/botpress/blob/master/readme.md",
-    "https://github.com/botpress/botpress/tree/master/integrations"
+    "https://github.com/botpress/botpress/tree/master/integrations",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5"
    ],
    "github": {
     "name_with_owner": "botpress/botpress",
@@ -630,7 +636,7 @@
   "appsmith": {
    "que_es": "Plataforma low-code de código abierto (Apache 2.0) para desarrollar, desplegar y mantener aplicaciones internas, de Appsmith Inc. Se usa en su nube o autoalojada y publica versiones con frecuencia.",
    "que_hace": "Permite construir dashboards, paneles de administración, vistas «customer 360», automatización de TI y herramientas de gestión de servicios conectando bases de datos y APIs con componentes visuales y JavaScript. Ofrece plantillas y un portal comunitario, y presenta Appsmith Agents para integrar modelos de IA con datos privados dentro de las herramientas del equipo.",
-   "como_lo_hace": "Se instala principalmente con Docker (imagen `appsmith/appsmith-ce`) o Kubernetes siguiendo sus guías; también puede usarse Appsmith Cloud. GitHub muestra un monorepo con TypeScript y JavaScript en el frontend y Java en el backend. Las apps se conectan a fuentes como PostgreSQL mediante consultas configuradas en el editor [DATO NO VERIFICADO: base de datos interna que usa la imagen].",
+   "como_lo_hace": "El editor conecta las aplicaciones con sus fuentes de datos mediante consultas. El despliegue predeterminado de Docker incluye MongoDB, Redis y PostgreSQL en el contenedor de Appsmith. Estos servicios internos cumplen una función distinta de las bases de datos que el usuario conecta a cada aplicación.",
    "combina_con": [
     {
      "id": "supabase",
@@ -653,7 +659,10 @@
     "https://github.com/appsmithorg/appsmith/blob/release/README.md",
     "https://docs.appsmith.com/connect-data/reference/querying-postgres",
     "https://docs.appsmith.com/advanced-concepts/version-control-with-git",
-    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key"
+    "https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan?downgrade-plan-type=remove-license-key",
+    "https://docs.appsmith.com/getting-started/setup/installation-guides/docker",
+    "https://docs.appsmith.com/getting-started/setup/deployment-architecture",
+    "https://github.com/appsmithorg/appsmith/blob/b43b85f799954b352b0a06a55bc78bdd918e767c/deploy/docker/base.dockerfile#L71"
    ],
    "github": {
     "name_with_owner": "appsmithorg/appsmith",
@@ -682,14 +691,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Usar un modelo local para los agentes si Budibase permite un proveedor compatible con OpenAI en tu edición (combinación por arquitectura) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; configura el proveedor de IA en Budibase si tu versión lo permite."
+     "motivo": "Budibase admite modelos con una API compatible con OpenAI. Ollama cubre parte de esa API. Es una opción por estudiar para agentes, con compatibilidad sujeta a la función, el modelo y la edición de Budibase.",
+     "orden_instalacion": "Comprueba que tu edición incluye agentes y que ambas herramientas admiten las funciones que necesitas. No se probó la conexión."
     }
    ],
    "notas": "Alternativas (elige una): appsmith, tooljet, nocodb. Comprueba qué funciones de IA o administración caen en la licencia de pago.",
    "fuentes": [
     "https://github.com/Budibase/budibase/blob/master/README.md",
-    "https://docs.budibase.com/docs/postgresql"
+    "https://docs.budibase.com/docs/postgresql",
+    "https://docs.budibase.com/docs/agents-config",
+    "https://docs.ollama.com/api/openai-compatibility"
    ],
    "github": {
     "name_with_owner": "Budibase/budibase",

@@ -4,6 +4,12 @@
 
 > Guía y curso práctico sobre "ingeniería de contexto", es decir, llenar la ventana de contexto con la información justa que el modelo necesita para el siguiente paso.
 
+## Cuándo elegir esta ficha
+
+El propio repositorio presenta el curso como obra en construcción. La amplitud de un temario no demuestra la eficacia de todos sus métodos y 12 Factor Agents ofrece una introducción más breve.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/jasontang-ai/Context-Engineering) · [Fuente 2](https://github.com/humanlayer/12-factor-agents)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 9.3k | MIT | Python | 2026-06-23 |
@@ -20,7 +26,7 @@ Guía y curso en construcción (MIT) sobre 'ingeniería de contexto', inspirada 
 
 ## ¿Qué hace?
 
-Propone un recorrido desde primeros principios: prompts atómicos, few-shot, memoria, sistemas multiagente, 'campos' cognitivos y protocolos. Incluye plantillas, ejemplos y referencias a investigación reciente, como un survey de más de 1.400 artículos. Parte del marco teórico (campos neuronales, 'residuo simbólico') es especulativo y poco contrastado [DATO NO VERIFICADO].
+Relaciona ejemplos de instrucciones, memoria y coordinación de agentes con una revisión bibliográfica sobre ingeniería de contexto. Los campos neuronales y el residuo simbólico forman parte del marco conceptual propuesto por el autor. La revisión bibliográfica enlazada no prueba por sí sola esas interpretaciones.
 
 ## ¿Cómo lo hace?
 
@@ -38,7 +44,7 @@ Contenido en Markdown y notebooks Python, más plantillas reutilizables; no se i
 
 Estado en GitHub: activo · último push 2026-02-27 · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md) · [2](https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L35-L49) · [3](https://github.com/jasontang-ai/Context-Engineering/blob/6158def66a2d2174ed8356cf376e5f44e10d78ea/README.md#L91-L119) · [4](https://arxiv.org/abs/2507.13334)</sub>
 
 ## Acceso, coste y equipo
 
@@ -93,7 +99,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios | necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta |
 
 **Limitaciones:** El curso está en construcción y declara comandos para Claude Code y Codex; los resultados de artículos citados no validan por sí solos todas sus propuestas
 

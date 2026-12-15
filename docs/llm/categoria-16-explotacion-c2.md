@@ -27,7 +27,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `evilginx2` | Proxy de phishing que captura credenciales y cookies de sesión (bypass MFA) en… | 4 Experto | 54 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `mythic` | Framework C2 colaborativo con UI: agentes y perfiles C2 se instalan aparte vía… | 4 Experto | 48 | BSD-3-Clause (OSI permisiva) | alternativa |
 | `ligolo-ng` | Túneles de pivoting modernos (agente/proxy) para moverse por redes de un… | 3 Avanzado | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `social-engineer-toolkit` | Toolkit clásico de ingeniería social (TrustedSec): plantillas de phishing y… | 3 Avanzado | 46 | — (sin licencia detectada) | sin grupo |
+| `social-engineer-toolkit` | Toolkit clásico de ingeniería social (TrustedSec): plantillas de phishing y… | 3 Avanzado | 46 | BSD de tres cláusulas con notas del autor (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -137,14 +137,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### SET (`social-engineer-toolkit`)
 
-- **Repo:** https://github.com/trustedsec/social-engineer-toolkit · — · nivel 3 · 46/100
+- **Repo:** https://github.com/trustedsec/social-engineer-toolkit · BSD de tres cláusulas con notas del autor · nivel 3 · 46/100
 - **Qué es:** SET de TrustedSec (licencia en readme/LICENSE; API sin SPDX).
 - **Cuándo elegirlo:** Casos: simulación de phishing interna autorizada; entrenamiento de concienciación.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/trustedsec/social-engineer-toolkit` — fuente: https://github.com/trustedsec/social-engineer-toolkit/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Clona el repo, revisa readme/LICENSE y lanza SET solo contra voluntarios del ejercicio. Éxito: Campaña de lab registrada.
 - **Combina con:** `evilginx2`, `atomic-red-team`
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

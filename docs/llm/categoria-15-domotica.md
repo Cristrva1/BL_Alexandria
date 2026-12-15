@@ -42,7 +42,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/blakeblackshear/frigate · MIT · nivel 3 · 70/100
 - **Qué es:** NVR de código abierto (MIT para código y documentación) de Blake Blackshear; los nombres y el logotipo de Frigate son marcas de Frigate, Inc. Muy maduro y activo, con suscripción opcional Frigate+.
-- **Cuándo elegirlo:** Casos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto.
+- **Cuándo elegirlo:** Necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica. Evítalo si necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python, docker-compose.yml, pyproject.toml; hardware model_dependent; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull ghcr.io/blakeblackshear/frigate:stable` — fuente: https://github.com/blakeblackshear/frigate/blob/dev/docs/docs/frigate/installation.md
 - **Primera prueba propuesta (no ejecutada):** Despliega Frigate con Docker, configura una cámara RTSP y activa la detección de personas. Éxito: La interfaz muestra eventos con instantáneas cuando alguien entra en el plano.

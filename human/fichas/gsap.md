@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 30.6k | — | JavaScript | 2026-06-23 |
+| 30.6k | GSAP Standard No Charge | JavaScript | 2026-06-23 |
 
 **Ejecución** 🏠 local · **Rol** 📚 librería/SDK · **Setup** 🟡 medio
 
@@ -40,11 +40,11 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (13). La lista se
 
 [Babylon.js](babylonjs.md) · [brag](brag.md) · [genjutsu](genjutsu.md) · [gsap-skills](gsap-skills.md) · [huashu-motion](huashu-motion.md) · [HyperFrames](hyperframes.md) · [motion-design-skill](motion-design-skill.md) · [motionmaxxing](motionmaxxing.md) · [openfilm](openfilm.md) · [PixiJS](pixijs.md) · [PlayCanvas Engine](playcanvas.md) · [reveal.js](reveal-js.md) · [zdog](zdog.md)
 
-**Notas:** Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow.
+**Notas:** Alternativas (elige una): animejs. La licencia prohíbe usarla en herramientas visuales de animación sin código que compitan con Webflow. Revisión de licencia del 14 de diciembre de 2026. El README y el paquete remiten a la licencia propia de GSAP. Consulta los usos permitidos y las restricciones sobre herramientas visuales antes de integrar la biblioteca.
 
 Estado en GitHub: activo · último push 2026-11-04 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/greensock/GSAP/blob/master/README.md) · [2](https://gsap.com/standard-license)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/greensock/GSAP/blob/master/README.md) · [2](https://gsap.com/standard-license) · [3](https://gsap.com/community/standard-license/) · [4](https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/README.md#L90-L93) · [5](https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/package.json#L66)</sub>
 
 ## Ver similares
 

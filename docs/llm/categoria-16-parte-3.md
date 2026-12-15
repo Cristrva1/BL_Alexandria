@@ -18,6 +18,27 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ## Fichas
 
+### DefectDojo (`defectdojo`)
+
+- **Repo:** https://github.com/DefectDojo/django-DefectDojo · BSD-3-Clause · nivel 2 · 69/100
+- **Qué es:** Proyecto insignia de OWASP para gestión unificada de vulnerabilidades y seguridad de aplicaciones (ASPM), con edición comunitaria de código abierto.
+- **Cuándo elegirlo:** Casos: centralizar los informes de Semgrep, ZAP y Trivy de un equipo en un único tablero; medir el tiempo de corrección de hallazgos críticos por producto.
+- **Requisitos:** nivel 2: preparación media, varios servicios con Docker Compose; Python, docker-compose.yml, requirements.txt; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/DefectDojo/django-DefectDojo && cd django-DefectDojo && docker compose up` — fuente: https://github.com/DefectDojo/django-DefectDojo/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Clona el repo y levanta la versión de prueba con Docker Compose como indica el README; importa un informe de un escáner propio. Éxito: Ves los hallazgos deduplicados asociados a un producto y a una prueba.
+- **Combina con:** `semgrep`, `zaproxy` [16/pruebas], `trivy` [16/nube-contenedores], `nuclei` [16/pruebas], `dependency-track`, `dependency-check`
+
+### OWASP Threat Dragon (`threat-dragon`)
+
+- **Repo:** https://github.com/OWASP/threat-dragon · Apache-2.0 · nivel 1 · 68/100 · recomendado en «Modelado de amenazas»
+- **Qué es:** Proyecto OWASP de código abierto para modelado de amenazas con diagramas.
+- **Cuándo elegirlo:** Casos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura.
+- **Requisitos:** nivel 1: preparación sencilla; JavaScript, Dockerfile, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `docker pull threatdragon/owasp-threat-dragon:stable` — fuente: https://github.com/OWASP/threat-dragon/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga el instalador de escritorio desde las releases oficiales o la imagen Docker del README y crea un modelo de ejemplo. Éxito: Obtienes un diagrama con amenazas asociadas y un informe exportable.
+- **Combina con:** `asvs` [16/referencias], `cheatsheetseries` [16/referencias], `owasp-top10` [16/referencias]
+- **Alternativas:** `pytm`
+
 ### CodeQL (`codeql`)
 
 - **Repo:** https://github.com/github/codeql · MIT (consultas y bibliotecas); CodeQL CLI con términos propios de GitHub · nivel 2 · 67/100
@@ -206,13 +227,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### HackTricks (`hacktricks`)
 
-- **Repo:** https://github.com/HackTricks-wiki/hacktricks · — · nivel 1 · 61/100
+- **Repo:** https://github.com/HackTricks-wiki/hacktricks · CC BY-NC 4.0 · nivel 1 · 61/100
 - **Qué es:** Wiki de pentest (sin SPDX en API).
 - **Cuándo elegirlo:** Casos: repasar privesc Linux antes de un lab; consultar técnicas AD.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; JavaScript, Dockerfile, docker-compose.yml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/HackTricks-wiki/hacktricks` — fuente: https://github.com/HackTricks-wiki/hacktricks/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre https://book.hacktricks.xyz o `docker compose up` tras clonar. Éxito: Navegas la técnica buscada.
 - **Combina con:** `peass-ng` [16/explotacion-c2], `payloadsallthethings`
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso.
 
 ### awesome-reverse-engineering (`awesome-reverse-engineering`)
 
@@ -260,7 +282,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 - **Repo:** https://github.com/OWASP/www-project-top-10-for-large-language-model-applications · CC-BY-SA-4.0 · nivel 1 · 52/100
 - **Qué es:** Proyecto insignia de OWASP (GenAI Security Project) con los diez riesgos principales de las aplicaciones basadas en modelos de lenguaje.
-- **Cuándo elegirlo:** Casos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente.
+- **Cuándo elegirlo:** Necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje. Evítalo si estás preparando una revisión actual y solo has consultado el archivo antiguo.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python, Gemfile; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Abre la edición vigente en genai.owasp.org y revisa el riesgo de inyección de prompts. Éxito: Obtienes escenarios de ataque y medidas de mitigación.
@@ -369,7 +391,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 - **Repo:** https://github.com/anthropics/defending-code-reference-harness · Apache-2.0 · nivel 2 · 49/100
 - **Qué es:** Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview.
-- **Cuándo elegirlo:** Casos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado.
+- **Cuándo elegirlo:** Estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio. Evítalo si buscas un servicio mantenido o dar por validado un resultado automatizado.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python y Docker para harness aislado; objetivo canary de práctica; hardware prerequisites; API de IA: depends; Claude Code; Python y Docker para harness aislado; objetivo canary de práctica.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/anthropics/defending-code-reference-harness/blob/main/README.md
 
@@ -417,23 +439,25 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### The Sleuth Kit (`sleuthkit`)
 
-- **Repo:** https://github.com/sleuthkit/sleuthkit · — · nivel 3 · 38/100
+- **Repo:** https://github.com/sleuthkit/sleuthkit · Licencias por componente · nivel 3 · 38/100
 - **Qué es:** TSK: toolkit forense de FS (licencias mixtas).
 - **Cuándo elegirlo:** Casos: listar ficheros de una imagen E01/raw de lab; recuperar un fichero borrado de un volume de prueba.
 - **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; C; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/sleuthkit/blob/develop-4.1x/README.md
 - **Primera prueba propuesta (no ejecutada):** Compila/instala según INSTALL.txt y ejecuta `fls` sobre una imagen de laboratorio. Éxito: Listas inodos/nombres de fichero.
 - **Combina con:** `velociraptor`, `volatility3`, `autopsy`
+- **Riesgos y avisos:** Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas….
 
 ### Autopsy (`autopsy`)
 
-- **Repo:** https://github.com/sleuthkit/autopsy · — · nivel 3 · 37/100
+- **Repo:** https://github.com/sleuthkit/autopsy · Apache-2.0 para Autopsy 4 · nivel 3 · 37/100
 - **Qué es:** GUI forense (Apache-2.0 en LICENSE-2.0.txt; API sin SPDX).
 - **Cuándo elegirlo:** Casos: abrir un caso forense de lab; generar timeline de un disco de prueba.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Java; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/sleuthkit/autopsy/blob/develop/README.txt
 - **Primera prueba propuesta (no ejecutada):** Instala el paquete Windows desde el sitio oficial o sigue README.txt y abre un caso de lab. Éxito: UI de Autopsy con el disco cargado.
 - **Combina con:** `hayabusa`, `wazuh` [16/deteccion], `sleuthkit`
+- **Riesgos y avisos:** Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código.
 
 ### OpenCTI (`opencti`)
 

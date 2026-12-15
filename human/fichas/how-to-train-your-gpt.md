@@ -4,6 +4,12 @@
 
 > Guía/tutorial práctico para entrenar un GPT paso a paso, pensado como material de estudio más que como librería de producción.
 
+## Cuándo elegir esta ficha
+
+Su interés está en explicar las piezas de un modelo moderno mediante código comentado. LLMs from Scratch tiene un recorrido secuencial en PyTorch que permite contrastar esas decisiones.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/raiyanyahya/how-to-train-your-gpt) · [Fuente 2](https://github.com/rasbt/LLMs-from-scratch)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 4.2k | MIT | Jupyter Notebook | 2026-06-23 |
@@ -107,7 +113,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje | necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala |
 
 **Limitaciones:** Empieza por el capítulo de setup; los comandos del README ofrecen alternativas y no deben concatenarse como si todas fueran obligatorias
 

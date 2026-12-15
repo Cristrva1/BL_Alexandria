@@ -33,9 +33,11 @@ git clone o pip desde GitHub.
 | [SecLists](seclists.md) | Puede usar SecLists. | Aporta la wordlist. |
 | [ffuf](ffuf.md) | Contrasta con otro fuzzer. | Mismo alcance. |
 
+**Notas:** Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite versiones posteriores. Se conserva la diferencia para consultar al titular antes de elegir otra versión.
+
 Estado en GitHub: activo · último push 2026-11-05 · última versión publicada v0.5.0 (2026-08-14) (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/maurosoria/dirsearch#readme)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/maurosoria/dirsearch#readme) · [2](https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/README.md#L82-L86) · [3](https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L2-L5) · [4](https://github.com/maurosoria/dirsearch/blob/b7c1282a5681cd30840900c43b3cd1b408141151/pyproject.toml#L28)</sub>
 
 ## Ver similares
 

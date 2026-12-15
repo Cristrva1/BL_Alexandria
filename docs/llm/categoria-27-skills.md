@@ -172,7 +172,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/thedaviddias/Front-End-Checklist/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Revisa cinco reglas aplicables a un formulario y anota evidencia y pendientes Éxito: Puedes separar regla cumplida, hallazgo y elemento no aplicable
 - **Combina con:** `claude-code` [20/terminal], `chrome-devtools-mcp` [5/servidores], `modern-web-guidance`
-- **Riesgos y avisos:** El servidor MCP es un servicio alojado de terceros [DATO NO VERIFICADO: política de datos]. Incluye skills y un servidor MCP de referencia; pasar un checklist no equivale a certificar toda la accesibilidad o seguridad de un sitio.
+- **Riesgos y avisos:** La política de privacidad del servicio indica que el cliente de IA envía al servidor MCP alojado las entradas autorizadas, que pueden incluir fragmentos de…. Incluye skills y un servidor MCP de referencia; pasar un checklist no equivale a certificar toda la accesibilidad o seguridad de un sitio.
 
 ### genjutsu (`genjutsu`)
 

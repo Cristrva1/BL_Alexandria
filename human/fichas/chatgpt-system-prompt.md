@@ -6,11 +6,11 @@
 
 ## Cuándo elegir esta ficha
 
-Dejar como consulta histórica con autoría atribuida. Se perdería el enfoque en GPTs concretos. La guía tiene técnicas reproducibles y el segundo archivo aporta amplitud entre herramientas, con procedencia también por verificar.
+El archivo se centra en ejemplos atribuidos a GPT concretos. La colección más amplia de instrucciones de distintas herramientas no resuelve la procedencia de cada texto.
 
 Referencia de consulta del catálogo.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.com/LouisShark/chatgpt_system_prompt/9f6274a26eccebcd279ba2ae3f03bc2658632a31/README.md) · [Fuente 2](https://api.github.com/repos/LouisShark/chatgpt_system_prompt) · [Fuente 3](https://github.com/LouisShark/chatgpt_system_prompt/commit/9f6274a26eccebcd279ba2ae3f03bc2658632a31)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/LouisShark/chatgpt_system_prompt) · [Fuente 2](https://raw.githubusercontent.com/LouisShark/chatgpt_system_prompt/9f6274a26eccebcd279ba2ae3f03bc2658632a31/README.md) · [Fuente 3](https://api.github.com/repos/LouisShark/chatgpt_system_prompt) · [Fuente 4](https://github.com/LouisShark/chatgpt_system_prompt/commit/9f6274a26eccebcd279ba2ae3f03bc2658632a31)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://raw.githubusercontent.co
 
 ## ¿Qué es?
 
-Colección (MIT) de @LouisShark, llamada 'PromptCraft', con system prompts de ChatGPT, de otros productos de IA y de miles de GPTs personalizados. Es activa (último push en noviembre de 2026). Buena parte del contenido se obtuvo por extracción de prompts ajenos, lo que plantea dudas legales y éticas [DATO NO VERIFICADO: estatus de derechos de cada prompt].
+PromptCraft reúne instrucciones atribuidas a ChatGPT, otros productos y asistentes personalizados. La licencia MIT declarada por el repositorio no acredita por sí sola la procedencia, autenticidad o autorización de cada texto externo. Comprueba la fuente original antes de reutilizarlo.
 
 ## ¿Qué hace?
 
@@ -47,7 +47,7 @@ Markdown organizado por GPT y producto, sin código ni instalación. Se consulta
 
 Estado en GitHub: activo · último push 2026-11-09 · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md) · [2](https://github.com/LouisShark/chatgpt_system_prompt/blob/9f6274a26eccebcd279ba2ae3f03bc2658632a31/README.md#L1-L6) · [3](https://github.com/LouisShark/chatgpt_system_prompt/blob/9f6274a26eccebcd279ba2ae3f03bc2658632a31/LICENSE)</sub>
 
 ## Acceso, coste y equipo
 
@@ -102,7 +102,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| estudias cómo se describían asistentes concretos en recopilaciones comunitarias | necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados |
 
 **Limitaciones:** Colección comunitaria educativa; atribuciones o extracciones no son documentación oficial ni garantías sobre productos actuales
 

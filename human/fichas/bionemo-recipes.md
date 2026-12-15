@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 877 | — | Python | 2026-11-14 |
+| 877 | Apache-2.0 con avisos de terceros | Python | 2026-11-14 |
 
 **Ejecución** 🏠 local · **Rol** 📂 catálogo/recurso · **Setup** 🔴 pesado
 
@@ -34,11 +34,11 @@ Cada receta es un contenedor Docker (`docker build` y `docker run --gpus all …
 | [PyTorch](pytorch.md) | Base de las recetas. | Viene en el contenedor. |
 | [PEFT](peft.md) | Ajuste eficiente con datos propios. (combinación por arquitectura) | Aplica LoRA sobre el checkpoint. |
 
-**Notas:** Sin alternativas declaradas.
+**Notas:** Sin alternativas declaradas. Revisión de licencia del 14 de diciembre de 2026. El README remite al texto Apache 2.0 del proyecto y hay atribuciones separadas para terceros. Las condiciones de datos y pesos se comprueban por separado.
 
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada v3.0.0 (2026-06-24) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md) · [2](https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/README.md#L273-L275) · [3](https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/license.txt) · [4](https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/b6b09395425fc9e7464aff63bec9c076857603fc/LICENSE/third_party.txt)</sub>
 
 ## Acceso, coste y equipo
 

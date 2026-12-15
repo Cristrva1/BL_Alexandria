@@ -4,6 +4,12 @@
 
 > Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y orientación de carrera.
 
+## Cuándo elegir esta ficha
+
+La captura registra cinco cambios en 90 días y un envío el 8 de diciembre. El motivo de inactividad del 5 de diciembre ya no se sostiene. El itinerario sigue siendo una propuesta personal de aprendizaje.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/mtahiraslan/data-analyst-roadmap)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 1.1k | MIT | — | 2026-11-14 |
@@ -94,7 +100,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres ordenar el estudio de hojas de cálculo, SQL, visualización y otras habilidades de análisis | necesitas un curso evaluado o confirmar que cada enlace y requisito profesional está vigente |
 
 **Limitaciones:** Es una ruta basada en experiencia del autor, no una garantía de empleo ni un programa que debas completar entero
 

@@ -32,7 +32,7 @@ Combina llama.cpp con Cosmopolitan Libc para producir un binario portátil. Se d
 
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
-| [Open WebUI](open-webui.md) | Interfaz de chat sobre el servidor local del llamafile (combinación por arquitectura; [DATO NO VERIFICADO: API compatible con OpenAI en la serie 0.10]). | Arranca el llamafile en modo servidor y registra su URL en Open WebUI; vigila el puerto 8080. |
+| [Open WebUI](open-webui.md) | La guía de llamafile describe un servidor con chat compatible con OpenAI. Open WebUI permite añadir proveedores con esa interfaz. La propuesta depende de las rutas que exponga el ejecutable elegido. | Comprueba que tu compilación responde en /v1/chat/completions. Registra la URL base accesible desde Open WebUI y prueba una conversación con el modelo seleccionado. |
 | [AnythingLLM](anything-llm.md) | Usar el llamafile como LLM de un espacio de documentos (combinación por arquitectura, vía endpoint compatible con OpenAI). | Llamafile en marcha; configúralo como proveedor genérico OpenAI en AnythingLLM. |
 | [LibreChat](librechat.md) | Endpoint personalizado en LibreChat (combinación por arquitectura). | Igual que arriba. |
 
@@ -40,7 +40,7 @@ Combina llama.cpp con Cosmopolitan Libc para producir un binario portátil. Se d
 
 Estado en GitHub: activo · último push 2026-11-09 · última versión publicada 0.10.6 (2026-09-15) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mozilla-ai/llamafile/blob/main/README.md) · [2](https://docs.mozilla.ai/llamafile)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/mozilla-ai/llamafile/blob/main/README.md) · [2](https://docs.mozilla.ai/llamafile) · [3](https://docs.mozilla.ai/llamafile/using-llamafile/api) · [4](https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible/)</sub>
 
 ## Ver similares
 

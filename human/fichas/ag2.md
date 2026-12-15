@@ -31,14 +31,14 @@ Python 3.11+ (`pip install ag2[openai]`; también hay extras `anthropic`, `gemin
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
 | [Ollama](ollama.md) | Modelos locales mediante el extra `ag2[ollama]`. | Ollama primero; instala el extra. |
-| [langfuse](langfuse.md) | Trazas (Langfuse documenta AutoGen/AG2) [DATO NO VERIFICADO: vigencia con la API de AG2 1.0]. | Comprueba la compatibilidad con la versión instalada. |
+| [langfuse](langfuse.md) | AG2 permite trazar llamadas al modelo y a herramientas mediante OpenTelemetry. La guía de Langfuse con OpenInference cubre AG2 0.14 y excluye la API 1.0. | Identifica la versión. Para AG2 1.0 consulta TelemetryMiddleware y configura la exportación de trazas a Langfuse. Comprueba una llamada ficticia antes de registrar conversaciones. |
 | [Microsoft Agent Framework](agent-framework.md) | Sucesor de AutoGen por parte de Microsoft; conviene compararlo antes de migrar (combinación por arquitectura). | Elige uno de los dos para proyectos nuevos. |
 
 **Notas:** Se quitó langchain porque no hay integración documentada. Si tu código usa `import autogen`, instala ag2-classic.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.3.2 (2026-11-15) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ag2ai/ag2/blob/main/README.md) · [2](https://langfuse.com/integrations/frameworks/autogen) · [3](https://docs.ag2.ai/latest/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ag2ai/ag2/blob/main/README.md) · [2](https://langfuse.com/integrations/frameworks/autogen) · [3](https://docs.ag2.ai/latest/) · [4](https://docs.ag2.ai/docs/user-guide/telemetry/agent/) · [5](https://langfuse.com/integrations/frameworks/ag2)</sub>
 
 ## Acceso, coste y equipo
 

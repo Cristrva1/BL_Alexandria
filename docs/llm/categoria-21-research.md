@@ -22,7 +22,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `gpt-researcher` | Agente autónomo que investiga en línea y consolida reportes citados y… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | recomendado |
 | `storm` | Sistema de Stanford que investiga un tema en la web y escribe un informe largo… | 2 Intermedio | 60 | MIT (OSI permisiva) | alternativa |
 | `local-deep-research` | Agente de investigación que combina buscadores, documentos y modelos locales o… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
-| `autoresearch` | Experimento para iterar sobre entrenamiento de nanochat con un agente de código… | 3 Avanzado | 45 | — (sin licencia detectada) | sin grupo |
+| `autoresearch` | Experimento para iterar sobre entrenamiento de nanochat con un agente de código… | 3 Avanzado | 45 | MIT según README (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -92,8 +92,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### autoresearch (`autoresearch`)
 
-- **Repo:** https://github.com/karpathy/autoresearch · — · nivel 3 · 45/100
-- **Qué es:** autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia).
+- **Repo:** https://github.com/karpathy/autoresearch · MIT según README · nivel 3 · 45/100
+- **Qué es:** Experimento de Andrej Karpathy para investigar de forma automatizada el entrenamiento de nanochat con una GPU.
 - **Cuándo elegirlo:** Casos: Estudiar optimización de entrenamiento; Aprender a registrar experimentos reproducibles.
 - **Requisitos:** nivel 3: preparación media, necesita GPU; GPU NVIDIA; Python 3.10+; uv; agente y presupuesto de cómputo; hardware prerequisites; API de IA: no; GPU NVIDIA; Python 3.10+; uv; agente y presupuesto de cómputo.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/karpathy/autoresearch/blob/master/README.md

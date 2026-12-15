@@ -112,7 +112,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/FlareSolverr/FlareSolverr · MIT · nivel 1 · 53/100
 - **Qué es:** Servidor de código abierto (MIT) mantenido por la comunidad (ngosang y colaboradores), que se usa junto a indexadores multimedia. Activo, aunque depende de que Cloudflare no cambie sus desafíos.
-- **Cuándo elegirlo:** Casos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP….
+- **Cuándo elegirlo:** Necesitas identificar esta dependencia en el inventario de un sistema existente. Evítalo si buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, docker-compose.yml, package.json, requirements.txt; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --restart unless-stopped ghcr.io/flaresolverr/flaresolverr:latest` — fuente: https://github.com/FlareSolverr/FlareSolverr/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta el contenedor con Docker y envía un POST a `http://localhost:8191/v1` con `cmd: request.get` y una URL autorizada. Éxito: Obtienes el HTML de la página y las cookies de la sesión.

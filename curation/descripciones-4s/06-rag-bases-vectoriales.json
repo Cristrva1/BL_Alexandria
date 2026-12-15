@@ -20,8 +20,8 @@
     },
     {
      "id": "langfuse",
-     "motivo": "Observar las llamadas a LLM de los flujos (combinación por arquitectura; [DATO NO VERIFICADO: integración nativa]).",
-     "orden_instalacion": "Langfuse en marcha con claves de proyecto antes de configurarlo."
+     "motivo": "RAGFlow 1.1.0 documenta una integración con Langfuse para rastrear las solicitudes de chat y la generación del modelo. El alcance descrito se limita al chat.",
+     "orden_instalacion": "Usa un proyecto de prueba de Langfuse y configura el seguimiento en RAGFlow. Envía una pregunta ficticia y revisa la traza y el consumo de tokens. Las trazas pueden incluir mensajes e identificadores."
     },
     {
      "id": "paddleocr",
@@ -34,7 +34,8 @@
    "fuentes": [
     "https://github.com/infiniflow/ragflow/blob/main/README.md",
     "https://ragflow.io/docs/dev/deploy_local_llm",
-    "https://ragflow.io/docs/dev/http_api_reference"
+    "https://ragflow.io/docs/dev/http_api_reference",
+    "https://ragflow.io/docs/v1.1.0/tracing"
    ],
    "github": {
     "name_with_owner": "infiniflow/ragflow",

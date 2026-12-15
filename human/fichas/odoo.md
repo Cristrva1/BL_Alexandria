@@ -26,7 +26,7 @@ Incluye apps de CRM, creador de sitios web, eCommerce, inventario, proyectos, fa
 
 ## ¿Cómo lo hace?
 
-Es una aplicación web en Python con un framework propio de módulos («addons») sobre PostgreSQL; la documentación de instalación desde código indica PostgreSQL 13 o superior. Se instala con paquetes, desde el código fuente o en Docker según la guía oficial, o se usa Odoo Online. Expone una API externa (XML-RPC/JSON-RPC) que usan integraciones de terceros, como la pieza `odoo` de Activepieces [DATO NO VERIFICADO: protocolo exacto según versión].
+La aplicación web usa módulos de Python sobre PostgreSQL. La guía de instalación desde código de Odoo 20 exige PostgreSQL 16 o posterior. Para esa edición, Odoo documenta JSON-2 como reemplazo de las interfaces externas XML-RPC y JSON-RPC en desuso. Antes de seleccionar una integración de terceros, confirma qué protocolo admite su versión concreta.
 
 ## ¿Con qué otros repos se combina?
 
@@ -40,7 +40,7 @@ Es una aplicación web en Python con un framework propio de módulos («addons»
 
 Estado en GitHub: activo · último push 2026-11-16 · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/odoo/odoo/blob/20.0/README.md) · [2](https://github.com/odoo/odoo/blob/20.0/LICENSE) · [3](https://www.odoo.com/documentation/19.0/administration/on_premise/source.html) · [4](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/odoo/odoo/blob/20.0/README.md) · [2](https://github.com/odoo/odoo/blob/20.0/LICENSE) · [3](https://www.odoo.com/documentation/19.0/administration/on_premise/source.html) · [4](https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo) · [5](https://github.com/odoo/odoo/blob/1bcd3d7dd296bb72b02d5f07f97d026e1feaeb6d/odoo/release.py#L15) · [6](https://www.odoo.com/documentation/20.0/administration/on_premise/source.html) · [7](https://www.odoo.com/documentation/20.0/developer/reference/external_api.html)</sub>
 
 ## Ver similares
 

@@ -4,6 +4,12 @@
 
 > Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo real para cámaras IP, integrado con Home Assistant.
 
+## Cuándo elegir esta ficha
+
+La ficha de diciembre citaba la versión 0.18.3. La receta de construcción de la 0.18.4 también incluye go2rtc 1.9.14. El aviso oficial sigue sin identificar una versión corregida.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/blakeblackshear/frigate) · [Fuente 2](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-4xp7-86rr-9758) · [Fuente 3](https://github.com/blakeblackshear/frigate/blob/v0.18.4/docker/main/Dockerfile#L66)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 37.5k | MIT | Python | 2026-11-16 |
@@ -99,7 +105,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto | no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones |
+| necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica | necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Grabar personas o espacios ajenos puede estar regulado; revisa la normativa de videovigilancia y privacidad aplicable. Aviso GHSA-4xp7-86rr-9758 (consultado el 5 de diciembre de 2026): la v0.18.3 incluye go2rtc 1.9.14, y una fuente RTSP maliciosa o comprometida puede detener el restreaming; añade solo cámaras de confianza hasta que se publique la corrección.
 

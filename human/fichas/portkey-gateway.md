@@ -36,13 +36,13 @@ Estado en GitHub: activo · último push 2026-11-20 · última versión publicad
 
 | Pregunta | Respuesta |
 |---|---|
-| API de IA | API de IA necesaria. La primera prueba documentada necesita autenticación de un proveedor o de la pasarela del modelo. |
+| API de IA | Depende de la ruta elegida. La pasarela necesita un destino para la inferencia. Los proveedores alojados pueden exigir una clave. El adaptador para Ollama permite elegir un servidor propio y depende de cómo se haya protegido. |
 | Claude Code | Integración no documentada |
 | Codex | Integración no documentada |
 | Antigravity | Integración no documentada |
-| Modelos locales | Ejecución con modelos locales por confirmar. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo. |
-| Coste | Consumo de APIs o servicios. La licencia de código no incluye llamadas a modelos, despliegue ni almacenamiento. |
-| Equipo | Equipo normal; revisar dependencias. Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba. |
+| Modelos locales | Modelos locales documentados. El adaptador de Ollama permite enviar solicitudes a un servidor de modelos propio al que tenga acceso la pasarela. La ubicación de la pasarela también determina por dónde pasan los datos. |
+| Coste | El coste depende del proveedor o la ruta. El coste depende de la pasarela, del servidor que aloja el modelo y de las condiciones de cada proveedor. |
+| Equipo | Equipo normal; revisar dependencias. Node.js con npm o un contenedor compatible. El servidor que ejecuta el modelo debe contar con recursos suficientes. |
 
 Poder usar un agente para instalar código no acredita que su suscripción ejecute esta aplicación.
 
@@ -101,13 +101,15 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-22. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md)
 - [Fuente 2](https://github.com/advisories/GHSA-hhh5-2cvx-vmfp)
 - [Fuente 3](https://github.com/Portkey-AI/gateway/blob/main/LICENSE)
+- [Fuente 4](https://github.com/Portkey-AI/gateway/blob/main/src/providers/ollama/api.ts)
+- [Fuente 5](https://portkey.ai/models/ollama)
 
 ---
 

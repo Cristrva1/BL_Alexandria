@@ -26,7 +26,7 @@ Envía notificaciones por bandeja in-app, email, SMS, push y chat con una sola A
 
 ## ¿Cómo lo hace?
 
-Es un monorepo en TypeScript con API, panel de administración y SDK (incluido `@novu/framework` y componentes para React). Unifica proveedores por canal (por ejemplo SendGrid para email) detrás de un modelo de conversación único. Se usa en Novu Cloud o autoalojado [DATO NO VERIFICADO: requisitos de infraestructura del autoalojamiento, no descritos en el README].
+Organiza la API, el panel y las bibliotecas de TypeScript en un repositorio común. En el ejemplo de alojamiento propio de la edición comunitaria, Docker Compose define Redis, MongoDB, la API, un proceso de trabajo, el servicio de conexiones en tiempo real y el panel. Las necesidades de capacidad dependen del volumen y del entorno.
 
 ## ¿Con qué otros repos se combina?
 
@@ -38,7 +38,7 @@ Es un monorepo en TypeScript con API, panel de administración y SDK (incluido `
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada @novu/framework@v2.14.0 (2026-09-28) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/novuhq/novu/blob/next/README.md) · [2](https://docs.novu.co/platform/quickstart/react) · [3](https://docs.novu.co/platform/integrations/email/sendgrid)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/novuhq/novu/blob/next/README.md) · [2](https://docs.novu.co/platform/quickstart/react) · [3](https://docs.novu.co/platform/integrations/email/sendgrid) · [4](https://github.com/novuhq/novu/blob/c4e31bdd700db94da934be9ac5383a62ec6b7fe0/docker/community/docker-compose.yml)</sub>
 
 ## Acceso, coste y equipo
 

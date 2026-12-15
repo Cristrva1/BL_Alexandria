@@ -20,7 +20,7 @@ Colección (MIT) de @patchy631 con tutoriales y más de 93 proyectos de ingenier
 
 ## ¿Qué hace?
 
-Ofrece proyectos prácticos sobre LLMs, RAG, agentes, MCP (el tema más presente) y aplicaciones multimodales, a menudo con modelos como DeepSeek y herramientas como CrewAI, LlamaIndex o Firecrawl. Sirve como material de aprendizaje por proyectos. El README los califica de 'production-ready' [DATO NO VERIFICADO].
+Reúne proyectos de aprendizaje sobre modelos de lenguaje, búsqueda en documentos, agentes, MCP y aplicaciones multimodales. El autor presenta varios ejemplos como preparados para producción. Esa descripción no acredita por sí misma la seguridad, el rendimiento ni la operación continua de cada proyecto.
 
 ## ¿Cómo lo hace?
 
@@ -39,7 +39,7 @@ Cada proyecto vive en su carpeta con instrucciones y dependencias propias, en su
 
 Estado en GitHub: activo · último push 2026-11-01 · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/patchy631/ai-engineering-hub/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/patchy631/ai-engineering-hub/blob/main/README.md) · [2](https://github.com/patchy631/ai-engineering-hub/blob/042aeb5067384981eeba6a07fa882f436bb1660d/README.md#L15-L25)</sub>
 
 ## Acceso, coste y equipo
 

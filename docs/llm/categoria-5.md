@@ -39,7 +39,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5
 | `mcp-neo4j` | servidores | Servidores experimentales de Neo4j Labs para consultar grafos, memoria y… | 2 Intermedio | 51 | MIT (OSI permisiva) | alternativa |
 | `claude-context` | servidores | Permite que asistentes busquen funciones y conceptos por significado en una… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `ghidramcp` | servidores | Servidor MCP que conecta asistentes con funciones de Ghidra para consultar y… | 2 Intermedio | 41 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `annas-mcp` | servidores | Servidor MCP y CLI de Go para buscar y recuperar documentos desde Anna's… | 2 Intermedio | 38 | — (OSI permisiva) | sin grupo |
+| `annas-mcp` | servidores | Servidor MCP y CLI de Go para buscar y recuperar documentos desde Anna's… | 2 Intermedio | 38 | MIT para el código (OSI permisiva) | sin grupo |
 | `public-apis` | directorios | Directorio que lista por categorías miles de APIs públicas gratuitas para usar… | 1 Básico | 73 | MIT (OSI permisiva) | sin grupo |
 | `awesome-mcp-servers` | directorios | Directorio curado de la comunidad que cataloga por categorías cientos de… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
 | `mcp-for-beginners` | directorios | Curso abierto de Microsoft para aprender MCP con ejemplos en .NET, Java… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
@@ -207,7 +207,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/awslabs/mcp · Apache-2.0 · nivel 2 · 62/100
 - **Qué es:** Conjunto de servidores MCP de código abierto (Apache-2.0) publicado por AWS Labs. Desde mayo de 2026 AWS recomienda para producción el Agent Toolkit for AWS, presentado como sucesor, aunque este repositorio sigue funcionando y aceptando…
-- **Cuándo elegirlo:** Casos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
+- **Cuándo elegirlo:** Mantienes una integración con un servidor de AWS Labs ya identificado. Evítalo si vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Python; API de IA: no; Un cliente MCP compatible y el programa o servicio que va a controlar la herramienta..
 - **Instalación (documentada en la fuente; no ejecutada):** `claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest` — fuente: https://github.com/awslabs/mcp/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Configura el servidor de documentación de AWS con uvx en tu cliente MCP y pregunta por un servicio concreto. Éxito: El agente devuelve fragmentos de la documentación oficial con su enlace.
@@ -300,14 +300,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### annas-mcp (`annas-mcp`)
 
-- **Repo:** https://github.com/iosifache/annas-mcp · — · nivel 2 · 38/100
-- **Qué es:** Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.
+- **Repo:** https://github.com/iosifache/annas-mcp · MIT para el código · nivel 2 · 38/100
+- **Qué es:** Servidor MCP y cliente de terminal de iosifache para consultar libros y artículos de Anna’s Archive.
 - **Cuándo elegirlo:** Casos: Localizar un documento de dominio público; Estudiar una interfaz de búsqueda documental MCP.
 - **Requisitos:** nivel 2: preparación media; Binario oficial para tu sistema; cliente MCP; clave solo para descargas; hardware prerequisites; API de IA: no; Binario oficial para tu sistema; cliente MCP; clave solo para descargas.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/iosifache/annas-mcp/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Busca un documento que puedas utilizar legalmente y revisa los metadatos antes de descargar Éxito: La búsqueda muestra título y origen sin necesitar clave de descarga
 - **Combina con:** `claude-code` [20/terminal], `markitdown` [13/conversion], `docling` [13/conversion]
-- **Riesgos y avisos:** Sin alternativas declaradas. Riesgo legal: descargar obras protegidas puede infringir derechos de autor según tu país. Sin licencia declarada. Configura la ruta absoluta del binario y del directorio de descargas; la herramienta no concede derechos sobre los documentos.
+- **Riesgos y avisos:** Utiliza únicamente documentos a los que tengas derecho de acceso y uso. Revisión de licencia del 14 de diciembre de 2026. Configura la ruta absoluta del binario y del directorio de descargas; la herramienta no concede derechos sobre los documentos.
 
 ### public-apis (`public-apis`)
 
@@ -346,7 +346,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/punkpeye/awesome-mcp-clients · MIT · nivel 1 · 41/100
 - **Qué es:** Lista curada de clientes MCP de @punkpeye. Licencia MIT. Tiene poca actividad (último cambio el 7 de junio de 2026); el propio README remite a glama.ai/mcp/clients para la lista más actual.
-- **Cuándo elegirlo:** Casos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales.
+- **Cuándo elegirlo:** Te interesa una lista comentada de interfaces que pueden actuar como clientes MCP. Evítalo si necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; preferencias de sistema y modelo; hardware prerequisites; API de IA: no; Navegador; preferencias de sistema y modelo.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Compara dos clientes por transportes MCP, autenticación y modelos admitidos Éxito: Puedes elegir un cliente cuyo sistema y conexiones encajen con tu caso

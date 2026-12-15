@@ -141,10 +141,12 @@
      "reciproca_de": "scenejs"
     }
    ],
-   "notas": "Sin alternativas declaradas. Inactivo.",
+   "notas": "Sin alternativas declaradas. Inactivo. Revisión de licencia del 14 de diciembre de 2026. El README y el campo de licencia del paquete de Metafizzy coinciden en MIT.",
    "fuentes": [
     "https://github.com/metafizzy/zdog/blob/master/README.md",
-    "https://zzz.dog"
+    "https://zzz.dog",
+    "https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/package.json#L38",
+    "https://github.com/metafizzy/zdog/blob/dde8684be686bc6d3cbedb6be49875c0a03a14c0/README.md#L104"
    ],
    "github": {
     "name_with_owner": "metafizzy/zdog",

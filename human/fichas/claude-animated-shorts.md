@@ -4,6 +4,12 @@
 
 > Skill de Claude para crear cortos animados por código combinando personajes y escenas con Three.js y Remotion.
 
+## Cuándo elegir esta ficha
+
+El repositorio aporta una guía de producción para cortos con personajes. Dos cambios en la captura son una base insuficiente para afirmar adopción sostenida, eficacia comercial o manipulación de métricas.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/mromidev/claude-animated-shorts)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 3.4k | MIT | TypeScript | 2026-11-14 |
@@ -96,7 +102,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios | necesitas material de terceros listo para publicar o previsiones de audiencia demostrables |
 
 **Limitaciones:** Código y documentos MIT; los frames de referencia son solo para estudio de estilo y no se entregan como assets comerciales reutilizables; viral no es garantía
 

@@ -43,11 +43,11 @@ Se puede clonar y abrir como vault en Obsidian para leer la ayuda sin conexión,
 | [obsidian-skills](obsidian-skills.md) | Las skills enlazan a esta documentación como referencia de sintaxis. (combinación por arquitectura) | Abre el vault de ayuda en local si el agente necesita consultar la sintaxis. |
 | [jsoncanvas](jsoncanvas.md) | Especificación abierta del formato `.canvas` que usa Obsidian Canvas, documentado en la ayuda. | Consulta la especificación cuando necesites leer o generar lienzos fuera de Obsidian. |
 
-**Notas:** Sin alternativas declaradas. Sin licencia explícita.
+**Notas:** La documentación y el programa tienen alcances distintos. Revisión de licencia del 14 de diciembre de 2026. La licencia de la aplicación Obsidian y sus planes de pago no establecen una licencia general para reutilizar los textos o traducciones del repositorio de ayuda. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-12 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/obsidianmd/obsidian-help/blob/master/README.md) · [2](https://obsidian.md/help/)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/obsidianmd/obsidian-help/blob/master/README.md) · [2](https://obsidian.md/help/) · [3](https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/README.md) · [4](https://github.com/obsidianmd/obsidian-help/blob/50c20c5bae8441eb229711dd85c52f9c15f4e4b1/AGENTS.md) · [5](https://github.com/obsidianmd/obsidian-help/tree/50c20c5bae8441eb229711dd85c52f9c15f4e4b1)</sub>
 
 ## Acceso, coste y equipo
 

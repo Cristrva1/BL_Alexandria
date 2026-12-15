@@ -36,12 +36,12 @@ Estado en GitHub: activo · último push 2026-11-22 · última versión publicad
 
 | Pregunta | Respuesta |
 |---|---|
-| API de IA | API de IA opcional. El modo delegado usa el acceso del asistente. Para el modo nativo se configura y autentica un proveedor aparte. |
+| API de IA | API de IA opcional. El modo delegado usa el acceso de tu asistente. El modo nativo permite elegir un proveedor alojado o un servidor local compatible. |
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
 | Antigravity | Integración no documentada |
-| Modelos locales | Ejecución con modelos locales por confirmar. No se ha comprobado una ruta local completa; la ficha se limita al modo delegado. |
-| Coste | El coste depende del proveedor o la ruta. En modo delegado consumes el acceso y los límites de Claude Code o Codex. En modo nativo se configura el proveedor de OCR y su facturación por separado. |
+| Modelos locales | Modelos locales documentados. En el modo nativo, el proyecto documenta Ollama en el equipo como proveedor personalizado compatible con la interfaz de OpenAI. Confirma el modelo y revisa qué otras etapas consultan servicios externos. |
+| Coste | El coste depende del proveedor o la ruta. El modo delegado consume los recursos de tu asistente. El coste del modo nativo depende del proveedor o servidor elegido. |
 | Equipo | Preparación según la ruta elegida. Git 2.41 o superior, la CLI ocr y un cliente apropiado para la ruta delegada. |
 
 La skill delegada está documentada para Claude Code y Codex; esto no otorga una credencial para el modo nativo de OCR.
@@ -101,7 +101,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-22. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
@@ -112,6 +112,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 5](https://github.com/alibaba/open-code-review/releases/tag/v1.14.1)
 - [Fuente 6](https://github.com/alibaba/open-code-review/blob/main/LICENSE)
 - [Fuente 7](https://github.com/alibaba/open-code-review/security/advisories/GHSA-wwg6-qfxw-xffj)
+- [Fuente 8](https://github.com/alibaba/open-code-review/blob/main/pages/src/content/docs/en/configuration.md)
 
 ---
 

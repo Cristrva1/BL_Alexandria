@@ -68,13 +68,13 @@ Grupo **Frameworks de agentes en TypeScript**: AI SDK (Vercel) ocupa la posició
 |---|---|
 | API de IA | Depende de la ruta elegida. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados |
 | Claude Code | Dentro del agente: skills o instrucciones |
-| Codex | Compatibilidad por confirmar |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | Modelo local no documentado. El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación |
+| Codex | Integración documentada por el proyecto |
+| Antigravity | Integración no documentada |
+| Modelos locales | Modelo local no documentado. Las fuentes revisadas no detallan una ruta de inferencia con un modelo en el equipo. |
 | Coste | El coste depende del proveedor o la ruta. El SDK no incluye modelos ni créditos; proveedores, AI Gateway y alojamiento tienen costes separados |
 | Equipo | Preparación según la ruta elegida. Node.js; proyecto TypeScript; paquete del proveedor |
 
-El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación
+El README ofrece una skill para Claude Code; instalarla no paga la inferencia de la aplicación. AI SDK documenta la conexión con Codex mediante HarnessAgent. Las fuentes consultadas no detallan una integración específica de AI SDK con Antigravity.
 
 ## Cómo empezar
 
@@ -147,11 +147,14 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/vercel/ai/blob/main/README.md)
+- [Fuente 2](https://ai-sdk.dev/docs/introduction)
+- [Fuente 3](https://ai-sdk.dev/providers/community-providers/acp)
+- [Fuente 4](https://github.com/vercel/ai)
 
 ---
 

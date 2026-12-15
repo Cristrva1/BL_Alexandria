@@ -93,7 +93,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/paperclipai/paperclip · MIT · nivel 3 · 68/100 · recomendado en «Paneles para coordinar equipos de agentes»
 - **Qué es:** Paperclip, servidor Node.js con interfaz React para orquestar equipos de agentes de IA como si fueran una empresa. Licencia MIT. Creado en marzo de 2026; hay lista de espera para un servicio cloud.
-- **Cuándo elegirlo:** Casos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla.
+- **Cuándo elegirlo:** Necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio. Evítalo si necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas.
 - **Requisitos:** nivel 3: preparación pesada; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba; hardware prerequisites; API de IA: opcional; Node 24.11+; pnpm 9.15+ para desarrollo; agentes configurados; proyecto de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/paperclipai/paperclip.git` — fuente: https://github.com/paperclipai/paperclip/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea una tarea de explicación para un agente y revisa historial y presupuesto antes de activar heartbeats Éxito: Puedes atribuir una ejecución a su tarea, agente y coste registrado

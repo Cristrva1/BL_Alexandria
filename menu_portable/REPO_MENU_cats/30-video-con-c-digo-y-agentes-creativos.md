@@ -56,8 +56,8 @@ Seguir la instalación original: https://github.com/mromidev/claude-animated-sho
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios
+**Evita si:** necesitas material de terceros listo para publicar o previsiones de audiencia demostrables
 **Primera prueba propuesta:** Prepara un plano de pocos segundos y revisa personajes, cámara y tiempos antes de un corto completo
 **Qué comprobar:** Puedes reproducir la escena y contrastarla con el guion
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -116,8 +116,8 @@ npx skills add alchaincyf/huashu-motion
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Prototipar una presentación de producto; Explorar estilos de motion graphics
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos
+**Evita si:** solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion
 **Primera prueba propuesta:** Genera una escena corta y revisa ritmo, títulos y sincronía antes de extender la pieza
 **Qué comprobar:** Puedes identificar decisiones de composición y duración
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -192,7 +192,7 @@ role=skill · exec=local · setup=medium · mcp=False · prov=— · tags=progra
 **Acceso y costes:**
 - API de IA: API de IA opcional. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia
 - Claude Code: Dentro del agente: skills o instrucciones
-- Codex: Compatibilidad por confirmar
+- Codex: Depende del recurso o la configuración
 - Antigravity: Depende del recurso o la configuración
 - Modelos locales: Modelos locales documentados. El autor lo orienta a Claude y advierte diferencias con otros modelos; demos, guías, voz y assets no comparten una licencia única; Kokoro local no sustituye el agente
 - Coste: El coste depende del proveedor o la ruta. Código MIT; prompts y guías actuales CC BY-NC con permiso adicional acotado para crear films; otros usos comerciales pueden requerir licencia

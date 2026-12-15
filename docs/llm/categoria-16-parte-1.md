@@ -122,7 +122,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 - **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 55/100
 - **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
-- **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
+- **Cuándo elegirlo:** Debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico. Evítalo si planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install yara` — fuente: https://github.com/VirusTotal/yara/blob/master/docs/gettingstarted.rst
 - **Primera prueba propuesta (no ejecutada):** Compila YARA siguiendo https://virustotal.github.io/yara/ o usa el paquete del SO, y escanea un fichero de prueba. Éxito: La regla hace match o no según el contenido.
@@ -132,7 +132,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 - **Repo:** https://github.com/rizinorg/rizin · LGPL-3.0 · nivel 3 · 48/100 · alternativa en «Ingeniería inversa y desensambladores»
 - **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
-- **Cuándo elegirlo:** Casos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia.
+- **Cuándo elegirlo:** Necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas. Evítalo si tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Distribución del sistema; binario propio de prueba; hardware prerequisites; API de IA: no; Distribución del sistema; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/rizinorg/rizin` — fuente: https://github.com/rizinorg/rizin/blob/dev/README.md
 - **Primera prueba propuesta (no ejecutada):** Inspecciona secciones e imports de un ejecutable de laboratorio Éxito: Puedes contrastar el formato y las dependencias del ejemplo
@@ -356,7 +356,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### dirsearch (`dirsearch`)
 
-- **Repo:** https://github.com/maurosoria/dirsearch · — · nivel 1 · 58/100 · alternativa en «Fuzzing de rutas y contenido web»
+- **Repo:** https://github.com/maurosoria/dirsearch · GPL-2.0 según README · nivel 1 · 58/100 · alternativa en «Fuzzing de rutas y contenido web»
 - **Qué es:** Dirbuster Python (GPL-2 según README; API sin SPDX).
 - **Cuándo elegirlo:** Casos: enumerar paneles admin en un lab; fuzzear extensiones de ficheros.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
@@ -364,7 +364,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Clona el repo o `pip3 install git+https://github.com/maurosoria/dirsearch.git` y apunta a un lab. Éxito: Lista paths descubiertos.
 - **Combina con:** `seclists` [16/referencias], `ffuf`
 - **Alternativas:** `ffuf`, `feroxbuster`, `gobuster`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización.
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite….
 
 ### feroxbuster (`feroxbuster`)
 
@@ -488,15 +488,15 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Caido (`caido`)
 
-- **Repo:** https://github.com/caido/caido · — · nivel 1 · 39/100 · alternativa en «Proxies de pruebas de aplicaciones web»
-- **Qué es:** Proxy de pentest web propietario (no open source) de Caido Labs. Plan Basic gratuito con límites; Individual, Team y Enterprise de pago.
+- **Repo:** https://github.com/caido/caido · Propietaria de Caido · nivel 1 · 39/100 · alternativa en «Proxies de pruebas de aplicaciones web»
+- **Qué es:** Software propietario de Caido Labs para revisión de aplicaciones web. Las funciones disponibles dependen de las condiciones del plan.
 - **Cuándo elegirlo:** Casos: interceptar tráfico de una app de lab; reproducir requests en un ejercicio web.
 - **Requisitos:** nivel 1: preparación sencilla; Shell; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/caido/caido/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea cuenta en dashboard.caido.io, descarga el cliente Basic y apunta el proxy al lab. Éxito: Tráfico HTTP visible en Caido.
 - **Combina con:** `nuclei`, `ffuf`
 - **Alternativas:** `zaproxy`
-- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Open-core o uso comercial limitado: parte de las funciones o datos son de pago.
+- **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de….
 
 ### httpx (`httpx`)
 
@@ -596,17 +596,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Primera prueba propuesta (no ejecutada):** Compila con `make` tras clonar o usa el paquete, y escanea solo un rango de laboratorio. Éxito: Obtienes puertos abiertos a alta velocidad.
 - **Combina con:** `nmap`, `rustscan`
 - **Riesgos y avisos:** Uso dual: solo contra sistemas propios o con autorización. AGPL: si lo modificas y lo expones en red, debes publicar tus cambios.
-
-### Metasploit Framework (`metasploit`)
-
-- **Repo:** https://github.com/rapid7/metasploit-framework · BSD-3-Clause · nivel 3 · 75/100
-- **Qué es:** Framework de explotación de código abierto (licencia de estilo BSD; ver COPYING) de Rapid7 y la comunidad. Estándar del sector desde hace más de 15 años; Rapid7 vende Metasploit Pro aparte.
-- **Cuándo elegirlo:** Casos: validar en un laboratorio si una vulnerabilidad conocida es explotable; practicar post-explotación y escalada en máquinas vulnerables de entrenamiento.
-- **Requisitos:** nivel 3: preparación media, requiere programar con él, dominio especializado; Ruby, Dockerfile, Gemfile, docker-compose.yml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/rapid7/metasploit-framework/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Instala Metasploit con los instaladores oficiales en una VM de laboratorio y arranca `msfconsole` para buscar un módulo auxiliar de escaneo. Éxito: La consola muestra los módulos disponibles y sus opciones.
-- **Combina con:** `nmap` [16/reconocimiento], `hashcat` [16/pruebas], `john` [16/pruebas], `bloodhound` [16/ad-interno]
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Mantén Metasploit en una VM o laboratorio aislado; los antivirus suelen detectar sus cargas útiles.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

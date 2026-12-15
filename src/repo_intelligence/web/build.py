@@ -6,6 +6,7 @@ import base64
 import hashlib
 import json
 import shutil
+from collections import Counter
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -18,6 +19,7 @@ _TOKEN = "__CATALOG_JSON__"
 # Número estable para no dejar partes de builds anteriores en el ZIP ni en Pages.
 _DETAIL_PARTS = 6
 _INDEX_FIELDS = ("id", "name", "desc")
+_MIN_SHARED_CHARS = 8
 _ASSET_NAMES = ("app.js", "styles.css", "search.js", "decisions.js", "guided.js", "handbook.js", "techniques.js")
 # Binarias Labs brand files, copied as-is (see the brand guide: horizontal logo, isotype, app icon).
 _BRAND_FILES = (
@@ -36,6 +38,46 @@ class QuietHandler(SimpleHTTPRequestHandler):
         return
 
 
+def _detail_payload(repos: list[dict]) -> str:
+    """Agrupa campos afines para gzip y comparte textos entre las seis partes.
+
+    Los primeros dos valores por ficha ya viajan en Inicio. La tabla adicional
+    guarda una vez cada texto largo repetido. "~N" apunta a esa tabla combinada,
+    "~~" escapa el prefijo literal y "~" reserva una celda ausente (distinta de
+    null). Las claves y los demás tipos JSON se conservan.
+    """
+    fields = dict.fromkeys(key for row in repos for key in row if key not in ("name", "desc"))
+    prefix = [value for row in repos for value in (row["name"], row["desc"])]
+    counts: Counter[str] = Counter()
+
+    def count(value):
+        if isinstance(value, str) and len(value) >= _MIN_SHARED_CHARS:
+            counts[value] += 1
+        elif isinstance(value, (list, dict)):
+            for child in value.values() if isinstance(value, dict) else value:
+                count(child)
+
+    for key in fields:
+        for row in repos:
+            count(row.get(key))
+    refs = {value: f"~{i}" for i, value in enumerate(prefix)
+            if isinstance(value, str) and len(value) >= _MIN_SHARED_CHARS}
+    strings = [value for value, n in counts.items() if n > 1 and value not in refs]
+    refs.update((value, f"~{len(prefix) + i}") for i, value in enumerate(strings))
+
+    def encode(value):
+        if isinstance(value, str):
+            return refs.get(value, "~" + value if value.startswith("~") else value)
+        if isinstance(value, list):
+            return [encode(child) for child in value]
+        if isinstance(value, dict):
+            return {key: encode(child) for key, child in value.items()}
+        return value
+
+    columns = {key: [encode(row[key]) if key in row else "~" for row in repos] for key in fields}
+    return json.dumps({"strings": strings, "columns": columns}, ensure_ascii=False, separators=(",", ":"))
+
+
 def _inline_catalog(catalog: dict, output: Path) -> dict:
     """Inicio contiene el índice. Las fichas viajan como datos de scripts locales.
 
@@ -45,16 +87,14 @@ def _inline_catalog(catalog: dict, output: Path) -> dict:
     """
     repos = catalog["repos"]
     summaries = [{key: item[key] for key in _INDEX_FIELDS} for item in repos]
+    payload = _detail_payload(repos)
+    if _TOKEN in payload:
+        raise ValueError("El catálogo contiene el marcador reservado del HTML.")
     integrity = []
     for index in range(_DETAIL_PARTS):
-        start = len(repos) * index // _DETAIL_PARTS
-        stop = len(repos) * (index + 1) // _DETAIL_PARTS
-        rows = [{key: value for key, value in item.items() if key not in ("name", "desc")}
-                for item in repos[start:stop]]
-        payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
-        if _TOKEN in payload:
-            raise ValueError("El catálogo contiene el marcador reservado del HTML.")
-        literal = (json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c")
+        start = len(payload) * index // _DETAIL_PARTS
+        stop = len(payload) * (index + 1) // _DETAIL_PARTS
+        literal = (json.dumps(payload[start:stop], ensure_ascii=False).replace("<", "\\u003c")
                    .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
         # file:// no permite exigir SRI. Identificar también la revisión del bloque
         # para detectar una extracción incompleta que conserva archivos antiguos.

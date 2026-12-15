@@ -1279,8 +1279,8 @@
    "caveat": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas. Un servidor puede impedir la reutilización de una respuesta con sus reglas de caché.",
    "note": "No compartas una caché que contenga respuestas privadas entre usuarios. El tráfico remoto conserva sus propias cuotas.",
    "try": [
-    "Crea dos consultas iguales al ejemplo de prueba usando el adaptador de la guía.",
-    "Con una respuesta aún vigente, dos consultas iguales producen una sola petición en el registro del servidor de prueba."
+    "Empieza con la caché vacía y la política SpecificationPolicy. Haz dos consultas GET seguidas a cada una de dos rutas públicas de ejemplo que devuelvan HTTP 200. Configura la primera con Cache-Control: max-age=60 y la segunda con Cache-Control: no-store.",
+    "En menos de un minuto, el servidor registra una petición a la primera ruta y dos a la segunda. La política de cada respuesta explica la diferencia."
    ],
    "alt": [],
    "que_es": "Una biblioteca de caché HTTP para Python con adaptadores de cliente y de almacenamiento.",
@@ -1648,8 +1648,8 @@
    "caveat": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada. Durante el periodo de validez, una copia local puede quedar desactualizada.",
    "note": "Expira la caché según los datos y evita almacenar respuestas con credenciales o información privada.",
    "try": [
-    "Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba.",
-    "Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente."
+    "Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta.",
+    "La primera respuesta indica from_cache=False y la segunda, from_cache=True. Así identificas la copia local desde tu programa en Python."
    ],
    "alt": [],
    "que_es": "Una extensión para guardar respuestas HTTP en sesiones de la biblioteca Requests de Python.",

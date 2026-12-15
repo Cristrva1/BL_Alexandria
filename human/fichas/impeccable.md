@@ -32,13 +32,13 @@ Se instala con `npx impeccable install` en la raíz del proyecto y se inicia con
 |---|---|---|
 | [Claude Code](claude-code.md) | Agente compatible documentado. | Instala y ejecuta `/impeccable init` una vez por proyecto. |
 | [Codex CLI](codex.md) | Agente compatible (`$impeccable init`). | Igual que arriba. |
-| [design.md](design-md.md) | El comando `document` escribe un DESIGN.md que puede validarse con la herramienta de Google (combinación por arquitectura; [DATO NO VERIFICADO: plena conformidad con la especificación de Google]). | Genera con impeccable y valida con `npx @google/design.md lint`. |
+| [design.md](design-md.md) | El comando document de Impeccable genera un archivo DESIGN.md. El validador de Google permite detectar diferencias entre el archivo resultante y su especificación. | Genera el documento y ejecuta el validador sobre una copia. Revisa las referencias a tokens y las advertencias de estructura y contraste antes de adoptar el archivo. |
 
 **Notas:** Alternativas (elige una): ui-ux-pro-max-skill, taste-skill, hallmark.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada cli-v4.9.2 (2026-11-16) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/pbakaus/impeccable/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/pbakaus/impeccable/blob/main/README.md) · [2](https://github.com/pbakaus/impeccable/blob/main/README.md#L62) · [3](https://github.com/google-labs-code/design.md/blob/main/README.md#lint)</sub>
 
 ## Ver similares
 

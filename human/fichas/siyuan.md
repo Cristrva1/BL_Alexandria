@@ -32,13 +32,13 @@ Núcleo en Go y frontend TypeScript; se distribuye como app de escritorio, móvi
 |---|---|---|
 | [Ollama](ollama.md) | La IA de SiYuan usa una API compatible con OpenAI, que puede apuntar a un servidor local como Ollama (combinación por arquitectura). | Ollama en marcha; después configura su URL compatible con OpenAI en los ajustes de IA. |
 | [server](nextcloud-server.md) | Nextcloud ofrece WebDAV, uno de los destinos de sincronización de datos de SiYuan (combinación por arquitectura). | Crea una carpeta WebDAV en Nextcloud; después configúrala como sincronización en SiYuan. |
-| [Claude Code](claude-code.md) | El proyecto se presenta como espacio de trabajo con agentes (tema MCP en GitHub); un agente puede trabajar con sus documentos mediante la API del núcleo (combinación por arquitectura) [DATO NO VERIFICADO: integración MCP concreta]. | SiYuan en marcha con token de API; después configura el acceso del agente. |
+| [Claude Code](claude-code.md) | SiYuan permite exportar una nota como Markdown y Claude Code puede leer archivos del proyecto. Es un intercambio manual de una copia, sin sincronización automática ni dependencia de un conector MCP. | Exporta una nota ficticia, revisa el texto y guarda una copia en una carpeta aislada. Pide a Claude Code que la resuma y contrasta el resultado con la copia. Mantén el token de SiYuan fuera del proyecto. |
 
 **Notas:** Alternativas (elige una): joplin, trilium, logseq.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v3.8.10 (2026-11-10) · licencia declarada AGPL-3.0 (consultado el 2026-11-16).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/siyuan-note/siyuan/blob/master/README.md) · [2](https://b3log.org/siyuan)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/siyuan-note/siyuan/blob/master/README.md) · [2](https://b3log.org/siyuan) · [3](https://github.com/siyuan-note/siyuan/blob/master/docs/API.md#export-markdown) · [4](https://code.claude.com/docs/en/how-claude-code-works)</sub>
 
 ## Ver similares
 

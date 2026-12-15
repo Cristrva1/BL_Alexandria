@@ -28,7 +28,7 @@ Un adaptador guarda respuestas y las reutiliza mientras sean válidas según la 
 
 Estado en GitHub: activo · último push 2026-11-21 · última versión publicada v1.3.0 (2026-02-02) · licencia declarada BSD-2-Clause (consultado el 2026-11-22).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-22); no se instaló ni ejecutó. Fuentes: [1](https://github.com/requests-cache/requests-cache/blob/b6dedd798c231aecd5f13e1010a9373cea81528a/README.md) · [2](https://requests-cache.readthedocs.io/) · [3](https://github.com/requests-cache/requests-cache/blob/main/LICENSE)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-22); no se instaló ni ejecutó. Fuentes: [1](https://github.com/requests-cache/requests-cache/blob/b6dedd798c231aecd5f13e1010a9373cea81528a/README.md) · [2](https://requests-cache.readthedocs.io/) · [3](https://github.com/requests-cache/requests-cache/blob/main/LICENSE) · [4](https://requests-cache.readthedocs.io/en/stable/user_guide/responses.html)</sub>
 
 ## Acceso, coste y equipo
 
@@ -70,9 +70,9 @@ La primera prueba se propone; no se ejecutó el proyecto.
 
 ## Tu primera prueba
 
-Configura una sesión de caché en un ejemplo con dos lecturas de la misma página de prueba..
+Crea una CachedSession con la caché vacía. Pide dos veces la misma página de ejemplo que devuelve HTTP 200 y consulta from_cache en cada respuesta..
 
-**Qué comprobar:** Puedes comprobar que la primera lectura llegó al servidor y que la segunda utilizó la copia local vigente..
+**Qué comprobar:** La primera respuesta indica from_cache=False y la segunda, from_cache=True. Así identificas la copia local desde tu programa en Python..
 
 Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 

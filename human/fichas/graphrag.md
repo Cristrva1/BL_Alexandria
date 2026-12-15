@@ -4,6 +4,12 @@
 
 > Sistema de RAG de Microsoft que recupera información sobre un grafo de conocimiento extraído del corpus, en lugar de buscar solo fragmentos sueltos por similitud.
 
+## Cuándo elegir esta ficha
+
+Microsoft señala que GraphRAG está en mantenimiento y centra los cambios en correcciones y dependencias. Dentro del grupo complementa la comparación con LightRAG, RAGFlow y PageIndex.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/microsoft/graphrag)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 36.6k | MIT | Python | 2026-06-23 |
@@ -117,7 +123,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos | necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto |
 
 **Limitaciones:** Proyecto de investigación en mantenimiento: el autor no prevé nuevas funciones ni nuevas PRs, aunque mantiene correcciones y dependencias
 

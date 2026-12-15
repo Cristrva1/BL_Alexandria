@@ -55,7 +55,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### mautic (`mautic`)
 
 - **Repo:** https://github.com/mautic/mautic · GPL-3.0-or-later · nivel 3 · 64/100
-- **Qué es:** Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y…
+- **Qué es:** Plataforma de automatización de marketing para gestionar contactos, segmentos y campañas. El archivo de licencia de Mautic permite elegir la versión 3 de la GPL o una versión posterior.
 - **Cuándo elegirlo:** Casos: Estudiar segmentación de audiencias; Prototipar una secuencia de marketing.
 - **Requisitos:** nivel 3: preparación pesada; Servidor y versión compatibles; SMTP; contactos ficticios; colas y tareas según guía; hardware prerequisites; API de IA: no; Servidor y versión compatibles; SMTP; contactos ficticios; colas y tareas según guía.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://docs.mautic.org/

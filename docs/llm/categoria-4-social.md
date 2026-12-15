@@ -64,7 +64,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/mikf/gallery-dl · GPL-2.0 · nivel 1 · 53/100
 - **Qué es:** Herramienta de línea de comandos de código abierto (GPL-2.0) creada por Mike Fährmann y mantenida durante años. Desde el 5 de abril de 2026 el desarrollo activo está en Codeberg; según el anuncio del autor, GitHub se conserva para CI…
-- **Cuándo elegirlo:** Casos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso.
+- **Cuándo elegirlo:** Quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias. Evítalo si necesitas seguir cambios del código y solo estás consultando el canal de GitHub.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, requirements.txt, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install gallery-dl` — fuente: https://github.com/mikf/gallery-dl/blob/master/README.rst
 - **Primera prueba propuesta (no ejecutada):** Instala gallery-dl (pip, Homebrew o binario) y descarga una galería pública pequeña a una carpeta de prueba. Éxito: Las imágenes quedan en disco con la estructura de carpetas y nombres configurada.

@@ -188,7 +188,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/CMU-Perceptual-Computing-Lab/openpose · Licencia académica no comercial · nivel 3 · 49/100
 - **Qué es:** OpenPose, sistema de CMU que fue el primero en detectar en tiempo real keypoints de cuerpo, manos, cara y pies de varias personas. Licencia académica, gratuita solo para uso no comercial (GitHub muestra NOASSERTION).
-- **Cuándo elegirlo:** Casos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo.
+- **Cuándo elegirlo:** Necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose. Evítalo si vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones.
 - **Requisitos:** nivel 3: preparación pesada; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada; hardware prerequisites; API de IA: no; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose` — fuente: https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/jetson_tx/installation_jetson_tx1.md
 - **Primera prueba propuesta (no ejecutada):** Procesa una imagen de muestra y revisa puntos de articulación visibles y ocultos Éxito: Puedes identificar fallos de pose
@@ -217,7 +217,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/yohanshin/WHAM · MIT · nivel 3 · 42/100
 - **Qué es:** WHAM, implementación de investigación para reconstruir humanos en 3D anclados al mundo con movimiento preciso a partir de vídeo, de @yohanshin. Licencia MIT. No cambia desde abril de 2024.
-- **Cuándo elegirlo:** Casos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento.
+- **Cuándo elegirlo:** Quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena. Evítalo si necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans.
 - **Requisitos:** nivel 3: preparación pesada; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado; hardware prerequisites; API de IA: no; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest` — fuente: https://github.com/yohanshin/WHAM/blob/main/docs/DOCKER.md
 - **Primera prueba propuesta (no ejecutada):** Prepara la demo de un clip corto y revisa trayectoria y articulaciones reconstruidas Éxito: Puedes distinguir estimación visual de una medición real

@@ -28,7 +28,7 @@ Kit para quitar bloatware y anuncios de televisores Android TV y Google TV con a
 
 ## ¿Qué hace?
 
-Desactiva telemetría del fabricante, servicios de anuncios, filas de contenido y apps preinstaladas con `pm disable-user`, sin desinstalar nada ni requerir root. Instala un lanzador nativo ligero como pantalla de inicio y deja un script de restauración de una línea. Dice cubrir 481 modelos de 131 marcas [DATO NO VERIFICADO]; para Samsung, LG, Roku, Vizio o VIDAA ofrece solo guías, porque no puede ejecutarse allí.
+Permite desactivar determinados servicios y aplicaciones preinstaladas en televisores Android compatibles y cambiar el lanzador. El proyecto anuncia 549 modelos de 149 marcas y reúne listas aportadas por colaboradores. Esa cifra no garantiza que una versión concreta del televisor sea compatible. Para Tizen, webOS, Roku, Vizio y VIDAA ofrece orientación aparte.
 
 ## ¿Cómo lo hace?
 
@@ -48,7 +48,7 @@ Se activa la depuración (USB o red) en el televisor y un agente (Claude Code, C
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada v3.5.0 (2026-11-14) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/Gathin23/cleanyourtv/blob/main/README.md) · [2](https://cleanyour.tv)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/Gathin23/cleanyourtv/blob/main/README.md) · [2](https://cleanyour.tv) · [3](https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L19) · [4](https://github.com/Gathin23/cleanyourtv/blob/30b33f18004ff56db85a6c015cdfa75e6cf711fd/README.md#L125-L130)</sub>
 
 ## Acceso, coste y equipo
 

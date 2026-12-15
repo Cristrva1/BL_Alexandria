@@ -87,7 +87,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/anthropics/defending-code-reference-harness · Apache-2.0 · nivel 2 · 49/100
 - **Qué es:** Implementación de referencia de Anthropic para descubrir y corregir vulnerabilidades de forma autónoma con Claude, basada en su trabajo con equipos de seguridad tras lanzar Claude Mythos Preview.
-- **Cuándo elegirlo:** Casos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado.
+- **Cuándo elegirlo:** Estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio. Evítalo si buscas un servicio mantenido o dar por validado un resultado automatizado.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Claude Code; Python y Docker para harness aislado; objetivo canary de práctica; hardware prerequisites; API de IA: depends; Claude Code; Python y Docker para harness aislado; objetivo canary de práctica.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/anthropics/defending-code-reference-harness/blob/main/README.md
 

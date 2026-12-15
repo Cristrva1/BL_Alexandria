@@ -34,7 +34,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `pytorch-lightning` | Framework que estructura el entrenamiento en PyTorch y lo escala de una GPU a… | 3 Avanzado | 61 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `llama-factory` | Fine-tuning unificado de más de 100 LLM y modelos de visión con interfaz web… | 3 Avanzado | 60 | Apache-2.0 (OSI permisiva) | alternativa |
 | `openrlhf` | Framework de RLHF y RL agéntico escalable basado en Ray, vLLM y DeepSpeed: PPO… | 4 Experto | 56 | Apache-2.0 (OSI permisiva) | alternativa |
-| `bionemo-recipes` | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 36 | — (sin licencia detectada) | sin grupo |
+| `bionemo-recipes` | Recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales… | 1 Básico | 36 | Apache-2.0 con avisos de terceros (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -238,14 +238,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### bionemo-recipes (`bionemo-recipes`)
 
-- **Repo:** https://github.com/NVIDIA-BioNeMo/bionemo-recipes · — · nivel 1 · 36/100
+- **Repo:** https://github.com/NVIDIA-BioNeMo/bionemo-recipes · Apache-2.0 con avisos de terceros · nivel 1 · 36/100
 - **Qué es:** BioNeMo Recipes, recetas y checkpoints de NVIDIA para entrenar y adaptar modelos fundacionales de biología a escala. Licencia Apache-2.0 en LICENSE/license.txt (GitHub no la detecta por la ubicación).
 - **Cuándo elegirlo:** Casos: Estudiar modelos de secuencias biológicas; Reproducir un entrenamiento de investigación.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados; hardware prerequisites; API de IA: no; Conocimientos de biología computacional; Docker; GPU compatible con la receta; datos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/NVIDIA-BioNeMo/bionemo-recipes/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Revisa la receta ESM2 y calcula sus requisitos antes de ejecutar un ejemplo educativo pequeño Éxito: Puedes identificar modelo, datos y restricciones de hardware
 - **Combina con:** `transformers`, `pytorch`, `peft`
-- **Riesgos y avisos:** Sin alternativas declaradas. No es un framework único listo para usar; algunas recetas requieren Hopper o Blackwell y sus resultados no son evidencia clínica.
+- **Riesgos y avisos:** Sin alternativas declaradas. Revisión de licencia del 14 de diciembre de 2026. El README remite al texto Apache 2.0 del proyecto y hay atribuciones separadas…. No es un framework único listo para usar; algunas recetas requieren Hopper o Blackwell y sus resultados no son evidencia clínica.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

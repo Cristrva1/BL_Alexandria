@@ -42,11 +42,11 @@ Los usuarios no lo instalan: la app lee estos directorios. Para publicar un plug
 | [obsidian-minimal](obsidian-minimal.md) | Ejemplo de tema distribuido mediante este directorio. | Instálalo desde el navegador de temas. |
 | [obsidian-importer](obsidian-importer.md) | Ejemplo de plugin oficial distribuido mediante este directorio. | Instálalo desde el navegador de plugins. |
 
-**Notas:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución.
+**Notas:** Sin alternativas declaradas. Obsidian no es open source; este repo es solo distribución. Revisión de licencia del 14 de diciembre de 2026. El acuerdo de contribución trata de las aportaciones al proyecto. No se identificó una licencia general del directorio, la aplicación o los complementos de terceros. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.15.1 (2026-11-12) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/obsidianmd/obsidian-releases/blob/master/README.md) · [2](https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin) · [3](https://docs.obsidian.md/Developer+policies)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/obsidianmd/obsidian-releases/blob/master/README.md) · [2](https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin) · [3](https://docs.obsidian.md/Developer+policies) · [4](https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/README.md) · [5](https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/cla.md) · [6](https://github.com/obsidianmd/obsidian-releases/blob/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29/package.json) · [7](https://github.com/obsidianmd/obsidian-releases/tree/ccb1ba5eb9c32dfd8b705d9d9e0c0ff3bce52d29)</sub>
 
 ## Acceso, coste y equipo
 

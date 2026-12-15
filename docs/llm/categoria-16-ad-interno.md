@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `goad` | Lab Active Directory vulnerable (Orange Cyberdefense) para practicar ataques AD… | 1 Básico | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `certipy` | Enumeración y abuso de Active Directory Certificate Services (AD CS) en… | 3 Avanzado | 52 | MIT (OSI permisiva) | sin grupo |
 | `responder` | Envenena LLMNR/NBT-NS/mDNS y captura hashes en redes internas de laboratorio. | 3 Avanzado | 49 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `mimikatz` | Referencia para extracción de credenciales Windows (LSASS, tickets, DCSync) en… | 3 Avanzado | 47 | — (sin licencia detectada) | sin grupo |
+| `mimikatz` | Referencia para extracción de credenciales Windows (LSASS, tickets, DCSync) en… | 3 Avanzado | 47 | CC BY 4.0 según README (sin licencia detectada) | sin grupo |
 | `rubeus` | Toolkit C# de abuso Kerberos (TGT/TGS, kerberoast, AS-REP) para laboratorios AD… | 3 Avanzado | 45 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -99,14 +99,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### mimikatz (`mimikatz`)
 
-- **Repo:** https://github.com/gentilkiwi/mimikatz · — · nivel 3 · 47/100
+- **Repo:** https://github.com/gentilkiwi/mimikatz · CC BY 4.0 según README · nivel 3 · 47/100
 - **Qué es:** Herramienta de gentilkiwi (CC BY 4.0 según README; sin SPDX en API).
 - **Cuándo elegirlo:** Casos: demostrar dump de LSASS en un lab; enseñar lateral movement con tickets.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/gentilkiwi/mimikatz/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Descarga el release en una VM Windows de laboratorio sin datos reales y ejecuta un comando de prueba. Éxito: Ves credenciales/tickets del lab.
 - **Combina con:** `bloodhound`, `peass-ng` [16/explotacion-c2]
-- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido.
+- **Riesgos y avisos:** Herramienta ofensiva: solo con autorización escrita y alcance definido. Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia.
 
 ### Rubeus (`rubeus`)
 

@@ -6,11 +6,11 @@
 
 ## Cuándo elegir esta ficha
 
-El último commit comprobado de la rama predeterminada es de 2023. Se perdería la ruta concreta de timelines JS/CSS y el flujo de exportación descrito por el autor. Anime.js y GSAP cubren secuencias JS, no una migración de la API ni todos los exportadores.
+La línea de tiempo que combina JavaScript y CSS sigue siendo útil para reproducir animaciones previas. La actividad reciente es nula y Anime.js ofrece otra opción con una API diferente.
 
 Referencia de consulta del catálogo.
 
-Revisión documental del 2026-11-27. [Fuente 1](https://github.com/daybrush/scenejs) · [Fuente 2](https://daybrush.com/scenejs/features.html) · [Fuente 3](https://animejs.com/documentation/timeline/)
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/daybrush/scenejs) · [Fuente 2](https://github.com/juliangarnier/anime) · [Fuente 3](https://daybrush.com/scenejs/features.html) · [Fuente 4](https://animejs.com/documentation/timeline/)
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Crear una animación de interfaz; Explorar una línea de tiempo web | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js | vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca |
 
 **Limitaciones:** Los bloques JavaScript se integran en una app y no son órdenes para pegar en la terminal; los plugins de medios tienen dependencias separadas
 

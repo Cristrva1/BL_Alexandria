@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 195k | — | Python | 2026-11-10 |
+| 195k | Apache-2.0 según componente | Python | 2026-11-10 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 🎨 skill/prompt · **Setup** 🟢 fácil
 
@@ -43,11 +43,11 @@ Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se 
 
 [prompt-master](prompt-master.md)
 
-**Notas:** Se quitaron claude-plugins-official y superpowers porque no hay integración documentada.
+**Notas:** Se quitaron claude-plugins-official y superpowers porque no hay integración documentada. Revisión de licencia del 14 de diciembre de 2026. Anthropic declara Apache 2.0 para muchas habilidades, incluidas las de documentos. Comprueba el archivo de la carpeta elegida antes de extender esa licencia a otros materiales.
 
 Estado en GitHub: activo · último push 2026-11-14 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/anthropics/skills/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/anthropics/skills/blob/main/README.md) · [2](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md#L20) · [3](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt) · [4](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/LICENSE.txt)</sub>
 
 ## Acceso, coste y equipo
 

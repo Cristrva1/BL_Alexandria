@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 143k | — | HTML | 2026-11-14 |
+| 143k | Sin licencia general acreditada | HTML | 2026-11-14 |
 
 **Ejecución** ☁️ cloud/API · **Rol** 📂 catálogo/recurso · **Setup** 🟢 fácil
 
@@ -35,11 +35,11 @@ Es un único README en Markdown; se consulta en GitHub o en free-for.dev. No req
 | [coolify](coolify.md) | Autoalojar en un VPS gratuito de la lista. (combinación por arquitectura) | Instala Coolify en el servidor. |
 | [MasterDnsVPN](masterdnsvpn.md) | Combinación recíproca: MasterDnsVPN lo enlaza como «Buscar un VPS gratuito para el servidor. (combinación por arquitectura)». | Orden indicado desde MasterDnsVPN: Elige un proveedor de la lista. |
 
-**Notas:** Sin alternativas declaradas. Recurso, no software.
+**Notas:** Sin alternativas declaradas. Recurso, no software. Revisión de licencia del 14 de diciembre de 2026. Las menciones de licencias en el listado corresponden a servicios concretos. No se identificó una licencia general para la recopilación en el README o la guía de contribución. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2026-11-15 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ripienaar/free-for-dev/blob/master/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/ripienaar/free-for-dev/blob/master/README.md) · [2](https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/README.md) · [3](https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/CONTRIBUTING.md) · [4](https://github.com/ripienaar/free-for-dev/tree/8a48cafae538f9c027381f5763f5fd1981f849a5)</sub>
 
 ## Acceso, coste y equipo
 

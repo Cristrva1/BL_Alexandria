@@ -6,7 +6,7 @@
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 1.1k | — | Go | 2026-11-14 |
+| 1.1k | MIT para el código | Go | 2026-11-14 |
 
 **Ejecución** 🔀 híbrido · **Rol** 🧩 motor/runtime · **Setup** 🟡 medio · **MCP** 🔌 sí
 
@@ -16,7 +16,7 @@
 
 ## ¿Qué es?
 
-Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.
+Servidor MCP y cliente de terminal de iosifache para consultar libros y artículos de Anna’s Archive.
 
 ## ¿Qué hace?
 
@@ -34,11 +34,11 @@ Se descarga el binario de Releases y se configura en el cliente MCP (p. ej. Clau
 | [markitdown](markitdown.md) | Convertir los PDF o EPUB descargados a Markdown para el agente. (combinación por arquitectura) | Descarga y convierte con MarkItDown. |
 | [Docling](docling.md) | Extraer estructura de PDF académicos descargados. (combinación por arquitectura) | Procesa los PDF con Docling. |
 
-**Notas:** Sin alternativas declaradas. Riesgo legal: descargar obras protegidas puede infringir derechos de autor según tu país. Sin licencia declarada.
+**Notas:** Utiliza únicamente documentos a los que tengas derecho de acceso y uso. Revisión de licencia del 14 de diciembre de 2026. La licencia de iosifache cubre el software y su documentación. Los derechos sobre los libros y artículos consultados son independientes.
 
 Estado en GitHub: activo · último push 2026-06-26 · última versión publicada v0.1 (2026-06-26) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/iosifache/annas-mcp/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/iosifache/annas-mcp/blob/main/README.md) · [2](https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/LICENSE) · [3](https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/README.md#L6)</sub>
 
 ## Acceso, coste y equipo
 

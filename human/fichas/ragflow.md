@@ -32,14 +32,14 @@ Se despliega con Docker Compose (Docker ≥ 24.0.0, Compose ≥ v2.26.1) y una c
 |---|---|---|
 | [Ollama](ollama.md) | La guía oficial explica cómo usar modelos locales de Ollama como LLM y embeddings. | Ollama accesible desde los contenedores (no uses localhost); después añade el proveedor en RAGFlow. |
 | [activepieces](activepieces.md) | Automatizar la carga de documentos o consultar bases de conocimiento a través de su API HTTP (combinación por arquitectura). | Crea una clave de API en RAGFlow y úsala desde la pieza HTTP de Activepieces. |
-| [langfuse](langfuse.md) | Observar las llamadas a LLM de los flujos (combinación por arquitectura; [DATO NO VERIFICADO: integración nativa]). | Langfuse en marcha con claves de proyecto antes de configurarlo. |
+| [langfuse](langfuse.md) | RAGFlow 1.1.0 documenta una integración con Langfuse para rastrear las solicitudes de chat y la generación del modelo. El alcance descrito se limita al chat. | Usa un proyecto de prueba de Langfuse y configura el seguimiento en RAGFlow. Envía una pregunta ficticia y revisa la traza y el consumo de tokens. Las trazas pueden incluir mensajes e identificadores. |
 | [PaddleOCR](paddleocr.md) | Combinación recíproca: PaddleOCR lo enlaza como «El README cita RAGFlow entre los proyectos que lo integran». | Orden indicado desde PaddleOCR: Revisa en RAGFlow qué versión de PaddleOCR usa antes de mezclar instalaciones. |
 
 **Notas:** Alternativas (elige una): dify, lightrag. El puerto 80 puede chocar con otros servicios web del mismo servidor.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.0.0 (2026-11-06) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/infiniflow/ragflow/blob/main/README.md) · [2](https://ragflow.io/docs/dev/deploy_local_llm) · [3](https://ragflow.io/docs/dev/http_api_reference)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/infiniflow/ragflow/blob/main/README.md) · [2](https://ragflow.io/docs/dev/deploy_local_llm) · [3](https://ragflow.io/docs/dev/http_api_reference) · [4](https://ragflow.io/docs/v1.1.0/tracing)</sub>
 
 ## Ver similares
 

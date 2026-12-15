@@ -89,7 +89,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Crea una crew que investiga y luego redacta una comparación de dos productos Éxito: Puedes revisar la salida y las fuentes de cada tarea
 - **Combina con:** `mem0` [6/memoria], `langfuse` [23/observabilidad], `fastmcp` [5/sdk], `500-ai-agents-projects` [19/guias], `ai-engineering-hub` [19/guias], `copilotkit` [9/ia-ui]
 - **Alternativas:** `langgraph`, `deepagents`, `openai-agents-python`, `adk-python`, `pydantic-ai`, `agno`, `smolagents`, `metagpt`
-- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración.
+- **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langgraph, agno, metagpt. Se quitó langchain: CrewAI no lo requiere. La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y….
 
 ### Deep Agents (`deepagents`)
 
@@ -194,7 +194,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/FoundationAgents/OpenManus · MIT · nivel 2 · 62/100
 - **Qué es:** Implementación abierta (MIT) de un agente general al estilo Manus, creada por miembros de MetaGPT y la comunidad FoundationAgents. Los autores la describen como una implementación sencilla; ritmo de cambios alto y sin versiones estables…
-- **Cuándo elegirlo:** Casos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework. Evítalo si necesitas una herramienta estable y auditada para datos sensibles.
+- **Cuándo elegirlo:** Quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas. Evítalo si el requisito principal es coordinar una investigación larga con varias etapas y entregables.
 - **Requisitos:** nivel 2: preparación media, requiere clave de API; Python, Dockerfile, requirements.txt, setup.py; API de IA: sí.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/FoundationAgents/OpenManus.git` — fuente: https://github.com/FoundationAgents/OpenManus/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Crea el entorno con uv según el README, configura la clave del modelo en config.toml y lanza una tarea pequeña de búsqueda. Éxito: El agente completa los pasos visibles en consola y deja el resultado en el espacio de trabajo.
@@ -225,7 +225,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/FoundationAgents/MetaGPT · MIT · nivel 2 · 61/100
 - **Qué es:** Framework multiagente open source (MIT) de FoundationAgents (antes geekan/MetaGPT) que asigna roles a LLMs para que colaboren como un equipo. Tiene poca actividad: un solo commit en los últimos 12 meses (21 de enero de 2026) y la última…
-- **Cuándo elegirlo:** Casos: Bocetar requisitos de una app; Simular roles de un equipo de software.
+- **Cuándo elegirlo:** Estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software. Evítalo si tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes.
 - **Requisitos:** nivel 2: preparación media; Python según guía estable; proveedor o Ollama; directorio de salida de prueba; hardware prerequisites; API de IA: depends; Python según guía estable; proveedor o Ollama; directorio de salida de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/FoundationAgents/MetaGPT/blob/main/README.md
 

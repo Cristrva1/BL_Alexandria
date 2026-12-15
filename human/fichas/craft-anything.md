@@ -56,13 +56,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 |---|---|
 | API de IA | Depende de la ruta elegida. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas |
 | Claude Code | Integración documentada por el proyecto |
-| Codex | Compatibilidad por confirmar |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | Modelos locales documentados. El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción |
+| Codex | Integración documentada por el proyecto |
+| Antigravity | Integración documentada por el proyecto |
+| Modelos locales | Modelos locales documentados. El modo de preguntas admite un servidor de modelos local. Revisa por separado los requisitos del agente de reconstrucción. |
 | Coste | El coste depende del proveedor o la ruta. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas |
 | Equipo | Preparación según la ruta elegida. Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba |
 
-El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción
+El proyecto documenta un adaptador para Codex y ha incorporado el de Antigravity. Comprueba qué versión incluye tu instalación. Cada cliente administra su autenticación y su consumo.
 
 ## Cómo empezar
 
@@ -130,11 +130,14 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/storytold/craft-anything/blob/main/README.md)
+- [Fuente 2](https://github.com/storytold/craft-anything/blob/main/docs/codex.md)
+- [Fuente 3](https://github.com/storytold/craft-anything/pull/89)
+- [Fuente 4](https://github.com/storytold/craft-anything/issues/182)
 
 ---
 

@@ -48,7 +48,7 @@ Estado en GitHub: activo · último push 2026-12-10 · licencia declarada Apache
 | Claude Code | Integración no documentada |
 | Codex | Integración documentada por el proyecto |
 | Antigravity | Integración no documentada |
-| Modelos locales | Ejecución con modelos locales por confirmar. La primera prueba prescinde de un modelo; verifica por separado el soporte de tu modelo local para una integración real. |
+| Modelos locales | La función básica no necesita un modelo. El ejemplo de reutilización usa datos sintéticos y prescinde de un modelo. Para evaluar un agente real, comprueba por separado la compatibilidad de su proveedor y la ubicación del modelo. |
 | Coste | El coste depende del proveedor o la ruta. Apache-2.0. La demo local está disponible sin compra. Las evaluaciones con un proveedor pueden consumir créditos. |
 | Equipo | Equipo normal; revisar dependencias. Node.js 22 o posterior en un equipo normal para la primera prueba. Otras rutas requieren Python o un proveedor según la documentación. |
 
@@ -116,7 +116,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-12-12. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
@@ -127,6 +127,7 @@ Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compati
 - [Fuente 5](https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb/integrations/codex_harness)
 - [Fuente 6](https://github.com/microsoft/HarnessMinusMinus/actions/runs/48674011824)
 - [Fuente 7](https://github.com/microsoft/HarnessMinusMinus/security/advisories)
+- [Fuente 8](https://github.com/microsoft/HarnessMinusMinus/blob/main/examples/guarded_reuse.mjs)
 
 ---
 

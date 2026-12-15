@@ -313,8 +313,8 @@ git clone https://github.com/xinntao/Real-ESRGAN.git
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una ilustración para mayor tamaño; Mejorar visualmente una copia de material de baja resolución
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** quieres reproducir una etapa de ampliación de imágenes o vídeo en un proyecto existente
+**Evita si:** necesitas soporte reciente para tu equipo o recuperar detalles que la imagen original nunca registró
 **Primera prueba propuesta:** Amplía una imagen propia y compara detalles y artefactos con la original
 **Qué comprobar:** Puedes revisar tamaño de salida, nitidez y detalles inventados
 Revisión documental individual; instalación no ejecutada por Alexandría.

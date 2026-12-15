@@ -49,13 +49,13 @@ Estado en GitHub: activo · último push 2026-11-16 · última versión publicad
 |---|---|
 | API de IA | Sin clave propia de API de IA en la ruta básica. No requiere modelo; almacenamiento, navegador y servidor son recursos propios |
 | Claude Code | Compatibilidad por confirmar |
-| Codex | Compatibilidad por confirmar |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | La función básica no necesita un modelo. El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica |
+| Codex | Integración no documentada |
+| Antigravity | Integración no documentada |
+| Modelos locales | La función básica no necesita un modelo. La captura y el archivo de páginas no necesitan un modelo de lenguaje para la función básica. |
 | Coste | Sin pago a un modelo en la ruta básica. No requiere modelo; almacenamiento, navegador y servidor son recursos propios |
 | Equipo | Preparación según la ruta elegida. Docker o dependencias nativas; directorio persistente; espacio en disco |
 
-El README menciona herramientas MCP pero falta confirmar aquí su configuración por cliente; los archivos no garantizan capturar toda web dinámica
+Una referencia antigua a Claude Code aparece en material de desarrollo. La documentación vigente del proyecto y el catálogo de extractores no permiten confirmar esa integración. Tampoco detallan una conexión con Codex o Antigravity.
 
 ## Cómo empezar
 
@@ -119,11 +119,13 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/ArchiveBox/ArchiveBox/blob/dev/README.md)
+- [Fuente 2](https://github.com/ArchiveBox/abx-plugins)
+- [Fuente 3](https://docs.archivebox.io/_/downloads/en/dev/pdf/)
 
 ---
 

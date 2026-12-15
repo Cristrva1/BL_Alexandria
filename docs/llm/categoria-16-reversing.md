@@ -138,7 +138,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/VirusTotal/yara · BSD-3-Clause · nivel 3 · 55/100
 - **Qué es:** Motor open source (BSD-3-Clause) de VirusTotal para identificar malware por coincidencia de patrones. Desde junio de 2025 está en modo mantenimiento (solo correcciones de errores y de seguridad); el desarrollo nuevo se hace en YARA-X.
-- **Cuándo elegirlo:** Casos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis.
+- **Cuándo elegirlo:** Debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico. Evítalo si planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; C; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install yara` — fuente: https://github.com/VirusTotal/yara/blob/master/docs/gettingstarted.rst
 - **Primera prueba propuesta (no ejecutada):** Compila YARA siguiendo https://virustotal.github.io/yara/ o usa el paquete del SO, y escanea un fichero de prueba. Éxito: La regla hace match o no según el contenido.
@@ -148,7 +148,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/rizinorg/rizin · LGPL-3.0 · nivel 3 · 48/100 · alternativa en «Ingeniería inversa y desensambladores»
 - **Qué es:** Framework de ingeniería inversa nacido como fork de radare2, centrado en usabilidad, funciones y limpieza del código. Licencia LGPL-3.0.
-- **Cuándo elegirlo:** Casos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia.
+- **Cuándo elegirlo:** Necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas. Evítalo si tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general.
 - **Requisitos:** nivel 3: preparación media, dominio especializado; Distribución del sistema; binario propio de prueba; hardware prerequisites; API de IA: no; Distribución del sistema; binario propio de prueba.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/rizinorg/rizin` — fuente: https://github.com/rizinorg/rizin/blob/dev/README.md
 - **Primera prueba propuesta (no ejecutada):** Inspecciona secciones e imports de un ejecutable de laboratorio Éxito: Puedes contrastar el formato y las dependencias del ejemplo

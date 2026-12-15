@@ -4,6 +4,12 @@
 
 > Cifra secretos en YAML/JSON/ENV para GitOps con claves age, PGP o KMS; integrado en flujos CI.
 
+## Cuándo elegir esta ficha
+
+SOPS conserva un uso diferenciado para cifrar archivos de configuración. El aviso incluye todas las versiones y no identifica una versión corregida. Una publicación reciente por sí sola no resuelve el riesgo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/getsops/sops) · [Fuente 2](https://github.com/getsops/sops/security/advisories/GHSA-jgf3-f6rg-8x3h)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 23.7k | MPL-2.0 | Go | 2026-11-16 |
@@ -96,7 +102,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo | necesitas una instalación sin cuentas ni dependencias adicionales |
+| necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida | necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Aviso GHSA-jgf3-f6rg-8x3h (gravedad alta, consultado el 5 de diciembre de 2026): si descifras un archivo de origen desconocido con un token de HashiCorp Vault u OpenBao disponible, SOPS puede enviar ese token al servidor que indique el archivo. Desde la 3.13.0 puedes limitarlo con SOPS_HC_VAULT_ALLOWLIST, que por defecto permite cualquier servidor.
 

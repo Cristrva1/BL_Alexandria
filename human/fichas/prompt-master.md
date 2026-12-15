@@ -24,7 +24,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/nidhinjs/prom
 
 ## ¿Qué es?
 
-Skill para Claude (MIT) de nidhinjs que redacta prompts optimizados para otras herramientas de IA. Es un proyecto individual y reciente (último push en octubre de 2026), sin releases. Promete ahorrar créditos y tokens [DATO NO VERIFICADO: sin medición independiente].
+Una habilidad de Claude para redactar instrucciones adaptadas a distintas herramientas de IA. El autor propone evitar repeticiones y muestra estimaciones de tokens. Los ejemplos no establecen un ahorro de créditos reproducible para otras tareas o proveedores.
 
 ## ¿Qué hace?
 
@@ -46,7 +46,7 @@ Es un SKILL.md con referencias. La instalación recomendada es subir el ZIP en c
 
 Estado en GitHub: activo · último push 2026-10-22 · licencia declarada MIT (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/nidhinjs/prompt-master/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/nidhinjs/prompt-master/blob/main/README.md) · [2](https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L5) · [3](https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L110) · [4](https://github.com/nidhinjs/prompt-master/blob/b9f82f6173b93bc6a2663c131262aa49150ca045/README.md#L191)</sub>
 
 ## Acceso, coste y equipo
 

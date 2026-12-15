@@ -73,12 +73,12 @@ Grupo **Frameworks de agentes en Python**: crewAI ocupa la posición 2 de 8 (alt
 | API de IA | Depende de la ruta elegida. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte |
 | Claude Code | Dentro del agente: skills o instrucciones |
 | Codex | Dentro del agente: skills o instrucciones |
-| Antigravity | Compatibilidad por confirmar |
-| Modelos locales | Modelos locales documentados. Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración |
+| Antigravity | Dentro del agente: skills o instrucciones |
+| Modelos locales | Modelos locales documentados. Algunas configuraciones de CrewAI admiten un modelo local. La conexión del agente de programación es independiente del modelo de ejecución. |
 | Coste | El coste depende del proveedor o la ruta. Las skills consumen tu agente; la crew utiliza su propio proveedor; AMP y servicios externos pueden costar aparte |
 | Equipo | Preparación según la ruta elegida. Python >=3.10 y <3.14; uv; proveedor o Ollama/LM Studio |
 
-Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración
+La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.
 
 ## Cómo empezar
 
@@ -128,7 +128,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 |---|---|
 | Tu objetivo encaja con estos ejemplos: Preparar investigación de mercado; Separar investigación y redacción de producto | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
-**Limitaciones:** Claude Code y Codex tienen skills documentadas; Antigravity sigue sin confirmar para esta integración
+**Limitaciones:** La guía explica cómo dar contexto de CrewAI a Google Antigravity mediante instrucciones. La ejecución de los agentes de CrewAI depende de la configuración y los proveedores del proyecto.
 
 ## Stack y modelos
 
@@ -151,11 +151,12 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 ## Fuentes y alcance de revisión
 
-Acceso revisado el 2026-11-15. Lectura de documentación; no prueba de instalación o ejecución.
+Acceso revisado el 2026-12-14. Lectura de documentación; no prueba de instalación o ejecución.
 
 Categoría confirmada en la revisión individual. Ejemplos ilustrativos; compatibilidad documental.
 
 - [Fuente 1](https://github.com/crewAIInc/crewAI/blob/main/README.md)
+- [Fuente 2](https://github.com/crewAIInc/crewAI/blob/main/docs/v1.15.1/en/guides/coding-tools/agents-md.mdx)
 
 ---
 

@@ -648,10 +648,10 @@ cp claude-token-efficient/profiles/CLAUDE.coding.md your-project/CLAUDE.md` (com
 #### 🧠 grok-plugin-claude-code
 **Etiquetas:** Ejecución ☁️ cloud/API · Rol 🎨 skill/prompt · Setup 🟢 fácil · ⭐ 30<br>
 **Qué es:** Plugin de terceros para delegar tareas de Claude Code a Grok CLI mediante comandos y un agente auxiliar.<br>
-**Acceso:** API: por confirmar · El coste depende del proveedor o la ruta<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `/plugin marketplace add zachdunn/grok-plugin-claude-code
 /plugin install grok-cc@grok-plugin-claude-code` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Solicitar una segunda opinión sobre un cambio pequeño usando Grok; Delegar una tarea acotada desde una sesión de Claude Code — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** ya usas Claude Code y Grok CLI y quieres revisar cuándo delegar una segunda opinión — **Evita si:** solo dispones de un chat web o necesitas que una única suscripción cubra los dos clientes<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [codex-plugin-cc](human/fichas/codex-plugin-cc.md) · [Codex CLI](human/fichas/codex.md)<br>
 **Más:** [ficha completa](human/fichas/grok-plugin-claude-code.md) · [GitHub](https://github.com/zachdunn/grok-plugin-claude-code)
 
@@ -660,7 +660,7 @@ cp claude-token-efficient/profiles/CLAUDE.coding.md your-project/CLAUDE.md` (com
 **Qué es:** Carga preferencias de trabajo de un archivo HUMANS.md al iniciar una sesión en asistentes compatibles con el plugin.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://humansmd.dev/); no se deduce un paquete por el nombre.<br>
-**Elige si:** repites las mismas preferencias al abrir sesiones en clientes compatibles — **Evita si:** necesitas imponer permisos de acceso mediante una política técnica<br>
+**Elige si:** quieres reutilizar tus preferencias de trabajo al abrir sesiones en varios asistentes compatibles — **Evita si:** necesitas imponer permisos de acceso mediante una política técnica<br>
 **Más:** [ficha completa](human/fichas/humans-md-plugins.md) · [GitHub](https://github.com/cmdai-hq/humans-md-plugins)
 
 ---
@@ -674,7 +674,7 @@ Frameworks, builders visuales y experimentos de coordinación. Separa la base t�
 | Repo | Elígelo si… | Evítalo si… |
 |---|---|---|
 | [LangGraph](human/fichas/langgraph.md) | Tu objetivo encaja con estos ejemplos: Pausar una devolución hasta su revisión; Retomar una investigación interrumpida | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
-| [MetaGPT](human/fichas/metagpt.md) | Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| [MetaGPT](human/fichas/metagpt.md) | estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software | tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes |
 | [crewAI](human/fichas/crewai.md) | Tu objetivo encaja con estos ejemplos: Preparar investigación de mercado; Separar investigación y redacción de producto | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [Agno](human/fichas/agno.md) | Tu objetivo encaja con estos ejemplos: Servir un agente mediante una API; Investigar fallos mediante trazas | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [Deep Agents](human/fichas/deepagents.md) | Tu objetivo encaja con estos ejemplos: Resumir documentos de proyecto; Dividir una revisión de archivos en tareas | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
@@ -733,7 +733,7 @@ Frameworks, builders visuales y experimentos de coordinación. Separa la base t�
 **Comando documentado:** `pip install --upgrade metagpt
 # or `pip install --upgrade git+https://github.com/geekan/MetaGPT.git`
 # or `git clone https://github.com/geekan/MetaGPT && cd MetaGPT && pip install --upgrade -e .`` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Bocetar requisitos de una app; Simular roles de un equipo de software — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** estudias cómo se reparten requisitos, diseño y desarrollo en una simulación de equipo de software — **Evita si:** tu entorno exige Python 3.12 o posterior, o buscas un marco general para equipos de agentes<br>
 **Combina con:** [Ollama](human/fichas/ollama.md) · [E2B](human/fichas/e2b.md) · [Claude Code](human/fichas/claude-code.md)<br>
 **Más:** [ficha completa](human/fichas/metagpt.md) · [GitHub](https://github.com/FoundationAgents/MetaGPT)
 
@@ -751,7 +751,7 @@ Frameworks, builders visuales y experimentos de coordinación. Separa la base t�
 **Qué es:** Agente general de código abierto inspirado en Manus: planifica tareas y usa navegador, Python y archivos mediante herramientas y MCP.<br>
 **Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
 **Comando documentado:** `git clone https://github.com/FoundationAgents/OpenManus.git` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: delegar una investigación web que termine en un informe guardado en disco; experimentar con un agente general en local antes de elegir un framework — **Evita si:** necesitas una herramienta estable y auditada para datos sensibles<br>
+**Elige si:** quieres estudiar el flujo de una aplicación de agente general y cómo se conectan sus piezas — **Evita si:** el requisito principal es coordinar una investigación larga con varias etapas y entregables<br>
 **Combina con:** [browser-use](human/fichas/browser-use.md) · [playwright](human/fichas/playwright.md) · [litellm](human/fichas/litellm.md)<br>
 **Más:** [ficha completa](human/fichas/openmanus.md) · [GitHub](https://github.com/FoundationAgents/OpenManus)
 
@@ -944,7 +944,7 @@ uv add openai-agents` (comprobar los pasos completos en la ficha).<br>
 #### 📚 Eve
 **Etiquetas:** Ejecución 🔀 híbrido · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 6k<br>
 **Qué es:** Ayuda a construir agentes con estado usando archivos de configuración, instrucciones y herramientas que puedes versionar con Git.<br>
-**Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
+**Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://eve.dev/); no se deduce un paquete por el nombre.<br>
 **Elige si:** quieres mantener las reglas y funciones de un agente junto al código de un proyecto — **Evita si:** necesitas un chat listo para usar sin configurar un proveedor de modelos<br>
 **Más:** [ficha completa](human/fichas/eve.md) · [GitHub](https://github.com/vercel/eve)
@@ -1033,7 +1033,7 @@ docker compose up -d` (comprobar los pasos completos en la ficha).<br>
 cd frontend
 npm install
 cd ..` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres estudiar cómo varios modelos valoran y resumen sus respuestas — **Evita si:** necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo<br>
 **Combina con:** [litellm](human/fichas/litellm.md) · [Ollama](human/fichas/ollama.md) · [promptfoo](human/fichas/promptfoo.md)<br>
 **Más:** [ficha completa](human/fichas/llm-council.md) · [GitHub](https://github.com/karpathy/llm-council)
 
@@ -1070,7 +1070,7 @@ pip install -e ".[dev]"` (comprobar los pasos completos en la ficha).<br>
    cp .env.example .env.local
 
 npm run dev -- --port 3017` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar clasificación con escalado de casos inciertos; Comparar confianza y aciertos sobre un conjunto ficticio — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** estudias cómo separar casos claros y dudosos en una demostración con datos ficticios — **Evita si:** necesitas decidir sobre transacciones reales o evaluar personas con un sistema validado<br>
 **Combina con:** [AI SDK (Vercel)](human/fichas/vercel-ai.md) · [promptfoo](human/fichas/promptfoo.md) · [ui](human/fichas/ui.md)<br>
 **Más:** [ficha completa](human/fichas/jev-fraud.md) · [GitHub](https://github.com/Nutlope/jev-fraud)
 
@@ -1358,7 +1358,7 @@ playwright install` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Programa de línea de comandos para descargar galerías y colecciones de imágenes de muchos sitios, con nombres de archivo configurables.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `brew install gallery-dl` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias — **Evita si:** necesitas seguir cambios del código y solo estás consultando el canal de GitHub<br>
 **Combina con:** [yt-dlp](human/fichas/yt-dlp.md) · [FFmpeg](human/fichas/ffmpeg.md) · [Real-ESRGAN](human/fichas/real-esrgan.md) · [Upscayl](human/fichas/upscayl.md)<br>
 **Más:** [ficha completa](human/fichas/gallery-dl.md) · [GitHub](https://github.com/mikf/gallery-dl)
 
@@ -1567,7 +1567,7 @@ uvx mcp-for-blender setup` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Colección oficial de AWS Labs con decenas de servidores MCP para documentación, infraestructura como código, EKS, ECS, serverless y otros servicios.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Comando documentado:** `claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: consultar la documentación actualizada de AWS desde tu agente de código; revisar y generar plantillas de CloudFormation o CDK con validación de seguridad — **Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP<br>
+**Elige si:** mantienes una integración con un servidor de AWS Labs ya identificado — **Evita si:** vas a empezar una integración nueva sin haber comparado su cobertura con Agent Toolkit for AWS<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [MCP Inspector](human/fichas/mcp-inspector.md)<br>
 **Más:** [ficha completa](human/fichas/aws-mcp.md) · [GitHub](https://github.com/awslabs/mcp)
 
@@ -1641,7 +1641,7 @@ uvx mcp-for-blender setup` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Lista curada de clientes que soportan Model Context Protocol: apps, IDEs y agentes.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una interfaz para herramientas MCP; Comparar clientes con modelos locales — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** te interesa una lista comentada de interfaces que pueden actuar como clientes MCP — **Evita si:** necesitas confirmar ahora mismo la compatibilidad de un cliente y solo dispones del listado histórico<br>
 **Combina con:** [awesome-mcp-servers](human/fichas/awesome-mcp-servers.md) · [Claude Code](human/fichas/claude-code.md) · [Cline](human/fichas/cline.md)<br>
 **Más:** [ficha completa](human/fichas/awesome-mcp-clients.md) · [GitHub](https://github.com/punkpeye/awesome-mcp-clients)
 
@@ -1670,7 +1670,7 @@ Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene conte
 | [mem0](human/fichas/mem0.md) | Tu objetivo encaja con estos ejemplos: Recordar preferencias de atención; Mantener contexto de una app entre conversaciones | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [LightRAG](human/fichas/lightrag.md) | Tu objetivo encaja con estos ejemplos: Consultar relaciones entre conceptos; Combinar búsqueda de grafos y vectores | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [PageIndex](human/fichas/pageindex.md) | Tu objetivo encaja con estos ejemplos: Consultar informes largos por su estructura; Encontrar una sección de un contrato | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
-| [graphrag](human/fichas/graphrag.md) | Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| [graphrag](human/fichas/graphrag.md) | quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos | necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto |
 
 **⚖️ ¿Cuál elegir? — Qdrant, Milvus, Faiss, Chroma, pgvector, Weaviate, LanceDB**
 
@@ -1839,7 +1839,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 **Qué es:** Sistema de RAG de Microsoft que recupera información sobre un grafo de conocimiento extraído del corpus, en lugar de buscar solo fragmentos sueltos por similitud.<br>
 **Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `python -m pip install graphrag` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar relaciones de un corpus; Comparar búsqueda local y resumen global — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres estudiar cómo las relaciones entre entidades cambian la respuesta sobre un conjunto de documentos — **Evita si:** necesitas funciones nuevas o dependes de que Microsoft incorpore tus cambios al proyecto<br>
 **Combina con:** [litellm](human/fichas/litellm.md) · [mcp-neo4j](human/fichas/mcp-neo4j.md) · [Docling](human/fichas/docling.md) · [graphify](human/fichas/graphify.md) · [Scrapegraph-ai](human/fichas/scrapegraph-ai.md) · [kotaemon](human/fichas/kotaemon.md)<br>
 **Más:** [ficha completa](human/fichas/graphrag.md) · [GitHub](https://github.com/microsoft/graphrag)
 
@@ -1857,7 +1857,7 @@ uv tool install "lightrag-hku[api]"` (comprobar los pasos completos en la ficha)
 **Qué es:** Interfaz RAG limpia y personalizable para chatear con documentos, con modelos locales o por API y soporte de GraphRAG y LightRAG.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `docker run -e GRADIO_SERVER_NAME=0.0.0.0 -e GRADIO_SERVER_PORT=7860 -v ./ktem_app_data:/app/ktem_app_data -p 7860:7860 -it --rm ghcr.io/cinnamon/kotaemon:main-full` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: hacer preguntas con citas sobre una carpeta de PDF propios; comparar estrategias RAG clásicas y basadas en grafos sobre el mismo corpus — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** te interesa contrastar respuestas con citas y revisar cómo se recuperaron los documentos — **Evita si:** buscas un espacio general de asistentes y gestión de modelos con mantenimiento frecuente<br>
 **Combina con:** [Ollama](human/fichas/ollama.md) · [LightRAG](human/fichas/lightrag.md) · [graphrag](human/fichas/graphrag.md) · [Docling](human/fichas/docling.md)<br>
 **Más:** [ficha completa](human/fichas/kotaemon.md) · [GitHub](https://github.com/Cinnamon/kotaemon)
 
@@ -2573,7 +2573,7 @@ docker compose up -d --build` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Organiza una bóveda de Obsidian para que Claude Code consulte y mantenga notas con instrucciones y búsqueda local.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/jessepinkman9900/claude-second-brain/blob/599f55ad50afceb9eae4f31746aa37274087d239/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** quieres consultar notas existentes y poder revisar de qué archivo sale cada respuesta — **Evita si:** necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo<br>
+**Elige si:** quieres preparar una bóveda de notas con búsqueda local y un historial de cambios en Git — **Evita si:** necesitas que el contenido consultado nunca salga de tu equipo y aún no has verificado la ruta del modelo<br>
 **Más:** [ficha completa](human/fichas/claude-second-brain.md) · [GitHub](https://github.com/jessepinkman9900/claude-second-brain)
 
 ### NotebookLM: alternativas y clientes
@@ -2978,7 +2978,7 @@ npm install @json-render/core @json-render/react` (comprobar los pasos completos
 #### 🪄 Stitch SDK
 **Etiquetas:** Ejecución ☁️ cloud/API · MCP 🔌 · Rol 📚 librería/SDK · Setup 🟢 fácil · ⭐ 1.9k<br>
 **Qué es:** SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y capturas por código.<br>
-**Acceso:** API de IA necesaria · Coste por confirmar<br>
+**Acceso:** API de IA necesaria · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install @google/stitch-sdk` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Automatizar borradores de UI; Conectar herramientas Stitch a un agente mediante proxy MCP — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [AI SDK (Vercel)](human/fichas/vercel-ai.md) · [Stitch Skills](human/fichas/stitch-skills.md) · [design.md](human/fichas/design-md.md)<br>
@@ -3232,7 +3232,7 @@ npm install recharts react-is` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Hoja de ruta para aprender análisis de datos, con tecnologías, capacidades y orientación de carrera.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/mtahiraslan/data-analyst-roadmap/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Organizar un plan inicial de estudio; Identificar conocimientos para un primer proyecto — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres ordenar el estudio de hojas de cálculo, SQL, visualización y otras habilidades de análisis — **Evita si:** necesitas un curso evaluado o confirmar que cada enlace y requisito profesional está vigente<br>
 **Combina con:** [DuckDB](human/fichas/duckdb.md) · [marimo](human/fichas/marimo.md) · [metabase](human/fichas/metabase.md)<br>
 **Más:** [ficha completa](human/fichas/data-analyst-roadmap.md) · [GitHub](https://github.com/mtahiraslan/data-analyst-roadmap)
 
@@ -3306,7 +3306,7 @@ npm run dev` (comprobar los pasos completos en la ficha).<br>
 **Comando documentado:** `git clone https://github.com/jangles-byte/Pythia && cd Pythia
 cp .env.example .env          # sensible defaults — no keys needed
 ./run-all.sh                  # starts Osiris + the engine and opens the UI` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Resumir fuentes públicas con un LLM local; Comparar escenarios sobre un conjunto de eventos — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres distinguir en una demostración las observaciones públicas de los escenarios simulados — **Evita si:** necesitas pronósticos con precisión demostrada o un flujo que pueda actualizar las fuentes sin internet<br>
 **Combina con:** [osiris](human/fichas/osiris.md) · [MiroFish](human/fichas/mirofish.md) · [Ollama](human/fichas/ollama.md) · [Claude Code](human/fichas/claude-code.md) · [gods-eye-view](human/fichas/gods-eye-view.md)<br>
 **Más:** [ficha completa](human/fichas/pythia.md) · [GitHub](https://github.com/jangles-byte/Pythia)
 
@@ -3501,7 +3501,7 @@ pip install -e . --extra-index-url https://download.pytorch.org/whl/cu129 --no-c
     pip install gfpgan
     pip install -r requirements.txt
     python setup.py develop` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar una ilustración para mayor tamaño; Mejorar visualmente una copia de material de baja resolución — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres reproducir una etapa de ampliación de imágenes o vídeo en un proyecto existente — **Evita si:** necesitas soporte reciente para tu equipo o recuperar detalles que la imagen original nunca registró<br>
 **Combina con:** [CodeFormer](human/fichas/codeformer.md) · [ComfyUI](human/fichas/comfyui.md) · [rembg](human/fichas/rembg.md)<br>
 **Más:** [ficha completa](human/fichas/real-esrgan.md) · [GitHub](https://github.com/xinntao/Real-ESRGAN)
 
@@ -4709,7 +4709,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Qué es:** Cifra secretos en YAML/JSON/ENV para GitOps con claves age, PGP o KMS; integrado en flujos CI.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/getsops/sops/blob/main/README.rst); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida — **Evita si:** necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración<br>
 **Combina con:** [age](human/fichas/age.md) · [HashiCorp Vault](human/fichas/vault.md)<br>
 **Más:** [ficha completa](human/fichas/sops.md) · [GitHub](https://github.com/getsops/sops)
 
@@ -4776,7 +4776,7 @@ claude plugin install claude-obsidian@agricidaniel-claude-obsidian` (comprobar l
 **Qué es:** Grabador de vídeo en red (NVR) local con detección de objetos por IA en tiempo real para cámaras IP, integrado con Home Assistant.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker pull ghcr.io/blakeblackshear/frigate:stable` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
+**Elige si:** necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica — **Evita si:** necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo<br>
 **Combina con:** [Home Assistant](human/fichas/home-assistant.md) · [OpenCV](human/fichas/opencv.md) · [Zigbee2MQTT](human/fichas/zigbee2mqtt.md)<br>
 **Más:** [ficha completa](human/fichas/frigate.md) · [GitHub](https://github.com/blakeblackshear/frigate)
 
@@ -4914,7 +4914,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 |---|---|---|
 | [ghidra](human/fichas/ghidra.md) | Tu objetivo encaja con estos ejemplos: Estudiar código nativo compilado; Documentar una biblioteca propia sin símbolos | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 | [radare2](human/fichas/radare2.md) | Tu objetivo encaja con estos ejemplos: Inspeccionar un archivo ELF propio; Estudiar instrucciones de un programa de laboratorio | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
-| [rizin](human/fichas/rizin.md) | Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| [rizin](human/fichas/rizin.md) | necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas | tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general |
 
 **⚖️ ¿Cuál elegir? — k6, Locust**
 
@@ -5087,7 +5087,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 **Qué es:** Motor de reglas para identificar malware y artefactos por patrones de bytes, strings y condiciones lógicas.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `brew install yara` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis — **Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales<br>
+**Elige si:** debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico — **Evita si:** planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X<br>
 **Combina con:** [ghidra](human/fichas/ghidra.md) · [radare2](human/fichas/radare2.md) · [MISP](human/fichas/misp.md) · [Volatility 3](human/fichas/volatility3.md)<br>
 **Más:** [ficha completa](human/fichas/yara.md) · [GitHub](https://github.com/VirusTotal/yara)
 
@@ -5114,7 +5114,7 @@ Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, dete
 **Qué es:** Herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones de consola.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `git clone https://github.com/rizinorg/rizin` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas — **Evita si:** tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general<br>
 **Combina con:** [ghidra](human/fichas/ghidra.md) · [angr](human/fichas/angr.md) · [ImHex](human/fichas/imhex.md)<br>
 **Más:** [ficha completa](human/fichas/rizin.md) · [GitHub](https://github.com/rizinorg/rizin)
 
@@ -5896,7 +5896,7 @@ make compose-safe` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Herramientas e instrucciones para estudiar el comportamiento y la estructura de software mediante agentes de código.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `npx rea-agents setup` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas una referencia documental para clasificar los componentes de software de tu propiedad — **Evita si:** necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [ghidra](human/fichas/ghidra.md) · [jadx](human/fichas/jadx.md) · [Codex CLI](human/fichas/codex.md) · [awesome-reverse-engineering](human/fichas/awesome-reverse-engineering.md) · [bla](human/fichas/bla.md)<br>
 **Más:** [ficha completa](human/fichas/rea.md) · [GitHub](https://github.com/morluto/rea)
 
@@ -6219,7 +6219,7 @@ docker compose up -d` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Top 10 de riesgos de seguridad en aplicaciones con LLM y GenAI (inyección de prompts, fuga de datos, agencia excesiva) del GenAI Security Project.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente — **Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta<br>
+**Elige si:** necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje — **Evita si:** estás preparando una revisión actual y solo has consultado el archivo antiguo<br>
 **Combina con:** [garak](human/fichas/garak.md) · [promptfoo](human/fichas/promptfoo.md)<br>
 **Más:** [ficha completa](human/fichas/owasp-llm-top10.md) · [GitHub](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications)
 
@@ -6288,7 +6288,7 @@ make install` (comprobar los pasos completos en la ficha).<br>
 **Comando documentado:** `git clone https://github.com/anthropics/defending-code-reference-harness
 cd defending-code-reference-harness
 claude` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio — **Evita si:** buscas un servicio mantenido o dar por validado un resultado automatizado<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [Semgrep](human/fichas/semgrep.md) · [strix](human/fichas/strix.md)<br>
 **Más:** [ficha completa](human/fichas/defending-code-reference-harness.md) · [GitHub](https://github.com/anthropics/defending-code-reference-harness)
 
@@ -6867,7 +6867,7 @@ git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-
 **Qué es:** Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones antiguas de ChatGPT.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales — **Evita si:** buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa<br>
 **Combina con:** [promptfoo](human/fichas/promptfoo.md) · [system-prompts-and-models-of-ai-tools](human/fichas/system-prompts-and-models-of-ai-tools.md) · [chatgpt_system_prompt](human/fichas/chatgpt-system-prompt.md)<br>
 **Más:** [ficha completa](human/fichas/chatgpt-dan.md) · [GitHub](https://github.com/0xk1h0/ChatGPT_DAN)
 
@@ -6876,7 +6876,7 @@ git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-
 **Qué es:** Colección de prompts de GPT y recursos sobre instrucciones de sistema y extracción de prompts.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** estudias cómo se describían asistentes concretos en recopilaciones comunitarias — **Evita si:** necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados<br>
 **Combina con:** [system-prompts-and-models-of-ai-tools](human/fichas/system-prompts-and-models-of-ai-tools.md) · [promptfoo](human/fichas/promptfoo.md) · [Prompt Engineering Guide](human/fichas/prompt-engineering-guide.md) · [ChatGPT_DAN](human/fichas/chatgpt-dan.md)<br>
 **Más:** [ficha completa](human/fichas/chatgpt-system-prompt.md) · [GitHub](https://github.com/LouisShark/chatgpt_system_prompt)
 
@@ -6941,7 +6941,7 @@ git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-
 **Qué es:** Colección de casos de uso y agentes autocontenidos, junto con enlaces a implementaciones externas.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres encontrar ideas por sector y revisar la fuente original de cada proyecto — **Evita si:** necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar<br>
 **Combina con:** [crewAI](human/fichas/crewai.md) · [LangGraph](human/fichas/langgraph.md) · [Agno](human/fichas/agno.md)<br>
 **Más:** [ficha completa](human/fichas/500-ai-agents-projects.md) · [GitHub](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 
@@ -6959,7 +6959,7 @@ git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-
 **Qué es:** Guía de 12 principios de ingeniería para construir agentes con LLM fiables en producción, inspirada en las 12 Factor Apps.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/humanlayer/12-factor-agents/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo — **Evita si:** necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto<br>
 **Combina con:** [Context-Engineering](human/fichas/context-engineering.md) · [LangGraph](human/fichas/langgraph.md) · [AI SDK (Vercel)](human/fichas/vercel-ai.md) · [awesome-harness-engineering](human/fichas/awesome-harness-engineering.md)<br>
 **Más:** [ficha completa](human/fichas/12-factor-agents.md) · [GitHub](https://github.com/humanlayer/12-factor-agents)
 
@@ -7006,7 +7006,7 @@ npx @cobusgreyling/loop doctor .` (comprobar los pasos completos en la ficha).<b
 **Qué es:** Guía y curso práctico sobre "ingeniería de contexto", es decir, llenar la ventana de contexto con la información justa que el modelo necesita para el siguiente paso.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios — **Evita si:** necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta<br>
 **Combina con:** [12-Factor Agents](human/fichas/12-factor-agents.md) · [Prompt Engineering Guide](human/fichas/prompt-engineering-guide.md) · [headroom](human/fichas/headroom.md)<br>
 **Más:** [ficha completa](human/fichas/context-engineering.md) · [GitHub](https://github.com/jasontang-ai/Context-Engineering)
 
@@ -7104,7 +7104,7 @@ pip install jupyter tiktoken torch numpy datasets matplotlib --index-url https:/
 
 # Start with chapter 2 (tokenization)
 jupyter notebook notebooks/02_tokenization.ipynb` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje — **Evita si:** necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala<br>
 **Combina con:** [nanochat](human/fichas/nanochat.md) · [PyTorch](human/fichas/pytorch.md) · [marimo](human/fichas/marimo.md)<br>
 **Más:** [ficha completa](human/fichas/how-to-train-your-gpt.md) · [GitHub](https://github.com/raiyanyahya/how-to-train-your-gpt)
 
@@ -7288,7 +7288,7 @@ aider-install` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Extensión abierta de VS Code con chat de agente, búsqueda semántica, herramientas y conexión a varios modelos.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/PawanOsman/OpenCursor.git` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Trabajar con un agente dentro de VS Code; Comparar inferencia local con cuenta remota — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** comparas extensiones de VS Code con búsqueda semántica y motores de modelos locales — **Evita si:** necesitas que la instalación local garantice por sí misma la privacidad de todo el flujo<br>
 **Combina con:** [Ollama](human/fichas/ollama.md) · [llama.cpp](human/fichas/llama-cpp.md) · [Context7](human/fichas/context7.md)<br>
 **Más:** [ficha completa](human/fichas/opencursor.md) · [GitHub](https://github.com/PawanOsman/OpenCursor)
 
@@ -7360,7 +7360,7 @@ Asistentes personales, equipos de agentes e investigación con fuentes. Compara 
 
 | Repo | Elígelo si… | Evítalo si… |
 |---|---|---|
-| [paperclip](human/fichas/paperclip.md) | Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| [paperclip](human/fichas/paperclip.md) | necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio | necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas |
 | [multica](human/fichas/multica.md) | Tu objetivo encaja con estos ejemplos: Organizar trabajo entre agentes; Revisar entregas en un espacio compartido | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
 
 **⚖️ ¿Cuál elegir? — STORM, gpt-researcher, local-deep-research**
@@ -7396,7 +7396,7 @@ Asistentes personales, equipos de agentes e investigación con fuentes. Compara 
 **Qué es:** Servidor y panel para organizar equipos de agentes con objetivos, tareas, presupuestos e historial de trabajo.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/paperclipai/paperclip.git` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio — **Evita si:** necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas<br>
 **Combina con:** [OpenClaw](human/fichas/openclaw.md) · [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [hermes-agent](human/fichas/hermes-agent.md)<br>
 **Más:** [ficha completa](human/fichas/paperclip.md) · [GitHub](https://github.com/paperclipai/paperclip)
 
@@ -7718,7 +7718,7 @@ pip install -r requirements.txt` (comprobar los pasos completos en la ficha).<br
 **Qué es:** Recursos de registro de dominios y aprendizaje práctico de DNS publicados por DigitalPlat.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/DigitalPlatDev/FreeDomain/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender DNS; Evaluar un dominio para un proyecto personal — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres aprender qué registros DNS necesitas y cómo comprobar las condiciones de un dominio de prueba — **Evita si:** la continuidad del servicio exige garantías de disponibilidad, control y renovación del nombre<br>
 **Combina con:** [coolify](human/fichas/coolify.md) · [free-for-dev](human/fichas/free-for-dev.md) · [MasterDnsVPN](human/fichas/masterdnsvpn.md)<br>
 **Más:** [ficha completa](human/fichas/freedomain.md) · [GitHub](https://github.com/DigitalPlatDev/FreeDomain)
 
@@ -7810,7 +7810,7 @@ pip install -r requirements.txt` (comprobar los pasos completos en la ficha).<br
 **Qué es:** Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de notificación y publica páginas de estado.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: recibir un aviso en Telegram cuando tu web o servidor cae; publicar una página de estado de tus servicios — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
+**Elige si:** quieres vigilar la disponibilidad de tus servicios desde un panel que tú administras — **Evita si:** necesitas un servicio gestionado o tu política exige una versión con corrección identificada para el aviso vigente<br>
 **Combina con:** [Grafana](human/fichas/grafana.md) · [coolify](human/fichas/coolify.md) · [Caddy](human/fichas/caddy.md)<br>
 **Más:** [ficha completa](human/fichas/uptime-kuma.md) · [GitHub](https://github.com/louislam/uptime-kuma)
 
@@ -8001,7 +8001,7 @@ ccr ui` (comprobar los pasos completos en la ficha).<br>
 #### ⚙️ Portkey AI Gateway
 **Etiquetas:** Ejecución 🔀 híbrido · Rol ⚙️ plataforma · Setup 🔴 pesado · ⭐ 13.4k<br>
 **Qué es:** Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes.<br>
-**Acceso:** API de IA necesaria · Consumo de APIs o servicios<br>
+**Acceso:** Depende de la ruta elegida · El coste depende del proveedor o la ruta<br>
 **Arranque:** [Instrucciones originales](https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md); no se deduce un paquete por el nombre.<br>
 **Elige si:** necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida — **Evita si:** esperas que la pasarela incluya el coste del modelo al que envías la solicitud<br>
 **Más:** [ficha completa](human/fichas/portkey-gateway.md) · [GitHub](https://github.com/Portkey-AI/gateway)
@@ -8195,7 +8195,7 @@ uv tool install claude-monitor
 
 # Run from anywhere
 claude-monitor  # or cmonitor, ccmonitor for short` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Revisar el uso de una sesión; Estudiar alertas y proyecciones de cuota — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres observar el ritmo de consumo durante una sesión y anticipar cuándo revisar el uso — **Evita si:** necesitas conciliar una factura o tratar las previsiones como límites oficiales de tu cuenta<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [rtk](human/fichas/rtk.md) · [headroom](human/fichas/headroom.md) · [claude-token-efficient](human/fichas/claude-token-efficient.md)<br>
 **Más:** [ficha completa](human/fichas/claude-code-usage-monitor.md) · [GitHub](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor)
 
@@ -8839,7 +8839,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Colección de efectos de pixel art hechos con código y una skill para ayudar a generar efectos propios.<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `/plugin marketplace add patch-gg/pixelfx` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Añadir un efecto a un juego; Preparar una hoja de sprites — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** buscas una referencia visual y fragmentos de código para efectos de arte de píxeles — **Evita si:** necesitas un editor completo o una garantía de rendimiento en tu motor de juego<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [threejs-game-skills](human/fichas/threejs-game-skills.md) · [planck.js](human/fichas/planck-js.md) · [pencil](human/fichas/pencil.md)<br>
 **Más:** [ficha completa](human/fichas/pixelfx.md) · [GitHub](https://github.com/patch-gg/pixelfx)
 
@@ -8857,7 +8857,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y efectos visuales en tiempo real.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Arranque:** [Instrucciones originales](https://github.com/ashima/webgl-noise/blob/master/README); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear textura de nube procedural; Explorar variaciones de una superficie — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas entender las funciones GLSL originales de un proyecto WebGL existente — **Evita si:** estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu<br>
 **Combina con:** [three.js](human/fichas/three-js.md) · [regl](human/fichas/regl.md) · [react-three-fiber](human/fichas/react-three-fiber.md)<br>
 **Más:** [ficha completa](human/fichas/webgl-noise.md) · [GitHub](https://github.com/ashima/webgl-noise)
 
@@ -8866,7 +8866,7 @@ npm install motion` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Biblioteca JavaScript para crear y controlar animaciones mediante líneas de tiempo y propiedades de elementos.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install scenejs` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear una animación de interfaz; Explorar una línea de tiempo web — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas reconstruir una animación escrita para la línea de tiempo de Scene.js — **Evita si:** vas a iniciar un proyecto que exige compatibilidad reciente o una migración automática desde otra biblioteca<br>
 **Combina con:** [motion-design-skill](human/fichas/motion-design-skill.md) · [remotion](human/fichas/remotion.md) · [zdog](human/fichas/zdog.md)<br>
 **Más:** [ficha completa](human/fichas/scenejs.md) · [GitHub](https://github.com/daybrush/scenejs)
 
@@ -9396,7 +9396,7 @@ cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/` (comprobar los pasos 
 **Qué es:** Skills para investigar publicaciones, comentarios, competidores y anuncios en redes mediante ScrapeCreators.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `npx skills add ScrapeCreators/social-media-research-skills` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Comparar temas de contenido; Analizar comentarios públicos de una marca — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** ya has evaluado el servicio de datos de ScrapeCreators y necesitas un flujo de investigación ligado a él — **Evita si:** necesitas evitar proveedores de datos externos o confirmar derechos de reutilización a partir de una lista de herramientas<br>
 **Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [postiz-app](human/fichas/postiz-app.md) · [instagram-agent-skill](human/fichas/instagram-agent-skill.md)<br>
 **Más:** [ficha completa](human/fichas/social-media-research-skills.md) · [GitHub](https://github.com/ScrapeCreators/social-media-research-skills)
 
@@ -9563,7 +9563,7 @@ pip install -e .` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Sistema de estimación de pose para detectar puntos del cuerpo, manos, rostro y pies en imágenes o video.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose — **Evita si:** vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones<br>
 **Combina con:** [OpenCV](human/fichas/opencv.md) · [EasyMocap](human/fichas/easymocap.md) · [ComfyUI](human/fichas/comfyui.md)<br>
 **Más:** [ficha completa](human/fichas/openpose.md) · [GitHub](https://github.com/CMU-Perceptual-Computing-Lab/openpose)
 
@@ -9648,7 +9648,7 @@ conda activate 4D-humans` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Implementación de investigación para reconstruir movimiento humano tridimensional a partir de secuencias de video.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena — **Evita si:** necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans<br>
 **Combina con:** [4D-Humans](human/fichas/4d-humans.md) · [blender](human/fichas/blender.md) · [PyTorch](human/fichas/pytorch.md)<br>
 **Más:** [ficha completa](human/fichas/wham.md) · [GitHub](https://github.com/yohanshin/WHAM)
 
@@ -10265,7 +10265,7 @@ claude plugin install lemo-opuscar@lemolab` (comprobar los pasos completos en la
 **Qué es:** Skill de Claude para crear cortos animados por código combinando personajes y escenas con Three.js y Remotion.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Arranque:** [Instrucciones originales](https://github.com/mromidev/claude-animated-shorts/blob/main/README.md); no se deduce un paquete por el nombre.<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Crear un corto animado de prueba; Estudiar personajes 2D en escena 3D — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres estudiar la planificación de escenas y la continuidad visual de un corto con personajes propios — **Evita si:** necesitas material de terceros listo para publicar o previsiones de audiencia demostrables<br>
 **Combina con:** [remotion](human/fichas/remotion.md) · [three.js](human/fichas/three-js.md) · [Claude Code](human/fichas/claude-code.md)<br>
 **Más:** [ficha completa](human/fichas/claude-animated-shorts.md) · [GitHub](https://github.com/mromidev/claude-animated-shorts)
 
@@ -10274,7 +10274,7 @@ claude plugin install lemo-opuscar@lemolab` (comprobar los pasos completos en la
 **Qué es:** Skill para crear videos de presentación de productos con un agente de código, composición, música y revisión visual.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Comando documentado:** `npx skills add alchaincyf/huashu-motion` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: Prototipar una presentación de producto; Explorar estilos de motion graphics — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
+**Elige si:** quieres revisar una presentación de producto por escenas y anotar cambios en fotogramas concretos — **Evita si:** solo necesitas un vídeo breve generado desde el proyecto o exiges que el montaje se entregue en Remotion<br>
 **Combina con:** [GSAP](human/fichas/gsap.md) · [Kokoro](human/fichas/kokoro.md) · [Claude Code](human/fichas/claude-code.md)<br>
 **Más:** [ficha completa](human/fichas/huashu-motion.md) · [GitHub](https://github.com/alchaincyf/huashu-motion)
 
@@ -10564,7 +10564,7 @@ npx playwright install` (comprobar los pasos completos en la ficha).<br>
 **Qué es:** Servidor proxy que abre páginas protegidas por Cloudflare o DDoS-GUARD en un Chrome automatizado y devuelve el HTML y las cookies para otros clientes HTTP.<br>
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --restart unless-stopped ghcr.io/flaresolverr/flaresolverr:latest` (comprobar los pasos completos en la ficha).<br>
-**Elige si:** Tu objetivo encaja con estos ejemplos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero — **Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones<br>
+**Elige si:** necesitas identificar esta dependencia en el inventario de un sistema existente — **Evita si:** buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada<br>
 **Combina con:** [Selenium](human/fichas/selenium.md) · [scrapy](human/fichas/scrapy.md) · [crawlee-python](human/fichas/crawlee-python.md)<br>
 **Más:** [ficha completa](human/fichas/flaresolverr.md) · [GitHub](https://github.com/FlareSolverr/FlareSolverr)
 

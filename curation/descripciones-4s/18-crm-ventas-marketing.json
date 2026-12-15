@@ -6,7 +6,7 @@
   "odoo": {
    "que_es": "Suite de aplicaciones de negocio web de código abierto de Odoo S.A. La edición comunitaria del repositorio se publica bajo LGPL v3 y convive con una edición Enterprise de pago; es un proyecto maduro (desde 2004) con desarrollo diario y ramas por versión.",
    "que_hace": "Incluye apps de CRM, creador de sitios web, eCommerce, inventario, proyectos, facturación y contabilidad, punto de venta, recursos humanos, marketing y fabricación. Cada app funciona sola, pero al instalar varias se integran en un ERP completo. Casos típicos: gestión comercial y de inventario de pymes, facturación y tienda en línea conectadas.",
-   "como_lo_hace": "Es una aplicación web en Python con un framework propio de módulos («addons») sobre PostgreSQL; la documentación de instalación desde código indica PostgreSQL 13 o superior. Se instala con paquetes, desde el código fuente o en Docker según la guía oficial, o se usa Odoo Online. Expone una API externa (XML-RPC/JSON-RPC) que usan integraciones de terceros, como la pieza `odoo` de Activepieces [DATO NO VERIFICADO: protocolo exacto según versión].",
+   "como_lo_hace": "La aplicación web usa módulos de Python sobre PostgreSQL. La guía de instalación desde código de Odoo 20 exige PostgreSQL 16 o posterior. Para esa edición, Odoo documenta JSON-2 como reemplazo de las interfaces externas XML-RPC y JSON-RPC en desuso. Antes de seleccionar una integración de terceros, confirma qué protocolo admite su versión concreta.",
    "combina_con": [
     {
      "id": "activepieces",
@@ -29,7 +29,10 @@
     "https://github.com/odoo/odoo/blob/20.0/README.md",
     "https://github.com/odoo/odoo/blob/20.0/LICENSE",
     "https://www.odoo.com/documentation/19.0/administration/on_premise/source.html",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/odoo",
+    "https://github.com/odoo/odoo/blob/1bcd3d7dd296bb72b02d5f07f97d026e1feaeb6d/odoo/release.py#L15",
+    "https://www.odoo.com/documentation/20.0/administration/on_premise/source.html",
+    "https://www.odoo.com/documentation/20.0/developer/reference/external_api.html"
    ],
    "github": {
     "name_with_owner": "odoo/odoo",
@@ -41,7 +44,7 @@
    }
   },
   "twenty-main": {
-   "que_es": "CRM de código abierto pensado para equipos técnicos, de Twenty (twentyhq), que se construye, despliega y versiona como el resto del código. En 2026 va por la versión 2.58; su licencia no figura como estándar en GitHub y combina código abierto con partes comerciales [DATO NO VERIFICADO: reparto exacto de licencias].",
+   "que_es": "CRM de Twenty orientado a equipos técnicos que gestionan el despliegue y las versiones junto con su código. El archivo de licencia asigna AGPLv3 al grueso del proyecto, condiciones comerciales a los archivos marcados @license Enterprise y MIT a determinados paquetes identificados en sus propios manifiestos y licencias.",
    "que_hace": "Gestiona empresas, personas, oportunidades y tareas con objetos, campos y vistas personalizables. Permite crear «apps» propias con objetos, vistas, agentes y funciones lógicas definidas como código y publicarlas en tu espacio de trabajo. Se usa en la nube de Twenty o autoalojado.",
    "como_lo_hace": "Backend NestJS en TypeScript con BullMQ, PostgreSQL y Redis, y frontend en React. Las apps se crean con la CLI (`npm install -g twenty`, `twenty app init`, `twenty app publish`) y el SDK `twenty-sdk`; hay skills oficiales para agentes de código instalables con `npx skills add`. El autoalojamiento se hace con Docker Compose según su documentación.",
    "combina_con": [
@@ -75,7 +78,8 @@
    "fuentes": [
     "https://github.com/twentyhq/twenty/blob/main/README.md",
     "https://docs.twenty.com/developers/self-host/capabilities/docker-compose",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/twenty",
+    "https://github.com/twentyhq/twenty/blob/a47d3e424219191e8efb46b09eb17097f17d706b/LICENSE#L1-L9"
    ],
    "github": {
     "name_with_owner": "twentyhq/twenty",
@@ -125,7 +129,7 @@
   "novu": {
    "que_es": "Infraestructura de comunicación de código abierto para productos y agentes, de Novu. Sigue un modelo «open core»: el núcleo es abierto y la carpeta `enterprise` requiere licencia comercial; publica versiones con frecuencia.",
    "que_hace": "Envía notificaciones por bandeja in-app, email, SMS, push y chat con una sola API, con flujos, resúmenes («digests») y un componente de bandeja incrustable. Su capa ACI (Agent Communication Infrastructure) conecta cualquier agente que ya tengas (Claude, AI SDK, LangGraph o propio) a Slack, Microsoft Teams, Telegram, WhatsApp, email o una bandeja in-app, normalizando los mensajes entrantes y devolviendo las respuestas con hilos, reacciones y formato por canal.",
-   "como_lo_hace": "Es un monorepo en TypeScript con API, panel de administración y SDK (incluido `@novu/framework` y componentes para React). Unifica proveedores por canal (por ejemplo SendGrid para email) detrás de un modelo de conversación único. Se usa en Novu Cloud o autoalojado [DATO NO VERIFICADO: requisitos de infraestructura del autoalojamiento, no descritos en el README].",
+   "como_lo_hace": "Organiza la API, el panel y las bibliotecas de TypeScript en un repositorio común. En el ejemplo de alojamiento propio de la edición comunitaria, Docker Compose define Redis, MongoDB, la API, un proceso de trabajo, el servicio de conexiones en tiempo real y el panel. Las necesidades de capacidad dependen del volumen y del entorno.",
    "combina_con": [
     {
      "id": "vercel-ai",
@@ -146,7 +150,8 @@
    "fuentes": [
     "https://github.com/novuhq/novu/blob/next/README.md",
     "https://docs.novu.co/platform/quickstart/react",
-    "https://docs.novu.co/platform/integrations/email/sendgrid"
+    "https://docs.novu.co/platform/integrations/email/sendgrid",
+    "https://github.com/novuhq/novu/blob/c4e31bdd700db94da934be9ac5383a62ec6b7fe0/docker/community/docker-compose.yml"
    ],
    "github": {
     "name_with_owner": "novuhq/novu",
@@ -203,9 +208,9 @@
    }
   },
   "mautic": {
-   "que_es": "Plataforma de automatización de marketing de código abierto, presentada como el mayor proyecto abierto de su tipo y con comunidad mundial. Se distribuye bajo GPL v3 [DATO NO VERIFICADO: GitHub no reconoce la licencia como estándar] y publica versiones activas (7.2 en 2026); también existen pruebas alojadas por terceros.",
+   "que_es": "Plataforma de automatización de marketing para gestionar contactos, segmentos y campañas. El archivo de licencia de Mautic permite elegir la versión 3 de la GPL o una versión posterior.",
    "que_hace": "Crea campañas de marketing integradas y multicanal con segmentación y automatización configurable, formularios, páginas y seguimiento de contactos, con foco en privacidad y en ser dueño de tus datos. Permite crear integraciones propias y personalizar frontend y backend. Casos típicos: nutrir clientes potenciales, campañas de email por comportamiento y puntuación de leads.",
-   "como_lo_hace": "Es una aplicación PHP que se instala con Composer siguiendo la documentación de línea de comandos (o descargando el paquete), con requisitos y versiones soportadas publicados en su documentación; el repositorio incluye configuración DDEV para desarrollo local. Necesita un servidor web con PHP y una base de datos MySQL/MariaDB [DATO NO VERIFICADO: versiones exactas] y tareas cron para procesar segmentos y campañas.",
+   "como_lo_hace": "Mautic funciona en un servidor web con PHP y una base de datos. Para la serie 7, la página de versiones indica PHP 8.2 a 8.5 y un mínimo de MySQL 8.4 o MariaDB 10.11.0. Los segmentos y campañas se procesan mediante tareas programadas. Los requisitos pueden cambiar entre versiones principales.",
    "combina_con": [
     {
      "id": "activepieces",
@@ -226,7 +231,10 @@
    "notas": "Se solapa con listmonk en envío masivo de email; usa uno como canal principal de boletines.",
    "fuentes": [
     "https://github.com/mautic/mautic/blob/7.x/README.md",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/mautic",
+    "https://github.com/mautic/mautic/blob/1beda9a7e7a0134912a953c281fcc329cbefa215/LICENSE.txt#L5-L8",
+    "https://mautic.org/releases/",
+    "https://mautic.org/mautic-requirements/"
    ],
    "github": {
     "name_with_owner": "mautic/mautic",
@@ -255,8 +263,8 @@
     },
     {
      "id": "botpress",
-     "motivo": "Botpress Cloud tiene integración con Cal.com para que un bot ofrezca horarios; con cal.diy es [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia accesible por internet y token de API antes de configurar la integración."
+     "motivo": "La edición comunitaria cal.diy se aloja en un servidor propio. El conector de Botpress fija como destino el servicio de Cal.com. Para una agenda alojada por el usuario habría que adaptar y validar el conector.",
+     "orden_instalacion": "Comprueba primero que la API de tu edición ofrece las operaciones de agenda necesarias. La integración directa no está acreditada."
     },
     {
      "id": "compai-crm",
@@ -272,7 +280,10 @@
     }
    ],
    "fuentes": [
-    "https://github.com/calcom/cal.diy/blob/main/README.md"
+    "https://github.com/calcom/cal.diy/blob/main/README.md",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom"
    ],
    "github": {
     "name_with_owner": "calcom/cal.diy",

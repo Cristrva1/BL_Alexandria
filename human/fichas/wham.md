@@ -4,6 +4,14 @@
 
 > Implementación de investigación para reconstruir movimiento humano tridimensional a partir de secuencias de video.
 
+## Cuándo elegir esta ficha
+
+La implementación académica reconstruye movimiento humano en coordenadas de la escena. El seguimiento de personas de 4D Humans permite otro tipo de comparación y no garantiza el mismo sistema de coordenadas.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/yohanshin/WHAM) · [Fuente 2](https://github.com/shubham-goel/4D-Humans)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 1.2k | MIT | Python | 2026-11-14 |
@@ -103,7 +111,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena | necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans |
 
 **Limitaciones:** El script de descarga necesita acceso a los modelos externos; MIT del código no concede automáticamente licencia de SMPL o de los datos
 

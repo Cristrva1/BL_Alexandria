@@ -21,7 +21,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `deep-live-cam` | rostros | Herramienta de face swap y deepfake en tiempo real a partir de una sola imagen… | 3 Avanzado | 75 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `deepface` | rostros | Biblioteca Python ligera de reconocimiento facial y análisis de atributos… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
 | `facefusion` | rostros | Plataforma para intercambio y mejora de rostros en imágenes y video. | 2 Intermedio | 56 | OpenRAIL-AS (source-available) | alternativa |
-| `insightface` | rostros | Proyecto de análisis facial 2D y 3D: detección, reconocimiento y alineación. | 2 Intermedio | 54 | — (sin licencia detectada) | sin grupo |
+| `insightface` | rostros | Proyecto de análisis facial 2D y 3D: detección, reconocimiento y alineación. | 2 Intermedio | 54 | MIT para el código, restricciones para datos y modelos (sin licencia detectada) | sin grupo |
 | `liveportrait` | rostros | Sistema eficiente para animar retratos estáticos, transfiriendo el movimiento… | 3 Avanzado | 50 | MIT (source-available) | sin grupo |
 | `ultralytics` | vision | Modelos YOLO para detección, segmentación, clasificación y pose, fáciles de… | 2 Intermedio | 88 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `supervision` | vision | Herramientas reutilizables de Roboflow para visión: anotar, contar, rastrear y… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
@@ -81,14 +81,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### InsightFace (`insightface`)
 
-- **Repo:** https://github.com/deepinsight/insightface · — · nivel 2 · 54/100
+- **Repo:** https://github.com/deepinsight/insightface · MIT para el código, restricciones para datos y modelos · nivel 2 · 54/100
 - **Qué es:** InsightFace, proyecto de análisis facial 2D y 3D mantenido por Jia Guo y Jiankang Deng. El código es MIT, pero los datos de entrenamiento y los modelos entrenados con ellos son solo para investigación no comercial; GitHub no detecta…
 - **Cuándo elegirlo:** Casos: Estudiar alineación facial; Evaluar detección en un dataset de prueba.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python; runtime ONNX; modelos con licencia adecuada; datos autorizados; hardware prerequisites; API de IA: no; Python; runtime ONNX; modelos con licencia adecuada; datos autorizados.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/deepinsight/insightface/blob/master/python-package/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta detección sobre una imagen propia y revisa resultados antes de usar comparaciones Éxito: Puedes identificar modelo, backend y caras detectadas
 - **Combina con:** `facefusion`, `deep-live-cam`, `liveportrait`, `deepface`
-- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Los pesos no permiten uso comercial. La licencia de código y modelos es distinta incluso en descargas automáticas; el paquete actual ofrece base y GUI con dependencias diferentes.
+- **Riesgos y avisos:** Uso dual con datos personales: respeta la privacidad y la base legal del tratamiento. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Los pesos no permiten uso comercial. Revisión de licencia del 14 de diciembre de 2026. El proyecto declara MIT para el código. La licencia de código y modelos es distinta incluso en descargas automáticas; el paquete actual ofrece base y GUI con dependencias diferentes.
 
 ### LivePortrait (`liveportrait`)
 
@@ -259,7 +259,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/CMU-Perceptual-Computing-Lab/openpose · Licencia académica no comercial · nivel 3 · 49/100
 - **Qué es:** OpenPose, sistema de CMU que fue el primero en detectar en tiempo real keypoints de cuerpo, manos, cara y pies de varias personas. Licencia académica, gratuita solo para uso no comercial (GitHub muestra NOASSERTION).
-- **Cuándo elegirlo:** Casos: Estudiar estimación de postura; Preparar puntos de movimiento para una demo.
+- **Cuándo elegirlo:** Necesitas interpretar datos de postura producidos con el esquema de puntos de OpenPose. Evítalo si vas a intercambiar coordenadas con otro motor sin verificar índices, dimensiones y convenciones.
 - **Requisitos:** nivel 3: preparación pesada; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada; hardware prerequisites; API de IA: no; Plataforma compatible; dependencias de compilación; modelos; imagen autorizada.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/CMU-Perceptual-Computing-Lab/openpose` — fuente: https://github.com/CMU-Perceptual-Computing-Lab/openpose/blob/master/doc/installation/jetson_tx/installation_jetson_tx1.md
 - **Primera prueba propuesta (no ejecutada):** Procesa una imagen de muestra y revisa puntos de articulación visibles y ocultos Éxito: Puedes identificar fallos de pose
@@ -288,7 +288,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/yohanshin/WHAM · MIT · nivel 3 · 42/100
 - **Qué es:** WHAM, implementación de investigación para reconstruir humanos en 3D anclados al mundo con movimiento preciso a partir de vídeo, de @yohanshin. Licencia MIT. No cambia desde abril de 2024.
-- **Cuándo elegirlo:** Casos: Estudiar movimiento humano 3D; Comparar reconstrucción antes y después de refinamiento.
+- **Cuándo elegirlo:** Quieres consultar cómo un trabajo académico reconstruye la trayectoria corporal 3D en una escena. Evítalo si necesitas una herramienta mantenida para uso inmediato o una salida directamente intercambiable con 4D Humans.
 - **Requisitos:** nivel 3: preparación pesada; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado; hardware prerequisites; API de IA: no; Entorno de investigación; modelos SMPL y SMPLify con acceso; pesos; video autorizado.
 - **Instalación (documentada en la fuente; no ejecutada):** `docker pull yusun9/wham-vitpose-dpvo-cuda11.3-python3.9:latest` — fuente: https://github.com/yohanshin/WHAM/blob/main/docs/DOCKER.md
 - **Primera prueba propuesta (no ejecutada):** Prepara la demo de un clip corto y revisa trayectoria y articulaciones reconstruidas Éxito: Puedes distinguir estimación visual de una medición real

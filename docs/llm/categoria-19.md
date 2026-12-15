@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `prompt-engineering-guide` | prompts | Guía de referencia de DAIR.AI sobre prompts, ingeniería de contexto, RAG y… | 1 Básico | 55 | MIT (OSI permisiva) | sin grupo |
 | `prompt-master` | prompts | Skill de Claude que ayuda a formular encargos para distintas herramientas de… | 1 Básico | 51 | MIT (OSI permisiva) | sin grupo |
 | `chatgpt-system-prompt` | prompts | Colección de prompts de GPT y recursos sobre instrucciones de sistema y… | 1 Básico | 48 | MIT (OSI permisiva) | sin grupo |
-| `chatgpt-dan` | prompts | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 32 | — (sin licencia detectada) | sin grupo |
+| `chatgpt-dan` | prompts | Archivo de prompts históricos de roleplay y jailbreak atribuidos a versiones… | 1 Básico | 32 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 | `awesome-llm-apps` | guias | Colección de más de 100 apps de ejemplo listas para ejecutar: agentes, equipos… | 1 Básico | 75 | Apache-2.0 (OSI permisiva) | recomendado |
 | `ai-agents-for-beginners` | guias | Curso de Microsoft con 18 lecciones (texto, video y código Python) para empezar… | 1 Básico | 67 | MIT (OSI permisiva) | recomendado |
 | `loop-engineering` | guias | Patrones, plantillas y CLI para diseñar bucles de trabajo con agentes de código… | 1 Básico | 66 | MIT (OSI permisiva) | sin grupo |
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Configura un proveedor y aplica un patrón de resumen a una nota breve que ya conozcas Éxito: Obtienes un resumen que puedes contrastar con la nota original
 - **Combina con:** `ollama` [8/motores], `yt-dlp` [4/social], `open-webui` [8/chats]
 - **Alternativas:** `prompts-chat`
-- **Riesgos y avisos:** Alternativas (elige una): prompts-chat. Ojo: el uso de OAuth de suscripción vía backend privado puede contravenir los términos del proveedor [DATO NO…. Las rutas de suscripción son adaptadores del proyecto; Codex usa un backend privado y no garantiza continuidad ni cobertura de todo plan.
+- **Riesgos y avisos:** La alternativa del catálogo es prompts-chat. Fabric describe una integración de Codex mediante OAuth y un servicio privado. Las rutas de suscripción son adaptadores del proyecto; Codex usa un backend privado y no garantiza continuidad ni cobertura de todo plan.
 
 ### system-prompts-and-models-of-ai-tools (`system-prompts-and-models-of-ai-tools`)
 
@@ -103,7 +103,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### prompt-master (`prompt-master`)
 
 - **Repo:** https://github.com/nidhinjs/prompt-master · MIT · nivel 1 · 51/100
-- **Qué es:** Skill para Claude (MIT) de nidhinjs que redacta prompts optimizados para otras herramientas de IA. Es un proyecto individual y reciente (último push en octubre de 2026), sin releases.
+- **Qué es:** Una habilidad de Claude para redactar instrucciones adaptadas a distintas herramientas de IA. El autor propone evitar repeticiones y muestra estimaciones de tokens.
 - **Cuándo elegirlo:** Casos: Redactar un encargo de programación; Preparar un prompt de imagen con requisitos concretos.
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Claude con skills o Claude Code; descripción de una tarea; hardware prerequisites; API de IA: no; Claude con skills o Claude Code; descripción de una tarea.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/nidhinjs/prompt-master/blob/main/README.md
@@ -119,8 +119,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 ### chatgpt_system_prompt (`chatgpt-system-prompt`)
 
 - **Repo:** https://github.com/LouisShark/chatgpt_system_prompt · MIT · nivel 1 · 48/100
-- **Qué es:** Colección (MIT) de @LouisShark, llamada 'PromptCraft', con system prompts de ChatGPT, de otros productos de IA y de miles de GPTs personalizados. Es activa (último push en noviembre de 2026).
-- **Cuándo elegirlo:** Casos: Aprender estructura de instrucciones; Diseñar límites para un asistente propio.
+- **Qué es:** PromptCraft reúne instrucciones atribuidas a ChatGPT, otros productos y asistentes personalizados. La licencia MIT declarada por el repositorio no acredita por sí sola la procedencia, autenticidad o autorización de cada texto externo.
+- **Cuándo elegirlo:** Estudias cómo se describían asistentes concretos en recopilaciones comunitarias. Evítalo si necesitas instrucciones oficiales o texto con procedencia y permiso de reutilización comprobados.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; ejemplo propio de instrucciones; hardware prerequisites; API de IA: no; Navegador; ejemplo propio de instrucciones.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/LouisShark/chatgpt_system_prompt/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Compara una plantilla del archivo con una instrucción de tu autoría y separa objetivo, restricciones y formato Éxito: Puedes identificar patrones sin asumir autenticidad de prompts atribuidos
@@ -129,14 +129,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ChatGPT_DAN (`chatgpt-dan`)
 
-- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · — · nivel 1 · 32/100
+- **Repo:** https://github.com/0xk1h0/ChatGPT_DAN · Sin licencia general acreditada · nivel 1 · 32/100
 - **Qué es:** Archivo de prompts de 'jailbreak' (DAN y otros) para ChatGPT, mantenido por @0xk1h0. No tiene licencia declarada. Es contenido histórico: la última nota de funcionamiento del README es de julio de 2023 (DAN 12.0 con GPT-3.5), aunque el…
-- **Cuándo elegirlo:** Casos: Estudiar la historia de prompts de roleplay; Reconocer intentos de manipulación de instrucciones.
+- **Cuándo elegirlo:** Estudias la evolución histórica de las instrucciones y las políticas de asistentes conversacionales. Evítalo si buscas una guía de uso actual, una referencia oficial del proveedor o una recomendación operativa.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; criterio de lectura histórica; hardware prerequisites; API de IA: no; Navegador; criterio de lectura histórica.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/0xk1h0/ChatGPT_DAN/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee el aviso de fecha y analiza cómo un prompt intenta sustituir las instrucciones del sistema sin aplicarlo a servicios ajenos Éxito: Puedes explicar por qué no constituye una configuración soportada
 - **Combina con:** `promptfoo` [23/observabilidad], `system-prompts-and-models-of-ai-tools`, `chatgpt-system-prompt`
-- **Riesgos y avisos:** Sin alternativas declaradas. Contenido de jailbreak sin licencia: solo para investigación defensiva. Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual.
+- **Riesgos y avisos:** Material histórico de consulta para investigación defensiva. Revisión de licencia del 14 de diciembre de 2026. Las afirmaciones de funcionamiento se refieren a GPT-3.5 en 2023 y no prueban eficacia ni compatibilidad actual.
 
 ### Awesome LLM Apps (`awesome-llm-apps`)
 
@@ -204,7 +204,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/ashishpatel26/500-AI-Agents-Projects · MIT · nivel 1 · 59/100
 - **Qué es:** Colección (MIT) de @ashishpatel26 con casos de uso y proyectos de agentes de IA organizados por industria y framework. Su título promete más de 500, pero el 5 de diciembre de 2026 las tablas del README enlazaban unos 110 y la carpeta…
-- **Cuándo elegirlo:** Casos: Encontrar una idea de agente para un sector; Comparar un ejemplo local con uno por API.
+- **Cuándo elegirlo:** Quieres encontrar ideas por sector y revisar la fuente original de cada proyecto. Evítalo si necesitas un curso ordenado o un conjunto de aplicaciones ya verificadas y listas para ejecutar.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; dependencias y proveedor de un agente elegido; hardware prerequisites; API de IA: opcional; Navegador; dependencias y proveedor de un agente elegido.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/ashishpatel26/500-AI-Agents-Projects.git` — fuente: https://github.com/ashishpatel26/500-AI-Agents-Projects/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Selecciona el agente de investigación web y revisa su .env.example sin añadir credenciales todavía Éxito: Puedes enumerar fuentes de datos, modelo y permisos necesarios
@@ -283,7 +283,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/humanlayer/12-factor-agents · Apache-2.0 · nivel 1 · 49/100
 - **Qué es:** Guía de 12 principios para construir aplicaciones con LLM fiables, escrita por Dex (HumanLayer) a imagen de las '12 Factor Apps'. El código es Apache 2.0 y el contenido CC BY-SA 4.0 (GitHub lo marca NOASSERTION).
-- **Cuándo elegirlo:** Casos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes.
+- **Cuándo elegirlo:** Quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo. Evítalo si necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; flujo de agente dibujado; hardware prerequisites; API de IA: no; Navegador; flujo de agente dibujado.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/humanlayer/12-factor-agents/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Aplica el principio de controlar el flujo a un agente imaginario de soporte y señala dónde pedir intervención humana Éxito: Obtienes un diagrama con pasos deterministas y decisiones del modelo
@@ -310,7 +310,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/jasontang-ai/Context-Engineering · MIT · nivel 1 · 43/100
 - **Qué es:** Guía y curso en construcción (MIT) sobre 'ingeniería de contexto', inspirada en la definición de Andrej Karpathy. El repositorio cambió de dueño, de davidkimai/Context-Engineering a jasontang-ai/Context-Engineering, y el README todavía…
-- **Cuándo elegirlo:** Casos: Preparar contexto para una tarea larga; Estudiar memoria y recuperación.
+- **Cuándo elegirlo:** Quieres comparar estrategias de organización del contexto y evaluar una idea con ejemplos propios. Evítalo si necesitas un curso finalizado o evidencia experimental uniforme para cada propuesta.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; agente si utilizas los comandos; hardware prerequisites; API de IA: no; Navegador; agente si utilizas los comandos.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Lee el mapa de contexto y reduce un encargo a objetivo, datos pertinentes y límites Éxito: Puedes justificar qué datos incluyes y cuáles omites
@@ -417,7 +417,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 - **Repo:** https://github.com/raiyanyahya/how-to-train-your-gpt · MIT · nivel 1 · 42/100
 - **Qué es:** Libro de texto interactivo (MIT) de @raiyanyahya para construir, entrenar y ejecutar un modelo de lenguaje moderno desde cero. El autor declara que lo escribió para aprender y que usó IA para entender y verificar conceptos, así que…
-- **Cuándo elegirlo:** Casos: Aprender tokenización paso a paso; Comprender atención con ejemplos pequeños.
+- **Cuándo elegirlo:** Quieres seguir un ejemplo comentado para entender el papel de cada parte de un modelo de lenguaje. Evítalo si necesitas un itinerario completo con ejercicios ordenados o una estimación de coste para entrenar a escala.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento; hardware prerequisites; API de IA: no; Python; Jupyter; entorno PyTorch; equipo adecuado al experimento.
 - **Instalación (documentada en la fuente; no ejecutada):** fuente https://github.com/raiyanyahya/how-to-train-your-gpt/blob/master/README.md
 

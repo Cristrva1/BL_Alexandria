@@ -4,6 +4,12 @@
 
 > Programa de línea de comandos para descargar galerías y colecciones de imágenes de muchos sitios, con nombres de archivo configurables.
 
+## Cuándo elegir esta ficha
+
+El mantenedor anunció que el desarrollo pasó a Codeberg. El canal de GitHub conserva publicaciones, por lo que su actividad no demuestra que allí se mantenga el código fuente. El aviso del autor acredita el traslado a Codeberg. La consulta directa del destino queda pendiente.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/mikf/gallery-dl) · [Fuente 2](https://github.com/mikf/gallery-dl/issues/9374)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 20.5k | GPL-2.0 | Python | 2026-11-16 |
@@ -102,7 +108,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: archivar una colección propia de imágenes con metadatos y nombres ordenados; descargar un conjunto de imágenes públicas para un dataset con permiso de uso | necesitas una instalación sin cuentas ni dependencias adicionales |
+| quieres consultar el historial de versiones de una herramienta de archivo de imágenes propias | necesitas seguir cambios del código y solo estás consultando el canal de GitHub |
 
 **Limitaciones:** Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Descargar contenido ajeno puede vulnerar términos de servicio o derechos de autor.
 

@@ -37,14 +37,14 @@ Aplicación Python que se instala con `uv tool install --python 3.12 pdf2zh` y s
 | Repo | Para qué juntarlos | Orden de instalación y cuidados |
 |---|---|---|
 | [PDF Inspector](pdf-inspector.md) | Usado por el modo `--ultrafast` para las posiciones del texto. | Se instala como dependencia. |
-| [Ollama](ollama.md) | Traducir con un modelo local para no enviar el documento fuera (combinación por arquitectura; [DATO NO VERIFICADO: soporte en la versión actual]). | Ollama con un modelo multilingüe antes de configurar el servicio. |
+| [Ollama](ollama.md) | El código de pdf2zh incluye OllamaTranslator y permite elegir el servidor y el modelo para traducir texto. La ubicación de ese servidor determina dónde se procesa la traducción. | Confirma que tu versión ofrece el servicio ollama y elige un modelo multilingüe. Prueba una página ficticia y revisa los destinos de todas las etapas antes de tratar documentos privados. |
 | [litellm](litellm.md) | Enrutar el servicio compatible con OpenAI a varios proveedores (combinación por arquitectura). | LiteLLM primero; apunta la URL base de OpenAI a él. |
 
 **Notas:** El servicio público en línea procesa tus documentos en servidores ajenos.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.9.11 (2025-07-11) · licencia declarada AGPL-3.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/README.md) · [2](https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/converter.py#L159-L177) · [3](https://github.com/PDFMathTranslate/PDFMathTranslate/blob/main/pdf2zh/translator.py#L286-L320)</sub>
 
 ## Acceso, coste y equipo
 

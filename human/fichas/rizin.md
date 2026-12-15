@@ -4,6 +4,14 @@
 
 > Herramientas para analizar binarios y estudiar programas mediante desensamblado, depuración y otras funciones de consola.
 
+## Cuándo elegir esta ficha
+
+El grupo lo mantiene como alternativa a Ghidra y radare2. La captura recoge v0.9.1, incluida en el intervalo del aviso consultado, sin versión corregida identificada.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/rizinorg/rizin) · [Fuente 2](https://github.com/rizinorg/rizin/security/advisories/GHSA-hpq2-24jp-rw63)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 4.2k | LGPL-3.0 | C | 2026-11-14 |
@@ -110,7 +118,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas | tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general |
 
 **Limitaciones:** Nació como fork de radare2 y tiene evolución propia; comandos y plugins no deben asumirse intercambiables. Avisos de seguridad publicados el 28 de noviembre de 2026 (entre ellos GHSA-hpq2-24jp-rw63, inyección de comandos en `mv`) afectan a la v0.9.1 y anteriores; a 5 de diciembre de 2026 no hay versión corregida publicada, así que analiza archivos de origen desconocido en una máquina aislada.
 

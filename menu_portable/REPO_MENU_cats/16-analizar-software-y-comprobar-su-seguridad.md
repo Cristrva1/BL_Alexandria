@@ -825,9 +825,9 @@ role=app · exec=hybrid · setup=medium · mcp=True · prov=local · tags=agente
 **Acceso y costes:**
 - API de IA: Depende de la ruta elegida. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas
 - Claude Code: Integración documentada por el proyecto
-- Codex: Compatibilidad por confirmar
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: Modelos locales documentados. El autor dice que existe adaptador Codex pero no está probado en una instalación real; MCP y análisis no certifican esa ruta de reconstrucción
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración documentada por el proyecto
+- Modelos locales: Modelos locales documentados. El modo de preguntas admite un servidor de modelos local. Revisa por separado los requisitos del agente de reconstrucción.
 - Coste: El coste depende del proveedor o la ruta. Claude Code usa tu CLI y sesión; preguntas admiten APIs o servidor local; proveedores y herramientas tienen condiciones separadas
 - Equipo: Preparación según la ruta elegida. Rust >=1.97 para compilar; dependencias del sistema; agente o proveedor; app propia de prueba
 **Repo:** https://github.com/storytold/craft-anything
@@ -997,8 +997,8 @@ claude
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender un flujo de modelado de amenazas; Priorizar y revisar parches en software autorizado
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** estudias cómo organizar la revisión humana y documentar decisiones defensivas sobre software propio
+**Evita si:** buscas un servicio mantenido o dar por validado un resultado automatizado
 **Primera prueba propuesta:** Abre el repositorio en Claude Code y usa quickstart sobre el canary incluido
 **Qué comprobar:** Puedes revisar un hallazgo contra el objetivo y su evidencia de práctica
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -2843,8 +2843,8 @@ Consultar el material original; elegir un ejemplo antes de instalar.
 
 _Una referencia no se instala como un servicio único._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: revisar los riesgos de un asistente con RAG antes de lanzarlo; priorizar defensas contra inyección de prompts en un agente
-**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Elige si:** necesitas citar o comparar una edición histórica de los riesgos de aplicaciones con modelos de lenguaje
+**Evita si:** estás preparando una revisión actual y solo has consultado el archivo antiguo
 **Primera prueba propuesta:** Abre la edición vigente en genai.owasp.org y revisa el riesgo de inyección de prompts.
 **Qué comprobar:** Obtienes escenarios de ataque y medidas de mitigación.
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -3237,8 +3237,8 @@ npx rea-agents setup
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Entender estructura de una app propia; Comparar dos versiones de un formato de laboratorio
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas una referencia documental para clasificar los componentes de software de tu propiedad
+**Evita si:** necesitas deducir seguridad, soporte o eficacia de su popularidad en GitHub
 **Primera prueba propuesta:** Analiza estáticamente un pequeño proyecto JavaScript propio y revisa el informe y sus rutas de archivos
 **Qué comprobar:** Puedes contrastar cada elemento con el código del proyecto
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -3297,8 +3297,8 @@ git clone https://github.com/rizinorg/rizin
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: Aprender análisis desde consola; Revisar metadatos de una biblioteca propia
-**Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo
+**Elige si:** necesitas documentar la compatibilidad de un proyecto propio que ya utiliza esta familia de herramientas
+**Evita si:** tu entorno exige una versión corregida para el aviso publicado o una recomendación de uso general
 **Primera prueba propuesta:** Inspecciona secciones e imports de un ejecutable de laboratorio
 **Qué comprobar:** Puedes contrastar el formato y las dependencias del ejemplo
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -4307,8 +4307,8 @@ brew install yara
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: clasificar muestras de malware de un lab; bloquear indicadores conocidos en un pipeline de análisis
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** debes interpretar un conjunto existente de reglas defensivas escrito para YARA clásico
+**Evita si:** planteas un proyecto nuevo sin comparar la compatibilidad documentada con YARA-X
 **Primera prueba propuesta:** Compila YARA siguiendo https://virustotal.github.io/yara/ o usa el paquete del SO, y escanea un fichero de prueba.
 **Qué comprobar:** La regla hace match o no según el contenido.
 Revisión documental individual; instalación no ejecutada por Alexandría.

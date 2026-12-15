@@ -335,8 +335,8 @@
     },
     {
      "id": "langfuse",
-     "motivo": "Las trazas de agentes (OpenTelemetry) pueden enviarse a una plataforma de observabilidad como Langfuse (combinación por arquitectura) [DATO NO VERIFICADO: configuración concreta].",
-     "orden_instalacion": "Langfuse en marcha; después configura el exportador de trazas en AgentScope."
+     "motivo": "TracingMiddleware de AgentScope produce trazas de respuestas, modelos y herramientas mediante OpenTelemetry. Langfuse puede recibirlas a través de OTLP si se configura un exportador compatible.",
+     "orden_instalacion": "Revisa la versión de AgentScope, configura el proveedor de trazas y el exportador hacia el proyecto de Langfuse, y activa el middleware. Comprueba una interacción ficticia y revisa qué datos se registraron."
     },
     {
      "id": "litellm",
@@ -347,7 +347,9 @@
    "notas": "Alternativas cercanas en el catálogo: crewai, ag2, camel.",
    "fuentes": [
     "https://github.com/agentscope-ai/agentscope/blob/main/README.md",
-    "https://docs.agentscope.io/"
+    "https://docs.agentscope.io/",
+    "https://github.com/agentscope-ai/agentscope/blob/main/src/agentscope/middleware/_tracing/_trace.py#L120-L136",
+    "https://langfuse.com/integrations/native/opentelemetry"
    ],
    "github": {
     "name_with_owner": "agentscope-ai/agentscope",

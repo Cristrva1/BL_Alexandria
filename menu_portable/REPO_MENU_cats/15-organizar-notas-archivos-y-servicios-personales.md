@@ -485,8 +485,8 @@ docker pull ghcr.io/blakeblackshear/frigate:stable
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: grabar solo cuando aparecen personas o coches en las cámaras de casa; disparar automatizaciones de Home Assistant cuando se detecta un objeto
-**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Elige si:** necesitas comparar grabación local y detección de objetos para cámaras propias con una integración domótica
+**Evita si:** necesitas un grabador gestionado o una corrección documentada del aviso para el componente de vídeo
 **Primera prueba propuesta:** Despliega Frigate con Docker, configura una cámara RTSP y activa la detección de personas.
 **Qué comprobar:** La interfaz muestra eventos con instantáneas cuando alguien entra en el plano.
 Revisión documental individual; instalación no ejecutada por Alexandría.
@@ -1398,8 +1398,8 @@ Seguir la instalación original: https://github.com/getsops/sops/blob/main/READM
 
 _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: cifrar secrets de Kubernetes en Git; rotar claves age de un repo
-**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Elige si:** necesitas versionar archivos de configuración cifrados con una gestión de claves ya definida
+**Evita si:** necesitas una bóveda de credenciales de uso directo o una garantía de corrección del aviso para tu integración
 **Primera prueba propuesta:** Instala sops (release) y cifra un YAML de lab con age.
 **Qué comprobar:** El fichero en Git permanece cifrado.
 Revisión documental individual; instalación no ejecutada por Alexandría.

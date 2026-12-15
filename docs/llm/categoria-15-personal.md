@@ -27,7 +27,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `optimizerduck` | Aplicación para revisar y ajustar opciones de rendimiento, privacidad y… | 1 Básico | 58 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `universal-android-debloater-next-generation` | Interfaz para revisar y retirar paquetes preinstalados de dispositivos Android… | 2 Intermedio | 49 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `isponsorblocktv` | Usa la base de SponsorBlock para saltar segmentos marcados durante la… | 1 Básico | 46 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `40-questions` | Colección de preguntas para revisar un año o una década y reflexionar sobre… | 1 Básico | 28 | — (sin licencia detectada) | sin grupo |
+| `40-questions` | Colección de preguntas para revisar un año o una década y reflexionar sobre… | 1 Básico | 28 | Sin licencia general acreditada (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -134,14 +134,14 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### 40-questions (`40-questions`)
 
-- **Repo:** https://github.com/kepano/40-questions · — · nivel 1 · 28/100
+- **Repo:** https://github.com/kepano/40-questions · Sin licencia general acreditada · nivel 1 · 28/100
 - **Qué es:** Lista de 40 preguntas para hacerse cada año y cada década, con revisiones y traducciones, mantenida por @kepano. El repo no tiene archivo de licencia. No es software.
 - **Cuándo elegirlo:** Casos: Preparar una revisión anual; Explorar prioridades y hábitos personales.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador o editor de notas; tiempo de reflexión; hardware prerequisites; API de IA: no; Navegador o editor de notas; tiempo de reflexión.
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/kepano/40-questions/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** Responde tres preguntas de la lista con ejemplos del año y una acción concreta Éxito: Obtienes una nota propia que puedes retomar más adelante
 - **Combina con:** `kepano-obsidian` [15/notas], `obsidian-minimal` [15/notas], `obsidian-second-brain` [15/notas]
-- **Riesgos y avisos:** Sin alternativas declaradas. Sin licencia: no lo redistribuyas sin permiso. Es un recurso de reflexión con traducciones; no necesita instalar software ni usar IA.
+- **Riesgos y avisos:** Comprueba las condiciones de las traducciones antes de difundirlas. Revisión de licencia del 14 de diciembre de 2026. Es un recurso de reflexión con traducciones; no necesita instalar software ni usar IA.
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

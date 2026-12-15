@@ -4,6 +4,12 @@
 
 > Guía de 12 principios de ingeniería para construir agentes con LLM fiables en producción, inspirada en las 12 Factor Apps.
 
+## Cuándo elegir esta ficha
+
+El texto de 2025 reúne principios de diseño para aplicaciones con modelos de lenguaje. El formato de lectura explica por qué la falta de commits pesa menos que en una integración dependiente de una API.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/humanlayer/12-factor-agents)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 27.2k | Apache-2.0 | TypeScript | 2026-11-10 |
@@ -96,7 +102,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Revisar un diseño antes de programar; Estudiar recuperación de errores en agentes | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres revisar decisiones de diseño y el reparto de responsabilidades entre código y modelo | necesitas instrucciones de instalación actualizadas o una implementación mantenida para un proveedor concreto |
 
 **Limitaciones:** El bloque de pseudocódigo es ilustrativo y no un instalador ejecutable; la licencia de contenido es CC BY-SA
 

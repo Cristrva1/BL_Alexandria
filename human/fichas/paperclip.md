@@ -4,6 +4,14 @@
 
 > Servidor y panel para organizar equipos de agentes con objetivos, tareas, presupuestos e historial de trabajo.
 
+## Cuándo elegir esta ficha
+
+Paperclip lidera su grupo por coordinación de equipos y presupuestos. Multica organiza agentes de código sobre un tablero compartido. El aviso de Paperclip identifica la versión 2026.403.0 y no declara corrección. La versión de la captura es posterior, lo que por sí solo no demuestra que el riesgo haya desaparecido.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/paperclipai/paperclip) · [Fuente 2](https://github.com/paperclipai/paperclip/security/advisories/GHSA-gqqj-85qm-8qhf) · [Fuente 3](https://github.com/multica-ai/multica)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
 | 114k | MIT | TypeScript | 2026-11-14 |
@@ -113,7 +121,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Organizar tareas de varios agentes; Auditar una propuesta antes de aprobarla | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| necesitas comparar presupuestos, responsabilidades e historial de varios agentes en un panel propio | necesitas conectar cuentas reales sin revisar antes qué puede hacer cada agente con ellas |
 
 **Limitaciones:** El panel organiza trabajo y no constituye por sí solo una empresa autónoma; las integraciones Claude y Codex dependen de sus adaptadores y cuentas. En el código revisado el 5 de diciembre de 2026, el adaptador de Codex omite por defecto las aprobaciones y el sandbox de Codex si no se configura otra cosa; revisa esa opción antes de conectar cuentas con acceso a correo u otros servicios (aviso GHSA-gqqj-85qm-8qhf)
 

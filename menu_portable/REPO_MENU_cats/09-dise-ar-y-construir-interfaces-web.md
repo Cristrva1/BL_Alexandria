@@ -12,8 +12,8 @@ role=library · exec=local · setup=medium · mcp=False · prov=— · tags=ia-u
 - API de IA: Sin clave propia de API de IA en la ruta básica. Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte
 - Claude Code: Dentro del agente: skills o instrucciones
 - Codex: Dentro del agente: skills o instrucciones
-- Antigravity: Compatibilidad por confirmar
-- Modelos locales: La función básica no necesita un modelo. La plantilla documenta Claude Code y Codex; la skill portable no prueba por sí sola toda la experiencia en Antigravity
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Esta ruta usa el agente anfitrión o instrucciones. El acceso a un modelo propio depende de la herramienta que elijas.
 - Coste: Consumo del agente que ya utilizas. Usa el agente de código y sus límites; publicar, dominios y servicios del proyecto cuestan aparte
 - Equipo: Preparación según la ruta elegida. Node; agente con acceso de navegador; web propia o referencia autorizada
 **Repo:** https://github.com/JCodesMore/ai-website-cloner-template
@@ -778,12 +778,12 @@ role=library · exec=cloud · setup=easy · mcp=True · prov=google · tags=ui,d
 **Qué es:** SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y capturas por código.
 **Stack:** Node.js; clave Stitch u OAuth con proyecto; servicio Stitch
 **Acceso y costes:**
-- API de IA: API de IA necesaria. Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada
+- API de IA: API de IA necesaria. La ruta del SDK utiliza el servicio de Stitch y se autentica con la clave del producto o con OAuth, según la configuración.
 - Claude Code: Herramienta MCP para el agente
 - Codex: Herramienta MCP para el agente
 - Antigravity: Herramienta MCP para el agente
-- Modelos locales: Modelo local no documentado. El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas
-- Coste: Coste por confirmar. Requiere autenticación del servicio; el README no confirma aquí su tarifa o cupo, por lo que no se promete ni gratuidad ni cobro por llamada
+- Modelos locales: Modelo local no documentado. El SDK conecta con el servicio en línea de Stitch. El proceso local no aporta un modelo propio.
+- Coste: Sin pago a un modelo en la ruta básica. El foro de Google confirmó el 9 de diciembre de 2026 una cuota diaria de créditos sin cargo durante el desarrollo activo de Stitch para el servicio MCP con cuenta individual. Comprueba los límites vigentes y las condiciones de otras cuentas.
 - Equipo: Preparación según la ruta elegida. Node.js; clave Stitch u OAuth con proyecto; servicio Stitch
 **Repo:** https://github.com/google-labs-code/stitch-sdk
 

@@ -12,7 +12,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/karpathy/auto
 
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 100k | — | Python | 2026-06-23 |
+| 100k | MIT según README | Python | 2026-06-23 |
 
 **Ejecución** 🔀 híbrido · **Rol** ⚙️ plataforma · **Setup** 🟡 medio
 
@@ -22,7 +22,7 @@ Revisión documental del 2026-11-27. [Fuente 1](https://github.com/karpathy/auto
 
 ## ¿Qué es?
 
-autoresearch, experimento de @karpathy en el que un agente investiga de forma autónoma sobre el entrenamiento de nanochat con una sola GPU. Licencia MIT según el README, pero sin archivo LICENSE (GitHub no detecta licencia). Su último commit es del 26 de marzo de 2026.
+Experimento de Andrej Karpathy para investigar de forma automatizada el entrenamiento de nanochat con una GPU.
 
 ## ¿Qué hace?
 
@@ -40,11 +40,11 @@ Usa uv (`uv sync`, `uv run prepare.py`) y requiere una GPU NVIDIA; hay forks com
 | [Claude Code](claude-code.md) | Agente que ejecuta el bucle. (combinación por arquitectura) | Apunta el agente a `program.md`. |
 | [Codex CLI](codex.md) | Agente alternativo para el bucle. (combinación por arquitectura) | Apunta Codex a `program.md`. |
 
-**Notas:** Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web.
+**Notas:** Sin alternativas declaradas. Se quitan gpt-researcher y crawl4ai: es investigación en entrenamiento de modelos, no en la web. Revisión de licencia del 14 de diciembre de 2026. La sección de licencia del README declara MIT para el proyecto. No se identificó un archivo LICENSE independiente en la raíz.
 
 Estado en GitHub: activo · último push 2026-03-26 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpathy/autoresearch/blob/master/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpathy/autoresearch/blob/master/README.md) · [2](https://github.com/karpathy/autoresearch/blob/228791fb499afffb54b46200aca536f79142f117/README.md#L90-L92)</sub>
 
 ## Acceso, coste y equipo
 

@@ -18,7 +18,7 @@
 
 ## ¿Qué es?
 
-Plataforma de agentes de código abierto de LobeHub, antes conocida como Lobe Chat, que se presenta como «superagentes en tu equipo». Su README indica Apache 2.0, aunque GitHub no reconoce la licencia como estándar [DATO NO VERIFICADO: condiciones adicionales en LICENSE]; avisa que está en desarrollo activo.
+Plataforma de agentes de LobeHub, antes Lobe Chat. La licencia comunitaria se basa en Apache 2.0 con condiciones adicionales. El texto distingue el uso comercial del programa sin modificar del desarrollo y distribución de obras derivadas, para los que exige una licencia comercial.
 
 ## ¿Qué hace?
 
@@ -40,7 +40,7 @@ Aplicación full-stack en TypeScript (Next.js con SPA de Vite, Bun en desarrollo
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v2.3.3 (2026-11-12) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/lobehub/lobehub/blob/canary/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/lobehub/lobehub/blob/canary/README.md) · [2](https://github.com/lobehub/lobehub/blob/a426d8be4bcc10bf6eeb87d5ed977d45e716ccd6/LICENSE#L7-L15) · [3](https://github.com/lobehub/lobehub/blob/a426d8be4bcc10bf6eeb87d5ed977d45e716ccd6/README.md#L437)</sub>
 
 ## Ver similares
 

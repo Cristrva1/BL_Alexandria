@@ -24,7 +24,7 @@ Ofrece APIs unificadas para más de 20 proveedores de LLM y más de 30 almacenes
 
 ## ¿Cómo lo hace?
 
-Dependencias Maven o Gradle (`dev.langchain4j:*`), un módulo por proveedor o almacén. Tiene integraciones de primera clase con Quarkus (quarkus-langchain4j), Spring Boot y Helidon. Requiere un JDK moderno; la versión mínima concreta está en la documentación [DATO NO VERIFICADO: no figura en el README].
+La biblioteca se incorpora a un proyecto Java mediante módulos de Maven o Gradle según el proveedor y el almacén elegidos. El README indica Java 17 o posterior. Comprueba además la versión que exige el framework de tu aplicación.
 
 ## ¿Con qué otros repos se combina?
 
@@ -39,7 +39,7 @@ Dependencias Maven o Gradle (`dev.langchain4j:*`), un módulo por proveedor o al
 
 Estado en GitHub: activo · último push 2026-11-15 · última versión publicada 1.23.0 (2026-10-28) · licencia declarada Apache-2.0 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/langchain4j/langchain4j/blob/main/README.md) · [2](https://docs.langchain4j.dev/integrations/language-models/ollama) · [3](https://docs.langchain4j.dev/integrations/embedding-stores/qdrant) · [4](https://docs.langchain4j.dev/integrations/embedding-stores/pgvector) · [5](https://docs.langchain4j.dev/integrations/embedding-stores/milvus) · [6](https://docs.langchain4j.dev/tutorials/mcp)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/langchain4j/langchain4j/blob/main/README.md) · [2](https://docs.langchain4j.dev/integrations/language-models/ollama) · [3](https://docs.langchain4j.dev/integrations/embedding-stores/qdrant) · [4](https://docs.langchain4j.dev/integrations/embedding-stores/pgvector) · [5](https://docs.langchain4j.dev/integrations/embedding-stores/milvus) · [6](https://docs.langchain4j.dev/tutorials/mcp) · [7](https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L27) · [8](https://github.com/langchain4j/langchain4j/blob/9bed6d89f0f91910ff12a7a9f6e6bf5c311d17e3/README.md#L157)</sub>
 
 ## Acceso, coste y equipo
 

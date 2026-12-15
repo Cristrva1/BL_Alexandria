@@ -4,9 +4,17 @@
 
 > "consejo" donde varios LLMs deliberan y se evalúan entre sí para responder.
 
+## Cuándo elegir esta ficha
+
+El autor presentó el proyecto como un experimento sin soporte desde su publicación. La comparación entre modelos sigue siendo didáctica, pero depende de un proveedor y de nombres de modelos que pueden cambiar.
+
+Referencia de consulta del catálogo.
+
+Revisión documental del 2026-12-14. [Fuente 1](https://github.com/karpathy/llm-council)
+
 | Popularidad en GitHub | Licencia | Lenguaje | Añadido a Alexandria |
 |---|---|---|---|
-| 26.5k | — | Python | 2026-06-23 |
+| 26.5k | Sin licencia general acreditada | Python | 2026-06-23 |
 
 **Ejecución** 🔀 híbrido · **Rol** ⚙️ plataforma · **Setup** 🟡 medio
 
@@ -16,7 +24,7 @@
 
 ## ¿Qué es?
 
-Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y su último push es de noviembre de 2025.
+Experimento personal de Andrej Karpathy que reúne varias respuestas de modelos en una misma consulta. El autor advierte que el proyecto carece de soporte y mantenimiento comprometidos.
 
 ## ¿Qué hace?
 
@@ -34,11 +42,11 @@ El backend es FastAPI (Python 3.10+, httpx asíncrono) y el frontend React con V
 | [Ollama](ollama.md) | Incluir modelos locales en el consejo, vía LiteLLM o un endpoint compatible. (combinación por arquitectura) | Ollama y LiteLLM primero; añade los modelos a la configuración. |
 | [promptfoo](promptfoo.md) | Si el objetivo es comparar modelos de forma sistemática y repetible, promptfoo ofrece evaluaciones reproducibles. (combinación por arquitectura) | Úsalo en paralelo para validar con datasets lo que el consejo sugiere de forma anecdótica. |
 
-**Notas:** Sin alternativas declaradas. Sin licencia: no reutilices el código en proyectos distribuidos sin permiso. Combinación anterior con openevolve (desde openevolve) eliminada en esa ficha.
+**Notas:** La combinación anterior con openevolve se retiró de su ficha. Revisión de licencia del 14 de diciembre de 2026. No se encontró declaración general en la raíz, el README, el manifiesto de Python ni el de la interfaz. Esta revisión no acredita permiso para redistribuir el material.
 
 Estado en GitHub: activo · último push 2025-11-22 (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpathy/llm-council/blob/master/README.md)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/karpathy/llm-council/blob/master/README.md) · [2](https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/README.md) · [3](https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/pyproject.toml) · [4](https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/frontend/package.json) · [5](https://github.com/karpathy/llm-council/tree/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131)</sub>
 
 ## Acceso, coste y equipo
 
@@ -106,7 +114,7 @@ Prueba propuesta para ti; Alexandría no la ejecutó en este proyecto.
 
 | ✅ Elígelo si… | ⛔ Evítalo si… |
 |---|---|
-| Tu objetivo encaja con estos ejemplos: Comparar explicaciones de un concepto; Revisar opciones para una decisión técnica | Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo |
+| quieres estudiar cómo varios modelos valoran y resumen sus respuestas | necesitas soporte, disponibilidad estable de modelos o una evaluación reproducible a largo plazo |
 
 **Limitaciones:** Una mayoría de modelos puede compartir el mismo error; comprueba las afirmaciones con fuentes
 

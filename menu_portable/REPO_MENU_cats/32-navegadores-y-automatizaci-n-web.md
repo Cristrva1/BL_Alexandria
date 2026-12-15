@@ -211,8 +211,8 @@ docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --res
 
 _Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
 
-**Elige si:** Tu objetivo encaja con estos ejemplos: dar acceso a indexadores (como Prowlarr o Jackett) a sitios propios o autorizados detrás de Cloudflare; obtener cookies válidas para que un scraper autorizado continúe con un cliente HTTP ligero
-**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Elige si:** necesitas identificar esta dependencia en el inventario de un sistema existente
+**Evita si:** buscas una herramienta de pruebas para tu propia web o necesitas una versión corregida acreditada
 **Primera prueba propuesta:** Ejecuta el contenedor con Docker y envía un POST a `http://localhost:8191/v1` con `cmd: request.get` y una URL autorizada.
 **Qué comprobar:** Obtienes el HTML de la página y las cookies de la sesión.
 Revisión documental individual; instalación no ejecutada por Alexandría.

@@ -34,13 +34,13 @@ Es un monorepo gestionado con Lerna: el constructor es una aplicación Svelte, e
 |---|---|---|
 | [supabase](supabase.md) | Budibase documenta la conexión a PostgreSQL; Supabase aporta ese PostgreSQL gestionado como fuente de datos (combinación por arquitectura). | Supabase primero; conecta Budibase con un usuario de permisos limitados. |
 | [activepieces](activepieces.md) | Las automatizaciones de Budibase pueden llamar a webhooks de Activepieces para integraciones que Budibase no trae (combinación por arquitectura). | Crea y protege el webhook en Activepieces antes de configurarlo en Budibase. |
-| [Ollama](ollama.md) | Usar un modelo local para los agentes si Budibase permite un proveedor compatible con OpenAI en tu edición (combinación por arquitectura) [DATO NO VERIFICADO]. | Ollama primero; configura el proveedor de IA en Budibase si tu versión lo permite. |
+| [Ollama](ollama.md) | Budibase admite modelos con una API compatible con OpenAI. Ollama cubre parte de esa API. Es una opción por estudiar para agentes, con compatibilidad sujeta a la función, el modelo y la edición de Budibase. | Comprueba que tu edición incluye agentes y que ambas herramientas admiten las funciones que necesitas. No se probó la conexión. |
 
 **Notas:** Alternativas (elige una): appsmith, tooljet, nocodb. Comprueba qué funciones de IA o administración caen en la licencia de pago.
 
 Estado en GitHub: activo · último push 2026-11-12 · última versión publicada v4.0.0 (2026-11-10) · licencia declarada no estándar (NOASSERTION) (consultado el 2026-11-15).
 
-<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/Budibase/budibase/blob/master/README.md) · [2](https://docs.budibase.com/docs/postgresql)</sub>
+<sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-15); no se instaló ni ejecutó. Fuentes: [1](https://github.com/Budibase/budibase/blob/master/README.md) · [2](https://docs.budibase.com/docs/postgresql) · [3](https://docs.budibase.com/docs/agents-config) · [4](https://docs.ollama.com/api/openai-compatibility)</sub>
 
 ## Ver similares
 
