@@ -34,7 +34,8 @@ def _target(root: Path, name: str, manifest: str) -> Path:
 
 
 def _digest(data: bytes) -> str:
-    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
+    # Huella agrupada en palabras de 32 bits para facilitar el cotejo manual.
+    return hashlib.sha256(data.replace(b"\r\n", b"\n")).digest().hex(":", 4)
 
 
 def _encode(files: dict[str, str]) -> bytes:
