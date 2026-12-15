@@ -383,7 +383,7 @@
    }
   },
   "llm-council": {
-   "que_es": "Experimento personal de Andrej Karpathy, 'vibe coded' en un sábado según el propio README. El autor avisa de que no lo mantendrá ni lo soportará. No tiene archivo de licencia, así que legalmente no hay permiso de reutilización explícito, y su último push es de noviembre de 2025.",
+   "que_es": "Experimento personal de Andrej Karpathy que reúne varias respuestas de modelos en una misma consulta. El autor advierte que el proyecto carece de soporte y mantenimiento comprometidos.",
    "que_hace": "Envía una pregunta a varios LLM a la vez (el 'consejo') en 3 etapas. Primero recoge respuestas individuales, que se ven en pestañas. Después cada modelo revisa y ordena las respuestas anonimizadas de los demás. Por último un modelo 'presidente' redacta la respuesta final.",
    "como_lo_hace": "El backend es FastAPI (Python 3.10+, httpx asíncrono) y el frontend React con Vite, gestionados con uv y npm. Todas las llamadas pasan por OpenRouter (`OPENROUTER_API_KEY`) y los modelos se configuran en el backend. Cada consulta dispara varias llamadas de pago.",
    "combina_con": [
@@ -403,9 +403,13 @@
      "orden_instalacion": "Úsalo en paralelo para validar con datasets lo que el consejo sugiere de forma anecdótica."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin licencia: no reutilices el código en proyectos distribuidos sin permiso. Combinación anterior con openevolve (desde openevolve) eliminada en esa ficha.",
+   "notas": "La combinación anterior con openevolve se retiró de su ficha. Revisión de licencia del 14 de diciembre de 2026. No se encontró declaración general en la raíz, el README, el manifiesto de Python ni el de la interfaz. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/karpathy/llm-council/blob/master/README.md"
+    "https://github.com/karpathy/llm-council/blob/master/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/README.md",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/pyproject.toml",
+    "https://github.com/karpathy/llm-council/blob/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131/frontend/package.json",
+    "https://github.com/karpathy/llm-council/tree/92e1fccb1bdcf1bab7221aa9ed90f9dc72529131"
    ],
    "github": {
     "name_with_owner": "karpathy/llm-council",
@@ -452,8 +456,8 @@
    }
   },
   "hermes-agent-self-evolution": {
-   "que_es": "Herramienta de Nous Research para mejorar automáticamente Hermes Agent mediante evolución de prompts con DSPy y GEPA. El repositorio no tiene archivo LICENSE: la mención 'MIT licensed' del README parece referirse a GEPA [DATO NO VERIFICADO]. Es temprana: solo está implementada la fase 1 y el último push es de junio de 2026.",
-   "que_hace": "Lee una skill (SKILL.md) de Hermes Agent, genera un dataset de evaluación (sintético o a partir de historial real de sesiones de Claude Code, Copilot y Hermes) y usa GEPA para proponer y seleccionar variantes mejores a partir de trazas de ejecución. El resultado se propone como PR contra hermes-agent. La optimización de descripciones de herramientas, prompts de sistema y código está planificada pero sin implementar.",
+   "que_es": "Proyecto de investigación de Nous Research que usa DSPy y GEPA para proponer mejoras en Hermes Agent. El archivo LICENSE del proyecto y el manifiesto de Python declaran MIT. Las evaluaciones locales históricas no demuestran el rendimiento de una versión actual.",
+   "que_hace": "Compara variantes de las instrucciones de Hermes Agent a partir de ejemplos y trazas de evaluación. El proyecto distingue los ensayos de investigación de la validación de mejoras en una instalación actual.",
    "como_lo_hace": "Paquete Python que se instala desde el código fuente (`pip install -e \".[dev]\"`) y se apunta al repositorio local de hermes-agent con `HERMES_AGENT_REPO`. No necesita GPU, todo va por llamadas a API; el README estima de 2 a 10 dólares por ejecución. Hay que revisar qué historial de sesiones se envía al LLM, porque puede contener datos sensibles.",
    "combina_con": [
     {
@@ -472,11 +476,14 @@
      "orden_instalacion": "Úsalo solo si aceptas que esas sesiones se procesen con un LLM externo."
     }
    ],
-   "notas": "Sin alternativas declaradas. Sin archivo de licencia en el repositorio.",
+   "notas": "El alcance es experimental. Revisa las evaluaciones correspondientes a la versión y tarea que te interesan. Revisión de licencia del 14 de diciembre de 2026. El archivo LICENSE atribuye el proyecto a Nous Research y el manifiesto confirma MIT. Esta conclusión se basa en archivos propios del proyecto, independientemente de la licencia de GEPA.",
    "fuentes": [
     "https://github.com/NousResearch/hermes-agent-self-evolution/blob/main/README.md",
     "https://github.com/NousResearch/hermes-agent",
-    "https://dspy.ai/api/optimizers/GEPA/overview/"
+    "https://dspy.ai/api/optimizers/GEPA/overview/",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/LICENSE",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/pyproject.toml#L10",
+    "https://github.com/NousResearch/hermes-agent-self-evolution/blob/10c624022c69a630bd3f0d58259729d8dd3683f0/README.md#L1-L7"
    ],
    "github": {
     "name_with_owner": "NousResearch/hermes-agent-self-evolution",

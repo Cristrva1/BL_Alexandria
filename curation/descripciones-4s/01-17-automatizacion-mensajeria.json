@@ -66,15 +66,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Los agentes de IA y flujos RAG de Kestra pueden apuntar a un proveedor de modelos local para no enviar datos a una API externa (combinación por arquitectura; el proveedor exacto depende del plugin de IA) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; desde Kestra en Docker usa la dirección del host."
+     "motivo": "El complemento oficial de IA de Kestra incluye un proveedor Ollama para conversar con un modelo o convertir textos en vectores. La documentación requiere un servidor accesible y un modelo identificado.",
+     "orden_instalacion": "Revisa la versión mínima del complemento y qué modelo está disponible para la tarea. La compatibilidad está documentada, sin prueba local."
     }
    ],
    "notas": "Alternativas (elige una): windmill, trigger-dev. El arranque rápido monta `/var/run/docker.sock` como root: úsalo solo en entornos de prueba.",
    "fuentes": [
     "https://github.com/kestra-io/kestra/blob/develop/README.md",
     "https://kestra.io/plugins/plugin-jdbc-duckdb",
-    "https://kestra.io/docs/ai-tools/mcp-server"
+    "https://kestra.io/docs/ai-tools/mcp-server",
+    "https://kestra.io/plugins/plugin-ai/provider/io.kestra.plugin.ai.provider.ollama"
    ],
    "github": {
     "name_with_owner": "kestra-io/kestra",
@@ -534,14 +535,17 @@
     },
     {
      "id": "cal.diy",
-     "motivo": "Existe una integración oficial con Cal.com; cal.diy es su edición comunitaria, así que la compatibilidad con una instancia propia está [DATO NO VERIFICADO].",
-     "orden_instalacion": "Instancia de cal.diy accesible por internet y token de API antes de configurar la integración."
+     "motivo": "El conector de Botpress para Cal.com utiliza la API alojada de Cal.com. Una instalación propia de cal.diy exigiría una adaptación para el servidor de destino. La integración publicada no acredita compatibilidad directa.",
+     "orden_instalacion": "Antes de elegir esta combinación, comprueba la API y la autenticación de la edición instalada. No se validó una adaptación."
     }
    ],
    "notas": "La ficha del catálogo debe entenderse como herramientas para Botpress Cloud, no como plataforma autoalojada.",
    "fuentes": [
     "https://github.com/botpress/botpress/blob/master/readme.md",
-    "https://github.com/botpress/botpress/tree/master/integrations"
+    "https://github.com/botpress/botpress/tree/master/integrations",
+    "https://github.com/botpress/botpress/blob/979d63fefafdd344e345caf85a947784097a9cc6/integrations/calcom/src/calcom.api.ts#L7-L21",
+    "https://botpress.com/new-integration-items/calcom",
+    "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/README.md#L1-L5"
    ],
    "github": {
     "name_with_owner": "botpress/botpress",
@@ -682,14 +686,16 @@
     },
     {
      "id": "ollama",
-     "motivo": "Usar un modelo local para los agentes si Budibase permite un proveedor compatible con OpenAI en tu edición (combinación por arquitectura) [DATO NO VERIFICADO].",
-     "orden_instalacion": "Ollama primero; configura el proveedor de IA en Budibase si tu versión lo permite."
+     "motivo": "Budibase admite modelos con una API compatible con OpenAI. Ollama cubre parte de esa API. Es una opción por estudiar para agentes, con compatibilidad sujeta a la función, el modelo y la edición de Budibase.",
+     "orden_instalacion": "Comprueba que tu edición incluye agentes y que ambas herramientas admiten las funciones que necesitas. No se probó la conexión."
     }
    ],
    "notas": "Alternativas (elige una): appsmith, tooljet, nocodb. Comprueba qué funciones de IA o administración caen en la licencia de pago.",
    "fuentes": [
     "https://github.com/Budibase/budibase/blob/master/README.md",
-    "https://docs.budibase.com/docs/postgresql"
+    "https://docs.budibase.com/docs/postgresql",
+    "https://docs.budibase.com/docs/agents-config",
+    "https://docs.ollama.com/api/openai-compatibility"
    ],
    "github": {
     "name_with_owner": "Budibase/budibase",

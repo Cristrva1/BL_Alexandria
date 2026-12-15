@@ -30,9 +30,10 @@
      "reciproca_de": "deepface"
     }
    ],
-   "notas": "Sin alternativas declaradas. Los pesos no permiten uso comercial.",
+   "notas": "Sin alternativas declaradas. Los pesos no permiten uso comercial. Revisión de licencia del 14 de diciembre de 2026. El proyecto declara MIT para el código. Reserva los datos de entrenamiento anotados y los modelos entrenados con ellos para investigación no comercial, también en las descargas automáticas.",
    "fuentes": [
-    "https://github.com/deepinsight/insightface/blob/master/README.md"
+    "https://github.com/deepinsight/insightface/blob/master/README.md",
+    "https://github.com/deepinsight/insightface/blob/c6c3af7bd2d0a0bf4b78c78437357f3521aa5d52/README.md#L38-L44"
    ],
    "github": {
     "name_with_owner": "deepinsight/insightface",

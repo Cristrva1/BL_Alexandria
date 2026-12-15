@@ -452,7 +452,7 @@
    }
   },
   "minimalist-entrepreneur-skills": {
-   "que_es": "Diez skills para Claude Code basadas en el libro «The Minimalist Entrepreneur» de Sahil Lavingia (fundador de Gumroad), publicadas en su repositorio `slavingia/skills`. El repositorio no declara licencia y su último cambio es de abril de 2026.",
+   "que_es": "Colección de habilidades para Claude Code que recoge ideas de The Minimalist Entrepreneur, de Sahil Lavingia.",
    "que_hace": "Guían cada etapa de un negocio pequeño y rentable: encontrar comunidad, validar ideas, definir un MVP, «procesar» el servicio a mano antes de programar, conseguir los primeros clientes, fijar precios, plan de marketing, crecimiento sostenible y valores de empresa, cada una con su comando (`/validate-idea`, `/mvp`, `/pricing`…).",
    "como_lo_hace": "Plugin de Claude Code: `/plugin marketplace add slavingia/skills` y `/plugin install minimalist-entrepreneur`, o desde un clon local.",
    "combina_con": [
@@ -472,9 +472,11 @@
      "orden_instalacion": "Define los eventos clave antes de lanzar."
     }
    ],
-   "notas": "Sin licencia declarada: técnicamente no hay permiso explícito de redistribución.",
+   "notas": "Distingue las instrucciones incluidas en el complemento del contenido del libro de referencia. Revisión de licencia del 14 de diciembre de 2026. El manifiesto de Claude declara MIT para el complemento. Esta declaración no acredita los derechos sobre el libro The Minimalist Entrepreneur ni sobre obras citadas.",
    "fuentes": [
-    "https://github.com/slavingia/skills/blob/main/README.md"
+    "https://github.com/slavingia/skills/blob/main/README.md",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/.claude-plugin/plugin.json#L9",
+    "https://github.com/slavingia/skills/blob/eb9f57fba03ddb0382ed3bfe6654d3d7df128c70/README.md"
    ],
    "github": {
     "name_with_owner": "slavingia/skills",

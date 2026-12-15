@@ -71,7 +71,7 @@
      "orden_instalacion": "Solo con Captain activo (plan de pago): añade la clave en el Super Admin."
     }
    ],
-   "notas": "Sin alternativas declaradas. El equipo desaconseja usar la Community Edition para clones de Chatwoot Cloud o servicios de rebranding. Se resuelve el antiguo [DATO NO VERIFICADO] sobre Captain: no está en la Community Edition.",
+   "notas": "El equipo desaconseja usar Community Edition para réplicas de Chatwoot Cloud o servicios de cambio de marca. Según la guía para instalaciones propias, Captain requiere un plan Premium o Enterprise y una clave de OpenAI del cliente. Community Edition queda excluida.",
    "fuentes": [
     "https://github.com/chatwoot/chatwoot/blob/develop/README.md",
     "https://www.chatwoot.com/docs/self-hosted/deployment/docker",
@@ -79,7 +79,8 @@
     "https://github.com/evolution-foundation/evolution-api/blob/main/README.md",
     "https://www.chatwoot.com/pricing/self-hosted-plans",
     "https://developers.chatwoot.com/self-hosted/faq",
-    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot"
+    "https://github.com/activepieces/activepieces/tree/main/packages/pieces/community/chatwoot",
+    "https://app.chatwoot.com/hc/user-guide/articles/1755284287-how-to-enable-captain-on-self_hosted-installations"
    ],
    "github": {
     "name_with_owner": "chatwoot/chatwoot",

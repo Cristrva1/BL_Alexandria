@@ -101,9 +101,12 @@
      "reciproca_de": "masterdnsvpn"
     }
    ],
-   "notas": "Sin alternativas declaradas. Recurso, no software.",
+   "notas": "Sin alternativas declaradas. Recurso, no software. Revisión de licencia del 14 de diciembre de 2026. Las menciones de licencias en el listado corresponden a servicios concretos. No se identificó una licencia general para la recopilación en el README o la guía de contribución. Esta revisión no acredita permiso para redistribuir el material.",
    "fuentes": [
-    "https://github.com/ripienaar/free-for-dev/blob/master/README.md"
+    "https://github.com/ripienaar/free-for-dev/blob/master/README.md",
+    "https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/README.md",
+    "https://github.com/ripienaar/free-for-dev/blob/8a48cafae538f9c027381f5763f5fd1981f849a5/CONTRIBUTING.md",
+    "https://github.com/ripienaar/free-for-dev/tree/8a48cafae538f9c027381f5763f5fd1981f849a5"
    ],
    "github": {
     "name_with_owner": "ripienaar/free-for-dev",

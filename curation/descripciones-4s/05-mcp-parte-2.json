@@ -389,7 +389,7 @@
    }
   },
   "annas-mcp": {
-   "que_es": "Servidor MCP y CLI para buscar y descargar libros y artículos de Anna's Archive, de @iosifache. El repo no tiene licencia en GitHub. Su última versión es la v0.1, del 26 de junio de 2026, fecha de su último cambio.",
+   "que_es": "Servidor MCP y cliente de terminal de iosifache para consultar libros y artículos de Anna’s Archive.",
    "que_hace": "Busca documentos sin configuración y los descarga si aportas una clave de donante de Anna's Archive (`ANNAS_SECRET_KEY`). Permite elegir el espejo cuando el dominio principal no funciona. Se usa desde un cliente MCP o la terminal.",
    "como_lo_hace": "Se descarga el binario de Releases y se configura en el cliente MCP (p. ej. Claude Desktop) o se ejecuta como CLI. El README afirma que se orienta a documentos con licencias permisivas, pero Anna's Archive es una biblioteca en la sombra con contenido protegido por derechos de autor.",
    "combina_con": [
@@ -409,9 +409,11 @@
      "orden_instalacion": "Procesa los PDF con Docling."
     }
    ],
-   "notas": "Sin alternativas declaradas. Riesgo legal: descargar obras protegidas puede infringir derechos de autor según tu país. Sin licencia declarada.",
+   "notas": "Utiliza únicamente documentos a los que tengas derecho de acceso y uso. Revisión de licencia del 14 de diciembre de 2026. La licencia de iosifache cubre el software y su documentación. Los derechos sobre los libros y artículos consultados son independientes.",
    "fuentes": [
-    "https://github.com/iosifache/annas-mcp/blob/main/README.md"
+    "https://github.com/iosifache/annas-mcp/blob/main/README.md",
+    "https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/LICENSE",
+    "https://github.com/iosifache/annas-mcp/blob/21bdc5ee6bd46dfe894a3faa96dbc0e09abeccb1/README.md#L6"
    ],
    "github": {
     "name_with_owner": "iosifache/annas-mcp",
