@@ -44,6 +44,7 @@ from repo_intelligence.core.catalog import (
     slug,
 )
 from repo_intelligence.core.io import read_yaml, write_json
+from repo_intelligence.core.publication import GUIDES, staged_publication
 from repo_intelligence.guides.explorer import render_explorer
 from repo_intelligence.guides.navigation import render_navigation
 from repo_intelligence.guides.areas import practical_table
@@ -72,12 +73,14 @@ def render_all(project_root: Path) -> dict[str, int]:
     registry = read_yaml(project_root / "registry" / "repos.yaml", {"repos": []})
     local_ids = _local_ids(registry.get("repos", []))
 
+    with staged_publication(project_root / "human", GUIDES) as stage:
+        _render_fichas(stage, cat, local_ids)
+        _render_categories(stage, cat)
+        comparisons = _render_comparisons(stage, cat)
+        _render_playbooks(stage, cat)
+
     render_navigation(project_root, cat)
     _render_detail_index(project_root, cat, local_ids)
-    _render_fichas(project_root, cat, local_ids)
-    _render_categories(project_root, cat)
-    comparisons = _render_comparisons(project_root, cat)
-    _render_playbooks(project_root, cat)
     _render_install_views(project_root, cat)
     _render_novedades(project_root, cat)
     _render_catalog(project_root, cat, local_ids)
@@ -196,15 +199,7 @@ def _write(path: Path, text: str) -> None:
         text = re.sub(r" {2,}\n", "<br>\n", text)
     if path.exists() and path.read_text(encoding="utf-8") == text:
         return
-    path.write_text(text, encoding="utf-8")
-
-
-def _clean_dir(directory: Path, keep: set[str]) -> None:
-    if not directory.exists():
-        return
-    for path in directory.glob("*.md"):
-        if path.name not in keep:
-            path.unlink()
+    path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def _local_ids(registry_repos: list[dict[str, Any]]) -> set[str]:
@@ -271,13 +266,10 @@ def _render_detail_index(project_root: Path, cat: Catalog, local_ids: set[str]) 
 # ---------------------------------------------------------------------------
 
 def _render_fichas(project_root: Path, cat: Catalog, local_ids: set[str]) -> None:
-    out = project_root / "human" / "fichas"
-    keep: set[str] = set()
+    out = project_root / "fichas"
     for repo in cat.repos:
         filename = f"{slug(repo['id'])}.md"
-        keep.add(filename)
         _write(out / filename, _ficha(cat, repo, local_ids))
-    _clean_dir(out, keep)
 
 
 def _ficha(cat: Catalog, repo: dict[str, Any], local_ids: set[str]) -> str:
@@ -605,17 +597,14 @@ def _repo_table_section(cat: Catalog, title: str, ids: list[str], base: str) -> 
 # ---------------------------------------------------------------------------
 
 def _render_categories(project_root: Path, cat: Catalog) -> None:
-    out = project_root / "human" / "categorias"
+    out = project_root / "categorias"
     cats = cat.public_categories()
-    keep: set[str] = set()
     for index, c in enumerate(cats):
         num = int(c["num"])
         filename = cat.category_file(num)
-        keep.add(filename)
         prev_c = cats[index - 1] if index > 0 else None
         next_c = cats[index + 1] if index + 1 < len(cats) else None
         _write(out / filename, _category_page(cat, c, prev_c, next_c))
-    _clean_dir(out, keep)
 
 
 def _category_page(cat: Catalog, c: dict[str, Any], prev_c: dict[str, Any] | None, next_c: dict[str, Any] | None) -> str:
@@ -708,7 +697,7 @@ def _choice_groups(cat: Catalog, num: int) -> list[list[dict[str, Any]]]:
 # ---------------------------------------------------------------------------
 
 def _render_comparisons(project_root: Path, cat: Catalog) -> int:
-    out = project_root / "human" / "comparativas"
+    out = project_root / "comparativas"
     # Solo "la recomendada vs su rival principal": cada repo marcado como pick se
     # compara con su primera alternativa de la misma categoría. Así hay una
     # comparativa útil por decisión, no una por cada pareja posible.
@@ -724,13 +713,11 @@ def _render_comparisons(project_root: Path, cat: Catalog) -> int:
                 continue
             pairs.add(tuple(sorted((repo["id"], other["id"]))))  # type: ignore[arg-type]
             break
-    keep: set[str] = {"README.md"}
     by_cat: dict[int, list[tuple[str, str, str]]] = defaultdict(list)
     for left_id, right_id in sorted(pairs):
         left, right = cat.get(left_id), cat.get(right_id)
         assert left and right
         filename = f"{slug(left_id)}-vs-{slug(right_id)}.md"
-        keep.add(filename)
         _write(out / filename, _comparison(cat, left, right))
         by_cat[int(left.get("cat") or 0)].append((filename, left.get("name") or left_id, right.get("name") or right_id))
 
@@ -741,7 +728,6 @@ def _render_comparisons(project_root: Path, cat: Catalog) -> int:
         lines.append("")
     lines.append(_footer(cat))
     _write(out / "README.md", "\n".join(lines))
-    _clean_dir(out, keep)
     return len(pairs)
 
 
@@ -792,11 +778,9 @@ def _comparison(cat: Catalog, left: dict[str, Any], right: dict[str, Any]) -> st
 # ---------------------------------------------------------------------------
 
 def _render_playbooks(project_root: Path, cat: Catalog) -> None:
-    out = project_root / "human" / "playbooks"
-    keep: set[str] = {"README.md"}
+    out = project_root / "playbooks"
     for recipe in cat.recipes:
         filename = f"{slug(recipe['id'])}.md"
-        keep.add(filename)
         _write(out / filename, _playbook(cat, recipe))
     lines = ["[🏠 Inicio](../README.md)", "", "# 🧪 Recetas end-to-end", "", "Stacks completos ya pensados: parte de una receta cuando tu proyecto es un producto y no una pieza suelta.", ""]
     lines += ["| Receta | Objetivo | Piezas |", "|---|---|---:|"]
@@ -804,7 +788,6 @@ def _render_playbooks(project_root: Path, cat: Catalog) -> None:
         lines.append(f"| [{recipe.get('emoji', '')} {recipe['title']}]({slug(recipe['id'])}.md) | {md_cell(recipe.get('goal'))} | {len(recipe.get('repos', []))} |".replace("[ ", "["))
     lines += ["", _footer(cat)]
     _write(out / "README.md", "\n".join(lines))
-    _clean_dir(out, keep)
 
 
 def _mermaid_node(cat: Catalog, value: str) -> str:
@@ -1168,7 +1151,7 @@ def _update_root_docs(project_root: Path, cat: Catalog) -> None:
             text = path.read_text(encoding="utf-8")
             updated = replace_blocks(text, blocks)
             if updated != text:
-                path.write_text(updated, encoding="utf-8")
+                path.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def replace_blocks(text: str, blocks: dict[str, str]) -> str:

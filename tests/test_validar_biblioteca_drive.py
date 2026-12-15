@@ -73,9 +73,9 @@ def test_detects_id_mismatch_duplicates_and_bad_values(tmp_path):
     errors = "\n".join(vb.validate(library(tmp_path, fichas)).errors)
     assert "ID repetido" in errors
     assert "no corresponde a la fuente" in errors
-    assert "responsable='codex'" in errors
-    assert "tipo='Cosa'" in errors
-    assert "riesgo 'malware'" in errors
+    assert "responsable no es" in errors
+    assert "tipo no es" in errors
+    assert "riesgo no permitido" in errors
 
 
 def test_new_ficha_needs_capture_date_and_fenced_metadata(tmp_path):
@@ -90,9 +90,10 @@ def test_warnings_for_undeclared_repos_status_and_private_terms(tmp_path):
             "**Notas privadas:**\n- ProyectoX lo usa.")
     rep = vb.validate(library(tmp_path, [ficha(_body=body)]), private_terms=["ProyectoX"])
     warnings = "\n".join(rep.warnings)
-    assert "owner/tool" in warnings
+    assert "repos en el texto" in warnings
     assert "estados de Alexandría" in warnings
-    assert "ProyectoX" in warnings
+    assert "ProyectoX" not in warnings
+    assert "PRIV-01" in warnings and "primera posición" in warnings
     rep2 = vb.validate(library(tmp_path / "b", [ficha(_body="Autor: fandeproyectox.")]), private_terms=["ProyectoX"])
     assert not any("términos privados" in w for w in rep2.warnings)
 
@@ -107,7 +108,7 @@ def test_runs_are_checked_and_listed_for_review(tmp_path):
     rep = vb.validate(root, since="2026-11-28")
     errors = "\n".join(rep.errors)
     assert "no existe" in errors
-    assert "decisión 'inventada'" in errors
+    assert "decisión no permitida" in errors
     assert [r["id"] for r in rep.to_review] == ["X-2121401671418863948"]
 
 

@@ -23,6 +23,7 @@ from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.git.discover import discover_repos
 from repo_intelligence.git.snapshots import write_snapshot
 from repo_intelligence.git.sync import safe_pull
+from repo_intelligence.tools.process import Limits
 from repo_intelligence.guides.render import render_all
 from repo_intelligence.indexes.build_scan import build_scan_index
 from repo_intelligence.menu.export import export_menu
@@ -56,7 +57,9 @@ def catalog_command(function):
 
 
 @app.command()
-def doctor() -> None:
+def doctor(
+    clones: Annotated[bool, typer.Option("--clones", help="Exigir la biblioteca de clones y Git.")] = False,
+) -> None:
     """Check paths and external tools."""
     paths = ProjectPaths.load()
     table = Table(title="Repo Intelligence Doctor")
@@ -65,11 +68,31 @@ def doctor() -> None:
     table.add_column("Detail")
 
     table.add_row("project_root", "OK" if paths.project_root.exists() else "MISSING", str(paths.project_root))
-    table.add_row("repo_library", "OK" if paths.repo_library.exists() else "MISSING", str(paths.repo_library))
+    if clones:
+        _validate_limits()
+    ready = paths.repo_library.is_dir()
+    table.add_row("repo_library", "OK" if ready else ("MISSING" if clones else "OPTIONAL"), str(paths.repo_library))
     for tool in ["git", "gh", "node", "npm", "pnpm", "uv", "docker", "repomix", "gitnexus", "markitdown"]:
         found = shutil.which(tool)
-        table.add_row(tool, "OK" if found else "MISSING", found or "")
+        table.add_row(tool, "OK" if found else ("MISSING" if tool == "git" and clones else "OPTIONAL"), found or "")
     console.print(table)
+    if clones and (not ready or not shutil.which("git")):
+        console.print("La exploración requiere Git y una carpeta de clones existente (REPO_LIBRARY_PATH).")
+        raise typer.Exit(1)
+
+
+def _validate_limits() -> None:
+    try:
+        Limits.load()
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from None
+
+
+def _discover_clones(base: Path):
+    _validate_limits()
+    if not base.is_dir():
+        raise typer.BadParameter("Falta la carpeta de clones. Define REPO_LIBRARY_PATH o usa discover --base.")
+    return discover_repos(base)
 
 
 @app.command()
@@ -78,8 +101,8 @@ def discover(
 ) -> None:
     """Discover cloned repositories and rebuild the compact scan index."""
     paths = ProjectPaths.load()
-    repo_base = base or paths.repo_library
-    records = discover_repos(repo_base)
+    repo_base = base.expanduser().resolve() if base else paths.repo_library
+    records = _discover_clones(repo_base)
     write_yaml(paths.registry_file, {"generated_at": _now(), "base": str(repo_base), "repos": [r.model_dump() for r in records]})
     build_scan_index(paths.project_root, paths.scan_index, records)
     console.print(f"Discovered {len(records)} repos")
@@ -91,7 +114,7 @@ def discover(
 def snapshot() -> None:
     """Write a Git snapshot for every discovered repository."""
     paths = ProjectPaths.load()
-    records = discover_repos(paths.repo_library)
+    records = _discover_clones(paths.repo_library)
     output = write_snapshot(paths.snapshots_dir, records)
     console.print(f"Wrote {output}")
 
@@ -102,7 +125,7 @@ def pull(safe: Annotated[bool, typer.Option("--safe", help="Skip dirty repos and
     if not safe:
         raise typer.BadParameter("Only safe pulls are supported in V1.")
     paths = ProjectPaths.load()
-    records = discover_repos(paths.repo_library)
+    records = _discover_clones(paths.repo_library)
     table = Table(title="Safe pull")
     table.add_column("Repo")
     table.add_column("Result")
@@ -123,7 +146,7 @@ def scan(
     paths = ProjectPaths.load()
     registry = read_yaml(paths.registry_file, {"repos": []})
     if not registry.get("repos"):
-        records = discover_repos(paths.repo_library)
+        records = _discover_clones(paths.repo_library)
     else:
         from repo_intelligence.core.models import RepoRecord
 
@@ -485,6 +508,7 @@ def analyze(
     """
     paths = ProjectPaths.load()
     registry = read_yaml(paths.registry_file, {"repos": []})
+    _validate_limits()
     recs = {r["id"]: r for r in registry.get("repos", [])}
 
     targets = curation_mod.get_new_repo_ids(paths.project_root) if new else list(recs.keys())
@@ -501,9 +525,10 @@ def analyze(
         if not rec:
             continue
         res = curation_mod.ensure_analyzed(paths, rid, Path(rec["path"]), force=force)
-        table.add_row(rid, str(res.get("packed", "")), ", ".join(res.get("ran", [])))
+        states = [f"{key.removesuffix('_status')}={value}" for key, value in res.items() if key.endswith("_status")]
+        table.add_row(rid, str(res["packed"]) if res["repomix_status"] in ("cached", "ok") else "—", ", ".join(states))
     console.print(table)
-    console.print("Analysis artifacts written. Use `enrich` next.")
+    console.print("Análisis terminado. Revisa el estado de cada herramienta antes de continuar.")
 
 
 @app.command()

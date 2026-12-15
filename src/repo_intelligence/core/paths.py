@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -22,7 +23,7 @@ class ProjectPaths:
 
     @classmethod
     def load(cls, project_root: Path | str | None = None) -> "ProjectPaths":
-        root = Path(project_root) if project_root is not None else Path.cwd()
+        root = Path(project_root).resolve() if project_root is not None else Path.cwd()
         config_file = root / "config" / "paths.yaml"
         raw: dict[str, Any] = {}
         if config_file.exists():
@@ -31,7 +32,8 @@ class ProjectPaths:
         configured_root = Path(raw.get("project_root") or root).expanduser()
         if not configured_root.is_absolute():
             configured_root = (root / configured_root).resolve()
-        repo_library = Path(raw.get("repo_library") or configured_root).expanduser()
+        library = os.getenv("REPO_LIBRARY_PATH", "").strip() or raw.get("repo_library") or configured_root
+        repo_library = Path(library).expanduser()
         if not repo_library.is_absolute():
             repo_library = (configured_root / repo_library).resolve()
         return cls(

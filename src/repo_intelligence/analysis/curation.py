@@ -32,6 +32,7 @@ from repo_intelligence.extract.readme import (
     summarize_readme,
 )
 from repo_intelligence.tools import gitnexus_runner, markitdown_runner, repomix_runner
+from repo_intelligence.tools.process import Limits, Outcome
 
 # Strong keyword signals for category inference (extend as library grows)
 CATEGORY_KEYWORDS: dict[int, list[str]] = {
@@ -119,6 +120,7 @@ def get_new_repo_ids(project_root: Path | str) -> list[str]:
 
 def ensure_analyzed(paths: ProjectPaths, repo_id: str, repo_path: Path, force: bool = False) -> dict[str, Any]:
     """Run heavy analysis tools for a repo. Returns paths to artifacts. Graceful on missing tools."""
+    limits = Limits.load()
     packed_dir = paths.packed_dir
     extracted_dir = paths.extracted_dir
     packed_dir.mkdir(parents=True, exist_ok=True)
@@ -136,46 +138,33 @@ def ensure_analyzed(paths: ProjectPaths, repo_id: str, repo_path: Path, force: b
     }
 
     from shutil import which
-    has_repomix = which("repomix") is not None
-    has_markit = which("markitdown") is not None
-
-    # Repomix pack (code + structure overview) - skip if not present or not forced for speed
-    if (has_repomix and (force or not packed_file.exists() or packed_file.stat().st_size < 200)):
-        try:
-            code = repomix_runner.pack_repo(repo_path, packed_file)
-            results["ran"].append("repomix")
-            results["repomix_code"] = code
-        except Exception as e:
-            results["repomix_error"] = str(e)
-    else:
-        results["light_only"] = True
-
-    # Markitdown on the README
-    readme = None
     from repo_intelligence.extract.readme import find_readme
-    rm = find_readme(repo_path)
-    if rm and has_markit:
-        try:
-            code = markitdown_runner.convert_to_markdown(rm, extracted_readme)
-            results["ran"].append("markitdown")
-            results["markitdown_code"] = code
-            readme = extracted_readme
-        except Exception as e:
-            results["markitdown_error"] = str(e)
-            readme = rm
-    else:
-        readme = rm
-        if not has_markit:
+
+    def run(tool, invoke):
+        status = Outcome.MISSING
+        if which(tool):
+            results["ran"].append(tool)
+            try:
+                status = Outcome(invoke())
+            except OSError:
+                status = Outcome.FAILED
+        results[tool + "_code"] = int(status)
+        results[tool + "_status"] = status.name.lower()
+        if status != Outcome.OK:
             results["light_only"] = True
+        return status
 
-    # Gitnexus optional
-    if which("gitnexus"):
-        try:
-            code = gitnexus_runner.analyze_repo(repo_path)
-            results["ran"].append("gitnexus")
-        except Exception:
-            pass
+    if force or not packed_file.is_file() or not 200 <= packed_file.stat().st_size <= limits.max_bytes:
+        run("repomix", lambda: repomix_runner.pack_repo(repo_path, packed_file))
+    else:
+        results["repomix_status"] = "cached"
 
+    readme = find_readme(repo_path)
+    if readme:
+        status = run("markitdown", lambda: markitdown_runner.convert_to_markdown(readme, extracted_readme))
+        if status == Outcome.OK:
+            readme = extracted_readme
+    run("gitnexus", lambda: gitnexus_runner.analyze_repo(repo_path))
     results["readme_source"] = str(readme) if readme else None
     return results
 
@@ -197,7 +186,7 @@ def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str,
 
     # Prefer the full extracted README from data/extracted/ (no truncation) over the raw one
     extracted_readme = paths.extracted_dir / rid / "readme.md"
-    if extracted_readme.exists():
+    if extracted_readme.is_file() and extracted_readme.stat().st_size <= Limits.load().max_bytes:
         try:
             raw_readme = extracted_readme.read_text(encoding="utf-8", errors="ignore")
         except OSError:
@@ -221,7 +210,8 @@ def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str,
     packed_snippet = ""
     if packed.exists():
         try:
-            packed_snippet = packed.read_text(encoding="utf-8", errors="ignore")[:6000]
+            with packed.open(encoding="utf-8", errors="ignore") as source:
+                packed_snippet = source.read(6000)
         except Exception:
             pass
 
