@@ -419,7 +419,7 @@
     return [`Objetivo: ${taskTitle}.`,...(profile.project?[`Mi proyecto: ${profile.project}`]:[]),
       `Mi experiencia: ${l.experience[profile.experience]}. Mi equipo: ${l.os[profile.os]}, ${l.ram[profile.ram]}, ${l.gpu[profile.gpu]}.`,
       `Acceso declarado: ${profile.clients.map(id=>AlexandriaGuide.clientNames[id]).join(', ')||'ninguno confirmado'}. Preferencia: ${l.mode[profile.mode]}.`,
-      `Estoy considerando ${item.name}. Fuente: ${item.getting_started?.source||item.repo_url}.`,
+      `Estoy considerando ${item.name}. Fuente: ${(pick.useBrowser&&item.getting_started?.browser_source)||item.getting_started?.source||item.repo_url}.`,
       `Primera prueba propuesta: ${trial.action||'elegir una prueba pequeña'}. Qué comprobar: ${trial.success||'definir un resultado observable'}.`,
       'Lee la documentación actual y comprueba sistema, dependencias, licencia y costes antes de dar comandos. Si falta un dato de equipo, pregúntalo. Separa tu ayuda para instalar del modelo que ejecuta la aplicación y no asumas que mi suscripción paga sus APIs. Guíame una acción a la vez y verifica el resultado. No inventes paquetes ni solicites claves en el chat.'
     ].join('\n\n');
@@ -480,7 +480,7 @@
     }else if(referenceOnly){
       body='<p>Esta selección se conserva para consulta documental.</p><button class="btn ghost" type="button" data-action="guided-objective">Elegir otra tarea</button>';
     }else if(!picks.length){
-      body=`<p>No encontramos un punto de partida documentado con estas condiciones. Conservamos tus respuestas; puedes ajustar el perfil.</p><ul>${excluded.device?'<li>Solo navegador: no hay una aplicación web verificada en estos puntos de partida.</li>':''}${excluded.access?'<li>Revisa el acceso: una integración con tu agente, un modelo local y una API son rutas diferentes.</li>':''}${excluded.preparation?'<li>Se han apartado opciones con preparación difícil, infraestructura pesada o requisitos documentados que superan el equipo indicado. Puedes revisar sus fichas si vas a usar otro entorno.</li>':''}</ul><button class="btn ghost" type="button" data-action="guided-edit">Ajustar mis respuestas</button>`;
+      body=`<p>No encontramos un punto de partida documentado con estas condiciones. Conservamos tus respuestas; puedes ajustar el perfil.</p><ul>${excluded.device?(profile.os==='browser'?'<li>No hay una aplicación web documentada para este perfil.</li>':'<li>La ficha indica una GPU o infraestructura especializada y no documenta una ruta para tu CPU.</li>'):''}${excluded.access?'<li>Revisa el acceso: una integración con tu agente, un modelo local y una API son rutas diferentes.</li>':''}${excluded.preparation?'<li>Se han apartado opciones con preparación difícil, infraestructura pesada o requisitos documentados que superan el equipo indicado. Puedes revisar sus fichas si vas a usar otro entorno.</li>':''}</ul><button class="btn ghost" type="button" data-action="guided-edit">Ajustar mis respuestas</button>`;
     }else{
       const browse=intent.kind==='group'?'':intent.area?topicHref(areaById[intent.area],intent.goal):`#/rutas?goal=${esc(intent.goal.id)}`;
       body=`${guidedRecommendationList(picks,profile,intent.goal.title,extra)}<div class="decision-actions">${picks.length>1?`<a class="btn" href="${comparisonHref(picks.map(p=>p.item.id))}">Comparar estas opciones</a>`:''}<button class="btn ghost" type="button" data-action="guided-edit">Ajustar mi perfil</button>${browse?`<a href="${browse}">Ver más para esta tarea</a>`:''}</div>`;
@@ -738,6 +738,9 @@ ${llmDownload(category,params.get("sub"))}
   function accessSection(item) {
     const a=item.access;
     const rows=[["API de IA",label("api",a.api),a.api_note===a.cost_note?"":a.api_note],["Claude Code",label("client",a.claude_code),""],["Codex",label("client",a.codex),""],["Antigravity",label("client",a.antigravity),""],["Modelos locales",label("local_model",a.local_model),a.local_note===item.how?"":a.local_note],["Coste",label("cost",a.cost),a.cost_note],["Equipo",label("hardware",a.hardware),a.hardware_note]];
+    if(AlexandriaSearch.connectivity(item)==='verified'){
+      rows.push(["Sin conexión","Ruta documentada por el proyecto",a.offline.scope]);
+    }
     if(a.other_access)rows.push(["Otras rutas",a.other_access,""]);
     const subscription=a.subscription_note===item.how?"Conectar un agente no incluye automáticamente su suscripción ni los servicios externos. Revisa la ruta documentada.":a.subscription_note;
     return `<section id="repo-access" class="section" aria-labelledby="access-heading"><h2 id="access-heading">Acceso, coste y equipo</h2><p>${esc(a.scope)}</p><dl class="access-facts">${rows.map(([title,value,note])=>`<div><dt>${esc(title)}</dt><dd><strong>${esc(value)}</strong>${note?`<p>${esc(note)}</p>`:""}</dd></div>`).join("")}</dl><p class="access-explanation">${esc(subscription)} <a href="#/acceso">Cómo interpretar estas rutas</a>.</p></section>`;
@@ -747,7 +750,19 @@ ${llmDownload(category,params.get("sub"))}
     const g=item.getting_started||{};
     const source=safeUrl(g.source||item.repo_url);
     const prompt=[`Quiero usar ${item.name} y necesito pasos guiados para una persona sin experiencia técnica.`, `Fuente original: ${source}.`, `La ficha de Alexandría indica: ${preparation(item)}; API de IA: ${label("api",item.access.api)}; Claude Code: ${label("client",item.access.claude_code)}; Codex: ${label("client",item.access.codex)}; Antigravity: ${label("client",item.access.antigravity)}; modelo local: ${label("local_model",item.access.local_model)}.`,item.first_try?.action?`Primera prueba propuesta: ${item.first_try.action}. Resultado que comprobar: ${item.first_try.success}.`:"", "Lee la documentación actual antes de dar comandos. Pregunta mi sistema operativo y qué resultado busco. Explica si conviene una aplicación lista, una skill o configurar un proyecto. Distingue tu ayuda para instalar de la cuenta o el modelo que usará la herramienta. Comprueba dependencias, costes y límites de la ruta elegida. Guíame una acción a la vez hasta una primera prueba pequeña y verifica el resultado. No inventes paquetes o comandos ni pidas que pegue contraseñas en el chat."].filter(Boolean).join("\n\n");
-    return `<section id="repo-start" class="section"><h2>Cómo empezar</h2><p class="meta">${esc(preparation(item))}. <a href="#/guia/vocabulario">Entender los términos</a>.</p>${g.prerequisites?.length?`<p><strong>Antes de empezar</strong></p><ul>${g.prerequisites.map(text=>`<li>${esc(text)}</li>`).join("")}</ul>`:""}
+    const proof = (url,date) => safeUrl(url) ? `<a href="${esc(safeUrl(url))}" target="_blank" rel="noreferrer">Fuente consultada el ${esc(date)}</a>` : "";
+    const local = g.local_requirements, offline = item.access.offline;
+    const browserTrial = g.browser_first_try;
+    const routes = [
+      safeUrl(g.browser_url) && browserTrial ? `<div class="callout"><h3>Probar en el navegador</h3>
+        <p>${esc(g.browser_note||"Revisa las condiciones de la aplicación web.")}</p>
+        <p>${esc(browserTrial.action)}. ${esc(browserTrial.success)}.</p>
+        <p><a href="${esc(safeUrl(g.browser_url))}" target="_blank" rel="noreferrer">Abrir aplicación web</a> · ${proof(g.browser_source,g.browser_checked_at)}</p>
+        <p class="meta">Prueba propuesta a partir de la documentación. Alexandría no la ejecutó.</p></div>` : "",
+      local?.note ? `<p><strong>Equipo para la ruta local.</strong> ${esc(local.note)} ${proof(local.source,local.checked_at)}</p>` : "",
+      AlexandriaSearch.connectivity(item)==='verified' ? `<p><strong>Uso sin conexión documentado.</strong> ${esc(offline.scope)} ${proof(offline.source,offline.checked_at)}</p>` : ""
+    ].join("");
+    return `<section id="repo-start" class="section"><h2>Cómo empezar</h2>${routes}<p class="meta">${esc(preparation(item))}. <a href="#/guia/vocabulario">Entender los términos</a>.</p>${g.prerequisites?.length?`<p><strong>Antes de empezar</strong></p><ul>${g.prerequisites.map(text=>`<li>${esc(text)}</li>`).join("")}</ul>`:""}
       ${safeUrl(g.entry_url)?`<p><a class="btn" href="${esc(safeUrl(g.entry_url))}" target="_blank" rel="noreferrer">Abrir la web o descarga indicada por el autor</a></p>`:""}
       ${g.steps?.length?`<ol class="start-steps">${g.steps.map(text=>`<li>${esc(text)}</li>`).join("")}</ol>`:"<p>Consulta la ruta de instalación en la documentación original.</p>"}
       ${g.command&&g.command_status==="documented"?`<p id="command-title"><strong>Entrada documentada · ${esc(g.command_language||"consulta la sintaxis original")}</strong></p><pre class="command" role="region" aria-labelledby="command-title" tabindex="0"><code>${esc(g.command)}</code></pre><button class="btn small" type="button" data-action="copy" data-text="${esc(g.command)}">Copiar comando</button>`:""}

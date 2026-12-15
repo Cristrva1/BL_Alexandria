@@ -54,6 +54,20 @@
   function matchedClients(item,profile) { return profile.clients.filter(id=>clients[id]&&supported.has(item.access?.[clients[id]])); }
   function taskMatches(item,goal,project) {
     const task=fold(project),purpose=fold(item.lead);
+    if(goal.id==='equipo'){
+      if(/\b(?:contrasenas?|credenciales|claves)\b/.test(task))return item.sub==='privacidad';
+      if(/\b(?:archivos|carpetas|sincronizar)\b/.test(task))return item.sub==='archivos';
+      if(/\b(?:ajustes|administrar dispositivos|rendimiento)\b/.test(task))return item.sub==='personal';
+    }
+    if(goal.id==='campanas'){
+      if(/\b(?:boletin|newsletter|campana)/.test(task))return /newsletter|marketing|boletin|campana/.test(purpose);
+      if(/\bnotificaciones\b/.test(task))return /notificacion/.test(purpose);
+    }
+    if(goal.id==='estudiar'&&/\bpreparar una clase\b/.test(task))return /clases?/.test(purpose);
+    if(goal.id==='operar-modelos'){
+      if(/\b(?:servir modelos|inferencia de modelos|pasarela de modelos)\b/.test(task))return item.sub==='serving';
+      if(/\b(?:evaluar|observabilidad|trazas)\b/.test(task))return item.sub==='observabilidad';
+    }
     if(goal.id==='imagenes'){
       if(/(?:quitar|eliminar|recortar).{0,25}fondo/.test(task))return /fondo/.test(purpose);
       if(/(?:generar|crear).{0,35}(?:imagen|foto)/.test(task))return /genera|difusion|diffusion/.test(purpose);
@@ -118,10 +132,14 @@
       if((needsAgent&&!matched.length)||(profile.mode==='existing'&&(!matched.length||a.api==='required'))
         ||((profile.mode==='no_api'||withoutKey)&&!['not_required','optional'].includes(a.api))
         ||(wantsLocal&&(!(a.local_model==='supported'||(a.local_model==='not_applicable'&&a.api==='not_required'))||a.api==='required'))){excluded.access++;return [];}
-      const useBrowser=!offline&&!!g.browser_url&&profile.mode!=='existing';
+      const useBrowser=!offline&&!wantsLocal&&!!g.browser_url&&profile.mode!=='existing';
       if(profile.os==='browser'&&!useBrowser&&!reading){excluded.device++;return [];}
       const constrained=profile.ram==='small'||profile.gpu==='no';
       const requirements=g.local_requirements||{},cpuRoute=profile.gpu==='no'&&requirements.cpu_only_os?.includes(profile.os);
+      if(wantsLocal&&profile.gpu==='no'&&a.hardware==='gpu'&&!cpuRoute&&!requirements.cpu_supported){
+        excluded.device++;
+        return [];
+      }
       const knownRamCeiling={small:8,medium:16}[profile.ram];
       if(wantsLocal&&!useBrowser&&cpuRoute&&knownRamCeiling&&requirements.cpu_only_min_ram_gb>knownRamCeiling){excluded.preparation++;return [];}
       if(wantsLocal&&profile.experience==='beginner'&&constrained&&search.highSetup(item)&&!useBrowser){excluded.preparation++;return [];}
@@ -151,8 +169,10 @@
         ?'La preparación está marcada como difícil. Revisa las dependencias y los pasos de instalación.'
         :'La preparación está marcada como pesada. Revisa infraestructura y requisitos del modelo antes de descargarlo.');
       if(a.local_model==='supported'&&!useBrowser&&(profile.mode==='local'||profile.mode==='no_api'))warnings.push('Tu RAM y GPU ayudan a priorizar; no confirman que un modelo concreto quepa o funcione en tu equipo.');
-      if(wantsLocal&&!useBrowser&&cpuRoute&&requirements.note)warnings.push(requirements.note);
-      if(useBrowser)warnings.push('La web alojada puede tener cuenta, límites o plan propios. No hereda automáticamente la licencia o el precio del software local.');
+      if(wantsLocal&&!useBrowser&&requirements.note)warnings.push(requirements.note);
+      if(wantsLocal&&!useBrowser&&!requirements.note&&a.local_model==='supported')warnings.push('Faltan datos específicos sobre CPU y memoria. Comprueba los requisitos del modelo antes de descargarlo.');
+      if(offline&&a.offline?.scope)warnings.push(a.offline.scope);
+      if(useBrowser&&!g.browser_note)warnings.push('La web alojada puede tener cuenta, límites o plan propios. No hereda automáticamente la licencia o el precio del software local.');
       if(['required','unconfirmed','depends'].includes(a.api))warnings.push('Revisa la cuenta y el proveedor de la aplicación: tu suscripción del agente no los incluye automáticamente.');
       if(topic?.guided_starters?.includes(item.id))reasons.push("La revisión de este tema lo propone como punto de partida.");
       if(!reasons.length)reasons.push(`El catálogo lo incluye en «${goal.title}».`);
@@ -201,10 +221,11 @@
     const p=normalize(input),item=pick.item,g=item.getting_started||{},a=item.access||{};
     const needs=(g.prerequisites||[]).join('; ');
     const first=pick.useBrowser
-      ? {text:'Abre la aplicación web oficial y crea un archivo o proyecto de prueba. Comprueba sus condiciones de cuenta y uso.',href:g.browser_url,label:'Abrir aplicación web'}
+      ? {text:g.browser_note||'Abre la aplicación web oficial y crea un archivo o proyecto de prueba. Comprueba sus condiciones de cuenta y uso.',href:g.browser_url,label:'Abrir aplicación web'}
       : {text:`Abre la guía original${p.os!=='unknown'&&p.os!=='browser'?` y comprueba la ruta para ${labels.os[p.os]}`:''}. Prepara: ${needs||'las dependencias indicadas por el autor'}.`,href:g.source||item.repo_url,label:'Abrir guía original'};
     let setup;
-    if(pick.matched.length&&!pick.useBrowser)setup=`Sigue la integración documentada con ${pick.matched.map(id=>clientNames[id]).join(' o ')}. Comprueba qué cuenta o modelo usará la herramienta; no basta con que el agente pueda instalarla.`;
+    if(pick.useBrowser&&g.browser_first_try)setup='Prueba la función indicada con datos de ejemplo. No publiques el resultado ni conectes servicios adicionales.';
+    else if(pick.matched.length&&!pick.useBrowser)setup=`Sigue la integración documentada con ${pick.matched.map(id=>clientNames[id]).join(' o ')}. Comprueba qué cuenta o modelo usará la herramienta; no basta con que el agente pueda instalarla.`;
     else if(p.mode==='local'&&a.local_model==='supported')setup='Elige el backend y un modelo local que la fuente admita. Revisa memoria, pesos y configuración de cada etapa antes de usar tus propios datos.';
     else if(a.local_model==='not_applicable'&&a.api==='not_required')setup='Empieza por la función básica del programa. Mantén desactivadas las integraciones que todavía no necesites y revisa licencia y servicios opcionales.';
     else setup='Elige una sola ruta de ejecución de la ficha. Configura su cuenta, modelo o proveedor según la guía y revisa los posibles costes antes de continuar.';

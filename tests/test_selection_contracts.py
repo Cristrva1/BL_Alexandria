@@ -169,6 +169,11 @@ def test_malformed_links_and_blocked_storage_in_portable_chromium(tmp_path):
             expect(page.locator("#filter-setup")).to_have_value("hard")
             expect(page.locator("#filter-setup option:checked")).to_have_text("Difícil")
             assert "Difícil" in page.locator("#results").inner_text()
+            page.goto(index + "#/repo/whisper-cpp?section=start")
+            page.get_by_role("heading", name="Probar en el navegador").wait_for()
+            expect(page.locator("#repo-start")).to_contain_text("388 MB")
+            page.goto(index + "#/repo/buzz?section=start")
+            expect(page.locator("#repo-start")).to_contain_text("Uso sin conexión documentado")
             assert not errors
         finally:
             browser.close()
