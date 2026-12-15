@@ -1163,10 +1163,76 @@ ${llmDownload(category,params.get("sub"))}
     return params;
   }
 
+  // Los scripts clásicos también abren en un ZIP extraído sin un servidor.
+  // Cargar un único lote, validar su orden completo y solo entonces activarlo.
+  const PART_TIMEOUT_MS = 30000;
+  let loadingDetails = false;
+  const pendingParts = new Map();
+  function loadPart({integrity, version}, index) {
+    if (pendingParts.has(index)) return pendingParts.get(index);
+    const loading = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      const finish = () => {
+        clearTimeout(timer);
+        script.onload = script.onerror = null;
+        script.remove();
+        if (script.alexandriaVersion === version && typeof script.alexandriaData === "string") resolve(script.alexandriaData);
+        else {
+          pendingParts.delete(index);
+          reject(new Error("No se pudo cargar una parte del catálogo"));
+        }
+      };
+      const timer = setTimeout(finish, PART_TIMEOUT_MS);
+      script.onload = script.onerror = finish;
+      script.src = "catalog-details-" + index + ".js?v=" + encodeURIComponent(version);
+      if (location.protocol !== "file:") script.integrity = integrity;
+      document.head.appendChild(script);
+    });
+    pendingParts.set(index, loading);
+    return loading;
+  }
+
+  function needsDetails(route) {
+    return catalog.detail_integrity && route.parts[0] && route.parts[0] !== "inicio";
+  }
+
+  async function loadDetails() {
+    if (loadingDetails) return;
+    loadingDetails = true;
+    try {
+      const parts = await Promise.all(catalog.detail_integrity.map(loadPart));
+      pendingParts.clear();
+      const rows = parts.flatMap(part => JSON.parse(part));
+      if (rows.length !== catalog.repos.length || rows.some((row, i) => row.id !== catalog.repos[i].id)) {
+        throw new Error("El detalle no corresponde al índice");
+      }
+      const repos = catalog.repos.map((summary, i) => ({...rows[i], ...summary}));
+      catalog.repos = repos;
+      for (const item of repos) byId[item.id] = item;
+      delete catalog.detail_integrity;
+      document.getElementById("catalog-data").textContent = JSON.stringify(catalog);
+    } catch {
+      if (needsDetails(parseHash())) {
+        const app = document.getElementById("app");
+        app.innerHTML = '<main class="boot"><h1>No se pudieron cargar las fichas</h1><p>Comprueba tu conexión o extrae todos los archivos del ZIP.</p><button class="btn" type="button">Reintentar</button> <a href="#/inicio">Volver al inicio</a></main>';
+        app.querySelector("button").addEventListener("click", draw, {once: true});
+      }
+      return;
+    } finally {
+      loadingDetails = false;
+    }
+    if (parseHash().parts[0] !== "inicio") draw();
+  }
+
   let lastPath=null;
   function draw() {
     clearTimeout(searchTimer);
     const route = parseHash();
+    if (needsDetails(route)) {
+      document.getElementById("app").innerHTML = '<main class="boot" role="status">Cargando fichas… <a href="#/inicio">Volver al inicio</a></main>';
+      loadDetails();
+      return;
+    }
     const openComparisons=route.parts[0]==="comparar"?[...document.querySelectorAll('.comparison-details[open], .compare-edit[open]')].map(node=>node.id):[];
     if(route.parts[0]==="comparar"&&route.params.has("ids"))storageSet("alexandria-compare",compareList());
     document.getElementById("app").innerHTML = layout(activeOf(route.parts), view(route));
