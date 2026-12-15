@@ -1196,13 +1196,42 @@ ${llmDownload(category,params.get("sub"))}
     return catalog.detail_integrity && route.parts[0] && route.parts[0] !== "inicio";
   }
 
+  // Inversa de _detail_payload. No se evalúa ninguna expresión del catálogo.
+  function unpackDetails(parts) {
+    const {strings, columns} = JSON.parse(parts.join(""));
+    const dictionary = catalog.repos.flatMap(row => [row.name, row.desc]).concat(strings);
+    function expand(value) {
+      if (typeof value === "string" && value.startsWith("~")) {
+        if (value.startsWith("~~")) return value.slice(1);
+        const index = value.slice(1);
+        if (!/^\d+$/.test(index) || typeof dictionary[index] !== "string") {
+          throw new Error("Referencia de texto inválida");
+        }
+        return dictionary[index];
+      }
+      if (value && typeof value === "object") {
+        for (const key of Object.keys(value)) value[key] = expand(value[key]);
+      }
+      return value;
+    }
+
+    const rows = catalog.repos.map(() => Object.create(null));
+    for (const [field, values] of Object.entries(columns)) {
+      if (!Array.isArray(values) || values.length !== rows.length) throw new Error("Columna incompleta");
+      values.forEach((value, i) => {
+        if (value !== "~") rows[i][field] = expand(value);
+      });
+    }
+    return rows;
+  }
+
   async function loadDetails() {
     if (loadingDetails) return;
     loadingDetails = true;
     try {
       const parts = await Promise.all(catalog.detail_integrity.map(loadPart));
       pendingParts.clear();
-      const rows = parts.flatMap(part => JSON.parse(part));
+      const rows = unpackDetails(parts);
       if (rows.length !== catalog.repos.length || rows.some((row, i) => row.id !== catalog.repos[i].id)) {
         throw new Error("El detalle no corresponde al índice");
       }
