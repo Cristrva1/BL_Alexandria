@@ -33,7 +33,13 @@ def test_every_batch_entry_is_catalogued_with_four_sections_and_sources():
                 assert rid not in repos and rid not in detail, rid
                 continue
             repo, d = repos[rid], detail[rid]
-            assert repo["gh"].lower() == s["gh"].lower() and repo["github_id"] not in retired, rid
+            assert repo["github_id"] not in retired, rid
+            if rid == "camoufox":
+                assert repo["gh"] == "daijro/camoucat" and repo["github_id"] == 834082440
+                assert d["descripcion_github"]["previous_name_with_owner"] == s["gh"] == "daijro/camoufox"
+                assert d["editorial_review"]["previous_source_blob_sha"] == "0753d07ebccd7fe526a0ad8a4fc4cb4b7ba78846"
+            else:
+                assert repo["gh"].lower() == s["gh"].lower(), rid
             assert (repo["cat"], repo["sub"]) == (s["cat"], s["sub"]), rid
             for field in ("que_es", "que_hace", "como_lo_hace", "descripcion_fuentes", "editorial_review", "practical_examples", "first_try"):
                 assert d.get(field), (rid, field)

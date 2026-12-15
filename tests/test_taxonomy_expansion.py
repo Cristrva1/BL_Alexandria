@@ -46,7 +46,9 @@ def test_goals_cover_their_current_members_and_keep_valid_references():
 def test_resolved_names_keep_official_hosts_and_independent_access_requirements():
     catalog = load_catalog(ROOT)
     creative, security, kimi = [catalog.get(rid) for rid in ["creative-architect","cybersecurity-skills","kimi-k2-7-code"]]
-    assert creative["gh"] == "Hainrixz/creative-architect"
+    assert creative["gh"] == "soyenriquerocha/creative-architect"
+    assert creative["github_id"] == 1423465103
+    assert creative["descripcion_github"]["previous_name_with_owner"] == "Hainrixz/creative-architect"
     assert creative["access"]["claude_code"] == "host"
     assert creative["access"]["codex"] == "not_documented"
     assert security["gh"] == "mukul975/Anthropic-Cybersecurity-Skills"
