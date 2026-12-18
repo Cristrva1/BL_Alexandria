@@ -1,6 +1,6 @@
 # Alexandría para agentes · Frameworks en TypeScript y multi-lenguaje
 
-Categoría 3 «Construir agentes y coordinar equipos de IA» › subcategoría `ts`. 6 repos. Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 3 «Construir agentes y coordinar equipos de IA» › subcategoría `ts`. 6 repos. Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3&sub=ts · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,7 +20,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=3
 |---|---|---|---:|---|---|
 | `mastra` | Framework TypeScript para agentes, workflows, RAG y evaluaciones, de los… | 2 Intermedio | 67 | Apache-2.0 + licencia Enterprise (ee/) (open-core) | alternativa |
 | `vercel-ai` | Toolkit TypeScript de Vercel para apps con IA: streaming, herramientas, agentes… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | recomendado |
-| `eve` | Ayuda a construir agentes con estado usando archivos de configuración… | 2 Intermedio | 63 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `eve` | Ayuda a construir agentes con estado usando archivos de configuración… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `agent-framework` | Framework de Microsoft para agentes y workflows multiagente en Python y .NET… | 2 Intermedio | 59 | MIT (OSI permisiva) | sin grupo |
 | `langgraphjs` | Versión TypeScript de LangGraph para agentes con estado como grafos en Node o… | 2 Intermedio | 59 | MIT (OSI permisiva) | alternativa |
 | `langchain4j` | Biblioteca de Java para integrar LLM, herramientas, agentes, RAG y almacenes… | 2 Intermedio | 57 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -55,10 +55,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Eve (`eve`)
 
-- **Repo:** https://github.com/vercel/eve · Apache-2.0 · nivel 2 · 63/100
+- **Repo:** https://github.com/vercel/eve · Apache-2.0 · nivel 2 · 65/100
 - **Qué es:** Un entorno de desarrollo para agentes con estado cuyas instrucciones y herramientas se definen en archivos.
 - **Cuándo elegirlo:** Quieres mantener las reglas y funciones de un agente junto al código de un proyecto. Evítalo si necesitas un chat listo para usar sin configurar un proveedor de modelos.
-- **Requisitos:** nivel 2: preparación media, requiere programar con él, requiere clave de API; TypeScript, package.json; hardware model_dependent; API de IA: opcional; Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional..
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; hardware model_dependent; API de IA: opcional; Node.js/npm y autenticación para el proveedor o AI Gateway documentado; hosting opcional..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://eve.dev/
 - **Primera prueba propuesta (no ejecutada):** Lee la guía rápida, elige un proveedor y crea un agente en un proyecto temporal con texto ficticio. Éxito: La terminal inicia el agente del proyecto temporal y muestra la respuesta del proveedor elegido a la pregunta ficticia.
 - **Riesgos y avisos:** La licencia del framework no cubre AI Gateway, tokens ni despliegue; no asumas que tu suscripción de Codex o Claude Code concede acceso al modelo de Eve.

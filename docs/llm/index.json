@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-18",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -72,8 +72,8 @@
    "titulo": "Frameworks en TypeScript y multi-lenguaje",
    "repos": 6,
    "archivo": "categoria-3-ts.md",
-   "caracteres": 12468,
-   "tokens_estimados": 3563
+   "caracteres": 12445,
+   "tokens_estimados": 3556
   },
   {
    "cat": 3,
@@ -99,8 +99,8 @@
    "titulo": "Construir agentes y coordinar equipos de IA",
    "repos": 36,
    "archivo": "categoria-3.md",
-   "caracteres": 62796,
-   "tokens_estimados": 17942
+   "caracteres": 62773,
+   "tokens_estimados": 17936
   },
   {
    "cat": 4,
@@ -1043,8 +1043,8 @@
    "titulo": "Serving y gateways de LLM",
    "repos": 11,
    "archivo": "categoria-23-serving.md",
-   "caracteres": 19835,
-   "tokens_estimados": 5668
+   "caracteres": 19812,
+   "tokens_estimados": 5661
   },
   {
    "cat": 23,
@@ -1070,8 +1070,8 @@
    "titulo": "Operar, evaluar y medir modelos de IA",
    "repos": 31,
    "archivo": "categoria-23.md",
-   "caracteres": 51558,
-   "tokens_estimados": 14731
+   "caracteres": 51535,
+   "tokens_estimados": 14725
   },
   {
    "cat": 24,
@@ -1149,19 +1149,19 @@
    "cat": 26,
    "sub": "simulacion",
    "titulo": "Física y simulación",
-   "repos": 7,
+   "repos": 8,
    "archivo": "categoria-26-simulacion.md",
-   "caracteres": 12368,
-   "tokens_estimados": 3534
+   "caracteres": 13430,
+   "tokens_estimados": 3838
   },
   {
    "cat": 26,
    "sub": null,
    "titulo": "Animación, gráficos y creación 3D",
-   "repos": 32,
+   "repos": 33,
    "archivo": "categoria-26.md",
-   "caracteres": 48022,
-   "tokens_estimados": 13721
+   "caracteres": 49097,
+   "tokens_estimados": 14028
   },
   {
    "cat": 27,

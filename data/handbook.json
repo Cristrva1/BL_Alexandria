@@ -196,12 +196,14 @@
         "Añade una skill o plugin por necesidad y verifica que se carga.",
         "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
         "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.",
-        "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios."
+        "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
+        "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene."
       ],
       "limits": [
         "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
-        "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios.",
-        "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto."
+        "Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.",
+        "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.",
+        "Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones."
       ],
       "sources": [
         {
@@ -223,6 +225,21 @@
           "title": "Notas oficiales de Claude Code 2.1.335",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "Claude Academy, costes e insignias",
+          "url": "https://academy.claude.com/help",
+          "checked_at": "2026-12-18"
+        },
+        {
+          "title": "Anthropic, skill claude-api y flujos de evaluación",
+          "url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
+          "checked_at": "2026-12-18"
+        },
+        {
+          "title": "Claude, diseño y mejora iterativa de evaluaciones",
+          "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+          "checked_at": "2026-12-18"
         }
       ],
       "repo_ids": [
@@ -238,6 +255,20 @@
           "where": "En Claude Code, dentro de una copia del proyecto de prueba",
           "effect": "Busca decisiones de implementación para modelos anteriores, como límites de bucle o manejo del contexto. Propone cambios en forma de diff para que los revises.",
           "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        },
+        {
+          "title": "Diseñar una evaluación reproducible",
+          "text": "/claude-api build-eval",
+          "where": "En Claude Code con la skill claude-api actual, dentro de una copia del proyecto",
+          "effect": "Ayuda a definir las entradas, el criterio de puntuación y el coste de la prueba antes de preparar la evaluación.",
+          "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+        },
+        {
+          "title": "Mejorar a partir de una evaluación",
+          "text": "/claude-api hillclimb",
+          "where": "En Claude Code con la skill claude-api y una evaluación que ya se puede ejecutar",
+          "effect": "Propone ajustes y compara los resultados con conjuntos reservados según el presupuesto y el alcance aprobados.",
+          "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
         }
       ]
     },
@@ -4189,6 +4220,46 @@
       "repo_ids": [],
       "aliases": [
         "Agents Course"
+      ],
+      "commands": []
+    },
+    {
+      "id": "stanford-cs329z",
+      "name": "Stanford CS329Z: diseñar y evaluar agentes de IA",
+      "group": "aprendizaje",
+      "kind": "Curso público",
+      "summary": "Temario universitario con materiales sobre herramientas, memoria, recuperación de documentos y evaluación de sistemas con agentes.",
+      "prepare": [
+        "Navegador y una hoja para el primer ejercicio.",
+        "Para las prácticas completas, conviene saber programar y tener nociones de modelos de lenguaje."
+      ],
+      "steps": [
+        "Abre Class Schedule y busca Foundations & Landscape. Consulta las diapositivas de la primera clase.",
+        "Dibuja un asistente para buscar horarios en dos documentos ficticios. Marca dónde lee, qué evidencia devuelve y cuándo debe pedir aclaración.",
+        "Escribe tres pruebas breves. Incluye una pregunta con respuesta, una sin datos suficientes y una con horarios en conflicto."
+      ],
+      "verify": "El esquema indica qué herramienta usa y tus tres pruebas describen qué respuesta aceptarías en cada caso.",
+      "access": "Temario y materiales marcados como públicos en el calendario. El ejercicio inicial se hace a mano y sin iniciar sesión.",
+      "cost": "La consulta de los recursos abiertos y el primer ejercicio son gratuitos. Algunas prácticas de programación pueden usar cómputo o APIs con sus propias condiciones.",
+      "improve": [
+        "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa."
+      ],
+      "limits": [
+        "Material principalmente en inglés. La actividad inicial es una práctica de Alexandría. El acceso público a los materiales no concede inscripción ni crédito universitario."
+      ],
+      "sources": [
+        {
+          "title": "Temario y materiales oficiales de Stanford",
+          "url": "https://cs329z.stanford.edu/",
+          "checked_at": "2026-12-18"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "Stanford Engineering AI Agents",
+        "CS 329Z",
+        "diseño de agentes",
+        "evaluación de agentes"
       ],
       "commands": []
     }

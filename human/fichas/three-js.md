@@ -37,9 +37,9 @@ Se instala con `npm install three` o se importa desde CDN como módulo ES. Tiene
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (20). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (21). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[3dviz-pro-max](3dviz-pro-max.md) · [Anime.js](animejs.md) · [awesome-cad](awesome-cad.md) · [blender](blender.md) · [claude-animated-shorts](claude-animated-shorts.md) · [genjutsu](genjutsu.md) · [GlobalBuildingAtlas](globalbuildingatlas.md) · [lemo-opuscar](lemo-opuscar.md) · [mediapipe](mediapipe.md) · [NiceGUI](nicegui.md) · [ODM](odm.md) · [openfilm](openfilm.md) · [planck.js](planck-js.md) · [react-three-rapier](react-three-rapier.md) · [regl](regl.md) · [tfjs-models](tfjs-models.md) · [threejs-game-skills](threejs-game-skills.md) · [webgl-noise](webgl-noise.md) · [WebODM](webodm.md) · [zdog](zdog.md)
+[3dviz-pro-max](3dviz-pro-max.md) · [Anime.js](animejs.md) · [awesome-cad](awesome-cad.md) · [blender](blender.md) · [claude-animated-shorts](claude-animated-shorts.md) · [genjutsu](genjutsu.md) · [GlobalBuildingAtlas](globalbuildingatlas.md) · [lemo-opuscar](lemo-opuscar.md) · [mediapipe](mediapipe.md) · [NiceGUI](nicegui.md) · [ODM](odm.md) · [openfilm](openfilm.md) · [planck.js](planck-js.md) · [react-three-rapier](react-three-rapier.md) · [regl](regl.md) · [tfjs-models](tfjs-models.md) · [threejs-game-skills](threejs-game-skills.md) · [vinyl](vinyl.md) · [webgl-noise](webgl-noise.md) · [WebODM](webodm.md) · [zdog](zdog.md)
 
 **Notas:** Sin alternativas declaradas.
 

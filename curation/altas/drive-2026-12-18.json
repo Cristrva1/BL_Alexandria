@@ -1,0 +1,69 @@
+{
+ "lote": "drive-2026-12-18",
+ "fecha": "2026-12-18",
+ "metodo": "Identidad y licencia en GitHub, revisión de manifiesto y demo pública en Chromium.",
+ "repos": [
+  {
+   "gh": "rauchg/vinyl",
+   "id": "vinyl",
+   "cat": 26,
+   "sub": "simulacion",
+   "kind": "app",
+   "name": "vinyl",
+   "license": "MIT",
+   "setup": "easy",
+   "ready": true,
+   "one": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+   "how": "Calcula el contacto de la aguja con el surco y usa Web Audio y WebGL2 para representar el sonido y el movimiento.",
+   "tags": [
+    "simulación",
+    "audio",
+    "webgl",
+    "física"
+   ],
+   "goals": [
+    "programar"
+   ],
+   "url": "https://vinyl-gl.vercel.app/",
+   "steps": [
+    "Abre la demostración pública en un navegador con WebGL2 y Web Audio.",
+    "Pulsa Controls para desplegar los ajustes y la vista del surco.",
+    "Cambia un solo ajuste y observa el valor del control. Si quieres oír el resultado, inicia la reproducción desde la demostración.",
+    "Si quieres modificar el código, abre la sección Running it del README. La compilación usa Node.js 22 o posterior y la demo pública se consulta directamente."
+   ],
+   "examples": [
+    "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+    "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio."
+   ],
+   "try": [
+    "Abre la demostración y pulsa Controls.",
+    "Aparecen los deslizadores de ajuste y la vista gráfica del surco."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Demostración en el navegador y consulta del código.",
+    "api_note": "La demostración funciona sin clave de API ni cuenta.",
+    "subscription_note": "El repositorio no documenta integración con Claude Code, Codex o Antigravity.",
+    "local_note": "El navegador ejecuta la simulación sin modelo de IA.",
+    "cost_note": "Demostración pública gratuita y código MIT. Las grabaciones conservan licencias propias.",
+    "hardware_note": "Navegador con WebGL2 y Web Audio. Node.js 22 o posterior para compilar y probar el código.",
+    "sources": [
+     "https://github.com/rauchg/vinyl/blob/main/README.md",
+     "https://vinyl-gl.vercel.app/",
+     "https://github.com/rauchg/vinyl/blob/main/package.json",
+     "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+     "https://github.com/rauchg/vinyl/security/advisories"
+    ]
+   },
+   "caveat": "Si reutilizas una grabación incluida, revisa los créditos y la licencia de esa grabación antes de compartirla.",
+   "note": "Se consultaron el origen, el manifiesto sin dependencias declaradas, la licencia y los avisos. Se verificó la apertura de los controles de la demostración en Chromium.",
+   "alt": []
+  }
+ ]
+}

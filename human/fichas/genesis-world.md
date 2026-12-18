@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — pip install; simulación física con GPU · corregido a mano
 
-**Puntuación de calidad** 76/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 77/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

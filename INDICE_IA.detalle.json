@@ -12896,6 +12896,14 @@
     "fecha": "2026-11-16",
     "restrictiva": false
    },
+   "audit_guidance": {
+    "note": "El texto de 2025 reúne principios de diseño para aplicaciones con modelos de lenguaje. El formato de lectura explica por qué la falta de commits pesa menos que en una integración dependiente de una API.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/humanlayer/12-factor-agents"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -12904,14 +12912,6 @@
     ],
     "origen": "auto",
     "auto": 1
-   },
-   "audit_guidance": {
-    "note": "El texto de 2025 reúne principios de diseño para aplicaciones con modelos de lenguaje. El formato de lectura explica por qué la falta de commits pesa menos que en una integración dependiente de una API.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/humanlayer/12-factor-agents"
-    ],
-    "show_criteria": true
    }
   },
   "agents-towards-production": {
@@ -13472,15 +13472,6 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/jasontang-ai/Context-Engineering/blob/main/README.md"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "material de consulta: se lee, no se instala"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "El propio repositorio presenta el curso como obra en construcción. La amplitud de un temario no demuestra la eficacia de todos sus métodos y 12 Factor Agents ofrece una introducción más breve.",
     "checked_at": "2026-12-14",
@@ -13489,6 +13480,15 @@
      "https://github.com/humanlayer/12-factor-agents"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "opencode": {
@@ -25333,6 +25333,15 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "El autor presentó el proyecto como un experimento sin soporte desde su publicación. La comparación entre modelos sigue siendo didáctica, pero depende de un proveedor y de nombres de modelos que pueden cambiar.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/karpathy/llm-council"
+    ],
+    "reference_only": true,
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -25342,15 +25351,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El autor presentó el proyecto como un experimento sin soporte desde su publicación. La comparación entre modelos sigue siendo didáctica, pero depende de un proveedor y de nombres de modelos que pueden cambiar.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/karpathy/llm-council"
-    ],
-    "reference_only": true,
-    "show_criteria": true
    }
   },
   "openevolve": {
@@ -34986,15 +34986,6 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/punkpeye/awesome-mcp-clients/blob/main/README.md"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "material de consulta: se lee, no se instala"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "El autor de la lista remite a Glama para consultar clientes MCP actualizados. La lista sigue siendo útil para entender qué aplicaciones actúan como clientes.",
     "checked_at": "2026-12-14",
@@ -35003,6 +34994,15 @@
      "https://glama.ai/mcp/clients"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "mcp": {
@@ -38231,6 +38231,14 @@
     "seccion": "Install GraphRAG",
     "fuente": "https://github.com/microsoft/graphrag/blob/main/docs/get_started.md"
    },
+   "audit_guidance": {
+    "note": "Microsoft señala que GraphRAG está en mantenimiento y centra los cambios en correcciones y dependencias. Dentro del grupo complementa la comparación con LightRAG, RAGFlow y PageIndex.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/microsoft/graphrag"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -38278,14 +38286,6 @@
       "cuando": "Si necesitas la metodología GraphRAG de Microsoft para preguntas globales sobre un corpus."
      }
     ]
-   },
-   "audit_guidance": {
-    "note": "Microsoft señala que GraphRAG está en mantenimiento y centra los cambios en correcciones y dependencias. Dentro del grupo complementa la comparación con LightRAG, RAGFlow y PageIndex.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/microsoft/graphrag"
-    ],
-    "show_criteria": true
    }
   },
   "qdrant": {
@@ -44604,6 +44604,15 @@
     "fecha": "2026-11-16",
     "restrictiva": false
    },
+   "audit_guidance": {
+    "note": "Anthropic lo presenta como material de referencia y declara que el repositorio carece de mantenimiento. Sirve para entender el diseño de una revisión defensiva, sin promesa de soporte.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/anthropics/defending-code-reference-harness"
+    ],
+    "reference_only": true,
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -44613,15 +44622,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "Anthropic lo presenta como material de referencia y declara que el repositorio carece de mantenimiento. Sirve para entender el diseño de una revisión defensiva, sin promesa de soporte.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/anthropics/defending-code-reference-harness"
-    ],
-    "reference_only": true,
-    "show_criteria": true
    }
   },
   "swe-bench": {
@@ -47125,15 +47125,6 @@
     ],
     "fecha": "2026-12-15"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "material de consulta: se lee, no se instala"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "Su interés está en explicar las piezas de un modelo moderno mediante código comentado. LLMs from Scratch tiene un recorrido secuencial en PyTorch que permite contrastar esas decisiones.",
     "checked_at": "2026-12-14",
@@ -47142,6 +47133,15 @@
      "https://github.com/rasbt/LLMs-from-scratch"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "timesfm": {
@@ -56810,7 +56810,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.8,
+    "puntuacion": 69.9,
     "ejes": {
      "adopcion": 16.3,
      "mantenimiento": 16.5,
@@ -56854,21 +56854,21 @@
      {
       "id": "three.js",
       "posicion": 1,
-      "puntuacion": 69.8,
+      "puntuacion": 69.9,
       "papel": "recomendado",
       "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
      },
      {
       "id": "babylonjs",
       "posicion": 2,
-      "puntuacion": 67.2,
+      "puntuacion": 67.4,
       "papel": "alternativa",
       "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
      },
      {
       "id": "playcanvas",
       "posicion": 3,
-      "puntuacion": 66.3,
+      "puntuacion": 66.5,
       "papel": "alternativa",
       "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
      }
@@ -57037,10 +57037,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.6,
+    "puntuacion": 62.8,
     "ejes": {
      "adopcion": 17.6,
-     "mantenimiento": 9.1,
+     "mantenimiento": 9.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -57077,21 +57077,21 @@
      {
       "id": "motion",
       "posicion": 1,
-      "puntuacion": 77.2,
+      "puntuacion": 77.3,
       "papel": "recomendado",
       "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
      },
      {
       "id": "animejs",
       "posicion": 2,
-      "puntuacion": 62.6,
+      "puntuacion": 62.8,
       "papel": "alternativa",
       "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
      },
      {
       "id": "gsap",
       "posicion": 3,
-      "puntuacion": 53.0,
+      "puntuacion": 53.2,
       "papel": "alternativa",
       "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
      }
@@ -57277,10 +57277,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 77.2,
+    "puntuacion": 77.3,
     "ejes": {
-     "adopcion": 18.0,
-     "mantenimiento": 18.7,
+     "adopcion": 18.1,
+     "mantenimiento": 18.8,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -57314,21 +57314,21 @@
      {
       "id": "motion",
       "posicion": 1,
-      "puntuacion": 77.2,
+      "puntuacion": 77.3,
       "papel": "recomendado",
       "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
      },
      {
       "id": "animejs",
       "posicion": 2,
-      "puntuacion": 62.6,
+      "puntuacion": 62.8,
       "papel": "alternativa",
       "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
      },
      {
       "id": "gsap",
       "posicion": 3,
-      "puntuacion": 53.0,
+      "puntuacion": 53.2,
       "papel": "alternativa",
       "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
      }
@@ -57505,10 +57505,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 77.2,
+    "puntuacion": 77.4,
     "ejes": {
-     "adopcion": 20.9,
-     "mantenimiento": 16.1,
+     "adopcion": 21.0,
+     "mantenimiento": 16.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -57688,10 +57688,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.0,
+    "puntuacion": 53.2,
     "ejes": {
-     "adopcion": 11.6,
-     "mantenimiento": 11.9,
+     "adopcion": 11.7,
+     "mantenimiento": 12.0,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -57723,21 +57723,21 @@
      {
       "id": "motion",
       "posicion": 1,
-      "puntuacion": 77.2,
+      "puntuacion": 77.3,
       "papel": "recomendado",
       "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
      },
      {
       "id": "animejs",
       "posicion": 2,
-      "puntuacion": 62.6,
+      "puntuacion": 62.8,
       "papel": "alternativa",
       "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
      },
      {
       "id": "gsap",
       "posicion": 3,
-      "puntuacion": 53.0,
+      "puntuacion": 53.2,
       "papel": "alternativa",
       "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
      }
@@ -66679,6 +66679,14 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "La receta de vídeo corto aún enlaza este componente de restauración. La ausencia de actividad reciente aconseja conservar la referencia para reproducir trabajos existentes y revisar una sustitución antes de retirarla.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/xinntao/Real-ESRGAN"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -66687,14 +66695,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "La receta de vídeo corto aún enlaza este componente de restauración. La ausencia de actividad reciente aconseja conservar la referencia para reproducir trabajos existentes y revisar una sustitución antes de retirarla.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/xinntao/Real-ESRGAN"
-    ],
-    "show_criteria": true
    }
   },
   "codeformer": {
@@ -84100,6 +84100,15 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "La fuente documenta una dependencia de ScrapeCreators para acceder a los datos. Last30days ofrece otro enfoque de investigación temática. Los recuentos de GitHub no resuelven la duda sobre adopción.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/ScrapeCreators/social-media-research-skills",
+     "https://github.com/mvanhorn/last30days-skill"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -84109,15 +84118,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "La fuente documenta una dependencia de ScrapeCreators para acceder a los datos. Last30days ofrece otro enfoque de investigación temática. Los recuentos de GitHub no resuelven la duda sobre adopción.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/ScrapeCreators/social-media-research-skills",
-     "https://github.com/mvanhorn/last30days-skill"
-    ],
-    "show_criteria": true
    }
   },
   "awesome-chrome-devtools": {
@@ -85716,6 +85716,14 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "La integración delega tareas desde Claude Code a Grok CLI. Se distingue de un catálogo de instrucciones porque requiere que ambos clientes estén disponibles.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/zachdunn/grok-plugin-claude-code"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -85725,14 +85733,6 @@
     ],
     "origen": "auto",
     "auto": 1
-   },
-   "audit_guidance": {
-    "note": "La integración delega tareas desde Claude Code a Grok CLI. Se distingue de un catálogo de instrucciones porque requiere que ambos clientes estén disponibles.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/zachdunn/grok-plugin-claude-code"
-    ],
-    "show_criteria": true
    }
   },
   "paperclip": {
@@ -85932,6 +85932,17 @@
     "seccion": "Or install it yourself",
     "fuente": "https://github.com/paperclipai/paperclip/blob/master/README.md"
    },
+   "audit_guidance": {
+    "note": "Paperclip lidera su grupo por coordinación de equipos y presupuestos. Multica organiza agentes de código sobre un tablero compartido. El aviso de Paperclip identifica la versión 2026.403.0 y no declara corrección. La versión de la captura es posterior, lo que por sí solo no demuestra que el riesgo haya desaparecido.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/paperclipai/paperclip",
+     "https://github.com/paperclipai/paperclip/security/advisories/GHSA-gqqj-85qm-8qhf",
+     "https://github.com/multica-ai/multica"
+    ],
+    "reference_only": true,
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -85964,17 +85975,6 @@
       "cuando": "Si quieres asignar y revisar tareas de agentes de código que usan sus propias CLI y cuentas, y su licencia con condiciones encaja con tu uso."
      }
     ]
-   },
-   "audit_guidance": {
-    "note": "Paperclip lidera su grupo por coordinación de equipos y presupuestos. Multica organiza agentes de código sobre un tablero compartido. El aviso de Paperclip identifica la versión 2026.403.0 y no declara corrección. La versión de la captura es posterior, lo que por sí solo no demuestra que el riesgo haya desaparecido.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/paperclipai/paperclip",
-     "https://github.com/paperclipai/paperclip/security/advisories/GHSA-gqqj-85qm-8qhf",
-     "https://github.com/multica-ai/multica"
-    ],
-    "reference_only": true,
-    "show_criteria": true
    }
   },
   "hermes-agent-self-evolution": {
@@ -87019,6 +87019,14 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "El proyecto integra la visualización de Osiris con simulaciones de MiroFish. Puede servir para explorar escenarios, pero ni el motor local ni la cantidad de fuentes validan sus predicciones.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/jangles-byte/Pythia"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -87027,14 +87035,6 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "audit_guidance": {
-    "note": "El proyecto integra la visualización de Osiris con simulaciones de MiroFish. Puede servir para explorar escenarios, pero ni el motor local ni la cantidad de fuentes validan sus predicciones.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/jangles-byte/Pythia"
-    ],
-    "show_criteria": true
    }
   },
   "transformers.js": {
@@ -87813,10 +87813,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 68.3,
+    "puntuacion": 69.3,
     "ejes": {
-     "adopcion": 13.1,
-     "mantenimiento": 14.7,
+     "adopcion": 13.8,
+     "mantenimiento": 15.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -88865,6 +88865,14 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/DigitalPlatDev/FreeDomain/blob/main/README.md"
    },
+   "audit_guidance": {
+    "note": "El repositorio reúne documentación para aprender DNS y consultar requisitos de registro. Las estrellas y bifurcaciones no acreditan disponibilidad, renovación ni adopción real.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/DigitalPlatDev/FreeDomain"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -88873,14 +88881,6 @@
     ],
     "origen": "auto",
     "auto": 1
-   },
-   "audit_guidance": {
-    "note": "El repositorio reúne documentación para aprender DNS y consultar requisitos de registro. Las estrellas y bifurcaciones no acreditan disponibilidad, renovación ni adopción real.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/DigitalPlatDev/FreeDomain"
-    ],
-    "show_criteria": true
    }
   },
   "mimo-code": {
@@ -90352,15 +90352,6 @@
     ],
     "fecha": "2026-12-15"
    },
-   "complejidad_detalle": {
-    "nivel": 2,
-    "nombre": "Intermedio",
-    "motivos": [
-     "preparación media"
-    ],
-    "origen": "auto",
-    "auto": 2
-   },
    "audit_guidance": {
     "note": "El ejemplo de equipo de software por roles distingue MetaGPT de la alternativa CrewAI. El README acota Python a 3.9–3.11 y la captura registra un solo cambio anual.",
     "checked_at": "2026-12-14",
@@ -90369,6 +90360,15 @@
      "https://github.com/crewAIInc/crewAI"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "preparación media"
+    ],
+    "origen": "auto",
+    "auto": 2
    }
   },
   "awesome-agents": {
@@ -94240,6 +94240,14 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/mtahiraslan/data-analyst-roadmap/blob/main/README.md"
    },
+   "audit_guidance": {
+    "note": "La captura registra cinco cambios en 90 días y un envío el 8 de diciembre. El motivo de inactividad del 5 de diciembre ya no se sostiene. El itinerario sigue siendo una propuesta personal de aprendizaje.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/mtahiraslan/data-analyst-roadmap"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -94248,14 +94256,6 @@
     ],
     "origen": "auto",
     "auto": 1
-   },
-   "audit_guidance": {
-    "note": "La captura registra cinco cambios en 90 días y un envío el 8 de diciembre. El motivo de inactividad del 5 de diciembre ya no se sostiene. El itinerario sigue siendo una propuesta personal de aprendizaje.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/mtahiraslan/data-analyst-roadmap"
-    ],
-    "show_criteria": true
    }
   },
   "tradingagents": {
@@ -97787,16 +97787,6 @@
     ],
     "fecha": "2026-12-15"
    },
-   "complejidad_detalle": {
-    "nivel": 2,
-    "nombre": "Intermedio",
-    "motivos": [
-     "preparación media",
-     "se instala dentro de un agente (skill, plugin o MCP)"
-    ],
-    "origen": "auto",
-    "auto": 2
-   },
    "audit_guidance": {
     "note": "El proyecto documenta previsualización, edición de escenas y comentarios por fotograma en Studio, con interfaz en español. Es una diferencia frente al vídeo rápido de Brag o al montaje en Remotion de Video Shotcraft.",
     "checked_at": "2026-12-14",
@@ -97806,6 +97796,16 @@
      "https://github.com/Vincentwei1021/video-shotcraft"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "preparación media",
+     "se instala dentro de un agente (skill, plugin o MCP)"
+    ],
+    "origen": "auto",
+    "auto": 2
    }
   },
   "angr": {
@@ -99040,10 +99040,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 46.5,
+    "puntuacion": 46.6,
     "ejes": {
-     "adopcion": 4.2,
-     "mantenimiento": 10.8,
+     "adopcion": 4.3,
+     "mantenimiento": 10.9,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -99061,6 +99061,15 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/ashima/webgl-noise/blob/master/README"
    },
+   "audit_guidance": {
+    "note": "El coautor recomienda su propia copia y GitHub la identifica como una bifurcación del proyecto original. La identidad independiente impide tratar el cambio como un simple renombrado.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/ashima/webgl-noise",
+     "https://github.com/stegu/webgl-noise"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -99070,15 +99079,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El coautor recomienda su propia copia y GitHub la identifica como una bifurcación del proyecto original. La identidad independiente impide tratar el cambio como un simple renombrado.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/ashima/webgl-noise",
-     "https://github.com/stegu/webgl-noise"
-    ],
-    "show_criteria": true
    }
   },
   "genjutsu": {
@@ -100077,9 +100077,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 77.4,
+    "puntuacion": 77.6,
     "ejes": {
-     "adopcion": 19.7,
+     "adopcion": 19.8,
      "mantenimiento": 22.0,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -102629,10 +102629,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 49.8,
+    "puntuacion": 49.9,
     "ejes": {
      "adopcion": 5.8,
-     "mantenimiento": 7.6,
+     "mantenimiento": 7.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -106983,9 +106983,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.7,
+    "puntuacion": 69.8,
     "ejes": {
-     "adopcion": 12.8,
+     "adopcion": 12.9,
      "mantenimiento": 18.8,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -107960,7 +107960,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 44.2,
+    "puntuacion": 44.4,
     "ejes": {
      "adopcion": 6.5,
      "mantenimiento": 6.3,
@@ -114453,15 +114453,6 @@
     ],
     "fecha": "2026-12-15"
    },
-   "complejidad_detalle": {
-    "nivel": 2,
-    "nombre": "Intermedio",
-    "motivos": [
-     "preparación media"
-    ],
-    "origen": "auto",
-    "auto": 2
-   },
    "audit_guidance": {
     "note": "El monitor muestra el consumo durante la sesión y ofrece estimaciones y alertas. El análisis del historial con ccusage sigue cubriendo otra necesidad.",
     "checked_at": "2026-12-14",
@@ -114470,6 +114461,15 @@
      "https://github.com/ccusage/ccusage"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "preparación media"
+    ],
+    "origen": "auto",
+    "auto": 2
    }
   },
   "magnitude": {
@@ -115243,10 +115243,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 45.6,
+    "puntuacion": 45.8,
     "ejes": {
-     "adopcion": 12.4,
-     "mantenimiento": 4.5,
+     "adopcion": 12.5,
+     "mantenimiento": 4.6,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -115674,10 +115674,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 39.3,
+    "puntuacion": 39.5,
     "ejes": {
-     "adopcion": 3.2,
-     "mantenimiento": 8.8,
+     "adopcion": 3.3,
+     "mantenimiento": 8.9,
      "madurez": 2.8,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -116097,6 +116097,15 @@
     ],
     "fecha": "2026-12-15"
    },
+   "audit_guidance": {
+    "note": "La captura registra numerosos cambios, estrellas y bifurcaciones. Estas señales de actividad no muestran cuántos equipos lo usan, ni confirman manipulación o compatibilidad con un entorno concreto.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/morluto/rea"
+    ],
+    "reference_only": true,
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -116106,15 +116115,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "La captura registra numerosos cambios, estrellas y bifurcaciones. Estas señales de actividad no muestran cuántos equipos lo usan, ni confirman manipulación o compatibilidad con un entorno concreto.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/morluto/rea"
-    ],
-    "reference_only": true,
-    "show_criteria": true
    }
   },
   "claude-animated-shorts": {
@@ -116300,6 +116300,14 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/mromidev/claude-animated-shorts/blob/main/README.md"
    },
+   "audit_guidance": {
+    "note": "El repositorio aporta una guía de producción para cortos con personajes. Dos cambios en la captura son una base insuficiente para afirmar adopción sostenida, eficacia comercial o manipulación de métricas.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/mromidev/claude-animated-shorts"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -116309,14 +116317,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El repositorio aporta una guía de producción para cortos con personajes. Dos cambios en la captura son una base insuficiente para afirmar adopción sostenida, eficacia comercial o manipulación de métricas.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/mromidev/claude-animated-shorts"
-    ],
-    "show_criteria": true
    }
   },
   "claude-code-router": {
@@ -120635,10 +120635,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 63.9,
+    "puntuacion": 64.1,
     "ejes": {
      "adopcion": 21.4,
-     "mantenimiento": 7.4,
+     "mantenimiento": 7.5,
      "madurez": 4.7,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -120660,6 +120660,14 @@
     "seccion": "the skill.",
     "fuente": "https://github.com/patch-gg/pixelfx/blob/main/README.md"
    },
+   "audit_guidance": {
+    "note": "El catálogo de efectos de píxeles incluye código por efecto. Tiene valor como referencia visual aunque las cifras de popularidad no permitan comprobar la adopción.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/patch-gg/pixelfx"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -120669,14 +120677,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El catálogo de efectos de píxeles incluye código por efecto. Tiene valor como referencia visual aunque las cifras de popularidad no permitan comprobar la adopción.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/patch-gg/pixelfx"
-    ],
-    "show_criteria": true
    }
   },
   "pencil": {
@@ -120840,10 +120840,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 47.9,
+    "puntuacion": 48.2,
     "ejes": {
      "adopcion": 1.6,
-     "mantenimiento": 13.9,
+     "mantenimiento": 14.0,
      "madurez": 8.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -121048,10 +121048,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.4,
+    "puntuacion": 60.1,
     "ejes": {
      "adopcion": 8.2,
-     "mantenimiento": 12.3,
+     "mantenimiento": 13.0,
      "madurez": 8.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -121244,10 +121244,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 49.3,
+    "puntuacion": 49.7,
     "ejes": {
-     "adopcion": 4.5,
-     "mantenimiento": 4.3,
+     "adopcion": 4.7,
+     "mantenimiento": 4.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -122292,7 +122292,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.4,
+    "puntuacion": 57.5,
     "ejes": {
      "adopcion": 11.8,
      "mantenimiento": 6.0,
@@ -122505,6 +122505,16 @@
     "seccion": "How to build",
     "fuente": "https://github.com/rizinorg/rizin/blob/dev/README.md"
    },
+   "audit_guidance": {
+    "note": "El grupo lo mantiene como alternativa a Ghidra y radare2. La captura recoge v0.9.1, incluida en el intervalo del aviso consultado, sin versión corregida identificada.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/rizinorg/rizin",
+     "https://github.com/rizinorg/rizin/security/advisories/GHSA-hpq2-24jp-rw63"
+    ],
+    "reference_only": true,
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -122545,16 +122555,6 @@
       "cuando": "Si usas Cutter como interfaz o tu equipo ya trabaja con los comandos, plugins (como rz-ghidra) o el libro de Rizin."
      }
     ]
-   },
-   "audit_guidance": {
-    "note": "El grupo lo mantiene como alternativa a Ghidra y radare2. La captura recoge v0.9.1, incluida en el intervalo del aviso consultado, sin versión corregida identificada.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/rizinorg/rizin",
-     "https://github.com/rizinorg/rizin/security/advisories/GHSA-hpq2-24jp-rw63"
-    ],
-    "reference_only": true,
-    "show_criteria": true
    }
   },
   "shepherd": {
@@ -127604,15 +127604,6 @@
     "seccion": "Usage",
     "fuente": "https://github.com/yohanshin/WHAM/blob/main/docs/DOCKER.md"
    },
-   "complejidad_detalle": {
-    "nivel": 3,
-    "nombre": "Avanzado",
-    "motivos": [
-     "preparación pesada"
-    ],
-    "origen": "auto",
-    "auto": 3
-   },
    "audit_guidance": {
     "note": "La implementación académica reconstruye movimiento humano en coordenadas de la escena. El seguimiento de personas de 4D Humans permite otro tipo de comparación y no garantiza el mismo sistema de coordenadas.",
     "checked_at": "2026-12-14",
@@ -127622,6 +127613,15 @@
     ],
     "reference_only": true,
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación pesada"
+    ],
+    "origen": "auto",
+    "auto": 3
    }
   },
   "design-dna": {
@@ -127997,10 +127997,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.0,
+    "puntuacion": 64.2,
     "ejes": {
-     "adopcion": 14.1,
-     "mantenimiento": 15.6,
+     "adopcion": 14.2,
+     "mantenimiento": 15.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -134983,15 +134983,6 @@
     ],
     "fecha": "2026-12-15"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "preparación sencilla"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "El mantenedor anunció que el desarrollo pasó a Codeberg. El canal de GitHub conserva publicaciones, por lo que su actividad no demuestra que allí se mantenga el código fuente. El aviso del autor acredita el traslado a Codeberg. La consulta directa del destino queda pendiente.",
     "checked_at": "2026-12-14",
@@ -135000,6 +134991,15 @@
      "https://github.com/mikf/gallery-dl/issues/9374"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "freshrss": {
@@ -136575,6 +136575,15 @@
     "seccion": "Getting Started with Claude Code",
     "fuente": "https://github.com/awslabs/mcp/blob/main/README.md"
    },
+   "audit_guidance": {
+    "note": "AWS presenta Agent Toolkit for AWS como sucesor y mantiene abiertos los servidores de AWS Labs. La actividad reciente es compatible con una migración gradual.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/awslabs/mcp",
+     "https://github.com/aws/agent-toolkit-for-aws"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -136584,15 +136593,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "AWS presenta Agent Toolkit for AWS como sucesor y mantiene abiertos los servidores de AWS Labs. La actividad reciente es compatible con una migración gradual.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/awslabs/mcp",
-     "https://github.com/aws/agent-toolkit-for-aws"
-    ],
-    "show_criteria": true
    }
   },
   "weaviate": {
@@ -137247,15 +137247,6 @@
     "seccion": "With Docker",
     "fuente": "https://github.com/Cinnamon/kotaemon/blob/main/README.md"
    },
-   "complejidad_detalle": {
-    "nivel": 2,
-    "nombre": "Intermedio",
-    "motivos": [
-     "preparación media"
-    ],
-    "origen": "auto",
-    "auto": 2
-   },
    "audit_guidance": {
     "note": "La interfaz permite explorar documentos y consultar las referencias de una respuesta. Su actividad es escasa, pero el caso de comparación de recuperación documental sigue siendo distinguible frente a AnythingLLM.",
     "checked_at": "2026-12-14",
@@ -137264,6 +137255,15 @@
      "https://github.com/Mintplex-Labs/anything-llm"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "preparación media"
+    ],
+    "origen": "auto",
+    "auto": 2
    }
   },
   "txtai": {
@@ -145840,16 +145840,6 @@
     "seccion": "QNAP NAS",
     "fuente": "https://github.com/blakeblackshear/frigate/blob/dev/docs/docs/frigate/installation.md"
    },
-   "complejidad_detalle": {
-    "nivel": 3,
-    "nombre": "Avanzado",
-    "motivos": [
-     "preparación pesada",
-     "necesita GPU"
-    ],
-    "origen": "auto",
-    "auto": 3
-   },
    "audit_guidance": {
     "note": "La ficha de diciembre citaba la versión 0.18.3. La receta de construcción de la 0.18.4 también incluye go2rtc 1.9.14. El aviso oficial sigue sin identificar una versión corregida.",
     "checked_at": "2026-12-14",
@@ -145859,6 +145849,16 @@
      "https://github.com/blakeblackshear/frigate/blob/v0.18.4/docker/main/Dockerfile#L66"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación pesada",
+     "necesita GPU"
+    ],
+    "origen": "auto",
+    "auto": 3
    }
   },
   "jellyfin": {
@@ -154703,15 +154703,6 @@
     "seccion": "🐳 Docker Command",
     "fuente": "https://github.com/louislam/uptime-kuma/blob/master/README.md"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "preparación sencilla"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "El monitor autoalojado cubre disponibilidad y avisos. El aviso publicado incluye todas las versiones y su ficha no identifica una versión corregida.",
     "checked_at": "2026-12-14",
@@ -154720,6 +154711,15 @@
      "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-qjxc-h5jf-c7rj"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "dokploy": {
@@ -164958,10 +164958,10 @@
     "latest_release": "4.7.2-stable (2026-08-18)"
    },
    "calidad": {
-    "puntuacion": 77.6,
+    "puntuacion": 77.7,
     "ejes": {
-     "adopcion": 21.1,
-     "mantenimiento": 16.8,
+     "adopcion": 21.2,
+     "mantenimiento": 16.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -165003,14 +165003,14 @@
      {
       "id": "godot",
       "posicion": 1,
-      "puntuacion": 77.6,
+      "puntuacion": 77.7,
       "papel": "recomendado",
       "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas."
      },
      {
       "id": "bevy",
       "posicion": 2,
-      "puntuacion": 65.9,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS."
      }
@@ -165176,10 +165176,10 @@
     "latest_release": "v8.23.0 (2026-11-11)"
    },
    "calidad": {
-    "puntuacion": 71.6,
+    "puntuacion": 71.8,
     "ejes": {
      "adopcion": 13.6,
-     "mantenimiento": 17.6,
+     "mantenimiento": 17.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -165365,9 +165365,9 @@
     "latest_release": "9.36.0 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 67.2,
+    "puntuacion": 67.4,
     "ejes": {
-     "adopcion": 12.3,
+     "adopcion": 12.4,
      "mantenimiento": 14.9,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -165400,21 +165400,21 @@
      {
       "id": "three.js",
       "posicion": 1,
-      "puntuacion": 69.8,
+      "puntuacion": 69.9,
       "papel": "recomendado",
       "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
      },
      {
       "id": "babylonjs",
       "posicion": 2,
-      "puntuacion": 67.2,
+      "puntuacion": 67.4,
       "papel": "alternativa",
       "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
      },
      {
       "id": "playcanvas",
       "posicion": 3,
-      "puntuacion": 66.3,
+      "puntuacion": 66.5,
       "papel": "alternativa",
       "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
      }
@@ -165582,9 +165582,9 @@
     "latest_release": "v2.24.1 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 66.3,
+    "puntuacion": 66.5,
     "ejes": {
-     "adopcion": 10.3,
+     "adopcion": 10.5,
      "mantenimiento": 15.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -165617,21 +165617,21 @@
      {
       "id": "three.js",
       "posicion": 1,
-      "puntuacion": 69.8,
+      "puntuacion": 69.9,
       "papel": "recomendado",
       "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
      },
      {
       "id": "babylonjs",
       "posicion": 2,
-      "puntuacion": 67.2,
+      "puntuacion": 67.4,
       "papel": "alternativa",
       "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
      },
      {
       "id": "playcanvas",
       "posicion": 3,
-      "puntuacion": 66.3,
+      "puntuacion": 66.5,
       "papel": "alternativa",
       "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
      }
@@ -165798,10 +165798,10 @@
     "latest_release": "v0.20.1 (2026-10-28)"
    },
    "calidad": {
-    "puntuacion": 65.9,
+    "puntuacion": 66.0,
     "ejes": {
      "adopcion": 14.3,
-     "mantenimiento": 13.1,
+     "mantenimiento": 13.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -165835,14 +165835,14 @@
      {
       "id": "godot",
       "posicion": 1,
-      "puntuacion": 77.6,
+      "puntuacion": 77.7,
       "papel": "recomendado",
       "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas."
      },
      {
       "id": "bevy",
       "posicion": 2,
-      "puntuacion": 65.9,
+      "puntuacion": 66.0,
       "papel": "alternativa",
       "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS."
      }
@@ -166007,10 +166007,10 @@
     "latest_release": "1.1.4 (2026-09-28)"
    },
    "calidad": {
-    "puntuacion": 71.5,
+    "puntuacion": 71.6,
     "ejes": {
-     "adopcion": 18.0,
-     "mantenimiento": 18.0,
+     "adopcion": 18.1,
+     "mantenimiento": 18.1,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -166197,10 +166197,10 @@
     "latest_release": "openscad-2021.01 (2021-02-07)"
    },
    "calidad": {
-    "puntuacion": 60.2,
+    "puntuacion": 60.3,
     "ejes": {
      "adopcion": 7.6,
-     "mantenimiento": 14.8,
+     "mantenimiento": 14.9,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -166385,10 +166385,10 @@
     "latest_release": "v1.4.6 (2026-11-08)"
    },
    "calidad": {
-    "puntuacion": 76.4,
+    "puntuacion": 76.8,
     "ejes": {
-     "adopcion": 17.1,
-     "mantenimiento": 18.8,
+     "adopcion": 17.2,
+     "mantenimiento": 19.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -166573,10 +166573,10 @@
     "latest_release": "4.0.1 (2026-11-11)"
    },
    "calidad": {
-    "puntuacion": 75.3,
+    "puntuacion": 75.8,
     "ejes": {
-     "adopcion": 19.0,
-     "mantenimiento": 18.8,
+     "adopcion": 19.3,
+     "mantenimiento": 18.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -175896,6 +175896,15 @@
     "seccion": "",
     "fuente": "https://github.com/VirusTotal/yara/blob/master/docs/gettingstarted.rst"
    },
+   "audit_guidance": {
+    "note": "VirusTotal identifica a YARA clásico como proyecto en mantenimiento y publica YARA-X por separado. Los cambios recientes de la edición clásica no anulan el aviso. Para una implementación nueva, comprueba la compatibilidad de la edición que vas a usar.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/VirusTotal/yara",
+     "https://github.com/VirusTotal/yara-x"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -175905,15 +175914,6 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "audit_guidance": {
-    "note": "VirusTotal identifica a YARA clásico como proyecto en mantenimiento y publica YARA-X por separado. Los cambios recientes de la edición clásica no anulan el aviso. Para una implementación nueva, comprueba la compatibilidad de la edición que vas a usar.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/VirusTotal/yara",
-     "https://github.com/VirusTotal/yara-x"
-    ],
-    "show_criteria": true
    }
   },
   "seclists": {
@@ -177904,6 +177904,7 @@
     "notas": [],
     "fecha": "2026-12-15"
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite versiones posteriores. Se conserva la diferencia para consultar al titular antes de elegir otra versión.",
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -177950,8 +177951,7 @@
       "cuando": "Si quieres un enumerador simple de directorios, DNS y vhosts."
      }
     ]
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README indica GPL versión 2. El manifiesto declara GPL-2.0-only como metadato, pero su cabecera admite versiones posteriores. Se conserva la diferencia para consultar al titular antes de elegir otra versión."
+   }
   },
   "rustscan": {
    "name": "RustScan",
@@ -179282,6 +179282,7 @@
     "reference_only": true,
     "descriptive_only": true
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia. La referencia documental no extiende esa declaración a obras o componentes de terceros.",
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -179291,8 +179292,7 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El autor identifica CC BY 4.0 en la sección de licencia. La referencia documental no extiende esa declaración a obras o componentes de terceros."
+   }
   },
   "responder": {
    "name": "Responder",
@@ -181840,6 +181840,7 @@
     ],
     "checked_at": "2026-11-27"
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas procedencias. Hay que identificar el componente concreto.",
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -181850,8 +181851,7 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El proyecto documenta varias licencias, entre ellas IBM Public License y Common Public License para distintas procedencias. Hay que identificar el componente concreto."
+   }
   },
   "autopsy": {
    "name": "Autopsy",
@@ -182045,6 +182045,7 @@
     ],
     "checked_at": "2026-11-27"
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código. Algunas bibliotecas incluidas tienen licencias propias.",
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -182054,8 +182055,7 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El README de Autopsy 4 remite al texto Apache 2.0 para el código. Algunas bibliotecas incluidas tienen licencias propias."
+   }
   },
   "capa": {
    "name": "capa",
@@ -184290,6 +184290,7 @@
     ],
     "fecha": "2026-12-15"
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso. Las referencias externas se revisan por separado.",
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -184298,8 +184299,7 @@
     ],
     "origen": "auto",
     "auto": 1
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El aviso del libro indica atribución y uso no comercial. Su alcance es el contenido identificado en el aviso. Las referencias externas se revisan por separado."
+   }
   },
   "cheatsheetseries": {
    "name": "OWASP CheatSheet Series",
@@ -184673,6 +184673,7 @@
     "checked_at": "2026-11-27",
     "reference_only": true
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de sus complementos tienen alcances distintos.",
    "complejidad_detalle": {
     "nivel": 1,
     "nombre": "Básico",
@@ -184705,8 +184706,7 @@
       "cuando": "Si tu equipo ya usa Caido y acepta un producto propietario (no es código abierto); revisa sus planes en su web antes de adoptarlo."
      }
     ]
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. Los términos de Caido rigen el software. La página pública de seguimiento y las condiciones particulares de sus complementos tienen alcances distintos."
+   }
   },
   "detection-rules": {
    "name": "Elastic detection-rules",
@@ -185267,6 +185267,7 @@
     "reference_only": true,
     "descriptive_only": true
    },
+   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución. Antes de redistribuir, consulta el texto completo.",
    "complejidad_detalle": {
     "nivel": 3,
     "nombre": "Avanzado",
@@ -185276,8 +185277,7 @@
     ],
     "origen": "auto",
     "auto": 3
-   },
-   "descripcion_notas": "Revisión de licencia del 14 de diciembre de 2026. El manifiesto remite al texto de TrustedSec. Este recoge tres condiciones BSD y añade notas de atribución. Antes de redistribuir, consulta el texto completo."
+   }
   },
   "vault": {
    "name": "HashiCorp Vault",
@@ -185651,15 +185651,6 @@
     "resultado": "sin_comando",
     "fuente": "https://github.com/getsops/sops/blob/main/README.rst"
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "preparación sencilla"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "SOPS conserva un uso diferenciado para cifrar archivos de configuración. El aviso incluye todas las versiones y no identifica una versión corregida. Una publicación reciente por sí sola no resuelve el riesgo.",
     "checked_at": "2026-12-14",
@@ -185668,6 +185659,15 @@
      "https://github.com/getsops/sops/security/advisories/GHSA-jgf3-f6rg-8x3h"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "age": {
@@ -190212,15 +190212,6 @@
     "fecha": "2026-11-16",
     "restrictiva": false
    },
-   "complejidad_detalle": {
-    "nivel": 1,
-    "nombre": "Básico",
-    "motivos": [
-     "material de consulta: se lee, no se instala"
-    ],
-    "origen": "auto",
-    "auto": 1
-   },
    "audit_guidance": {
     "note": "OWASP identifica este repositorio como archivo y punto de entrada histórico. El trabajo actual se desarrolla en el repositorio de GenAI Security Project.",
     "checked_at": "2026-12-14",
@@ -190229,6 +190220,15 @@
      "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10"
     ],
     "show_criteria": true
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   },
   "owasp-ai-testing-guide": {
@@ -194998,6 +194998,14 @@
     ],
     "fecha": "2026-11-26"
    },
+   "audit_guidance": {
+    "note": "El proyecto comparte preferencias personales mediante HUMANS.md entre varios asistentes. La función es concreta y la escasa adopción registrada en noviembre no basta para descartarla.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/cmdai-hq/humans-md-plugins"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -195007,14 +195015,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El proyecto comparte preferencias personales mediante HUMANS.md entre varios asistentes. La función es concreta y la escasa adopción registrada en noviembre no basta para descartarla.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/cmdai-hq/humans-md-plugins"
-    ],
-    "show_criteria": true
    }
   },
   "video2threejs": {
@@ -195156,10 +195156,10 @@
     "checked_at": "2026-11-22"
    },
    "calidad": {
-    "puntuacion": 34.6,
+    "puntuacion": 34.8,
     "ejes": {
      "adopcion": 1.4,
-     "mantenimiento": 3.8,
+     "mantenimiento": 4.0,
      "madurez": 1.8,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -196379,10 +196379,10 @@
     "checked_at": "2026-11-22"
    },
    "calidad": {
-    "puntuacion": 48.3,
+    "puntuacion": 50.4,
     "ejes": {
-     "adopcion": 6.9,
-     "mantenimiento": 8.4,
+     "adopcion": 8.3,
+     "mantenimiento": 9.1,
      "madurez": 4.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -196925,6 +196925,15 @@
     ],
     "fecha": "2026-11-26"
    },
+   "audit_guidance": {
+    "note": "El proyecto prepara una bóveda de Obsidian con búsqueda mediante qmd y control de cambios mediante Git. Permite comparar ese flujo concreto con Claude Obsidian.",
+    "checked_at": "2026-12-14",
+    "sources": [
+     "https://github.com/jessepinkman9900/claude-second-brain",
+     "https://github.com/AgriciDaniel/claude-obsidian"
+    ],
+    "show_criteria": true
+   },
    "complejidad_detalle": {
     "nivel": 2,
     "nombre": "Intermedio",
@@ -196935,15 +196944,6 @@
     ],
     "origen": "auto",
     "auto": 2
-   },
-   "audit_guidance": {
-    "note": "El proyecto prepara una bóveda de Obsidian con búsqueda mediante qmd y control de cambios mediante Git. Permite comparar ese flujo concreto con Claude Obsidian.",
-    "checked_at": "2026-12-14",
-    "sources": [
-     "https://github.com/jessepinkman9900/claude-second-brain",
-     "https://github.com/AgriciDaniel/claude-obsidian"
-    ],
-    "show_criteria": true
    }
   },
   "ffmpeg-skill": {
@@ -197766,10 +197766,10 @@
     "checked_at": "2026-11-22"
    },
    "calidad": {
-    "puntuacion": 54.1,
+    "puntuacion": 55.8,
     "ejes": {
-     "adopcion": 12.6,
-     "mantenimiento": 7.2,
+     "adopcion": 13.6,
+     "mantenimiento": 8.0,
      "madurez": 1.8,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -198106,7 +198106,7 @@
     "latest_release": "v1.15.2 (2026-01-12)"
    },
    "calidad": {
-    "puntuacion": 51.5,
+    "puntuacion": 53.5,
     "ejes": {
      "adopcion": 9.9,
      "mantenimiento": 3.1,
@@ -198114,7 +198114,7 @@
      "licencia": 15.0,
      "respaldo": 8.0,
      "seguridad": 2.5,
-     "encaje": 3.0
+     "encaje": 5.0
     },
     "licencia": "osi_permisiva",
     "notas": [
@@ -198126,8 +198126,7 @@
     "nivel": 3,
     "nombre": "Avanzado",
     "motivos": [
-     "preparación pesada",
-     "requiere clave de API"
+     "preparación pesada"
     ],
     "origen": "auto",
     "auto": 3
@@ -198275,10 +198274,10 @@
     "latest_release": "v0.4.0 (2026-10-20)"
    },
    "calidad": {
-    "puntuacion": 56.3,
+    "puntuacion": 56.6,
     "ejes": {
-     "adopcion": 14.2,
-     "mantenimiento": 7.3,
+     "adopcion": 14.4,
+     "mantenimiento": 7.5,
      "madurez": 4.3,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -198952,7 +198951,7 @@
     "latest_release": "eve@1.3.0 (2026-11-20)"
    },
    "calidad": {
-    "puntuacion": 63.0,
+    "puntuacion": 65.0,
     "ejes": {
      "adopcion": 15.9,
      "mantenimiento": 14.0,
@@ -198960,7 +198959,7 @@
      "licencia": 15.0,
      "respaldo": 8.0,
      "seguridad": 2.5,
-     "encaje": 3.0
+     "encaje": 5.0
     },
     "licencia": "osi_permisiva",
     "notas": [
@@ -198973,8 +198972,7 @@
     "nombre": "Intermedio",
     "motivos": [
      "preparación media",
-     "requiere programar con él",
-     "requiere clave de API"
+     "requiere programar con él"
     ],
     "origen": "auto",
     "auto": 2
@@ -200339,7 +200337,7 @@
    },
    "description_security_scope": "reviewed_public_evidence",
    "calidad": {
-    "puntuacion": 71.2,
+    "puntuacion": 73.2,
     "ejes": {
      "adopcion": 23.2,
      "mantenimiento": 12.8,
@@ -200347,7 +200345,7 @@
      "licencia": 15.0,
      "respaldo": 8.0,
      "seguridad": 2.5,
-     "encaje": 3.0
+     "encaje": 5.0
     },
     "licencia": "osi_permisiva",
     "notas": [
@@ -208000,6 +207998,196 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "vinyl": {
+   "name": "vinyl",
+   "cat": 26,
+   "sub": "simulacion",
+   "desc": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+   "how": "Calcula el contacto de la aguja con el surco y usa Web Audio y WebGL2 para representar el sonido y el movimiento.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/rauchg/vinyl/blob/main/README.md",
+   "cases": [
+    "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+    "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio."
+   ],
+   "stack": "JavaScript, package.json",
+   "choose_if": "Quieres observar la física de un tocadiscos o estudiar una demostración que combina gráficos y audio en tiempo real.",
+   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Si reutilizas una grabación incluida, revisa los créditos y la licencia de esa grabación antes de compartirla.",
+   "combines_with": [
+    "three.js",
+    "audacity",
+    "ffmpeg"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/rauchg/vinyl",
+   "homepage": "https://vinyl-gl.vercel.app",
+   "license": "MIT",
+   "lang": "JavaScript",
+   "updated": "2026-12-18",
+   "doc": "human/fichas/vinyl.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Demostración en el navegador y consulta del código.",
+    "api_note": "La demostración funciona sin clave de API ni cuenta.",
+    "subscription_note": "El repositorio no documenta integración con Claude Code, Codex o Antigravity.",
+    "local_note": "El navegador ejecuta la simulación sin modelo de IA.",
+    "cost_note": "Demostración pública gratuita y código MIT. Las grabaciones conservan licencias propias.",
+    "hardware_note": "Navegador con WebGL2 y Web Audio. Node.js 22 o posterior para compilar y probar el código.",
+    "checked_at": "2026-12-18",
+    "review": "documented",
+    "sources": [
+     "https://github.com/rauchg/vinyl/blob/main/README.md",
+     "https://vinyl-gl.vercel.app/",
+     "https://github.com/rauchg/vinyl/blob/main/package.json",
+     "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+     "https://github.com/rauchg/vinyl/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "ready_app",
+    "prerequisites": [
+     "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+    ],
+    "steps": [
+     "Abre la demostración pública en un navegador con WebGL2 y Web Audio.",
+     "Pulsa Controls para desplegar los ajustes y la vista del surco.",
+     "Cambia un solo ajuste y observa el valor del control. Si quieres oír el resultado, inicia la reproducción desde la demostración.",
+     "Si quieres modificar el código, abre la sección Running it del README. La compilación usa Node.js 22 o posterior y la demo pública se consulta directamente."
+    ],
+    "command": "",
+    "command_status": "readme",
+    "entry_url": "https://vinyl-gl.vercel.app/",
+    "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+    "checked_at": "2026-12-18",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Abre la demostración pública en un navegador con WebGL2 y Web Audio.",
+   "sources": {
+    "readme_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1",
+    "root_tree_sha": "bcc9264509d78ccbf4a449618f19c1cc3104b49c",
+    "readme_url": "https://github.com/rauchg/vinyl/blob/main/README.md",
+    "github_checked": "2026-12-18",
+    "collection": "altas-drive-2026-12-18"
+   },
+   "why": "Usos propuestos: Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.; Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio..",
+   "models": "La demostración funciona sin clave de API ni cuenta.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Abre la demostración y pulsa Controls.",
+    "success": "Aparecen los deslizadores de ajuste y la vista gráfica del surco.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-18",
+    "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+    "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1",
+    "previous_category": [
+     26,
+     "simulacion"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se consultaron el origen, el manifiesto sin dependencias declaradas, la licencia y los avisos. Se verificó la apertura de los controles de la demostración en Chromium.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Un demostrador de física interactiva con un tocadiscos que se puede explorar en el navegador.",
+   "que_hace": "Permite ver el surco, ajustar parámetros del tocadiscos y experimentar con pistas incluidas en la demostración.",
+   "como_lo_hace": "El modelo simula la aguja, el brazo y las imperfecciones de un disco. Un hilo de audio calcula la señal y el navegador dibuja los surcos en 3D.",
+   "combina_con": [
+    {
+     "id": "three.js",
+     "motivo": "Sirve para llevar las ideas de gráficos interactivos a otra escena tridimensional propia."
+    },
+    {
+     "id": "audacity",
+     "motivo": "Permite preparar un fragmento de audio propio antes de probarlo en el simulador."
+    },
+    {
+     "id": "ffmpeg",
+     "motivo": "El repositorio lo requiere al reconstruir los discos incluidos a partir de archivos de audio."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/rauchg/vinyl/blob/main/README.md",
+    "https://vinyl-gl.vercel.app/",
+    "https://github.com/rauchg/vinyl/blob/main/package.json",
+    "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+    "https://github.com/rauchg/vinyl/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-18",
+    "checked_at": "2026-12-18",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "rauchg/vinyl",
+    "archived": false,
+    "pushed_at": "2026-11-08",
+    "license": "MIT",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-18"
+   },
+   "calidad": {
+    "puntuacion": 42.5,
+    "ejes": {
+     "adopcion": 6.0,
+     "mantenimiento": 4.4,
+     "madurez": 4.6,
+     "licencia": 15.0,
+     "respaldo": 5.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Mantenimiento: sin dato de primera_respuesta_dias, ratio_cerradas (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-18"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla",
+     "app o instalador listo para usar"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   }
  },

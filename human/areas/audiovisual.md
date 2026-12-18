@@ -4,7 +4,7 @@
 
 Encuentra las piezas para producir imágenes, audio y video: desde una voz o un subtítulo hasta un anuncio completo.
 
-126 repos únicos · 14 subcategorías. [Ver en el explorador](../../docs/index.html#/area/audiovisual).
+127 repos únicos · 14 subcategorías. [Ver en el explorador](../../docs/index.html#/area/audiovisual).
 
 ## Opciones para empezar
 
@@ -227,7 +227,7 @@ Crear objetos, escenas y recursos tridimensionales.
 
 Simular cuerpos,colisiones y sistemas físicos.
 
-[Explorar 7 repos](../../docs/index.html#/explorar?area=audiovisual&topic=av-simulacion)
+[Explorar 8 repos](../../docs/index.html#/explorar?area=audiovisual&topic=av-simulacion)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -237,6 +237,7 @@ Simular cuerpos,colisiones y sistemas físicos.
 | [planck.js](../fichas/planck-js.md) | Motor de física 2D para simular cuerpos, colisiones y uniones dentro de juegos o aplicaciones JavaScript. | Sin clave propia de API de IA en la ruta básica |
 | [react-three-rapier](../fichas/react-three-rapier.md) | Integración del motor de física Rapier con React Three Fiber para añadir simulación a escenas tridimensionales. | Sin clave propia de API de IA en la ruta básica |
 | [Robotics for Antigravity](../fichas/robotics-antigravity-plugin.md) | Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo. | Depende de la ruta elegida |
+| [vinyl](../fichas/vinyl.md) | Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido. | Sin clave propia de API de IA en la ruta básica |
 | [warp](../fichas/warp.md) | Framework de NVIDIA para kernels y simulación física en CPU o GPU; no es un modelo ni un terminal. | Sin clave propia de API de IA en la ruta básica |
 
 ### Preproducción y reencuadre

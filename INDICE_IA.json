@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 990 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 991 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -981,7 +981,7 @@
      "title": "Física y simulación"
     }
    ],
-   "count": 32
+   "count": 33
   },
   {
    "num": 27,
@@ -19525,7 +19525,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 68,
+   "puntuacion": 69,
    "complejidad": 3
   },
   {
@@ -21107,7 +21107,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 46,
+   "puntuacion": 47,
    "complejidad": 2
   },
   {
@@ -21301,7 +21301,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 77,
+   "puntuacion": 78,
    "complejidad": 1
   },
   {
@@ -24256,7 +24256,7 @@
     "3d"
    ],
    "source_archived": false,
-   "puntuacion": 39,
+   "puntuacion": 40,
    "complejidad": 1
   },
   {
@@ -25261,7 +25261,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 59,
+   "puntuacion": 60,
    "complejidad": 2
   },
   {
@@ -25297,7 +25297,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 49,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -25488,7 +25488,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 57,
+   "puntuacion": 58,
    "complejidad": 2
   },
   {
@@ -33775,7 +33775,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 76,
+   "puntuacion": 77,
    "complejidad": 3
   },
   {
@@ -33814,7 +33814,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 76,
    "complejidad": 2
   },
   {
@@ -39621,7 +39621,7 @@
     "antigravity",
     "api"
    ],
-   "puntuacion": 48,
+   "puntuacion": 50,
    "complejidad": 2
   },
   {
@@ -39903,7 +39903,7 @@
     "no_api",
     "local_model"
    ],
-   "puntuacion": 54,
+   "puntuacion": 56,
    "complejidad": 3
   },
   {
@@ -39974,7 +39974,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 54,
    "complejidad": 3
   },
   {
@@ -40010,7 +40010,7 @@
     "claude",
     "codex"
    ],
-   "puntuacion": 56,
+   "puntuacion": 57,
    "complejidad": 3
   },
   {
@@ -40152,7 +40152,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 63,
+   "puntuacion": 65,
    "complejidad": 2
   },
   {
@@ -40436,7 +40436,7 @@
     "local_model",
     "api"
    ],
-   "puntuacion": 71,
+   "puntuacion": 73,
    "complejidad": 2
   },
   {
@@ -41991,6 +41991,44 @@
     "api"
    ],
    "complejidad": 2
+  },
+  {
+   "id": "vinyl",
+   "name": "vinyl",
+   "cat": 26,
+   "sub": "simulacion",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "simulación",
+    "audio",
+    "webgl",
+    "física"
+   ],
+   "stars": 170,
+   "gh": "rauchg/vinyl",
+   "lib": false,
+   "pick": false,
+   "one": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+   "alt": [],
+   "doc": "human/fichas/vinyl.md",
+   "github_id": 1450034590,
+   "lang": "JavaScript",
+   "license": "MIT",
+   "added_at": "2026-12-18",
+   "github_checked": "2026-12-18",
+   "goals": [
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 42,
+   "complejidad": 1
   }
  ],
  "discovery": {

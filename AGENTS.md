@@ -3,7 +3,7 @@
 Esta biblioteca es un menú curado de repos de IA y automatización, con datos completos para cada uno. Este archivo te dice cómo elegir los repos correctos **gastando el mínimo de tokens**. Es corto, así que léelo entero y luego abre solo lo que necesites.
 
 <!-- BL:STATS -->
-**990 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
+**991 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
 <!-- /BL:STATS -->
 
 ---
@@ -103,7 +103,7 @@ Las secciones técnicas siguientes conservan sus números y rutas. La lógica co
 | 23 | 🧬 Operar, evaluar y medir modelos de IA | 31 | Serving y gateways de LLM, Ahorro de contexto y tokens, Observabilidad, evaluación y guardrails | `human/categorias/23-operacion-evaluacion-modelos.md` |
 | 24 | 🧑‍💻 Modelos abiertos y entrenamiento | 25 | Entrenar y afinar modelos, Modelos abiertos y fundacionales | `human/categorias/24-modelos-entrenamiento.md` |
 | 25 | 🧑‍💻 Procesar datos y trabajar con notebooks | 21 | Datos y notebooks, Apps de datos en Python | `human/categorias/25-datos-notebooks.md` |
-| 26 | 🎨 Animación, gráficos y creación 3D | 32 | Animación y 3D, Creación, renderizado y animación 3D, Física y simulación | `human/categorias/26-animacion-graficos-3d.md` |
+| 26 | 🎨 Animación, gráficos y creación 3D | 33 | Animación y 3D, Creación, renderizado y animación 3D, Física y simulación | `human/categorias/26-animacion-graficos-3d.md` |
 | 27 | 🎨 Skills de diseño, contenido y especialidades | 38 | Skills de diseño para agentes, Escritura y calidad de texto, Skills de dominio: marketing, SEO y negocio | `human/categorias/27-skills-especializadas.md` |
 | 28 | 🖼️ Visión artificial, rostros y percepción | 21 | Rostros y retratos animados, Visión por computador | `human/categorias/28-vision-percepcion.md` |
 | 29 | 🎬 Audio, transcripción, voz y música | 35 | Transcripción (voz a texto), Síntesis y clonación de voz, Agentes de voz en tiempo real, Música y audio generativo, Procesamiento y limpieza de audio | `human/categorias/29-audio-voz-musica.md` |

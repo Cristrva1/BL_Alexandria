@@ -1,6 +1,6 @@
 # Alexandría para agentes · Operar, evaluar y medir modelos de IA
 
-Categoría 23 completa (31 repos, 3 subcategorías). Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 completa (31 repos, 3 subcategorías). Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -28,7 +28,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `gpustack` | serving | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bentoml` | serving | Framework Python para convertir modelos y pipelines de IA en APIs de… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `claude-code-router` | serving | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes… | 3 Avanzado | 54 | MIT (OSI permisiva) | alternativa |
-| `portkey-gateway` | serving | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela… | 3 Avanzado | 52 | MIT (OSI permisiva) | sin grupo |
+| `portkey-gateway` | serving | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela… | 3 Avanzado | 54 | MIT (OSI permisiva) | sin grupo |
 | `toon-format` | tokens | Convierte listas de objetos JSON a un texto con encabezado y filas para… | 2 Intermedio | 73 | MIT (OSI permisiva) | sin grupo |
 | `rtk` | tokens | Proxy de terminal que compacta salidas de comandos para reducir el contexto que… | 1 Básico | 67 | Apache-2.0 (OSI permisiva) | recomendado |
 | `headroom` | tokens | Utilidad para compactar contexto y aprovechar mejor la ventana del modelo… | 2 Intermedio | 62 | Apache-2.0 (OSI permisiva) | alternativa |
@@ -185,10 +185,10 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Portkey AI Gateway (`portkey-gateway`)
 
-- **Repo:** https://github.com/Portkey-AI/gateway · MIT · nivel 3 · 52/100
+- **Repo:** https://github.com/Portkey-AI/gateway · MIT · nivel 3 · 54/100
 - **Qué es:** Una pasarela que reúne en un punto las llamadas de una aplicación a varios proveedores de modelos.
 - **Cuándo elegirlo:** Necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida. Evítalo si esperas que la pasarela incluya el coste del modelo al que envías la solicitud.
-- **Requisitos:** nivel 3: preparación pesada, requiere clave de API; TypeScript, Dockerfile, package.json; API de IA: depends; Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba..
+- **Requisitos:** nivel 3: preparación pesada; TypeScript, Dockerfile, package.json; API de IA: depends; Node.js/npm o un contenedor compatible; para inferencia, un proveedor habilitado y una clave propia de prueba..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/Portkey-AI/gateway/blob/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala una versión posterior al mínimo corregido y prueba una llamada con texto ficticio y presupuesto reducido. Éxito: Puedes relacionar la llamada de prueba con el proveedor que la atendió en la respuesta o en el registro.
 - **Riesgos y avisos:** Usa 1.14.0 o posterior por el aviso; la versión publicada verificada fue 1.15.2. El modo gestionado y los proveedores tienen facturación independiente.

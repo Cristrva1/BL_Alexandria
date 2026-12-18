@@ -927,10 +927,11 @@ Paquete oficial de guías y skills de Chrome, con Firefox, MDN y Edge, para que 
 2. Define el objetivo Baseline del proyecto para que proponga alternativas compatibles.
 3. Usa su skill de refactorización o su escáner para detectar código heredado y modernizarlo.
 4. Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador.
+5. Para revisar una app existente, abre la carpeta de prueba y ejecuta el análisis de patrones antiguos indicado abajo. Abre la guía del primer hallazgo y comprueba en qué navegadores puedes usar la alternativa. Guarda tu lista de candidatos antes de cambiar el código.
 
 **Por qué ayuda:** Menos JavaScript propio suele dar páginas más rápidas, accesibles y fáciles de mantener.
 
-**Antes de usarla:** Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior.
+**Antes de usarla:** Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior. El analizador cubre una selección de patrones de las guías. Usa sus resultados para priorizar una revisión manual.
 
 **Comando — Instalación guiada** (Terminal, en la carpeta del proyecto):
 
@@ -948,7 +949,7 @@ npx modern-web-guidance@latest legacy-scan .
 
 Analiza el código en busca de patrones heredados que se pueden modernizar; no instala las skills.
 
-Fuentes: [Blog de Chrome: resumen de Modern Web Guidance](https://developer.chrome.com/blog/modern-web-guidance-recap) · [Repositorio de Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+Fuentes: [Blog de Chrome: resumen de Modern Web Guidance](https://developer.chrome.com/blog/modern-web-guidance-recap) · [Repositorio de Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) · [Modern Web Guidance 1.0, alcance del analizador](https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.0)
 
 ### Probar un formulario asistido antes de publicarlo
 
@@ -1270,6 +1271,22 @@ Dibuja dónde se limita una API y prueba con un servicio ficticio que su respues
 **Antes de usarla:** El ejercicio funciona con un servicio local de prueba. Los límites de Amazon API Gateway son objetivos de mejor esfuerzo y el servicio alojado tiene precios propios.
 
 Fuentes: [AWS, cómo se limita la tasa y se responde con 429](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
+
+### Revisar un cambio grande siguiendo un recorrido
+
+*Técnica · nivel intermedio*
+
+Divide una revisión de GitHub en recorridos que puedas entender y comprobar antes de decidir si integras el cambio.
+
+1. Lee el objetivo de la propuesta y elige un recorrido visible. Para un formulario ficticio, empieza por guardar y volver a abrir el dato.
+2. Abre Files changed. Localiza qué cambió en la pantalla, dónde se guarda el dato y qué prueba comprueba el resultado. Marca cada archivo como Viewed después de entenderlo.
+3. Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia.
+
+**Por qué ayuda:** Da un orden de lectura a cambios que mezclan interfaz, datos y pruebas. Deja comprobaciones claras para otra persona.
+
+**Antes de usarla:** Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.
+
+Fuentes: [GitHub, revisar cambios y marcar archivos como vistos](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Ejemplo de recorrido de un repositorio de Google Cloud](https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough) · [Cursor, criterios observables y evidencia](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md)
 
 
 ## 🏠 Modelos locales y APIs
@@ -1791,6 +1808,7 @@ Comprueba que tu ficha en Maps muestra datos útiles y vigentes antes de inverti
 1. Busca el negocio en Google Maps y abre su ficha. Anota si el teléfono, los horarios, el enlace web y la categoría coinciden con la información del negocio.
 2. Si administras el negocio, abre el Perfil de Empresa y revisa si está verificado. Corrige primero un dato que cambiaría la decisión de un cliente, como el horario del sábado.
 3. Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto.
+4. Si alguien ofrece garantizar el primer lugar, abre la ayuda de Google y revisa los factores de búsqueda local. Para seguir tu trabajo, guarda la consulta, la fecha y la ubicación aproximada desde la que revisaste la ficha.
 
 **Por qué ayuda:** Una ficha coherente ayuda a decidir si visitar o contactar el negocio y facilita corregir datos que Google puede mostrar en Maps y en la búsqueda.
 

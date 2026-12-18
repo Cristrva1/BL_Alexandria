@@ -1667,10 +1667,11 @@
         "Instala Modern Web Guidance en tu proyecto front-end antes de pedir componentes al agente.",
         "Define el objetivo Baseline del proyecto para que proponga alternativas compatibles.",
         "Usa su skill de refactorización o su escáner para detectar código heredado y modernizarlo.",
-        "Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador."
+        "Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador.",
+        "Para revisar una app existente, abre la carpeta de prueba y ejecuta el análisis de patrones antiguos indicado abajo. Abre la guía del primer hallazgo y comprueba en qué navegadores puedes usar la alternativa. Guarda tu lista de candidatos antes de cambiar el código."
       ],
       "why": "Menos JavaScript propio suele dar páginas más rápidas, accesibles y fáciles de mantener.",
-      "caution": "Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior.",
+      "caution": "Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior. El analizador cubre una selección de patrones de las guías. Usa sus resultados para priorizar una revisión manual.",
       "tools": [
         "Modern Web Guidance",
         "Chrome DevTools MCP",
@@ -1688,6 +1689,10 @@
         {
           "title": "Repositorio de Modern Web Guidance",
           "url": "https://github.com/GoogleChrome/modern-web-guidance"
+        },
+        {
+          "title": "Modern Web Guidance 1.0, alcance del analizador",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.0"
         }
       ],
       "commands": [
@@ -4118,7 +4123,8 @@
       "steps": [
         "Busca el negocio en Google Maps y abre su ficha. Anota si el teléfono, los horarios, el enlace web y la categoría coinciden con la información del negocio.",
         "Si administras el negocio, abre el Perfil de Empresa y revisa si está verificado. Corrige primero un dato que cambiaría la decisión de un cliente, como el horario del sábado.",
-        "Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto."
+        "Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto.",
+        "Si alguien ofrece garantizar el primer lugar, abre la ayuda de Google y revisa los factores de búsqueda local. Para seguir tu trabajo, guarda la consulta, la fecha y la ubicación aproximada desde la que revisaste la ficha."
       ],
       "why": "Una ficha coherente ayuda a decidir si visitar o contactar el negocio y facilita corregir datos que Google puede mostrar en Maps y en la búsqueda.",
       "caution": "La posición en búsquedas locales puede cambiar por relevancia, distancia y notoriedad. Confirma las políticas de Google antes de editar un perfil.",
@@ -4132,6 +4138,41 @@
         {
           "title": "Ayuda de Google, mejorar el posicionamiento local",
           "url": "https://support.google.com/business/answer/7091?hl=es"
+        }
+      ]
+    },
+    {
+      "id": "revisar-pr-grande-por-recorridos",
+      "title": "Revisar un cambio grande siguiendo un recorrido",
+      "area": "lanzar",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Divide una revisión de GitHub en recorridos que puedas entender y comprobar antes de decidir si integras el cambio.",
+      "steps": [
+        "Lee el objetivo de la propuesta y elige un recorrido visible. Para un formulario ficticio, empieza por guardar y volver a abrir el dato.",
+        "Abre Files changed. Localiza qué cambió en la pantalla, dónde se guarda el dato y qué prueba comprueba el resultado. Marca cada archivo como Viewed después de entenderlo.",
+        "Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia."
+      ],
+      "why": "Da un orden de lectura a cambios que mezclan interfaz, datos y pruebas. Deja comprobaciones claras para otra persona.",
+      "caution": "Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.",
+      "tools": [
+        "GitHub",
+        "Git"
+      ],
+      "github": [],
+      "commands": [],
+      "sources": [
+        {
+          "title": "GitHub, revisar cambios y marcar archivos como vistos",
+          "url": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+        },
+        {
+          "title": "Ejemplo de recorrido de un repositorio de Google Cloud",
+          "url": "https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough"
+        },
+        {
+          "title": "Cursor, criterios observables y evidencia",
+          "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md"
         }
       ]
     }

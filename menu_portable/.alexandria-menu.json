@@ -1,8 +1,8 @@
 {
   "files": {
-    "REPO_AREAS.md": "1a732d48:1a319640:d2e7371f:ae85295a:62b254bc:e0c21131:45b41083:30d24706",
-    "REPO_MENU.md": "15a03566:69c39200:2603279d:e65fbc89:2c3abee1:70a80e98:c7c2ca5e:b445632b",
-    "REPO_MENU_DATA.json": "be71ea2a:ffbb11a4:87d69212:4543db19:a737919c:6609266b:a6ecab03:4bd1797d",
+    "REPO_AREAS.md": "372372f8:0d7f5004:a2ea1ab4:c2ee34a2:a3224b7f:4f01f45f:5a470f0f:3825d3ad",
+    "REPO_MENU.md": "8cbb1e9c:1291e8b8:92a9e053:92cc5dd5:70913c8d:0e89de6e:2cff75b9:497f1c75",
+    "REPO_MENU_DATA.json": "f65e7ef3:db2f6dcc:41ec9f6e:5173624a:5b02e081:9a95d562:b7b0e7fc:1a5381f5",
     "REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md": "8fb0376f:1d4900e3:843a0348:c1b4701d:5d7c18eb:82e1a4ba:1ccff6eb:cac7fd4b",
     "REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md": "7c5097f0:6a41ed99:35458f19:6bf33042:811e8176:cdd9788a:b42d24d1:fa7313b4",
     "REPO_MENU_cats/03-construir-agentes-y-coordinar-equipos-de-ia.md": "a54f75ad:b0214144:f2977095:887d4fcc:8cc08d97:f268b400:e556f4d0:60c9813a",
@@ -28,7 +28,7 @@
     "REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md": "fdbcdf25:7ef8292a:24e0c9f2:bd6cf6d3:b4fbd3a6:9b348857:49764f8b:1e64b0b2",
     "REPO_MENU_cats/24-modelos-abiertos-y-entrenamiento.md": "9ce23171:5806110c:5f996328:3637f4d6:78139410:b4b44f8c:4c73adcf:43393d16",
     "REPO_MENU_cats/25-procesar-datos-y-trabajar-con-notebooks.md": "3d194a36:ca7f1eb0:0d89c941:c360a4c3:7624c66b:dca3d375:931ef629:26eea665",
-    "REPO_MENU_cats/26-animaci-n-gr-ficos-y-creaci-n-3d.md": "8e473a9d:8b08d356:1872fdbc:c778a5ce:d47fb9f7:01dda552:edd33961:c230d4ef",
+    "REPO_MENU_cats/26-animaci-n-gr-ficos-y-creaci-n-3d.md": "643d034c:952b7325:acfe0eda:b3623d4d:bf59a816:cef1ed9c:bb450370:0edc0abc",
     "REPO_MENU_cats/27-skills-de-dise-o-contenido-y-especialidades.md": "cda9115b:27dc5c8e:bcac62ad:37794727:b81c2b44:5d44a131:2c2ab8a4:8452ee17",
     "REPO_MENU_cats/28-visi-n-artificial-rostros-y-percepci-n.md": "24f32aa1:11307a1e:80a8195f:517a3d3e:d0eb9440:323c2f1c:28b58af6:01104489",
     "REPO_MENU_cats/29-audio-transcripci-n-voz-y-m-sica.md": "82b66ad9:62b3990b:69e008c2:a67bd243:5a446896:0b0013cb:eb27d840:273b16ed",

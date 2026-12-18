@@ -1,0 +1,41 @@
+{
+ "batch": "altas-drive-2026-12-18",
+ "checked_at": "2026-12-18",
+ "method": "Identidad y licencia en GitHub, revisión de manifiesto y demo pública en Chromium.",
+ "repos": {
+  "vinyl": {
+   "que_es": "Un demostrador de física interactiva con un tocadiscos que se puede explorar en el navegador.",
+   "que_hace": "Permite ver el surco, ajustar parámetros del tocadiscos y experimentar con pistas incluidas en la demostración.",
+   "como_lo_hace": "El modelo simula la aguja, el brazo y las imperfecciones de un disco. Un hilo de audio calcula la señal y el navegador dibuja los surcos en 3D.",
+   "combina_con": [
+    {
+     "id": "three.js",
+     "motivo": "Sirve para llevar las ideas de gráficos interactivos a otra escena tridimensional propia."
+    },
+    {
+     "id": "audacity",
+     "motivo": "Permite preparar un fragmento de audio propio antes de probarlo en el simulador."
+    },
+    {
+     "id": "ffmpeg",
+     "motivo": "El repositorio lo requiere al reconstruir los discos incluidos a partir de archivos de audio."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/rauchg/vinyl/blob/main/README.md",
+    "https://vinyl-gl.vercel.app/",
+    "https://github.com/rauchg/vinyl/blob/main/package.json",
+    "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+    "https://github.com/rauchg/vinyl/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "rauchg/vinyl",
+    "archived": false,
+    "pushed_at": "2026-11-08",
+    "license": "MIT",
+    "primary_language": "JavaScript",
+    "checked_at": "2026-12-18"
+   }
+  }
+ }
+}
