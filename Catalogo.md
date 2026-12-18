@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**990 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**991 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -33,7 +33,7 @@
 23. [🧬 Operar, evaluar y medir modelos de IA](#-23-operar-evaluar-y-medir-modelos-de-ia) — 31
 24. [🧑‍💻 Modelos abiertos y entrenamiento](#-24-modelos-abiertos-y-entrenamiento) — 25
 25. [🧑‍💻 Procesar datos y trabajar con notebooks](#-25-procesar-datos-y-trabajar-con-notebooks) — 21
-26. [🎨 Animación, gráficos y creación 3D](#-26-animación-gráficos-y-creación-3d) — 32
+26. [🎨 Animación, gráficos y creación 3D](#-26-animación-gráficos-y-creación-3d) — 33
 27. [🎨 Skills de diseño, contenido y especialidades](#-27-skills-de-diseño-contenido-y-especialidades) — 38
 28. [🖼️ Visión artificial, rostros y percepción](#️-28-visión-artificial-rostros-y-percepción) — 21
 29. [🎬 Audio, transcripción, voz y música](#-29-audio-transcripción-voz-y-música) — 35
@@ -1476,6 +1476,7 @@ _Animación web, motores gráficos, modelado y renderizado 3D. Una librería se 
 | [react-three-rapier](human/fichas/react-three-rapier.md) | Integración del motor de física Rapier con React Three Fiber para añadir simulación a escenas tridimensionales. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [MotionBricks](human/fichas/motionbricks.md) | Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🔴 pesado |
 | [Robotics for Antigravity](human/fichas/robotics-antigravity-plugin.md) | Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo. | Depende de la ruta elegida | 🎨 skill/prompt | 🟡 medio |
+| [vinyl](human/fichas/vinyl.md) | Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 
 ## 🎨 27. Skills de diseño, contenido y especialidades
 

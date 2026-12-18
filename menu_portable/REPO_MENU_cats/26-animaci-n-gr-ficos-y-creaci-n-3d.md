@@ -878,6 +878,36 @@ _Una referencia no se instala como un servicio único._
 **Qué comprobar:** Puedes señalar una diferencia entre los encuadres y explicar qué ajuste de cámara, luz o geometría la reduce.
 Revisión documental individual; instalación no ejecutada por Alexandría.
 
+## `vinyl`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=simulación,audio,webgl,física
+
+**Qué es:** Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.
+**Stack:** JavaScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La demostración funciona sin clave de API ni cuenta.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El navegador ejecuta la simulación sin modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Demostración pública gratuita y código MIT. Las grabaciones conservan licencias propias.
+- Equipo: Equipo normal; revisar dependencias. Navegador con WebGL2 y Web Audio. Node.js 22 o posterior para compilar y probar el código.
+**Repo:** https://github.com/rauchg/vinyl
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://github.com/rauchg/vinyl/blob/main/README.md
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Quieres observar la física de un tocadiscos o estudiar una demostración que combina gráficos y audio en tiempo real.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Abre la demostración y pulsa Controls.
+**Qué comprobar:** Aparecen los deslizadores de ajuste y la vista gráfica del surco.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `three.js`, `audacity`, `ffmpeg`
+
 ## `warp`
 role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=entrenamiento,cuda,differentiable-programming,gpu,gpu-acceleration,nvidia,nvidia-warp,python
 

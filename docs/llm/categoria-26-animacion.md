@@ -1,6 +1,6 @@
 # Alexandría para agentes · Animación y 3D
 
-Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `animacion`. 14 repos. Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `animacion`. 14 repos. Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=26&sub=animacion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -26,11 +26,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `playcanvas` | Motor gráfico web de código abierto sobre WebGPU y WebGL2 para apps, juegos y… | 2 Intermedio | 66 | MIT (OSI permisiva) | alternativa |
 | `pixelfx` | Colección de efectos de pixel art hechos con código y una skill para ayudar a… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `animejs` | Motor de animación JavaScript ligero para CSS, SVG, DOM y objetos. | 2 Intermedio | 63 | MIT (OSI permisiva) | alternativa |
-| `regl` | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
+| `regl` | Biblioteca funcional para organizar comandos de renderizado WebGL y dibujar… | 2 Intermedio | 58 | MIT (OSI permisiva) | sin grupo |
 | `gsap` | Librería de animación de alto rendimiento para la web, capaz de orquestar… | 2 Intermedio | 53 | GSAP Standard No Charge (sin licencia detectada) | alternativa |
 | `scenejs` | Biblioteca JavaScript para crear y controlar animaciones mediante líneas de… | 2 Intermedio | 50 | MIT (OSI permisiva) | sin grupo |
 | `pencil` | Aplicación para crear animación 2D dibujada a mano mediante herramientas de… | 1 Básico | 48 | GPL-2.0 (OSI copyleft) | sin grupo |
-| `webgl-noise` | Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y… | 2 Intermedio | 46 | MIT (OSI permisiva) | sin grupo |
+| `webgl-noise` | Rutinas de ruido procedural para shaders de WebGL, útiles para crear texturas y… | 2 Intermedio | 47 | MIT (OSI permisiva) | sin grupo |
 | `zdog` | Motor de gráficos pseudo-3D que permite dibujar y animar ilustraciones… | 2 Intermedio | 46 | MIT (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -137,7 +137,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### regl (`regl`)
 
-- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 57/100
+- **Repo:** https://github.com/regl-project/regl · MIT · nivel 2 · 58/100
 - **Qué es:** regl, biblioteca funcional para WebGL, de regl-project. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Prototipar visualización acelerada; Aprender render funcional.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; proyecto WebGL; nociones de shaders; hardware prerequisites; API de IA: no; Node; proyecto WebGL; nociones de shaders.
@@ -182,7 +182,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### webgl-noise (`webgl-noise`)
 
-- **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 46/100
+- **Repo:** https://github.com/ashima/webgl-noise · MIT · nivel 2 · 47/100
 - **Qué es:** webgl-noise, rutinas de ruido procedural en GLSL (simplex, clásico, celular y psrdnoise) de Ashima Arts y @stegu. Licencia MIT. Su README pide usar la copia del coautor, stegu/webgl-noise, que recibió correcciones hasta abril de 2025; este…
 - **Cuándo elegirlo:** Necesitas entender las funciones GLSL originales de un proyecto WebGL existente. Evítalo si estás eligiendo una fuente para trabajo nuevo sin revisar primero la copia de stegu.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Proyecto WebGL; conocimientos de GLSL; shader de prueba; hardware prerequisites; API de IA: no; Proyecto WebGL; conocimientos de GLSL; shader de prueba.

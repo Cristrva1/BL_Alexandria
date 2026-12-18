@@ -10,9 +10,9 @@
 
 **Ejecución** 🔀 híbrido · **Rol** 📚 librería/SDK · **Setup** 🟡 medio
 
-**Nivel:** 2 Intermedio — preparación media; requiere programar con él; requiere clave de API
+**Nivel:** 2 Intermedio — preparación media; requiere programar con él
 
-**Puntuación de calidad** 63/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 65/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

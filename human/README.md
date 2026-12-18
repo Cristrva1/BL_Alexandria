@@ -1,6 +1,6 @@
 # Biblioteca de Alexandría
 
-990 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
+991 repositorios para encontrar una herramienta, entender cómo se usa y elegir una ruta de acceso antes de instalar.
 
 ## Empieza por tu pregunta
 
@@ -25,7 +25,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 |---|---|---:|
 | [Frontend y creación de páginas web](areas/frontend.md) | Crear páginas con editores visuales, Componentes, iconos y estilos, Interfaces y páginas con IA, Skills de diseño y UX, Animación e interacción web, Probar y publicar una web, Datos del frontend, Componentes aislados y pruebas de interfaz, Lienzos interactivos, Referencias y prototipado web | 76 |
 | [Ciberseguridad](areas/ciberseguridad.md) | Auditoría y análisis con IA, Ingeniería inversa y binarios, Depuración e inspección, Tráfico, pruebas y protección, Pruebas de intrusión autorizadas, Detección y respuesta, Nube, contenedores e IaC, Credenciales y privacidad, Aprender ciberseguridad, Respuesta a incidentes y forense, Inteligencia de amenazas, Revisar código y dependencias propias, Inventario de red local | 155 |
-| [Producción audiovisual](areas/audiovisual.md) | Video: edición, grabación y subtítulos, Video: generación con IA, Video: código y motion graphics, Voz: narración, síntesis y clonación, Transcripción: audio a texto, Audio: limpieza, música y sonido, Voz: agentes en tiempo real, Imagen: generación y edición, Avatares, rostros y personajes, Modelado y animación 3D, Física y simulación, Preproducción y reencuadre, Conversión de voz, Animación 2D cuadro a cuadro | 126 |
+| [Producción audiovisual](areas/audiovisual.md) | Video: edición, grabación y subtítulos, Video: generación con IA, Video: código y motion graphics, Voz: narración, síntesis y clonación, Transcripción: audio a texto, Audio: limpieza, música y sonido, Voz: agentes en tiempo real, Imagen: generación y edición, Avatares, rostros y personajes, Modelado y animación 3D, Física y simulación, Preproducción y reencuadre, Conversión de voz, Animación 2D cuadro a cuadro | 127 |
 | [Trading, inversión y finanzas](areas/trading.md) | Investigar mercados con IA, Estrategias y backtesting, Bots, exchanges y conexiones, Aprendizaje y simulaciones | 28 |
 | [Automatización, negocios y marketing](areas/automatizacion.md) | Automatización y flujos, WhatsApp y pasarelas de mensajería, CRM, ventas y soporte, Email, campañas y redes sociales, Skills de marketing, SEO y contenido, Aplicaciones internas sin código, Reservas y citas, Constructores de conversaciones, Comunidades,chat y llamadas, Encuestas y feedback, Pasarelas y transporte de mensajes | 63 |
 | [Marketing y Redes Sociales](areas/marketing-redes-sociales.md) | Estrategia, copy y conversión, Gestión y publicación en redes sociales, Tendencias, audiencias y competencia, SEO y buscadores con IA, Email, newsletters y campañas, Contenido visual, videos y anuncios, Analítica web y conversión | 24 |
@@ -70,7 +70,7 @@ Consulta el [manual de agentes, modelos, teléfonos, prompts, comandos y servici
 | 23 | [🧬 Operar, evaluar y medir modelos de IA](categorias/23-operacion-evaluacion-modelos.md) | 31 | [vLLM](fichas/vllm.md), [headroom](fichas/headroom.md), [promptfoo](fichas/promptfoo.md) |
 | 24 | [🧑‍💻 Modelos abiertos y entrenamiento](categorias/24-modelos-entrenamiento.md) | 25 | [Unsloth](fichas/unsloth.md), [TimesFM](fichas/timesfm.md) |
 | 25 | [🧑‍💻 Procesar datos y trabajar con notebooks](categorias/25-datos-notebooks.md) | 21 | [DuckDB](fichas/duckdb.md), [Gradio](fichas/gradio.md), [marimo](fichas/marimo.md) |
-| 26 | [🎨 Animación, gráficos y creación 3D](categorias/26-animacion-graficos-3d.md) | 32 | [three.js](fichas/three-js.md) |
+| 26 | [🎨 Animación, gráficos y creación 3D](categorias/26-animacion-graficos-3d.md) | 33 | [three.js](fichas/three-js.md) |
 | 27 | [🎨 Skills de diseño, contenido y especialidades](categorias/27-skills-especializadas.md) | 38 | [Stitch Skills](fichas/stitch-skills.md), [Humanizer](fichas/humanizer.md), [Marketing Skills](fichas/marketingskills.md) |
 | 28 | [🖼️ Visión artificial, rostros y percepción](categorias/28-vision-percepcion.md) | 21 | [Ultralytics YOLO](fichas/ultralytics.md), [SAM 3](fichas/sam3.md) |
 | 29 | [🎬 Audio, transcripción, voz y música](categorias/29-audio-voz-musica.md) | 35 | [whisper.cpp](fichas/whisper-cpp.md), [Kokoro](fichas/kokoro.md), [Pipecat](fichas/pipecat.md), [AudioCraft](fichas/audiocraft.md) |

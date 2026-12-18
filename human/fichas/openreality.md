@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación media; se instala dentro de un agente (skill, plugin o MCP); necesita GPU
 
-**Puntuación de calidad** 56/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 57/100 · métricas del 2026-11-26 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

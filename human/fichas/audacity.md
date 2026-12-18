@@ -37,6 +37,12 @@ Aplicación C++ multiplataforma. Se instala desde los binarios oficiales; la bib
 | [YuE2](yue.md) | Combinación recíproca: YuE2 lo enlaza como «Las canciones generadas por YuE2 se pueden recortar, mezclar y masterizar en Audacity (combinación por arquitectura)». | Orden indicado desde YuE2: Genera el audio con YuE2; después ábrelo en Audacity para editarlo. |
 | [OpenWhispr](openwhispr.md) | Combinación recíproca: OpenWhispr lo enlaza como «Recorta o limpia un audio de prueba antes de volver a transcribirlo». | Orden indicado desde OpenWhispr: sin orden específico |
 
+## Usado por
+
+Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+
+[vinyl](vinyl.md)
+
 Estado en GitHub: activo · último push 2026-11-13 · última versión publicada Audacity-4.0.2 (2026-11-02) · licencia declarada NOASSERTION (consultado el 2026-11-16).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-11-16); no se instaló ni ejecutó. Fuentes: [1](https://github.com/audacity/audacity/blob/master/README.md) · [2](https://github.com/intel/openvino-plugins-ai-audacity/blob/main/README.md)</sub>

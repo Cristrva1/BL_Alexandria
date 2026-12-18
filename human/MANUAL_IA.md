@@ -119,6 +119,7 @@ Revisión: 2026-12-14. Los precios, planes y versiones pueden cambiar.
 - [Copybook para consultar instrucciones de agentes](#copybook-lectura)
 - [Curso de LLM de Hugging Face](#huggingface-llm-course)
 - [Curso de agentes de IA de Hugging Face](#huggingface-agents-course)
+- [Stanford CS329Z: diseñar y evaluar agentes de IA](#stanford-cs329z)
 
 ### Seguridad defensiva y análisis
 
@@ -340,12 +341,14 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Usa hooks para comprobaciones concretas después de probarlos en una copia.
 - Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.
 - Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.
+- Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.
 
 ### Límites
 
 - Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.
-- Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios.
+- Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.
 - El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.
+- Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones.
 
 ### Comando: Revisar supuestos antiguos del código que coordina a un agente
 
@@ -359,6 +362,30 @@ Busca decisiones de implementación para modelos anteriores, como límites de bu
 
 [Fuente del comando](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
 
+### Comando: Diseñar una evaluación reproducible
+
+Dónde: En Claude Code con la skill claude-api actual, dentro de una copia del proyecto
+
+```text
+/claude-api build-eval
+```
+
+Ayuda a definir las entradas, el criterio de puntuación y el coste de la prueba antes de preparar la evaluación.
+
+[Fuente del comando](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
+
+### Comando: Mejorar a partir de una evaluación
+
+Dónde: En Claude Code con la skill claude-api y una evaluación que ya se puede ejecutar
+
+```text
+/claude-api hillclimb
+```
+
+Propone ajustes y compara los resultados con conjuntos reservados según el presupuesto y el alcance aprobados.
+
+[Fuente del comando](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
+
 Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-official](fichas/claude-plugins-official.md) · [awesome-claude-code](fichas/awesome-claude-code.md)
 
 ### Fuentes
@@ -367,6 +394,9 @@ Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-of
 - [Cursos oficiales de Claude Academy](https://academy.claude.com/courses) · 2026-12-04
 - [Claude Academy desde Claude: conector y sitio gratuito](https://academy.claude.com/help/mcp) · 2026-12-04
 - [Notas oficiales de Claude Code 2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) · 2026-12-05
+- [Claude Academy, costes e insignias](https://academy.claude.com/help) · 2026-12-18
+- [Anthropic, skill claude-api y flujos de evaluación](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md) · 2026-12-18
+- [Claude, diseño y mejora iterativa de evaluaciones](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) · 2026-12-18
 
 <a id="antigravity"></a>
 
@@ -4026,6 +4056,43 @@ Curso abierto sobre agentes de IA que explica cómo un modelo elige herramientas
 
 - [Hugging Face, introducción y certificación del curso](https://huggingface.co/learn/agents-course/es/unit0/introduction) · 2026-12-13
 - [Hugging Face, primera unidad sobre agentes](https://huggingface.co/learn/agents-course/es/unit1/introduction) · 2026-12-13
+
+<a id="stanford-cs329z"></a>
+
+## Stanford CS329Z: diseñar y evaluar agentes de IA
+
+**Tipo:** Curso público
+
+Temario universitario con materiales sobre herramientas, memoria, recuperación de documentos y evaluación de sistemas con agentes.
+
+### Antes de empezar
+
+- Navegador y una hoja para el primer ejercicio.
+- Para las prácticas completas, conviene saber programar y tener nociones de modelos de lenguaje.
+
+### Primera prueba
+
+1. Abre Class Schedule y busca Foundations & Landscape. Consulta las diapositivas de la primera clase.
+2. Dibuja un asistente para buscar horarios en dos documentos ficticios. Marca dónde lee, qué evidencia devuelve y cuándo debe pedir aclaración.
+3. Escribe tres pruebas breves. Incluye una pregunta con respuesta, una sin datos suficientes y una con horarios en conflicto.
+
+**Qué comprobar:** El esquema indica qué herramienta usa y tus tres pruebas describen qué respuesta aceptarías en cada caso.
+
+**Cuenta y compatibilidad:** Temario y materiales marcados como públicos en el calendario. El ejercicio inicial se hace a mano y sin iniciar sesión.
+
+**Costes:** La consulta de los recursos abiertos y el primer ejercicio son gratuitos. Algunas prácticas de programación pueden usar cómputo o APIs con sus propias condiciones.
+
+### Mejoras después de la primera prueba
+
+- Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa.
+
+### Límites
+
+- Material principalmente en inglés. La actividad inicial es una práctica de Alexandría. El acceso público a los materiales no concede inscripción ni crédito universitario.
+
+### Fuentes
+
+- [Temario y materiales oficiales de Stanford](https://cs329z.stanford.edu/) · 2026-12-18
 
 ## Prompts
 

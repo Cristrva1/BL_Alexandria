@@ -1,6 +1,6 @@
 # Alexandría para agentes · Creación, renderizado y animación 3D
 
-Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `creacion-3d`. 11 repos. Generado el 2026-12-15 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `creacion-3d`. 11 repos. Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=26&sub=creacion-3d · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,21 +18,32 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
+| `blender` | Código de Blender, la aplicación para modelar, animar, renderizar y editar… | 1 Básico | 78 | GPL-2.0-or-later (OSI copyleft) | sin grupo |
 | `godot` | Motor de videojuegos 2D y 3D libre (MIT) con editor integrado, scripting en… | 2 Intermedio | 78 | MIT (OSI permisiva) | recomendado |
-| `blender` | Código de Blender, la aplicación para modelar, animar, renderizar y editar… | 1 Básico | 77 | GPL-2.0-or-later (OSI copyleft) | sin grupo |
 | `freecad` | Modelador CAD 3D paramétrico libre para diseño de producto, ingeniería mecánica… | 1 Básico | 72 | LGPL-2.1 (OSI copyleft) | sin grupo |
 | `filament` | Motor de renderizado físicamente basado para integrar gráficos 3D en… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `bevy` | Motor de juegos en Rust basado en datos y en el patrón ECS, libre (MIT o… | 2 Intermedio | 66 | MIT OR Apache-2.0 (OSI permisiva) | alternativa |
 | `meshoptimizer` | Biblioteca para optimizar geometría y reducir el coste de almacenar y… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `openscad` | CAD 3D por código: describes la pieza en un lenguaje de script y OpenSCAD la… | 1 Básico | 60 | GPL-2.0 (con excepción CGAL) (OSI copyleft) | sin grupo |
-| `openreality` | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 56 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `openreality` | Convierte video propio en escenas 3D consultables y ofrece herramientas MCP… | 3 Avanzado | 57 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `ozz-animation` | Biblioteca C++ y herramientas para preparar y reproducir animación esquelética… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
-| `awesome-cad` | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 39 | MIT (OSI permisiva) | sin grupo |
+| `awesome-cad` | Directorio de programas, bibliotecas y recursos de diseño asistido por… | 1 Básico | 40 | MIT (OSI permisiva) | sin grupo |
 | `video2threejs` | Explica con un caso cómo reconstruir la apariencia de un video como una escena… | 1 Básico | 35 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
 ## Fichas
+
+### blender (`blender`)
+
+- **Repo:** https://github.com/blender/blender · GPL-2.0-or-later · nivel 1 · 78/100
+- **Qué es:** Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION). El repo de GitHub es un espejo del desarrollo oficial.
+- **Cuándo elegirlo:** Casos: Modelar un objeto sencillo; Preparar una escena de presentación.
+- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación Blender para tu sistema; equipo adecuado a la escena; hardware prerequisites; API de IA: no; Aplicación Blender para tu sistema; equipo adecuado a la escena.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/blender/blender/blob/main/.github/README.md
+- **Primera prueba propuesta (no ejecutada):** Usa una escena nueva con un cubo y prueba mover, iluminar y renderizar una imagen Éxito: Puedes guardar el proyecto y localizar el render
+- **Combina con:** `blender-mcp` [5/servidores], `3dviz-pro-max` [27/skills], `three.js` [26/animacion]
+- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Este repositorio es un espejo del código; para utilizar Blender elige la distribución de la aplicación y no compiles todo el espejo; los conectores AI son….
 
 ### Godot Engine (`godot`)
 
@@ -45,17 +56,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `blender`, `meshoptimizer`, `ffmpeg` [12/edicion]
 - **Alternativas:** `bevy`
 - **Riesgos y avisos:** Alternativa de Bevy (motor en Rust con ECS y sin editor visual completo).
-
-### blender (`blender`)
-
-- **Repo:** https://github.com/blender/blender · GPL-2.0-or-later · nivel 1 · 77/100
-- **Qué es:** Blender, suite libre de creación 3D, de la Blender Foundation. Licencia GPL-3.0 en conjunto, con algunos archivos bajo licencias compatibles (GitHub muestra NOASSERTION). El repo de GitHub es un espejo del desarrollo oficial.
-- **Cuándo elegirlo:** Casos: Modelar un objeto sencillo; Preparar una escena de presentación.
-- **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; Aplicación Blender para tu sistema; equipo adecuado a la escena; hardware prerequisites; API de IA: no; Aplicación Blender para tu sistema; equipo adecuado a la escena.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/blender/blender/blob/main/.github/README.md
-- **Primera prueba propuesta (no ejecutada):** Usa una escena nueva con un cubo y prueba mover, iluminar y renderizar una imagen Éxito: Puedes guardar el proyecto y localizar el render
-- **Combina con:** `blender-mcp` [5/servidores], `3dviz-pro-max` [27/skills], `three.js` [26/animacion]
-- **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Este repositorio es un espejo del código; para utilizar Blender elige la distribución de la aplicación y no compiles todo el espejo; los conectores AI son….
 
 ### FreeCAD (`freecad`)
 
@@ -113,7 +113,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Open Reality (`openreality`)
 
-- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 56/100
+- **Repo:** https://github.com/reality-opened/openreality · BSD-2-Clause · nivel 3 · 57/100
 - **Qué es:** Un sistema de reconstrucción tridimensional con un conector MCP para consultar escenas.
 - **Cuándo elegirlo:** Quieres reconstruir un objeto propio grabado desde varios ángulos y consultar después la escena. Evítalo si solo necesitas estudiar cómo reproducir el encuadre de una toma en Three.js.
 - **Requisitos:** nivel 3: preparación media, se instala dentro de un agente (skill, plugin o MCP), necesita GPU; Python; API de IA: no; Node.js para el conector, datos propios y un servidor que pueda procesar el video; la ruta alojada y la GPU tienen requisitos aparte..
@@ -134,7 +134,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### awesome-cad (`awesome-cad`)
 
-- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 39/100
+- **Repo:** https://github.com/mlightcad/awesome-cad · MIT · nivel 1 · 40/100
 - **Qué es:** Awesome CAD, lista curada de software, librerías y herramientas CAD open source, de mlightcad. Licencia MIT. Se creó en enero de 2026.
 - **Cuándo elegirlo:** Casos: Encontrar software CAD; Comparar bibliotecas de geometría.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Navegador; tipo de diseño que necesitas; hardware prerequisites; API de IA: no; Navegador; tipo de diseño que necesitas.

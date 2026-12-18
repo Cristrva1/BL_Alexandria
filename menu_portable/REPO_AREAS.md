@@ -220,7 +220,7 @@ Crear objetos, escenas y recursos tridimensionales.
 
 Simular cuerpos,colisiones y sistemas físicos.
 
-`genesis-world`, `motionbricks`, `mujoco`, `planck-js`, `react-three-rapier`, `robotics-antigravity-plugin`, `warp`
+`genesis-world`, `motionbricks`, `mujoco`, `planck-js`, `react-three-rapier`, `robotics-antigravity-plugin`, `vinyl`, `warp`
 
 ### Preproducción y reencuadre
 

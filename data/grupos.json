@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-18",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -2216,7 +2216,7 @@
     {
      "id": "motion",
      "posicion": 1,
-     "puntuacion": 77.2,
+     "puntuacion": 77.3,
      "papel": "recomendado",
      "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas.",
      "cuando_origen": "curado",
@@ -2225,7 +2225,7 @@
     {
      "id": "animejs",
      "posicion": 2,
-     "puntuacion": 62.6,
+     "puntuacion": 62.8,
      "papel": "alternativa",
      "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera.",
      "cuando_origen": "curado",
@@ -2234,7 +2234,7 @@
     {
      "id": "gsap",
      "posicion": 3,
-     "puntuacion": 53.0,
+     "puntuacion": 53.2,
      "papel": "alternativa",
      "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI.",
      "cuando_origen": "curado",
@@ -2396,7 +2396,7 @@
     {
      "id": "three.js",
      "posicion": 1,
-     "puntuacion": 69.8,
+     "puntuacion": 69.9,
      "papel": "recomendado",
      "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos.",
      "cuando_origen": "curado",
@@ -2405,7 +2405,7 @@
     {
      "id": "babylonjs",
      "posicion": 2,
-     "puntuacion": 67.2,
+     "puntuacion": 67.4,
      "papel": "alternativa",
      "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor.",
      "cuando_origen": "curado",
@@ -2414,7 +2414,7 @@
     {
      "id": "playcanvas",
      "posicion": 3,
-     "puntuacion": 66.3,
+     "puntuacion": 66.5,
      "papel": "alternativa",
      "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats.",
      "cuando_origen": "curado",
@@ -3928,7 +3928,7 @@
     {
      "id": "godot",
      "posicion": 1,
-     "puntuacion": 77.6,
+     "puntuacion": 77.7,
      "papel": "recomendado",
      "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas.",
      "cuando_origen": "curado",
@@ -3937,7 +3937,7 @@
     {
      "id": "bevy",
      "posicion": 2,
-     "puntuacion": 65.9,
+     "puntuacion": 66.0,
      "papel": "alternativa",
      "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS.",
      "cuando_origen": "curado",

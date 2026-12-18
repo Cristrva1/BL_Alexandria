@@ -142,7 +142,7 @@
     {
       "num": 26,
       "title": "Animación, gráficos y creación 3D",
-      "count": 32
+      "count": 33
     },
     {
       "num": 27,
@@ -2950,9 +2950,10 @@
             "planck-js",
             "react-three-rapier",
             "robotics-antigravity-plugin",
+            "vinyl",
             "warp"
           ],
-          "count": 7
+          "count": 8
         },
         {
           "id": "av-preproduccion",
@@ -3138,6 +3139,7 @@
         "video2threejs",
         "videofy-minimal",
         "videolingo",
+        "vinyl",
         "voxcpm",
         "wan2-2",
         "wan2gp",
@@ -3147,7 +3149,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 126
+      "count": 127
     },
     {
       "id": "trading",
@@ -21862,7 +21864,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 63,
+      "puntuacion": 65,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37253,7 +37255,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 71,
+      "puntuacion": 73,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -104733,7 +104735,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 52,
+      "puntuacion": 54,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -111721,7 +111723,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 39,
+      "puntuacion": 40,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -112077,7 +112079,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 77,
+      "puntuacion": 78,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -112429,7 +112431,7 @@
       "exec": "local",
       "setup": "hard",
       "complejidad": 3,
-      "puntuacion": 76,
+      "puntuacion": 77,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -113033,7 +113035,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 54,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -113142,7 +113144,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 75,
+      "puntuacion": 76,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -113258,7 +113260,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 3,
-      "puntuacion": 56,
+      "puntuacion": 57,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -113959,7 +113961,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 59,
+      "puntuacion": 60,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -114319,7 +114321,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 49,
+      "puntuacion": 50,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -114437,7 +114439,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -114556,7 +114558,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 48,
+      "puntuacion": 50,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -115009,6 +115011,127 @@
       "alt": []
     },
     {
+      "id": "vinyl",
+      "name": "vinyl",
+      "cat": 26,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 42,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "simulación",
+        "audio",
+        "webgl",
+        "física"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Demostración en el navegador y consulta del código.",
+        "api_note": "La demostración funciona sin clave de API ni cuenta.",
+        "subscription_note": "El repositorio no documenta integración con Claude Code, Codex o Antigravity.",
+        "local_note": "El navegador ejecuta la simulación sin modelo de IA.",
+        "cost_note": "Demostración pública gratuita y código MIT. Las grabaciones conservan licencias propias.",
+        "hardware_note": "Navegador con WebGL2 y Web Audio. Node.js 22 o posterior para compilar y probar el código.",
+        "checked_at": "2026-12-18",
+        "review": "documented",
+        "sources": [
+          "https://github.com/rauchg/vinyl/blob/main/README.md",
+          "https://vinyl-gl.vercel.app/",
+          "https://github.com/rauchg/vinyl/blob/main/package.json",
+          "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+          "https://github.com/rauchg/vinyl/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "ready_app",
+        "prerequisites": [
+          "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+        ],
+        "steps": [
+          "Abre la demostración pública en un navegador con WebGL2 y Web Audio.",
+          "Pulsa Controls para desplegar los ajustes y la vista del surco.",
+          "Cambia un solo ajuste y observa el valor del control. Si quieres oír el resultado, inicia la reproducción desde la demostración.",
+          "Si quieres modificar el código, abre la sección Running it del README. La compilación usa Node.js 22 o posterior y la demo pública se consulta directamente."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://vinyl-gl.vercel.app/",
+        "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+        "checked_at": "2026-12-18",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre la demostración y pulsa Controls.",
+        "success": "Aparecen los deslizadores de ajuste y la vista gráfica del surco.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-18",
+        "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+        "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1",
+        "previous_category": [
+          26,
+          "simulacion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se consultaron el origen, el manifiesto sin dependencias declaradas, la licencia y los avisos. Se verificó la apertura de los controles de la demostración en Chromium.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "desc": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "stack": "JavaScript, package.json",
+      "repo": "https://github.com/rauchg/vinyl",
+      "install": "Seguir la instalación original: https://github.com/rauchg/vinyl/blob/main/README.md",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Quieres observar la física de un tocadiscos o estudiar una demostración que combina gráficos y audio en tiempo real.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "three.js",
+        "audacity",
+        "ffmpeg"
+      ],
+      "alt": []
+    },
+    {
       "id": "warp",
       "name": "warp",
       "cat": 26,
@@ -115016,7 +115139,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 68,
+      "puntuacion": 69,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -115141,7 +115264,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 46,
+      "puntuacion": 47,
       "grupo": null,
       "mcp": false,
       "prov": [],

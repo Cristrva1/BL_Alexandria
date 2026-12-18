@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15",
-  "title": "Índice IA — 990 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-18",
+  "title": "Índice IA — 991 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 990,
+    "repos": 991,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -5076,12 +5076,14 @@
           "Añade una skill o plugin por necesidad y verifica que se carga.",
           "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
           "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.",
-          "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios."
+          "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
+          "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene."
         ],
         "limits": [
           "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
-          "Claude Academy ofrece material gratuito. La inscripción a un examen o el acceso a Claude Code tienen requisitos propios.",
-          "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto."
+          "Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.",
+          "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.",
+          "Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones."
         ],
         "sources": [
           {
@@ -5103,6 +5105,21 @@
             "title": "Notas oficiales de Claude Code 2.1.335",
             "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Claude Academy, costes e insignias",
+            "url": "https://academy.claude.com/help",
+            "checked_at": "2026-12-18"
+          },
+          {
+            "title": "Anthropic, skill claude-api y flujos de evaluación",
+            "url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
+            "checked_at": "2026-12-18"
+          },
+          {
+            "title": "Claude, diseño y mejora iterativa de evaluaciones",
+            "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+            "checked_at": "2026-12-18"
           }
         ],
         "repo_ids": [
@@ -5118,6 +5135,20 @@
             "where": "En Claude Code, dentro de una copia del proyecto de prueba",
             "effect": "Busca decisiones de implementación para modelos anteriores, como límites de bucle o manejo del contexto. Propone cambios en forma de diff para que los revises.",
             "source": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+          },
+          {
+            "title": "Diseñar una evaluación reproducible",
+            "text": "/claude-api build-eval",
+            "where": "En Claude Code con la skill claude-api actual, dentro de una copia del proyecto",
+            "effect": "Ayuda a definir las entradas, el criterio de puntuación y el coste de la prueba antes de preparar la evaluación.",
+            "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+          },
+          {
+            "title": "Mejorar a partir de una evaluación",
+            "text": "/claude-api hillclimb",
+            "where": "En Claude Code con la skill claude-api y una evaluación que ya se puede ejecutar",
+            "effect": "Propone ajustes y compara los resultados con conjuntos reservados según el presupuesto y el alcance aprobados.",
+            "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
           }
         ]
       },
@@ -9071,6 +9102,46 @@
           "Agents Course"
         ],
         "commands": []
+      },
+      {
+        "id": "stanford-cs329z",
+        "name": "Stanford CS329Z: diseñar y evaluar agentes de IA",
+        "group": "aprendizaje",
+        "kind": "Curso público",
+        "summary": "Temario universitario con materiales sobre herramientas, memoria, recuperación de documentos y evaluación de sistemas con agentes.",
+        "prepare": [
+          "Navegador y una hoja para el primer ejercicio.",
+          "Para las prácticas completas, conviene saber programar y tener nociones de modelos de lenguaje."
+        ],
+        "steps": [
+          "Abre Class Schedule y busca Foundations & Landscape. Consulta las diapositivas de la primera clase.",
+          "Dibuja un asistente para buscar horarios en dos documentos ficticios. Marca dónde lee, qué evidencia devuelve y cuándo debe pedir aclaración.",
+          "Escribe tres pruebas breves. Incluye una pregunta con respuesta, una sin datos suficientes y una con horarios en conflicto."
+        ],
+        "verify": "El esquema indica qué herramienta usa y tus tres pruebas describen qué respuesta aceptarías en cada caso.",
+        "access": "Temario y materiales marcados como públicos en el calendario. El ejercicio inicial se hace a mano y sin iniciar sesión.",
+        "cost": "La consulta de los recursos abiertos y el primer ejercicio son gratuitos. Algunas prácticas de programación pueden usar cómputo o APIs con sus propias condiciones.",
+        "improve": [
+          "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa."
+        ],
+        "limits": [
+          "Material principalmente en inglés. La actividad inicial es una práctica de Alexandría. El acceso público a los materiales no concede inscripción ni crédito universitario."
+        ],
+        "sources": [
+          {
+            "title": "Temario y materiales oficiales de Stanford",
+            "url": "https://cs329z.stanford.edu/",
+            "checked_at": "2026-12-18"
+          }
+        ],
+        "repo_ids": [],
+        "aliases": [
+          "Stanford Engineering AI Agents",
+          "CS 329Z",
+          "diseño de agentes",
+          "evaluación de agentes"
+        ],
+        "commands": []
       }
     ],
     "prompts": [
@@ -12535,10 +12606,11 @@
           "Instala Modern Web Guidance en tu proyecto front-end antes de pedir componentes al agente.",
           "Define el objetivo Baseline del proyecto para que proponga alternativas compatibles.",
           "Usa su skill de refactorización o su escáner para detectar código heredado y modernizarlo.",
-          "Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador."
+          "Combínalo con Chrome DevTools MCP para que el agente compruebe el resultado en el navegador.",
+          "Para revisar una app existente, abre la carpeta de prueba y ejecuta el análisis de patrones antiguos indicado abajo. Abre la guía del primer hallazgo y comprueba en qué navegadores puedes usar la alternativa. Guarda tu lista de candidatos antes de cambiar el código."
         ],
         "why": "Menos JavaScript propio suele dar páginas más rápidas, accesibles y fáciles de mantener.",
-        "caution": "Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior.",
+        "caution": "Las mejoras que publica el proyecto en su panel de evaluaciones son mediciones propias, no independientes. El instalador requiere Node.js 22 o posterior. El analizador cubre una selección de patrones de las guías. Usa sus resultados para priorizar una revisión manual.",
         "tools": [
           "Modern Web Guidance",
           "Chrome DevTools MCP",
@@ -12556,6 +12628,10 @@
           {
             "title": "Repositorio de Modern Web Guidance",
             "url": "https://github.com/GoogleChrome/modern-web-guidance"
+          },
+          {
+            "title": "Modern Web Guidance 1.0, alcance del analizador",
+            "url": "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.0"
           }
         ],
         "commands": [
@@ -15128,7 +15204,8 @@
         "steps": [
           "Busca el negocio en Google Maps y abre su ficha. Anota si el teléfono, los horarios, el enlace web y la categoría coinciden con la información del negocio.",
           "Si administras el negocio, abre el Perfil de Empresa y revisa si está verificado. Corrige primero un dato que cambiaría la decisión de un cliente, como el horario del sábado.",
-          "Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto."
+          "Cuando se publique la actualización, abre la ficha pública desde otro navegador o teléfono. Comprueba que se ve el dato nuevo y que el enlace abre el sitio correcto.",
+          "Si alguien ofrece garantizar el primer lugar, abre la ayuda de Google y revisa los factores de búsqueda local. Para seguir tu trabajo, guarda la consulta, la fecha y la ubicación aproximada desde la que revisaste la ficha."
         ],
         "why": "Una ficha coherente ayuda a decidir si visitar o contactar el negocio y facilita corregir datos que Google puede mostrar en Maps y en la búsqueda.",
         "caution": "La posición en búsquedas locales puede cambiar por relevancia, distancia y notoriedad. Confirma las políticas de Google antes de editar un perfil.",
@@ -15142,6 +15219,42 @@
           {
             "title": "Ayuda de Google, mejorar el posicionamiento local",
             "url": "https://support.google.com/business/answer/7091?hl=es"
+          }
+        ],
+        "repo_ids": []
+      },
+      {
+        "id": "revisar-pr-grande-por-recorridos",
+        "title": "Revisar un cambio grande siguiendo un recorrido",
+        "area": "lanzar",
+        "kind": "Técnica",
+        "level": "intermedio",
+        "summary": "Divide una revisión de GitHub en recorridos que puedas entender y comprobar antes de decidir si integras el cambio.",
+        "steps": [
+          "Lee el objetivo de la propuesta y elige un recorrido visible. Para un formulario ficticio, empieza por guardar y volver a abrir el dato.",
+          "Abre Files changed. Localiza qué cambió en la pantalla, dónde se guarda el dato y qué prueba comprueba el resultado. Marca cada archivo como Viewed después de entenderlo.",
+          "Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia."
+        ],
+        "why": "Da un orden de lectura a cambios que mezclan interfaz, datos y pruebas. Deja comprobaciones claras para otra persona.",
+        "caution": "Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.",
+        "tools": [
+          "GitHub",
+          "Git"
+        ],
+        "github": [],
+        "commands": [],
+        "sources": [
+          {
+            "title": "GitHub, revisar cambios y marcar archivos como vistos",
+            "url": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+          },
+          {
+            "title": "Ejemplo de recorrido de un repositorio de Google Cloud",
+            "url": "https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough"
+          },
+          {
+            "title": "Cursor, criterios observables y evidencia",
+            "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md"
           }
         ],
         "repo_ids": []
@@ -17941,9 +18054,10 @@
               "planck-js",
               "react-three-rapier",
               "robotics-antigravity-plugin",
+              "vinyl",
               "warp"
             ],
-            "count": 7
+            "count": 8
           },
           {
             "id": "av-preproduccion",
@@ -18129,6 +18243,7 @@
           "video2threejs",
           "videofy-minimal",
           "videolingo",
+          "vinyl",
           "voxcpm",
           "wan2-2",
           "wan2gp",
@@ -18138,7 +18253,7 @@
           "whisperx",
           "yue"
         ],
-        "count": 126
+        "count": 127
       },
       {
         "id": "trading",
@@ -29648,7 +29763,7 @@
           "title": "Física y simulación"
         }
       ],
-      "count": 32,
+      "count": 33,
       "starters": [
         "blender",
         "freecad",
@@ -50356,7 +50471,7 @@
       "homepage": "https://eve.dev",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 63.0,
+        "puntuacion": 65.0,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -50364,8 +50479,7 @@
         "nombre": "Intermedio",
         "motivos": [
           "preparación media",
-          "requiere programar con él",
-          "requiere clave de API"
+          "requiere programar con él"
         ],
         "origen": "auto"
       },
@@ -82069,7 +82183,7 @@
       "homepage": "https://open-codereview.ai",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 71.2,
+        "puntuacion": 73.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -115701,6 +115815,7 @@
         "video-use",
         "videofy-minimal",
         "videolingo",
+        "vinyl",
         "omnivoice-studio",
         "voxcpm",
         "whisper-cpp"
@@ -218055,15 +218170,14 @@
       "homepage": "https://portkey.ai/features/ai-gateway",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.5,
+        "puntuacion": 53.5,
         "fecha": "2026-11-26"
       },
       "complejidad": {
         "nivel": 3,
         "nombre": "Avanzado",
         "motivos": [
-          "preparación pesada",
-          "requiere clave de API"
+          "preparación pesada"
         ],
         "origen": "auto"
       },
@@ -232520,7 +232634,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.6,
+        "puntuacion": 62.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -232543,21 +232657,21 @@
           {
             "id": "motion",
             "posicion": 1,
-            "puntuacion": 77.2,
+            "puntuacion": 77.3,
             "papel": "recomendado",
             "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
           },
           {
             "id": "animejs",
             "posicion": 2,
-            "puntuacion": 62.6,
+            "puntuacion": 62.8,
             "papel": "alternativa",
             "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
           },
           {
             "id": "gsap",
             "posicion": 3,
-            "puntuacion": 53.0,
+            "puntuacion": 53.2,
             "papel": "alternativa",
             "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
           }
@@ -232797,7 +232911,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 39.3,
+        "puntuacion": 39.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -233017,7 +233131,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.2,
+        "puntuacion": 67.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -233040,21 +233154,21 @@
           {
             "id": "three.js",
             "posicion": 1,
-            "puntuacion": 69.8,
+            "puntuacion": 69.9,
             "papel": "recomendado",
             "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
           },
           {
             "id": "babylonjs",
             "posicion": 2,
-            "puntuacion": 67.2,
+            "puntuacion": 67.4,
             "papel": "alternativa",
             "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
           },
           {
             "id": "playcanvas",
             "posicion": 3,
-            "puntuacion": 66.3,
+            "puntuacion": 66.5,
             "papel": "alternativa",
             "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
           }
@@ -233278,7 +233392,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.9,
+        "puntuacion": 66.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -233301,14 +233415,14 @@
           {
             "id": "godot",
             "posicion": 1,
-            "puntuacion": 77.6,
+            "puntuacion": 77.7,
             "papel": "recomendado",
             "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas."
           },
           {
             "id": "bevy",
             "posicion": 2,
-            "puntuacion": 65.9,
+            "puntuacion": 66.0,
             "papel": "alternativa",
             "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS."
           }
@@ -233526,7 +233640,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.4,
+        "puntuacion": 77.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -233779,7 +233893,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.7,
+        "puntuacion": 69.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -233994,7 +234108,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.5,
+        "puntuacion": 71.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -234207,7 +234321,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.4,
+        "puntuacion": 76.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -234420,7 +234534,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.6,
+        "puntuacion": 77.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -234442,14 +234556,14 @@
           {
             "id": "godot",
             "posicion": 1,
-            "puntuacion": 77.6,
+            "puntuacion": 77.7,
             "papel": "recomendado",
             "cuando": "Si quieres hacer un juego 2D o 3D con editor visual, scripts en GDScript o C# y exportación a varias plataformas."
           },
           {
             "id": "bevy",
             "posicion": 2,
-            "puntuacion": 65.9,
+            "puntuacion": 66.0,
             "papel": "alternativa",
             "cuando": "Si programas en Rust y prefieres construir el juego o la simulación por código con arquitectura ECS."
           }
@@ -234671,7 +234785,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.0,
+        "puntuacion": 53.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -234694,21 +234808,21 @@
           {
             "id": "motion",
             "posicion": 1,
-            "puntuacion": 77.2,
+            "puntuacion": 77.3,
             "papel": "recomendado",
             "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
           },
           {
             "id": "animejs",
             "posicion": 2,
-            "puntuacion": 62.6,
+            "puntuacion": 62.8,
             "papel": "alternativa",
             "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
           },
           {
             "id": "gsap",
             "posicion": 3,
-            "puntuacion": 53.0,
+            "puntuacion": 53.2,
             "papel": "alternativa",
             "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
           }
@@ -234958,7 +235072,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.0,
+        "puntuacion": 64.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -235214,7 +235328,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.2,
+        "puntuacion": 77.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -235237,21 +235351,21 @@
           {
             "id": "motion",
             "posicion": 1,
-            "puntuacion": 77.2,
+            "puntuacion": 77.3,
             "papel": "recomendado",
             "cuando": "Si tu proyecto usa React o Vue y quieres animar componentes, transiciones y gestos con props declarativas."
           },
           {
             "id": "animejs",
             "posicion": 2,
-            "puntuacion": 62.6,
+            "puntuacion": 62.8,
             "papel": "alternativa",
             "cuando": "Si animas DOM, SVG u objetos JavaScript sin depender de React y quieres una librería MIT ligera."
           },
           {
             "id": "gsap",
             "posicion": 3,
-            "puntuacion": 53.0,
+            "puntuacion": 53.2,
             "papel": "alternativa",
             "cuando": "Si necesitas secuencias largas y sincronizadas o animaciones ligadas al scroll con ScrollTrigger, y aceptas su licencia propia no OSI."
           }
@@ -235460,7 +235574,7 @@
       "homepage": "",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 54.1,
+        "puntuacion": 55.8,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -235658,7 +235772,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.3,
+        "puntuacion": 75.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -235849,7 +235963,7 @@
       "homepage": "https://open-reality.io/mcp",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.3,
+        "puntuacion": 56.6,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -236049,7 +236163,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.2,
+        "puntuacion": 60.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -236264,7 +236378,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 44.2,
+        "puntuacion": 44.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -236484,7 +236598,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.9,
+        "puntuacion": 48.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -236717,7 +236831,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.9,
+        "puntuacion": 64.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -236943,7 +237057,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.6,
+        "puntuacion": 71.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -237165,7 +237279,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.4,
+        "puntuacion": 60.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -237383,7 +237497,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.3,
+        "puntuacion": 66.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -237406,21 +237520,21 @@
           {
             "id": "three.js",
             "posicion": 1,
-            "puntuacion": 69.8,
+            "puntuacion": 69.9,
             "papel": "recomendado",
             "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
           },
           {
             "id": "babylonjs",
             "posicion": 2,
-            "puntuacion": 67.2,
+            "puntuacion": 67.4,
             "papel": "alternativa",
             "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
           },
           {
             "id": "playcanvas",
             "posicion": 3,
-            "puntuacion": 66.3,
+            "puntuacion": 66.5,
             "papel": "alternativa",
             "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
           }
@@ -237658,7 +237772,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.2,
+        "puntuacion": 77.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -237879,7 +237993,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.3,
+        "puntuacion": 49.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -238094,7 +238208,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.4,
+        "puntuacion": 57.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -238281,7 +238395,7 @@
       "homepage": "https://deepmind.google/models/gemini-robotics/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 48.3,
+        "puntuacion": 50.4,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -238483,7 +238597,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.8,
+        "puntuacion": 49.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -238718,7 +238832,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.8,
+        "puntuacion": 69.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -238742,21 +238856,21 @@
           {
             "id": "three.js",
             "posicion": 1,
-            "puntuacion": 69.8,
+            "puntuacion": 69.9,
             "papel": "recomendado",
             "cuando": "Si quieres añadir una escena o visualización 3D a una web y apoyarte en su amplia colección de ejemplos."
           },
           {
             "id": "babylonjs",
             "posicion": 2,
-            "puntuacion": 67.2,
+            "puntuacion": 67.4,
             "papel": "alternativa",
             "cuando": "Si haces un juego o una experiencia XR en el navegador y quieres física, materiales PBR y editor de nodos dentro del motor."
           },
           {
             "id": "playcanvas",
             "posicion": 3,
-            "puntuacion": 66.3,
+            "puntuacion": 66.5,
             "papel": "alternativa",
             "cuando": "Si haces juegos o configuradores 3D para la web y quieres un motor con edición visual y soporte de Gaussian splats."
           }
@@ -238843,6 +238957,7 @@
         "regl",
         "tfjs-models",
         "threejs-game-skills",
+        "vinyl",
         "webgl-noise",
         "webodm",
         "zdog"
@@ -238979,7 +239094,7 @@
       "homepage": "",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 34.6,
+        "puntuacion": 34.8,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -239037,6 +239152,221 @@
         "av-3d"
       ],
       "discovery_text": " Producción audiovisual produccion audiovisual multimedia contenido audiovisual Modelado y animación 3D"
+    },
+    {
+      "id": "vinyl",
+      "name": "vinyl",
+      "cat": 26,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "simulación",
+        "audio",
+        "webgl",
+        "física"
+      ],
+      "one": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "desc": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "choose_if": "Quieres observar la física de un tocadiscos o estudiar una demostración que combina gráficos y audio en tiempo real.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "three.js",
+        "audacity",
+        "ffmpeg"
+      ],
+      "alt": [],
+      "stack": "JavaScript, package.json",
+      "repo_url": "https://github.com/rauchg/vinyl",
+      "doc": "human/fichas/vinyl.md",
+      "agent_tools": [],
+      "sub": "simulacion",
+      "how": "Calcula el contacto de la aguja con el surco y usa Web Audio y WebGL2 para representar el sonido y el movimiento.",
+      "why": "Usos propuestos: Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.; Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio..",
+      "cases": [
+        "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+        "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio."
+      ],
+      "gh": "rauchg/vinyl",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Si reutilizas una grabación incluida, revisa los créditos y la licencia de esa grabación antes de compartirla.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "ready_app",
+        "prerequisites": [
+          "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+        ],
+        "steps": [
+          "Abre la demostración pública en un navegador con WebGL2 y Web Audio.",
+          "Pulsa Controls para desplegar los ajustes y la vista del surco.",
+          "Cambia un solo ajuste y observa el valor del control. Si quieres oír el resultado, inicia la reproducción desde la demostración.",
+          "Si quieres modificar el código, abre la sección Running it del README. La compilación usa Node.js 22 o posterior y la demo pública se consulta directamente."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://vinyl-gl.vercel.app/",
+        "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+        "checked_at": "2026-12-18",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre la demostración y pulsa Controls.",
+        "success": "Aparecen los deslizadores de ajuste y la vista gráfica del surco.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Mostrar cómo un tocadiscos convierte el movimiento de la aguja en sonido en una clase de física.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Estudiar un ejemplo de WebGL2 que dibuja una simulación sincronizada con audio.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-18",
+        "source": "https://github.com/rauchg/vinyl/blob/main/README.md",
+        "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1",
+        "previous_category": [
+          26,
+          "simulacion"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se consultaron el origen, el manifiesto sin dependencias declaradas, la licencia y los avisos. Se verificó la apertura de los controles de la demostración en Chromium.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Demostración en el navegador y consulta del código.",
+        "api_note": "La demostración funciona sin clave de API ni cuenta.",
+        "subscription_note": "El repositorio no documenta integración con Claude Code, Codex o Antigravity.",
+        "local_note": "El navegador ejecuta la simulación sin modelo de IA.",
+        "cost_note": "Demostración pública gratuita y código MIT. Las grabaciones conservan licencias propias.",
+        "hardware_note": "Navegador con WebGL2 y Web Audio. Node.js 22 o posterior para compilar y probar el código.",
+        "checked_at": "2026-12-18",
+        "review": "documented",
+        "sources": [
+          "https://github.com/rauchg/vinyl/blob/main/README.md",
+          "https://vinyl-gl.vercel.app/",
+          "https://github.com/rauchg/vinyl/blob/main/package.json",
+          "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+          "https://github.com/rauchg/vinyl/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "9fe85c27dab61b7e4c852616d404125d8f5b6cd1"
+      },
+      "routes": [
+        "no_api"
+      ],
+      "goals": [
+        "programar"
+      ],
+      "added_at": "2026-12-18",
+      "status": "",
+      "pick": false,
+      "stars": 170,
+      "license": "MIT",
+      "homepage": "https://vinyl-gl.vercel.app",
+      "combina_con": [
+        {
+          "id": "three.js",
+          "motivo": "Sirve para llevar las ideas de gráficos interactivos a otra escena tridimensional propia."
+        },
+        {
+          "id": "audacity",
+          "motivo": "Permite preparar un fragmento de audio propio antes de probarlo en el simulador."
+        },
+        {
+          "id": "ffmpeg",
+          "motivo": "El repositorio lo requiere al reconstruir los discos incluidos a partir de archivos de audio."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 42.5,
+        "fecha": "2026-12-18"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "preparación sencilla",
+          "app o instalador listo para usar"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Un demostrador de física interactiva con un tocadiscos que se puede explorar en el navegador.",
+      "que_hace": "Permite ver el surco, ajustar parámetros del tocadiscos y experimentar con pistas incluidas en la demostración.",
+      "como_lo_hace": "El modelo simula la aguja, el brazo y las imperfecciones de un disco. Un hilo de audio calcula la señal y el navegador dibuja los surcos en 3D.",
+      "descripcion_fuentes": [
+        "https://github.com/rauchg/vinyl/blob/main/README.md",
+        "https://vinyl-gl.vercel.app/",
+        "https://github.com/rauchg/vinyl/blob/main/package.json",
+        "https://github.com/rauchg/vinyl/blob/main/LICENSE",
+        "https://github.com/rauchg/vinyl/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-18",
+        "checked_at": "2026-12-18",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "rauchg/vinyl",
+        "archived": false,
+        "pushed_at": "2026-11-08",
+        "license": "MIT",
+        "primary_language": "JavaScript",
+        "checked_at": "2026-12-18"
+      },
+      "lead": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "body": "Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido.",
+      "install": {
+        "command": "Seguir la instalación original: https://github.com/rauchg/vinyl/blob/main/README.md",
+        "confidence": "clone",
+        "note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "three.js",
+          "label": "three.js"
+        },
+        {
+          "id": "audacity",
+          "label": "audacity"
+        },
+        {
+          "id": "ffmpeg",
+          "label": "ffmpeg"
+        }
+      ],
+      "areas": [
+        "audiovisual"
+      ],
+      "topics": [
+        "av-simulacion"
+      ],
+      "discovery_text": " Producción audiovisual produccion audiovisual multimedia contenido audiovisual Física y simulación"
     },
     {
       "id": "warp",
@@ -239200,7 +239530,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.3,
+        "puntuacion": 69.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -239418,7 +239748,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 46.5,
+        "puntuacion": 46.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -239647,7 +239977,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 45.6,
+        "puntuacion": 45.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -254333,6 +254663,9 @@
           "id": "openwhispr",
           "label": "openwhispr"
         }
+      ],
+      "used_by": [
+        "vinyl"
       ],
       "areas": [
         "audiovisual"
@@ -278004,7 +278337,7 @@
     },
     "3/ts": {
       "file": "llm/categoria-3-ts.md",
-      "tokens": 3563,
+      "tokens": 3556,
       "parts": []
     },
     "3/visual": {
@@ -278019,7 +278352,7 @@
     },
     "3": {
       "file": "llm/categoria-3.md",
-      "tokens": 17942,
+      "tokens": 17936,
       "parts": []
     },
     "4/crawlers": {
@@ -278528,7 +278861,7 @@
     },
     "23/serving": {
       "file": "llm/categoria-23-serving.md",
-      "tokens": 5668,
+      "tokens": 5661,
       "parts": []
     },
     "23/tokens": {
@@ -278543,7 +278876,7 @@
     },
     "23": {
       "file": "llm/categoria-23.md",
-      "tokens": 14731,
+      "tokens": 14725,
       "parts": []
     },
     "24/entrenamiento": {
@@ -278588,12 +278921,12 @@
     },
     "26/simulacion": {
       "file": "llm/categoria-26-simulacion.md",
-      "tokens": 3534,
+      "tokens": 3838,
       "parts": []
     },
     "26": {
       "file": "llm/categoria-26.md",
-      "tokens": 13721,
+      "tokens": 14028,
       "parts": []
     },
     "27/skills": {

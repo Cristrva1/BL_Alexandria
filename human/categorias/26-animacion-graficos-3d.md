@@ -4,7 +4,7 @@
 
 Animación web, motores gráficos, modelado y renderizado 3D. Una librería se integra en una aplicación; un editor se utiliza directamente. Consulta el formato de entrada y el equipo necesario.
 
-32 repos · 3 secciones
+33 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Animación y 3D](#animación-y-3d) — 14 repos
 - [Creación, renderizado y animación 3D](#creación-renderizado-y-animación-3d) — 11 repos
-- [Física y simulación](#física-y-simulación) — 7 repos
+- [Física y simulación](#física-y-simulación) — 8 repos
 
 ## Animación y 3D
 
@@ -66,6 +66,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [react-three-rapier](../fichas/react-three-rapier.md) | Integración del motor de física Rapier con React Three Fiber para añadir simulación a escenas tridimensionales. | Tu objetivo encaja con estos ejemplos: Crear una escena física React; Prototipar interacción con objetos 3D | Sin clave propia de API de IA en la ruta básica |
 | [MotionBricks](../fichas/motionbricks.md) | Genera movimiento de personajes a partir de poses y objetivos mediante modelos locales y una escena de demostración. | quieres estudiar el paso entre dos poses de un personaje en una escena de prueba | Sin clave propia de API de IA en la ruta básica |
 | [Robotics for Antigravity](../fichas/robotics-antigravity-plugin.md) | Añade a Antigravity instrucciones para crear, probar y observar escenas de robótica con flujos como la simulación en MuJoCo. | quieres comparar dos recorridos en un simulador y revisar las herramientas que pide el ejercicio | Depende de la ruta elegida |
+| [vinyl](../fichas/vinyl.md) | Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido. | Quieres observar la física de un tocadiscos o estudiar una demostración que combina gráficos y audio en tiempo real. | Sin clave propia de API de IA en la ruta básica |
 
 ## Recetas relacionadas
 
