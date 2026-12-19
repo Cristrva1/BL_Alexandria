@@ -622,6 +622,12 @@
      "motivo": "Combinación recíproca: elephant-goldfish-model lo enlaza como «Revisar con ojos frescos las especificaciones que genera Spec Kit (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde elephant-goldfish-model: Genera la especificación y pásala por `egm-review`.",
      "reciproca_de": "elephant-goldfish-model"
+    },
+    {
+     "id": "tla-ts",
+     "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Ayuda a expresar qué regla debe conservar el sistema antes de traducirla a un modelo».",
+     "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+     "reciproca_de": "tla-ts"
     }
    ],
    "notas": "Alternativas (elige una): bmad-method, claude-task-master.",

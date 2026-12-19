@@ -35,6 +35,7 @@ Ejecuta los módulos de prueba y compara el resultado observado con lo que afirm
 | [SonarQube Community Build](sonarqube.md) | Combina pruebas de comportamiento con un informe sobre calidad del código. | Comprueba Vitest en local antes de configurar un análisis de calidad en CI. |
 | [Knip](knip.md) | Combinación recíproca: Knip lo enlaza como «Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante». | Orden indicado desde Knip: Ejecuta las pruebas antes y después de cada retiro. |
 | [dependency-cruiser](dependency-cruiser.md) | Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación». | Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones. |
+| [TLA-ts](tla-ts.md) | Combinación recíproca: TLA-ts lo enlaza como «Comprueba casos de ejecución del código que complementan las propiedades del modelo». | Orden indicado desde TLA-ts: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-12-08 · última versión publicada v5.1.2 (2026-11-25) · licencia declarada MIT (consultado el 2026-12-08).
 

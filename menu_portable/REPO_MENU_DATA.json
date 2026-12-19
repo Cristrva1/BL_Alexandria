@@ -47,7 +47,7 @@
     {
       "num": 7,
       "title": "Entender código y comprobar su calidad",
-      "count": 31
+      "count": 32
     },
     {
       "num": 8,
@@ -5940,11 +5940,12 @@
             "ruff",
             "sonarqube",
             "swe-bench",
+            "tla-ts",
             "tree-sitter",
             "trufflehog",
             "vitest"
           ],
-          "count": 31
+          "count": 32
         },
         {
           "id": "dev-infra",
@@ -6228,6 +6229,7 @@
         "t3code",
         "tailcat",
         "tensorrt-llm",
+        "tla-ts",
         "toon-format",
         "traefik",
         "tree-sitter",
@@ -6239,7 +6241,7 @@
         "xinference",
         "zed"
       ],
-      "count": 117
+      "count": 118
     },
     {
       "id": "vision",
@@ -19711,7 +19713,8 @@
         "codex",
         "gemini-cli",
         "awesome-copilot",
-        "elephant-goldfish-model"
+        "elephant-goldfish-model",
+        "tla-ts"
       ],
       "alt": [
         "bmad-method",
@@ -35336,7 +35339,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 62,
+      "puntuacion": 63,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35456,7 +35459,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 73,
+      "puntuacion": 74,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -35951,7 +35954,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 55,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37023,7 +37026,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 64,
+      "puntuacion": 65,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -38551,6 +38554,131 @@
       "alt": []
     },
     {
+      "id": "tla-ts",
+      "name": "TLA-ts",
+      "cat": 7,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 50,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "TypeScript",
+        "TLA+",
+        "estados",
+        "calidad"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Demostración gratuita y CLI local para ejemplos pequeños de software.",
+        "api_note": "La primera prueba y la comprobación con la CLI no requieren una clave de IA.",
+        "subscription_note": "La documentación propone usar asistentes para preparar archivos. La herramienta se ejecuta como CLI y no documenta una integración de sesión con esos clientes.",
+        "local_note": "La traducción y la comprobación de estados no requieren un modelo de IA.",
+        "cost_note": "La demostración es pública. La licencia basada en MIT exige autorización previa para ciertos usos de entrenamiento o evaluación de IA y para ofrecer el software como servicio comercial.",
+        "hardware_note": "Navegador para la demostración. Node.js y npm para la ruta local. El repositorio fija Node 26.13.1 en la revisión de código consultada.",
+        "checked_at": "2026-12-19",
+        "review": "documented",
+        "sources": [
+          "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/README.md",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/LICENSE",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/.node-version",
+          "https://tla-ts.com/playground",
+          "https://github.com/aidenybai/tla-ts/actions/runs/50494531840",
+          "https://github.com/aidenybai/tla-ts/releases/tag/tla%400.0.22",
+          "https://www.npmjs.com/package/tla/v/0.0.22",
+          "https://github.com/aidenybai/tla-ts/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "856de4b10d90905d446c51064cf3da42af6badb5"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre Playground desde el navegador. Empieza con el ejemplo que ya trae de un contador de reacciones.",
+          "Busca la condición neverNegative en el editor. Después localiza el fragmento de la misma condición en la vista TLA+. Puedes empezar observando el ejemplo sin cuenta ni instalación.",
+          "Para la ruta local, instala Node.js y npm. Sigue la sección Install del README de la versión revisada y guarda su ejemplo como counter.ts en una carpeta de prueba.",
+          "Ejecuta el comando de entrada en esa carpeta. Revisa la propiedad comprobada y las acciones del ejemplo antes de aplicarlo a un proyecto mayor."
+        ],
+        "command": "npx tla counter.ts",
+        "command_status": "documented",
+        "entry_url": "https://tla-ts.com/playground",
+        "source": "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+        "checked_at": "2026-12-19",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre el ejemplo de Playground y busca neverNegative en los dos paneles.",
+        "success": "El panel TypeScript muestra la condición original y el panel TLA+ muestra el código generado para esa condición.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-19",
+        "source": "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+        "source_blob_sha": "856de4b10d90905d446c51064cf3da42af6badb5",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó la vista TypeScript y su representación TLA+ en Chromium. Se revisaron el paquete 0.0.22, su licencia y pruebas públicas de la CLI del mantenedor.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "desc": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "stack": "TLA, package.json",
+      "repo": "https://github.com/aidenybai/tla-ts",
+      "install": "npx tla counter.ts",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "spec-kit",
+        "vitest",
+        "e2e"
+      ],
+      "alt": []
+    },
+    {
       "id": "tree-sitter",
       "name": "tree-sitter",
       "cat": 7,
@@ -38904,7 +39032,8 @@
         "semgrep",
         "sonarqube",
         "knip",
-        "dependency-cruiser"
+        "dependency-cruiser",
+        "tla-ts"
       ],
       "alt": []
     },
@@ -132626,7 +132755,8 @@
       "combines_with": [
         "storybook",
         "ollama",
-        "codex"
+        "codex",
+        "tla-ts"
       ],
       "alt": [
         "playwright",

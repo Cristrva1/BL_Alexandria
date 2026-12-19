@@ -1,6 +1,6 @@
 # Alexandría para agentes · Metodologías y harness para agentes de código
 
-Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `metodologia`. 19 repos. Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 2 «Skills, plugins y métodos para agentes» › subcategoría `metodologia`. 19 repos. Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2&sub=metodologia · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -50,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla, se instala dentro de un agente (skill, plugin o MCP); Python y uv según la guía;  un agente con integración soportada; hardware prerequisites; API de IA: no; Python y uv según la guía; un agente con integración soportada.
 - **Instalación (documentada en la fuente; no ejecutada):** `git clone https://github.com/github/spec-kit.git` — fuente: https://github.github.io/spec-kit/install/air-gapped.html
 - **Primera prueba propuesta (no ejecutada):** Inicializa un proyecto de prueba y selecciona su integración antes de crear una especificación Éxito: El proyecto contiene el scaffolding y los comandos o skills de ese agente
-- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `awesome-copilot` [2/catalogos], `elephant-goldfish-model`
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `gemini-cli` [20/terminal], `awesome-copilot` [2/catalogos], `elephant-goldfish-model`, `tla-ts` [7/calidad]
 - **Alternativas:** `bmad-method`, `claude-task-master`
 - **Riesgos y avisos:** Alternativas (elige una): bmad-method, claude-task-master. La guía actual usa integration y claves claude, codex y agy; no reutilizar comandos de versiones antiguas sin comprobarlos.
 

@@ -19,6 +19,12 @@
     {
      "id": "codex",
      "motivo": "Puede preparar y revisar pruebas y ejecutar pasos del agente mediante el adaptador ACP documentado."
+    },
+    {
+     "id": "tla-ts",
+     "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Comprueba cómo se manifiestan en la interfaz los estados esperados del sistema».",
+     "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+     "reciproca_de": "tla-ts"
     }
    ],
    "fuentes": [

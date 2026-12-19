@@ -1507,7 +1507,8 @@
         "Limita el sistema: una escala de espaciado, una de tipografía y como mucho cinco variables de color.",
         "Pide revisar el diseño en anchos concretos (390, 768 y 1440 px) con una captura de cada uno.",
         "Declara qué no debe cambiar, como el orden de los campos o las llamadas a la API.",
-        "Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA."
+        "Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA.",
+        "Si pruebas el flujo de Taste Skill 2.6, incluye el ancho de 320 px y repite la misma acción en móvil y escritorio. Por ejemplo, abre un menú, elige una opción y confirma que el foco vuelve a un punto usable."
       ],
       "why": "Las restricciones concretas hacen que el resultado se pueda comprobar.",
       "caution": "Los valores de ejemplo (tres anchos, cinco variables de color) son un punto de partida: adáptalos a tu proyecto y comprueba las capturas tú mismo.",
@@ -1524,6 +1525,10 @@
         {
           "title": "Buenas prácticas de Claude Code: escribir un prompt específico",
           "url": "https://code.claude.com/docs/en/best-practices#write-a-specific-prompt"
+        },
+        {
+          "title": "Taste Skill 2.6, revisión en navegador y escritura de interfaz",
+          "url": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0"
         }
       ],
       "commands": []
@@ -3623,7 +3628,8 @@
         "Arma un conjunto de pruebas con pocos casos de referencia, una mayoría de peticiones reales sin datos personales y algunos casos escritos por quien creó la skill. Uber propone alrededor de 5 %, 80 % y 15 %.",
         "Califica también el recorrido: si el agente eligió las herramientas correctas y en el orden esperado. Una prueba que siempre pasa puede estar midiendo poco.",
         "Repite las mismas peticiones con la skill y sin ella, y pide a un juez que no sepa cuál es cuál que elija la mejor respuesta. Prueba también a quitar texto de la skill.",
-        "Reduce el coste: pasa a scripts los pasos que no varían, delega las búsquedas grandes en un subagente con un modelo más barato que devuelva un resumen corto y saca las esperas largas de la sesión principal."
+        "Reduce el coste: pasa a scripts los pasos que no varían, delega las búsquedas grandes en un subagente con un modelo más barato que devuelva un resumen corto y saca las esperas largas de la sesión principal.",
+        "Para comparar una skill, guarda por escrito la versión del modelo, la misma tarea y el criterio de aprobado antes de cada ronda. Comprueba también si la skill llegó a activarse. Registra por separado la puntuación, el consumo y el resultado de la prueba."
       ],
       "why": "Sabrás si una skill mejora el trabajo o solo añade instrucciones que el agente vuelve a leer, y pagar, en cada turno.",
       "caution": "Las cifras del artículo (más de 5.000 skills, un millón de invocaciones al mes y sus porcentajes de mejora) son de Uber y no se comprobaron de forma independiente. Usa datos sin información personal en las pruebas y cuenta el coste del modelo que actúa como juez.",
@@ -3648,6 +3654,10 @@
         {
           "title": "Skills en Claude Code",
           "url": "https://code.claude.com/docs/en/skills"
+        },
+        {
+          "title": "RELAI, diseño de evaluaciones y criterios fijos para comparar",
+          "url": "https://relai.ai/"
         }
       ],
       "commands": [],

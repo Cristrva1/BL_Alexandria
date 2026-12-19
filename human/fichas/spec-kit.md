@@ -35,6 +35,7 @@ CLI en Python 3.11+ instalada con uv (`uv tool install specify-cli`, luego `spec
 | [Gemini CLI](gemini-cli.md) | Integración `--integration gemini`. | Igual que arriba. |
 | [Awesome GitHub Copilot](awesome-copilot.md) | Combinación recíproca: Awesome GitHub Copilot lo enlaza como «Proceso de desarrollo guiado por especificaciones con integración para Copilot». | Orden indicado desde Awesome GitHub Copilot: `specify init <proyecto> --integration copilot`. |
 | [elephant-goldfish-model](elephant-goldfish-model.md) | Combinación recíproca: elephant-goldfish-model lo enlaza como «Revisar con ojos frescos las especificaciones que genera Spec Kit (combinación por arquitectura)». | Orden indicado desde elephant-goldfish-model: Genera la especificación y pásala por `egm-review`. |
+| [TLA-ts](tla-ts.md) | Combinación recíproca: TLA-ts lo enlaza como «Ayuda a expresar qué regla debe conservar el sistema antes de traducirla a un modelo». | Orden indicado desde TLA-ts: sin orden específico |
 
 **Notas:** Alternativas (elige una): bmad-method, claude-task-master.
 

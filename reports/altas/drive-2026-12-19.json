@@ -1,0 +1,43 @@
+{
+  "lote": "drive-2026-12-19",
+  "checked_at": "2026-12-19",
+  "added": [
+    {
+      "id": "tla-ts",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "aidenybai/tla-ts",
+      "github_id": 1434082742,
+      "stars": 948,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-19",
+      "archived": false,
+      "topics": [
+        "formal-verification",
+        "tlaplus",
+        "typescript"
+      ],
+      "homepage": "https://tla-ts.com/",
+      "default_branch": "main",
+      "language": "TLA",
+      "description": "Formally verified TypeScript"
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "spec-kit": [
+      "tla-ts"
+    ],
+    "vitest": [
+      "tla-ts"
+    ],
+    "e2e": [
+      "tla-ts"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

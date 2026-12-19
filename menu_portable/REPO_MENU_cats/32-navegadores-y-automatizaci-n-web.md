@@ -216,7 +216,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Ejecuta la prueba inicial en una app web local, seleccionando Skip for now al configurar el modelo.
 **Qué comprobar:** La terminal indica que pasó la comprobación del contenido visible de la portada.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `storybook`, `ollama`, `codex`
+**Combina con:** `storybook`, `ollama`, `codex`, `tla-ts`
 **Alternativas (elige una):** `playwright`, `webdriverio`
 
 ## `flaresolverr`

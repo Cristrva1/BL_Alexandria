@@ -34,6 +34,12 @@
      "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación».",
      "orden_instalacion": "Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones.",
      "reciproca_de": "dependency-cruiser"
+    },
+    {
+     "id": "tla-ts",
+     "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Comprueba casos de ejecución del código que complementan las propiedades del modelo».",
+     "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+     "reciproca_de": "tla-ts"
     }
    ],
    "fuentes": [

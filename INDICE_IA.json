@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 991 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 992 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -445,7 +445,7 @@
    "title": "Entender código y comprobar su calidad",
    "desc": "Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.",
    "file": "human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md",
-   "count": 31,
+   "count": 32,
    "subs": [
     {
      "key": "codigo",
@@ -10667,7 +10667,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 63,
    "complejidad": 1
   },
   {
@@ -28460,7 +28460,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 73,
+   "puntuacion": 74,
    "complejidad": 1
   },
   {
@@ -41390,7 +41390,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 64,
+   "puntuacion": 65,
    "complejidad": 1
   },
   {
@@ -41549,7 +41549,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -42029,6 +42029,44 @@
    ],
    "puntuacion": 42,
    "complejidad": 1
+  },
+  {
+   "id": "tla-ts",
+   "name": "TLA-ts",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "library",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "TypeScript",
+    "TLA+",
+    "estados",
+    "calidad"
+   ],
+   "stars": 948,
+   "gh": "aidenybai/tla-ts",
+   "lib": false,
+   "pick": false,
+   "one": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+   "alt": [],
+   "doc": "human/fichas/tla-ts.md",
+   "github_id": 1434082742,
+   "lang": "TLA",
+   "license": "Licencia propia basada en MIT",
+   "added_at": "2026-12-19",
+   "github_checked": "2026-12-19",
+   "goals": [
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 50,
+   "complejidad": 2
   }
  ],
  "discovery": {

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -45,8 +45,8 @@
    "titulo": "Metodologías y harness para agentes de código",
    "repos": 19,
    "archivo": "categoria-2-metodologia.md",
-   "caracteres": 34566,
-   "tokens_estimados": 9877
+   "caracteres": 34588,
+   "tokens_estimados": 9883
   },
   {
    "cat": 2,
@@ -54,8 +54,8 @@
    "titulo": "Skills, plugins y métodos para agentes",
    "repos": 35,
    "archivo": "categoria-2.md",
-   "caracteres": 61989,
-   "tokens_estimados": 17712
+   "caracteres": 62011,
+   "tokens_estimados": 17718
   },
   {
    "cat": 3,
@@ -232,10 +232,10 @@
    "cat": 7,
    "sub": "calidad",
    "titulo": "Calidad, seguridad y benchmarks de código",
-   "repos": 13,
+   "repos": 14,
    "archivo": "categoria-7-calidad.md",
-   "caracteres": 20565,
-   "tokens_estimados": 5876
+   "caracteres": 21878,
+   "tokens_estimados": 6251
   },
   {
    "cat": 7,
@@ -250,10 +250,10 @@
    "cat": 7,
    "sub": null,
    "titulo": "Entender código y comprobar su calidad",
-   "repos": 31,
+   "repos": 32,
    "archivo": "categoria-7.md",
-   "caracteres": 46697,
-   "tokens_estimados": 13343
+   "caracteres": 48020,
+   "tokens_estimados": 13721
   },
   {
    "cat": 8,
@@ -1349,8 +1349,8 @@
    "titulo": "Automatización y pruebas por código",
    "repos": 7,
    "archivo": "categoria-32-bibliotecas.md",
-   "caracteres": 13567,
-   "tokens_estimados": 3877
+   "caracteres": 13589,
+   "tokens_estimados": 3883
   },
   {
    "cat": 32,
@@ -1385,8 +1385,8 @@
    "titulo": "Navegadores y automatización web",
    "repos": 21,
    "archivo": "categoria-32.md",
-   "caracteres": 35915,
-   "tokens_estimados": 10262
+   "caracteres": 35937,
+   "tokens_estimados": 10268
   }
  ]
 }

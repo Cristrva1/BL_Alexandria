@@ -1,6 +1,6 @@
 # Alexandría para agentes · Navegadores y automatización web
 
-Categoría 32 completa (21 repos, 4 subcategorías). Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 32 completa (21 repos, 4 subcategorías). Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=32 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -127,7 +127,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, Cargo.toml, package.json; hardware prerequisites; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación (documentada en la fuente; no ejecutada):** `npx e2e init` — fuente: https://github.com/e2e-inc/e2e/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta la prueba inicial en una app web local, seleccionando Skip for now al configurar el modelo. Éxito: La terminal indica que pasó la comprobación del contenido visible de la portada.
-- **Combina con:** `storybook` [9/componentes], `ollama` [8/motores], `codex` [20/terminal]
+- **Combina con:** `storybook` [9/componentes], `ollama` [8/motores], `codex` [20/terminal], `tla-ts` [7/calidad]
 - **Alternativas:** `playwright`, `webdriverio`
 
 ### browser-use (`browser-use`)
