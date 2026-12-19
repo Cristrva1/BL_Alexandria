@@ -14,40 +14,45 @@ from repo_intelligence.analysis.curation import (
     merge_into_indices,
     resolve_enrich_targets,
     save_draft,
+    validate_local_id,
 )
-from repo_intelligence.core.io import read_json, read_yaml
+from repo_intelligence.core.io import read_json, read_yaml, replace_bytes
+from repo_intelligence.tools.process import Limits
 from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.extract.readme import find_readme
 
 
 def main() -> int:
-    root = Path.cwd()
-    paths = ProjectPaths.load(root)
+    paths = ProjectPaths.load()
+    root = paths.project_root
+    limit = Limits.load().max_bytes
     registry = read_yaml(paths.registry_file, {"repos": []})
     records = {r["id"]: r for r in registry.get("repos", []) if r.get("id")}
+    if len(records) != len(registry.get("repos", [])):
+        raise ValueError("Registro incompleto o con IDs repetidos")
     compact = read_json(root / "INDICE_IA.json", {})
     curated = {r["id"] for r in compact.get("repos", [])}
     targets = resolve_enrich_targets(list(records.keys()), curated, only_new=True, ids=None)
     print(f"new targets: {len(targets)}")
     for rid in targets:
+        validate_local_id(rid)
         rec = dict(records[rid])
+        rec.pop("readme", None)
         repo_path = Path(rec["path"])
         rm = find_readme(repo_path)
         dest = paths.extracted_dir / rid / "readme.md"
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        if rm and rm.exists():
-            dest.write_text(rm.read_text(encoding="utf-8", errors="ignore"), encoding="utf-8")
-            rec["readme"] = str(rm)
-            print(f"  extracted {rid}")
-        else:
-            dest.write_text("", encoding="utf-8")
-            print(f"  NO_README {rid}")
+        if rm and not dest.parent.is_symlink():
+            with rm.open("rb") as stream:
+                raw = stream.read(limit + 1)
+            if len(raw) <= limit and raw.strip():
+                replace_bytes(dest, raw)
+                rec["readme"] = str(rm)
         compact_idx, det_idx = _load_existing_indices(root)
         profile = build_profile(rec, paths)
         c_entry, d_entry = build_draft_entries(profile, compact_idx, det_idx.get("repos", {}))
         save_draft(root, rid, c_entry, d_entry, profile)
-        merge_into_indices(root, rid, c_entry, d_entry)
-        print(f"  merged {rid} cat={c_entry.get('cat')} role={c_entry.get('role')}")
+        if merge_into_indices(root, rid, c_entry, d_entry):
+            print("  borrador pendiente de revisión")
     print("done")
     return 0
 

@@ -1,8 +1,6 @@
 from __future__ import annotations
 
-import hashlib
 import json
-import os
 import tempfile
 from contextlib import contextmanager
 from pathlib import Path
@@ -22,6 +20,15 @@ def read_json(path: Path, default: Any) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def replace_bytes(path: Path, data: bytes) -> None:
+    """Instala un artefacto completo sin truncar la última copia si falla."""
+    ensure_parent(path)
+    with tempfile.TemporaryDirectory(prefix=".staged-", dir=path.parent) as tmp:
+        staged = Path(tmp) / "data"
+        staged.write_bytes(data)
+        staged.replace(path)
+
+
 def write_json(path: Path, data: Any) -> None:
     ensure_parent(path)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
@@ -38,17 +45,25 @@ def write_yaml(path: Path, data: Any) -> None:
     path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True), encoding="utf-8", newline="\n")
 
 
+class RecoveryRequired(ValueError):
+    """Una consulta debe dejar el lote intacto hasta la siguiente escritura."""
+
+
 @contextmanager
 def catalog_update(root: Path, *, recover: bool = True):
     """Serialize catalog writers and finish any previously prepared batch."""
     root = root.resolve()
-    key = hashlib.sha256(os.path.normcase(str(root)).encode()).hexdigest()
-    lock = FileLock(Path(tempfile.gettempdir()) / f"alexandria-{key}.lock", is_singleton=True)
+    # El lote es común a todos los escritores, incluso si usan TEMP distintos.
+    # En Unix el inode puede persistir. .gitignore ya reserva data/.alta-*.
+    lock_path = root / "data" / ".alta-catalogo.lock"
+    if lock_path.parent.resolve() != lock_path.parent or lock_path.is_symlink():
+        raise ValueError("Bloqueo de catálogo redirigido")
+    lock = FileLock(lock_path, is_singleton=True)
     with lock:
         pending = root / "data" / ".alta-pendiente"
         if pending.exists():
             if not recover:
-                raise ValueError("Lote pendiente de recuperación. Abre el catálogo antes de consultar.")
+                raise RecoveryRequired("Lote pendiente de recuperación. Abre el catálogo antes de consultar.")
             _finish_batch(root, pending)
         yield
 

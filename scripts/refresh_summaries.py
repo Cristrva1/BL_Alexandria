@@ -1,81 +1,59 @@
-"""Rewrite compact `one` and detalle `desc` from READMEs when the current text is junk or cut off.
-
-Does not touch choose_if / avoid_if / combines_with.
-"""
+"""Propón reparaciones de textos deficientes en borradores. Usa --apply para escribir el lote."""
 from __future__ import annotations
 
-import json
-import sys
-from collections import Counter
+import argparse
 from pathlib import Path
 
+from repo_intelligence.core.catalog import is_public_repo, read_indices
+from repo_intelligence.core.io import catalog_update, read_yaml, write_catalog_batch
 from repo_intelligence.core.paths import ProjectPaths
-from repo_intelligence.extract.readme import (
-    clip_sentence,
-    find_readme,
-    is_bad_summary,
-    read_readme_text,
-    summarize_readme,
-)
+from repo_intelligence.extract.readme import find_readme, is_bad_summary, read_readme_text, summarize_readme
 
 
-def _readme_for(rid: str, paths: ProjectPaths, repo_path: Path | None) -> str:
-    extracted = paths.extracted_dir / rid / "readme.md"
-    if extracted.exists():
-        try:
-            return extracted.read_text(encoding="utf-8", errors="ignore")
-        except OSError:
-            pass
-    if repo_path:
-        return read_readme_text(find_readme(repo_path))
-    return ""
-
-
-def recount(compact: dict) -> None:
-    counts = Counter(r.get("cat") for r in compact.get("repos", []))
-    for cat in compact.get("categories", []):
-        cat["count"] = counts.get(cat["num"], 0)
-    n = len(compact.get("repos", []))
-    compact.setdefault("meta", {})["title"] = f"Índice IA — {n} repos curados de IA y Automatización"
+def refresh(paths: ProjectPaths, *, apply: bool = False) -> list[tuple[int, str]]:
+    """Devuelve el número de fila y el campo. No registra texto de los clones."""
+    root = paths.project_root
+    with catalog_update(root, recover=apply):
+        compact, detail = read_indices(root)
+        records = read_yaml(paths.registry_file, {"repos": []})["repos"]
+        locations = {r["id"]: Path(r["path"]) for r in records}
+        if len(locations) != len(records):
+            raise ValueError("Registro con IDs duplicados")
+        changes = []
+        for row, entry in enumerate(compact["repos"], 1):
+            rid = entry["id"]
+            if not is_public_repo(entry) or not entry.get("borrador") or rid not in locations:
+                continue
+            card = detail["repos"][rid]
+            if any((card.get(key) or {}).get("status") not in (None, "draft", "pending")
+                   for key in ("editorial_review", "descripcion_revision")):
+                continue
+            # Un extracto anterior, por sí solo, no acredita el contenido ni su procedencia.
+            text = read_readme_text(find_readme(locations[rid]))
+            if not text:
+                continue
+            for dest, field, limit in ((entry, "one", 175), (card, "desc", 400)):
+                if not is_bad_summary(dest.get(field, "")):
+                    continue
+                candidate = summarize_readme(text, max_chars=limit).strip()
+                if 60 <= len(candidate) <= limit and not is_bad_summary(candidate):
+                    dest[field] = candidate
+                    changes.append((row, field))
+        if apply and changes:
+            write_catalog_batch(root, {root / "INDICE_IA.json": compact, root / "INDICE_IA.detalle.json": detail})
+        return changes
 
 
 def main() -> int:
-    root = Path.cwd()
-    paths = ProjectPaths.load(root)
-    compact_path = root / "INDICE_IA.json"
-    detalle_path = root / "INDICE_IA.detalle.json"
-    compact = json.loads(compact_path.read_text(encoding="utf-8"))
-    detalle = json.loads(detalle_path.read_text(encoding="utf-8"))
-    det_repos = detalle.setdefault("repos", {})
-
-    from repo_intelligence.core.io import read_yaml
-
-    registry = read_yaml(paths.registry_file, {"repos": []})
-    path_by_id = {r["id"]: Path(r["path"]) for r in registry.get("repos", []) if r.get("id")}
-
-    one_n = desc_n = 0
-    for repo in compact.get("repos", []):
-        rid = repo["id"]
-        text = _readme_for(rid, paths, path_by_id.get(rid))
-        if not text:
-            continue
-        one = summarize_readme(text, max_chars=220)
-        desc = summarize_readme(text, max_chars=400)
-        if one and one != (repo.get("one") or ""):
-            repo["one"] = one
-            one_n += 1
-        current_desc = (det_repos.get(rid) or {}).get("desc") or ""
-        if desc and (is_bad_summary(current_desc) or not current_desc):
-            entry = det_repos.setdefault(rid, {"name": repo.get("name", rid), "cat": repo.get("cat")})
-            entry["desc"] = clip_sentence(desc, 400)
-            desc_n += 1
-
-    recount(compact)
-    compact_path.write_text(json.dumps(compact, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    detalle_path.write_text(json.dumps(detalle, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"updated one={one_n} desc={desc_n} compact={len(compact['repos'])} detalle={len(det_repos)}")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--apply", action="store_true", help="Aplica la propuesta solo a borradores")
+    args = parser.parse_args()
+    changes = refresh(ProjectPaths.load(), apply=args.apply)
+    for row, field in changes:
+        print(f"Fila {row}, campo {field}")
+    print("Aplicados" if args.apply else "Propuestos", len(changes))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

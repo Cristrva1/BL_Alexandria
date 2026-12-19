@@ -16,7 +16,9 @@ import re
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 KEYS = [
     "id", "responsable", "plataforma", "formato", "autor", "publicado", "capturado", "tipo",
@@ -52,14 +54,36 @@ STATUS_RE = re.compile(r"Ya integrado en BL_Alexandria|Candidato BL_Alexandria|E
 MAX_WARN, MAX_ERR = 150_000, 300_000
 
 
+def valid_date(value: str) -> bool:
+    try:
+        return bool(DATE_RE.fullmatch(value)) and date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
 def id_from_url(url: str) -> str | None:
-    """ID estable a partir de la URL de origen (protocolo §4)."""
-    if m := re.search(r"(?:x|twitter)\.com/[^/\s]+/status(?:es)?/(\d+)", url):
-        return "X-" + m.group(1)
-    if m := re.search(r"instagram\.com/(?:[^/\s]+/)?(?:p|reel|reels|tv)/([A-Za-z0-9_-]+)", url):
-        return "IG-" + m.group(1)
-    if m := re.search(r"facebook\.com/.*?(?:reel/|videos/|posts/|story_fbid=|[?&]v=|permalink/|share/[rvp]/)([A-Za-z0-9]+)", url):
-        return "FB-" + m.group(1)
+    """Deriva el ID de la plataforma de origen y su ruta, nunca de otra URL anidada."""
+    try:
+        parsed = urlsplit(url)
+        if parsed.scheme not in {"http", "https"} or parsed.username is not None or parsed.port is not None:
+            return None
+    except ValueError:
+        return None
+    host = (parsed.hostname or "").removeprefix("www.")
+    if host in {"x.com", "twitter.com", "mobile.twitter.com", "mobile.x.com"}:
+        if m := re.match(r"/[^/\s]+/status(?:es)?/(\d+)(?:/|$)", parsed.path):
+            return "X-" + m[1]
+    if host in {"instagram.com", "m.instagram.com"}:
+        if m := re.match(r"/(?:[^/\s]+/)?(?:p|reel|reels|tv)/([A-Za-z0-9_-]+)(?:/|$)", parsed.path):
+            return "IG-" + m[1]
+    if host in {"facebook.com", "m.facebook.com", "web.facebook.com", "mbasic.facebook.com"}:
+        if m := re.search(r"/(?:reel|videos|posts|permalink|share/[rvp])/([A-Za-z0-9]+)(?:/|$)", parsed.path):
+            return "FB-" + m[1]
+        params = parse_qs(parsed.query)
+        for key in ("story_fbid", "v"):
+            values = params.get(key, [])
+            if len(values) == 1 and re.fullmatch("[A-Za-z0-9]+", values[0]):
+                return "FB-" + values[0]
     return None
 
 
@@ -126,6 +150,8 @@ def parse_meta(block_lines):
             continue
         key = key.strip()
         if key in KEYS:
+            if key in meta:
+                meta["_duplicate"] = True
             meta[key] = value.strip()
         order.append(key)
     meta["_order"] = order
@@ -133,13 +159,15 @@ def parse_meta(block_lines):
 
 
 def parse_file(path: Path, rel: str, rep: Report):
-    text = path.read_text(encoding="utf-8")
-    size = len(text.encode("utf-8"))
+    with path.open("rb") as stream:
+        raw = stream.read(MAX_ERR + 1)
+    size = len(raw)
     if size > MAX_ERR:
-        rep.err(rel, f"archivo de {size // 1000} KB supera el límite de {MAX_ERR // 1000} KB")
+        rep.err(rel, f"archivo supera el límite de {MAX_ERR // 1000} KB")
+        return [], []
     elif size > MAX_WARN:
         rep.warn(rel, f"archivo de {size // 1000} KB: conviene dividirlo")
-    lines = text.splitlines()
+    lines = raw.decode("utf-8").splitlines()
     marked, open_fence = split_outside_fences(lines)
     heads = [(n, l) for n, l, inf in marked if not inf and l.startswith("## ")]
     if open_fence:
@@ -196,7 +224,9 @@ def check_ficha(f: Ficha, rep: Report, private_terms):
     extra = [k for k in meta["_order"] if k not in KEYS]
     if extra:
         rep.warn(where, f"claves desconocidas: {len(extra)}")
-    if meta.get("id") and meta["id"] != f.id:
+    if meta.get("_duplicate"):
+        rep.err(where, "claves repetidas en el bloque ficha")
+    if meta.get("id") != f.id:
         rep.err(where, "el id del bloque no coincide con el encabezado")
     for key, allowed in ALLOWED.items():
         if key in meta and meta[key] not in allowed:
@@ -206,17 +236,25 @@ def check_ficha(f: Ficha, rep: Report, private_terms):
             rep.err(where, "riesgo no permitido")
     for key in ("publicado", "capturado"):
         v = meta.get(key, "")
-        if v and not DATE_RE.match(v):
+        if v and not valid_date(v):
             rep.err(where, f"{key} no es AAAA-MM-DD")
     if not meta.get("capturado") and not meta.get("legado"):
         rep.err(where, "falta 'capturado' en una ficha nueva")
+    prefix = f.id.removeprefix("MSG-").split("-", 1)[0]
+    platform = {"X": "X", "IG": "Instagram", "FB": "Facebook"}.get(prefix)
+    if meta.get("plataforma") != platform or meta.get("responsable") != ("grok" if prefix == "X" else "muse"):
+        rep.err(where, "el ID no corresponde a la plataforma o al responsable")
     fuente = meta.get("fuente", "")
+    if f.id.startswith("MSG-"):
+        dates = (meta.get("publicado", ""), meta.get("capturado", ""))
+        if fuente or not any(valid_date(day) and message_id(platform, day, f.title) == f.id for day in dates):
+            rep.err(where, "el mensaje sin enlace requiere fecha, plataforma y título coincidentes")
     if fuente:
         derived = id_from_url(fuente)
         if derived and derived != f.id:
             rep.err(where, "el ID no corresponde a la fuente")
         if not derived and not f.id.startswith("MSG-"):
-            rep.warn(where, "no se puede derivar un ID de la fuente")
+            rep.err(where, "no se puede derivar un ID de la fuente")
     elif not f.id.startswith("MSG-"):
         rep.err(where, "falta la fuente")
     repos = meta.get("repos", "").split()
@@ -247,7 +285,12 @@ def check_ficha(f: Ficha, rep: Report, private_terms):
 
 
 def parse_run(path: Path, rel: str, rep: Report):
-    lines = path.read_text(encoding="utf-8").splitlines()
+    with path.open("rb") as stream:
+        raw = stream.read(MAX_ERR + 1)
+    if len(raw) > MAX_ERR:
+        rep.err(rel, "la corrida supera el límite de tamaño")
+        return []
+    lines = raw.decode("utf-8").splitlines()
     state = lines[0].strip() if lines else ""
     if state not in ("estado: terminada", "estado: en_curso"):
         rep.err(rel, "la primera línea debe ser 'estado: terminada' o 'estado: en_curso'")
@@ -283,6 +326,9 @@ def build_stats(fichas, per_cat, repo_owners, run_rows):
 
 
 def validate(root: Path, since: str | None = None, private_terms=()):
+    if since is not None and not valid_date(since):
+        raise ValueError("La fecha de inicio debe ser AAAA-MM-DD.")
+    root = root.resolve()
     rep = Report()
     terms = sorted({t.strip() for t in private_terms if t.strip()}, key=len, reverse=True)
     patterns = [re.compile(rf"(?<!\w){re.escape(term)}(?!\w)", re.I) for term in terms]
@@ -308,11 +354,16 @@ def validate(root: Path, since: str | None = None, private_terms=()):
             continue
         if len(parts) != 3 or not re.match(r"^\d\d_", parts[2]):
             rep.warn(rel, "ruta fuera de la estructura <área>/<categoría>/<NN_subcategoría>.md")
+            continue
+        if path.resolve() != path:
+            rep.err(rel, "archivo redirigido")
+            continue
         found, headings = parse_file(path, rel, rep)
         for fid, line in headings:
             locations_by_id[fid].append(f"{rel}:{line}")
         fichas.extend(found)
         per_cat["/".join(parts[:2])] += len(found)
+    owners = {(f.id, f.file): f.meta.get("responsable") for f in fichas}
     valid_by_ref = {}
     restricted = set()
     for f in fichas:
@@ -339,10 +390,11 @@ def validate(root: Path, since: str | None = None, private_terms=()):
     if runs_dir.is_dir():
         for path in sorted(runs_dir.rglob("*.md")):
             rel = path.relative_to(root).as_posix()
-            if rel.startswith("90_Corridas/migracion/") or path.name == "LEEME.md":
+            if path.parent not in (runs_dir / "grok", runs_dir / "muse") or path.name == "LEEME.md":
                 continue
-            if not re.match(r"^\d{4}-\d{2}-\d{2}", path.name):
-                rep.warn(rel, "el nombre de una corrida debe empezar por AAAA-MM-DD")
+            if path.resolve() != path or not valid_date(path.stem[:10]):
+                rep.err(rel, "el nombre de una corrida debe empezar por una fecha válida AAAA-MM-DD")
+                continue
             for n, fid, decision, archivo, state in parse_run(path, rel, rep):
                 where = f"{rel}:{n}"
                 before = len(rep.errors)
@@ -357,6 +409,8 @@ def validate(root: Path, since: str | None = None, private_terms=()):
                         rep.err(where, "el archivo no existe o no contiene la ficha indicada")
                     else:
                         valid_ficha = valid_by_ref[ref] and fid not in duplicate_ids
+                        if owners[ref] != path.parent.name:
+                            rep.err(where, "el emisor de la corrida no corresponde a la ficha")
                 run_rows.append({"run": rel, "id": fid, "decision": decision, "archivo": archivo,
                                  "estado": state, "valida": valid_ficha and len(rep.errors) == before})
     if since:
@@ -389,12 +443,22 @@ def main(argv=None):
     ap.add_argument("--terminos-privados", type=Path)
     ap.add_argument("--json", type=Path)
     args = ap.parse_args(argv)
+    if args.since is not None and not valid_date(args.since):
+        ap.error("--corridas-desde exige una fecha válida AAAA-MM-DD")
     terms_path = args.terminos_privados
     try:
-        lines = terms_path.read_text(encoding="utf-8").splitlines() if terms_path else ()
+        lines = ()
+        if terms_path:
+            with terms_path.open("rb") as stream:
+                raw = stream.read(MAX_ERR + 1)
+            if len(raw) > MAX_ERR or not raw.strip():
+                raise OSError
+            lines = raw.decode("utf-8-sig").splitlines()
+            if not any(line.strip() for line in lines):
+                raise OSError
     except (OSError, UnicodeError):
         rep = Report(stats=build_stats((), {}, {}, ()))
-        rep.err("--terminos-privados", "el archivo falta o no se puede leer como UTF-8")
+        rep.err("--terminos-privados", "el archivo falta o no se puede leer como UTF-8, está vacío o supera el límite")
     else:
         terms = [line.strip() for line in lines if line.strip()]
         try:

@@ -10,7 +10,8 @@
    "repos": 12,
    "archivo": "categoria-1-motores.md",
    "caracteres": 23051,
-   "tokens_estimados": 6587
+   "tokens_estimados": 6587,
+   "sha256_lf": "db99c5b9:24081e5a:0f220bf9:8bb167e9:3a520da6:1e7f383a:766f777c:c70cf4fc"
   },
   {
    "cat": 1,
@@ -19,7 +20,8 @@
    "repos": 7,
    "archivo": "categoria-1-internas.md",
    "caracteres": 15997,
-   "tokens_estimados": 4571
+   "tokens_estimados": 4571,
+   "sha256_lf": "6128e796:057e139f:6fca73c0:a1834e57:63ba8023:409f3f17:d1b2fd2f:4eb4ec38"
   },
   {
    "cat": 1,
@@ -28,7 +30,8 @@
    "repos": 19,
    "archivo": "categoria-1.md",
    "caracteres": 36307,
-   "tokens_estimados": 10374
+   "tokens_estimados": 10374,
+   "sha256_lf": "8d07a984:b4e801d2:a9c526b0:f8e62284:66cd66ce:c1382808:4d385969:92904536"
   },
   {
    "cat": 2,
@@ -37,7 +40,8 @@
    "repos": 16,
    "archivo": "categoria-2-catalogos.md",
    "caracteres": 29939,
-   "tokens_estimados": 8555
+   "tokens_estimados": 8555,
+   "sha256_lf": "22b9f494:1ed02175:b21b5831:8db35486:1561926f:ed63d6d0:05c79692:ce16328d"
   },
   {
    "cat": 2,
@@ -46,7 +50,8 @@
    "repos": 19,
    "archivo": "categoria-2-metodologia.md",
    "caracteres": 34588,
-   "tokens_estimados": 9883
+   "tokens_estimados": 9883,
+   "sha256_lf": "26f90f12:46e9d31f:6a0211a2:00ab5106:a5677681:48f97f3e:ba34c813:efaa3eaf"
   },
   {
    "cat": 2,
@@ -55,7 +60,8 @@
    "repos": 35,
    "archivo": "categoria-2.md",
    "caracteres": 62011,
-   "tokens_estimados": 17718
+   "tokens_estimados": 17718,
+   "sha256_lf": "36cdcc3b:6e19853a:70739484:f16ddabf:0109e52d:8fe76266:1a512ab0:d85dc901"
   },
   {
    "cat": 3,
@@ -64,7 +70,8 @@
    "repos": 21,
    "archivo": "categoria-3-py.md",
    "caracteres": 36589,
-   "tokens_estimados": 10455
+   "tokens_estimados": 10455,
+   "sha256_lf": "d2ac3eeb:19ba5fcb:275ec00c:bfef41f0:b8abe7e6:5fc6545a:2e6f6c9b:eb8b944c"
   },
   {
    "cat": 3,
@@ -73,7 +80,8 @@
    "repos": 6,
    "archivo": "categoria-3-ts.md",
    "caracteres": 12445,
-   "tokens_estimados": 3556
+   "tokens_estimados": 3556,
+   "sha256_lf": "c82b4b78:9032f391:37314aa8:159c4d8b:f36134a2:314bd74d:87cb1481:6ad23509"
   },
   {
    "cat": 3,
@@ -82,7 +90,8 @@
    "repos": 4,
    "archivo": "categoria-3-visual.md",
    "caracteres": 10406,
-   "tokens_estimados": 2974
+   "tokens_estimados": 2974,
+   "sha256_lf": "5753acd2:d3dce35c:c86271e2:b017d9df:91a41487:22b89405:3641b05a:0a6c3da3"
   },
   {
    "cat": 3,
@@ -91,7 +100,8 @@
    "repos": 5,
    "archivo": "categoria-3-experimentos.md",
    "caracteres": 11760,
-   "tokens_estimados": 3361
+   "tokens_estimados": 3361,
+   "sha256_lf": "3bead107:4c8cd4e8:d82ce553:a68cb136:9c96d0a8:cc3483a6:dd2868bc:c8d1b937"
   },
   {
    "cat": 3,
@@ -100,7 +110,8 @@
    "repos": 36,
    "archivo": "categoria-3.md",
    "caracteres": 62773,
-   "tokens_estimados": 17936
+   "tokens_estimados": 17936,
+   "sha256_lf": "99e3f97f:32ea67a8:8a807470:17bdfae2:627ca232:15608951:14bf30fd:fc9a1b98"
   },
   {
    "cat": 4,
@@ -109,7 +120,8 @@
    "repos": 11,
    "archivo": "categoria-4-crawlers.md",
    "caracteres": 19926,
-   "tokens_estimados": 5694
+   "tokens_estimados": 5694,
+   "sha256_lf": "425b034f:dd65d94c:7b620fff:43adb898:eaa3430a:31a76081:d4b84180:7a6a0e3d"
   },
   {
    "cat": 4,
@@ -118,7 +130,8 @@
    "repos": 3,
    "archivo": "categoria-4-llm.md",
    "caracteres": 8010,
-   "tokens_estimados": 2289
+   "tokens_estimados": 2289,
+   "sha256_lf": "b04624d1:0e88c93d:b104de41:11be2bc5:6cd5f7e5:3a203e2c:cdb15bdd:4979956a"
   },
   {
    "cat": 4,
@@ -127,7 +140,8 @@
    "repos": 10,
    "archivo": "categoria-4-busqueda.md",
    "caracteres": 17500,
-   "tokens_estimados": 5001
+   "tokens_estimados": 5001,
+   "sha256_lf": "6cba8d13:99930fe2:d10c1078:c08a0de0:04644cff:9fc391cb:e6027410:58efe828"
   },
   {
    "cat": 4,
@@ -136,7 +150,8 @@
    "repos": 4,
    "archivo": "categoria-4-social.md",
    "caracteres": 8569,
-   "tokens_estimados": 2449
+   "tokens_estimados": 2449,
+   "sha256_lf": "4d777ec6:d9609d1c:84cfa62a:506f746e:b8312369:6376f8ba:7f6ed797:429e24e6"
   },
   {
    "cat": 4,
@@ -145,7 +160,8 @@
    "repos": 28,
    "archivo": "categoria-4.md",
    "caracteres": 45673,
-   "tokens_estimados": 13050
+   "tokens_estimados": 13050,
+   "sha256_lf": "ad80c150:cdc7b2be:0d53cb2d:1ea39245:73cefe5e:fe368c18:9fa3afea:bed1ddc2"
   },
   {
    "cat": 5,
@@ -154,7 +170,8 @@
    "repos": 5,
    "archivo": "categoria-5-sdk.md",
    "caracteres": 10614,
-   "tokens_estimados": 3033
+   "tokens_estimados": 3033,
+   "sha256_lf": "92c38a88:ec773319:3223c100:25b7c901:85e79c5f:ca859791:efa3f5ae:6d0e64d2"
   },
   {
    "cat": 5,
@@ -163,7 +180,8 @@
    "repos": 17,
    "archivo": "categoria-5-servidores.md",
    "caracteres": 29420,
-   "tokens_estimados": 8406
+   "tokens_estimados": 8406,
+   "sha256_lf": "c60811c0:923a6dd2:aaa1cfba:fa6a7fdc:461a6935:25e0665f:e5e8d2e8:e9c9340f"
   },
   {
    "cat": 5,
@@ -172,7 +190,8 @@
    "repos": 5,
    "archivo": "categoria-5-directorios.md",
    "caracteres": 10105,
-   "tokens_estimados": 2888
+   "tokens_estimados": 2888,
+   "sha256_lf": "646db778:f7be8791:a83b8df5:573fbf21:a87b720b:7aec5762:cadd0469:02e5c2e3"
   },
   {
    "cat": 5,
@@ -181,7 +200,8 @@
    "repos": 27,
    "archivo": "categoria-5.md",
    "caracteres": 44689,
-   "tokens_estimados": 12769
+   "tokens_estimados": 12769,
+   "sha256_lf": "e87f0234:9781dda9:7c52f50c:b0d873d7:ce4df82a:a37edc2f:c665e10e:f517469f"
   },
   {
    "cat": 6,
@@ -190,7 +210,8 @@
    "repos": 12,
    "archivo": "categoria-6-memoria.md",
    "caracteres": 22747,
-   "tokens_estimados": 6500
+   "tokens_estimados": 6500,
+   "sha256_lf": "20a835e7:fbd7cc0b:1f891e22:5343211d:c04762a3:93da06fa:07c510e6:c90073fe"
   },
   {
    "cat": 6,
@@ -199,7 +220,8 @@
    "repos": 10,
    "archivo": "categoria-6-rag.md",
    "caracteres": 19410,
-   "tokens_estimados": 5546
+   "tokens_estimados": 5546,
+   "sha256_lf": "06a1412b:ad94f900:306e1bae:2382b4ac:dd823402:12f469d5:150c5af6:d858ac5c"
   },
   {
    "cat": 6,
@@ -208,7 +230,8 @@
    "repos": 9,
    "archivo": "categoria-6-vectores.md",
    "caracteres": 16951,
-   "tokens_estimados": 4844
+   "tokens_estimados": 4844,
+   "sha256_lf": "3329c913:8ddaef04:965d337a:db6a9e1c:5e8e9e23:e3253dac:9c054b50:c3998d3d"
   },
   {
    "cat": 6,
@@ -217,7 +240,8 @@
    "repos": 31,
    "archivo": "categoria-6.md",
    "caracteres": 53621,
-   "tokens_estimados": 15321
+   "tokens_estimados": 15321,
+   "sha256_lf": "f24bd250:4acea1f5:af5819d5:d46bc5d4:e4ed8827:4ecb1a28:73ba1632:074652e4"
   },
   {
    "cat": 7,
@@ -226,7 +250,8 @@
    "repos": 7,
    "archivo": "categoria-7-codigo.md",
    "caracteres": 14276,
-   "tokens_estimados": 4079
+   "tokens_estimados": 4079,
+   "sha256_lf": "7a610213:44d475e0:12e83867:0d83c54f:e7de0168:abcb3f3b:167c9026:709c641f"
   },
   {
    "cat": 7,
@@ -235,7 +260,8 @@
    "repos": 14,
    "archivo": "categoria-7-calidad.md",
    "caracteres": 21878,
-   "tokens_estimados": 6251
+   "tokens_estimados": 6251,
+   "sha256_lf": "b3f8ec50:759ce0c7:f8abe814:5b1975e3:87ae0c2d:0f00b66c:f1187699:723fcd39"
   },
   {
    "cat": 7,
@@ -244,7 +270,8 @@
    "repos": 11,
    "archivo": "categoria-7-herramientas.md",
    "caracteres": 17314,
-   "tokens_estimados": 4947
+   "tokens_estimados": 4947,
+   "sha256_lf": "f1a83fc5:6856256d:7139c3da:e02fb96c:3fcfc4ec:406b9bdc:7d2ca372:9d2516d4"
   },
   {
    "cat": 7,
@@ -253,7 +280,8 @@
    "repos": 32,
    "archivo": "categoria-7.md",
    "caracteres": 48020,
-   "tokens_estimados": 13721
+   "tokens_estimados": 13721,
+   "sha256_lf": "81aec796:958b9e37:290d3e58:279932ab:a48bddbd:c485ee5d:2c4984df:dd8d0975"
   },
   {
    "cat": 8,
@@ -262,7 +290,8 @@
    "repos": 14,
    "archivo": "categoria-8-motores.md",
    "caracteres": 24581,
-   "tokens_estimados": 7024
+   "tokens_estimados": 7024,
+   "sha256_lf": "f3c904d2:fbf3aa61:919f7afb:3dd6fefc:064101e8:b0e6b5f0:db8d1ec0:70531958"
   },
   {
    "cat": 8,
@@ -271,7 +300,8 @@
    "repos": 9,
    "archivo": "categoria-8-chats.md",
    "caracteres": 18723,
-   "tokens_estimados": 5350
+   "tokens_estimados": 5350,
+   "sha256_lf": "80e02c9e:5d11cfde:3965116a:763fc5f8:5b773560:cfc5eae0:7d7b9840:cc093ef7"
   },
   {
    "cat": 8,
@@ -280,7 +310,8 @@
    "repos": 6,
    "archivo": "categoria-8-workspaces.md",
    "caracteres": 12796,
-   "tokens_estimados": 3657
+   "tokens_estimados": 3657,
+   "sha256_lf": "41a5833a:aec37938:53fd4ae3:74b21c5d:62b919c7:7d5773d7:6995971a:99fb9bca"
   },
   {
    "cat": 8,
@@ -289,7 +320,8 @@
    "repos": 4,
    "archivo": "categoria-8-notebooklm.md",
    "caracteres": 10074,
-   "tokens_estimados": 2879
+   "tokens_estimados": 2879,
+   "sha256_lf": "5b9971de:264d4bb8:6d9fa9c7:2d7425f6:6c8dd696:27ca5129:aa07ccd6:98cfd6bf"
   },
   {
    "cat": 8,
@@ -298,7 +330,8 @@
    "repos": 33,
    "archivo": "categoria-8.md",
    "caracteres": 57823,
-   "tokens_estimados": 16521
+   "tokens_estimados": 16521,
+   "sha256_lf": "0c057c9a:adec7a86:670196ea:57b1c040:e56fd50b:469d4876:168154c6:5af2fbe0"
   },
   {
    "cat": 9,
@@ -307,7 +340,8 @@
    "repos": 15,
    "archivo": "categoria-9-componentes.md",
    "caracteres": 25182,
-   "tokens_estimados": 7195
+   "tokens_estimados": 7195,
+   "sha256_lf": "6693a34f:e744f260:1c44a776:3dd913f5:a4fc4ae0:5ec8a118:f911196d:d09a76bd"
   },
   {
    "cat": 9,
@@ -316,7 +350,8 @@
    "repos": 4,
    "archivo": "categoria-9-estilos.md",
    "caracteres": 8179,
-   "tokens_estimados": 2337
+   "tokens_estimados": 2337,
+   "sha256_lf": "a59316b6:df72861c:5d595d3f:6b38e615:bcab8877:6822edb1:2f11ae2b:fe7b25c4"
   },
   {
    "cat": 9,
@@ -325,7 +360,8 @@
    "repos": 6,
    "archivo": "categoria-9-diseno.md",
    "caracteres": 13254,
-   "tokens_estimados": 3787
+   "tokens_estimados": 3787,
+   "sha256_lf": "133712d1:f726f687:922fbcf5:dd4f5455:3221f376:ffefd9cd:52aa7a0d:5cb2e89d"
   },
   {
    "cat": 9,
@@ -334,7 +370,8 @@
    "repos": 8,
    "archivo": "categoria-9-ia-ui.md",
    "caracteres": 15823,
-   "tokens_estimados": 4521
+   "tokens_estimados": 4521,
+   "sha256_lf": "58a052e0:69368a81:52724f8c:ef291023:80f102d5:7a064684:7323f1e3:08d35211"
   },
   {
    "cat": 9,
@@ -343,7 +380,8 @@
    "repos": 33,
    "archivo": "categoria-9.md",
    "caracteres": 54176,
-   "tokens_estimados": 15479
+   "tokens_estimados": 15479,
+   "sha256_lf": "5e198835:046d4bb3:e5b98cf1:b3fb0776:436ef176:bca8416a:5810711e:d2434066"
   },
   {
    "cat": 10,
@@ -352,7 +390,8 @@
    "repos": 4,
    "archivo": "categoria-10-producto.md",
    "caracteres": 8984,
-   "tokens_estimados": 2567
+   "tokens_estimados": 2567,
+   "sha256_lf": "3c281911:9b9c3b41:dca9fea9:a65dc831:f066c35e:b20ff952:1694b135:85bb10aa"
   },
   {
    "cat": 10,
@@ -361,7 +400,8 @@
    "repos": 7,
    "archivo": "categoria-10-bi.md",
    "caracteres": 14152,
-   "tokens_estimados": 4044
+   "tokens_estimados": 4044,
+   "sha256_lf": "68b21f26:9f496e1e:d52665b8:df781310:c628fd2a:eb91e4e1:8b8b6943:5c2707d5"
   },
   {
    "cat": 10,
@@ -370,7 +410,8 @@
    "repos": 6,
    "archivo": "categoria-10-graficos.md",
    "caracteres": 10972,
-   "tokens_estimados": 3135
+   "tokens_estimados": 3135,
+   "sha256_lf": "edd9350c:6b631544:00dc5788:bdf73b9d:fbb17358:b5bc1d5b:b7d3b8d4:d520e60c"
   },
   {
    "cat": 10,
@@ -379,7 +420,8 @@
    "repos": 3,
    "archivo": "categoria-10-recursos.md",
    "caracteres": 7136,
-   "tokens_estimados": 2039
+   "tokens_estimados": 2039,
+   "sha256_lf": "e1dbecd7:666b224f:196028e8:e4a6cc40:28624a94:815fbdc1:86f86b6a:23f98f8a"
   },
   {
    "cat": 10,
@@ -388,7 +430,8 @@
    "repos": 7,
    "archivo": "categoria-10-osint.md",
    "caracteres": 14485,
-   "tokens_estimados": 4139
+   "tokens_estimados": 4139,
+   "sha256_lf": "2eb972da:29cd8d8c:4875811a:93c624da:811add1e:708d93b3:c7b544ed:6aa4e5c2"
   },
   {
    "cat": 10,
@@ -397,7 +440,8 @@
    "repos": 9,
    "archivo": "categoria-10-geoespacial.md",
    "caracteres": 16379,
-   "tokens_estimados": 4680
+   "tokens_estimados": 4680,
+   "sha256_lf": "363f462f:d27542b5:12fd452b:3e3f085c:dc94835c:f5e49d32:5db64ed9:4b8ebd41"
   },
   {
    "cat": 10,
@@ -406,7 +450,8 @@
    "repos": 36,
    "archivo": "categoria-10.md",
    "caracteres": 58143,
-   "tokens_estimados": 16613
+   "tokens_estimados": 16613,
+   "sha256_lf": "1d99ace8:9ba6b839:973b578d:0fa374e4:ba081ab4:ede4716c:199124b4:1dcf6f85"
   },
   {
    "cat": 11,
@@ -415,7 +460,8 @@
    "repos": 3,
    "archivo": "categoria-11-interfaces.md",
    "caracteres": 7223,
-   "tokens_estimados": 2064
+   "tokens_estimados": 2064,
+   "sha256_lf": "2846fdb4:34ada566:f6685388:e6b4bcc0:a459e96d:8a1def4d:d14024ab:450b0055"
   },
   {
    "cat": 11,
@@ -424,7 +470,8 @@
    "repos": 2,
    "archivo": "categoria-11-modelos.md",
    "caracteres": 6305,
-   "tokens_estimados": 1802
+   "tokens_estimados": 1802,
+   "sha256_lf": "4659dcdd:d72ebf19:7146084e:6cf7c1ab:ba4c0fb5:b4e5ea44:2d48d818:26f1535e"
   },
   {
    "cat": 11,
@@ -433,7 +480,8 @@
    "repos": 7,
    "archivo": "categoria-11-edicion.md",
    "caracteres": 13334,
-   "tokens_estimados": 3810
+   "tokens_estimados": 3810,
+   "sha256_lf": "c1bb75f2:255ca9ab:d399cde9:7813caae:85cd3fc6:3f7e669b:8cbd5a6d:42023ff1"
   },
   {
    "cat": 11,
@@ -442,7 +490,8 @@
    "repos": 12,
    "archivo": "categoria-11.md",
    "caracteres": 21206,
-   "tokens_estimados": 6059
+   "tokens_estimados": 6059,
+   "sha256_lf": "13dad2ce:9d336b47:0285ac55:99b98eab:67f4e787:d3c25238:fad77589:a9273f8d"
   },
   {
    "cat": 12,
@@ -451,7 +500,8 @@
    "repos": 16,
    "archivo": "categoria-12-edicion.md",
    "caracteres": 25925,
-   "tokens_estimados": 7408
+   "tokens_estimados": 7408,
+   "sha256_lf": "b57d9615:d0760952:68da1c7d:a518c6ce:af602f4a:364a22e3:b533d7d1:4dff005e"
   },
   {
    "cat": 12,
@@ -460,7 +510,8 @@
    "repos": 8,
    "archivo": "categoria-12-generativo.md",
    "caracteres": 17453,
-   "tokens_estimados": 4987
+   "tokens_estimados": 4987,
+   "sha256_lf": "a0db5a70:fcb1f556:a5772e76:370ef7fe:e515650d:262ee855:5a9c8d9b:aecbb1d8"
   },
   {
    "cat": 12,
@@ -469,7 +520,8 @@
    "repos": 24,
    "archivo": "categoria-12.md",
    "caracteres": 40695,
-   "tokens_estimados": 11628
+   "tokens_estimados": 11628,
+   "sha256_lf": "100a88dd:014ac152:b43435dd:59dd6997:1d7080a3:753e99f7:33a0b2e0:689d527f"
   },
   {
    "cat": 13,
@@ -478,7 +530,8 @@
    "repos": 10,
    "archivo": "categoria-13-conversion.md",
    "caracteres": 19208,
-   "tokens_estimados": 5489
+   "tokens_estimados": 5489,
+   "sha256_lf": "81e4f755:3b2c4cbb:d7920f46:fd3cbc8e:6da2ead9:d16ff2c7:6abe9d6b:10045fde"
   },
   {
    "cat": 13,
@@ -487,7 +540,8 @@
    "repos": 7,
    "archivo": "categoria-13-ocr.md",
    "caracteres": 14179,
-   "tokens_estimados": 4052
+   "tokens_estimados": 4052,
+   "sha256_lf": "68871b4e:d4791b2e:c4a3abaa:c4bfacf0:ad461144:df1dbfaf:d1e4563c:eaedf4f5"
   },
   {
    "cat": 13,
@@ -496,7 +550,8 @@
    "repos": 5,
    "archivo": "categoria-13-pdf.md",
    "caracteres": 11217,
-   "tokens_estimados": 3205
+   "tokens_estimados": 3205,
+   "sha256_lf": "411c6c64:f877cf58:58dea0bd:717f9b7e:73d9ec12:adc6e85e:39e579da:d92ab311"
   },
   {
    "cat": 13,
@@ -505,7 +560,8 @@
    "repos": 2,
    "archivo": "categoria-13-gestion.md",
    "caracteres": 6360,
-   "tokens_estimados": 1818
+   "tokens_estimados": 1818,
+   "sha256_lf": "d76510cf:523803d1:5f928217:a4d9097d:0a7183df:93211b2b:99a2da98:6364406a"
   },
   {
    "cat": 13,
@@ -514,7 +570,8 @@
    "repos": 24,
    "archivo": "categoria-13.md",
    "caracteres": 42655,
-   "tokens_estimados": 12188
+   "tokens_estimados": 12188,
+   "sha256_lf": "232dde9a:3c831eca:7eabf5ce:0676ef5b:94ecf74b:0337adbb:c259b246:16e68065"
   },
   {
    "cat": 14,
@@ -523,7 +580,8 @@
    "repos": 9,
    "archivo": "categoria-14-agentes.md",
    "caracteres": 17319,
-   "tokens_estimados": 4949
+   "tokens_estimados": 4949,
+   "sha256_lf": "c7cafdf6:e7fc5497:4d7ef934:befc3f55:748d8cb3:a5add153:ab4a9967:464aec61"
   },
   {
    "cat": 14,
@@ -532,7 +590,8 @@
    "repos": 11,
    "archivo": "categoria-14-cuant.md",
    "caracteres": 19401,
-   "tokens_estimados": 5544
+   "tokens_estimados": 5544,
+   "sha256_lf": "a891fc40:77941bbb:26c025d2:b16147fb:c417f7db:f0cbd35f:e82e80a1:a698d410"
   },
   {
    "cat": 14,
@@ -541,7 +600,8 @@
    "repos": 5,
    "archivo": "categoria-14-bots.md",
    "caracteres": 10453,
-   "tokens_estimados": 2987
+   "tokens_estimados": 2987,
+   "sha256_lf": "4468c30e:ddb8f8e7:17c91ab2:1975001f:5350fbfa:de7a1069:441442f1:fda7c4cf"
   },
   {
    "cat": 14,
@@ -550,7 +610,8 @@
    "repos": 1,
    "archivo": "categoria-14-aprender.md",
    "caracteres": 4369,
-   "tokens_estimados": 1249
+   "tokens_estimados": 1249,
+   "sha256_lf": "fcc2ed17:b27a3244:ce1fe7f3:8aabb198:4e128ec9:623439fd:9adbab15:ca0eb3b9"
   },
   {
    "cat": 14,
@@ -559,7 +620,8 @@
    "repos": 26,
    "archivo": "categoria-14.md",
    "caracteres": 43170,
-   "tokens_estimados": 12335
+   "tokens_estimados": 12335,
+   "sha256_lf": "1adac8b0:21fa945d:8e12147f:a3a269ba:fce40b44:a9a491ed:3a4ac2f6:0e426b1a"
   },
   {
    "cat": 15,
@@ -568,7 +630,8 @@
    "repos": 19,
    "archivo": "categoria-15-notas.md",
    "caracteres": 32447,
-   "tokens_estimados": 9271
+   "tokens_estimados": 9271,
+   "sha256_lf": "f8cb9cd5:1bcf0c09:e9ffa82f:180fa897:f294e936:89859b27:c29a1bec:dd3f160f"
   },
   {
    "cat": 15,
@@ -577,7 +640,8 @@
    "repos": 4,
    "archivo": "categoria-15-archivos.md",
    "caracteres": 8974,
-   "tokens_estimados": 2565
+   "tokens_estimados": 2565,
+   "sha256_lf": "9b77650a:acb3d775:cc5a2b48:4099235b:41fb0a2e:67170129:f60974ce:a07bcd0b"
   },
   {
    "cat": 15,
@@ -586,7 +650,8 @@
    "repos": 10,
    "archivo": "categoria-15-privacidad.md",
    "caracteres": 16090,
-   "tokens_estimados": 4598
+   "tokens_estimados": 4598,
+   "sha256_lf": "6bfa56bf:645a4888:99550b87:8204384a:1bb65076:11ff9f6d:3facb280:7258e860"
   },
   {
    "cat": 15,
@@ -595,7 +660,8 @@
    "repos": 4,
    "archivo": "categoria-15-lectura.md",
    "caracteres": 8515,
-   "tokens_estimados": 2433
+   "tokens_estimados": 2433,
+   "sha256_lf": "384f8ee8:600eaef3:03926592:5c68bd0a:4e221c30:1fbbda10:c14d0c28:18921782"
   },
   {
    "cat": 15,
@@ -604,7 +670,8 @@
    "repos": 4,
    "archivo": "categoria-15-domotica.md",
    "caracteres": 8551,
-   "tokens_estimados": 2444
+   "tokens_estimados": 2444,
+   "sha256_lf": "2ef3c49e:ec4ad5e3:69a6a719:ff11560a:76db94f3:89fbfe10:edb7e95d:0a88574c"
   },
   {
    "cat": 15,
@@ -613,7 +680,8 @@
    "repos": 10,
    "archivo": "categoria-15-personal.md",
    "caracteres": 18094,
-   "tokens_estimados": 5170
+   "tokens_estimados": 5170,
+   "sha256_lf": "cea006b8:a9c09817:8decea17:8892886c:da801849:e783f176:f3ae4ee1:4fa326ca"
   },
   {
    "cat": 15,
@@ -622,7 +690,8 @@
    "repos": 1,
    "archivo": "categoria-15-aprendizaje.md",
    "caracteres": 4511,
-   "tokens_estimados": 1289
+   "tokens_estimados": 1289,
+   "sha256_lf": "38719b4b:335939ae:a40a2966:c2cf6355:87bef3b3:a7c0aa66:b86c33d3:7cc1f8f4"
   },
   {
    "cat": 15,
@@ -631,7 +700,8 @@
    "repos": 52,
    "archivo": "categoria-15.md",
    "caracteres": 80389,
-   "tokens_estimados": 22969
+   "tokens_estimados": 22969,
+   "sha256_lf": "e7738c5c:001b012d:58d3c952:cacef40b:e0ae0463:c3b694b6:892cde6b:9a9b9383"
   },
   {
    "cat": 16,
@@ -640,7 +710,8 @@
    "repos": 11,
    "archivo": "categoria-16-reversing.md",
    "caracteres": 18310,
-   "tokens_estimados": 5232
+   "tokens_estimados": 5232,
+   "sha256_lf": "045e5e1c:8450db04:eebdfb81:e875ac6e:9f3f4afc:f649e00c:a535f0d5:1244a508"
   },
   {
    "cat": 16,
@@ -649,7 +720,8 @@
    "repos": 4,
    "archivo": "categoria-16-depuracion.md",
    "caracteres": 8432,
-   "tokens_estimados": 2410
+   "tokens_estimados": 2410,
+   "sha256_lf": "abb6e8a7:87478415:6852e934:d0ca7455:a384c24d:d7db1341:717d2466:a4848753"
   },
   {
    "cat": 16,
@@ -658,7 +730,8 @@
    "repos": 27,
    "archivo": "categoria-16-pruebas.md",
    "caracteres": 36958,
-   "tokens_estimados": 10560
+   "tokens_estimados": 10560,
+   "sha256_lf": "4f20783d:e01a917f:2c9df665:38769ec1:5f0a0694:aef2f997:df8402d7:a919ce77"
   },
   {
    "cat": 16,
@@ -667,7 +740,8 @@
    "repos": 9,
    "archivo": "categoria-16-reconocimiento.md",
    "caracteres": 13202,
-   "tokens_estimados": 3773
+   "tokens_estimados": 3773,
+   "sha256_lf": "1b927b52:c63cd81c:60eefe35:b0c14d6d:5901efb5:0a5958ca:4d93070c:eabfa93e"
   },
   {
    "cat": 16,
@@ -676,7 +750,8 @@
    "repos": 10,
    "archivo": "categoria-16-explotacion-c2.md",
    "caracteres": 15358,
-   "tokens_estimados": 4389
+   "tokens_estimados": 4389,
+   "sha256_lf": "d1a14b6a:8f70b0f9:e388e7b0:659ac673:6bf567b1:1cafd354:c333b9c5:f0f4c3b9"
   },
   {
    "cat": 16,
@@ -685,7 +760,8 @@
    "repos": 8,
    "archivo": "categoria-16-ad-interno.md",
    "caracteres": 12398,
-   "tokens_estimados": 3543
+   "tokens_estimados": 3543,
+   "sha256_lf": "dfbc34d1:dfbe8b32:8902dea8:1b30ac88:3b418f23:4ff82853:d44e3a36:098def2d"
   },
   {
    "cat": 16,
@@ -694,7 +770,8 @@
    "repos": 15,
    "archivo": "categoria-16-deteccion.md",
    "caracteres": 20257,
-   "tokens_estimados": 5788
+   "tokens_estimados": 5788,
+   "sha256_lf": "e3a0803c:0e609a10:d8b3c28a:36ef6c51:d2f80d21:e60b34d8:fb1062ce:5f1f7130"
   },
   {
    "cat": 16,
@@ -703,7 +780,8 @@
    "repos": 11,
    "archivo": "categoria-16-nube-contenedores.md",
    "caracteres": 14480,
-   "tokens_estimados": 4138
+   "tokens_estimados": 4138,
+   "sha256_lf": "c41bb7fb:61429151:9413f297:99dcb5ff:8bd09e5a:a7b6e03a:74a7c242:b6fcdb64"
   },
   {
    "cat": 16,
@@ -712,7 +790,8 @@
    "repos": 5,
    "archivo": "categoria-16-agentes.md",
    "caracteres": 11844,
-   "tokens_estimados": 3385
+   "tokens_estimados": 3385,
+   "sha256_lf": "91a0e2a9:643480fb:2ad21b29:dfa345e2:ffbd029c:fb7e69c3:de1b9459:d9aeadc3"
   },
   {
    "cat": 16,
@@ -721,7 +800,8 @@
    "repos": 18,
    "archivo": "categoria-16-defensa.md",
    "caracteres": 26947,
-   "tokens_estimados": 7700
+   "tokens_estimados": 7700,
+   "sha256_lf": "c29c0847:753e10ec:7a0c6dbd:1fccb24c:f1423d35:fdc19dea:68267287:608e62bc"
   },
   {
    "cat": 16,
@@ -730,7 +810,8 @@
    "repos": 15,
    "archivo": "categoria-16-referencias.md",
    "caracteres": 19998,
-   "tokens_estimados": 5714
+   "tokens_estimados": 5714,
+   "sha256_lf": "c9d72c94:835db0b3:c3c57e2e:a00dbe0d:12b818a5:93d4e538:dd5637b5:3f2dc2ac"
   },
   {
    "cat": 16,
@@ -739,7 +820,8 @@
    "repos": 4,
    "archivo": "categoria-16-skills.md",
    "caracteres": 10462,
-   "tokens_estimados": 2990
+   "tokens_estimados": 2990,
+   "sha256_lf": "d2b93c9f:63368f85:9ecc155b:2b4e447f:4b9f0b48:93b7d29b:5002e107:06669174"
   },
   {
    "cat": 16,
@@ -748,7 +830,8 @@
    "repos": 5,
    "archivo": "categoria-16-ir-forense.md",
    "caracteres": 8779,
-   "tokens_estimados": 2509
+   "tokens_estimados": 2509,
+   "sha256_lf": "64bc80bd:f61ddcd8:d1f14d49:e8480491:15232594:c7faf355:54b8b860:c83d0b00"
   },
   {
    "cat": 16,
@@ -757,7 +840,8 @@
    "repos": 2,
    "archivo": "categoria-16-inteligencia-amenazas.md",
    "caracteres": 5398,
-   "tokens_estimados": 1543
+   "tokens_estimados": 1543,
+   "sha256_lf": "ccf4f1d4:d727b358:bce28be0:f5df44df:b76a6e0d:ec319ee3:808a684b:34d420f3"
   },
   {
    "cat": 16,
@@ -771,7 +855,8 @@
     "categoria-16-parte-3.md"
    ],
    "caracteres": 29167,
-   "tokens_estimados": 8334
+   "tokens_estimados": 8334,
+   "sha256_lf": "f39aa8f1:3ec407ee:60ada74b:b5c593b2:d14e1aef:ffd5d7e8:2e35d335:a0757b9a"
   },
   {
    "cat": 16,
@@ -781,7 +866,8 @@
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
    "caracteres": 60167,
-   "tokens_estimados": 17191
+   "tokens_estimados": 17191,
+   "sha256_lf": "1d8d04c6:50e594e4:80b9ef18:4b703168:6ea2c767:d89a2965:6a3b0845:5a5bde49"
   },
   {
    "cat": 16,
@@ -791,7 +877,8 @@
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
    "caracteres": 60286,
-   "tokens_estimados": 17225
+   "tokens_estimados": 17225,
+   "sha256_lf": "548bf3b4:cff9ae81:a1498958:2834eb7f:7c68f049:a523deaf:e765fb9a:bd07d661"
   },
   {
    "cat": 16,
@@ -801,7 +888,8 @@
    "archivo": "categoria-16-parte-3.md",
    "parte": 3,
    "caracteres": 47288,
-   "tokens_estimados": 13511
+   "tokens_estimados": 13511,
+   "sha256_lf": "cbdbf315:33bec331:e2c18157:047f3df7:a6a8593d:09179220:eed02046:777c285e"
   },
   {
    "cat": 17,
@@ -810,7 +898,8 @@
    "repos": 8,
    "archivo": "categoria-17-whatsapp.md",
    "caracteres": 16925,
-   "tokens_estimados": 4836
+   "tokens_estimados": 4836,
+   "sha256_lf": "5c4fbf54:5a28d0b6:a0b38daf:0246200b:249337b1:735e2daf:db1a5a1e:9bdc2ba0"
   },
   {
    "cat": 17,
@@ -819,7 +908,8 @@
    "repos": 4,
    "archivo": "categoria-17-chatbots.md",
    "caracteres": 9293,
-   "tokens_estimados": 2656
+   "tokens_estimados": 2656,
+   "sha256_lf": "540a8b51:07055758:ecbcf1d8:69b78a34:2780f504:336089c0:ebbc21f9:1b477cc1"
   },
   {
    "cat": 17,
@@ -828,7 +918,8 @@
    "repos": 6,
    "archivo": "categoria-17-comunidades.md",
    "caracteres": 10878,
-   "tokens_estimados": 3109
+   "tokens_estimados": 3109,
+   "sha256_lf": "60cd67e2:98a6522b:bb2b58b3:d824ccb1:4639e7fe:36134f4e:7f7f9547:19d0ef06"
   },
   {
    "cat": 17,
@@ -837,7 +928,8 @@
    "repos": 18,
    "archivo": "categoria-17.md",
    "caracteres": 31527,
-   "tokens_estimados": 9008
+   "tokens_estimados": 9008,
+   "sha256_lf": "6bdedc00:4a0e11ae:5eb2f740:006fffe1:60123ba9:621142bc:c9488879:a94337ed"
   },
   {
    "cat": 18,
@@ -846,7 +938,8 @@
    "repos": 9,
    "archivo": "categoria-18-crm.md",
    "caracteres": 17255,
-   "tokens_estimados": 4931
+   "tokens_estimados": 4931,
+   "sha256_lf": "6a2d119b:dbeebaec:6fbab72f:e69cc6a2:6a5d8482:8d05c1f4:ef9d5974:5a3b6b38"
   },
   {
    "cat": 18,
@@ -855,7 +948,8 @@
    "repos": 7,
    "archivo": "categoria-18-marketing.md",
    "caracteres": 14464,
-   "tokens_estimados": 4133
+   "tokens_estimados": 4133,
+   "sha256_lf": "c80ae860:0bd1774f:e0f1dec5:5b028fa0:f4121438:977b8628:fd74b82f:07bfb0f3"
   },
   {
    "cat": 18,
@@ -864,7 +958,8 @@
    "repos": 2,
    "archivo": "categoria-18-reservas.md",
    "caracteres": 5818,
-   "tokens_estimados": 1663
+   "tokens_estimados": 1663,
+   "sha256_lf": "557954ff:8311c707:40424e6a:5d346aee:1bee5e9b:a9741941:e0743799:4c55bfa9"
   },
   {
    "cat": 18,
@@ -873,7 +968,8 @@
    "repos": 1,
    "archivo": "categoria-18-encuestas.md",
    "caracteres": 4171,
-   "tokens_estimados": 1192
+   "tokens_estimados": 1192,
+   "sha256_lf": "671ce264:0b550786:338da2b5:10cc7f37:4d2f140a:a5d76e90:0b7f3650:9fe12251"
   },
   {
    "cat": 18,
@@ -882,7 +978,8 @@
    "repos": 19,
    "archivo": "categoria-18.md",
    "caracteres": 33286,
-   "tokens_estimados": 9511
+   "tokens_estimados": 9511,
+   "sha256_lf": "3d3d1d12:b74e3b2f:e66055fe:3639d502:c6133534:0844caba:86dd203a:73a2a15d"
   },
   {
    "cat": 19,
@@ -891,7 +988,8 @@
    "repos": 7,
    "archivo": "categoria-19-prompts.md",
    "caracteres": 14642,
-   "tokens_estimados": 4184
+   "tokens_estimados": 4184,
+   "sha256_lf": "715e280d:8b9f1a2a:01c5dc78:919392a5:9b4004a6:c351e1a5:e1732969:c4b16aca"
   },
   {
    "cat": 19,
@@ -900,7 +998,8 @@
    "repos": 15,
    "archivo": "categoria-19-guias.md",
    "caracteres": 27434,
-   "tokens_estimados": 7839
+   "tokens_estimados": 7839,
+   "sha256_lf": "64c4b814:136f2353:bae694db:af5878c4:b4fb0102:2291267f:9b6be78d:3730dd9b"
   },
   {
    "cat": 19,
@@ -909,7 +1008,8 @@
    "repos": 9,
    "archivo": "categoria-19-aprender.md",
    "caracteres": 17287,
-   "tokens_estimados": 4940
+   "tokens_estimados": 4940,
+   "sha256_lf": "e2567b86:e25cd73e:6d18432d:cede918f:1b353deb:fd092023:66e0b669:62741b29"
   },
   {
    "cat": 19,
@@ -918,7 +1018,8 @@
    "repos": 31,
    "archivo": "categoria-19.md",
    "caracteres": 53912,
-   "tokens_estimados": 15404
+   "tokens_estimados": 15404,
+   "sha256_lf": "e3e3a910:16186e6a:54e86e3e:dbcb1517:7341c77c:8fca83f3:5a0ecaf2:d0dc49b4"
   },
   {
    "cat": 20,
@@ -927,7 +1028,8 @@
    "repos": 11,
    "archivo": "categoria-20-terminal.md",
    "caracteres": 21800,
-   "tokens_estimados": 6229
+   "tokens_estimados": 6229,
+   "sha256_lf": "d51cb3e1:7b870091:2ab97721:1bb4d89b:c4e97331:04a2a8ab:a13c21b9:9d3e75d7"
   },
   {
    "cat": 20,
@@ -936,7 +1038,8 @@
    "repos": 5,
    "archivo": "categoria-20-editor.md",
    "caracteres": 10645,
-   "tokens_estimados": 3042
+   "tokens_estimados": 3042,
+   "sha256_lf": "eafa2087:ab155381:311b9b33:f2cda1fd:67c32058:de65dc59:8abb7a9a:ea3d7e28"
   },
   {
    "cat": 20,
@@ -945,7 +1048,8 @@
    "repos": 3,
    "archivo": "categoria-20-ingenieria.md",
    "caracteres": 7727,
-   "tokens_estimados": 2208
+   "tokens_estimados": 2208,
+   "sha256_lf": "20af1971:3a440101:ba33a71c:c3ca5224:995e6972:2aba079d:a3db9ed4:3c4af7d3"
   },
   {
    "cat": 20,
@@ -954,7 +1058,8 @@
    "repos": 2,
    "archivo": "categoria-20-sesiones.md",
    "caracteres": 6024,
-   "tokens_estimados": 1722
+   "tokens_estimados": 1722,
+   "sha256_lf": "47dc42f7:8a477622:e168a3b6:0105692e:d1c019e8:ccad9088:eec0abfa:12530ab2"
   },
   {
    "cat": 20,
@@ -963,7 +1068,8 @@
    "repos": 21,
    "archivo": "categoria-20.md",
    "caracteres": 37771,
-   "tokens_estimados": 10792
+   "tokens_estimados": 10792,
+   "sha256_lf": "5d8111c4:f243a267:c22df3c5:f05a0bbf:06de1a93:4ee15cac:ca4be398:59f76840"
   },
   {
    "cat": 21,
@@ -972,7 +1078,8 @@
    "repos": 12,
    "archivo": "categoria-21-asistentes.md",
    "caracteres": 23120,
-   "tokens_estimados": 6606
+   "tokens_estimados": 6606,
+   "sha256_lf": "216a010e:1f7644dd:fd5d1b8d:007a4e0d:4a092157:a8a18ebb:9f63fe4b:163d912b"
   },
   {
    "cat": 21,
@@ -981,7 +1088,8 @@
    "repos": 5,
    "archivo": "categoria-21-research.md",
    "caracteres": 11292,
-   "tokens_estimados": 3227
+   "tokens_estimados": 3227,
+   "sha256_lf": "c9357e5f:0db14489:44a7a579:ffbe9a24:6f4f4bd4:bbd34e13:dc334889:c968015c"
   },
   {
    "cat": 21,
@@ -990,7 +1098,8 @@
    "repos": 17,
    "archivo": "categoria-21.md",
    "caracteres": 31675,
-   "tokens_estimados": 9051
+   "tokens_estimados": 9051,
+   "sha256_lf": "c8d5c680:2177b2e7:c3ca32bc:a7a8edfa:857e5606:c2aca83e:35a47e53:99f4d598"
   },
   {
    "cat": 22,
@@ -999,7 +1108,8 @@
    "repos": 13,
    "archivo": "categoria-22-infra.md",
    "caracteres": 23697,
-   "tokens_estimados": 6771
+   "tokens_estimados": 6771,
+   "sha256_lf": "29c40732:3dc66468:a39dc2bc:9a764577:f696dbe4:0e69f675:70cdac0f:88d1b508"
   },
   {
    "cat": 22,
@@ -1008,7 +1118,8 @@
    "repos": 2,
    "archivo": "categoria-22-recursos.md",
    "caracteres": 6105,
-   "tokens_estimados": 1745
+   "tokens_estimados": 1745,
+   "sha256_lf": "940e518f:43ffcf27:389dc921:c49fac55:2cc7eb27:e6b443c9:09d9d565:7f0c6f2e"
   },
   {
    "cat": 22,
@@ -1017,7 +1128,8 @@
    "repos": 7,
    "archivo": "categoria-22-redes.md",
    "caracteres": 12954,
-   "tokens_estimados": 3702
+   "tokens_estimados": 3702,
+   "sha256_lf": "58a8aa61:6f11538d:c51337eb:aed187d2:faad8b26:e256940d:9f7625ab:5a08a79d"
   },
   {
    "cat": 22,
@@ -1026,7 +1138,8 @@
    "repos": 10,
    "archivo": "categoria-22-infraestructura.md",
    "caracteres": 17667,
-   "tokens_estimados": 5048
+   "tokens_estimados": 5048,
+   "sha256_lf": "36570219:473eca62:372bf6e4:a0287ef5:59c79a01:662c369b:eb764fa9:f0376bba"
   },
   {
    "cat": 22,
@@ -1035,7 +1148,8 @@
    "repos": 32,
    "archivo": "categoria-22.md",
    "caracteres": 52073,
-   "tokens_estimados": 14879
+   "tokens_estimados": 14879,
+   "sha256_lf": "7aaa4214:92992f58:9f789f74:6591282d:2de83203:378d6622:591e7e71:6c9da178"
   },
   {
    "cat": 23,
@@ -1044,7 +1158,8 @@
    "repos": 11,
    "archivo": "categoria-23-serving.md",
    "caracteres": 19812,
-   "tokens_estimados": 5661
+   "tokens_estimados": 5661,
+   "sha256_lf": "dba8a53c:a615d665:f2930648:00e961dc:4c599ca5:6137ba9c:71c29cfb:031f2c4d"
   },
   {
    "cat": 23,
@@ -1053,7 +1168,8 @@
    "repos": 6,
    "archivo": "categoria-23-tokens.md",
    "caracteres": 11844,
-   "tokens_estimados": 3385
+   "tokens_estimados": 3385,
+   "sha256_lf": "f6c0d0ac:ce24e9c0:4fda93bf:b58acb70:13e165e3:193e5d1a:416bd24c:cacfbf1d"
   },
   {
    "cat": 23,
@@ -1062,7 +1178,8 @@
    "repos": 14,
    "archivo": "categoria-23-observabilidad.md",
    "caracteres": 25280,
-   "tokens_estimados": 7223
+   "tokens_estimados": 7223,
+   "sha256_lf": "d6ddee81:38f89825:90d29794:d96b8706:8886ef54:d98ff3ef:44c248b6:c987236f"
   },
   {
    "cat": 23,
@@ -1071,7 +1188,8 @@
    "repos": 31,
    "archivo": "categoria-23.md",
    "caracteres": 51535,
-   "tokens_estimados": 14725
+   "tokens_estimados": 14725,
+   "sha256_lf": "ef7143c7:c70f7de3:ffc593c5:a8f64a02:2b4e7c8e:0757b6ad:db836d5d:86d0770f"
   },
   {
    "cat": 24,
@@ -1080,7 +1198,8 @@
    "repos": 17,
    "archivo": "categoria-24-entrenamiento.md",
    "caracteres": 27972,
-   "tokens_estimados": 7993
+   "tokens_estimados": 7993,
+   "sha256_lf": "454da948:666657de:8286a17b:f5df37ab:8a7a1235:ed640237:d8f2fad9:547c17a4"
   },
   {
    "cat": 24,
@@ -1089,7 +1208,8 @@
    "repos": 8,
    "archivo": "categoria-24-modelos.md",
    "caracteres": 15668,
-   "tokens_estimados": 4477
+   "tokens_estimados": 4477,
+   "sha256_lf": "2f3026be:3204eb7d:5501f410:34c45163:8d95fc2e:1ce274f6:3ceaf84a:5d6da393"
   },
   {
    "cat": 24,
@@ -1098,7 +1218,8 @@
    "repos": 25,
    "archivo": "categoria-24.md",
    "caracteres": 41058,
-   "tokens_estimados": 11731
+   "tokens_estimados": 11731,
+   "sha256_lf": "aa083e3c:131fb592:89913f4d:62538d8a:1331db0b:519c2f88:4a8cbc81:90e750ab"
   },
   {
    "cat": 25,
@@ -1107,7 +1228,8 @@
    "repos": 14,
    "archivo": "categoria-25-datos.md",
    "caracteres": 23103,
-   "tokens_estimados": 6601
+   "tokens_estimados": 6601,
+   "sha256_lf": "e1f2f813:838c06f1:d6f2cd3a:9d668721:8198fd34:197002ab:dd3233c7:5b65d6b0"
   },
   {
    "cat": 25,
@@ -1116,7 +1238,8 @@
    "repos": 7,
    "archivo": "categoria-25-apps.md",
    "caracteres": 13606,
-   "tokens_estimados": 3888
+   "tokens_estimados": 3888,
+   "sha256_lf": "27e032fe:c5608d91:32a76036:aca755af:feb9e4e5:7342bc40:a087210e:6a4b496c"
   },
   {
    "cat": 25,
@@ -1125,7 +1248,8 @@
    "repos": 21,
    "archivo": "categoria-25.md",
    "caracteres": 34025,
-   "tokens_estimados": 9722
+   "tokens_estimados": 9722,
+   "sha256_lf": "268df9f1:27767286:851a4866:ae3d07db:d5c4bc6a:9d0a0881:0cccac37:52fa55b0"
   },
   {
    "cat": 26,
@@ -1134,7 +1258,8 @@
    "repos": 14,
    "archivo": "categoria-26-animacion.md",
    "caracteres": 22974,
-   "tokens_estimados": 6565
+   "tokens_estimados": 6565,
+   "sha256_lf": "a45a8dee:5ed6f472:6060dadc:4236d7a0:656d159c:2fc929a8:5206f13b:3063789b"
   },
   {
    "cat": 26,
@@ -1143,7 +1268,8 @@
    "repos": 11,
    "archivo": "categoria-26-creacion-3d.md",
    "caracteres": 18037,
-   "tokens_estimados": 5154
+   "tokens_estimados": 5154,
+   "sha256_lf": "9814ea16:a652dc47:0364a106:38ea92e9:9d3ccaae:5426f6df:8b751678:8ed46b48"
   },
   {
    "cat": 26,
@@ -1152,7 +1278,8 @@
    "repos": 8,
    "archivo": "categoria-26-simulacion.md",
    "caracteres": 13430,
-   "tokens_estimados": 3838
+   "tokens_estimados": 3838,
+   "sha256_lf": "15152909:4535df0e:7bdb7d71:c8a8ef97:f369f77e:52d371b4:84712561:4b42ae1e"
   },
   {
    "cat": 26,
@@ -1161,7 +1288,8 @@
    "repos": 33,
    "archivo": "categoria-26.md",
    "caracteres": 49097,
-   "tokens_estimados": 14028
+   "tokens_estimados": 14028,
+   "sha256_lf": "ecdfb517:e1c06ece:80760f94:b360730a:094d6fb3:cabc625a:140f20b1:609615c8"
   },
   {
    "cat": 27,
@@ -1170,7 +1298,8 @@
    "repos": 22,
    "archivo": "categoria-27-skills.md",
    "caracteres": 37738,
-   "tokens_estimados": 10783
+   "tokens_estimados": 10783,
+   "sha256_lf": "6d02a8f7:ab3246e4:a24326a8:fe290c95:d67f4267:873946fd:46273d59:7820fad8"
   },
   {
    "cat": 27,
@@ -1179,7 +1308,8 @@
    "repos": 3,
    "archivo": "categoria-27-escritura.md",
    "caracteres": 7476,
-   "tokens_estimados": 2137
+   "tokens_estimados": 2137,
+   "sha256_lf": "5b9e3892:24a1c35e:468b6927:273eef10:f21e73e1:6ee831b0:0091e869:8564c2ae"
   },
   {
    "cat": 27,
@@ -1188,7 +1318,8 @@
    "repos": 13,
    "archivo": "categoria-27-dominio.md",
    "caracteres": 24400,
-   "tokens_estimados": 6972
+   "tokens_estimados": 6972,
+   "sha256_lf": "73b18061:c9653726:21c21369:aeb2ed11:3fbaaff6:76dda459:1abcef80:acb76c16"
   },
   {
    "cat": 27,
@@ -1197,7 +1328,8 @@
    "repos": 38,
    "archivo": "categoria-27.md",
    "caracteres": 64175,
-   "tokens_estimados": 18336
+   "tokens_estimados": 18336,
+   "sha256_lf": "7bfa8ef2:09a14cc7:f8020f3e:245ef783:39762491:cd546381:45093949:0b690ae1"
   },
   {
    "cat": 28,
@@ -1206,7 +1338,8 @@
    "repos": 5,
    "archivo": "categoria-28-rostros.md",
    "caracteres": 11787,
-   "tokens_estimados": 3368
+   "tokens_estimados": 3368,
+   "sha256_lf": "b6fc441c:24f65d85:b2e49fa3:f2449860:360e706d:9ad7848e:8a5d525b:3ee264a7"
   },
   {
    "cat": 28,
@@ -1215,7 +1348,8 @@
    "repos": 16,
    "archivo": "categoria-28-vision.md",
    "caracteres": 27383,
-   "tokens_estimados": 7824
+   "tokens_estimados": 7824,
+   "sha256_lf": "7d0001d7:f6f1b5f6:e5138259:33e1c569:10ad5d01:44e00ab5:a5523a72:8c9bb207"
   },
   {
    "cat": 28,
@@ -1224,7 +1358,8 @@
    "repos": 21,
    "archivo": "categoria-28.md",
    "caracteres": 36483,
-   "tokens_estimados": 10424
+   "tokens_estimados": 10424,
+   "sha256_lf": "3222a781:13f3ef64:a48b65f6:84499a8b:d68f14bf:70f25a41:54a68f04:acbe7e07"
   },
   {
    "cat": 29,
@@ -1233,7 +1368,8 @@
    "repos": 8,
    "archivo": "categoria-29-stt.md",
    "caracteres": 14773,
-   "tokens_estimados": 4221
+   "tokens_estimados": 4221,
+   "sha256_lf": "08d900d3:4fb1368b:3194ed06:b825ce60:3ab58a61:17d95e5c:73bb81cd:12b61b19"
   },
   {
    "cat": 29,
@@ -1242,7 +1378,8 @@
    "repos": 13,
    "archivo": "categoria-29-tts.md",
    "caracteres": 25176,
-   "tokens_estimados": 7194
+   "tokens_estimados": 7194,
+   "sha256_lf": "e2c96768:4e5a97c7:7d5d7f67:6ded5d02:ee385050:59aaae12:32ad0fba:c7380a10"
   },
   {
    "cat": 29,
@@ -1251,7 +1388,8 @@
    "repos": 4,
    "archivo": "categoria-29-voz-agentes.md",
    "caracteres": 9480,
-   "tokens_estimados": 2709
+   "tokens_estimados": 2709,
+   "sha256_lf": "266c6581:8b2c747c:538b3029:d77784c3:27af4861:cf742a29:e3a28ea8:0ff9328d"
   },
   {
    "cat": 29,
@@ -1260,7 +1398,8 @@
    "repos": 3,
    "archivo": "categoria-29-musica.md",
    "caracteres": 8099,
-   "tokens_estimados": 2315
+   "tokens_estimados": 2315,
+   "sha256_lf": "f5a0bd16:02af6758:9dddb626:82dc6bc9:9c205e14:3a912188:ca5a758a:2f6a81ca"
   },
   {
    "cat": 29,
@@ -1269,7 +1408,8 @@
    "repos": 7,
    "archivo": "categoria-29-audio.md",
    "caracteres": 12977,
-   "tokens_estimados": 3708
+   "tokens_estimados": 3708,
+   "sha256_lf": "946d24b0:cd7501c6:dca70cae:3fdade60:b13c9460:85d0a1da:4dd77e17:4d8774e0"
   },
   {
    "cat": 29,
@@ -1278,7 +1418,8 @@
    "repos": 35,
    "archivo": "categoria-29.md",
    "caracteres": 59342,
-   "tokens_estimados": 16955
+   "tokens_estimados": 16955,
+   "sha256_lf": "e946ab2d:2a2b321b:05d5d2da:7d8872ba:0ff4bc8c:f5f10846:0184b3fb:a25b0f0f"
   },
   {
    "cat": 30,
@@ -1287,7 +1428,8 @@
    "repos": 8,
    "archivo": "categoria-30-motores.md",
    "caracteres": 15964,
-   "tokens_estimados": 4562
+   "tokens_estimados": 4562,
+   "sha256_lf": "9777aa01:74cc5024:71f68c57:eb2e70aa:52ce71a6:ac4cfab2:c171bafd:74c898d9"
   },
   {
    "cat": 30,
@@ -1296,7 +1438,8 @@
    "repos": 15,
    "archivo": "categoria-30-skills-video.md",
    "caracteres": 28144,
-   "tokens_estimados": 8042
+   "tokens_estimados": 8042,
+   "sha256_lf": "0f3f5249:88f24d9f:f4394b2d:933348f5:fe3acd91:3098886d:78d7ea57:539c7a49"
   },
   {
    "cat": 30,
@@ -1305,7 +1448,8 @@
    "repos": 2,
    "archivo": "categoria-30-aplicaciones.md",
    "caracteres": 5930,
-   "tokens_estimados": 1695
+   "tokens_estimados": 1695,
+   "sha256_lf": "9cc508ba:174e121a:23c37096:14b15acc:4ce3e8ee:0f90a5b1:a8ba64a0:727e6a20"
   },
   {
    "cat": 30,
@@ -1314,7 +1458,8 @@
    "repos": 25,
    "archivo": "categoria-30.md",
    "caracteres": 44506,
-   "tokens_estimados": 12717
+   "tokens_estimados": 12717,
+   "sha256_lf": "da18b4e6:d3aec1c7:d6b37482:4f3d2212:a494cc04:b0f7876d:4f3550b2:6d0c6f2d"
   },
   {
    "cat": 31,
@@ -1323,7 +1468,8 @@
    "repos": 5,
    "archivo": "categoria-31-slides.md",
    "caracteres": 10761,
-   "tokens_estimados": 3075
+   "tokens_estimados": 3075,
+   "sha256_lf": "9b7967d3:9bc2bfeb:45773448:38671ec4:af80043a:78cc615d:ae6d3b03:89ace53d"
   },
   {
    "cat": 31,
@@ -1332,7 +1478,8 @@
    "repos": 7,
    "archivo": "categoria-31-diagramas.md",
    "caracteres": 12995,
-   "tokens_estimados": 3713
+   "tokens_estimados": 3713,
+   "sha256_lf": "fb3ca4b6:c85f3db3:8fa95bd9:9ad035df:5c3be4d9:a5401cb1:4d2c1018:e6b12ff4"
   },
   {
    "cat": 31,
@@ -1341,7 +1488,8 @@
    "repos": 12,
    "archivo": "categoria-31.md",
    "caracteres": 21013,
-   "tokens_estimados": 6004
+   "tokens_estimados": 6004,
+   "sha256_lf": "2b1bbe13:8c5e711e:ca180af4:dcc588eb:2a5cbbf7:7cd29a74:c6db262b:3896e96e"
   },
   {
    "cat": 32,
@@ -1350,7 +1498,8 @@
    "repos": 7,
    "archivo": "categoria-32-bibliotecas.md",
    "caracteres": 13589,
-   "tokens_estimados": 3883
+   "tokens_estimados": 3883,
+   "sha256_lf": "2825b3cf:ab550160:144dbd5f:220c967e:eda2a3ef:36949f8f:9008c878:8a472d39"
   },
   {
    "cat": 32,
@@ -1359,7 +1508,8 @@
    "repos": 8,
    "archivo": "categoria-32-agentes-web.md",
    "caracteres": 16067,
-   "tokens_estimados": 4591
+   "tokens_estimados": 4591,
+   "sha256_lf": "ca46ac91:7dd6af5d:19de5bc0:08942bbe:70b954c0:301abbbd:d89559b4:722f242c"
   },
   {
    "cat": 32,
@@ -1368,7 +1518,8 @@
    "repos": 5,
    "archivo": "categoria-32-motores-web.md",
    "caracteres": 10379,
-   "tokens_estimados": 2966
+   "tokens_estimados": 2966,
+   "sha256_lf": "b1f17b77:222e6e36:61926c27:808c3aed:66db56ac:c8b19c64:2261c76c:6a2694f3"
   },
   {
    "cat": 32,
@@ -1377,7 +1528,8 @@
    "repos": 1,
    "archivo": "categoria-32-recursos-web.md",
    "caracteres": 4363,
-   "tokens_estimados": 1247
+   "tokens_estimados": 1247,
+   "sha256_lf": "31beebca:92003234:7e7cf7f5:44773ef9:2b237b90:c556d042:a74fad39:a9a3e2a3"
   },
   {
    "cat": 32,
@@ -1386,7 +1538,8 @@
    "repos": 21,
    "archivo": "categoria-32.md",
    "caracteres": 35937,
-   "tokens_estimados": 10268
+   "tokens_estimados": 10268,
+   "sha256_lf": "37f6b630:0f532f1a:bff52af6:79b74980:270e8c5b:6202692d:2bb0ebbb:264abd0b"
   }
  ]
 }

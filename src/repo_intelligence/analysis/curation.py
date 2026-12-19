@@ -14,12 +14,14 @@ Heuristics + extracted content are used to fill:
 This makes "add repo -> full technical + theoretical ficha" automatic and high quality.
 """
 
+import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path, PureWindowsPath
 from typing import Any
 
-from repo_intelligence.core.io import catalog_update, read_json, read_yaml, write_catalog_batch, write_json
+from repo_intelligence.git.status import shareable_remote
+from repo_intelligence.core.io import catalog_update, read_json, read_yaml, replace_bytes, write_catalog_batch
 from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.extract.manifests import detect_manifests, has_docker, infer_primary_language
 from repo_intelligence.extract.readme import (
@@ -83,16 +85,6 @@ def _load_existing_indices(project_root: Path) -> tuple[dict[str, Any], dict[str
     return compact, detalle
 
 
-def _curation_paths(project_root: Path | str) -> ProjectPaths:
-    root = Path(project_root).resolve()
-    # The CLI passes the configured root, which can differ from the directory
-    # containing the paths.yaml used by discover.
-    invocation_paths = ProjectPaths.load()
-    if invocation_paths.project_root.resolve() == root:
-        return invocation_paths
-    return ProjectPaths.load(root)
-
-
 def resolve_enrich_targets(
     registry_ids: list[str],
     curated_ids: set[str],
@@ -109,7 +101,7 @@ def resolve_enrich_targets(
 
 def get_new_repo_ids(project_root: Path | str) -> list[str]:
     """Return ids present in the configured registry but missing from INDICE."""
-    paths = _curation_paths(project_root)
+    paths = ProjectPaths.for_root(project_root)
     registry = read_yaml(paths.registry_file, {"repos": []})
     compact = read_json(paths.project_root / "INDICE_IA.json", {})
     curated = {r["id"] for r in compact.get("repos", [])}
@@ -126,6 +118,7 @@ def ensure_analyzed(paths: ProjectPaths, repo_id: str, repo_path: Path, force: b
     packed_dir.mkdir(parents=True, exist_ok=True)
     extracted_dir.mkdir(parents=True, exist_ok=True)
 
+    validate_local_id(repo_id)
     packed_file = packed_dir / f"{repo_id}.xml"
     extracted_readme = extracted_dir / repo_id / "readme.md"
     extracted_readme.parent.mkdir(parents=True, exist_ok=True)
@@ -176,17 +169,23 @@ def _clean_text(t: str) -> str:
     t = re.sub(r"\s+", " ", t).strip()
     return t[:600]
 
-def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str, Any]:
+def build_profile(repo_record: dict[str, Any], paths: ProjectPaths, *,
+                  analysis: dict[str, Any] | None = None) -> dict[str, Any]:
     """Aggregate all available signals into a rich profile for drafting."""
     rid = repo_record.get("id") or _norm(repo_record.get("name", ""))
     repo_path = Path(repo_record.get("path", ""))
 
     readme_path = Path(repo_record["readme"]) if repo_record.get("readme") else None
+    if readme_path and readme_path.resolve().parent != repo_path.resolve():
+        readme_path = None
     manifests = repo_record.get("manifests", []) or [str(p.relative_to(repo_path)) for p in detect_manifests(repo_path)]
 
-    # Prefer the full extracted README from data/extracted/ (no truncation) over the raw one
+    # Un archivo anterior se conserva para recuperación, pero no acredita esta ejecución.
     extracted_readme = paths.extracted_dir / rid / "readme.md"
-    if extracted_readme.is_file() and extracted_readme.stat().st_size <= Limits.load().max_bytes:
+    if analysis is not None:
+        readme_path = Path(analysis["readme_source"]) if analysis.get("readme_source") else None
+    if (analysis and analysis.get("markitdown_status") == "ok" and readme_path == extracted_readme
+            and extracted_readme.is_file() and extracted_readme.stat().st_size <= Limits.load().max_bytes):
         try:
             raw_readme = extracted_readme.read_text(encoding="utf-8", errors="ignore")
         except OSError:
@@ -216,7 +215,7 @@ def build_profile(repo_record: dict[str, Any], paths: ProjectPaths) -> dict[str,
             pass
 
     # Basic remote url
-    remotes = [remote for remote in repo_record.get("remotes", []) if _is_network_remote(remote)]
+    remotes = [remote for remote in repo_record.get("remotes", []) if shareable_remote(remote)]
     repo_url = next((r for r in remotes if "github.com" in r), remotes[0] if remotes else "")
 
     return {
@@ -392,14 +391,19 @@ def build_draft_entries(profile: dict[str, Any], existing_compact: dict[str, Any
     return compact, detalle
 
 
-def _is_network_remote(remote: str) -> bool:
-    if not remote or remote.lower().startswith("file:"):
-        return False
-    return bool(re.match(r"(?i)^(?:(?:https?|ssh|git|ftps?)://|(?:[^/@:\\\s]+@)?[^/:\\\s]{2,}:(?!:))", remote))
+def validate_local_id(rid: str) -> None:
+    if not isinstance(rid, str) or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]*", rid):
+        raise ValueError("Identificador local no válido")
 
 
 def save_draft(project_root: Path, rid: str, compact: dict, detalle: dict, profile: dict) -> Path:
+    validate_local_id(rid)
     drafts_dir = project_root / "data" / "drafts"
+    # El histórico contiene borradores versionados. Nunca sobrescribirlos con datos del clon.
+    if (drafts_dir / f"{rid}.json").exists():
+        drafts_dir /= ".local"
+    if drafts_dir.resolve() != project_root.resolve() / drafts_dir.relative_to(project_root):
+        raise ValueError("Directorio de borradores redirigido")
     drafts_dir.mkdir(parents=True, exist_ok=True)
     draft_path = drafts_dir / f"{rid}.json"
     portable_profile = {k: v for k, v in profile.items() if k not in {"path", "raw_readme_head", "packed_snippet"}}
@@ -408,9 +412,9 @@ def save_draft(project_root: Path, rid: str, compact: dict, detalle: dict, profi
             PureWindowsPath(manifest).name if PureWindowsPath(manifest).anchor else manifest
             for manifest in profile["manifests"]
         ]
-    if "repo_url" in portable_profile and not _is_network_remote(profile["repo_url"]):
+    if "repo_url" in portable_profile and not shareable_remote(profile["repo_url"]):
         portable_profile["repo_url"] = ""
-    if detalle.get("repo") and not _is_network_remote(detalle["repo"]):
+    if detalle.get("repo") and not shareable_remote(detalle["repo"]):
         detalle = {**detalle, "repo": ""}
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -418,12 +422,14 @@ def save_draft(project_root: Path, rid: str, compact: dict, detalle: dict, profi
         "compact": compact,
         "detalle": detalle,
     }
-    write_json(draft_path, payload)
+    if draft_path.is_symlink():
+        raise ValueError("Borrador redirigido")
+    replace_bytes(draft_path, (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode())
     return draft_path
 
 
-def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], detalle: dict[str, Any]) -> None:
-    """Add a new draft or fill missing fields without replacing curated values."""
+def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], detalle: dict[str, Any]) -> bool:
+    """Registra inferencias como borradores y conserva los valores ya revisados."""
     idx_path = project_root / "INDICE_IA.json"
     det_path = project_root / "INDICE_IA.detalle.json"
 
@@ -434,6 +440,22 @@ def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], de
         position = next((i for i, record in enumerate(repos) if record.get("id") == rid), None)
         existing_compact = repos[position] if position is not None else {}
         existing_det = det_repos.get(rid, {})
+        if compact.get("_auto") or (detalle.get("_auto") and not existing_compact):
+            # Un clon no demuestra visibilidad pública. El contenido queda en el
+            # borrador local, el índice solo registra el estado de revisión.
+            if existing_compact or existing_det:
+                return False
+            retired = read_json(project_root / "data/retired.json", {}).get("repos", [])
+            remote = (detalle.get("repo") or "").casefold().removesuffix(".git")
+            for row in retired:
+                name = (row.get("gh") or "").casefold()
+                if row.get("id") == rid or (name and remote.endswith(("/" + name, ":" + name))):
+                    return False
+            category = compact.get("cat", 0)
+            if category not in {c["num"] for c in idx.get("categories", [])}:
+                return False
+            compact = {"id": rid, "cat": category, "borrador": True}
+            detalle = {"cat": category, "repo": "", "borrador": True}
         merged_compact = existing_compact.copy()
         merged_det = existing_det.copy()
 
@@ -450,7 +472,7 @@ def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], de
                     target.setdefault(field, value)
         merged_compact["id"] = rid
         if merged_compact == existing_compact and merged_det == existing_det:
-            return
+            return False
 
         if position is None:
             repos.append(merged_compact)
@@ -459,6 +481,7 @@ def merge_into_indices(project_root: Path, rid: str, compact: dict[str, Any], de
             repos[position] = merged_compact
         det_repos[rid] = merged_det
         write_catalog_batch(project_root, {idx_path: idx, det_path: det})
+        return True
 
 
 def run_enrich_for_new(
@@ -469,10 +492,12 @@ def run_enrich_for_new(
     ids: list[str] | None = None,
 ) -> dict[str, Any]:
     """High level entry: analyze + draft + optional merge for new repos."""
-    paths = _curation_paths(project_root)
+    paths = ProjectPaths.for_root(project_root)
     project_root = paths.project_root
     registry = read_yaml(paths.registry_file, {"repos": []})
     records = {r["id"]: r for r in registry.get("repos", [])}
+    if len(records) != len(registry.get("repos", [])):
+        raise ValueError("Identificadores duplicados en el registro")
 
     compact_idx, det_idx = _load_existing_indices(project_root)
     curated_ids = {r["id"] for r in compact_idx.get("repos", [])}
@@ -491,16 +516,15 @@ def run_enrich_for_new(
         results["analyzed"].append(rid)
 
         # 2. profile
-        profile = build_profile(rec, paths)
+        profile = build_profile(rec, paths, analysis=analysis)
 
         # 3. draft
         c_entry, d_entry = build_draft_entries(profile, compact_idx, det_idx.get("repos", {}))
         draft_path = save_draft(project_root, rid, c_entry, d_entry, profile)
         results["drafted"].append({"id": rid, "draft": str(draft_path)})
 
-        # 4. optional merge (makes it part of curated immediately)
-        if auto_merge:
-            merge_into_indices(project_root, rid, c_entry, d_entry)
+        # 4. Registrar solo el marcador editorial si la entrada es nueva.
+        if auto_merge and merge_into_indices(project_root, rid, c_entry, d_entry):
             results["merged"].append(rid)
 
     return results

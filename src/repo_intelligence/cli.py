@@ -18,7 +18,7 @@ from repo_intelligence.analysis.reports import (
     build_score_report,
     render_decision,
 )
-from repo_intelligence.core.io import catalog_update, read_json, read_yaml, write_json, write_yaml
+from repo_intelligence.core.io import RecoveryRequired, catalog_update, read_json, read_yaml, write_json, write_yaml
 from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.git.discover import discover_repos
 from repo_intelligence.git.snapshots import write_snapshot
@@ -51,8 +51,12 @@ console = Console()
 def catalog_command(function):
     @wraps(function)
     def locked(*args, **kwargs):
-        with catalog_update(ProjectPaths.load().project_root):
-            return function(*args, **kwargs)
+        try:
+            query = kwargs.get("simular") or (kwargs.get("sugerir_combos") and not kwargs.get("aplicar_combos"))
+            with catalog_update(ProjectPaths.load().project_root, recover=not query):
+                return function(*args, **kwargs)
+        except RecoveryRequired as exc:
+            raise typer.BadParameter(str(exc)) from exc
     return locked
 
 
@@ -92,7 +96,10 @@ def _discover_clones(base: Path):
     _validate_limits()
     if not base.is_dir():
         raise typer.BadParameter("Falta la carpeta de clones. Define REPO_LIBRARY_PATH o usa discover --base.")
-    return discover_repos(base)
+    try:
+        return discover_repos(base)
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
 
 
 @app.command()
@@ -456,7 +463,7 @@ def llm_export(
 @web_app.command("serve")
 def web_serve(
     output: Annotated[Path | None, typer.Option("--output", "-o", help="Output directory (default: web/).")] = None,
-    port: Annotated[int, typer.Option("--port", help="Port to bind. The next free port is used if it is taken.")] = 8765,
+    port: Annotated[int, typer.Option("--port", min=0, max=65535, help="Port to bind. The next free port is used if it is taken.")] = 8765,
     no_open: Annotated[bool, typer.Option("--no-open", help="Do not open a browser.")] = False,
 ) -> None:
     """Build the educational site and serve it locally."""
@@ -565,7 +572,7 @@ def analyze(
 def enrich(
     new: Annotated[bool, typer.Option("--new", help="Only new (not yet curated) repos")] = True,
     ids: Annotated[list[str], typer.Option("--id")] = None,
-    auto_merge: Annotated[bool, typer.Option("--auto-merge", help="Immediately merge drafts into INDICE_IA*.json so they become curated")] = False,
+    auto_merge: Annotated[bool, typer.Option("--auto-merge", help="Registra solo el ID, la categoría y el estado de borrador de entradas nuevas. Requiere revisión.")] = False,
     force: Annotated[bool, typer.Option("--force", help="Force re-analysis")] = False,
 ) -> None:
     """Produce high-quality drafts (and optionally merge) with technical + theoretical ficha data.
@@ -574,7 +581,7 @@ def enrich(
     - infers category, role, tags, stack from content + manifests
     - generates desc, choose_if, avoid_if, combines etc.
     - writes data/drafts/<id>.json for review
-    - with --auto-merge updates the source indices so guide build produces full fichas.
+    - --auto-merge reserves new IDs as drafts. Publishing requires human review.
     """
     paths = ProjectPaths.load()
     res = curation_mod.run_enrich_for_new(
@@ -704,7 +711,8 @@ def add_command(
             g = q["grupo"]
             qt.add_row(rid, "—" if q["puntuacion"] is None else f"{q['puntuacion']:.0f}/100",
                        f"{q['complejidad']['nivel']} {q['complejidad']['nombre']}",
-                       f"{g['titulo']} · posición {g['posicion']} de {g['total']}" if g else "—")
+                       (f"{g['titulo']} · posición {g['posicion']} de {g['total']}" if g["posicion"] is not None
+                        else f"{g['titulo']} · sin posición") if g else "—")
         console.print(qt)
         for rid, q in quality.items():
             for warning in q["avisos"]:

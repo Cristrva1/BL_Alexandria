@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -15,6 +16,9 @@ from repo_intelligence.curate import add as add_mod
 
 ROOT = Path(__file__).resolve().parents[1]
 README = "# Demo\n\nInstala con `pip install demo-tool` y ejecuta `demo scan`.\n"
+
+
+README_BLOB = hashlib.sha1(f"blob {len(README.encode())}\0".encode() + README.encode()).hexdigest()
 
 
 def _meta(full: str, gid: int, **extra) -> dict:
@@ -40,7 +44,7 @@ def fake_gh(metas: dict[str, dict]):
         if len(parts) == 3:
             return meta
         if parts[3] == "readme":
-            return {"html_url": f"{meta['html_url']}/blob/main/README.md", "sha": "abc123",
+            return {"html_url": f"{meta['html_url']}/blob/main/README.md", "sha": README_BLOB,
                     "content": base64.b64encode(README.encode()).decode()}
         if parts[3] == "git":
             return {"sha": "tree123", "tree": [{"path": "go.mod", "type": "blob"}, {"path": "Dockerfile", "type": "blob"}]}
@@ -268,7 +272,7 @@ def test_documentary_evidence_required(project, fallback):
         if "/contents/" in path:
             assert path == f"repos/{full}/contents/docs/start.md?ref={revision}"
             if fallback:
-                return {"html_url": url, "sha": "b" * 40, "content": base64.b64encode(README.encode()).decode()}
+                return {"html_url": url, "sha": README_BLOB, "content": base64.b64encode(README.encode()).decode()}
             raise add_mod.AddError("Fuente ausente")
         return gh(path)
 
@@ -277,7 +281,7 @@ def test_documentary_evidence_required(project, fallback):
     assert not card["sources"]["readme_blob_sha"]
     if fallback:
         assert card["editorial_review"]["source"] == url
-        assert card["editorial_review"]["source_blob_sha"] == "b" * 40
+        assert card["editorial_review"]["source_blob_sha"] == README_BLOB
         assert card["editorial_review"]["status"] == "source_reviewed"
     else:
         assert result.added[0]["borrador"]
@@ -310,3 +314,39 @@ def test_interrupted_batch_is_completed_before_retry(project, monkeypatch):
     assert detail["example"]["repo"] == "https://github.com/acme/example"
     assert (project / "reports/altas/recuperar.json").is_file()
     assert not (project / "data/.alta-pendiente").exists()
+
+
+@pytest.mark.parametrize("failure", ["source", "blob"])
+def test_invalid_readme_is_never_recorded_as_evidence(project, failure):
+    full = "example/sample"
+    provider = fake_gh({full: _meta(full, 990033)})
+
+    def wrong_source(path):
+        result = provider(path)
+        if path.endswith("/readme"):
+            if failure == "source":
+                result["html_url"] = "https://github.com/another/project/blob/main/README.md"
+            else:
+                result["sha"] = "a" * 40
+        return result
+
+    result = add_mod.run_add(project, {"repos": [_spec("sample-check", full)]}, gh=wrong_source, simulate=True)
+    assert result.added[0]["borrador"]
+    assert result.detail["sample-check"]["sources"]["readme_blob_sha"] is None
+    assert result.detail["sample-check"]["sources"]["readme_url"] is None
+
+
+def test_extra_metadata_is_excluded_from_every_batch_output(project):
+    marker = "metadata-only-fixture"
+    full = "example/sample"
+    provider = fake_gh({full: _meta(full, 990034)})
+    item = _spec("sample-check", full, access={"extra": marker}, extra=marker)
+    item["combina_con"][0]["extra"] = marker
+    batch = {"lote": "metadata-fixture", "repos": [item], "private": marker}
+    add_mod.run_add(project, batch, gh=provider)
+    receipts = [*project.glob("INDICE_IA*.json"), *project.glob("curation/*/*metadata-fixture.json"),
+                *project.glob("reports/altas/*metadata-fixture.json")]
+    assert len(receipts) == 5
+    assert all(marker not in path.read_text(encoding="utf8") for path in receipts)
+    with pytest.raises(add_mod.AddError, match="lote"):
+        add_mod.run_add(project, {**batch, "lote": "../other"}, gh=provider)

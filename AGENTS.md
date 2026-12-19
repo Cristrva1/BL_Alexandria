@@ -178,7 +178,7 @@ uv run repo-intelligence add wazuh --sugerir-combos [--aplicar-combos]
 
 Completo: 3-6 `combina_con` y reciprocidad automática dentro del límite de 6. `--ligero`: 0-6, exento de simetría (`nivel: "ligero"`), ids válidos. No publiques entradas con `PENDIENTE`. Formato del lote en [mantenimiento editorial](human/mantenimiento.md#incorporar-un-repo).
 
-Con un clon local también existe `discover` → `analyze --new` → `enrich --new --auto-merge` (borradores en `data/drafts/`) → `guide build`; la inferencia está en `src/repo_intelligence/analysis/curation.py`.
+Con un clon local puedes usar `discover` → `analyze --new` → `enrich --new`. Los borradores nuevos de `data/drafts/` se mantienen fuera de Git. La opción `--auto-merge` reserva el ID y la categoría como borrador, sin copiar al catálogo las URL ni los textos del clon. Revisa la identidad, la visibilidad, la licencia y las fuentes antes de completar ambos índices. Los publicadores se detienen mientras haya borradores.
 
 Ese flujo sirve cuando existe un clon. Para nuevas stars sin clones, usa fuentes de GitHub y el proceso de [mantenimiento editorial](human/mantenimiento.md). `scripts/audit_sources.py` guarda README y evidencias para revisar; no confirma requisitos a partir de keywords. Los scripts `curate_access.py` y `curate_discovery.py` son migraciones editoriales fechadas y requieren revisar sus decisiones antes de reutilizarlas. Un perfil nuevo conserva incertidumbre hasta disponer de evidencia.
 

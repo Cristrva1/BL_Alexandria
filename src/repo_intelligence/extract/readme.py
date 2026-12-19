@@ -15,11 +15,11 @@ def find_readme(repo: Path) -> Path | None:
     try:
         for name in README_NAMES:
             candidate = repo / name
-            if candidate.exists():
+            if candidate.is_file() and not candidate.is_symlink():
                 return candidate
         if repo.is_dir():
             for f in repo.iterdir():
-                if f.is_file() and f.name.lower().startswith("readme"):
+                if f.is_file() and not f.is_symlink() and f.name.lower().startswith("readme"):
                     return f
     except OSError:
         return None
@@ -148,11 +148,11 @@ def short_summary(readme: Path | None, max_chars: int = 260) -> str:
 
 
 def read_readme_text(readme: Path | None, max_chars: int = 50000) -> str:
-    if not readme or not readme.exists():
+    if not readme or readme.is_symlink() or max_chars < 1:
         return ""
     try:
-        text = readme.read_text(encoding="utf-8", errors="ignore")
-        return text[:max_chars]
+        with readme.open(encoding="utf-8", errors="replace") as source:
+            return source.read(max_chars)
     except OSError:
         return ""
 
