@@ -342,6 +342,7 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.
 - Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.
 - Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.
+- Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó.
 
 ### Límites
 
@@ -386,6 +387,18 @@ Propone ajustes y compara los resultados con conjuntos reservados según el pres
 
 [Fuente del comando](https://claude.dev/blog/automating-eval-design-and-hillclimbing/)
 
+### Comando: Comprobar las instrucciones y el contexto cargados
+
+Dónde: En una sesión de Claude Code abierta en el proyecto
+
+```text
+/context all
+```
+
+Muestra el contexto cargado para confirmar que el agente ve el archivo de instrucciones que esperas.
+
+[Fuente del comando](https://code.claude.com/docs/en/best-practices)
+
 Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-official](fichas/claude-plugins-official.md) · [awesome-claude-code](fichas/awesome-claude-code.md)
 
 ### Fuentes
@@ -397,6 +410,8 @@ Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-of
 - [Claude Academy, costes e insignias](https://academy.claude.com/help) · 2026-12-18
 - [Anthropic, skill claude-api y flujos de evaluación](https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md) · 2026-12-18
 - [Claude, diseño y mejora iterativa de evaluaciones](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) · 2026-12-18
+- [Buenas prácticas de Claude Code e instrucciones por ámbito](https://code.claude.com/docs/en/best-practices) · 2026-12-19
+- [Anthropic, cómo empezar a integrar IA en el ciclo de desarrollo](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) · 2026-12-19
 
 <a id="antigravity"></a>
 
@@ -709,10 +724,12 @@ Agente abierto con interfaz de terminal, escritorio o web y selección de provee
 - Añade instrucciones, skills o comandos según la documentación de tu versión.
 - Instala MCP solo cuando necesites una herramienta concreta.
 - Guarda la configuración anterior antes de cambiar de proveedor.
+- Antes de seguir una guía que promete un modelo gratis, anota el nombre del proveedor y el identificador exacto que te ofrece el selector. Confirma su precio y vigencia en el catálogo antes de iniciar la tarea.
 
 ### Límites
 
 - El repositorio opencode-ai/opencode está archivado y no es este proyecto. El actual es anomalyco/opencode; su README pide quitar versiones anteriores a 0.1.x antes de instalar.
+- La variante nemotron-3-ultra-free de OpenCode figuraba como Deprecated al consultar el catálogo el 19 de diciembre de 2026. Para una primera prueba, elige una opción gratuita vigente y usa un ejemplo ficticio.
 
 ### Comando: Instalación npm de la versión actual
 
@@ -726,12 +743,26 @@ Instala globalmente la CLI indicada por la documentación actual; no es el paque
 
 [Fuente del comando](https://opencode.ai/docs/)
 
+### Comando: Ver los modelos disponibles para tu configuración
+
+Dónde: Dentro de una sesión de OpenCode
+
+```text
+/models
+```
+
+Abre el selector de modelos. Puedes comprobar si la variante y el proveedor que buscas aparecen antes de iniciar una tarea.
+
+[Fuente del comando](https://opencode.ai/docs/providers/)
+
 Fichas del catálogo: [opencode](fichas/opencode.md)
 
 ### Fuentes
 
 - [Documentación de OpenCode](https://opencode.ai/docs/) · 2026-12-05
 - [Repositorio oficial de OpenCode](https://github.com/anomalyco/opencode) · 2026-12-05
+- [OpenCode, configuración de proveedores y selector](https://opencode.ai/docs/providers/) · 2026-12-19
+- [Catálogo de modelos del proveedor OpenCode](https://models.opencode.ai/providers/opencode/) · 2026-12-19
 
 <a id="t3code"></a>
 
@@ -3251,6 +3282,7 @@ Introducción al entorno que conecta un modelo con instrucciones, herramientas y
 ### Mejoras después de la primera prueba
 
 - Distingue en el esquema el entorno que ejecuta herramientas y el modelo que decide.
+- Continúa con AI Builder Essentials del mismo canal. En la lección de tokens, ventana de contexto y RAG, elige un problema de tu esquema y anota qué dato debería llegar desde un documento de ejemplo.
 
 ### Límites
 
@@ -3260,6 +3292,8 @@ Introducción al entorno que conecta un modelo con instrucciones, herramientas y
 
 - [Video de Google Cloud Tech](https://www.youtube.com/watch?v=2C_CefSQEAQ) · 2026-11-22
 - [Qué es un arnés de agente, explicación de Google Cloud](https://cloud.google.com/discover/agent-harness?hl=es) · 2026-12-05
+- [Google Cloud Tech, lección de tokens, contexto y RAG](https://www.youtube.com/watch?v=BnEhq2lPRz4) · 2026-12-19
+- [Google Cloud Tech, lista AI Builder Essentials](https://www.youtube.com/playlist?list=PLUtwsPnFtFfU) · 2026-12-19
 
 <a id="designed-to-scale"></a>
 

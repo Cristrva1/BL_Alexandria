@@ -197,7 +197,8 @@
         "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
         "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.",
         "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
-        "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene."
+        "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.",
+        "Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó."
       ],
       "limits": [
         "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
@@ -240,6 +241,16 @@
           "title": "Claude, diseño y mejora iterativa de evaluaciones",
           "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
           "checked_at": "2026-12-18"
+        },
+        {
+          "title": "Buenas prácticas de Claude Code e instrucciones por ámbito",
+          "url": "https://code.claude.com/docs/en/best-practices",
+          "checked_at": "2026-12-19"
+        },
+        {
+          "title": "Anthropic, cómo empezar a integrar IA en el ciclo de desarrollo",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "checked_at": "2026-12-19"
         }
       ],
       "repo_ids": [
@@ -269,6 +280,13 @@
           "where": "En Claude Code con la skill claude-api y una evaluación que ya se puede ejecutar",
           "effect": "Propone ajustes y compara los resultados con conjuntos reservados según el presupuesto y el alcance aprobados.",
           "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+        },
+        {
+          "title": "Comprobar las instrucciones y el contexto cargados",
+          "text": "/context all",
+          "where": "En una sesión de Claude Code abierta en el proyecto",
+          "effect": "Muestra el contexto cargado para confirmar que el agente ve el archivo de instrucciones que esperas.",
+          "source": "https://code.claude.com/docs/en/best-practices"
         }
       ]
     },
@@ -579,10 +597,12 @@
       "improve": [
         "Añade instrucciones, skills o comandos según la documentación de tu versión.",
         "Instala MCP solo cuando necesites una herramienta concreta.",
-        "Guarda la configuración anterior antes de cambiar de proveedor."
+        "Guarda la configuración anterior antes de cambiar de proveedor.",
+        "Antes de seguir una guía que promete un modelo gratis, anota el nombre del proveedor y el identificador exacto que te ofrece el selector. Confirma su precio y vigencia en el catálogo antes de iniciar la tarea."
       ],
       "limits": [
-        "El repositorio opencode-ai/opencode está archivado y no es este proyecto. El actual es anomalyco/opencode; su README pide quitar versiones anteriores a 0.1.x antes de instalar."
+        "El repositorio opencode-ai/opencode está archivado y no es este proyecto. El actual es anomalyco/opencode; su README pide quitar versiones anteriores a 0.1.x antes de instalar.",
+        "La variante nemotron-3-ultra-free de OpenCode figuraba como Deprecated al consultar el catálogo el 19 de diciembre de 2026. Para una primera prueba, elige una opción gratuita vigente y usa un ejemplo ficticio."
       ],
       "sources": [
         {
@@ -594,6 +614,16 @@
           "title": "Repositorio oficial de OpenCode",
           "url": "https://github.com/anomalyco/opencode",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "OpenCode, configuración de proveedores y selector",
+          "url": "https://opencode.ai/docs/providers/",
+          "checked_at": "2026-12-19"
+        },
+        {
+          "title": "Catálogo de modelos del proveedor OpenCode",
+          "url": "https://models.opencode.ai/providers/opencode/",
+          "checked_at": "2026-12-19"
         }
       ],
       "repo_ids": [
@@ -607,6 +637,13 @@
           "where": "Terminal con Node/npm",
           "effect": "Instala globalmente la CLI indicada por la documentación actual; no es el paquete histórico.",
           "source": "https://opencode.ai/docs/"
+        },
+        {
+          "title": "Ver los modelos disponibles para tu configuración",
+          "text": "/models",
+          "where": "Dentro de una sesión de OpenCode",
+          "effect": "Abre el selector de modelos. Puedes comprobar si la variante y el proveedor que buscas aparecen antes de iniciar una tarea.",
+          "source": "https://opencode.ai/docs/providers/"
         }
       ]
     },
@@ -3204,7 +3241,8 @@
       "access": "Video público de unos 9 minutos, publicado el 22 de octubre de 2026 en el canal Google Cloud Tech. El ejercicio sugerido se hace en papel o en un editor y funciona con cualquier agente como referencia.",
       "cost": "Consulta del video sin tarifa de API. Si montas un ejemplo en la nube por tu cuenta, sus recursos y modelos pueden tener coste.",
       "improve": [
-        "Distingue en el esquema el entorno que ejecuta herramientas y el modelo que decide."
+        "Distingue en el esquema el entorno que ejecuta herramientas y el modelo que decide.",
+        "Continúa con AI Builder Essentials del mismo canal. En la lección de tokens, ventana de contexto y RAG, elige un problema de tu esquema y anota qué dato debería llegar desde un documento de ejemplo."
       ],
       "limits": [
         "El video es material formativo. Verifica versiones y precios en las guías de cada producto cuando implementes un flujo."
@@ -3219,6 +3257,16 @@
           "title": "Qué es un arnés de agente, explicación de Google Cloud",
           "url": "https://cloud.google.com/discover/agent-harness?hl=es",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "Google Cloud Tech, lección de tokens, contexto y RAG",
+          "url": "https://www.youtube.com/watch?v=BnEhq2lPRz4",
+          "checked_at": "2026-12-19"
+        },
+        {
+          "title": "Google Cloud Tech, lista AI Builder Essentials",
+          "url": "https://www.youtube.com/playlist?list=PLUtwsPnFtFfU",
+          "checked_at": "2026-12-19"
         }
       ],
       "repo_ids": [],

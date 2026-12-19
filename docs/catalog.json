@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18",
-  "title": "Índice IA — 991 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-19",
+  "title": "Índice IA — 992 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 991,
+    "repos": 992,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -5077,7 +5077,8 @@
           "Usa hooks para comprobaciones concretas después de probarlos en una copia.",
           "Si estás empezando, abre Claude Code 101 en Claude Academy. Elige una lección de lectura de proyecto y practica con un archivo de ejemplo. Comprueba que puedes explicar el resultado con tus propias palabras.",
           "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
-          "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene."
+          "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.",
+          "Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó."
         ],
         "limits": [
           "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
@@ -5120,6 +5121,16 @@
             "title": "Claude, diseño y mejora iterativa de evaluaciones",
             "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
             "checked_at": "2026-12-18"
+          },
+          {
+            "title": "Buenas prácticas de Claude Code e instrucciones por ámbito",
+            "url": "https://code.claude.com/docs/en/best-practices",
+            "checked_at": "2026-12-19"
+          },
+          {
+            "title": "Anthropic, cómo empezar a integrar IA en el ciclo de desarrollo",
+            "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+            "checked_at": "2026-12-19"
           }
         ],
         "repo_ids": [
@@ -5149,6 +5160,13 @@
             "where": "En Claude Code con la skill claude-api y una evaluación que ya se puede ejecutar",
             "effect": "Propone ajustes y compara los resultados con conjuntos reservados según el presupuesto y el alcance aprobados.",
             "source": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+          },
+          {
+            "title": "Comprobar las instrucciones y el contexto cargados",
+            "text": "/context all",
+            "where": "En una sesión de Claude Code abierta en el proyecto",
+            "effect": "Muestra el contexto cargado para confirmar que el agente ve el archivo de instrucciones que esperas.",
+            "source": "https://code.claude.com/docs/en/best-practices"
           }
         ]
       },
@@ -5459,10 +5477,12 @@
         "improve": [
           "Añade instrucciones, skills o comandos según la documentación de tu versión.",
           "Instala MCP solo cuando necesites una herramienta concreta.",
-          "Guarda la configuración anterior antes de cambiar de proveedor."
+          "Guarda la configuración anterior antes de cambiar de proveedor.",
+          "Antes de seguir una guía que promete un modelo gratis, anota el nombre del proveedor y el identificador exacto que te ofrece el selector. Confirma su precio y vigencia en el catálogo antes de iniciar la tarea."
         ],
         "limits": [
-          "El repositorio opencode-ai/opencode está archivado y no es este proyecto. El actual es anomalyco/opencode; su README pide quitar versiones anteriores a 0.1.x antes de instalar."
+          "El repositorio opencode-ai/opencode está archivado y no es este proyecto. El actual es anomalyco/opencode; su README pide quitar versiones anteriores a 0.1.x antes de instalar.",
+          "La variante nemotron-3-ultra-free de OpenCode figuraba como Deprecated al consultar el catálogo el 19 de diciembre de 2026. Para una primera prueba, elige una opción gratuita vigente y usa un ejemplo ficticio."
         ],
         "sources": [
           {
@@ -5474,6 +5494,16 @@
             "title": "Repositorio oficial de OpenCode",
             "url": "https://github.com/anomalyco/opencode",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "OpenCode, configuración de proveedores y selector",
+            "url": "https://opencode.ai/docs/providers/",
+            "checked_at": "2026-12-19"
+          },
+          {
+            "title": "Catálogo de modelos del proveedor OpenCode",
+            "url": "https://models.opencode.ai/providers/opencode/",
+            "checked_at": "2026-12-19"
           }
         ],
         "repo_ids": [
@@ -5487,6 +5517,13 @@
             "where": "Terminal con Node/npm",
             "effect": "Instala globalmente la CLI indicada por la documentación actual; no es el paquete histórico.",
             "source": "https://opencode.ai/docs/"
+          },
+          {
+            "title": "Ver los modelos disponibles para tu configuración",
+            "text": "/models",
+            "where": "Dentro de una sesión de OpenCode",
+            "effect": "Abre el selector de modelos. Puedes comprobar si la variante y el proveedor que buscas aparecen antes de iniciar una tarea.",
+            "source": "https://opencode.ai/docs/providers/"
           }
         ]
       },
@@ -8084,7 +8121,8 @@
         "access": "Video público de unos 9 minutos, publicado el 22 de octubre de 2026 en el canal Google Cloud Tech. El ejercicio sugerido se hace en papel o en un editor y funciona con cualquier agente como referencia.",
         "cost": "Consulta del video sin tarifa de API. Si montas un ejemplo en la nube por tu cuenta, sus recursos y modelos pueden tener coste.",
         "improve": [
-          "Distingue en el esquema el entorno que ejecuta herramientas y el modelo que decide."
+          "Distingue en el esquema el entorno que ejecuta herramientas y el modelo que decide.",
+          "Continúa con AI Builder Essentials del mismo canal. En la lección de tokens, ventana de contexto y RAG, elige un problema de tu esquema y anota qué dato debería llegar desde un documento de ejemplo."
         ],
         "limits": [
           "El video es material formativo. Verifica versiones y precios en las guías de cada producto cuando implementes un flujo."
@@ -8099,6 +8137,16 @@
             "title": "Qué es un arnés de agente, explicación de Google Cloud",
             "url": "https://cloud.google.com/discover/agent-harness?hl=es",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Google Cloud Tech, lección de tokens, contexto y RAG",
+            "url": "https://www.youtube.com/watch?v=BnEhq2lPRz4",
+            "checked_at": "2026-12-19"
+          },
+          {
+            "title": "Google Cloud Tech, lista AI Builder Essentials",
+            "url": "https://www.youtube.com/playlist?list=PLUtwsPnFtFfU",
+            "checked_at": "2026-12-19"
           }
         ],
         "repo_ids": [],
@@ -12436,7 +12484,8 @@
           "Limita el sistema: una escala de espaciado, una de tipografía y como mucho cinco variables de color.",
           "Pide revisar el diseño en anchos concretos (390, 768 y 1440 px) con una captura de cada uno.",
           "Declara qué no debe cambiar, como el orden de los campos o las llamadas a la API.",
-          "Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA."
+          "Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA.",
+          "Si pruebas el flujo de Taste Skill 2.6, incluye el ancho de 320 px y repite la misma acción en móvil y escritorio. Por ejemplo, abre un menú, elige una opción y confirma que el foco vuelve a un punto usable."
         ],
         "why": "Las restricciones concretas hacen que el resultado se pueda comprobar.",
         "caution": "Los valores de ejemplo (tres anchos, cinco variables de color) son un punto de partida: adáptalos a tu proyecto y comprueba las capturas tú mismo.",
@@ -12453,6 +12502,10 @@
           {
             "title": "Buenas prácticas de Claude Code: escribir un prompt específico",
             "url": "https://code.claude.com/docs/en/best-practices#write-a-specific-prompt"
+          },
+          {
+            "title": "Taste Skill 2.6, revisión en navegador y escritura de interfaz",
+            "url": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0"
           }
         ],
         "commands": [],
@@ -14684,7 +14737,8 @@
           "Arma un conjunto de pruebas con pocos casos de referencia, una mayoría de peticiones reales sin datos personales y algunos casos escritos por quien creó la skill. Uber propone alrededor de 5 %, 80 % y 15 %.",
           "Califica también el recorrido: si el agente eligió las herramientas correctas y en el orden esperado. Una prueba que siempre pasa puede estar midiendo poco.",
           "Repite las mismas peticiones con la skill y sin ella, y pide a un juez que no sepa cuál es cuál que elija la mejor respuesta. Prueba también a quitar texto de la skill.",
-          "Reduce el coste: pasa a scripts los pasos que no varían, delega las búsquedas grandes en un subagente con un modelo más barato que devuelva un resumen corto y saca las esperas largas de la sesión principal."
+          "Reduce el coste: pasa a scripts los pasos que no varían, delega las búsquedas grandes en un subagente con un modelo más barato que devuelva un resumen corto y saca las esperas largas de la sesión principal.",
+          "Para comparar una skill, guarda por escrito la versión del modelo, la misma tarea y el criterio de aprobado antes de cada ronda. Comprueba también si la skill llegó a activarse. Registra por separado la puntuación, el consumo y el resultado de la prueba."
         ],
         "why": "Sabrás si una skill mejora el trabajo o solo añade instrucciones que el agente vuelve a leer, y pagar, en cada turno.",
         "caution": "Las cifras del artículo (más de 5.000 skills, un millón de invocaciones al mes y sus porcentajes de mejora) son de Uber y no se comprobaron de forma independiente. Usa datos sin información personal en las pruebas y cuenta el coste del modelo que actúa como juez.",
@@ -14709,6 +14763,10 @@
           {
             "title": "Skills en Claude Code",
             "url": "https://code.claude.com/docs/en/skills"
+          },
+          {
+            "title": "RELAI, diseño de evaluaciones y criterios fijos para comparar",
+            "url": "https://relai.ai/"
           }
         ],
         "commands": [],
@@ -21044,11 +21102,12 @@
               "ruff",
               "sonarqube",
               "swe-bench",
+              "tla-ts",
               "tree-sitter",
               "trufflehog",
               "vitest"
             ],
-            "count": 31
+            "count": 32
           },
           {
             "id": "dev-infra",
@@ -21332,6 +21391,7 @@
           "t3code",
           "tailcat",
           "tensorrt-llm",
+          "tla-ts",
           "toon-format",
           "traefik",
           "tree-sitter",
@@ -21343,7 +21403,7 @@
           "xinference",
           "zed"
         ],
-        "count": 117
+        "count": 118
       },
       {
         "id": "vision",
@@ -29166,7 +29226,7 @@
           "title": "CLIs y SDKs de desarrollo"
         }
       ],
-      "count": 31,
+      "count": 32,
       "starters": [
         "codebase-memory-mcp",
         "codegraph",
@@ -45559,7 +45619,8 @@
         "codex",
         "gemini-cli",
         "awesome-copilot",
-        "elephant-goldfish-model"
+        "elephant-goldfish-model",
+        "tla-ts"
       ],
       "alt": [
         "bmad-method",
@@ -45704,6 +45765,12 @@
           "motivo": "Combinación recíproca: elephant-goldfish-model lo enlaza como «Revisar con ojos frescos las especificaciones que genera Spec Kit (combinación por arquitectura)».",
           "orden_instalacion": "Orden indicado desde elephant-goldfish-model: Genera la especificación y pásala por `egm-review`.",
           "reciproca_de": "elephant-goldfish-model"
+        },
+        {
+          "id": "tla-ts",
+          "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Ayuda a expresar qué regla debe conservar el sistema antes de traducirla a un modelo».",
+          "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+          "reciproca_de": "tla-ts"
         }
       ],
       "calidad": {
@@ -45808,6 +45875,10 @@
         {
           "id": "elephant-goldfish-model",
           "label": "elephant-goldfish-model"
+        },
+        {
+          "id": "tla-ts",
+          "label": "tla-ts"
         }
       ],
       "areas": [
@@ -78278,7 +78349,7 @@
       "homepage": "https://apscheduler.readthedocs.io/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.2,
+        "puntuacion": 56.4,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -78482,7 +78553,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.8,
+        "puntuacion": 62.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -78705,7 +78776,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.2,
+        "puntuacion": 73.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -78938,7 +79009,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.5,
+        "puntuacion": 61.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -78974,7 +79045,7 @@
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.5,
+            "puntuacion": 61.6,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -79266,7 +79337,7 @@
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.5,
+            "puntuacion": 61.6,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -79516,7 +79587,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.7,
+        "puntuacion": 55.7,
         "fecha": "2026-12-10"
       },
       "complejidad": {
@@ -79735,7 +79806,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.7,
+        "puntuacion": 51.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -79952,7 +80023,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.8,
+        "puntuacion": 66.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -80178,7 +80249,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.6,
+        "puntuacion": 75.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -80653,7 +80724,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.2,
+        "puntuacion": 55.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -80947,7 +81018,7 @@
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.5,
+            "puntuacion": 61.6,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -81168,7 +81239,7 @@
       "homepage": "https://hishel.com",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.7,
+        "puntuacion": 51.8,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -81374,7 +81445,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.9,
+        "puntuacion": 71.0,
         "fecha": "2026-12-10"
       },
       "complejidad": {
@@ -81804,7 +81875,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.4,
+        "puntuacion": 64.8,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -81997,7 +82068,7 @@
       "homepage": "https://npkill.js.org",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.0,
+        "puntuacion": 56.1,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -82183,7 +82254,7 @@
       "homepage": "https://open-codereview.ai",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 73.2,
+        "puntuacion": 73.3,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -82407,7 +82478,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.0,
+        "puntuacion": 75.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -82646,7 +82717,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 60.4,
+        "puntuacion": 60.5,
         "fecha": "2026-11-28"
       },
       "complejidad": {
@@ -82890,7 +82961,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.1,
+        "puntuacion": 62.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -83342,7 +83413,7 @@
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.5,
+            "puntuacion": 61.6,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
@@ -83547,7 +83618,7 @@
       "homepage": "https://requests-cache.readthedocs.io",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.9,
+        "puntuacion": 57.1,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -83959,7 +84030,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.9,
+        "puntuacion": 76.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84181,7 +84252,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.4,
+        "puntuacion": 56.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84408,7 +84479,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.2,
+        "puntuacion": 50.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84462,6 +84533,230 @@
         {
           "id": "codex",
           "label": "codex"
+        }
+      ],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-comprender"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Comprender y revisar código"
+    },
+    {
+      "id": "tla-ts",
+      "name": "TLA-ts",
+      "cat": 7,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "TypeScript",
+        "TLA+",
+        "estados",
+        "calidad"
+      ],
+      "one": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "desc": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "spec-kit",
+        "vitest",
+        "e2e"
+      ],
+      "alt": [],
+      "stack": "TLA, package.json",
+      "repo_url": "https://github.com/aidenybai/tla-ts",
+      "doc": "human/fichas/tla-ts.md",
+      "agent_tools": [],
+      "sub": "calidad",
+      "how": "Traduce el programa a un modelo de TLA+ y permite comprobar propiedades del estado que debe conservar el programa.",
+      "why": "Usos propuestos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños..",
+      "cases": [
+        "Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.",
+        "Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños."
+      ],
+      "gh": "aidenybai/tla-ts",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Trabaja con ejemplos sintéticos y revisa qué cubre la especificación. Consulta la licencia del repositorio antes de usar el código en evaluaciones de IA o en un servicio comercial.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre Playground desde el navegador. Empieza con el ejemplo que ya trae de un contador de reacciones.",
+          "Busca la condición neverNegative en el editor. Después localiza el fragmento de la misma condición en la vista TLA+. Puedes empezar observando el ejemplo sin cuenta ni instalación.",
+          "Para la ruta local, instala Node.js y npm. Sigue la sección Install del README de la versión revisada y guarda su ejemplo como counter.ts en una carpeta de prueba.",
+          "Ejecuta el comando de entrada en esa carpeta. Revisa la propiedad comprobada y las acciones del ejemplo antes de aplicarlo a un proyecto mayor."
+        ],
+        "command": "npx tla counter.ts",
+        "command_status": "documented",
+        "entry_url": "https://tla-ts.com/playground",
+        "source": "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+        "checked_at": "2026-12-19",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre el ejemplo de Playground y busca neverNegative en los dos paneles.",
+        "success": "El panel TypeScript muestra la condición original y el panel TLA+ muestra el código generado para esa condición.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-19",
+        "source": "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+        "source_blob_sha": "856de4b10d90905d446c51064cf3da42af6badb5",
+        "previous_category": [
+          7,
+          "calidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó la vista TypeScript y su representación TLA+ en Chromium. Se revisaron el paquete 0.0.22, su licencia y pruebas públicas de la CLI del mantenedor.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Demostración gratuita y CLI local para ejemplos pequeños de software.",
+        "api_note": "La primera prueba y la comprobación con la CLI no requieren una clave de IA.",
+        "subscription_note": "La documentación propone usar asistentes para preparar archivos. La herramienta se ejecuta como CLI y no documenta una integración de sesión con esos clientes.",
+        "local_note": "La traducción y la comprobación de estados no requieren un modelo de IA.",
+        "cost_note": "La demostración es pública. La licencia basada en MIT exige autorización previa para ciertos usos de entrenamiento o evaluación de IA y para ofrecer el software como servicio comercial.",
+        "hardware_note": "Navegador para la demostración. Node.js y npm para la ruta local. El repositorio fija Node 26.13.1 en la revisión de código consultada.",
+        "checked_at": "2026-12-19",
+        "review": "documented",
+        "sources": [
+          "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/README.md",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/LICENSE",
+          "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/.node-version",
+          "https://tla-ts.com/playground",
+          "https://github.com/aidenybai/tla-ts/actions/runs/50494531840",
+          "https://github.com/aidenybai/tla-ts/releases/tag/tla%400.0.22",
+          "https://www.npmjs.com/package/tla/v/0.0.22",
+          "https://github.com/aidenybai/tla-ts/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "856de4b10d90905d446c51064cf3da42af6badb5"
+      },
+      "routes": [
+        "no_api"
+      ],
+      "goals": [
+        "programar"
+      ],
+      "added_at": "2026-12-19",
+      "status": "",
+      "pick": false,
+      "stars": 948,
+      "license": "Licencia propia basada en MIT",
+      "homepage": "https://tla-ts.com/",
+      "combina_con": [
+        {
+          "id": "spec-kit",
+          "motivo": "Ayuda a expresar qué regla debe conservar el sistema antes de traducirla a un modelo."
+        },
+        {
+          "id": "vitest",
+          "motivo": "Comprueba casos de ejecución del código que complementan las propiedades del modelo."
+        },
+        {
+          "id": "e2e",
+          "motivo": "Comprueba cómo se manifiestan en la interfaz los estados esperados del sistema."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 49.6,
+        "fecha": "2026-12-19"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Una herramienta para representar código TypeScript como un modelo de estados y estudiar qué resultados pueden aparecer.",
+      "que_hace": "Transforma funciones y variables en acciones y estados. Muestra la representación generada y permite buscar casos donde una regla deja de cumplirse.",
+      "como_lo_hace": "La herramienta convierte el código a TLA+ y usa un comprobador de modelos para recorrer los estados que cubre la especificación.",
+      "descripcion_fuentes": [
+        "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+        "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/README.md",
+        "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/LICENSE",
+        "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/.node-version",
+        "https://tla-ts.com/playground",
+        "https://github.com/aidenybai/tla-ts/actions/runs/50494531840",
+        "https://github.com/aidenybai/tla-ts/releases/tag/tla%400.0.22",
+        "https://www.npmjs.com/package/tla/v/0.0.22",
+        "https://github.com/aidenybai/tla-ts/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-19",
+        "checked_at": "2026-12-19",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "aidenybai/tla-ts",
+        "archived": false,
+        "pushed_at": "2026-12-19",
+        "license": "NOASSERTION",
+        "primary_language": "TLA",
+        "checked_at": "2026-12-19",
+        "latest_release": "tla@0.0.22 (2026-12-18)"
+      },
+      "lead": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "body": "Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.",
+      "install": {
+        "command": "npx tla counter.ts",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "spec-kit",
+          "label": "spec-kit"
+        },
+        {
+          "id": "vitest",
+          "label": "vitest"
+        },
+        {
+          "id": "e2e",
+          "label": "e2e"
         }
       ],
       "areas": [
@@ -84625,7 +84920,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.7,
+        "puntuacion": 58.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84968,7 +85263,8 @@
         "semgrep",
         "sonarqube",
         "knip",
-        "dependency-cruiser"
+        "dependency-cruiser",
+        "tla-ts"
       ],
       "alt": [],
       "stack": "TypeScript, package.json",
@@ -85108,10 +85404,16 @@
           "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación».",
           "orden_instalacion": "Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones.",
           "reciproca_de": "dependency-cruiser"
+        },
+        {
+          "id": "tla-ts",
+          "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Comprueba casos de ejecución del código que complementan las propiedades del modelo».",
+          "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+          "reciproca_de": "tla-ts"
         }
       ],
       "calidad": {
-        "puntuacion": 70.0,
+        "puntuacion": 69.8,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -85177,6 +85479,10 @@
         {
           "id": "dependency-cruiser",
           "label": "dependency-cruiser"
+        },
+        {
+          "id": "tla-ts",
+          "label": "tla-ts"
         }
       ],
       "areas": [
@@ -194530,7 +194836,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 48.8,
+        "puntuacion": 48.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -194594,7 +194900,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -194923,7 +195229,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -195258,7 +195564,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -196171,7 +196477,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -196836,7 +197142,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -197193,7 +197499,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -197756,7 +198062,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -198824,7 +199130,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -200187,7 +200493,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.8,
+            "puntuacion": 48.7,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -274338,7 +274644,8 @@
       "combines_with": [
         "storybook",
         "ollama",
-        "codex"
+        "codex",
+        "tla-ts"
       ],
       "alt": [
         "playwright",
@@ -274474,6 +274781,12 @@
         {
           "id": "codex",
           "motivo": "Puede preparar y revisar pruebas y ejecutar pasos del agente mediante el adaptador ACP documentado."
+        },
+        {
+          "id": "tla-ts",
+          "motivo": "Combinación recíproca: TLA-ts lo enlaza como «Comprueba cómo se manifiestan en la interfaz los estados esperados del sistema».",
+          "orden_instalacion": "Orden indicado desde TLA-ts: sin orden específico",
+          "reciproca_de": "tla-ts"
         }
       ],
       "complejidad": {
@@ -274542,6 +274855,10 @@
         {
           "id": "codex",
           "label": "codex"
+        },
+        {
+          "id": "tla-ts",
+          "label": "tla-ts"
         }
       ],
       "areas": [
@@ -278322,12 +278639,12 @@
     },
     "2/metodologia": {
       "file": "llm/categoria-2-metodologia.md",
-      "tokens": 9877,
+      "tokens": 9883,
       "parts": []
     },
     "2": {
       "file": "llm/categoria-2.md",
-      "tokens": 17712,
+      "tokens": 17718,
       "parts": []
     },
     "3/py": {
@@ -278427,7 +278744,7 @@
     },
     "7/calidad": {
       "file": "llm/categoria-7-calidad.md",
-      "tokens": 5876,
+      "tokens": 6251,
       "parts": []
     },
     "7/herramientas": {
@@ -278437,7 +278754,7 @@
     },
     "7": {
       "file": "llm/categoria-7.md",
-      "tokens": 13343,
+      "tokens": 13721,
       "parts": []
     },
     "8/motores": {
@@ -279031,7 +279348,7 @@
     },
     "32/bibliotecas": {
       "file": "llm/categoria-32-bibliotecas.md",
-      "tokens": 3877,
+      "tokens": 3883,
       "parts": []
     },
     "32/agentes-web": {
@@ -279051,7 +279368,7 @@
     },
     "32": {
       "file": "llm/categoria-32.md",
-      "tokens": 10262,
+      "tokens": 10268,
       "parts": []
     }
   }

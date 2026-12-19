@@ -1,0 +1,46 @@
+{
+ "batch": "altas-drive-2026-12-19",
+ "checked_at": "2026-12-19",
+ "method": "Identidad, manifiesto y licencia de la versión distribuida, demostración pública y resultados de pruebas del mantenedor.",
+ "repos": {
+  "tla-ts": {
+   "que_es": "Una herramienta para representar código TypeScript como un modelo de estados y estudiar qué resultados pueden aparecer.",
+   "que_hace": "Transforma funciones y variables en acciones y estados. Muestra la representación generada y permite buscar casos donde una regla deja de cumplirse.",
+   "como_lo_hace": "La herramienta convierte el código a TLA+ y usa un comprobador de modelos para recorrer los estados que cubre la especificación.",
+   "combina_con": [
+    {
+     "id": "spec-kit",
+     "motivo": "Ayuda a expresar qué regla debe conservar el sistema antes de traducirla a un modelo."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Comprueba casos de ejecución del código que complementan las propiedades del modelo."
+    },
+    {
+     "id": "e2e",
+     "motivo": "Comprueba cómo se manifiestan en la interfaz los estados esperados del sistema."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/aidenybai/tla-ts/blob/main/README.md",
+    "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/README.md",
+    "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/LICENSE",
+    "https://github.com/aidenybai/tla-ts/blob/b4b4eda4d855bceedcb71a73c81e2450c77d8e2c/.node-version",
+    "https://tla-ts.com/playground",
+    "https://github.com/aidenybai/tla-ts/actions/runs/50494531840",
+    "https://github.com/aidenybai/tla-ts/releases/tag/tla%400.0.22",
+    "https://www.npmjs.com/package/tla/v/0.0.22",
+    "https://github.com/aidenybai/tla-ts/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "aidenybai/tla-ts",
+    "archived": false,
+    "pushed_at": "2026-12-19",
+    "license": "NOASSERTION",
+    "primary_language": "TLA",
+    "checked_at": "2026-12-19",
+    "latest_release": "tla@0.0.22 (2026-12-18)"
+   }
+  }
+ }
+}

@@ -987,7 +987,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Inicializa un proyecto de prueba y selecciona su integración antes de crear una especificación
 **Qué comprobar:** El proyecto contiene el scaffolding y los comandos o skills de ese agente
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `codex`, `gemini-cli`, `awesome-copilot`, `elephant-goldfish-model`
+**Combina con:** `claude-code`, `codex`, `gemini-cli`, `awesome-copilot`, `elephant-goldfish-model`, `tla-ts`
 **Alternativas (elige una):** `bmad-method`, `claude-task-master`
 
 ## `superpowers`

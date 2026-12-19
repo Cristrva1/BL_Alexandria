@@ -6,6 +6,7 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-19 | [TLA-ts](fichas/tla-ts.md) | Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-18 | [vinyl](fichas/vinyl.md) | Simula un tocadiscos en el navegador con gráficos 3D y controles que muestran cómo la aguja y los surcos cambian el sonido. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-15 | [e2e](fichas/e2e.md) | Framework de TypeScript para probar apps web y móviles con comprobaciones exactas y pasos opcionales guiados por un agente de IA. | API de IA opcional |
 | 2026-12-14 | [OpenClaw Agent Skills](fichas/openclaw-agent-skills.md) | Colección de habilidades de OpenClaw para revisar lo que hace una aplicación, documentar entregas y preparar un traspaso de trabajo entre agentes. | Sin clave propia de API de IA en la ruta básica |

@@ -852,6 +852,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `openhands`, `aider`, `codex`
 
+## `tla-ts`
+role=library · exec=local · setup=medium · mcp=False · prov=— · tags=TypeScript,TLA+,estados,calidad
+
+**Qué es:** Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.
+**Stack:** TLA, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La primera prueba y la comprobación con la CLI no requieren una clave de IA.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. La traducción y la comprobación de estados no requieren un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. La demostración es pública. La licencia basada en MIT exige autorización previa para ciertos usos de entrenamiento o evaluación de IA y para ofrecer el software como servicio comercial.
+- Equipo: Equipo normal; revisar dependencias. Navegador para la demostración. Node.js y npm para la ruta local. El repositorio fija Node 26.13.1 en la revisión de código consultada.
+**Repo:** https://github.com/aidenybai/tla-ts
+
+**Instalación** [+]:
+
+```
+npx tla counter.ts
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Abre el ejemplo de Playground y busca neverNegative en los dos paneles.
+**Qué comprobar:** El panel TypeScript muestra la condición original y el panel TLA+ muestra el código generado para esa condición.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `spec-kit`, `vitest`, `e2e`
+
 ## `tree-sitter`
 role=library · exec=local · setup=medium · mcp=False · prov=— · tags=code,rust
 
@@ -941,4 +971,4 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo.
 **Qué comprobar:** Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `playwright`, `semgrep`, `sonarqube`, `knip`, `dependency-cruiser`
+**Combina con:** `playwright`, `semgrep`, `sonarqube`, `knip`, `dependency-cruiser`, `tla-ts`

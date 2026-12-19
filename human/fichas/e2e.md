@@ -31,6 +31,7 @@ Localiza controles y verifica estados con comprobaciones escritas en código. Lo
 | [Storybook](storybook.md) | Ofrece pantallas de componentes de prueba que el navegador puede abrir y comprobar. | — |
 | [Ollama](ollama.md) | Puede servir un modelo local para añadir pasos de agente a las pruebas. | — |
 | [Codex CLI](codex.md) | Puede preparar y revisar pruebas y ejecutar pasos del agente mediante el adaptador ACP documentado. | — |
+| [TLA-ts](tla-ts.md) | Combinación recíproca: TLA-ts lo enlaza como «Comprueba cómo se manifiestan en la interfaz los estados esperados del sistema». | Orden indicado desde TLA-ts: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-12-15 · última versión publicada @e2e-dev/core@0.26.1 (2026-12-02) · licencia declarada Apache-2.0 (consultado el 2026-12-15).
 

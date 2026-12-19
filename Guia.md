@@ -1,6 +1,6 @@
 # 🌌 Guía completa de BL_Alexandria
 
-Las **991 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
+Las **992 fichas** de la biblioteca en un solo documento, agrupadas por categoría y subcategoría. Úsala para leer de corrido o buscar con Ctrl+F; para navegar por partes usa la [guía humana](human/README.md) o el [explorador interactivo](docs/index.html).
 
 ## 🧭 Cómo leer cada ficha
 
@@ -18,7 +18,7 @@ Las **991 fichas** de la biblioteca en un solo documento, agrupadas por categor�
 | 4 | [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) | 28 | Buscadores, crawlers, extracción y seguimiento de páginas o redes. Para hacer clic y operar interfaces utiliza la sala de navegadores y automatización web. |
 | 5 | [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) | 27 | SDKs, servidores, clientes y directorios MCP. Un servidor aporta acciones o datos; el modelo y su acceso pertenecen al cliente que lo utiliza. |
 | 6 | [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) | 31 | Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda. |
-| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 31 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
+| 7 | [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) | 32 | Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas. |
 | 8 | [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) | 33 | Motores locales, chats y workspaces. Tener la interfaz en tu equipo no garantiza que el modelo sea local: comprueba su backend y los requisitos de cada ficha. |
 | 9 | [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) | 33 | Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas. |
 | 10 | [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) | 36 | Analítica web, BI, gráficos y herramientas geoespaciales. Medir visitas, consultar un negocio y procesar fotografías para crear mapas requieren piezas diferentes. |
@@ -545,7 +545,7 @@ npx skills add addyosmani/agent-skills --list                 # ver las 26 antes
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Consumo del agente que ya utilizas<br>
 **Comando documentado:** `git clone https://github.com/github/spec-kit.git` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Especificar una función con requisitos y criterios de aceptación; Mantener un flujo común en un equipo que usa agentes diferentes — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
-**Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [Gemini CLI](human/fichas/gemini-cli.md) · [Awesome GitHub Copilot](human/fichas/awesome-copilot.md) · [elephant-goldfish-model](human/fichas/elephant-goldfish-model.md)<br>
+**Combina con:** [Claude Code](human/fichas/claude-code.md) · [Codex CLI](human/fichas/codex.md) · [Gemini CLI](human/fichas/gemini-cli.md) · [Awesome GitHub Copilot](human/fichas/awesome-copilot.md) · [elephant-goldfish-model](human/fichas/elephant-goldfish-model.md) · [TLA-ts](human/fichas/tla-ts.md)<br>
 **Más:** [ficha completa](human/fichas/spec-kit.md) · [GitHub](https://github.com/github/spec-kit)
 
 #### 🎨 gstack
@@ -2131,7 +2131,7 @@ claude plugin install floorplan@floorplan` (comprobar los pasos completos en la 
 **Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
 **Comando documentado:** `npm install -D vitest` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Probar el cálculo de un total usando valores de ejemplo.; Verificar que una función devuelva cero al recibir una lista vacía — **Evita si:** Para recorrer pantallas, botones y navegación en un navegador, usa una prueba de extremo a extremo con Playwright<br>
-**Combina con:** [playwright](human/fichas/playwright.md) · [Semgrep](human/fichas/semgrep.md) · [SonarQube Community Build](human/fichas/sonarqube.md) · [Knip](human/fichas/knip.md) · [dependency-cruiser](human/fichas/dependency-cruiser.md)<br>
+**Combina con:** [playwright](human/fichas/playwright.md) · [Semgrep](human/fichas/semgrep.md) · [SonarQube Community Build](human/fichas/sonarqube.md) · [Knip](human/fichas/knip.md) · [dependency-cruiser](human/fichas/dependency-cruiser.md) · [TLA-ts](human/fichas/tla-ts.md)<br>
 **Más:** [ficha completa](human/fichas/vitest.md) · [GitHub](https://github.com/vitest-dev/vitest)
 
 #### 🖥️ pre-commit
@@ -2180,6 +2180,15 @@ pip install -e .` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Tu objetivo encaja con estos ejemplos: Comparar soluciones a issues reproducibles; Estudiar evaluación de agentes de programación — **Evita si:** Necesitas funciones o garantías fuera del alcance descrito; revisa los límites y requisitos antes de elegirlo<br>
 **Combina con:** [OpenHands](human/fichas/openhands.md) · [Aider](human/fichas/aider.md) · [Codex CLI](human/fichas/codex.md)<br>
 **Más:** [ficha completa](human/fichas/swe-bench.md) · [GitHub](https://github.com/SWE-bench/SWE-bench)
+
+#### 📚 TLA-ts
+**Etiquetas:** Ejecución 🏠 local · Rol 📚 librería/SDK · Setup 🟡 medio · ⭐ 948<br>
+**Qué es:** Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se mantenga en un rango.<br>
+**Acceso:** Sin clave propia de API de IA en la ruta básica · Sin pago a un modelo en la ruta básica<br>
+**Comando documentado:** `npx tla counter.ts` (comprobar los pasos completos en la ficha).<br>
+**Elige si:** Tu objetivo encaja con estos ejemplos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
+**Combina con:** [Spec Kit](human/fichas/spec-kit.md) · [Vitest](human/fichas/vitest.md) · [e2e](human/fichas/e2e.md)<br>
+**Más:** [ficha completa](human/fichas/tla-ts.md) · [GitHub](https://github.com/aidenybai/tla-ts)
 
 ### CLIs y SDKs de desarrollo
 
@@ -10584,7 +10593,7 @@ npx playwright install` (comprobar los pasos completos en la ficha).<br>
 **Acceso:** API de IA opcional · El coste depende del proveedor o la ruta<br>
 **Comando documentado:** `npx e2e init` (comprobar los pasos completos en la ficha).<br>
 **Elige si:** Quieres probar navegador y apps móviles con TypeScript y añadir pasos de IA solo donde una acción sea difícil de mantener con código. Para una suite web de pasos exactos, considera Playwright. Si tu equipo ya usa WebDriver y Appium, revisa WebdriverIO — **Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código<br>
-**Combina con:** [Storybook](human/fichas/storybook.md) · [Ollama](human/fichas/ollama.md) · [Codex CLI](human/fichas/codex.md)<br>
+**Combina con:** [Storybook](human/fichas/storybook.md) · [Ollama](human/fichas/ollama.md) · [Codex CLI](human/fichas/codex.md) · [TLA-ts](human/fichas/tla-ts.md)<br>
 **Más:** [ficha completa](human/fichas/e2e.md) · [GitHub](https://github.com/e2e-inc/e2e)
 
 #### 📚 WebdriverIO

@@ -455,12 +455,13 @@ Escribe cada skill con pasos verificables y una tabla de errores. Evalúala con 
 3. Califica también el recorrido: si el agente eligió las herramientas correctas y en el orden esperado. Una prueba que siempre pasa puede estar midiendo poco.
 4. Repite las mismas peticiones con la skill y sin ella, y pide a un juez que no sepa cuál es cuál que elija la mejor respuesta. Prueba también a quitar texto de la skill.
 5. Reduce el coste: pasa a scripts los pasos que no varían, delega las búsquedas grandes en un subagente con un modelo más barato que devuelva un resumen corto y saca las esperas largas de la sesión principal.
+6. Para comparar una skill, guarda por escrito la versión del modelo, la misma tarea y el criterio de aprobado antes de cada ronda. Comprueba también si la skill llegó a activarse. Registra por separado la puntuación, el consumo y el resultado de la prueba.
 
 **Por qué ayuda:** Sabrás si una skill mejora el trabajo o solo añade instrucciones que el agente vuelve a leer, y pagar, en cada turno.
 
 **Antes de usarla:** Las cifras del artículo (más de 5.000 skills, un millón de invocaciones al mes y sus porcentajes de mejora) son de Uber y no se comprobaron de forma independiente. Usa datos sin información personal en las pruebas y cuenta el coste del modelo que actúa como juez.
 
-Fuentes: [Uber Engineering: cómo evalúa un millón de invocaciones de skills al mes](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [Especificación de Agent Skills](https://agentskills.io/specification) · [Skills en Claude Code](https://code.claude.com/docs/en/skills)
+Fuentes: [Uber Engineering: cómo evalúa un millón de invocaciones de skills al mes](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) · [Especificación de Agent Skills](https://agentskills.io/specification) · [Skills en Claude Code](https://code.claude.com/docs/en/skills) · [RELAI, diseño de evaluaciones y criterios fijos para comparar](https://relai.ai/)
 
 
 ## 🧠 Memoria, contexto y costes
@@ -842,12 +843,13 @@ Frases como 'hazlo más moderno' dan resultados vagos. Funciona mejor fijar esca
 2. Pide revisar el diseño en anchos concretos (390, 768 y 1440 px) con una captura de cada uno.
 3. Declara qué no debe cambiar, como el orden de los campos o las llamadas a la API.
 4. Pide una tabla con problema, antes y después, y una revisión de accesibilidad WCAG 2.2 AA.
+5. Si pruebas el flujo de Taste Skill 2.6, incluye el ancho de 320 px y repite la misma acción en móvil y escritorio. Por ejemplo, abre un menú, elige una opción y confirma que el foco vuelve a un punto usable.
 
 **Por qué ayuda:** Las restricciones concretas hacen que el resultado se pueda comprobar.
 
 **Antes de usarla:** Los valores de ejemplo (tres anchos, cinco variables de color) son un punto de partida: adáptalos a tu proyecto y comprueba las capturas tú mismo.
 
-Fuentes: [W3C: Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) · [Buenas prácticas de Claude Code: escribir un prompt específico](https://code.claude.com/docs/en/best-practices#write-a-specific-prompt)
+Fuentes: [W3C: Pautas de Accesibilidad para el Contenido Web (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) · [Buenas prácticas de Claude Code: escribir un prompt específico](https://code.claude.com/docs/en/best-practices#write-a-specific-prompt) · [Taste Skill 2.6, revisión en navegador y escritura de interfaz](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0)
 
 ### Convertir tus correcciones de diseño en reglas permanentes
 

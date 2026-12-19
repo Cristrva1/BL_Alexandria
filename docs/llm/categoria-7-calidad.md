@@ -1,6 +1,6 @@
 # Alexandría para agentes · Calidad, seguridad y benchmarks de código
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `calidad`. 13 repos. Generado el 2026-12-18 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `calidad`. 14 repos. Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=calidad · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -19,18 +19,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
 | `ruff` | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y… | 1 Básico | 76 | MIT (OSI permisiva) | sin grupo |
-| `biome` | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `biome` | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `open-code-review` | Revisa cambios de código con reglas y un informe guiado, usando su propio… | 2 Intermedio | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `knip` | Señala archivos, dependencias y exportaciones sin uso en proyectos JavaScript o… | 1 Básico | 71 | ISC (OSI permisiva) | sin grupo |
 | `vitest` | Ejecuta pruebas de JavaScript y TypeScript para comprobar que una función de tu… | 3 Avanzado | 70 | MIT (OSI permisiva) | sin grupo |
-| `lighthouse` | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `lighthouse` | Analiza una página web y genera un informe con comprobaciones de rendimiento… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `ast-grep` | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 63 | MIT (OSI permisiva) | sin grupo |
 | `trufflehog` | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
-| `ast-grep` | CLI en Rust para búsqueda estructural, lint y reescritura de código usando… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
 | `gitleaks` | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `pre-commit` | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `dependency-cruiser` | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
 | `sonarqube` | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 56 | LGPL-3.0 (OSI copyleft) | sin grupo |
-| `dependency-cruiser` | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
 | `swe-bench` | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
+| `tla-ts` | Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de… | 2 Intermedio | 50 | Licencia propia basada en MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -49,7 +50,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Biome (`biome`)
 
-- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 73/100
+- **Repo:** https://github.com/biomejs/biome · Apache-2.0 · nivel 1 · 74/100
 - **Qué es:** Cadena de herramientas de código abierto (doble licencia MIT o Apache-2.0) mantenida por la comunidad Biome, sucesora de Rome.
 - **Cuándo elegirlo:** Casos: sustituir ESLint y Prettier en un proyecto web por una sola herramienta; formatear y revisar el código que genera un agente antes de abrir un PR.
 - **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, package.json; API de IA: no.
@@ -86,17 +87,29 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 3: preparación sencilla, requiere programar con él, necesita GPU; TypeScript, package.json; API de IA: no; Uso de npm y una versión compatible de Node.js..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install -D vitest` — fuente: https://vitest.dev/guide/
 - **Primera prueba propuesta (no ejecutada):** Ejecuta dos pruebas de una suma ficticia, una con valores y otra con una lista vacía. Cambia una expectativa para comprobar el fallo. Éxito: Primero pasan las dos pruebas. Después falla la expectativa incorrecta y aparece la diferencia entre 6 y 5.
-- **Combina con:** `playwright` [32/bibliotecas], `semgrep` [16/defensa], `sonarqube`, `knip`, `dependency-cruiser`
+- **Combina con:** `playwright` [32/bibliotecas], `semgrep` [16/defensa], `sonarqube`, `knip`, `dependency-cruiser`, `tla-ts`
 
 ### Lighthouse (`lighthouse`)
 
-- **Repo:** https://github.com/GoogleChrome/lighthouse · Apache-2.0 · nivel 1 · 64/100
+- **Repo:** https://github.com/GoogleChrome/lighthouse · Apache-2.0 · nivel 1 · 65/100
 - **Qué es:** Auditor de páginas web incluido en Chrome DevTools y disponible como herramienta de automatización.
 - **Cuándo elegirlo:** Casos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio. Evítalo si Para comprobar un proceso completo de varias pantallas o simular tráfico simultáneo, elige una herramienta de pruebas de navegador o de carga.
 - **Requisitos:** nivel 1: preparación sencilla, app o instalador listo para usar; JavaScript, package.json; API de IA: no; Chrome actualizado para la ruta DevTools. Node y Chromium compatibles para CLI..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://developer.chrome.com/docs/lighthouse/overview/
 - **Primera prueba propuesta (no ejecutada):** Analiza una página local con un botón vacío y vuelve a analizarla después de añadir el texto Guardar. Éxito: La comprobación del nombre del botón falla al principio y se aprueba después del cambio.
 - **Combina con:** `chrome-devtools-mcp` [5/servidores], `playwright` [32/bibliotecas], `pillow` [11/edicion]
+
+### ast-grep (`ast-grep`)
+
+- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 63/100
+- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT.
+- **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
+- **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --global @ast-grep/cli` — fuente: https://github.com/ast-grep/ast-grep/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Busca una llamada por su estructura y revisa los resultados antes de reescribir Éxito: Encuentras la expresión aunque varíe el espaciado
+- **Combina con:** `tree-sitter` [7/codigo], `claude-code` [20/terminal], `aider` [20/terminal]
+- **Alternativas:** `semgrep`
+- **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
 
 ### TruffleHog (`trufflehog`)
 
@@ -109,18 +122,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `pre-commit`, `semgrep` [16/defensa], `claude-code` [20/terminal]
 - **Alternativas:** `gitleaks`
 - **Riesgos y avisos:** AGPL: si lo modificas y lo expones en red, debes publicar tus cambios. Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): gitleaks.
-
-### ast-grep (`ast-grep`)
-
-- **Repo:** https://github.com/ast-grep/ast-grep · MIT · nivel 1 · 62/100
-- **Qué es:** ast-grep (sg), CLI en Rust para búsqueda estructural, lint y reescritura de código, de @HerringtonDarkholme. Licencia MIT.
-- **Cuándo elegirlo:** Casos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas.
-- **Requisitos:** nivel 1: preparación sencilla; Node y npm para esta ruta; archivos de prueba; hardware prerequisites; API de IA: no; Node y npm para esta ruta; archivos de prueba.
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install --global @ast-grep/cli` — fuente: https://github.com/ast-grep/ast-grep/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Busca una llamada por su estructura y revisa los resultados antes de reescribir Éxito: Encuentras la expresión aunque varíe el espaciado
-- **Combina con:** `tree-sitter` [7/codigo], `claude-code` [20/terminal], `aider` [20/terminal]
-- **Alternativas:** `semgrep`
-- **Riesgos y avisos:** Alternativas (elige una): semgrep. Empieza por búsqueda; revisa el diff de una reescritura antes de aplicarla al proyecto entero.
 
 ### Gitleaks (`gitleaks`)
 
@@ -145,6 +146,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ruff`, `gitleaks`, `trufflehog`, `biome`, `semgrep` [16/defensa], `trivy` [16/nube-contenedores]
 - **Riesgos y avisos:** Los hooks se descargan de repositorios externos: fija revisiones y revisa su origen.
 
+### dependency-cruiser (`dependency-cruiser`)
+
+- **Repo:** https://github.com/sverweij/dependency-cruiser · MIT · nivel 2 · 56/100
+- **Qué es:** Analizador de dependencias y reglas de arquitectura para módulos de JavaScript y TypeScript.
+- **Cuándo elegirlo:** Casos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño. Evítalo si Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.
+- **Requisitos:** nivel 2: preparación media; JavaScript, Makefile, package.json; API de IA: no; Node 22, Node 24 o desde Node 26 y un proyecto de prueba..
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev dependency-cruiser` — fuente: https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md
+- **Primera prueba propuesta (no ejecutada):** Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar. Éxito: El primer informe señala un ciclo y el segundo se queda sin infracciones.
+- **Combina con:** `graphify` [7/codigo], `vitest`, `pre-commit`
+
 ### SonarQube Community Build (`sonarqube`)
 
 - **Repo:** https://github.com/SonarSource/sonarqube · LGPL-3.0 · nivel 2 · 56/100
@@ -156,16 +167,6 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ruff`, `claude-code` [20/terminal], `coolify` [22/infraestructura], `vitest`
 - **Alternativas:** `semgrep`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): semgrep.
-
-### dependency-cruiser (`dependency-cruiser`)
-
-- **Repo:** https://github.com/sverweij/dependency-cruiser · MIT · nivel 2 · 55/100
-- **Qué es:** Analizador de dependencias y reglas de arquitectura para módulos de JavaScript y TypeScript.
-- **Cuándo elegirlo:** Casos: Detectar un ciclo sencillo en un módulo JavaScript de prueba.; Comprobar que los archivos de una capa de interfaz conserven las dependencias que permite el diseño. Evítalo si Para identificar archivos que ya no forman parte del proyecto, elige una herramienta de análisis de uso como Knip.
-- **Requisitos:** nivel 2: preparación media; JavaScript, Makefile, package.json; API de IA: no; Node 22, Node 24 o desde Node 26 y un proyecto de prueba..
-- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-dev dependency-cruiser` — fuente: https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/doc/cli.md
-- **Primera prueba propuesta (no ejecutada):** Analiza dos archivos ficticios que se importan entre sí con la regla no-circular. Elimina una de las importaciones y vuelve a analizar. Éxito: El primer informe señala un ciclo y el segundo se queda sin infracciones.
-- **Combina con:** `graphify` [7/codigo], `vitest`, `pre-commit`
 
 ### SWE-bench (`swe-bench`)
 
@@ -183,6 +184,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Evalúa una predicción ya preparada sobre una tarea pequeña antes de generar nuevas soluciones Éxito: El informe muestra si las pruebas del entorno aceptan el parche
 - **Combina con:** `openhands` [20/ingenieria], `aider` [20/terminal], `codex` [20/terminal]
 - **Riesgos y avisos:** Sin alternativas declaradas. Muy exigente en disco y CPU. El benchmark no demuestra que un agente resuelva cualquier issue real; usa el conjunto y la versión de tareas correspondientes.
+
+### TLA-ts (`tla-ts`)
+
+- **Repo:** https://github.com/aidenybai/tla-ts · Licencia propia basada en MIT · nivel 2 · 50/100
+- **Qué es:** Una herramienta para representar código TypeScript como un modelo de estados y estudiar qué resultados pueden aparecer.
+- **Cuándo elegirlo:** Casos: Ver cómo las acciones de sumar y quitar una reacción se representan en un modelo de estados.; Modelar una cola ficticia y comprobar una regla que limita su tamaño en escenarios pequeños.
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; TLA, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `npx tla counter.ts` — fuente: https://github.com/aidenybai/tla-ts/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre el ejemplo de Playground y busca neverNegative en los dos paneles. Éxito: El panel TypeScript muestra la condición original y el panel TLA+ muestra el código generado para esa condición.
+- **Combina con:** `spec-kit` [2/metodologia], `vitest`, `e2e` [32/bibliotecas]
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

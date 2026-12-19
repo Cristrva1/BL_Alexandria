@@ -664,7 +664,7 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tree-sitter`, `trufflehog`, `vitest`
+`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tla-ts`, `tree-sitter`, `trufflehog`, `vitest`
 
 ### Backend, alojamiento y despliegue
 

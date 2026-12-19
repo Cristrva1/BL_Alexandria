@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -199,7 +199,7 @@
     {
      "id": "aider",
      "posicion": 7,
-     "puntuacion": 48.8,
+     "puntuacion": 48.7,
      "papel": "alternativa",
      "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo.",
      "cuando_origen": "curado",
@@ -1071,7 +1071,7 @@
     {
      "id": "codebase-memory-mcp",
      "posicion": 3,
-     "puntuacion": 61.5,
+     "puntuacion": 61.6,
      "papel": "alternativa",
      "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens.",
      "cuando_origen": "curado",
