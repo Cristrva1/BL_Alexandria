@@ -22,12 +22,25 @@ class ProjectPaths:
     packed_dir: Path
 
     @classmethod
+    def for_root(cls, project_root: Path | str) -> "ProjectPaths":
+        """Reutiliza la configuración invocada si ya resolvió la raíz recibida."""
+        root = Path(project_root).resolve()
+        invoked = cls.load()
+        return invoked if invoked.project_root == root else cls.load(root)
+
+    @classmethod
     def load(cls, project_root: Path | str | None = None) -> "ProjectPaths":
         root = Path(project_root).resolve() if project_root is not None else Path.cwd()
         config_file = root / "config" / "paths.yaml"
         raw: dict[str, Any] = {}
         if config_file.exists():
-            raw = yaml.safe_load(config_file.read_text(encoding="utf-8")) or {}
+            values = yaml.safe_load(config_file.read_text(encoding="utf-8"))
+            raw = {} if values is None else values
+            if not isinstance(raw, dict) or any(
+                key in raw and (not isinstance(raw[key], str) or not raw[key].strip())
+                for key in cls.__dataclass_fields__
+            ):
+                raise ValueError("config/paths.yaml debe contener rutas de texto no vacías")
 
         configured_root = Path(raw.get("project_root") or root).expanduser()
         if not configured_root.is_absolute():
@@ -37,8 +50,8 @@ class ProjectPaths:
         if not repo_library.is_absolute():
             repo_library = (configured_root / repo_library).resolve()
         return cls(
-            project_root=configured_root,
-            repo_library=repo_library,
+            project_root=configured_root.resolve(),
+            repo_library=repo_library.resolve(),
             registry_file=_resolve(configured_root, raw.get("registry_file", "registry/repos.yaml")),
             scan_index=_resolve(configured_root, raw.get("scan_index", "ai_index/REPOS.scan.json")),
             detail_index=_resolve(configured_root, raw.get("detail_index", "ai_index/REPOS.detail.json")),

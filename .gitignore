@@ -22,6 +22,9 @@ data/reports/
 data/snapshots/
 data/*.bak
 data/.alta-*/
+data/.alta-catalogo.lock
+.*.publish.lock
+data/drafts/
 data/readmes_backup.zip
 data/reviews/
 tmp_*.py

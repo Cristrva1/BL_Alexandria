@@ -13,14 +13,19 @@ def discover_repos(base: Path) -> list[RepoRecord]:
         raise FileNotFoundError(f"Repo library does not exist: {base}")
 
     records: list[RepoRecord] = []
+    seen = set()
     for child in sorted(base.iterdir(), key=lambda p: p.name.lower()):
         if not child.is_dir() or child.name.startswith("."):
             continue
+        rid = _slug(child.name)
+        if rid in seen:
+            raise ValueError(f"Identificador local duplicado: {rid}. Distingue las carpetas antes de continuar.")
+        seen.add(rid)
         is_git = status.is_git_repo(child)
         readme = find_readme(child)
         records.append(
             RepoRecord(
-                id=_slug(child.name),
+                id=rid,
                 name=child.name,
                 path=str(child),
                 is_git=is_git,

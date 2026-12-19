@@ -40,3 +40,11 @@ uv run --frozen python scripts/verificar_fichas.py --url https://cristrva1.githu
 ```
 
 Si el despliegue sigue pendiente, registra por separado la fusión y el estado público. Cierra el registro privado del lote únicamente después de comprobar el contenido servido.
+
+## Recuperación y revisión local
+
+- Antes de cambiar de versión, deja terminar a los escritores anteriores. El bloqueo común vive en `data/.alta-catalogo.lock`. Una consulta como `add --simular` se detiene si queda un lote preparado. Conserva `data/.alta-pendiente/` y el árbol original. La próxima apertura normal del catálogo completa los reemplazos pendientes.
+- La web y sus Markdown se preparan juntos. Los manifiestos `.alexandria-web.json` y `llm/index.json` registran huellas SHA-256 con saltos LF. Conserva las ediciones locales fuera de los nombres generados. Para una salida antigua sin huellas, regenera primero desde las fuentes de esa misma versión. Ante una discrepancia genera en un destino vacío y compara antes de integrar.
+- Un error de reemplazo intenta restaurar el conjunto anterior. Si falla la restauración, conserva la carpeta de recuperación indicada y compara con el último árbol certificado. Tras un apagado abrupto, valida el conjunto completo en una copia separada. Evita copiar solo algunos bloques.
+- `scripts/refresh_summaries.py` muestra las filas y campos propuestos. Solo `--apply` escribe correcciones de texto en borradores. Revisa el diff en privado. Los scripts de migraciones fechadas siguen fuera del flujo diario.
+- Los archivos de `data/extracted/`, borradores locales y resultados de revisión de Drive son privados. Una captura previa conserva su valor histórico. Para usarla de nuevo, `audit_sources.py` comprueba la identidad pública y la huella del contenido recibido. Si la comprobación falla, la revisión actual queda pendiente.

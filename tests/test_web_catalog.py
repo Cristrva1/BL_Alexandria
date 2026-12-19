@@ -1,8 +1,11 @@
 import json
 import re
 import threading
+import urllib.error
 import urllib.request
 from pathlib import Path
+
+import pytest
 
 from repo_intelligence.web.build import build_site, make_server
 from repo_intelligence.web.catalog import build_catalog
@@ -159,14 +162,25 @@ def test_site_ships_binarias_labs_brand(tmp_path: Path) -> None:
     assert 'alt="Binarias Labs"' in app
 
 
+@pytest.mark.serie
 def test_server_serves_the_site(tmp_path: Path) -> None:
     _write_indices(tmp_path)
     out = tmp_path / "web"
     build_site(tmp_path, out)
+    for port in (-1, 65536):
+        with pytest.raises(ValueError, match="Puerto"):
+            make_server(out, port)
+    (out / "private.txt").write_bytes(b"fixture")
+    (out / "secrets").mkdir()
+    (out / "secrets/demo.env").write_bytes(b"fixture")
     httpd, url = make_server(out, 0)
     thread = threading.Thread(target=httpd.serve_forever, daemon=True)
     thread.start()
     try:
+        for route in ("private.txt", "secrets/demo.env", "llm/", ".alexandria-web.json"):
+            with pytest.raises(urllib.error.HTTPError) as error:
+                urllib.request.urlopen(url + route, timeout=3)
+            assert error.value.code == 404
         with urllib.request.urlopen(url) as response:
             body = response.read().decode("utf-8")
             assert response.status == 200

@@ -42,7 +42,8 @@ def _encode(files: dict[str, str]) -> bytes:
     return (json.dumps({"version": 1, "files": files}, sort_keys=True, indent=2) + "\n").encode()
 
 
-def _publish(root: Path, stage: Path, manifest: str) -> None:
+def prepare_publication(root: Path, stage: Path, manifest: str, *, assets: set[str] | None = None) -> list[str]:
+    """Valida propiedad y prepara el manifiesto sin tocar la versión activa."""
     index = root / manifest
     if index.is_symlink():
         raise ValueError("El manifiesto no puede ser un enlace")
@@ -53,13 +54,21 @@ def _publish(root: Path, stage: Path, manifest: str) -> None:
             raise ValueError(f"Manifiesto inválido: {manifest}")
         previous = doc["files"]
 
-    current = {p.relative_to(stage).as_posix(): _digest(p.read_bytes())
-               for p in stage.rglob("*") if p.is_file()}
+    if assets is not None:
+        # En la web los nombres están fijados por el generador, nunca por el manifiesto.
+        if previous.keys() - assets:
+            raise ValueError("Recurso ajeno al explorador en el manifiesto")
+        current = {name: _digest((stage / name).read_bytes()) for name in assets}
+    else:
+        current = {p.relative_to(stage).as_posix(): _digest(p.read_bytes())
+                   for p in stage.rglob("*") if p.is_file()}
     if len({name.casefold() for name in current}) != len(current):
         raise ValueError("Nombres de publicación duplicados")
     changes = []
     for name in sorted(current.keys() | previous.keys()):
-        target = _target(root, name, manifest)
+        target = _target(root, name, manifest) if assets is None else root / name
+        if target.is_symlink() or target.parent.resolve() != target.parent:
+            raise ValueError(f"Enlace no permitido en publicación: {name}")
         if target.exists():
             actual = _digest(target.read_bytes())
             if actual == current.get(name):
@@ -74,6 +83,10 @@ def _publish(root: Path, stage: Path, manifest: str) -> None:
         (stage / manifest).write_bytes(data)
         changes.append(manifest)
 
+    return changes
+
+
+def install_changes(root: Path, stage: Path, changes: list[str]) -> None:
     # Primero validar el lote entero. Conservar los originales hasta publicar
     # el manifiesto y restaurar en orden inverso ante un fallo de reemplazo.
     backup = stage / ".previous"
@@ -117,7 +130,7 @@ def staged_publication(destination: Path, manifest: str):
     with tempfile.TemporaryDirectory(prefix=".publish-", dir=root) as temporary:
         stage = Path(temporary)
         yield stage
-        _publish(root, stage, manifest)
+        install_changes(root, stage, prepare_publication(root, stage, manifest))
 
 
 def adopt_baseline(project: Path) -> None:
@@ -148,9 +161,12 @@ def adopt_baseline(project: Path) -> None:
             path = _target(root, name, manifest)
             if not path.is_file():
                 continue
-            data = path.read_bytes().replace(b"\r\n", b"\n")
-            oid = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
-            if metadata.split()[-1].decode() != oid:
+            raw = path.read_bytes()
+            data = raw.replace(b"\r\n", b"\n")
+            # Un checkout anterior puede haber registrado el blob CRLF sin normalización.
+            expected = metadata.split()[-1].decode()
+            if not any(hashlib.sha1(f"blob {len(b)}\0".encode() + b).hexdigest() == expected
+                       for b in (raw, data)):
                 raise ValueError(f"Salida local modificada antes de la migración: {name}")
             text = data.decode("utf8")
             if manifest == GUIDES:

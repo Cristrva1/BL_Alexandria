@@ -19,6 +19,7 @@ from repo_intelligence.core.catalog import _is_draft, is_public_repo, read_indic
 from repo_intelligence.core.install_mode import HIGH_SETUP, install_mode as _install_mode
 from repo_intelligence.core.taxonomy import goal_memberships
 from repo_intelligence.core.io import read_json, write_json
+from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.core.web_projects import (
     WEB_PROJECT_CONTEXT, WEB_PROJECT_EXCLUSIONS, WEB_PROJECT_GUIDE, WEB_PROJECT_NEGATIONS,
     WEB_PROJECT_RULES, WEB_PROJECTS,
@@ -384,11 +385,12 @@ def recommend(project_root: Path, project: str, max_repos: int = 5, build_tool: 
         winners = {}
     else:
         # Standalone analysis only. Never let a previous scan expand or override a catalog.
-        repos = read_json(project_root / "ai_index" / "REPOS.scan.json", {"repos": []})["repos"]
-        detail = read_json(project_root / "ai_index" / "REPOS.detail.json", {"repos": []})
+        paths = ProjectPaths.for_root(project_root)
+        repos = read_json(paths.scan_index, {"repos": []})["repos"]
+        detail = read_json(paths.detail_index, {"repos": []})
         detail_by_id = {item["id"]: item for item in detail.get("repos", [])}
         discovery = {}
-        winners = read_json(project_root / "ai_index" / "WINNERS.json", {})
+        winners = read_json(paths.winners_index, {})
     drafts = {repo["id"] for repo in repos if _is_draft(repo, detail_by_id.get(repo["id"], {}))}
     retired = read_json(project_root / "data" / "retired.json", {}).get("repos", [])
     retired_ids = {entry["id"] for entry in retired}

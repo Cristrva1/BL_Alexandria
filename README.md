@@ -91,7 +91,7 @@ Con `--ligero` las combinaciones son opcionales; sin él hacen falta de 3 a 6 y 
 
 No es necesario descargar los proyectos catalogados para consultar la biblioteca.
 
-Al dar de alta, `add` también calcula la puntuación de calidad y el nivel de complejidad del repo nuevo y avisa si se parece a un grupo de similares existente, con la posición que ocuparía en su ranking (en `--simular` no escribe nada; `--sin-metricas` omite la consulta de métricas). La incorporación al grupo se decide a mano en `curation/grupos.yaml`.
+Al dar de alta, `add` también calcula la puntuación de calidad y el nivel de complejidad del repo nuevo y avisa si se parece a un grupo de similares existente, con la posición que ocuparía en su ranking (con `--simular` conserva los índices y cualquier lote pendiente de recuperación). Con `--sin-metricas` se omite la consulta de métricas y las fichas sin medir quedan fuera de la clasificación. La incorporación al grupo se decide a mano en `curation/grupos.yaml`.
 
 ## Calidad: métricas y puntuación
 

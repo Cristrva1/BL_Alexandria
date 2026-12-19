@@ -6,18 +6,17 @@ uno documentado, lo dice y cita la fuente oficial. Los archivos grandes se divid
 from __future__ import annotations
 
 import json
-import os
 import re
 from collections import Counter
-from hashlib import sha256
 from pathlib import Path
-from shutil import copy2
-from tempfile import TemporaryDirectory, gettempdir
+from tempfile import TemporaryDirectory
 from typing import Any
 
 from filelock import FileLock
 
 from repo_intelligence.core.catalog import canonical_repo_url, is_public_repo, read_indices
+from repo_intelligence.core.io import catalog_update
+from repo_intelligence.core.publication import _digest, install_changes
 
 SITE = "https://cristrva1.github.io/BL_Alexandria/"
 MAX_TOKENS = 25_000
@@ -305,6 +304,8 @@ def _render_export(ctx: _Ctx, out: Path) -> dict:
                             f"Categoría {cat} completa ({len(cat_repos)} repos, {len(category.get("subs") or [])} subcategorías).",
                             f"{SITE}#/explorar?cat={cat}", ctx, cat_repos, cat_fichas, True,
                             {"cat": cat, "sub": None, "titulo": category["title"], "repos": len(cat_repos)})
+    for row in files:
+        row["sha256_lf"] = _digest((out / row["archivo"]).read_bytes())
     manifest = {"fecha": ctx.date, "max_tokens": MAX_TOKENS, "estimacion": f"caracteres / {CHARS_PER_TOKEN}", "archivos": files}
     (out / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return manifest
@@ -320,58 +321,59 @@ def _export_files(manifest: dict) -> set[str]:
     return names
 
 
-def _publish_export(stage: Path, out: Path, current: set[str]) -> None:
+def stage_export(project_root: Path, stage: Path) -> dict:
+    stage.mkdir(exist_ok=True)
+    return _render_export(_Ctx(project_root), stage)
+
+
+def output_lock(out: Path) -> FileLock:
+    # También protege un destino compartido por dos catálogos con TEMP distintos.
+    path = out.parent / f".{out.name}.publish.lock"
+    if out.is_symlink() or out.resolve() != out or path.is_symlink():
+        raise ValueError("La publicación no admite enlaces")
+    return FileLock(path)
+
+
+def prepare_export(out: Path, manifest: dict) -> list[str]:
+    """Compara las huellas antes de sobrescribir o retirar Markdown generado."""
     index = out / "index.json"
-    if index.is_symlink():
-        raise ValueError(f"El manifiesto LLM no admite enlaces simbólicos: {index}")
-    previous = _export_files(json.loads(index.read_text(encoding="utf-8"))) if index.exists() else set()
-    owned_files = []
+    if out.resolve() != out or index.is_symlink():
+        raise ValueError("El manifiesto LLM no admite enlaces")
+    old = json.loads(index.read_bytes()) if index.exists() else {"archivos": []}
+    previous, current = _export_files(old), _export_files(manifest)
+    prior = {f["archivo"]: f.get("sha256_lf") for f in old["archivos"]}
+    desired = {f["archivo"]: f["sha256_lf"] for f in manifest["archivos"]}
+    if len({name.casefold() for name in current | previous}) != len(current | previous):
+        raise ValueError("Nombres de publicación duplicados")
+    changes = []
     for name in sorted(current | previous):
         target = out / name
         if target.is_symlink() or (target.exists() and (name not in previous or not target.is_file())):
-            raise FileExistsError(f"La exportación LLM no puede reemplazar {target}.")
+            raise FileExistsError(f"La exportación LLM no puede reemplazar {name}.")
         if target.is_file():
-            owned_files.append(name)
-
-    # Keep a copy of the previous files until the new manifest is in place.
-    backup = stage / "previous"
-    backup.mkdir()
-    for name in owned_files:
-        copy2(out / name, backup / name)
-
-    out.mkdir(exist_ok=True)
-    changed = []
-    try:
-        for name in sorted(current):
-            (stage / name).replace(out / name)
-            changed.append(name)
-        for name in sorted(previous - current):
-            (out / name).unlink(missing_ok=True)
-            changed.append(name)
-        (stage / "index.json").replace(index)
-    except OSError:
-        for name in reversed(changed):
-            saved = backup / name
-            if saved.exists():
-                saved.replace(out / name)
-            else:
-                (out / name).unlink(missing_ok=True)
-        raise
+            actual = _digest(target.read_bytes())
+            if actual == desired.get(name):
+                continue  # Adopción de publicaciones anteriores solo con contenido idéntico.
+            if actual != prior[name]:
+                raise FileExistsError(f"Se conserva el Markdown modificado: {name}")
+        elif name not in current:
+            continue
+        changes.append(name)
+    if old != manifest:
+        changes.append("index.json")
+    return changes
 
 
 def export_llm(project_root: Path, output_dir: Path) -> dict[str, Any]:
     """Genera Markdown para agentes y actualiza solo los archivos del manifiesto."""
-    ctx = _Ctx(Path(project_root))
-    out = Path(output_dir)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    key = sha256(os.path.normcase(str(out.resolve())).encode()).hexdigest()
-    lock = FileLock(Path(gettempdir()) / f"alexandria-llm-{key}.lock")
-    with TemporaryDirectory(prefix=".llm-", dir=out.parent) as temporary:
-        stage = Path(temporary)
-        manifest = _render_export(ctx, stage)
-        current = _export_files(manifest)
-        with lock:
-            _publish_export(stage, out, current)
+    out = Path(output_dir).absolute()
+    with catalog_update(project_root, recover=False):
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(prefix=".llm-", dir=out.parent) as temporary:
+            stage = Path(temporary)
+            manifest = stage_export(project_root, stage)
+            with output_lock(out):
+                install_changes(out, stage, prepare_export(out, manifest))
     files = manifest["archivos"]
     largest = sorted(files, key=lambda f: -f["tokens_estimados"])[:5]
     return {"output_dir": str(out), "files": len(files), "largest": largest, "manifest": manifest}

@@ -59,22 +59,27 @@ def evaluate(root: Path, ids: list[str], compact: dict, detail: dict, *, simulat
                 "complejidad": level, "grupo": None, "avisos": list(notes.get(rid, []))}
         if rid in metrics and metrics[rid].get("error"):
             info["avisos"].append(f"métricas no disponibles: {metrics[rid]['error']}")
+        if info["puntuacion"] is None and fetch:
+            info["avisos"].append(f"Medición pendiente. Revisa la fuente y ejecuta repo-intelligence score --id {rid}")
         g, sim = gx.best_group_for(model, rid, groups) if rid in model.entries else (None, 0.0)
         by_sub = False
         if not g:  # borradores sin textos: misma categoría/subcategoría que la mayoría de un grupo
             g, by_sub = _group_by_sub(entry, groups, compact), True
         if g:
-            ranked = sorted([(scores.get(m, {}).get("puntuacion") or 0, m) for m in g["miembros"] if m != rid]
-                            + [((s or {}).get("puntuacion") or 0, rid)], reverse=True)
-            pos = [m for _p, m in ranked].index(rid) + 1
+            members = [m for m in g["miembros"] if m != rid] + [rid]
+            ranked = sorted(((scores[m]["puntuacion"], m) for m in members
+                             if scores.get(m, {}).get("puntuacion") is not None), reverse=True)
+            pos = [m for _p, m in ranked].index(rid) + 1 if info["puntuacion"] is not None else None
             info["grupo"] = {"id": g["id"], "titulo": g["titulo"], "similitud": sim, "posicion": pos, "total": len(ranked),
                              "recomendado_actual": g["recomendado"]}
             why = "comparte subcategoría con el grupo" if by_sub else "se parece al grupo"
             how = "" if by_sub else f" (similitud {sim:.2f})"
             info["grupo"]["criterio"] = "subcategoria" if by_sub else "similitud"
+            position = (f"quedaría en la posición {pos} de {len(ranked)} con puntuación" if pos is not None
+                        else "sin posición hasta disponer de métricas")
             info["avisos"].append(
-                f"{why} «{g['titulo']}»{how}: quedaría en la posición {pos} de {len(ranked)} "
-                f"por puntuación (recomendado actual: {g['recomendado']}). Si es equivalente, añádelo a curation/grupos.yaml "
+                f"{why} «{g['titulo']}»{how}: {position} "
+                f"(recomendado actual: {g['recomendado']}). Si es equivalente, añádelo a curation/grupos.yaml "
                 "y ejecuta `repo-intelligence grupos`.")
         out[rid] = info
     if not simulate:

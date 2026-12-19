@@ -79,6 +79,8 @@ def test_evaluate_without_metrics_still_sets_level(project):
     out = onboard.evaluate(project, ["vectorx"], compact, detail["repos"], simulate=True, fetch=False)
     assert out["vectorx"]["puntuacion"] is None and out["vectorx"]["complejidad"]["nivel"]
     assert any("--sin-metricas" in w for w in out["vectorx"]["avisos"])
+    assert out["vectorx"]["grupo"]["posicion"] is None
+    assert any("sin posición" in w for w in out["vectorx"]["avisos"])
 
 
 def test_draft_without_texts_falls_back_to_subcategory(project):

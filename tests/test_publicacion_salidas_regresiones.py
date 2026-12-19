@@ -5,6 +5,7 @@ import pytest
 from playwright.sync_api import expect, sync_playwright
 
 from repo_intelligence.core.catalog import load_catalog
+from repo_intelligence.core.io import catalog_update
 from repo_intelligence.guides.render import render_all
 from repo_intelligence.llm import export
 from repo_intelligence.menu.export import export_menu
@@ -34,6 +35,9 @@ def catalog(tmp_path):
     }
     detail = {"repos": {"pdfding": {"repo": CANONICAL_URL, "desc": "Biblioteca de documentos PDF."}}}
     _write_indices(tmp_path, compact, detail)
+    # En Unix el bloqueo del catálogo conserva su inode después de la primera lectura.
+    with catalog_update(tmp_path):
+        pass
     return tmp_path, compact, detail
 
 
@@ -180,3 +184,86 @@ def test_repo_deep_links_on_first_load_in_chromium(catalog):
                 context.close()
         finally:
             browser.close()
+
+
+@pytest.mark.parametrize("failure", ["index.html", "catalog-details-5.js", ".alexandria-web.json"])
+def test_web_and_llm_rollback_and_retry_together(catalog, monkeypatch, failure):
+    root, compact, detail = catalog
+    site = root / "docs"
+    build_site(root, site)
+    note = site / "adr/manual.md"
+    note.parent.mkdir()
+    note.write_bytes(b"manual")
+    old = _snapshot(site)
+    compact["repos"][0]["sub"] = "pdf"
+    detail["repos"]["pdfding"]["desc"] = "Nueva versión sintética para verificar el segundo intento."
+    _write_indices(root, compact, detail)
+    replace = Path.replace
+
+    def fail_once(path, target):
+        if target == site / failure:
+            raise OSError("sin espacio")
+        return replace(path, target)
+
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "replace", fail_once)
+        with pytest.raises(OSError, match="sin espacio"):
+            build_site(root, site)
+    assert _snapshot(site) == old
+    build_site(root, site)
+    assert note.read_bytes() == b"manual"
+    assert (site / "llm/categoria-13-pdf.md").is_file()
+    assert not (site / "llm/categoria-13-gestion.md").exists()
+    assert _snapshot(site) != old
+
+
+@pytest.mark.parametrize("name", ["llm/categoria-13.md", "llm/categoria-13-gestion.md", "app.js"])
+def test_modified_generated_files_cannot_be_overwritten_or_retired(catalog, name):
+    root, compact, detail = catalog
+    site = root / "docs"
+    build_site(root, site)
+    (site / name).write_text("Edición manual", encoding="utf8")
+    old = _snapshot(site)
+    compact["repos"][0]["sub"] = "pdf"
+    _write_indices(root, compact, detail)
+    with pytest.raises(FileExistsError):
+        build_site(root, site)
+    assert _snapshot(site) == old
+    if name.startswith("llm/"):
+        with pytest.raises(FileExistsError):
+            export.export_llm(root, site / "llm")
+        assert _snapshot(site) == old
+
+
+def test_web_does_not_install_a_partial_render(catalog, monkeypatch):
+    root, compact, detail = catalog
+    site = root / "web"
+    build_site(root, site)
+    old = _snapshot(site)
+    detail["repos"]["pdfding"]["desc"] = "Modificación temporal del contenido."
+    _write_indices(root, compact, detail)
+    write = Path.write_text
+
+    def fail_before_html(path, *args, **kwargs):
+        if path.name == "index.html":
+            raise OSError("preparación interrumpida")
+        return write(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "write_text", fail_before_html)
+    with pytest.raises(OSError, match="interrumpida"):
+        build_site(root, site)
+    assert _snapshot(site) == old
+
+
+def test_render_targets_custom_detail_index_without_overwriting_old_scan(catalog, monkeypatch):
+    root, _, _ = catalog
+    monkeypatch.chdir(root)
+    config = root / "config/paths.yaml"
+    config.parent.mkdir()
+    config.write_text("registry_file: custom/registry.yaml\ndetail_index: custom/details.json\n", encoding="utf8")
+    old = root / "ai_index/REPOS.detail.json"
+    old.parent.mkdir()
+    old.write_bytes(b"previous")
+    render_all(root)
+    assert old.read_bytes() == b"previous"
+    assert json.loads((root / "custom/details.json").read_bytes())["repos"][0]["id"] == "pdfding"

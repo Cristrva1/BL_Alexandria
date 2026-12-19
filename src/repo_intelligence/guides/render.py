@@ -44,6 +44,7 @@ from repo_intelligence.core.catalog import (
     slug,
 )
 from repo_intelligence.core.io import read_yaml, write_json
+from repo_intelligence.core.paths import ProjectPaths
 from repo_intelligence.core.publication import GUIDES, staged_publication
 from repo_intelligence.guides.explorer import render_explorer
 from repo_intelligence.guides.navigation import render_navigation
@@ -70,7 +71,8 @@ FOOTER_SOURCE = "Generado por `uv run repo-intelligence guide build` desde `INDI
 def render_all(project_root: Path) -> dict[str, int]:
     project_root = Path(project_root)
     cat = load_catalog(project_root, for_publication=True)
-    registry = read_yaml(project_root / "registry" / "repos.yaml", {"repos": []})
+    paths = ProjectPaths.for_root(project_root)
+    registry = read_yaml(paths.registry_file, {"repos": []})
     local_ids = _local_ids(registry.get("repos", []))
 
     with staged_publication(project_root / "human", GUIDES) as stage:
@@ -80,7 +82,7 @@ def render_all(project_root: Path) -> dict[str, int]:
         _render_playbooks(stage, cat)
 
     render_navigation(project_root, cat)
-    _render_detail_index(project_root, cat, local_ids)
+    _render_detail_index(paths.detail_index, cat, local_ids)
     _render_install_views(project_root, cat)
     _render_novedades(project_root, cat)
     _render_catalog(project_root, cat, local_ids)
@@ -219,7 +221,7 @@ def _local_ids(registry_repos: list[dict[str, Any]]) -> set[str]:
 # ai_index/REPOS.detail.json (consumed by `recommend`)
 # ---------------------------------------------------------------------------
 
-def _render_detail_index(project_root: Path, cat: Catalog, local_ids: set[str]) -> None:
+def _render_detail_index(destination: Path, cat: Catalog, local_ids: set[str]) -> None:
     rows = []
     for repo in sorted(cat.repos, key=lambda r: r["id"]):
         rows.append(
@@ -258,7 +260,7 @@ def _render_detail_index(project_root: Path, cat: Catalog, local_ids: set[str]) 
                 "editorial_review": repo.get("editorial_review", {}),
             }
         )
-    write_json(project_root / "ai_index" / "REPOS.detail.json", {"generated_from": "INDICE_IA.json + INDICE_IA.detalle.json", "repos": rows})
+    write_json(destination, {"generated_from": "INDICE_IA.json + INDICE_IA.detalle.json", "repos": rows})
 
 
 # ---------------------------------------------------------------------------

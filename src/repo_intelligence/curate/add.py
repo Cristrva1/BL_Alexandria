@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import base64
 import glob
+import hashlib
 import importlib
 import json
 import re
@@ -38,6 +39,7 @@ from repo_intelligence.core.io import catalog_update, read_json, write_catalog_b
 from repo_intelligence.core.catalog import is_public_repo, read_indices, slug
 from repo_intelligence.core.taxonomy import goal_memberships, topic_repo_ids
 from repo_intelligence.core.access import access_facts, access_routes
+from repo_intelligence.tools.process import Limits, Outcome, run_tool
 
 PENDING = "PENDIENTE"
 LIGERO = "ligero"
@@ -78,10 +80,17 @@ GhFn = Callable[[str], dict]
 
 def gh_api(path: str) -> dict:
     """``gh api <path>`` autenticado. Lanza ``AddError`` si falla."""
-    result = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8", timeout=60)
-    if result.returncode:
-        raise AddError(f"gh api {path}: {result.stderr.strip() or result.stdout.strip()}")
-    return json.loads(result.stdout)
+    limits = Limits.load()
+    result, raw = run_tool(["gh", "api", path], Path.cwd(), limits=Limits(min(60, limits.seconds), limits.max_bytes))
+    if result != Outcome.OK:
+        raise AddError(f"Consulta de GitHub sin confirmar ({result.name})")
+    try:
+        data = json.loads(raw)
+        if not isinstance(data, dict):
+            raise ValueError
+        return data
+    except ValueError:
+        raise AddError("Respuesta de GitHub inválida") from None
 
 
 def today() -> str:
@@ -98,6 +107,7 @@ def _valid_repo_name(name: str) -> bool:
 
 def _is_public_identity(meta: dict) -> bool:
     return (isinstance(meta, dict) and _valid_repo_name(meta.get("full_name"))
+            and type(meta.get("id")) is int and meta["id"] > 0
             and meta.get("private") is False and meta.get("visibility") in (None, "public"))
 
 
@@ -138,6 +148,25 @@ def _fetch_evidence(meta: dict, gh: GhFn) -> dict:
     return out
 
 
+def verified_blob(document: dict, full: str) -> bytes:
+    """Comprueba la procedencia y el identificador Git de los bytes recibidos."""
+    if not isinstance(document, dict) or document.get("encoding", "base64") != "base64":
+        return b""
+    url, encoded = document.get("html_url"), document.get("content")
+    if not isinstance(url, str) or not isinstance(encoded, str):
+        return b""
+    if not re.fullmatch(rf"https://github\.com/{re.escape(full)}/blob/[^?#\s]+/[^?#\s]+", url, re.I):
+        return b""
+    if any(part in (".", "..") for part in url.split("/")) or len(encoded) > Limits.load().max_bytes:
+        return b""
+    try:
+        raw = base64.b64decode("".join(encoded.split()), validate=True)
+    except ValueError:
+        return b""
+    sha = hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
+    return raw if sha == document.get("sha") else b""
+
+
 def revision_source(spec: dict, fetched: dict, gh: GhFn) -> tuple[dict, str]:
     """Prefer the README, then an explicitly cited file pinned to this repository."""
     readme = fetched.get("readme") or {}
@@ -145,11 +174,9 @@ def revision_source(spec: dict, fetched: dict, gh: GhFn) -> tuple[dict, str]:
     pattern = rf"https://github\.com/{re.escape(full)}/blob/([0-9a-f]{{40}})/([^?#]+)"
 
     def decoded(document: dict) -> str:
-        if not document.get("sha") or not document.get("html_url"):
-            return ""
         try:
-            return base64.b64decode("".join((document.get("content") or "").split()), validate=True).decode("utf8").strip()
-        except (ValueError, UnicodeError):
+            return verified_blob(document, full).decode("utf-8").strip()
+        except UnicodeError:
             return ""
 
     text = decoded(readme)
@@ -164,8 +191,8 @@ def revision_source(spec: dict, fetched: dict, gh: GhFn) -> tuple[dict, str]:
             except AddError:
                 continue
             text = decoded(document) if isinstance(document, dict) else ""
-            if text:
-                return {**document, "html_url": url}, text
+            if text and document.get("html_url") == url:
+                return document, text
     return {}, ""
 
 
@@ -587,7 +614,7 @@ def recount(compact: dict, date: str) -> None:
 def run_add(root: Path, batch: dict, *, gh: GhFn | None = None, force: bool = False, ligero: bool = False, simulate: bool = False,
             date: str | None = None, fetched_cache: dict[str, dict] | None = None) -> AddResult:
     """Da de alta un lote. Si cualquier repo falla la validación, no escribe nada."""
-    with catalog_update(root):
+    with catalog_update(root, recover=not simulate):
         return _add(root, batch, gh or gh_api, force, ligero, simulate, date, fetched_cache)
 
 
@@ -601,6 +628,14 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
     retired = read_json(retired_path, {})
     active_retirements = retired.get("repos", [])
     result = AddResult()
+    if not isinstance(lote, str) or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]*", lote):
+        raise AddError("Nombre de lote inválido")
+    if not isinstance(date, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", date):
+        raise AddError("Fecha de lote inválida")
+    try:
+        _date.fromisoformat(date)
+    except ValueError:
+        raise AddError("Fecha de lote inválida") from None
     specs = [dict(s) for s in batch.get("repos") or []]
     for s in specs:
         if ligero:
@@ -620,6 +655,8 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
             result.skipped.append({"motivo": str(error)})
             skipped_ids.add(spec.get("id"))
             continue
+        if fetched and meta.get("full_name", "").lower() != full.lower():
+            raise AddError("La identidad en caché no coincide con la solicitud")
         if meta.get("full_name", "").lower() != full.lower():
             result.warnings.append(f"{full}: el nombre canónico es {meta.get('full_name')}; se usa ese")
             spec["gh"] = meta["full_name"]
@@ -629,10 +666,19 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
             result.skipped.append({"gh": full, "motivo": "; ".join(errs), **summary(meta)})
             skipped_ids.add(spec.get("id"))
             continue
+        if "access" in spec:
+            allowed = set("antigravity api api_note claude_code codex cost cost_note hardware hardware_note local_model "
+                          "local_note mode offline other_access scope sources subscription_note".split())
+            spec["access"] = {k: v for k, v in (spec["access"] or {}).items() if k in allowed}
+        spec["combina_con"] = [{k: v for k, v in c.items()
+                                if k in {"id", "motivo", "orden_instalacion", "evidencia", "reciproca_de"}}
+                               for c in spec.get("combina_con") or []]
         if not spec.get("id"):
             errors.append(f"{full}: falta el id editorial")
             continue
         fetched = fetched or _fetch_evidence(meta, gh)
+        if not verified_blob(fetched.get("readme"), meta["full_name"]):
+            fetched = {**fetched, "readme": {}}
         evidence = revision_source(spec, fetched, gh)
         fetched = {**fetched, "revision_source": evidence}
         if not evidence[1]:
@@ -643,8 +689,10 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
     # validación con los ids del lote que sí pasan
     kept_ids = {s["id"] for s, *_ in built}
     skipped_ids -= {r["id"] for r in known["repos"]}
+    declared_subs = [{k: v for k, v in sub.items() if k in {"cat", "key", "title"}}
+                     for sub in batch.get("subcategorias_nuevas") or []]
     if built:
-        _declare_subs(compact, batch.get("subcategorias_nuevas") or [], result)
+        _declare_subs(compact, declared_subs, result)
     for spec, *_ in built:
         if any(c.get("id") in skipped_ids for c in spec.get("combina_con") or []):
             result.warnings.append(f"{spec['id']}: se quitan combinaciones con repos omitidos del lote")
@@ -712,18 +760,19 @@ def _add(root: Path, batch: dict, gh: GhFn, force: bool, ligero: bool, simulate:
     spec_path = root / f"curation/altas/{lote}.json"
     stored = read_json(spec_path, {})
     saved_specs = {s["id"]: s for s in stored.get("repos", [])}
-    section_fields = {"que_es", "que_hace", "como_lo_hace", "combina_con", "notas", "fuentes"}
+    public_fields = set("access ai alt avoid borrador cat caveat cmd examples gh goals how id kind licencia_nota "
+                        "license ligero mcp models name note one prov ready setup steps sub tags try url".split())
     for spec, _ in built:
-        saved_specs[spec["id"]] = {k: v for k, v in spec.items() if k not in section_fields}
+        saved_specs[spec["id"]] = {k: v for k, v in spec.items() if k in public_fields}
     if "alt_groups" in batch or "alt_groups" in stored:
         combined_groups = [*(stored.get("alt_groups") or []), *batch_groups]
         public_groups = [tuple(rid for rid in group if rid not in skipped_ids) for group in combined_groups]
         stored["alt_groups"] = [list(g) for g in dict.fromkeys(public_groups) if len(g) > 1]
     if "subcategorias_nuevas" in batch:
-        declared = [*(stored.get("subcategorias_nuevas") or []), *(batch["subcategorias_nuevas"] or [])]
+        declared = [*(stored.get("subcategorias_nuevas") or []), *declared_subs]
         stored["subcategorias_nuevas"] = list({(s["cat"], s["key"]): s for s in declared}.values())
     for k, v in batch.items():
-        if k not in {"repos", "alt_groups", "subcategorias_nuevas"}:
+        if k in {"fecha", "metodo"}:
             stored.setdefault(k, v)
     stored.update(lote=lote, repos=list(saved_specs.values()))
     stored.setdefault("fecha", date)

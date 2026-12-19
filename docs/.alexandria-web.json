@@ -1,0 +1,26 @@
+{
+  "files": {
+    ".nojekyll": "e3b0c442:98fc1c14:9afbf4c8:996fb924:27ae41e4:649b934c:a495991b:7852b855",
+    "app.js": "df8aac90:54692536:2ecdcc6a:6257bfe6:429edec8:e39f2917:cfefa328:3aeb08f5",
+    "catalog-details-0.js": "8a7f61bd:9d468b2d:a6020ca4:e42c2b6d:7c2182dc:5bfff030:0d404b10:82a0d976",
+    "catalog-details-1.js": "a7a0be7d:ec1ab9a3:4761bda4:ff9ac57e:13bd0e9a:7b5d5249:9a76143e:dd6f57e0",
+    "catalog-details-2.js": "e7da868a:5f2bcfe7:4df892e3:2fdb1a37:59a0bca4:53a6e12d:e227d29a:cc829c1f",
+    "catalog-details-3.js": "4df3115b:eb2f3d65:fb81506e:0be317b6:b02cc1cf:f550cee2:e5610565:b5d4450b",
+    "catalog-details-4.js": "413ceb17:494ff767:a68355fc:2442ef70:e5dffb4a:6ea1599d:c6662000:8f9d8919",
+    "catalog-details-5.js": "b5ed4d78:cac1d265:c07f0290:ad0719b2:3cd6eca8:d9c57c48:8c21eca0:9ae1ea68",
+    "catalog.json": "3868cd94:520eaae1:124bb1b5:e1423c7a:eae8f116:89cdd37b:d2a32220:644a1242",
+    "decisions.js": "e99ecb02:ef148296:45afa593:cc3f10d9:025a9af6:2a2e18b9:8c35222e:5f33c211",
+    "guided.js": "e15432f1:79ee6311:d920082d:6d0fee9c:7a7f896f:a00292f9:45138919:a5841757",
+    "handbook.js": "5065adb8:2f6861cc:da298247:98c701a2:5999bbf1:a46e60f9:e8cfceba:6aa37985",
+    "index.html": "6e245abc:0809a4c5:85f156ff:c3b6d02a:50c07268:58e9f65e:223db197:bfb747e6",
+    "marca/apple-touch-icon.png": "f5f27d04:3a1fe5de:f1438940:178115b5:834e996b:569c98cf:ba70e752:0b4eef7a",
+    "marca/binarias-labs-dark.png": "d9f8bdb3:15055006:e3961dbb:847a413e:e1011a20:3cf59062:edfde8ff:7412c67d",
+    "marca/binarias-labs.png": "1120acd2:9a1c8fe6:f24432f4:50672502:744c6fc6:ca185f3b:a784b116:775e04b8",
+    "marca/bl-mark-dark.png": "6e515c84:74284905:f39fecda:3007c131:ddb44ec3:ea8d5480:6b87a751:98263372",
+    "marca/favicon.png": "80207226:72db9984:f633fd84:937d2c7f:8034f23d:dd5cfdd8:9d2ec303:28998186",
+    "search.js": "319eb3e4:b3a2ed6b:d590898f:f3c8fdf4:a60ad381:cd4d5327:3629e52e:edce539a",
+    "styles.css": "1e8c47f9:19bd8344:1e3fdd73:65559662:81e09299:b572910b:15f46480:7c08c8fa",
+    "techniques.js": "5e9e6a0f:4d857882:1c7df7bb:8d856818:f9222db5:ad80e6af:f01b6d93:f0900f35"
+  },
+  "version": 1
+}

@@ -10,8 +10,11 @@ from collections import Counter
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from repo_intelligence.llm.export import export_llm, web_manifest
+from repo_intelligence.core.io import catalog_update
+from repo_intelligence.core.publication import install_changes, prepare_publication
+from repo_intelligence.llm.export import _CATEGORY_FILE, output_lock, prepare_export, stage_export, web_manifest
 from repo_intelligence.web.catalog import build_catalog
 
 _ASSETS = Path(__file__).resolve().parent / "assets"
@@ -31,8 +34,35 @@ _BRAND_FILES = (
 )
 
 
+_SITE_FILES = {
+    ".nojekyll", "index.html", "catalog.json", *_ASSET_NAMES, *_BRAND_FILES,
+    *(f"catalog-details-{i}.js" for i in range(_DETAIL_PARTS)),
+}
+
+
 class QuietHandler(SimpleHTTPRequestHandler):
     """Static file handler that stays quiet in tests and in the local server."""
+
+    def send_head(self):
+        root = Path(self.directory)
+        target = Path(self.translate_path(self.path))
+        if target == root:
+            self.path = "/index.html"
+            target = root / "index.html"
+        try:
+            name = target.relative_to(root).as_posix()
+            public = (name in _SITE_FILES or name == "llm/index.json" or
+                      (target.parent == root / "llm" and _CATEGORY_FILE.fullmatch(target.name)))
+            if public and target.resolve() == target and target.is_file():
+                return super().send_head()
+        except (OSError, RuntimeError, ValueError):
+            pass
+        self.send_error(404)
+        return None
+
+    def list_directory(self, path):
+        self.send_error(404)
+        return None
 
     def log_message(self, format: str, *args) -> None:  # noqa: A003
         return
@@ -108,13 +138,33 @@ def _inline_catalog(catalog: dict, output: Path) -> dict:
 
 
 def build_site(project_root: Path, output_dir: Path) -> dict:
-    """Write the same static interface for Pages and file://."""
-    catalog = build_catalog(project_root)
-    output = Path(output_dir)
-    output.mkdir(parents=True, exist_ok=True)
-    # Markdown para agentes por categoría y subcategoría; el explorador enlaza su descarga.
-    llm = export_llm(project_root, output / "llm")
-    catalog["llm"] = web_manifest(llm["manifest"])
+    """Prepara web y Markdown juntos y revierte el lote si falla un reemplazo."""
+    output = Path(output_dir).absolute()
+    if output.resolve() != output:
+        raise ValueError("La publicación web no admite enlaces")
+    with catalog_update(project_root, recover=False):
+        catalog = build_catalog(project_root)
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(prefix=".site-", dir=output.parent) as temporary:
+            stage = Path(temporary)
+            llm = stage_export(project_root, stage / "llm")
+            catalog["llm"] = web_manifest(llm)
+            _render_site(catalog, stage)
+            with output_lock(output), output_lock(output / "llm"):
+                docs = prepare_export(output / "llm", llm)
+                web = prepare_publication(output, stage, ".alexandria-web.json", assets=_SITE_FILES)
+                changes = [f"llm/{name}" for name in docs] + web
+                install_changes(output, stage, changes)
+    return {
+        "output_dir": str(output_dir),
+        "repos": catalog["counts"]["repos"],
+        "categories": catalog["counts"]["categories"],
+        "recipes": catalog["counts"]["recipes"],
+        "llm_files": len(llm["archivos"]),
+    }
+
+
+def _render_site(catalog: dict, output: Path) -> None:
     # Pages serves these prebuilt files directly, without a Jekyll transform.
     (output / ".nojekyll").write_text("", encoding="utf-8", newline="\n")
     payload = json.dumps(_inline_catalog(catalog, output), ensure_ascii=False, separators=(",", ":"))
@@ -138,23 +188,21 @@ def build_site(project_root: Path, output_dir: Path) -> dict:
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8", newline="\n",
     )
-    return {
-        "output_dir": str(output),
-        "repos": catalog["counts"]["repos"],
-        "categories": catalog["counts"]["categories"],
-        "recipes": catalog["counts"]["recipes"],
-        "llm_files": llm["files"],
-    }
 
 
 def make_server(directory: Path, port: int = 8765) -> tuple[ThreadingHTTPServer, str]:
     """Bind a local static server. A port of 0 asks the OS for a free port."""
+    directory = directory.absolute()
+    if directory.resolve() != directory or not directory.is_dir():
+        raise ValueError("La vista previa requiere un directorio real")
+    if type(port) is not int or not 0 <= port <= 65535:
+        raise ValueError("Puerto fuera de rango (0 a 65535)")
     handler = partial(QuietHandler, directory=str(directory))
     last_error: OSError | None = None
     if port == 0:
         candidates = [0]
     else:
-        candidates = list(range(port, port + 20))
+        candidates = range(port, min(65536, port + 20))
     for candidate in candidates:
         try:
             httpd = ThreadingHTTPServer(("127.0.0.1", candidate), handler)
