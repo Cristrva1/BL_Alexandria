@@ -16,7 +16,7 @@ from filelock import FileLock
 
 from repo_intelligence.core.catalog import canonical_repo_url, is_public_repo, read_indices
 from repo_intelligence.core.io import catalog_update
-from repo_intelligence.core.publication import _digest, install_changes
+from repo_intelligence.core.publication import install_changes, text_digest
 
 SITE = "https://cristrva1.github.io/BL_Alexandria/"
 MAX_TOKENS = 25_000
@@ -305,7 +305,7 @@ def _render_export(ctx: _Ctx, out: Path) -> dict:
                             f"{SITE}#/explorar?cat={cat}", ctx, cat_repos, cat_fichas, True,
                             {"cat": cat, "sub": None, "titulo": category["title"], "repos": len(cat_repos)})
     for row in files:
-        row["sha256_lf"] = _digest((out / row["archivo"]).read_bytes())
+        row["sha256_lf"] = text_digest((out / row["archivo"]).read_bytes())
     manifest = {"fecha": ctx.date, "max_tokens": MAX_TOKENS, "estimacion": f"caracteres / {CHARS_PER_TOKEN}", "archivos": files}
     (out / "index.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return manifest
@@ -351,7 +351,7 @@ def prepare_export(out: Path, manifest: dict) -> list[str]:
         if target.is_symlink() or (target.exists() and (name not in previous or not target.is_file())):
             raise FileExistsError(f"La exportación LLM no puede reemplazar {name}.")
         if target.is_file():
-            actual = _digest(target.read_bytes())
+            actual = text_digest(target.read_bytes())
             if actual == desired.get(name):
                 continue  # Adopción de publicaciones anteriores solo con contenido idéntico.
             if actual != prior[name]:

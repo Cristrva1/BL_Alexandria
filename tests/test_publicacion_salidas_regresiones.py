@@ -1,4 +1,8 @@
+import hashlib
 import json
+import shutil
+import struct
+import zlib
 from pathlib import Path
 
 import pytest
@@ -9,6 +13,7 @@ from repo_intelligence.core.io import catalog_update
 from repo_intelligence.guides.render import render_all
 from repo_intelligence.llm import export
 from repo_intelligence.menu.export import export_menu
+from repo_intelligence.web import build as web_build
 from repo_intelligence.web.build import build_site
 
 
@@ -267,3 +272,95 @@ def test_render_targets_custom_detail_index_without_overwriting_old_scan(catalog
     render_all(root)
     assert old.read_bytes() == b"previous"
     assert json.loads((root / "custom/details.json").read_bytes())["repos"][0]["id"] == "pdfding"
+
+
+def _one_pixel(red):
+    def chunk(kind, data):
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+
+    header = struct.pack(">IIBBBBB", 1, 1, 8, 2, 0, 0, 0)
+    return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header)
+            + chunk(b"IDAT", zlib.compress(bytes([0, red, 0, 0]))) + chunk(b"IEND", b""))
+
+
+@pytest.mark.parametrize("directory", ["docs", "web"])
+def test_binary_integrity_legacy_migration_and_rollback(catalog, monkeypatch, directory):
+    root, _, _ = catalog
+    site = root / directory
+    assets = root / "assets"
+    shutil.copytree(web_build._ASSETS, assets)
+    monkeypatch.setattr(web_build, "_ASSETS", assets)
+    name = web_build._BRAND_FILES[0]
+    png = _one_pixel(128)
+    (assets / name).write_bytes(png)
+    build_site(root, site)
+    index = site / ".alexandria-web.json"
+    manifest = json.loads(index.read_bytes())
+    assert manifest["version"] == 2
+    for path, recorded in manifest["files"].items():
+        raw = (site / path).read_bytes()
+        assert recorded == hashlib.sha256(raw).digest().hex(":", 4)
+    target = site / name
+    assert target.read_bytes() == png
+    # Reproduce el manifiesto anterior, con normalización incluso en PNG.
+    manifest["version"] = 1
+    for path in manifest["files"]:
+        raw = (site / path).read_bytes().replace(b"\r\n", b"\n")
+        manifest["files"][path] = hashlib.sha256(raw).digest().hex(":", 4)
+    index.write_text(json.dumps(manifest), encoding="utf8")
+    damaged = png.replace(b"\r\n", b"\n")
+    target.write_bytes(damaged)
+    crlf = (site / "app.js").read_bytes().replace(b"\n", b"\r\n")
+    (site / "app.js").write_bytes(crlf)
+    old = _snapshot(site)
+    replace = Path.replace
+
+    def fail_manifest(path, destination):
+        if destination == index:
+            assert target.read_bytes() == png
+            raise PermissionError("manifiesto bloqueado")
+        return replace(path, destination)
+
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "replace", fail_manifest)
+        with pytest.raises(PermissionError, match="bloqueado"):
+            build_site(root, site)
+    assert _snapshot(site) == old
+    target.write_bytes(_one_pixel(64))
+    with pytest.raises(FileExistsError):
+        build_site(root, site)
+    assert target.read_bytes() == _one_pixel(64)
+    target.write_bytes(damaged)
+    build_site(root, site)
+    assert target.read_bytes() == png and (site / "app.js").read_bytes() == crlf
+    assert json.loads(index.read_bytes())["version"] == 2
+    current = _snapshot(site)
+    target.write_bytes(damaged)
+    build_site(root, site)
+    assert _snapshot(site) == current
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "replace", lambda *args: pytest.fail("sustitución innecesaria"))
+        build_site(root, site)
+    target.write_bytes(_one_pixel(32))
+    with pytest.raises(FileExistsError):
+        build_site(root, site)
+    assert target.read_bytes() == _one_pixel(32)
+    target.write_bytes(png)
+    (assets / name).write_bytes(_one_pixel(255))
+    build_site(root, site)
+    assert target.read_bytes() == _one_pixel(255)
+
+
+def test_unknown_binary_is_compared_without_normalization(tmp_path):
+    from repo_intelligence.core.publication import install_changes, prepare_publication
+
+    root, stage = tmp_path / "out", tmp_path / "stage"
+    stage.mkdir()
+    name = "example.bin"
+    (stage / name).write_bytes(b"binary\r\n\x00")
+    manifest = ".alexandria-web.json"
+    install_changes(root, stage, prepare_publication(root, stage, manifest, assets={name}))
+    (stage / name).write_bytes(b"binary\r\n\x00")
+    (root / name).write_bytes(b"binary\n\x00")
+    with pytest.raises(FileExistsError, match="example.bin"):
+        prepare_publication(root, stage, manifest, assets={name})

@@ -33,13 +33,41 @@ def _target(root: Path, name: str, manifest: str) -> Path:
     return path
 
 
+_TEXT_SUFFIXES = {".md", ".html", ".css", ".js", ".json", ".txt", ".svg"}
+_WEB_VERSION = 2
+
+
 def _digest(data: bytes) -> str:
-    # Huella agrupada en palabras de 32 bits para facilitar el cotejo manual.
-    return hashlib.sha256(data.replace(b"\r\n", b"\n")).digest().hex(":", 4)
+    """SHA-256 de los bytes íntegros, agrupado igual que los manifiestos históricos."""
+    return hashlib.sha256(data).digest().hex(":", 4)
 
 
-def _encode(files: dict[str, str]) -> bytes:
-    return (json.dumps({"version": 1, "files": files}, sort_keys=True, indent=2) + "\n").encode()
+def text_digest(data: bytes) -> str:
+    return _digest(data.replace(b"\r\n", b"\n"))
+
+
+def _is_text(name: str) -> bool:
+    # Los formatos nuevos o desconocidos se comparan byte a byte.
+    return name == ".nojekyll" or Path(name).suffix.lower() in _TEXT_SUFFIXES
+
+
+def _file_digest(path: Path) -> str:
+    return (text_digest if _is_text(path.name) else _digest)(path.read_bytes())
+
+
+def _known_png_damage(source: Path, target: Path, recorded: str | None, version: int) -> bool:
+    """Solo reponer una conversión CRLF→LF inequívoca de la imagen registrada."""
+    if not recorded or source.suffix.lower() != ".png" or not source.is_file():
+        return False
+    original = source.read_bytes()
+    if not original.startswith(b"\x89PNG\r\n\x1a\n"):
+        return False
+    expected = text_digest(original) if version == 1 else _digest(original)
+    return recorded == expected and target.read_bytes() == original.replace(b"\r\n", b"\n")
+
+
+def _encode(files: dict[str, str], version: int = 1) -> bytes:
+    return (json.dumps({"version": version, "files": files}, sort_keys=True, indent=2) + "\n").encode()
 
 
 def prepare_publication(root: Path, stage: Path, manifest: str, *, assets: set[str] | None = None) -> list[str]:
@@ -48,19 +76,23 @@ def prepare_publication(root: Path, stage: Path, manifest: str, *, assets: set[s
     if index.is_symlink():
         raise ValueError("El manifiesto no puede ser un enlace")
     previous = {}
+    version = _WEB_VERSION if assets is not None else 1
+    prior_version = version
     if index.exists():
         doc = json.loads(index.read_bytes())
-        if not isinstance(doc, dict) or doc.get("version") != 1 or not isinstance(doc.get("files"), dict):
+        if (not isinstance(doc, dict) or doc.get("version") not in (1, version)
+                or not isinstance(doc.get("files"), dict)):
             raise ValueError(f"Manifiesto inválido: {manifest}")
         previous = doc["files"]
+        prior_version = doc["version"]
 
     if assets is not None:
         # En la web los nombres están fijados por el generador, nunca por el manifiesto.
         if previous.keys() - assets:
             raise ValueError("Recurso ajeno al explorador en el manifiesto")
-        current = {name: _digest((stage / name).read_bytes()) for name in assets}
+        current = {name: _file_digest(stage / name) for name in assets}
     else:
-        current = {p.relative_to(stage).as_posix(): _digest(p.read_bytes())
+        current = {p.relative_to(stage).as_posix(): _file_digest(p)
                    for p in stage.rglob("*") if p.is_file()}
     if len({name.casefold() for name in current}) != len(current):
         raise ValueError("Nombres de publicación duplicados")
@@ -70,15 +102,19 @@ def prepare_publication(root: Path, stage: Path, manifest: str, *, assets: set[s
         if target.is_symlink() or target.parent.resolve() != target.parent:
             raise ValueError(f"Enlace no permitido en publicación: {name}")
         if target.exists():
-            actual = _digest(target.read_bytes())
+            actual = _file_digest(target)
             if actual == current.get(name):
                 continue
-            if actual != previous.get(name):
+            # Una huella v1 de binario no acredita sus bytes. Si no coincide con
+            # la nueva fuente, conservarlo salvo daño de firma demostrado.
+            ambiguous = prior_version == 1 and not _is_text(name)
+            if (ambiguous or actual != previous.get(name)) and not _known_png_damage(
+                    stage / name, target, previous.get(name), prior_version):
                 raise FileExistsError(f"Se conserva el archivo manual o modificado: {name}")
         elif name not in current:
             continue
         changes.append(name)
-    data = _encode(current)
+    data = _encode(current, version)
     if not index.exists() or index.read_bytes() != data:
         (stage / manifest).write_bytes(data)
         changes.append(manifest)
@@ -183,6 +219,6 @@ def adopt_baseline(project: Path) -> None:
                     "REPO_MENU_DATA.json": '{\n  "purpose": "Menú portable de repos',
                 }[name])
             if generated:
-                owned[name] = _digest(data)
+                owned[name] = text_digest(data)
         with index.open("xb") as output:
             output.write(_encode(owned))
