@@ -413,10 +413,11 @@ Una opción experimental de Claude Code hace que, en tareas largas, el agente es
 2. Añade la variable experimental de code mode en ~/.claude/settings.json.
 3. Abre Claude Code, selecciona Yes, turn on Code Mode y usa Opus 5.5, Sonnet 5.5, Haiku 5.5 o Fable 5.2.
 4. Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió.
+5. Si estás evaluando Code Mode para un servidor MCP, abre la arquitectura de Cloudflare e identifica el ejecutor aislado y los conectores. Diseña una prueba de lectura con dos consultas ficticias y enumera los permisos que necesita cada una.
 
 **Por qué ayuda:** Agrupar pasos en un script puede acelerar tareas repetitivas, como cambiar todos los archivos que llaman a una función.
 
-**Antes de usarla:** Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo.
+**Antes de usarla:** Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo. Cloudflare documenta una implementación experimental propia. El consumo depende de las herramientas, los datos y el modelo; compruébalo en tu prueba.
 
 **Comando — Ver la versión instalada** (Terminal):
 
@@ -442,7 +443,7 @@ Descarga e instala la versión más reciente de Claude Code.
 
 Habilita la función experimental de code mode para todas tus sesiones; si el archivo ya tiene contenido, combina la clave env en lugar de reemplazarlo.
 
-Fuentes: [Claude Code: ejecutar herramientas desde código con Code Mode](https://code.claude.com/docs/en/code-mode)
+Fuentes: [Claude Code: ejecutar herramientas desde código con Code Mode](https://code.claude.com/docs/en/code-mode) · [Cloudflare, arquitectura del ejecutor y sus conectores](https://developers.cloudflare.com/agents/tools/codemode/how-it-works/)
 
 ### Evaluar y abaratar skills con casos reales y pruebas sin la skill
 
@@ -1479,12 +1480,13 @@ Organiza un video corto en bloques: gancho que nombra al cliente, contexto creí
 3. Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.
 4. Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio.
 5. Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas.
+6. Antes de publicar, revisa un borrador vertical en el teléfono donde se verá. En el editor de Shorts, mueve una frase de prueba para ver las guías visuales y colócala donde los botones y la descripción dejen leerla. Comprueba el primer cuadro y el cierre.
 
 **Por qué ayuda:** Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.
 
 **Antes de usarla:** El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.
 
-Fuentes: [Reel sobre la estructura de nueve partes](https://www.instagram.com/reel/De4NlF9BL6W/) · [Reel sobre gancho visual en CapCut](https://www.instagram.com/reel/DdHQa7sTIfu/) · [Andrew Stanton: crear una expectativa y cumplirla en la historia](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript)
+Fuentes: [Reel sobre la estructura de nueve partes](https://www.instagram.com/reel/De4NlF9BL6W/) · [Reel sobre gancho visual en CapCut](https://www.instagram.com/reel/DdHQa7sTIfu/) · [Andrew Stanton: crear una expectativa y cumplirla en la historia](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript) · [YouTube, guías visuales al añadir texto y pegatinas a Shorts](https://support.google.com/youtube/answer/16215842?hl=es)
 
 ### Diseñar carruseles que se lean hasta la última lámina
 

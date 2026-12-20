@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 2 de 3)
 
-Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (145 repos, 14 subcategorías). Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -407,17 +407,17 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 ### Checkov (`checkov`)
 
-- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 75/100
+- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 74/100
 - **Qué es:** Escáner de IaC open source de Bridgecrew/Prisma Cloud para detectar misconfigs antes del despliegue.
 - **Cuándo elegirlo:** Casos: revisar un módulo Terraform antes del apply; bloquear un manifiesto K8s con privilegios excesivos en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip3 install checkov` — fuente: https://github.com/bridgecrewio/checkov/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip3 install checkov` y ejecuta `checkov -d .` en un repo IaC propio. Éxito: Obtienes checks fallidos con archivo y línea.
-- **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`
+- **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`, `clouds-against-humanity`
 
 ### Falco (`falco`)
 
-- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 73/100
+- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 72/100
 - **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
 - **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
 - **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
@@ -477,6 +477,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run --rm -v `pwd`:/host docker.io/aquasec/kube-bench:latest install` — fuente: https://github.com/aquasecurity/kube-bench/blob/main/docs/installation.md
 - **Primera prueba propuesta (no ejecutada):** Aplica el `job.yaml` documentado o el binario release en un clúster de lab. Éxito: Informe CIS por control.
 - **Combina con:** `trivy`, `falco`
+
+### Clouds Against Humanity (`clouds-against-humanity`)
+
+- **Repo:** https://github.com/ChiefGyk3D/Clouds-Against-Humanity · Apache-2.0 · nivel 1 · 56/100
+- **Qué es:** Un repositorio didáctico sobre cómo diseñar y proteger un entorno de nube propio.
+- **Cuándo elegirlo:** Casos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado. Éxito: Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.
+- **Combina con:** `checkov`, `trivy`, `wazuh` [16/deteccion]
 
 ### ScubaGear (`scubagear`)
 
@@ -594,16 +604,6 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/securego/gosec/blob/master/README.md
 - **Primera prueba propuesta (no ejecutada):** En una carpeta nueva ejecuta go mod init ejemplo y crea main.go que importe crypto/md5 y fmt e imprima md5.Sum([]byte("hola")); después ejecuta gosec ./... Éxito: El informe lista G401 (uso de MD5 o SHA1) y G501 (importación bloqueada de crypto/md5) con archivo y línea, y el…
 - **Combina con:** `osv-scanner` [16/nube-contenedores], `defectdojo`
-
-### MobSF (Mobile Security Framework) (`mobsf`)
-
-- **Repo:** https://github.com/MobSF/Mobile-Security-Framework-MobSF · GPL-3.0 · nivel 2 · 71/100
-- **Qué es:** Plataforma de código abierto para evaluar la seguridad de aplicaciones móviles Android, iOS y Windows.
-- **Cuándo elegirlo:** Casos: Revisar la APK de tu propia app antes de publicarla para detectar permisos excesivos, copias de seguridad habilitadas o claves escritas en el código; Practicar con una app de entrenamiento de…. Evítalo si Quieres analizar apps de terceros sin permiso o compartir el servidor en una red sin reforzar su configuración.
-- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware prerequisites; API de IA: no.
-- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md
-- **Primera prueba propuesta (no ejecutada):** Con MobSF 4.6.9 publicado solo en 127.0.0.1, sube UnCrackable-Level1.apk, la app de práctica con licencia CC BY-SA 4.0 del repositorio OWASP/mastg (Crackmes/Android/Level_01) Éxito: Al terminar el análisis estático se abre el informe del paquete owasp.mstg.uncrackable1 con su puntuación de seguridad…
-- **Combina con:** `mastg` [16/referencias], `jadx` [16/reversing], `defectdojo`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

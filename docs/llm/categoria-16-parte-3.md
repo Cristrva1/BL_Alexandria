@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad (parte 3 de 3)
 
-Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (145 repos, 14 subcategorías). Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -17,6 +17,16 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 Índice y tabla de decisión completa: `categoria-16.md`.
 
 ## Fichas
+
+### MobSF (Mobile Security Framework) (`mobsf`)
+
+- **Repo:** https://github.com/MobSF/Mobile-Security-Framework-MobSF · GPL-3.0 · nivel 2 · 71/100
+- **Qué es:** Plataforma de código abierto para evaluar la seguridad de aplicaciones móviles Android, iOS y Windows.
+- **Cuándo elegirlo:** Casos: Revisar la APK de tu propia app antes de publicarla para detectar permisos excesivos, copias de seguridad habilitadas o claves escritas en el código; Practicar con una app de entrenamiento de…. Evítalo si Quieres analizar apps de terceros sin permiso o compartir el servidor en una red sin reforzar su configuración.
+- **Requisitos:** nivel 2: preparación media; Python, Dockerfile, pyproject.toml; hardware prerequisites; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/MobSF/Mobile-Security-Framework-MobSF/blob/master/README.md
+- **Primera prueba propuesta (no ejecutada):** Con MobSF 4.6.9 publicado solo en 127.0.0.1, sube UnCrackable-Level1.apk, la app de práctica con licencia CC BY-SA 4.0 del repositorio OWASP/mastg (Crackmes/Android/Level_01) Éxito: Al terminar el análisis estático se abre el informe del paquete owasp.mstg.uncrackable1 con su puntuación de seguridad…
+- **Combina con:** `mastg` [16/referencias], `jadx` [16/reversing], `defectdojo`
 
 ### DefectDojo (`defectdojo`)
 

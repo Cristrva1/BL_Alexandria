@@ -1,0 +1,50 @@
+{
+  "lote": "drive-2026-12-20",
+  "checked_at": "2026-12-20",
+  "added": [
+    {
+      "id": "clouds-against-humanity",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "ChiefGyk3D/Clouds-Against-Humanity",
+      "github_id": 1413495967,
+      "stars": 5676,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-20",
+      "archived": false,
+      "topics": [
+        "aws",
+        "azure",
+        "cloud-computing",
+        "cloud-security",
+        "cybersecurity",
+        "devsecops",
+        "digitalocean",
+        "doppler",
+        "gcp",
+        "homelab",
+        "opentofu",
+        "spacelift",
+        "terraform",
+        "threat-modeling",
+        "twingate",
+        "zero-trust"
+      ],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "checkov": [
+      "clouds-against-humanity"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

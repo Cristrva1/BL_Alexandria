@@ -9570,7 +9570,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 70.0,
+    "puntuacion": 70.1,
     "ejes": {
      "adopcion": 13.9,
      "mantenimiento": 18.6,
@@ -82635,7 +82635,7 @@
     "puntuacion": 64.3,
     "ejes": {
      "adopcion": 23.2,
-     "mantenimiento": 10.4,
+     "mantenimiento": 10.5,
      "madurez": 2.2,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -97992,7 +97992,7 @@
     "puntuacion": 73.3,
     "ejes": {
      "adopcion": 11.4,
-     "mantenimiento": 18.0,
+     "mantenimiento": 18.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -103861,7 +103861,7 @@
    "calidad": {
     "puntuacion": 60.4,
     "ejes": {
-     "adopcion": 15.3,
+     "adopcion": 15.2,
      "mantenimiento": 12.3,
      "madurez": 5.4,
      "licencia": 15.0,
@@ -105295,7 +105295,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.2,
+    "puntuacion": 59.1,
     "ejes": {
      "adopcion": 14.3,
      "mantenimiento": 11.0,
@@ -108963,7 +108963,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 65.3,
+    "puntuacion": 65.2,
     "ejes": {
      "adopcion": 18.0,
      "mantenimiento": 12.1,
@@ -109396,7 +109396,7 @@
    "calidad": {
     "puntuacion": 66.6,
     "ejes": {
-     "adopcion": 16.1,
+     "adopcion": 16.0,
      "mantenimiento": 15.6,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -115480,7 +115480,7 @@
    "calidad": {
     "puntuacion": 78.5,
     "ejes": {
-     "adopcion": 22.5,
+     "adopcion": 22.4,
      "mantenimiento": 11.9,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -115873,7 +115873,7 @@
    "calidad": {
     "puntuacion": 59.6,
     "ejes": {
-     "adopcion": 19.0,
+     "adopcion": 18.9,
      "mantenimiento": 8.4,
      "madurez": 4.7,
      "licencia": 15.0,
@@ -116091,7 +116091,7 @@
     "puntuacion": 74.0,
     "ejes": {
      "adopcion": 22.3,
-     "mantenimiento": 17.2,
+     "mantenimiento": 17.3,
      "madurez": 6.9,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -116927,7 +116927,7 @@
    "calidad": {
     "puntuacion": 71.0,
     "ejes": {
-     "adopcion": 22.3,
+     "adopcion": 22.2,
      "mantenimiento": 14.8,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -121861,7 +121861,7 @@
     "puntuacion": 71.1,
     "ejes": {
      "adopcion": 18.3,
-     "mantenimiento": 19.1,
+     "mantenimiento": 19.2,
      "madurez": 6.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -122067,7 +122067,7 @@
    "calidad": {
     "puntuacion": 68.5,
     "ejes": {
-     "adopcion": 15.4,
+     "adopcion": 15.3,
      "mantenimiento": 18.4,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -123119,8 +123119,8 @@
    "calidad": {
     "puntuacion": 65.3,
     "ejes": {
-     "adopcion": 21.3,
-     "mantenimiento": 12.6,
+     "adopcion": 21.2,
+     "mantenimiento": 12.7,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -127191,9 +127191,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 70.1,
+    "puntuacion": 70.0,
     "ejes": {
-     "adopcion": 22.2,
+     "adopcion": 22.1,
      "mantenimiento": 14.1,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -128805,7 +128805,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.8,
+    "puntuacion": 59.9,
     "ejes": {
      "adopcion": 20.2,
      "mantenimiento": 7.1,
@@ -149859,7 +149859,7 @@
     "latest_release": "v0.17.1 (2026-10-16)"
    },
    "calidad": {
-    "puntuacion": 62.4,
+    "puntuacion": 62.5,
     "ejes": {
      "adopcion": 12.4,
      "mantenimiento": 11.5,
@@ -150284,7 +150284,7 @@
    "calidad": {
     "puntuacion": 74.7,
     "ejes": {
-     "adopcion": 20.8,
+     "adopcion": 20.7,
      "mantenimiento": 19.6,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -150487,7 +150487,7 @@
    "calidad": {
     "puntuacion": 73.2,
     "ejes": {
-     "adopcion": 20.0,
+     "adopcion": 19.9,
      "mantenimiento": 15.8,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -150875,7 +150875,7 @@
    "calidad": {
     "puntuacion": 59.0,
     "ejes": {
-     "adopcion": 11.8,
+     "adopcion": 11.7,
      "mantenimiento": 13.2,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -151457,7 +151457,7 @@
     "latest_release": "v4.14.10 (2026-11-09)"
    },
    "calidad": {
-    "puntuacion": 76.0,
+    "puntuacion": 75.9,
     "ejes": {
      "adopcion": 19.2,
      "mantenimiento": 21.5,
@@ -151661,10 +151661,10 @@
     "latest_release": "3.1.7 (2026-06-25)"
    },
    "calidad": {
-    "puntuacion": 56.0,
+    "puntuacion": 56.1,
     "ejes": {
      "adopcion": 17.1,
-     "mantenimiento": 4.3,
+     "mantenimiento": 4.4,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -151876,7 +151876,7 @@
    "calidad": {
     "puntuacion": 75.1,
     "ejes": {
-     "adopcion": 17.8,
+     "adopcion": 17.7,
      "mantenimiento": 12.7,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -152316,7 +152316,7 @@
    "calidad": {
     "puntuacion": 62.8,
     "ejes": {
-     "adopcion": 19.5,
+     "adopcion": 19.4,
      "mantenimiento": 16.1,
      "madurez": 10.0,
      "licencia": 5.0,
@@ -152594,7 +152594,7 @@
      {
       "id": "feroxbuster",
       "posicion": 3,
-      "puntuacion": 56.6,
+      "puntuacion": 56.7,
       "papel": "alternativa",
       "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
      },
@@ -152776,7 +152776,7 @@
     "latest_release": "v2.17.0 (2025-12-15)"
    },
    "calidad": {
-    "puntuacion": 73.8,
+    "puntuacion": 73.7,
     "ejes": {
      "adopcion": 17.5,
      "mantenimiento": 17.9,
@@ -152820,7 +152820,7 @@
      {
       "id": "zaproxy",
       "posicion": 1,
-      "puntuacion": 73.8,
+      "puntuacion": 73.7,
       "papel": "recomendado",
       "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web."
      },
@@ -153009,7 +153009,7 @@
    "calidad": {
     "puntuacion": 76.4,
     "ejes": {
-     "adopcion": 14.4,
+     "adopcion": 14.3,
      "mantenimiento": 18.1,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -153197,7 +153197,7 @@
    "calidad": {
     "puntuacion": 54.7,
     "ejes": {
-     "adopcion": 9.5,
+     "adopcion": 9.4,
      "mantenimiento": 10.1,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -153644,8 +153644,8 @@
    "calidad": {
     "puntuacion": 70.6,
     "ejes": {
-     "adopcion": 8.8,
-     "mantenimiento": 18.3,
+     "adopcion": 8.7,
+     "mantenimiento": 18.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -172297,7 +172297,7 @@
     "latest_release": "v1.12.0 (2026-09-08)"
    },
    "calidad": {
-    "puntuacion": 77.4,
+    "puntuacion": 77.3,
     "ejes": {
      "adopcion": 13.8,
      "mantenimiento": 19.4,
@@ -172692,7 +172692,7 @@
    "calidad": {
     "puntuacion": 68.0,
     "ejes": {
-     "adopcion": 17.4,
+     "adopcion": 17.3,
      "mantenimiento": 11.6,
      "madurez": 8.5,
      "licencia": 15.0,
@@ -173083,7 +173083,7 @@
    "calidad": {
     "puntuacion": 67.4,
     "ejes": {
-     "adopcion": 18.3,
+     "adopcion": 18.2,
      "mantenimiento": 14.1,
      "madurez": 7.0,
      "licencia": 12.0,
@@ -173308,7 +173308,7 @@
    "calidad": {
     "puntuacion": 58.1,
     "ejes": {
-     "adopcion": 13.4,
+     "adopcion": 13.3,
      "mantenimiento": 12.4,
      "madurez": 5.5,
      "licencia": 15.0,
@@ -173508,7 +173508,7 @@
     "puntuacion": 63.4,
     "ejes": {
      "adopcion": 6.3,
-     "mantenimiento": 11.5,
+     "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -173708,10 +173708,10 @@
     "latest_release": "0.45.2 (2026-10-29)"
    },
    "calidad": {
-    "puntuacion": 72.6,
+    "puntuacion": 72.5,
     "ejes": {
-     "adopcion": 14.0,
-     "mantenimiento": 14.9,
+     "adopcion": 13.7,
+     "mantenimiento": 15.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -173904,10 +173904,10 @@
    },
    "licencia_nota": "Open-core: la CLI, el SDK y el Local Server son Apache-2.0 y gratuitos (todos los checks y marcos públicos). Prowler Cloud (SaaS, ~99 USD por cuenta cloud al mes, prueba de 7 días) y Prowler Private Cloud añaden escaneos programados, onboarding de organizaciones, Lighthouse AI, attack paths completos, Jira/Slack, SSO y soporte (prowler.com/pricing, consultado 2026-11-16).",
    "calidad": {
-    "puntuacion": 70.2,
+    "puntuacion": 70.0,
     "ejes": {
-     "adopcion": 17.3,
-     "mantenimiento": 17.4,
+     "adopcion": 16.6,
+     "mantenimiento": 17.9,
      "madurez": 10.0,
      "licencia": 10.0,
      "respaldo": 8.0,
@@ -173949,7 +173949,8 @@
     "trivy",
     "semgrep",
     "prowler",
-    "grype"
+    "grype",
+    "clouds-against-humanity"
    ],
    "alternatives": [],
    "repo": "https://github.com/bridgecrewio/checkov",
@@ -174073,6 +174074,12 @@
      "motivo": "Combinación recíproca: Grype lo enlaza como «Checkov endurece IaC; Grype la imagen resultante».",
      "orden_instalacion": "Orden indicado desde Grype: Checkov → build → Grype.",
      "reciproca_de": "grype"
+    },
+    {
+     "id": "clouds-against-humanity",
+     "motivo": "Combinación recíproca: Clouds Against Humanity lo enlaza como «Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar».",
+     "orden_instalacion": "Orden indicado desde Clouds Against Humanity: sin orden específico",
+     "reciproca_de": "clouds-against-humanity"
     }
    ],
    "descripcion_fuentes": [
@@ -174095,10 +174102,10 @@
     "latest_release": "3.4.5 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 74.7,
+    "puntuacion": 74.3,
     "ejes": {
-     "adopcion": 18.3,
-     "mantenimiento": 14.9,
+     "adopcion": 17.8,
+     "mantenimiento": 15.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -175074,7 +175081,7 @@
     "puntuacion": 54.0,
     "ejes": {
      "adopcion": 6.2,
-     "mantenimiento": 12.9,
+     "mantenimiento": 13.0,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -175268,7 +175275,7 @@
    "calidad": {
     "puntuacion": 72.6,
     "ejes": {
-     "adopcion": 16.7,
+     "adopcion": 16.6,
      "mantenimiento": 16.9,
      "madurez": 10.0,
      "licencia": 10.0,
@@ -175682,8 +175689,8 @@
    "calidad": {
     "puntuacion": 52.6,
     "ejes": {
-     "adopcion": 12.4,
-     "mantenimiento": 9.7,
+     "adopcion": 12.3,
+     "mantenimiento": 9.8,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -176083,7 +176090,7 @@
    "calidad": {
     "puntuacion": 66.2,
     "ejes": {
-     "adopcion": 14.6,
+     "adopcion": 14.5,
      "mantenimiento": 17.5,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -176698,9 +176705,9 @@
     "latest_release": "20261116-7dd73e1d (2026-11-16)"
    },
    "calidad": {
-    "puntuacion": 72.2,
+    "puntuacion": 72.1,
     "ejes": {
-     "adopcion": 21.2,
+     "adopcion": 21.1,
      "mantenimiento": 16.5,
      "madurez": 10.0,
      "licencia": 12.0,
@@ -176900,9 +176907,9 @@
     "latest_release": "5.24.1 (2026-10-29)"
    },
    "calidad": {
-    "puntuacion": 73.4,
+    "puntuacion": 73.3,
     "ejes": {
-     "adopcion": 19.1,
+     "adopcion": 19.0,
      "mantenimiento": 13.4,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -177459,7 +177466,7 @@
     "puntuacion": 55.5,
     "ejes": {
      "adopcion": 11.9,
-     "mantenimiento": 9.7,
+     "mantenimiento": 9.8,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -177506,7 +177513,7 @@
      {
       "id": "feroxbuster",
       "posicion": 3,
-      "puntuacion": 56.6,
+      "puntuacion": 56.7,
       "papel": "alternativa",
       "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
      },
@@ -177677,7 +177684,7 @@
     "latest_release": "v2.14.0 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 56.6,
+    "puntuacion": 56.7,
     "ejes": {
      "adopcion": 9.8,
      "mantenimiento": 9.7,
@@ -177725,7 +177732,7 @@
      {
       "id": "feroxbuster",
       "posicion": 3,
-      "puntuacion": 56.6,
+      "puntuacion": 56.7,
       "papel": "alternativa",
       "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
      },
@@ -177946,7 +177953,7 @@
      {
       "id": "feroxbuster",
       "posicion": 3,
-      "puntuacion": 56.6,
+      "puntuacion": 56.7,
       "papel": "alternativa",
       "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
      },
@@ -178295,9 +178302,9 @@
     "latest_release": "1.3.2 (2021-01-31)"
    },
    "calidad": {
-    "puntuacion": 51.5,
+    "puntuacion": 51.4,
     "ejes": {
-     "adopcion": 20.5,
+     "adopcion": 20.4,
      "mantenimiento": 2.3,
      "madurez": 7.0,
      "licencia": 12.0,
@@ -178878,7 +178885,7 @@
    "calidad": {
     "puntuacion": 51.5,
     "ejes": {
-     "adopcion": 9.2,
+     "adopcion": 9.1,
      "mantenimiento": 7.8,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -179264,10 +179271,10 @@
     "latest_release": "2.2.0-20220919 (2022-09-19)"
    },
    "calidad": {
-    "puntuacion": 46.8,
+    "puntuacion": 46.7,
     "ejes": {
-     "adopcion": 19.6,
-     "mantenimiento": 4.7,
+     "adopcion": 19.5,
+     "mantenimiento": 4.8,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -179640,7 +179647,7 @@
     "puntuacion": 47.2,
     "ejes": {
      "adopcion": 7.3,
-     "mantenimiento": 7.4,
+     "mantenimiento": 7.5,
      "madurez": 8.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -179831,7 +179838,7 @@
    "calidad": {
     "puntuacion": 47.9,
     "ejes": {
-     "adopcion": 5.5,
+     "adopcion": 5.4,
      "mantenimiento": 7.9,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -180276,10 +180283,10 @@
     "latest_release": "v0.16.0 (2026-08-05)"
    },
    "calidad": {
-    "puntuacion": 58.9,
+    "puntuacion": 59.2,
     "ejes": {
-     "adopcion": 13.3,
-     "mantenimiento": 7.1,
+     "adopcion": 13.1,
+     "mantenimiento": 7.5,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -180464,7 +180471,7 @@
    "calidad": {
     "puntuacion": 70.5,
     "ejes": {
-     "adopcion": 17.4,
+     "adopcion": 17.3,
      "mantenimiento": 10.7,
      "madurez": 7.0,
      "licencia": 15.0,
@@ -180663,10 +180670,10 @@
     "latest_release": "v3.1.4 (2026-10-20)"
    },
    "calidad": {
-    "puntuacion": 70.1,
+    "puntuacion": 69.7,
     "ejes": {
-     "adopcion": 12.8,
-     "mantenimiento": 16.1,
+     "adopcion": 12.4,
+     "mantenimiento": 16.0,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -181059,10 +181066,10 @@
     "latest_release": "v1.7.0 (2026-03-23)"
    },
    "calidad": {
-    "puntuacion": 51.7,
+    "puntuacion": 52.2,
     "ejes": {
-     "adopcion": 4.1,
-     "mantenimiento": 4.6,
+     "adopcion": 4.0,
+     "mantenimiento": 5.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -181624,7 +181631,7 @@
    "calidad": {
     "puntuacion": 56.7,
     "ejes": {
-     "adopcion": 12.7,
+     "adopcion": 12.6,
      "mantenimiento": 19.5,
      "madurez": 7.0,
      "licencia": 5.0,
@@ -182404,7 +182411,7 @@
    "calidad": {
     "puntuacion": 69.8,
     "ejes": {
-     "adopcion": 17.3,
+     "adopcion": 17.2,
      "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -182955,7 +182962,7 @@
     "puntuacion": 55.3,
     "ejes": {
      "adopcion": 7.4,
-     "mantenimiento": 11.6,
+     "mantenimiento": 11.7,
      "madurez": 5.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -183907,10 +183914,10 @@
     "latest_release": "v2.0.0 (2026-10-22)"
    },
    "calidad": {
-    "puntuacion": 55.7,
+    "puntuacion": 55.6,
     "ejes": {
-     "adopcion": 5.5,
-     "mantenimiento": 12.7,
+     "adopcion": 5.2,
+     "mantenimiento": 12.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -184093,8 +184100,8 @@
    "calidad": {
     "puntuacion": 53.1,
     "ejes": {
-     "adopcion": 16.1,
-     "mantenimiento": 5.5,
+     "adopcion": 16.0,
+     "mantenimiento": 5.6,
      "madurez": 7.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -184462,7 +184469,7 @@
     "puntuacion": 80.3,
     "ejes": {
      "adopcion": 22.3,
-     "mantenimiento": 18.2,
+     "mantenimiento": 18.3,
      "madurez": 8.5,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -184701,7 +184708,7 @@
      {
       "id": "zaproxy",
       "posicion": 1,
-      "puntuacion": 73.8,
+      "puntuacion": 73.7,
       "papel": "recomendado",
       "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web."
      },
@@ -185065,7 +185072,7 @@
     "puntuacion": 52.7,
     "ejes": {
      "adopcion": 3.4,
-     "mantenimiento": 8.7,
+     "mantenimiento": 8.8,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -185257,7 +185264,7 @@
     "puntuacion": 45.5,
     "ejes": {
      "adopcion": 12.2,
-     "mantenimiento": 7.4,
+     "mantenimiento": 7.5,
      "madurez": 7.0,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -188559,7 +188566,7 @@
     "puntuacion": 61.9,
     "ejes": {
      "adopcion": 10.9,
-     "mantenimiento": 8.4,
+     "mantenimiento": 8.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -189015,7 +189022,7 @@
      {
       "id": "pytm",
       "posicion": 2,
-      "puntuacion": 58.7,
+      "puntuacion": 58.8,
       "papel": "alternativa",
       "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI."
      }
@@ -189809,7 +189816,7 @@
     "puntuacion": 53.9,
     "ejes": {
      "adopcion": 6.3,
-     "mantenimiento": 13.8,
+     "mantenimiento": 13.9,
      "madurez": 7.0,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -190575,7 +190582,7 @@
    "calidad": {
     "puntuacion": 50.5,
     "ejes": {
-     "adopcion": 4.6,
+     "adopcion": 4.5,
      "mantenimiento": 14.3,
      "madurez": 5.1,
      "licencia": 12.0,
@@ -190931,7 +190938,7 @@
     "puntuacion": 47.0,
     "ejes": {
      "adopcion": 4.3,
-     "mantenimiento": 6.5,
+     "mantenimiento": 6.6,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 10.0,
@@ -191294,7 +191301,7 @@
     "puntuacion": 51.7,
     "ejes": {
      "adopcion": 1.8,
-     "mantenimiento": 6.3,
+     "mantenimiento": 6.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -191677,7 +191684,7 @@
     "puntuacion": 60.4,
     "ejes": {
      "adopcion": 6.8,
-     "mantenimiento": 13.0,
+     "mantenimiento": 13.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -192104,7 +192111,7 @@
     "puntuacion": 57.0,
     "ejes": {
      "adopcion": 0.7,
-     "mantenimiento": 14.9,
+     "mantenimiento": 15.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -192292,7 +192299,7 @@
     "puntuacion": 43.9,
     "ejes": {
      "adopcion": 3.8,
-     "mantenimiento": 3.5,
+     "mantenimiento": 3.6,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 10.0,
@@ -192657,7 +192664,7 @@
     "latest_release": "v1.4.1 (2026-11-01)"
    },
    "calidad": {
-    "puntuacion": 58.7,
+    "puntuacion": 58.8,
     "ejes": {
      "adopcion": 7.5,
      "mantenimiento": 10.5,
@@ -192711,7 +192718,7 @@
      {
       "id": "pytm",
       "posicion": 2,
-      "puntuacion": 58.7,
+      "puntuacion": 58.8,
       "papel": "alternativa",
       "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI."
      }
@@ -203074,7 +203081,7 @@
     "puntuacion": 67.1,
     "ejes": {
      "adopcion": 15.3,
-     "mantenimiento": 18.8,
+     "mantenimiento": 18.9,
      "madurez": 10.0,
      "licencia": 10.0,
      "respaldo": 8.0,
@@ -203272,7 +203279,7 @@
     "puntuacion": 62.0,
     "ejes": {
      "adopcion": 16.4,
-     "mantenimiento": 4.6,
+     "mantenimiento": 4.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -203864,8 +203871,8 @@
    "calidad": {
     "puntuacion": 71.2,
     "ejes": {
-     "adopcion": 17.0,
-     "mantenimiento": 13.1,
+     "adopcion": 16.9,
+     "mantenimiento": 13.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -208406,6 +208413,198 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "clouds-against-humanity": {
+   "name": "Clouds Against Humanity",
+   "cat": 16,
+   "sub": "nube-contenedores",
+   "desc": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+   "how": "Usa una arquitectura de ejemplo para explicar qué recursos se crean, quién accede y cómo se comprueban los cambios y su coste.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+   "cases": [
+    "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+    "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa."
+   ],
+   "stack": "Python",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+   "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Los costes de la arquitectura ilustran el caso del autor. Antes de desplegar, consulta las tarifas y valida el plan y el gasto de los recursos de tu propia cuenta.",
+   "combines_with": [
+    "checkov",
+    "trivy",
+    "wazuh"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
+   "homepage": null,
+   "license": "Apache-2.0",
+   "lang": "Python",
+   "updated": "2026-12-20",
+   "doc": "human/fichas/clouds-against-humanity.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "choice",
+    "hardware": "ordinary",
+    "scope": "Lectura y ejercicio de diseño. El repositorio documenta además pruebas con proveedores simulados.",
+    "api_note": "La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.",
+    "subscription_note": "La guía funciona sin cuenta de IA. Las herramientas de código pueden ayudar a leerla desde su propio cliente.",
+    "local_note": "El ejercicio inicial se hace a mano. Las pruebas de infraestructura que describe el proyecto pueden usar proveedores simulados.",
+    "cost_note": "Lectura y primer ejercicio gratuitos. El despliegue en proveedores externos puede generar cargos y requiere conocer cuotas, servicios y cuentas.",
+    "hardware_note": "Navegador y papel o editor para la primera prueba. Consulta los requisitos del repositorio antes de instalar herramientas.",
+    "checked_at": "2026-12-20",
+    "review": "documented",
+    "sources": [
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+    ],
+    "mode": "reference",
+    "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25"
+   },
+   "getting_started": {
+    "kind": "reference",
+    "audience": "reading",
+    "prerequisites": [
+     "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
+    ],
+    "steps": [
+     "Abre Start Here If You Are New en la wiki y lee la explicación inicial y el apartado Following along.",
+     "Dibuja una red de prueba con un servicio interno. Marca quién puede entrar, dónde guardarías los secretos y qué regla impediría el acceso público.",
+     "Abre la sección CI Tests and Cost Gate. Anota una comprobación de seguridad y una de gasto que querrías ver antes de crear recursos.",
+     "Si decides practicar con herramientas instaladas, empieza por las pruebas con proveedores simulados que documenta la wiki. Consulta los planes actuales antes de crear cuentas o recursos."
+    ],
+    "command": "",
+    "command_status": "readme",
+    "entry_url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+    "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+    "checked_at": "2026-12-20",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Abre Start Here If You Are New en la wiki y lee la explicación inicial y el apartado Following along.",
+   "sources": {
+    "readme_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25",
+    "root_tree_sha": "aa7dbc84a8b19072e578831d2426adcbf898c9e9",
+    "readme_url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+    "github_checked": "2026-12-20",
+    "collection": "altas-drive-2026-12-20"
+   },
+   "why": "Usos propuestos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa..",
+   "models": "La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado.",
+    "success": "Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-20",
+    "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+    "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25",
+    "previous_category": [
+     16,
+     "nube-contenedores"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se comprobaron la guía inicial y la evidencia pública de validación, políticas y pruebas de CI. La ficha propone un ejercicio de lectura y diseño.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Un repositorio didáctico sobre cómo diseñar y proteger un entorno de nube propio.",
+   "que_hace": "Explica redes, acceso privado, gestión de secretos y límites de gasto. Publica diagramas y pruebas para estudiar las decisiones del proyecto.",
+   "como_lo_hace": "Combina una wiki con configuraciones de OpenTofu, controles de permisos y ejemplos de costes que se pueden leer por etapas.",
+   "combina_con": [
+    {
+     "id": "checkov",
+     "motivo": "Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar."
+    },
+    {
+     "id": "trivy",
+     "motivo": "Permite revisar imágenes o configuraciones propias como complemento al ejercicio sobre infraestructura."
+    },
+    {
+     "id": "wazuh",
+     "motivo": "Sirve de referencia para estudiar la recopilación de alertas en una arquitectura propia."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-20",
+    "checked_at": "2026-12-20",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "ChiefGyk3D/Clouds-Against-Humanity",
+    "archived": false,
+    "pushed_at": "2026-12-20",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-20"
+   },
+   "calidad": {
+    "puntuacion": 56.2,
+    "ejes": {
+     "adopcion": 18.9,
+     "mantenimiento": 8.1,
+     "madurez": 1.8,
+     "licencia": 15.0,
+     "respaldo": 5.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-20"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "material de consulta: se lee, no se instala"
+    ],
+    "origen": "auto",
+    "auto": 1
    }
   }
  },

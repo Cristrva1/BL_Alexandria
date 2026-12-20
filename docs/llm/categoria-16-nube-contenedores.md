@@ -1,6 +1,6 @@
 # Alexandría para agentes · Nube, contenedores e IaC
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `nube-contenedores`. 11 repos. Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `nube-contenedores`. 12 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=nube-contenedores · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,13 +20,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 |---|---|---|---:|---|---|
 | `trivy` | Escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC… | 1 Básico | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `osv-scanner` | Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de… | 1 Básico | 77 | Apache-2.0 (OSI permisiva) | recomendado |
-| `checkov` | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `falco` | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `checkov` | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `falco` | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cosign` | Firma y verificación de contenedores y artefactos (Sigstore): clave o keyless… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `prowler` | Auditoría multi-cloud open source (AWS, Azure, GCP…) de configuración y marcos… | 2 Intermedio | 70 | Apache-2.0 (open-core) | sin grupo |
 | `syft` | Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grype` | Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `kube-bench` | Comprueba un clúster Kubernetes contra el CIS Kubernetes Benchmark y reporta… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `clouds-against-humanity` | Guía práctica de seguridad en la nube que explica redes privadas, permisos y… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `scubagear` | Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra… | 2 Intermedio | 56 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `pacu` | Framework de explotación AWS (Rhino Security Labs) para auditorías ofensivas en… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 
@@ -59,17 +60,17 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Checkov (`checkov`)
 
-- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 75/100
+- **Repo:** https://github.com/bridgecrewio/checkov · Apache-2.0 · nivel 1 · 74/100
 - **Qué es:** Escáner de IaC open source de Bridgecrew/Prisma Cloud para detectar misconfigs antes del despliegue.
 - **Cuándo elegirlo:** Casos: revisar un módulo Terraform antes del apply; bloquear un manifiesto K8s con privilegios excesivos en CI.
 - **Requisitos:** nivel 1: preparación sencilla; Python, Dockerfile, pyproject.toml, setup.py; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip3 install checkov` — fuente: https://github.com/bridgecrewio/checkov/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala con `pip3 install checkov` y ejecuta `checkov -d .` en un repo IaC propio. Éxito: Obtienes checks fallidos con archivo y línea.
-- **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`
+- **Combina con:** `trivy`, `semgrep` [16/defensa], `prowler`, `grype`, `clouds-against-humanity`
 
 ### Falco (`falco`)
 
-- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 73/100
+- **Repo:** https://github.com/falcosecurity/falco · Apache-2.0 · nivel 4 · 72/100
 - **Qué es:** Proyecto CNCF de seguridad en tiempo de ejecución para hosts Linux y Kubernetes.
 - **Cuándo elegirlo:** Casos: detectar un shell interactivo en un pod de producción propia; alertar sobre escritura inesperada en /etc dentro de un contenedor.
 - **Requisitos:** nivel 4: preparación difícil; C++, CMakeLists.txt, Makefile; API de IA: no.
@@ -129,6 +130,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación (documentada en la fuente; no ejecutada):** `docker run --rm -v `pwd`:/host docker.io/aquasec/kube-bench:latest install` — fuente: https://github.com/aquasecurity/kube-bench/blob/main/docs/installation.md
 - **Primera prueba propuesta (no ejecutada):** Aplica el `job.yaml` documentado o el binario release en un clúster de lab. Éxito: Informe CIS por control.
 - **Combina con:** `trivy`, `falco`
+
+### Clouds Against Humanity (`clouds-against-humanity`)
+
+- **Repo:** https://github.com/ChiefGyk3D/Clouds-Against-Humanity · Apache-2.0 · nivel 1 · 56/100
+- **Qué es:** Un repositorio didáctico sobre cómo diseñar y proteger un entorno de nube propio.
+- **Cuándo elegirlo:** Casos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.
+- **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Python; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado. Éxito: Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.
+- **Combina con:** `checkov`, `trivy`, `wazuh` [16/deteccion]
 
 ### ScubaGear (`scubagear`)
 

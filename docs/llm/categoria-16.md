@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad
 
-Categoría 16 completa (144 repos, 14 subcategorías). Generado el 2026-12-19 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (145 repos, 14 subcategorías). Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -68,7 +68,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `interactsh` | reconocimiento | Servidor de callbacks OOB para detectar SSRF, XXE y vulnerabilidades ciegas con… | 2 Intermedio | 60 | MIT (OSI permisiva) | sin grupo |
 | `nmap` | reconocimiento | El escáner de red de referencia: descubre hosts, puertos, servicios y sistemas… | 1 Básico | 59 | NPSL (no OSI) (OSI copyleft) | sin grupo |
 | `rustscan` | reconocimiento | Escáner de puertos rápido en Rust que pasa los puertos abiertos a Nmap para… | 1 Básico | 59 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `masscan` | reconocimiento | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 52 | AGPL-3.0 (OSI copyleft) | sin grupo |
+| `masscan` | reconocimiento | Escáner de puertos a escala Internet (AGPL): asíncrono y muy rápido; peligroso… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `metasploit` | explotacion-c2 | Framework de referencia para pruebas de penetración: módulos de exploits… | 3 Avanzado | 75 | BSD-3-Clause (OSI copyleft) | sin grupo |
 | `peass-ng` | explotacion-c2 | LinPEAS/WinPEAS: scripts y binarios que enumeran rutas de escalada de… | 3 Avanzado | 72 | GPL-2.0-or-later (con aclaraciones) (OSI copyleft) | sin grupo |
 | `sliver` | explotacion-c2 | Framework C2 open source de Bishop Fox para emulación de adversario autorizada… | 4 Experto | 67 | GPL-3.0 (OSI copyleft) | recomendado |
@@ -104,13 +104,14 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `pi-alert-leiweibau` | deteccion | Lleva un inventario de dispositivos de una red propia y avisa cuando aparece… | 3 Avanzado | 47 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `trivy` | nube-contenedores | Escáner de seguridad versátil: busca CVE, configuraciones erróneas de IaC… | 1 Básico | 79 | Apache-2.0 (OSI permisiva) | recomendado |
 | `osv-scanner` | nube-contenedores | Escáner SCA de Google contra la base OSV: lockfiles, imágenes y directorios de… | 1 Básico | 77 | Apache-2.0 (OSI permisiva) | recomendado |
-| `checkov` | nube-contenedores | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `falco` | nube-contenedores | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 73 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `checkov` | nube-contenedores | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y… | 1 Básico | 74 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `falco` | nube-contenedores | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls… | 4 Experto | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `cosign` | nube-contenedores | Firma y verificación de contenedores y artefactos (Sigstore): clave o keyless… | 2 Intermedio | 70 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `prowler` | nube-contenedores | Auditoría multi-cloud open source (AWS, Azure, GCP…) de configuración y marcos… | 2 Intermedio | 70 | Apache-2.0 (open-core) | sin grupo |
 | `syft` | nube-contenedores | Genera SBOMs (Software Bill of Materials) de imágenes, directorios y remotes… | 1 Básico | 70 | Apache-2.0 (OSI permisiva) | recomendado |
 | `grype` | nube-contenedores | Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja… | 1 Básico | 68 | Apache-2.0 (OSI permisiva) | alternativa |
 | `kube-bench` | nube-contenedores | Comprueba un clúster Kubernetes contra el CIS Kubernetes Benchmark y reporta… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `clouds-against-humanity` | nube-contenedores | Guía práctica de seguridad en la nube que explica redes privadas, permisos y… | 1 Básico | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `scubagear` | nube-contenedores | Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra… | 2 Intermedio | 56 | CC0-1.0 (OSI permisiva) | sin grupo |
 | `pacu` | nube-contenedores | Framework de explotación AWS (Rhino Security Labs) para auditorías ofensivas en… | 2 Intermedio | 52 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `rea` | agentes | Herramientas e instrucciones para estudiar el comportamiento y la estructura de… | 2 Intermedio | 74 | MIT (OSI permisiva) | sin grupo |
@@ -170,8 +171,8 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 Este tema supera ~25k tokens, así que las fichas están en partes. Carga solo la parte que contiene los repos de la tabla que te interesan:
 
 - `categoria-16-parte-1.md`: `angr`, `ghidra`, `radare2`, `ilspy`, `apktool`, `jadx`, `imhex`, `capa`, `frida`, `yara`, `rizin`, `x64dbg`, `pwndbg`, `raddebugger`, `dnspy`, `nuclei`, `mitmproxy`, `locust`, `juice-shop`, `zaproxy`, `sqlmap`, `wireshark`, `k6`, `pwntools`, `bettercap`, `ffuf`, `aflplusplus`, `hashcat`, `wrongsecrets`, `nettacker`, `dirsearch`, `feroxbuster`, `securecodebox`, `gobuster`, `john`, `syzkaller`, `webgoat`, `wpscan`, `owtf`, `aircrack-ng`, `crapi`, `caido`, `httpx`, `subfinder`, `naabu`, `amass`, `dnsx`, `interactsh`, `nmap`, `rustscan`, `masscan`
-- `categoria-16-parte-2.md`: `metasploit`, `peass-ng`, `sliver`, `caldera`, `empire`, `atomic-red-team`, `evilginx2`, `mythic`, `ligolo-ng`, `social-engineer-toolkit`, `netexec`, `bloodhound`, `impacket`, `goad`, `certipy`, `responder`, `mimikatz`, `rubeus`, `wazuh`, `crowdsec`, `osquery`, `zeek`, `modsecurity`, `coreruleset`, `arkime`, `coraza`, `fail2ban`, `suricata`, `sigma`, `securityonion`, `shuffle`, `detection-rules`, `pi-alert-leiweibau`, `trivy`, `osv-scanner`, `checkov`, `falco`, `cosign`, `prowler`, `syft`, `grype`, `kube-bench`, `scubagear`, `pacu`, `rea`, `strix`, `shannon`, `garak`, `craft-anything`, `semgrep`, `bla`, `gosec`, `mobsf`
-- `categoria-16-parte-3.md`: `defectdojo`, `threat-dragon`, `codeql`, `cdxgen`, `bandit`, `dependency-track`, `dep-scan`, `dependency-check`, `noir`, `pytm`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `asvs`, `owasp-top10`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `security-audit-skill`, `cybersecurity-skills`, `defending-code-reference-harness`, `velociraptor`, `hayabusa`, `volatility3`, `sleuthkit`, `autopsy`, `opencti`, `misp`
+- `categoria-16-parte-2.md`: `metasploit`, `peass-ng`, `sliver`, `caldera`, `empire`, `atomic-red-team`, `evilginx2`, `mythic`, `ligolo-ng`, `social-engineer-toolkit`, `netexec`, `bloodhound`, `impacket`, `goad`, `certipy`, `responder`, `mimikatz`, `rubeus`, `wazuh`, `crowdsec`, `osquery`, `zeek`, `modsecurity`, `coreruleset`, `arkime`, `coraza`, `fail2ban`, `suricata`, `sigma`, `securityonion`, `shuffle`, `detection-rules`, `pi-alert-leiweibau`, `trivy`, `osv-scanner`, `checkov`, `falco`, `cosign`, `prowler`, `syft`, `grype`, `kube-bench`, `clouds-against-humanity`, `scubagear`, `pacu`, `rea`, `strix`, `shannon`, `garak`, `craft-anything`, `semgrep`, `bla`, `gosec`
+- `categoria-16-parte-3.md`: `mobsf`, `defectdojo`, `threat-dragon`, `codeql`, `cdxgen`, `bandit`, `dependency-track`, `dep-scan`, `dependency-check`, `noir`, `pytm`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `asvs`, `owasp-top10`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `security-audit-skill`, `cybersecurity-skills`, `defending-code-reference-harness`, `velociraptor`, `hayabusa`, `volatility3`, `sleuthkit`, `autopsy`, `opencti`, `misp`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

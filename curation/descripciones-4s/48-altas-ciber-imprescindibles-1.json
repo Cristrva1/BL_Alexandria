@@ -415,6 +415,12 @@
      "motivo": "Combinación recíproca: Grype lo enlaza como «Checkov endurece IaC; Grype la imagen resultante».",
      "orden_instalacion": "Orden indicado desde Grype: Checkov → build → Grype.",
      "reciproca_de": "grype"
+    },
+    {
+     "id": "clouds-against-humanity",
+     "motivo": "Combinación recíproca: Clouds Against Humanity lo enlaza como «Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar».",
+     "orden_instalacion": "Orden indicado desde Clouds Against Humanity: sin orden específico",
+     "reciproca_de": "clouds-against-humanity"
     }
    ],
    "fuentes": [

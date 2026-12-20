@@ -56,6 +56,7 @@ Revisión: 2026-12-14. Los precios, planes y versiones pueden cambiar.
 - [NVIDIA Nemotron 3.5 Bolt E4B](#nemotron-bolt)
 - [Gemma 4 en tu equipo](#gemma-local)
 - [Cohere Transcribe 2 y Nano](#cohere-transcribe-2)
+- [Muse Glimmer 1.5 de Meta](#muse-glimmer-1-5)
 
 ### Android, iPhone y automatizaciones
 
@@ -4127,6 +4128,44 @@ Temario universitario con materiales sobre herramientas, memoria, recuperación 
 ### Fuentes
 
 - [Temario y materiales oficiales de Stanford](https://cs329z.stanford.edu/) · 2026-12-18
+
+<a id="muse-glimmer-1-5"></a>
+
+## Muse Glimmer 1.5 de Meta
+
+**Tipo:** Modelo con pesos disponibles
+
+Modelo de unos 30.000 millones de parámetros para texto, imagen y video de entrada, con variantes de pesos que Meta describe para inferencia local.
+
+### Antes de empezar
+
+- Navegador para consultar la ficha y los tamaños de archivo.
+- Memoria, almacenamiento y acelerador acordes con el formato si decides descargar los pesos.
+
+### Primera prueba
+
+1. Abre la ficha oficial y localiza el apartado Quantization. Identifica qué formatos están documentados y cuál corresponde a tu equipo.
+2. Abre Files and versions. Lee el tamaño de los archivos de la variante que consideras y compáralo con tu espacio libre antes de descargar.
+3. Si ya cuentas con el equipo y un runtime compatible, prueba primero con un texto ficticio sencillo. Revisa el resultado y el uso de memoria antes de añadir herramientas o aumentar el contexto.
+
+**Qué comprobar:** Puedes anotar el formato, los archivos necesarios y el runtime documentado para tu equipo antes de preparar la instalación.
+
+**Cuenta y compatibilidad:** Los datos del modelo y los archivos públicos se consultan en Hugging Face. La ficha describe variantes NVFP4 e INT4. La disponibilidad en cada cliente de código depende de la ruta de inferencia que configures.
+
+**Costes:** Los pesos se publican con licencia Apache-2.0. Consultar la ficha es gratuito. Si usas un proveedor alojado, comprueba su tarifa y sus límites.
+
+### Mejoras después de la primera prueba
+
+- Distingue el espacio de los pesos de la memoria adicional para ejecutar el modelo y conservar el contexto.
+
+### Límites
+
+- El tamaño del modelo exige revisar equipo y formato. La consulta se acreditó con la ficha del editor y los metadatos de sus archivos.
+
+### Fuentes
+
+- [Meta, ficha de Muse Glimmer 1.5 y cuantización](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 2026-12-20
+- [Pesos y archivos de la versión publicada](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/main) · 2026-12-20
 
 ## Prompts
 

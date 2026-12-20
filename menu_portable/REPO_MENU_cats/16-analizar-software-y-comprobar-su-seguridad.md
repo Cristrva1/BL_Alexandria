@@ -693,7 +693,37 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala con `pip3 install checkov` y ejecuta `checkov -d .` en un repo IaC propio.
 **Qué comprobar:** Obtienes checks fallidos con archivo y línea.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `trivy`, `semgrep`, `prowler`, `grype`
+**Combina con:** `trivy`, `semgrep`, `prowler`, `grype`, `clouds-against-humanity`
+
+## `clouds-against-humanity`
+role=directory · exec=local · setup=easy · mcp=False · prov=— · tags=seguridad defensiva,nube,infraestructura,costes
+
+**Qué es:** Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.
+**Stack:** Python
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El ejercicio inicial se hace a mano. Las pruebas de infraestructura que describe el proyecto pueden usar proveedores simulados.
+- Coste: El coste depende del proveedor o la ruta. Lectura y primer ejercicio gratuitos. El despliegue en proveedores externos puede generar cargos y requiere conocer cuotas, servicios y cuentas.
+- Equipo: Equipo normal; revisar dependencias. Navegador y papel o editor para la primera prueba. Consulta los requisitos del repositorio antes de instalar herramientas.
+**Repo:** https://github.com/ChiefGyk3D/Clouds-Against-Humanity
+
+**Instalación** [?]:
+
+```
+Consultar el material original; elegir un ejemplo antes de instalar.
+```
+
+_Una referencia no se instala como un servicio único._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.
+**Evita si:** necesitas una aplicación lista para ejecutar en lugar de material de consulta
+**Primera prueba propuesta:** Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado.
+**Qué comprobar:** Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `checkov`, `trivy`, `wazuh`
 
 ## `codeql`
 role=library · exec=local · setup=easy · mcp=False · prov=— · tags=análisis estático,flujo de datos,github,sarif,seguridad

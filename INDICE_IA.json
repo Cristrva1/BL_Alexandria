@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 992 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 993 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -750,7 +750,7 @@
      "title": "Inteligencia de amenazas"
     }
    ],
-   "count": 144,
+   "count": 145,
    "question": "¿Necesitas inspeccionar software o comprobar su seguridad?"
   },
   {
@@ -35187,7 +35187,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 73,
+   "puntuacion": 72,
    "complejidad": 4
   },
   {
@@ -35261,7 +35261,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 75,
+   "puntuacion": 74,
    "complejidad": 1
   },
   {
@@ -36055,7 +36055,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 52,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -42067,6 +42067,45 @@
    ],
    "puntuacion": 50,
    "complejidad": 2
+  },
+  {
+   "id": "clouds-against-humanity",
+   "name": "Clouds Against Humanity",
+   "cat": 16,
+   "sub": "nube-contenedores",
+   "role": "directory",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "seguridad defensiva",
+    "nube",
+    "infraestructura",
+    "costes"
+   ],
+   "stars": 5676,
+   "gh": "ChiefGyk3D/Clouds-Against-Humanity",
+   "lib": false,
+   "pick": false,
+   "one": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+   "alt": [],
+   "doc": "human/fichas/clouds-against-humanity.md",
+   "github_id": 1413495967,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-20",
+   "github_checked": "2026-12-20",
+   "goals": [
+    "programar"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "reference"
+   ],
+   "puntuacion": 56,
+   "complejidad": 1
   }
  ],
  "discovery": {

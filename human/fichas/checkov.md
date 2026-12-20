@@ -12,7 +12,7 @@
 
 **Nivel:** 1 Básico — preparación sencilla
 
-**Puntuación de calidad** 75/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 74/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -34,6 +34,7 @@ Se instala con pip, brew o Docker (`bridgecrew/checkov`); se integra en pipeline
 | [Semgrep](semgrep.md) | Semgrep cubre código de aplicación; Checkov la IaC. | Ambos en el mismo pipeline. |
 | [Prowler](prowler.md) | Checkov previene; Prowler audita lo ya desplegado. | Checkov en CI; Prowler sobre la cuenta. |
 | [Grype](grype.md) | Combinación recíproca: Grype lo enlaza como «Checkov endurece IaC; Grype la imagen resultante». | Orden indicado desde Grype: Checkov → build → Grype. |
+| [Clouds Against Humanity](clouds-against-humanity.md) | Combinación recíproca: Clouds Against Humanity lo enlaza como «Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar». | Orden indicado desde Clouds Against Humanity: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-11-12 · última versión publicada 3.4.5 (2026-11-12) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 

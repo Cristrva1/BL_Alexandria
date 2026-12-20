@@ -1,8 +1,8 @@
 {
   "files": {
-    "REPO_AREAS.md": "fbf3947a:4cd235ae:87edf8a0:3ab65952:62cd99cc:140813a0:cbc1e916:b4d48973",
-    "REPO_MENU.md": "d9b2b445:fb4a6b29:707b37f7:02740c31:c345ba4e:b1686e48:81f2dd4a:c190fb54",
-    "REPO_MENU_DATA.json": "90602da2:20f886c3:8c4fd77e:2d1a238e:da13aae8:982a26e0:eae91bca:d1236540",
+    "REPO_AREAS.md": "85358624:59221846:072d3c74:1977aa55:155e7597:8df14261:4ad04fd3:9c2f5c85",
+    "REPO_MENU.md": "199b195e:9857803c:54ce1041:4e66d35f:88bcff56:d357c3c8:371259eb:196fe22c",
+    "REPO_MENU_DATA.json": "48769ae1:af32d0cd:f8eede69:b3fee614:ee3ad1d3:1b234a8a:81e5cc90:4b95e6c1",
     "REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md": "8fb0376f:1d4900e3:843a0348:c1b4701d:5d7c18eb:82e1a4ba:1ccff6eb:cac7fd4b",
     "REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md": "ce9bc249:ec5f81b6:4d07615a:9959d59d:5a9d56ed:c3052872:baa3b0ee:604ef2f4",
     "REPO_MENU_cats/03-construir-agentes-y-coordinar-equipos-de-ia.md": "a54f75ad:b0214144:f2977095:887d4fcc:8cc08d97:f268b400:e556f4d0:60c9813a",
@@ -18,7 +18,7 @@
     "REPO_MENU_cats/13-pdf-ocr-y-procesamiento-de-documentos.md": "663e269b:591b96fe:25acb7a5:5270e4f8:5a0d681f:5db80fda:626a9b6e:be1afe76",
     "REPO_MENU_cats/14-investigar-finanzas-y-mercados.md": "d7a7ff92:a22a6e1d:da146bd7:068e534a:f6ba3ab3:d215b50b:28eee26e:1af473bd",
     "REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md": "fa3db329:801d6e19:9d5f4092:c9641830:3bd400f7:1788e13b:d871b703:0514f198",
-    "REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md": "5725e22a:0d0d2b9a:13a936cd:5f856dc8:627c895e:566dddc5:10da9ced:bdf76988",
+    "REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md": "bbd3bf44:c3148027:2d929728:96d29936:2d9c2c8c:456eb802:10de12a1:12d43bca",
     "REPO_MENU_cats/17-whatsapp-mensajer-a-y-chatbots.md": "9acaa17d:82e30a05:85150940:cb8cf822:df200872:fb21c7ec:b534a71f:dd112289",
     "REPO_MENU_cats/18-crm-ventas-y-marketing.md": "caa163e5:3a19d2cf:79102581:a6e2b955:4ce626b2:9976b098:ac97a86c:4c732830",
     "REPO_MENU_cats/19-aprender-ia-y-escribir-mejores-prompts.md": "804b393a:d3bc04ef:efa17a18:d2e131d8:79ff1513:fe941c32:480bc566:74f25d2c",

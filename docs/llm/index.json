@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -700,10 +700,10 @@
    "cat": 16,
    "sub": "nube-contenedores",
    "titulo": "Nube, contenedores e IaC",
-   "repos": 11,
+   "repos": 12,
    "archivo": "categoria-16-nube-contenedores.md",
-   "caracteres": 14480,
-   "tokens_estimados": 4138
+   "caracteres": 15698,
+   "tokens_estimados": 4486
   },
   {
    "cat": 16,
@@ -763,21 +763,21 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 144,
+   "repos": 145,
    "archivo": "categoria-16.md",
    "partes": [
     "categoria-16-parte-1.md",
     "categoria-16-parte-2.md",
     "categoria-16-parte-3.md"
    ],
-   "caracteres": 29167,
-   "tokens_estimados": 8334
+   "caracteres": 29381,
+   "tokens_estimados": 8395
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 144,
+   "repos": 145,
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
    "caracteres": 60167,
@@ -787,21 +787,21 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 144,
+   "repos": 145,
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
-   "caracteres": 60286,
-   "tokens_estimados": 17225
+   "caracteres": 60020,
+   "tokens_estimados": 17149
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 144,
+   "repos": 145,
    "archivo": "categoria-16-parte-3.md",
    "parte": 3,
-   "caracteres": 47288,
-   "tokens_estimados": 13511
+   "caracteres": 48605,
+   "tokens_estimados": 13888
   },
   {
    "cat": 17,

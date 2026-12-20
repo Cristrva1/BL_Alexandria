@@ -1,0 +1,70 @@
+{
+ "lote": "drive-2026-12-20",
+ "fecha": "2026-12-20",
+ "metodo": "Identidad de GitHub, licencia, ruta pública de formación y resultados de CI del mantenedor.",
+ "repos": [
+  {
+   "gh": "ChiefGyk3D/Clouds-Against-Humanity",
+   "id": "clouds-against-humanity",
+   "cat": 16,
+   "sub": "nube-contenedores",
+   "kind": "reference",
+   "name": "Clouds Against Humanity",
+   "license": "Apache-2.0",
+   "setup": "easy",
+   "one": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+   "how": "Usa una arquitectura de ejemplo para explicar qué recursos se crean, quién accede y cómo se comprueban los cambios y su coste.",
+   "tags": [
+    "seguridad defensiva",
+    "nube",
+    "infraestructura",
+    "costes"
+   ],
+   "goals": [
+    "programar"
+   ],
+   "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+   "steps": [
+    "Abre Start Here If You Are New en la wiki y lee la explicación inicial y el apartado Following along.",
+    "Dibuja una red de prueba con un servicio interno. Marca quién puede entrar, dónde guardarías los secretos y qué regla impediría el acceso público.",
+    "Abre la sección CI Tests and Cost Gate. Anota una comprobación de seguridad y una de gasto que querrías ver antes de crear recursos.",
+    "Si decides practicar con herramientas instaladas, empieza por las pruebas con proveedores simulados que documenta la wiki. Consulta los planes actuales antes de crear cuentas o recursos."
+   ],
+   "examples": [
+    "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+    "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa."
+   ],
+   "try": [
+    "Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado.",
+    "Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "choice",
+    "hardware": "ordinary",
+    "scope": "Lectura y ejercicio de diseño. El repositorio documenta además pruebas con proveedores simulados.",
+    "api_note": "La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.",
+    "subscription_note": "La guía funciona sin cuenta de IA. Las herramientas de código pueden ayudar a leerla desde su propio cliente.",
+    "local_note": "El ejercicio inicial se hace a mano. Las pruebas de infraestructura que describe el proyecto pueden usar proveedores simulados.",
+    "cost_note": "Lectura y primer ejercicio gratuitos. El despliegue en proveedores externos puede generar cargos y requiere conocer cuotas, servicios y cuentas.",
+    "hardware_note": "Navegador y papel o editor para la primera prueba. Consulta los requisitos del repositorio antes de instalar herramientas.",
+    "sources": [
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+     "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+    ]
+   },
+   "caveat": "Los costes de la arquitectura ilustran el caso del autor. Antes de desplegar, consulta las tarifas y valida el plan y el gasto de los recursos de tu propia cuenta.",
+   "note": "Se comprobaron la guía inicial y la evidencia pública de validación, políticas y pruebas de CI. La ficha propone un ejercicio de lectura y diseño.",
+   "alt": []
+  }
+ ]
+}

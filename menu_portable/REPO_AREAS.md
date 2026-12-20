@@ -114,7 +114,7 @@ SIEM, IDS y bloqueo de ataques en sistemas propios.
 
 Revisar imágenes, clústeres y cuentas de nube antes de publicar.
 
-`checkov`, `cosign`, `falco`, `grype`, `kube-bench`, `osv-scanner`, `pacu`, `prowler`, `scubagear`, `syft`, `trivy`
+`checkov`, `clouds-against-humanity`, `cosign`, `falco`, `grype`, `kube-bench`, `osv-scanner`, `pacu`, `prowler`, `scubagear`, `syft`, `trivy`
 
 ### Credenciales y privacidad
 

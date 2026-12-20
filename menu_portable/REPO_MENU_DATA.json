@@ -92,7 +92,7 @@
     {
       "num": 16,
       "title": "Analizar software y comprobar su seguridad",
-      "count": 144
+      "count": 145
     },
     {
       "num": 17,
@@ -2175,6 +2175,7 @@
           ],
           "repo_ids": [
             "checkov",
+            "clouds-against-humanity",
             "cosign",
             "falco",
             "grype",
@@ -2186,7 +2187,7 @@
             "syft",
             "trivy"
           ],
-          "count": 11
+          "count": 12
         },
         {
           "id": "seguridad-privacidad",
@@ -2397,6 +2398,7 @@
         "certipy",
         "cheatsheetseries",
         "checkov",
+        "clouds-against-humanity",
         "codeql",
         "coraza",
         "coreruleset",
@@ -2526,7 +2528,7 @@
         "zaproxy",
         "zeek"
       ],
-      "count": 155
+      "count": 156
     },
     {
       "id": "audiovisual",
@@ -70981,7 +70983,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 75,
+      "puntuacion": 74,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -71086,7 +71088,132 @@
         "trivy",
         "semgrep",
         "prowler",
-        "grype"
+        "grype",
+        "clouds-against-humanity"
+      ],
+      "alt": []
+    },
+    {
+      "id": "clouds-against-humanity",
+      "name": "Clouds Against Humanity",
+      "cat": 16,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 56,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "seguridad defensiva",
+        "nube",
+        "infraestructura",
+        "costes"
+      ],
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Lectura y ejercicio de diseño. El repositorio documenta además pruebas con proveedores simulados.",
+        "api_note": "La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.",
+        "subscription_note": "La guía funciona sin cuenta de IA. Las herramientas de código pueden ayudar a leerla desde su propio cliente.",
+        "local_note": "El ejercicio inicial se hace a mano. Las pruebas de infraestructura que describe el proyecto pueden usar proveedores simulados.",
+        "cost_note": "Lectura y primer ejercicio gratuitos. El despliegue en proveedores externos puede generar cargos y requiere conocer cuotas, servicios y cuentas.",
+        "hardware_note": "Navegador y papel o editor para la primera prueba. Consulta los requisitos del repositorio antes de instalar herramientas.",
+        "checked_at": "2026-12-20",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25"
+      },
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
+        ],
+        "steps": [
+          "Abre Start Here If You Are New en la wiki y lee la explicación inicial y el apartado Following along.",
+          "Dibuja una red de prueba con un servicio interno. Marca quién puede entrar, dónde guardarías los secretos y qué regla impediría el acceso público.",
+          "Abre la sección CI Tests and Cost Gate. Anota una comprobación de seguridad y una de gasto que querrías ver antes de crear recursos.",
+          "Si decides practicar con herramientas instaladas, empieza por las pruebas con proveedores simulados que documenta la wiki. Consulta los planes actuales antes de crear cuentas o recursos."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+        "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+        "checked_at": "2026-12-20",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado.",
+        "success": "Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-20",
+        "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+        "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25",
+        "previous_category": [
+          16,
+          "nube-contenedores"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobaron la guía inicial y la evidencia pública de validación, políticas y pruebas de CI. La ficha propone un ejercicio de lectura y diseño.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "desc": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "stack": "Python",
+      "repo": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
+      "install": "Consultar el material original; elegir un ejemplo antes de instalar.",
+      "install_conf": "clone",
+      "install_note": "Una referencia no se instala como un servicio único.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+      "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
+      "combines_with": [
+        "checkov",
+        "trivy",
+        "wazuh"
       ],
       "alt": []
     },
@@ -73473,7 +73600,7 @@
       "exec": "local",
       "setup": "hard",
       "complejidad": 4,
-      "puntuacion": 73,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -76641,7 +76768,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 52,
+      "puntuacion": 51,
       "grupo": null,
       "mcp": false,
       "prov": [],
