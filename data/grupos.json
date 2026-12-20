@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -1854,7 +1854,7 @@
     {
      "id": "feroxbuster",
      "posicion": 3,
-     "puntuacion": 56.6,
+     "puntuacion": 56.7,
      "papel": "alternativa",
      "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust.",
      "cuando_origen": "curado",
@@ -4030,7 +4030,7 @@
     {
      "id": "zaproxy",
      "posicion": 1,
-     "puntuacion": 73.8,
+     "puntuacion": 73.7,
      "papel": "recomendado",
      "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web.",
      "cuando_origen": "curado",
@@ -5807,7 +5807,7 @@
     {
      "id": "pytm",
      "posicion": 2,
-     "puntuacion": 58.7,
+     "puntuacion": 58.8,
      "papel": "alternativa",
      "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI.",
      "cuando_origen": "curado",

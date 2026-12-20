@@ -4310,6 +4310,50 @@
         "evaluación de agentes"
       ],
       "commands": []
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5 de Meta",
+      "group": "local",
+      "kind": "Modelo con pesos disponibles",
+      "summary": "Modelo de unos 30.000 millones de parámetros para texto, imagen y video de entrada, con variantes de pesos que Meta describe para inferencia local.",
+      "prepare": [
+        "Navegador para consultar la ficha y los tamaños de archivo.",
+        "Memoria, almacenamiento y acelerador acordes con el formato si decides descargar los pesos."
+      ],
+      "steps": [
+        "Abre la ficha oficial y localiza el apartado Quantization. Identifica qué formatos están documentados y cuál corresponde a tu equipo.",
+        "Abre Files and versions. Lee el tamaño de los archivos de la variante que consideras y compáralo con tu espacio libre antes de descargar.",
+        "Si ya cuentas con el equipo y un runtime compatible, prueba primero con un texto ficticio sencillo. Revisa el resultado y el uso de memoria antes de añadir herramientas o aumentar el contexto."
+      ],
+      "verify": "Puedes anotar el formato, los archivos necesarios y el runtime documentado para tu equipo antes de preparar la instalación.",
+      "access": "Los datos del modelo y los archivos públicos se consultan en Hugging Face. La ficha describe variantes NVFP4 e INT4. La disponibilidad en cada cliente de código depende de la ruta de inferencia que configures.",
+      "cost": "Los pesos se publican con licencia Apache-2.0. Consultar la ficha es gratuito. Si usas un proveedor alojado, comprueba su tarifa y sus límites.",
+      "improve": [
+        "Distingue el espacio de los pesos de la memoria adicional para ejecutar el modelo y conservar el contexto."
+      ],
+      "limits": [
+        "El tamaño del modelo exige revisar equipo y formato. La consulta se acreditó con la ficha del editor y los metadatos de sus archivos."
+      ],
+      "sources": [
+        {
+          "title": "Meta, ficha de Muse Glimmer 1.5 y cuantización",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "title": "Pesos y archivos de la versión publicada",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/main",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "Muse Glimmer 1.5",
+        "meta-models/Muse-Glimmer-1.5-30B",
+        "Glimmer local"
+      ],
+      "commands": []
     }
   ],
   "prompts": [

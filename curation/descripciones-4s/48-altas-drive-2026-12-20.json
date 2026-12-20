@@ -1,0 +1,43 @@
+{
+ "batch": "altas-drive-2026-12-20",
+ "checked_at": "2026-12-20",
+ "method": "Identidad de GitHub, licencia, ruta pública de formación y resultados de CI del mantenedor.",
+ "repos": {
+  "clouds-against-humanity": {
+   "que_es": "Un repositorio didáctico sobre cómo diseñar y proteger un entorno de nube propio.",
+   "que_hace": "Explica redes, acceso privado, gestión de secretos y límites de gasto. Publica diagramas y pruebas para estudiar las decisiones del proyecto.",
+   "como_lo_hace": "Combina una wiki con configuraciones de OpenTofu, controles de permisos y ejemplos de costes que se pueden leer por etapas.",
+   "combina_con": [
+    {
+     "id": "checkov",
+     "motivo": "Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar."
+    },
+    {
+     "id": "trivy",
+     "motivo": "Permite revisar imágenes o configuraciones propias como complemento al ejercicio sobre infraestructura."
+    },
+    {
+     "id": "wazuh",
+     "motivo": "Sirve de referencia para estudiar la recopilación de alertas en una arquitectura propia."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+    "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+   ],
+   "github": {
+    "name_with_owner": "ChiefGyk3D/Clouds-Against-Humanity",
+    "archived": false,
+    "pushed_at": "2026-12-20",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-20"
+   }
+  }
+ }
+}

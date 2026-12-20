@@ -4,7 +4,7 @@
 
 Revisa código, investiga software y prepara pruebas con un alcance definido. Elige entre defensa, auditoría y análisis.
 
-155 repos únicos · 13 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ciberseguridad).
+156 repos únicos · 13 subcategorías. [Ver en el explorador](../../docs/index.html#/area/ciberseguridad).
 
 ## Opciones para empezar
 
@@ -184,11 +184,12 @@ SIEM, IDS y bloqueo de ataques en sistemas propios.
 
 Revisar imágenes, clústeres y cuentas de nube antes de publicar.
 
-[Explorar 11 repos](../../docs/index.html#/explorar?area=ciberseguridad&topic=seguridad-nube)
+[Explorar 12 repos](../../docs/index.html#/explorar?area=ciberseguridad&topic=seguridad-nube)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [Checkov](../fichas/checkov.md) | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y más, con políticas de misconfig y secretos. | Sin clave propia de API de IA en la ruta básica |
+| [Clouds Against Humanity](../fichas/clouds-against-humanity.md) | Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo. | Sin clave propia de API de IA en la ruta básica |
 | [Cosign](../fichas/cosign.md) | Firma y verificación de contenedores y artefactos (Sigstore): clave o keyless con OIDC. | Sin clave propia de API de IA en la ruta básica |
 | [Falco](../fichas/falco.md) | Runtime security para contenedores y Linux: reglas que alertan sobre syscalls anómalas en nodos y clústeres Kubernetes. | Sin clave propia de API de IA en la ruta básica |
 | [Grype](../fichas/grype.md) | Escáner de vulnerabilidades para imágenes de contenedor y SBOMs: empareja paquetes con CVE y prioriza remediación. | Sin clave propia de API de IA en la ruta básica |

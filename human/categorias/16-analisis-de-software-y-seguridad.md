@@ -4,7 +4,7 @@
 
 Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, detección y seguridad de nube. Trabaja sobre sistemas propios o con autorización escrita y separa análisis, pruebas activas y defensa.
 
-144 repos · 14 secciones
+145 repos · 14 secciones
 
 ## Puntos de partida
 
@@ -24,7 +24,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Explotación, C2 y post-explotación](#explotación-c2-y-post-explotación) — 10 repos
 - [Active Directory y red interna](#active-directory-y-red-interna) — 8 repos
 - [Detección, SIEM e IDS](#detección-siem-e-ids) — 15 repos
-- [Nube, contenedores e IaC](#nube-contenedores-e-iac) — 11 repos
+- [Nube, contenedores e IaC](#nube-contenedores-e-iac) — 12 repos
 - [Análisis y pruebas con agentes](#análisis-y-pruebas-con-agentes) — 5 repos
 - [Protección y verificación de software](#protección-y-verificación-de-software) — 18 repos
 - [Directorios y aprendizaje](#directorios-y-aprendizaje) — 15 repos
@@ -164,6 +164,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Checkov](../fichas/checkov.md) | SAST de infraestructura como código: Terraform, Kubernetes, CloudFormation y más, con políticas de misconfig y secretos. | Tu objetivo encaja con estos ejemplos: revisar un módulo Terraform antes del apply; bloquear un manifiesto K8s con privilegios excesivos en CI | Sin clave propia de API de IA en la ruta básica |
 | [kube-bench](../fichas/kube-bench.md) | Comprueba un clúster Kubernetes contra el CIS Kubernetes Benchmark y reporta fallos de configuración. | Tu objetivo encaja con estos ejemplos: auditar un clúster de lab tras el deploy; integrar CIS check en el pipeline | Sin clave propia de API de IA en la ruta básica |
 | [Cosign](../fichas/cosign.md) | Firma y verificación de contenedores y artefactos (Sigstore): clave o keyless con OIDC. | Tu objetivo encaja con estos ejemplos: firmar una imagen interna; verificar firmas antes del deploy | Sin clave propia de API de IA en la ruta básica |
+| [Clouds Against Humanity](../fichas/clouds-against-humanity.md) | Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo. | Tu objetivo encaja con estos ejemplos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa. | Sin clave propia de API de IA en la ruta básica |
 | [Pacu](../fichas/pacu.md) | Framework de explotación AWS (Rhino Security Labs) para auditorías ofensivas en cuentas de prueba dedicadas. | Tu objetivo encaja con estos ejemplos: enumerar privilegios de una cuenta sandbox; simular escalada IAM en lab | Sin clave propia de API de IA en la ruta básica |
 | [ScubaGear](../fichas/scubagear.md) | Auditoría PowerShell de configuración Microsoft 365 (CISA SCuBA) contra baselines de seguridad. | Tu objetivo encaja con estos ejemplos: auditar un tenant M365 de lab; preparar evidencia BOD 25-01 | Sin clave propia de API de IA en la ruta básica |
 

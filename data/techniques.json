@@ -916,10 +916,11 @@
         "Comprueba tu versión de Claude Code y actualízala si es anterior a la 2.1.323.",
         "Añade la variable experimental de code mode en ~/.claude/settings.json.",
         "Abre Claude Code, selecciona Yes, turn on Code Mode y usa Opus 5.5, Sonnet 5.5, Haiku 5.5 o Fable 5.2.",
-        "Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió."
+        "Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió.",
+        "Si estás evaluando Code Mode para un servidor MCP, abre la arquitectura de Cloudflare e identifica el ejecutor aislado y los conectores. Diseña una prueba de lectura con dos consultas ficticias y enumera los permisos que necesita cada una."
       ],
       "why": "Agrupar pasos en un script puede acelerar tareas repetitivas, como cambiar todos los archivos que llaman a una función.",
-      "caution": "Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo.",
+      "caution": "Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo. Cloudflare documenta una implementación experimental propia. El consumo depende de las herramientas, los datos y el modelo; compruébalo en tu prueba.",
       "tools": [
         "Claude Code",
         "Fable 5.2",
@@ -932,6 +933,10 @@
         {
           "title": "Claude Code: ejecutar herramientas desde código con Code Mode",
           "url": "https://code.claude.com/docs/en/code-mode"
+        },
+        {
+          "title": "Cloudflare, arquitectura del ejecutor y sus conectores",
+          "url": "https://developers.cloudflare.com/agents/tools/codemode/how-it-works/"
         }
       ],
       "commands": [
@@ -2433,7 +2438,8 @@
         "Añade contexto o credibilidad y deja planteada una pregunta que responderás más adelante.",
         "Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.",
         "Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio.",
-        "Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas."
+        "Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas.",
+        "Antes de publicar, revisa un borrador vertical en el teléfono donde se verá. En el editor de Shorts, mueve una frase de prueba para ver las guías visuales y colócala donde los botones y la descripción dejen leerla. Comprueba el primer cuadro y el cierre."
       ],
       "why": "Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.",
       "caution": "El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.",
@@ -2453,6 +2459,10 @@
         {
           "title": "Andrew Stanton: crear una expectativa y cumplirla en la historia",
           "url": "https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript"
+        },
+        {
+          "title": "YouTube, guías visuales al añadir texto y pegatinas a Shorts",
+          "url": "https://support.google.com/youtube/answer/16215842?hl=es"
         }
       ],
       "commands": []

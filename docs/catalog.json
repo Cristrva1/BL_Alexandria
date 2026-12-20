@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19",
-  "title": "Índice IA — 992 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-20",
+  "title": "Índice IA — 993 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 992,
+    "repos": 993,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -9190,6 +9190,50 @@
           "evaluación de agentes"
         ],
         "commands": []
+      },
+      {
+        "id": "muse-glimmer-1-5",
+        "name": "Muse Glimmer 1.5 de Meta",
+        "group": "local",
+        "kind": "Modelo con pesos disponibles",
+        "summary": "Modelo de unos 30.000 millones de parámetros para texto, imagen y video de entrada, con variantes de pesos que Meta describe para inferencia local.",
+        "prepare": [
+          "Navegador para consultar la ficha y los tamaños de archivo.",
+          "Memoria, almacenamiento y acelerador acordes con el formato si decides descargar los pesos."
+        ],
+        "steps": [
+          "Abre la ficha oficial y localiza el apartado Quantization. Identifica qué formatos están documentados y cuál corresponde a tu equipo.",
+          "Abre Files and versions. Lee el tamaño de los archivos de la variante que consideras y compáralo con tu espacio libre antes de descargar.",
+          "Si ya cuentas con el equipo y un runtime compatible, prueba primero con un texto ficticio sencillo. Revisa el resultado y el uso de memoria antes de añadir herramientas o aumentar el contexto."
+        ],
+        "verify": "Puedes anotar el formato, los archivos necesarios y el runtime documentado para tu equipo antes de preparar la instalación.",
+        "access": "Los datos del modelo y los archivos públicos se consultan en Hugging Face. La ficha describe variantes NVFP4 e INT4. La disponibilidad en cada cliente de código depende de la ruta de inferencia que configures.",
+        "cost": "Los pesos se publican con licencia Apache-2.0. Consultar la ficha es gratuito. Si usas un proveedor alojado, comprueba su tarifa y sus límites.",
+        "improve": [
+          "Distingue el espacio de los pesos de la memoria adicional para ejecutar el modelo y conservar el contexto."
+        ],
+        "limits": [
+          "El tamaño del modelo exige revisar equipo y formato. La consulta se acreditó con la ficha del editor y los metadatos de sus archivos."
+        ],
+        "sources": [
+          {
+            "title": "Meta, ficha de Muse Glimmer 1.5 y cuantización",
+            "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+            "checked_at": "2026-12-20"
+          },
+          {
+            "title": "Pesos y archivos de la versión publicada",
+            "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/main",
+            "checked_at": "2026-12-20"
+          }
+        ],
+        "repo_ids": [],
+        "aliases": [
+          "Muse Glimmer 1.5",
+          "meta-models/Muse-Glimmer-1.5-30B",
+          "Glimmer local"
+        ],
+        "commands": []
       }
     ],
     "prompts": [
@@ -11865,10 +11909,11 @@
           "Comprueba tu versión de Claude Code y actualízala si es anterior a la 2.1.323.",
           "Añade la variable experimental de code mode en ~/.claude/settings.json.",
           "Abre Claude Code, selecciona Yes, turn on Code Mode y usa Opus 5.5, Sonnet 5.5, Haiku 5.5 o Fable 5.2.",
-          "Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió."
+          "Pruébalo con una tarea de muchos pasos y pulsa Ctrl+O para revisar el código que escribió.",
+          "Si estás evaluando Code Mode para un servidor MCP, abre la arquitectura de Cloudflare e identifica el ejecutor aislado y los conectores. Diseña una prueba de lectura con dos consultas ficticias y enumera los permisos que necesita cada una."
         ],
         "why": "Agrupar pasos en un script puede acelerar tareas repetitivas, como cambiar todos los archivos que llaman a una función.",
-        "caution": "Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo.",
+        "caution": "Es una función experimental que puede cambiar o desaparecer. Una sesión con Code Mode solo se reanuda con Code Mode activo, no admite Remote Control, Claude in Chrome ni computer use, y la variable no surte efecto si la pone un repositorio en sus ajustes de proyecto. Pruébala primero en un repositorio de ensayo. Cloudflare documenta una implementación experimental propia. El consumo depende de las herramientas, los datos y el modelo; compruébalo en tu prueba.",
         "tools": [
           "Claude Code",
           "Fable 5.2",
@@ -11881,6 +11926,10 @@
           {
             "title": "Claude Code: ejecutar herramientas desde código con Code Mode",
             "url": "https://code.claude.com/docs/en/code-mode"
+          },
+          {
+            "title": "Cloudflare, arquitectura del ejecutor y sus conectores",
+            "url": "https://developers.cloudflare.com/agents/tools/codemode/how-it-works/"
           }
         ],
         "commands": [
@@ -13469,7 +13518,8 @@
           "Añade contexto o credibilidad y deja planteada una pregunta que responderás más adelante.",
           "Desarrolla dos o tres bloques con pruebas y renueva la curiosidad entre uno y otro.",
           "Cierra con una sola llamada a la acción y cuida el ritmo de todo el video, no solo del inicio.",
-          "Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas."
+          "Lee solo la apertura a una persona y pregúntale qué espera ver a continuación. Si espera una comparación de dos opciones, muestra ambas antes de cerrar. Anota qué prometiste y en qué momento lo entregas.",
+          "Antes de publicar, revisa un borrador vertical en el teléfono donde se verá. En el editor de Shorts, mueve una frase de prueba para ver las guías visuales y colócala donde los botones y la descripción dejen leerla. Comprueba el primer cuadro y el cierre."
         ],
         "why": "Cada bloque da una razón para seguir viendo, lo que sostiene la retención más allá de los primeros segundos.",
         "caution": "El marco viene de un creador que dice haber analizado más de 250 videos; no es un estudio verificado.",
@@ -13489,6 +13539,10 @@
           {
             "title": "Andrew Stanton: crear una expectativa y cumplirla en la historia",
             "url": "https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript"
+          },
+          {
+            "title": "YouTube, guías visuales al añadir texto y pegatinas a Shorts",
+            "url": "https://support.google.com/youtube/answer/16215842?hl=es"
           }
         ],
         "commands": [],
@@ -17337,6 +17391,7 @@
             ],
             "repo_ids": [
               "checkov",
+              "clouds-against-humanity",
               "cosign",
               "falco",
               "grype",
@@ -17348,7 +17403,7 @@
               "syft",
               "trivy"
             ],
-            "count": 11
+            "count": 12
           },
           {
             "id": "seguridad-privacidad",
@@ -17559,6 +17614,7 @@
           "certipy",
           "cheatsheetseries",
           "checkov",
+          "clouds-against-humanity",
           "codeql",
           "coraza",
           "coreruleset",
@@ -17688,7 +17744,7 @@
           "zaproxy",
           "zeek"
         ],
-        "count": 155
+        "count": 156
       },
       {
         "id": "audiovisual",
@@ -29553,7 +29609,7 @@
           "title": "Inteligencia de amenazas"
         }
       ],
-      "count": 144,
+      "count": 145,
       "starters": [
         "bandit",
         "brakeman",
@@ -146190,7 +146246,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.3,
+        "puntuacion": 65.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -148448,7 +148504,7 @@
           {
             "id": "zaproxy",
             "posicion": 1,
-            "puntuacion": 73.8,
+            "puntuacion": 73.7,
             "papel": "recomendado",
             "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web."
           },
@@ -149430,7 +149486,8 @@
         "trivy",
         "semgrep",
         "prowler",
-        "grype"
+        "grype",
+        "clouds-against-humanity"
       ],
       "alt": [],
       "stack": "Python, Dockerfile, pyproject.toml, setup.py",
@@ -149559,10 +149616,16 @@
           "motivo": "Combinación recíproca: Grype lo enlaza como «Checkov endurece IaC; Grype la imagen resultante».",
           "orden_instalacion": "Orden indicado desde Grype: Checkov → build → Grype.",
           "reciproca_de": "grype"
+        },
+        {
+          "id": "clouds-against-humanity",
+          "motivo": "Combinación recíproca: Clouds Against Humanity lo enlaza como «Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar».",
+          "orden_instalacion": "Orden indicado desde Clouds Against Humanity: sin orden específico",
+          "reciproca_de": "clouds-against-humanity"
         }
       ],
       "calidad": {
-        "puntuacion": 74.7,
+        "puntuacion": 74.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -149619,6 +149682,229 @@
         {
           "id": "grype",
           "label": "grype"
+        },
+        {
+          "id": "clouds-against-humanity",
+          "label": "clouds-against-humanity"
+        }
+      ],
+      "areas": [
+        "ciberseguridad"
+      ],
+      "topics": [
+        "seguridad-nube"
+      ],
+      "discovery_text": " Ciberseguridad ciberseguridad cybersecurity seguridad informatica pentesting Nube, contenedores e IaC cloud security kubernetes iac"
+    },
+    {
+      "id": "clouds-against-humanity",
+      "name": "Clouds Against Humanity",
+      "cat": 16,
+      "role": "directory",
+      "exec": "local",
+      "setup": "easy",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "seguridad defensiva",
+        "nube",
+        "infraestructura",
+        "costes"
+      ],
+      "one": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "desc": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+      "avoid_if": "necesitas una aplicación lista para ejecutar en lugar de material de consulta",
+      "combines_with": [
+        "checkov",
+        "trivy",
+        "wazuh"
+      ],
+      "alt": [],
+      "stack": "Python",
+      "repo_url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity",
+      "doc": "human/fichas/clouds-against-humanity.md",
+      "agent_tools": [],
+      "sub": "nube-contenedores",
+      "how": "Usa una arquitectura de ejemplo para explicar qué recursos se crean, quién accede y cómo se comprueban los cambios y su coste.",
+      "why": "Usos propuestos: Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.; Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa..",
+      "cases": [
+        "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+        "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa."
+      ],
+      "gh": "ChiefGyk3D/Clouds-Against-Humanity",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Las pruebas activas requieren un alcance autorizado y un entorno adecuado. Los costes de la arquitectura ilustran el caso del autor. Antes de desplegar, consulta las tarifas y valida el plan y el gasto de los recursos de tu propia cuenta.",
+      "getting_started": {
+        "kind": "reference",
+        "audience": "reading",
+        "prerequisites": [
+          "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
+        ],
+        "steps": [
+          "Abre Start Here If You Are New en la wiki y lee la explicación inicial y el apartado Following along.",
+          "Dibuja una red de prueba con un servicio interno. Marca quién puede entrar, dónde guardarías los secretos y qué regla impediría el acceso público.",
+          "Abre la sección CI Tests and Cost Gate. Anota una comprobación de seguridad y una de gasto que querrías ver antes de crear recursos.",
+          "Si decides practicar con herramientas instaladas, empieza por las pruebas con proveedores simulados que documenta la wiki. Consulta los planes actuales antes de crear cuentas o recursos."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+        "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+        "checked_at": "2026-12-20",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Lee la guía inicial y dibuja una red de prueba con una zona privada y un único acceso autorizado.",
+        "success": "Puedes señalar quién entra, qué recurso protege la regla de red y qué comprobarías antes de autorizar el gasto.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Dibujar una red para una app ficticia e indicar cómo llegaría el equipo al servicio interno.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Leer un plan de ejemplo y anotar qué recurso nuevo podría generar una tarifa.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-20",
+        "source": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+        "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25",
+        "previous_category": [
+          16,
+          "nube-contenedores"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobaron la guía inicial y la evidencia pública de validación, políticas y pruebas de CI. La ficha propone un ejercicio de lectura y diseño.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "ordinary",
+        "scope": "Lectura y ejercicio de diseño. El repositorio documenta además pruebas con proveedores simulados.",
+        "api_note": "La wiki y el ejercicio introductorio se pueden usar en el navegador sin clave de API.",
+        "subscription_note": "La guía funciona sin cuenta de IA. Las herramientas de código pueden ayudar a leerla desde su propio cliente.",
+        "local_note": "El ejercicio inicial se hace a mano. Las pruebas de infraestructura que describe el proyecto pueden usar proveedores simulados.",
+        "cost_note": "Lectura y primer ejercicio gratuitos. El despliegue en proveedores externos puede generar cargos y requiere conocer cuotas, servicios y cuentas.",
+        "hardware_note": "Navegador y papel o editor para la primera prueba. Consulta los requisitos del repositorio antes de instalar herramientas.",
+        "checked_at": "2026-12-20",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+          "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+        ],
+        "mode": "reference",
+        "source_blob_sha": "ddefe8f4eb5e28da03b04a54a7c01c432104fc25"
+      },
+      "routes": [
+        "no_api",
+        "reference"
+      ],
+      "goals": [
+        "programar"
+      ],
+      "added_at": "2026-12-20",
+      "status": "",
+      "pick": false,
+      "stars": 5676,
+      "license": "Apache-2.0",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "checkov",
+          "motivo": "Añade una revisión de políticas a tus propios archivos de infraestructura antes de desplegar."
+        },
+        {
+          "id": "trivy",
+          "motivo": "Permite revisar imágenes o configuraciones propias como complemento al ejercicio sobre infraestructura."
+        },
+        {
+          "id": "wazuh",
+          "motivo": "Sirve de referencia para estudiar la recopilación de alertas en una arquitectura propia."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 56.2,
+        "fecha": "2026-12-20"
+      },
+      "complejidad": {
+        "nivel": 1,
+        "nombre": "Básico",
+        "motivos": [
+          "material de consulta: se lee, no se instala"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Un repositorio didáctico sobre cómo diseñar y proteger un entorno de nube propio.",
+      "que_hace": "Explica redes, acceso privado, gestión de secretos y límites de gasto. Publica diagramas y pruebas para estudiar las decisiones del proyecto.",
+      "como_lo_hace": "Combina una wiki con configuraciones de OpenTofu, controles de permisos y ejemplos de costes que se pueden leer por etapas.",
+      "descripcion_fuentes": [
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/README.md",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/CI-Tests-and-Cost-Gate",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/requirements-dev.txt",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/LICENSE",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/security/advisories",
+        "https://github.com/ChiefGyk3D/Clouds-Against-Humanity/actions/runs/46647100963"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-20",
+        "checked_at": "2026-12-20",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "ChiefGyk3D/Clouds-Against-Humanity",
+        "archived": false,
+        "pushed_at": "2026-12-20",
+        "license": "Apache-2.0",
+        "primary_language": "Python",
+        "checked_at": "2026-12-20"
+      },
+      "lead": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "body": "Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo.",
+      "install": {
+        "command": "Consultar el material original; elegir un ejemplo antes de instalar.",
+        "confidence": "clone",
+        "note": "Una referencia no se instala como un servicio único."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "checkov",
+          "label": "checkov"
+        },
+        {
+          "id": "trivy",
+          "label": "trivy"
+        },
+        {
+          "id": "wazuh",
+          "label": "wazuh"
         }
       ],
       "areas": [
@@ -150013,7 +150299,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 70.1,
+        "puntuacion": 69.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -150748,7 +151034,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.8,
+        "puntuacion": 59.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -151731,7 +152017,7 @@
           {
             "id": "feroxbuster",
             "posicion": 3,
-            "puntuacion": 56.6,
+            "puntuacion": 56.7,
             "papel": "alternativa",
             "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
           },
@@ -153298,7 +153584,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.6,
+        "puntuacion": 72.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -153512,7 +153798,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.6,
+        "puntuacion": 56.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -153548,7 +153834,7 @@
           {
             "id": "feroxbuster",
             "posicion": 3,
-            "puntuacion": 56.6,
+            "puntuacion": 56.7,
             "papel": "alternativa",
             "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
           },
@@ -153828,7 +154114,7 @@
           {
             "id": "feroxbuster",
             "posicion": 3,
-            "puntuacion": 56.6,
+            "puntuacion": 56.7,
             "papel": "alternativa",
             "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
           },
@@ -154069,7 +154355,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.2,
+        "puntuacion": 59.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -154300,7 +154586,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.4,
+        "puntuacion": 62.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -155041,7 +155327,7 @@
           {
             "id": "feroxbuster",
             "posicion": 3,
-            "puntuacion": 56.6,
+            "puntuacion": 56.7,
             "papel": "alternativa",
             "cuando": "Si quieres descubrimiento recursivo de contenido automático en Rust."
           },
@@ -156402,7 +156688,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.4,
+        "puntuacion": 77.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -158237,7 +158523,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 58.9,
+        "puntuacion": 59.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -158910,7 +159196,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.0,
+        "puntuacion": 56.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -159125,7 +159411,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.5,
+        "puntuacion": 51.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -159563,7 +159849,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 46.8,
+        "puntuacion": 46.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -162138,7 +162424,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.4,
+        "puntuacion": 73.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -166624,7 +166910,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 58.7,
+        "puntuacion": 58.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -166654,7 +166940,7 @@
           {
             "id": "pytm",
             "posicion": 2,
-            "puntuacion": 58.7,
+            "puntuacion": 58.8,
             "papel": "alternativa",
             "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI."
           }
@@ -167112,7 +167398,7 @@
           {
             "id": "pytm",
             "posicion": 2,
-            "puntuacion": 58.7,
+            "puntuacion": 58.8,
             "papel": "alternativa",
             "cuando": "Si quieres el modelo como código Python versionado junto al proyecto y generado en CI."
           }
@@ -168211,7 +168497,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.7,
+        "puntuacion": 52.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -168664,7 +168950,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.2,
+        "puntuacion": 72.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -169103,7 +169389,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.2,
+        "puntuacion": 70.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -171385,7 +171671,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 55.7,
+        "puntuacion": 55.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -173479,7 +173765,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.0,
+        "puntuacion": 70.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -175722,6 +176008,7 @@
       ],
       "used_by": [
         "checkov",
+        "clouds-against-humanity",
         "cosign",
         "defectdojo",
         "falco",
@@ -176333,7 +176620,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.0,
+        "puntuacion": 75.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -176393,6 +176680,7 @@
         "atomic-red-team",
         "autopsy",
         "caldera",
+        "clouds-against-humanity",
         "detection-rules",
         "empire",
         "evilginx2",
@@ -177290,7 +177578,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.1,
+        "puntuacion": 70.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -177760,7 +178048,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.8,
+        "puntuacion": 73.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -177782,7 +178070,7 @@
           {
             "id": "zaproxy",
             "posicion": 1,
-            "puntuacion": 73.8,
+            "puntuacion": 73.7,
             "papel": "recomendado",
             "cuando": "Si quieres un proxy interceptor y escáner gratuito y de código abierto para revisar tus propias aplicaciones web."
           },
@@ -279004,7 +279292,7 @@
     },
     "16/nube-contenedores": {
       "file": "llm/categoria-16-nube-contenedores.md",
-      "tokens": 4138,
+      "tokens": 4486,
       "parts": []
     },
     "16/agentes": {
@@ -279039,7 +279327,7 @@
     },
     "16": {
       "file": "llm/categoria-16.md",
-      "tokens": 8334,
+      "tokens": 8395,
       "parts": [
         "llm/categoria-16-parte-1.md",
         "llm/categoria-16-parte-2.md",
